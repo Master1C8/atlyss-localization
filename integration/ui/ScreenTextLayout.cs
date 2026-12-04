@@ -40,6 +40,8 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<RectTransform, ColorPanelLayout>();
         private static readonly ConditionalWeakTable<Text, object> VerticallyCenteredLabels =
             new ConditionalWeakTable<Text, object>();
+        private static readonly ConditionalWeakTable<Text, HeadingFont> HeadingFonts =
+            new ConditionalWeakTable<Text, HeadingFont>();
         private static readonly ConditionalWeakTable<Text, SingleLineLabel> SingleLineLabels =
             new ConditionalWeakTable<Text, SingleLineLabel>();
         private static readonly ConditionalWeakTable<Text, QuestSlotLabel> QuestSlotLabels =
@@ -125,6 +127,7 @@ namespace VNRevival.Atlyss
 
         internal static void Prepare(Text text)
         {
+            RepairHeadingAccents(text);
             var box = text.rectTransform;
             if (!(box.parent is RectTransform parent))
                 return;
@@ -1000,12 +1003,56 @@ namespace VNRevival.Atlyss
 
         private static void RefitSingleLine(Text __instance)
         {
+            RepairHeadingAccents(__instance);
             if (SingleLineLabels.TryGetValue(__instance, out var layout))
                 layout.Fit();
             if (SliderLabels.TryGetValue(__instance, out var slider))
                 slider.Fit();
             if (SelectorLabels.TryGetValue(__instance, out var selector))
                 selector.Fit();
+        }
+
+        private static void RepairHeadingAccents(Text label)
+        {
+            if (!label.font)
+                return;
+            if (label.font.name == "OLDSH___" || HeadingFonts.TryGetValue(label, out _))
+                HeadingFonts.GetValue(label, text => new HeadingFont(text.font)).Apply(label);
+        }
+
+        private sealed class HeadingFont
+        {
+            // These composites in the stock OLDSH font contain only the base letter.
+            private const string BareComposites = "âãäêë";
+            private readonly Font original;
+            private Font substitute;
+            private string value;
+            private bool needsSubstitute;
+
+            internal HeadingFont(Font original) => this.original = original;
+
+            internal void Apply(Text label)
+            {
+                if (label.font != original && label.font != substitute)
+                    return;
+                var caption = label.text ?? string.Empty;
+                if (value != caption)
+                {
+                    value = caption;
+                    needsSubstitute = value.Any(character => BareComposites.IndexOf(character) >= 0
+                        || character > 127 && char.IsLetter(character) && !original.HasCharacter(character));
+                    if (needsSubstitute)
+                    {
+                        var terminal = Resources.FindObjectsOfTypeAll<Font>()
+                            .FirstOrDefault(font => font.name == "terminal-grotesque");
+                        substitute = terminal && value.All(character => !char.IsLetter(character)
+                            || terminal.HasCharacter(character)) ? terminal : PreferBundledFont(original);
+                    }
+                }
+                var font = needsSubstitute && substitute ? substitute : original;
+                if (label.font != font)
+                    label.font = font;
+            }
         }
 
         private sealed class SingleLineLabel
