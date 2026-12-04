@@ -1014,6 +1014,8 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
     require(stat_caption_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown stats caption locale")
     strafe_mode_captions = gallery_labels["strafeModeCaptions"]
     require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
+    map_zone_captions = gallery_labels["mapZoneCaptions"]
+    require(map_zone_captions.keys() == gallery_labels["locales"].keys(), "Incomplete map zone captions")
     rarity_labels = read(RARITY_LABELS)
     require(tuple(rarity_labels["source"]) == ITEM_RARITIES
             and rarity_labels["locales"].keys() == audit["locales"].keys(), "Incomplete item rarity labels")
@@ -1110,6 +1112,11 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
                 for label in strafe_captions), f"Invalid strafe mode captions: {locale}")
         for index, caption in enumerate(strafe_captions, 1):
             strings[f"SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_{index}"] = caption
+        zone_names = ("SAFE", "FIELD", "DUNGEON", "ARENA")
+        zone_captions = map_zone_captions[locale]
+        require(len(zone_captions) == len(zone_names) and all(isinstance(label, str) and label.strip()
+                and "\n" not in label for label in zone_captions), f"Invalid map zone captions: {locale}")
+        strings.update((f"VNREVIVAL_MAP_ZONE_{name}", label) for name, label in zip(zone_names, zone_captions))
         gallery_values = gallery_labels["locales"][locale]
         mod_label, all_label, language_label, translator_mode_label, wasd_label, waypoint_label = gallery_values
         require(all(isinstance(label, str) and label.strip() and "\n" not in label

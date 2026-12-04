@@ -18,6 +18,10 @@ namespace VNRevival.Atlyss
         private static FieldInfo nameInput, raceDescription, skillDescription, createButton;
         private static FieldInfo skillName, skillRank, skillbookHeader;
         private static FieldInfo mapCaption, mapClock;
+        private static FieldInfo mapBanner, mapBannerName, mapBannerZone;
+        private static FieldInfo mainPlayer, playerCondition, playerZoneType;
+        private static readonly string[] MapZoneKeys =
+            { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
         private static FieldInfo selectionPage, previousSlotPage, nextSlotPage;
         private static FieldInfo slotCaption, slotNumber, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed;
@@ -93,6 +97,13 @@ namespace VNRevival.Atlyss
             var hud = AccessTools.TypeByName("InGameUI");
             mapCaption = AccessTools.Field(hud, "_text_sceneCardName");
             mapClock = AccessTools.Field(hud, "_worldTimeCounterText");
+            mapBanner = AccessTools.Field(hud, "_mapInstanceTitleGroup");
+            mapBannerName = AccessTools.Field(hud, "_mapNameText");
+            mapBannerZone = AccessTools.Field(hud, "_mapZoneTypeText");
+            var player = AccessTools.TypeByName("Player");
+            mainPlayer = AccessTools.Field(player, "_mainPlayer");
+            playerCondition = AccessTools.Field(player, "_currentPlayerCondition");
+            playerZoneType = AccessTools.Field(player, "_playerZoneType");
             harmony.Patch(AccessTools.DeclaredMethod(hud, "Handle_InGameUI"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitMapCaption))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
@@ -236,6 +247,20 @@ namespace VNRevival.Atlyss
                 HudLabels.GetValue(text, label => new HudLabel(label)).Fit();
             if (text.name == "_mapNameCard_text")
                 FitControl(text);
+            if (parent.name == "dolly_mapNameTitle"
+                && (text.name == "_text_mapNameTitle" || text.name == "_text_mapZoneTypeTitle"))
+            {
+                bool title = text.name == "_text_mapNameTitle";
+                float center = title ? 0f : -54f;
+                float halfHeight = title ? 24f : 17f;
+                var canvas = text.canvas;
+                float halfWidth = canvas
+                    ? Mathf.Min(340f, ((RectTransform)canvas.rootCanvas.transform).rect.width * .4f) : 340f;
+                VerticallyCenteredLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Rect.MinMaxRect(-halfWidth, center - halfHeight,
+                    halfWidth, center + halfHeight), title ? 36 : 22);
+                return;
+            }
 
             bool vanity = Under(parent, "_dolly_vanityMirrorBox_00") || Under(parent, "_dolly_vanityMirrorBox_01");
             if (!vanity && !Under(text.transform, "Canvas_characterCreation"))
@@ -677,9 +702,28 @@ namespace VNRevival.Atlyss
         {
             if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
                 return;
-            var locale = LanguageManager.CurrentLanguage?.info.code;
-            FitCaption(mapCaption.GetValue(__instance) as TMP_Text, PreferBundledFont(clock.font),
-                NeedsComplexCaption(locale), true);
+            var language = LanguageManager.CurrentLanguage;
+            var name = mapCaption.GetValue(__instance) as TMP_Text;
+            FitCaption(name, PreferBundledFont(clock.font), NeedsComplexCaption(language?.info.code), true);
+            if (language == null || !name || !(mainPlayer.GetValue(null) is Component player) || !player
+                || !(mapBanner.GetValue(__instance) is CanvasGroup banner) || !banner)
+                return;
+            bool show = playerCondition.GetValue(player)?.ToString() != "DEAD";
+            if (banner.gameObject.activeSelf != show)
+                banner.gameObject.SetActive(show);
+            if (!show || banner.alpha <= 0f)
+                return;
+            if (mapBannerName.GetValue(__instance) is Text title && title && !string.IsNullOrWhiteSpace(name.text)
+                && title.text != name.text)
+                title.text = name.text;
+            int zone = Convert.ToInt32(playerZoneType.GetValue(player), CultureInfo.InvariantCulture);
+            if (zone >= 0 && zone < MapZoneKeys.Length && language.TryGetString(MapZoneKeys[zone], out var localized)
+                && mapBannerZone.GetValue(__instance) is Text subtitle && subtitle)
+            {
+                var caption = "- " + localized + " -";
+                if (subtitle.text != caption)
+                    subtitle.text = caption;
+            }
         }
 
         private static void FitSelectionPage(object __instance)

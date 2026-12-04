@@ -19,6 +19,7 @@ namespace VNRevival.Atlyss
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":
                     case "Dolly_deathPromptWindow":
+                    case "dolly_mapNameTitle":
                     case "Canvas_Tooltips":
                     case "_dolly_dialogBox":
                     case "_dialogSelectionText":
