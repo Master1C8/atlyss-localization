@@ -137,6 +137,12 @@ namespace VNRevival.Atlyss
                 Fit(label, row, row.rect.xMax, 24, TextAnchor.MiddleCenter);
                 return;
             }
+            if (label.name == "Text" && row.name.StartsWith("Header_", StringComparison.Ordinal))
+            {
+                ScreenTextLayout.CenterInk(label);
+                Fit(label, row, row.rect.xMax, 22, TextAnchor.MiddleCenter);
+                return;
+            }
             if (row.GetComponent<Dropdown>() is Dropdown dropdown && dropdown.captionText == label)
             {
                 if (IsLanguagePicker(dropdown))
@@ -165,7 +171,9 @@ namespace VNRevival.Atlyss
                     if (Right(row, occupied) > row.rect.center.x)
                         right = Mathf.Min(right, Left(row, occupied) - 5f);
                 }
-                else if (control.name.EndsWith("Counter", StringComparison.OrdinalIgnoreCase) && control.GetComponent<Text>())
+                else if (control.GetComponent<Text>()
+                    && (control.name.EndsWith("Counter", StringComparison.OrdinalIgnoreCase)
+                        || row.name == "_cell_cameraSensitivity" && control.name == "Text_02"))
                     right = Mathf.Min(right, Left(row, control) - 5f);
             }
             Fit(label, row, right, 23, TextAnchor.MiddleLeft);
