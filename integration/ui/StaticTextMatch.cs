@@ -16,6 +16,10 @@ namespace VNRevival.Atlyss
             if (stock == null)
                 return null;
             var path = string.Join("/", segments);
+            // HostConsole.Awake moves the boot-scene console to DontDestroyOnLoad.
+            if (scene == "DontDestroyOnLoad" && segments.Count > 1
+                && segments[0] == "_GameUI_ServerConsole" && segments[1] == "Canvas_ServerConsole")
+                scene = "01_rootScene";
             if (bindings.TryGetValue(Locator(kind, scene, path), out var candidates)
                 && candidates.TryGetValue(stock, out var key))
                 return key;
