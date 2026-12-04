@@ -22,7 +22,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo mainPlayer, playerCondition, playerZoneType;
         private static readonly string[] MapZoneKeys =
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
-        private static FieldInfo selectionPage, previousSlotPage, nextSlotPage;
+        private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
         private static FieldInfo slotCaption, slotNumber, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed;
         private static FieldInfo vanityRaceName;
@@ -73,6 +73,8 @@ namespace VNRevival.Atlyss
             selectionPage = AccessTools.Field(selection, "_pageTextCounter");
             previousSlotPage = AccessTools.Field(selection, "_previousSlotPageButton");
             nextSlotPage = AccessTools.Field(selection, "_nextSlotPageButton");
+            deleteConfirmation = AccessTools.Field(selection, "_characterDeleteConfirmInput");
+            deletionOpen = AccessTools.Field(selection, "_deleteCharacterPrompt");
             harmony.Patch(AccessTools.DeclaredMethod(selection, "Update"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitSelectionPage))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
@@ -746,6 +748,10 @@ namespace VNRevival.Atlyss
 
         private static void FitSelectionPage(object __instance)
         {
+            if ((bool)deletionOpen.GetValue(__instance)
+                && deleteConfirmation.GetValue(__instance) is InputField input && input
+                && input.placeholder is Text hint && hint)
+                translatePlaceholder(hint, LanguageManager.CurrentLanguage);
             if (!(selectionPage.GetValue(__instance) is Text label) || !label.isActiveAndEnabled
                 || !(label.rectTransform.parent is RectTransform parent)
                 || !(previousSlotPage.GetValue(__instance) is Button previous)

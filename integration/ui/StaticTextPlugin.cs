@@ -313,10 +313,16 @@ namespace VNRevival.Atlyss
             }
         }
 
-        private static bool IsCharacterPlaceholder(Text hint) =>
-            hint.name == "Placeholder" && hint.transform.parent?.name == "_input_characterName"
-            && hint.transform.parent.parent?.name == "_dolly_characterNameInput"
-            && hint.transform.parent.parent.parent?.name == "Canvas_characterCreation";
+        private static bool IsCharacterPlaceholder(Text hint)
+        {
+            if (hint.name != "Placeholder" || !(hint.transform.parent is Transform field))
+                return false;
+            return field.name == "_input_characterName" && field.parent?.name == "_dolly_characterNameInput"
+                    && field.parent.parent?.name == "Canvas_characterCreation"
+                || field.name == "_input_characterDeleteConfirm" && field.parent?.name == "_backdrop_deleteCharacter"
+                    && field.parent.parent?.name == "_dolly_characterDeletePrompt"
+                    && field.parent.parent.parent?.name == "Canvas_characterSelect";
+        }
 
         private void ApplyCharacterPlaceholder(Text hint, Language language)
         {
@@ -330,6 +336,8 @@ namespace VNRevival.Atlyss
                 hint.text, language, true);
             if (value != hint.text)
                 hint.text = value;
+            if (hint.transform.parent.name == "_input_characterDeleteConfirm")
+                ScreenTextLayout.FitControl(hint);
         }
 
         private string Translate(Component component, int index, string kind, string scene,
