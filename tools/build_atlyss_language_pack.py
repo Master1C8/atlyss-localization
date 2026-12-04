@@ -169,6 +169,7 @@ UPSTREAM_DISPLAY_FRAGMENTS = {
 COMPARE_PREFIX_ID = ["managed", "Assembly-CSharp.dll", 100666230, 659]
 QUANTITY_ENTRY_ID = ["managed", "Assembly-CSharp.dll", 100665699, 178]
 LOADER_MENU_LABELS = {
+    "CHARACTER_SELECT_HEADER": (["asset", "level1", 20215, ["m_Text"]], "Character Select"),
     "ENCHANTER_GUI_BUTTON_TRANSMUTE_STRENGTH_FREE":
         (["managed", "Assembly-CSharp.dll", 100665477, 899], "Transmute Strength (Free)"),
     "ENCHANTER_GUI_BUTTON_TRANSMUTE_DEXTERITY_FREE":
