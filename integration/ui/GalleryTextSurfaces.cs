@@ -15,6 +15,7 @@ namespace VNRevival.Atlyss
                     case "_dolly_hostWindow":
                     case "_dolly_netplayDisclaimer":
                     case "_dolly_lobbyFinderWindow":
+                    case "_dolly_lobbyPasswordWindow":
                     case "Canvas_SettingsMenu":
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":

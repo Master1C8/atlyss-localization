@@ -319,6 +319,21 @@ namespace VNRevival.Atlyss
 
         private static bool FitNetworkText(Text label, RectTransform parent)
         {
+            if (label.name == "_text_inputLobbyPassword" && parent.name == "_lobbyPasswordBackdrop")
+            {
+                var bounds = parent.rect;
+                VerticallyCenteredLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent,
+                    Rect.MinMaxRect(bounds.xMin + 12f, bounds.yMax - 42f, bounds.xMax - 12f, bounds.yMax - 5f), 24);
+                return true;
+            }
+            if (label.name == "Label" && parent.name == "_dropdown_lobbyFilter"
+                && parent.Find("Arrow") is RectTransform filterArrow)
+            {
+                FitCreationSpan(label, parent, parent.rect.xMin + 5f, LeftEdge(parent, filterArrow) - 4f,
+                    20, TextAnchor.MiddleLeft);
+                return true;
+            }
             if (parent.name == "_dolly_netplayDisclaimer")
             {
                 if (label.name == "_text_netplayDisclaimerHeader")
