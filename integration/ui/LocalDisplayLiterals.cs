@@ -51,6 +51,14 @@ namespace VNRevival.Atlyss
             foreach (var entry in entries)
             {
                 var method = module.ResolveMethod(entry.token);
+                if (method.DeclaringType?.Name == "ChatBehaviour" && method.Name == "OnClick_PartyChannel")
+                {
+                    // The pinned loader searches for the old yellow notices. Match the current
+                    // stock messages at their display sink without changing the channel action.
+                    var sink = AccessTools.DeclaredMethod(method.DeclaringType, "New_ChatMessage", new[] { typeof(string) });
+                    harmony.Patch(sink, prefix: new HarmonyMethod(typeof(LocalDisplayLiterals), nameof(ResolvePartyChannelNotice)));
+                    continue;
+                }
                 if (Harmony.GetPatchInfo(method)?.Transpilers.Any(patch =>
                     !IsCompatibleLoaderPatch(method, patch, loader)) == true)
                 {
@@ -69,10 +77,10 @@ namespace VNRevival.Atlyss
             if (patch.owner != loader
                 || patch.PatchMethod.DeclaringType?.FullName != "Localyssation.Patches.ReplaceText.RTReplacer")
                 return false;
-            // These two loader patches search for older stock strings. The
+            // These loader patches search for older stock strings. The
             // full literal inventory is still checked when our patch runs.
             return method.DeclaringType?.Name == "ChatBehaviour"
-                && (method.Name == "OnClick_PartyChannel" || method.Name == "Send_ChatMessage")
+                && method.Name == "Send_ChatMessage"
                 && patch.PatchMethod.Name == "ChatBehaviour__" + method.Name + "__Transpiler"
                 || method.DeclaringType?.Name == "SkillToolTip" && method.Name == "Apply_ConditionRankInfo"
                 && patch.PatchMethod.Name == "SkillToolTip__Apply_ConditionRankInfo__Transpiler";
@@ -207,6 +215,19 @@ namespace VNRevival.Atlyss
         {
             var selected = LanguageManager.CurrentLanguage;
             return selected != null && selected.TryGetString(key, out var translated) ? translated : stock;
+        }
+
+        private static void ResolvePartyChannelNotice(ref string __0)
+        {
+            switch (__0)
+            {
+                case "<color=#B2EC5D>Disabled #Party Chat Channel.</color>":
+                    __0 = Resolve(__0, "VNREVIVAL_LITERAL_100666468_9");
+                    break;
+                case "<color=#B2EC5D>Enabled #Party Chat Channel.</color>":
+                    __0 = Resolve(__0, "VNREVIVAL_LITERAL_100666468_22");
+                    break;
+            }
         }
 
         private static string ResolveNotice(string stock, string key)
