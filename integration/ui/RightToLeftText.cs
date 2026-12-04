@@ -144,8 +144,15 @@ namespace VNRevival.Atlyss
                     output = caption == null ? null : caption + " >>";
                 }
                 else
-                    output = order.Paragraphs(Counter.Replace(value, match =>
-                        "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069"), label.supportRichText, Fits);
+                {
+                    var display = Counter.Replace(value, match =>
+                        "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");
+                    var version = Application.version;
+                    if (label.name == "_gameVersionText" && label.transform.parent?.name == "_backdrop_escapeMenu"
+                        && !string.IsNullOrEmpty(version) && display.EndsWith(" " + version, StringComparison.Ordinal))
+                        display = display.Substring(0, display.Length - version.Length) + "\u2066" + version + "\u2069";
+                    output = order.Paragraphs(display, label.supportRichText, Fits);
+                }
                 return output;
             }
         }
