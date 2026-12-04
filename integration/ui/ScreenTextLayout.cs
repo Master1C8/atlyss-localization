@@ -51,6 +51,9 @@ namespace VNRevival.Atlyss
         private static readonly ConditionalWeakTable<Text, SelectionFileNumber> SelectionFileNumbers =
             new ConditionalWeakTable<Text, SelectionFileNumber>();
 
+        private static readonly ConditionalWeakTable<RectTransform, object> CharacterDeleteLayouts =
+            new ConditionalWeakTable<RectTransform, object>();
+
         internal static void Register(Harmony harmony, Action<Text, Language> translate)
         {
             translatePlaceholder = translate;
@@ -148,6 +151,8 @@ namespace VNRevival.Atlyss
             if (FitTabTitle(text, parent))
                 return;
             if (FitNetworkText(text, parent))
+                return;
+            if (FitCharacterDeleteText(text, parent))
                 return;
             if (FitEnchanterText(text, parent))
                 return;
@@ -449,6 +454,43 @@ namespace VNRevival.Atlyss
                 area.xMax = LeftEdge(parent, material) - 5f;
                 VerticallyCenteredLabels.GetValue(label, _ => new object());
                 FitBoundedBox(label, parent, area, 18, TextAnchor.MiddleLeft);
+                return true;
+            }
+            return false;
+        }
+
+        private static bool FitCharacterDeleteText(Text label, RectTransform parent)
+        {
+            if (label.name == "_text_characterDeletePrompt" && parent.name == "_backdrop_deleteCharacter"
+                && parent.parent?.name == "_dolly_characterDeletePrompt")
+            {
+                CharacterDeleteLayouts.GetValue(parent, backdrop =>
+                {
+                    const float instructionHeight = 50f;
+                    float extraHeight = Mathf.Max(0f, instructionHeight - label.rectTransform.rect.height);
+                    var stack = backdrop.GetComponent<VerticalLayoutGroup>();
+                    if (stack && stack.childControlHeight)
+                    {
+                        var layout = label.GetComponent<LayoutElement>() ?? label.gameObject.AddComponent<LayoutElement>();
+                        layout.minHeight = instructionHeight;
+                        layout.preferredHeight = instructionHeight;
+                    }
+                    else
+                        label.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, instructionHeight);
+                    backdrop.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, backdrop.rect.height + extraHeight);
+                    LayoutRebuilder.MarkLayoutForRebuild(backdrop);
+                    return new object();
+                });
+                label.alignment = TextAnchor.MiddleCenter;
+                CenterInk(label);
+                SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 8f, 23, wrap: true)).Fit();
+                return true;
+            }
+            if (label.name == "Text" && (parent.name == "_button_confirmDeleteCharacter" || parent.name == "_button_deletePrompt_return")
+                && parent.parent?.name == "_backdrop_deleteCharacter")
+            {
+                CenterInk(label);
+                FitBoundedBox(label, parent, Inset(parent.rect, 7f, 3f), 22);
                 return true;
             }
             return false;
@@ -1060,6 +1102,8 @@ namespace VNRevival.Atlyss
 
         internal static void FitControl(Text label) =>
             SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 3f)).Fit();
+
+        internal static void CenterInk(Text label) => VerticallyCenteredLabels.GetValue(label, _ => new object());
 
         private static bool FitsGameplayCaption(Text label, RectTransform parent)
         {
