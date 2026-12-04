@@ -149,6 +149,8 @@ namespace VNRevival.Atlyss
                 return;
             if (FitNetworkText(text, parent))
                 return;
+            if (FitEnchanterText(text, parent))
+                return;
             if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
             {
                 BoundedInkLabels.GetValue(text, _ => new object());
@@ -410,6 +412,43 @@ namespace VNRevival.Atlyss
                     (Under(parent, "_dolly_hostWindow") || Under(parent, "_dolly_netplayDisclaimer"))))
             {
                 FitControl(label);
+                return true;
+            }
+            return false;
+        }
+
+        private static bool FitEnchanterText(Text label, RectTransform parent)
+        {
+            if (label.name == "_button_enchantItemText"
+                && (parent.name == "_button_applyMightStone" || parent.name == "_button_applyAgilityStone"
+                    || parent.name == "_button_applyFluxStone")
+                && parent.Find("Image") is RectTransform stone)
+            {
+                var area = Inset(parent.rect, 5f, 1f);
+                area.xMin = RightEdge(parent, stone) + 5f;
+                // The stock controller marker occupies the right edge of each button.
+                if (parent.Find(parent.name == "_button_applyMightStone" ? "_gamepad_highlightIco_02"
+                    : parent.name == "_button_applyAgilityStone" ? "_gamepad_highlightIco_03"
+                    : "_gamepad_highlightIco_04") is RectTransform marker)
+                    area.xMax = LeftEdge(parent, marker) - 4f;
+                VerticallyCenteredLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent, area, 20);
+                return true;
+            }
+            if (label.name == "_text_currentEnchantment" && parent.name == "_dolly_enchanterBox"
+                && parent.Find("_backdrop_00") is RectTransform backdrop)
+            {
+                FitCreationSpan(label, parent, LeftEdge(parent, backdrop) + 9f,
+                    RightEdge(parent, backdrop) - 9f, 20);
+                return true;
+            }
+            if (label.name == "_text_enchantTradeItemPrice" && parent.name == "_cell_enchantTradeItemPrice"
+                && parent.Find("_ico_enchantTradeItemPrice") is RectTransform material)
+            {
+                var area = Inset(parent.rect, 5f, 0f);
+                area.xMax = LeftEdge(parent, material) - 5f;
+                VerticallyCenteredLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent, area, 18, TextAnchor.MiddleLeft);
                 return true;
             }
             return false;
