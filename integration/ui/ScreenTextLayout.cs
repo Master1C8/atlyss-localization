@@ -32,8 +32,10 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, SelectorLabel>();
         private static readonly ConditionalWeakTable<Text, SliderLabel> SliderLabels =
             new ConditionalWeakTable<Text, SliderLabel>();
-        private static readonly ConditionalWeakTable<RectTransform, MirrorColorPanel> MirrorColorPanels =
-            new ConditionalWeakTable<RectTransform, MirrorColorPanel>();
+        private static readonly ConditionalWeakTable<RectTransform, ColorPanelLayout> ColorPanels =
+            new ConditionalWeakTable<RectTransform, ColorPanelLayout>();
+        private static readonly ConditionalWeakTable<Text, object> VerticallyCenteredLabels =
+            new ConditionalWeakTable<Text, object>();
         private static readonly ConditionalWeakTable<Text, SingleLineLabel> SingleLineLabels =
             new ConditionalWeakTable<Text, SingleLineLabel>();
         private static readonly ConditionalWeakTable<Text, QuestSlotLabel> QuestSlotLabels =
@@ -59,6 +61,8 @@ namespace VNRevival.Atlyss
                 { after = new[] { "org.sallys-workshop.localyssation" } });
             harmony.Patch(AccessTools.PropertySetter(typeof(Text), nameof(Text.text)),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(RefitSingleLine)));
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new[] { typeof(VertexHelper) }),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(CenterLabelInk)));
             var selection = AccessTools.TypeByName("CharacterSelectManager");
             selectionPage = AccessTools.Field(selection, "_pageTextCounter");
             previousSlotPage = AccessTools.Field(selection, "_previousSlotPageButton");
@@ -299,6 +303,17 @@ namespace VNRevival.Atlyss
 
         private static bool FitAppearanceColorText(Text text, RectTransform parent)
         {
+            if (parent.parent?.name == "_dolly_bodyColor" && parent.parent.parent is RectTransform panel
+                && panel.name == "_customizer_color"
+                && (text.name == "_text_bodyColor" && parent.name == "_divider_bodyColor"
+                    || text.name == "_text_hairColor" && parent.name == "_divider_hairColor"
+                    || text.name == "_text_miscColor" && parent.name == "_divider_miscColor"))
+            {
+                ColorPanels.GetValue(panel, value => new ColorPanelLayout(value));
+                VerticallyCenteredLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Inset(parent.rect, 12f, 2f), 20, TextAnchor.MiddleLeft);
+                return true;
+            }
             if (parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
                 && Under(parent, "_dolly_bodyColor") && text.name.StartsWith("Text (Legacy)", StringComparison.Ordinal))
             {
@@ -318,6 +333,29 @@ namespace VNRevival.Atlyss
                 return false;
             SelectorLabels.GetValue(text, value => new SelectorLabel(value)).Fit();
             return true;
+        }
+
+        private static void CenterLabelInk(Text __instance, VertexHelper __0)
+        {
+            if (!VerticallyCenteredLabels.TryGetValue(__instance, out _) || __0.currentVertCount == 0)
+                return;
+
+            // Font line boxes can leave uneven space around the visible glyphs.
+            float bottom = float.PositiveInfinity, top = float.NegativeInfinity;
+            var vertex = default(UIVertex);
+            for (int index = 0; index < __0.currentVertCount; index++)
+            {
+                __0.PopulateUIVertex(ref vertex, index);
+                bottom = Mathf.Min(bottom, vertex.position.y);
+                top = Mathf.Max(top, vertex.position.y);
+            }
+            float offset = __instance.rectTransform.rect.center.y - (bottom + top) / 2f;
+            for (int index = 0; index < __0.currentVertCount; index++)
+            {
+                __0.PopulateUIVertex(ref vertex, index);
+                vertex.position.y += offset;
+                __0.SetUIVertex(vertex, index);
+            }
         }
 
         private static void KeepShopPromptsOnScreen(Component ____promptWindowElement,
@@ -1081,7 +1119,7 @@ namespace VNRevival.Atlyss
             private readonly Text label;
             private readonly RectTransform row, track;
             private readonly Vector2 stockSpan;
-            private readonly RectTransform mirrorPanel;
+            private readonly RectTransform colorPanel;
             private readonly Vector2 trackCenter, stockTrackSize;
             private readonly TextGenerator measure = new TextGenerator();
             private string lastText;
@@ -1103,9 +1141,9 @@ namespace VNRevival.Atlyss
                 stockSpan = new Vector2(left, right) - Vector2.one * row.rect.center.x;
                 stockTrackSize = track.rect.size;
                 trackCenter = (Vector2)track.localPosition + track.rect.center;
-                if (Under(row, "_dolly_vanityMirrorBox_00") && row.parent?.parent is RectTransform panel
+                if (row.parent?.name == "_dolly_bodyColor" && row.parent.parent is RectTransform panel
                     && panel.name == "_customizer_color")
-                    mirrorPanel = panel;
+                    colorPanel = panel;
             }
 
             internal void Fit()
@@ -1119,11 +1157,11 @@ namespace VNRevival.Atlyss
                 const int targetSize = 14;
                 var box = label.rectTransform;
                 float width;
-                if (mirrorPanel)
+                if (colorPanel)
                 {
-                    MirrorColorPanels.GetValue(mirrorPanel, panel => new MirrorColorPanel(panel));
-                    var center = trackCenter + new Vector2(MirrorColorPanel.AddedWidth / 2f, 0f);
-                    float left = bounds.center.x + stockSpan.x - MirrorColorPanel.AddedWidth / 2f;
+                    ColorPanels.GetValue(colorPanel, panel => new ColorPanelLayout(panel));
+                    var center = trackCenter + new Vector2(ColorPanelLayout.AddedWidth / 2f, 0f);
+                    float left = bounds.center.x + stockSpan.x - ColorPanelLayout.AddedWidth / 2f;
                     float right = center.x - stockTrackSize.x / 2f - 7f;
                     width = right - left;
                     Place(box, new Vector2((left + right) / 2f, center.y), width, 18f);
@@ -1169,20 +1207,40 @@ namespace VNRevival.Atlyss
             }
         }
 
-        private sealed class MirrorColorPanel
+        private sealed class ColorPanelLayout
         {
             internal const float AddedWidth = 64f;
+            private const float DividerHeight = 30f;
 
-            internal MirrorColorPanel(RectTransform panel)
+            internal ColorPanelLayout(RectTransform panel)
             {
                 panel.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, panel.rect.width + AddedWidth);
                 panel.anchoredPosition += Vector2.right * (AddedWidth * panel.pivot.x);
-                var content = panel.Find("_dolly_bodyColor");
+                var content = panel.Find("_dolly_bodyColor") as RectTransform;
                 if (!content)
                     return;
+                float addedHeight = 0f;
                 foreach (var row in content.Cast<Transform>().OfType<RectTransform>())
-                    if (row.name.StartsWith("_divider_", StringComparison.Ordinal) || row.name == "_button_randomizeColor")
+                {
+                    if (row.name == "_divider_bodyColor" || row.name == "_divider_hairColor" || row.name == "_divider_miscColor")
+                    {
+                        addedHeight += DividerHeight - row.rect.height;
                         row.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, row.rect.width + AddedWidth);
+                        row.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, DividerHeight);
+                    }
+                    else if (row.name == "_button_randomizeColor")
+                        row.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, row.rect.width + AddedWidth);
+                }
+                panel.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, panel.rect.height + addedHeight);
+                panel.anchoredPosition += Vector2.down * (addedHeight * (1f - panel.pivot.y));
+                foreach (var name in new[] { "_customizer_header", "_ico" })
+                {
+                    if (!(panel.Find(name) is RectTransform header))
+                        continue;
+                    float anchor = Mathf.Lerp(header.anchorMin.y, header.anchorMax.y, header.pivot.y);
+                    header.anchoredPosition += Vector2.up * (addedHeight * (1f - anchor));
+                }
+                LayoutRebuilder.MarkLayoutForRebuild(content);
             }
         }
 
