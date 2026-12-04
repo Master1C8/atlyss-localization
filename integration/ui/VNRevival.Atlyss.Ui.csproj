@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net481" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="BepInEx" HintPath="$(AtlyssBepInEx)/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(AtlyssBepInEx)/0Harmony.dll" Private="false" />
+    <Reference Include="Localyssation" HintPath="$(AtlyssLocalyssation)/Localyssation.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(AtlyssManaged)/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(AtlyssManaged)/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(AtlyssManaged)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.JSONSerializeModule" HintPath="$(AtlyssManaged)/UnityEngine.JSONSerializeModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(AtlyssManaged)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(AtlyssManaged)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(AtlyssManaged)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(AtlyssManaged)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>

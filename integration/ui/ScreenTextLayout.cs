@@ -1,0 +1,1047 @@
+using System;
+using System.Linq;
+using System.Globalization;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+
+using HarmonyLib;
+using Localyssation.LanguageModule;
+using Localyssation.Util;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace VNRevival.Atlyss
+{
+    internal static class ScreenTextLayout
+    {
+        private static FieldInfo nameInput, raceDescription, skillDescription, createButton;
+        private static FieldInfo skillName, skillRank, skillbookHeader;
+        private static FieldInfo mapCaption, mapClock;
+        private static FieldInfo selectionPage, previousSlotPage, nextSlotPage;
+        private static FieldInfo slotCaption, slotNumber, slotFile, slotIndex, emptySlot;
+        private static FieldInfo chatAssets, gameFeed;
+        private static FieldInfo vanityRaceName;
+        private static Type skillsMenu;
+        private static Action<Text, Language> translatePlaceholder;
+        private static readonly ConditionalWeakTable<Component, CreationLayout> Panels =
+            new ConditionalWeakTable<Component, CreationLayout>();
+        private static readonly ConditionalWeakTable<Text, SelectorLabel> SelectorLabels =
+            new ConditionalWeakTable<Text, SelectorLabel>();
+        private static readonly ConditionalWeakTable<Text, SliderLabel> SliderLabels =
+            new ConditionalWeakTable<Text, SliderLabel>();
+        private static readonly ConditionalWeakTable<Text, SingleLineLabel> SingleLineLabels =
+            new ConditionalWeakTable<Text, SingleLineLabel>();
+        private static readonly ConditionalWeakTable<Text, QuestSlotLabel> QuestSlotLabels =
+            new ConditionalWeakTable<Text, QuestSlotLabel>();
+        private static readonly ConditionalWeakTable<Text, SelectionFileNumber> SelectionFileNumbers =
+            new ConditionalWeakTable<Text, SelectionFileNumber>();
+
+        internal static void Register(Harmony harmony, Action<Text, Language> translate)
+        {
+            translatePlaceholder = translate;
+            var vanity = AccessTools.TypeByName("VanityMirrorManager");
+            vanityRaceName = AccessTools.Field(AccessTools.Field(vanity, "_scriptRace").FieldType, "_raceName");
+            harmony.Patch(AccessTools.DeclaredMethod(vanity, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitVanityRaceLabels))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var creation = AccessTools.TypeByName("CharacterCreationManager");
+            nameInput = AccessTools.Field(creation, "_characterNameInputField");
+            raceDescription = AccessTools.Field(creation, "_raceDescriptorField");
+            skillDescription = AccessTools.Field(creation, "_raceInitialSkillDescriptor");
+            createButton = AccessTools.Field(creation, "_createCharacterButton");
+            harmony.Patch(AccessTools.DeclaredMethod(creation, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(UpdateCreation))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            harmony.Patch(AccessTools.PropertySetter(typeof(Text), nameof(Text.text)),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(RefitSingleLine)));
+            var selection = AccessTools.TypeByName("CharacterSelectManager");
+            selectionPage = AccessTools.Field(selection, "_pageTextCounter");
+            previousSlotPage = AccessTools.Field(selection, "_previousSlotPageButton");
+            nextSlotPage = AccessTools.Field(selection, "_nextSlotPageButton");
+            harmony.Patch(AccessTools.DeclaredMethod(selection, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitSelectionPage))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var slot = AccessTools.TypeByName("CharacterSelectListDataEntry");
+            slotCaption = AccessTools.Field(slot, "_characterNicknameText");
+            slotNumber = AccessTools.Field(slot, "_fileNumberText");
+            slotFile = AccessTools.Field(slot, "_characterFileData");
+            slotIndex = AccessTools.Field(slot, "_dataID");
+            emptySlot = AccessTools.Field(slotFile.FieldType, "_isEmptySlot");
+            harmony.Patch(AccessTools.DeclaredMethod(slot, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitEmptySlot))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var listEntry = AccessTools.TypeByName("SkillListDataEntry");
+            skillsMenu = AccessTools.TypeByName("SkillsMenuCell");
+            skillName = AccessTools.Field(listEntry, "_skillNameText");
+            skillRank = AccessTools.Field(listEntry, "_skillRankText");
+            skillbookHeader = AccessTools.Field(skillsMenu, "_skillsCell_classHeader");
+            harmony.Patch(AccessTools.DeclaredMethod(listEntry, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitSkillEntry))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            harmony.Patch(AccessTools.DeclaredMethod(skillsMenu, "Handle_CellUpdate"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitRecallSubtitle))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var hud = AccessTools.TypeByName("InGameUI");
+            mapCaption = AccessTools.Field(hud, "_text_sceneCardName");
+            mapClock = AccessTools.Field(hud, "_worldTimeCounterText");
+            harmony.Patch(AccessTools.DeclaredMethod(hud, "Handle_InGameUI"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitMapCaption))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var chat = AccessTools.TypeByName("ChatBehaviour");
+            chatAssets = AccessTools.Field(chat, "_chatAssets");
+            gameFeed = AccessTools.Field(chatAssets.FieldType, "_gameLogicText");
+            harmony.Patch(AccessTools.DeclaredMethod(chat, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitGameFeed)));
+        }
+
+        internal static void Prepare(Text text)
+        {
+            var box = text.rectTransform;
+            if (!(box.parent is RectTransform parent))
+                return;
+
+            if (text.name == "_confirmQuit_header" && parent.name == "_backdrop_confirmQuit"
+                && Under(parent, "_cell_optionsMenu"))
+            {
+                float center = box.localPosition.y + box.rect.center.y;
+                float halfHeight = box.rect.height / 2f;
+                FitBoundedBox(text, parent,
+                    Rect.MinMaxRect(parent.rect.xMin + 8f, center - halfHeight,
+                        parent.rect.xMax - 8f, center + halfHeight), 21);
+            }
+            if (FitsGameplayCaption(text, parent))
+                FitControl(text);
+
+            if (Under(parent, "Canvas_characterSelect")
+                && (parent.name == "_button_deleteCharacter" || parent.name == "_button_select"
+                    || parent.name == "_text_header" && text.name == "_text_header"
+                    || parent.name == "_text_header_gameMode" && text.name == "_text_header_gameMode"))
+            {
+                FitHorizontalSpan(text, parent, parent.rect.xMin + 8f, parent.rect.xMax - 8f);
+                return;
+            }
+
+            switch (parent.name)
+            {
+                case "_button_previousCell":
+                case "_button_nextCell":
+                    SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 9f)).Fit();
+                    return;
+                case "_button_singleplay":
+                case "_button_multiplay":
+                case "_button_settings":
+                case "_button_quit":
+                    if (parent.parent?.name != "_backdrop_selectBar" || !text.name.StartsWith("_text_", StringComparison.Ordinal))
+                        return;
+                    var icon = Enumerable.Range(0, parent.childCount).Select(parent.GetChild).OfType<RectTransform>()
+                        .FirstOrDefault(child => child.name.StartsWith("_menuButtonIco_bk", StringComparison.Ordinal));
+                    if (icon)
+                    {
+                        var iconRight = parent.InverseTransformPoint(icon.TransformPoint(new Vector3(icon.rect.xMax, 0f))).x;
+                        box.offsetMin = new Vector2(iconRight - parent.rect.xMin + 5f, box.offsetMin.y);
+                        box.offsetMax = new Vector2(-6f, box.offsetMax.y);
+                        FitLabel(text, 28);
+                    }
+                    return;
+            }
+
+            if (parent.parent?.name == "_dolly_tabButtons" && Under(parent, "Canvas_SettingsMenu")
+                && (parent.name == "Button_videoTab" || parent.name == "Button_audioTab"
+                    || parent.name == "Button_controlTab" || parent.name == "Button_gameTab"
+                    || text.text == "Mods"))
+            {
+                var tab = SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 10f));
+                tab.Fit();
+                return;
+            }
+
+            if (Under(text.transform, "_cell_questMenu"))
+            {
+                switch (text.name)
+                {
+                    case "_text_questsHeader":
+                        if (parent.name == "_cell_questMenu" && parent.Find("_icon") is RectTransform questIcon)
+                        {
+                            box.offsetMin = new Vector2(questIcon.offsetMax.x + 6f, box.offsetMin.y);
+                            text.alignment = TextAnchor.MiddleLeft;
+                            SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 3f)).Fit();
+                        }
+                        break;
+                    case "_gamepad_contextPromptText_00":
+                        FitLabel(text, 17);
+                        break;
+                    case "_text_questLogCounter":
+                    case "_text_finishedQuestsCounter":
+                        SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 12f)).Fit();
+                        break;
+                    case "_buttonText_abandonQuest":
+                    case "_buttonText_shareQuest":
+                        FitLabel(text, 20);
+                        break;
+                }
+            }
+
+            if (text.name == "_text_skillPointsTag" && parent.name == "_backdrop_skillPoints"
+                && Under(parent, "_cell_skillsMenu"))
+            {
+                box.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, parent.rect.width - 66f);
+                FitControl(text);
+            }
+
+            if (text.name == "_text_fpsPingCounter" || text.name == "_text_exp" && Under(text.transform, "dolly_bottomBar"))
+                HudLabels.GetValue(text, label => new HudLabel(label)).Fit();
+            if (text.name == "_mapNameCard_text")
+                FitControl(text);
+
+            if (!Under(text.transform, "Canvas_characterCreation"))
+                return;
+            if (FitCreationTabText(text, parent))
+                return;
+            if (text.name == "_initialSkill_nametag")
+                SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 7f)).Fit();
+            if (text.name == "_text_header" && parent.name == "_text_header")
+            {
+                FitLabel(text, 23);
+                return;
+            }
+            if (parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
+                && Under(parent, "_dolly_bodyColor") && text.name.StartsWith("Text (Legacy)", StringComparison.Ordinal))
+            {
+                SliderLabels.GetValue(text, value => new SliderLabel(value)).Fit();
+                return;
+            }
+            if (parent.name == "Toggle_lockColor" && text.name == "Label")
+            {
+                box.offsetMin = new Vector2(30f, box.offsetMin.y);
+                box.offsetMax = new Vector2(-4f, box.offsetMax.y);
+                text.fontStyle = FontStyle.Normal;
+                FitControl(text);
+            }
+            if (text.name == "_characterButtonSelector" && parent.name == "_dolly_bodyColor")
+                SelectorLabels.GetValue(text, value => new SelectorLabel(value)).Fit();
+        }
+
+        private static bool FitCreationTabText(Text text, RectTransform parent)
+        {
+            switch (text.name)
+            {
+                case "_customizer_header":
+                    if (parent.Find("_ico") is RectTransform icon)
+                        FitCreationSpan(text, parent, parent.rect.xMin + 8f, LeftEdge(parent, icon) - 5f, 30);
+                    return true;
+                case "_tag":
+                    if (!parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
+                        || !(Under(parent, "_dolly_headCustomizer") || Under(parent, "_dolly_bodyCustomizer")))
+                        return false;
+                    FitCreationSpan(text, parent, LabelEdge(text, parent, false) + 3f,
+                        LabelEdge(text, parent, true) - 4f, 19, TextAnchor.MiddleLeft);
+                    return true;
+                case "Label" when parent.name == "_toggle_leftHanded":
+                    if (parent.Find("Background") is RectTransform check)
+                        FitCreationSpan(text, parent, RightEdge(parent, check) + 5f,
+                            parent.rect.xMax - 4f, 20, TextAnchor.MiddleLeft, wrap: true);
+                    return true;
+                case "_customizer_header_01" when parent.name == "_header_equipment":
+                case "_customizer_header_02" when parent.name == "_header_attributes":
+                    FitBoundedBox(text, parent, Inset(parent.rect, 6f, 0f), 19);
+                    return true;
+                case "_text_gearDye" when parent.name == "_selector_gearDye":
+                    if (parent.Find("_button_rightSelect") is RectTransform arrow)
+                        FitCreationSpan(text, parent, parent.rect.xMin + 4f, LeftEdge(parent, arrow) - 5f, 19);
+                    return true;
+                case "_text_atbHeader" when parent.name == "_cell_atbPointCounter":
+                    if (parent.Find("_atbCounter_backdrop") is RectTransform count)
+                        FitCreationSpan(text, parent, parent.rect.xMin + 6f, LeftEdge(parent, count) - 5f, 21);
+                    return true;
+                case "_text_strengthAttribute":
+                case "_text_mindAttribute":
+                case "_text_dexterityAttribute":
+                case "_text_vitalityAttribute":
+                    if (!parent.name.StartsWith("_cc_attributeInputCell_", StringComparison.Ordinal))
+                        return false;
+                    FitBoundedBox(text, parent, Inset(parent.rect, 4f, 2f), 20);
+                    return true;
+                case "_text_header_01" when parent.name == "_dolly_confirmRandomize":
+                    FitRandomizeHeader(text, parent, false);
+                    return true;
+                case "_text_header_02" when parent.name == "_text_header_01"
+                    && parent.parent is RectTransform dialog && dialog.name == "_dolly_confirmRandomize":
+                    FitRandomizeHeader(text, dialog, true);
+                    return true;
+                default:
+                    return false;
+            }
+        }
+
+        private static Rect Inset(Rect rect, float horizontal, float vertical) =>
+            Rect.MinMaxRect(rect.xMin + horizontal, rect.yMin + vertical,
+                rect.xMax - horizontal, rect.yMax - vertical);
+
+        private static float LeftEdge(RectTransform reference, RectTransform element) =>
+            element.parent == reference
+                ? element.localPosition.x + element.rect.xMin * element.localScale.x
+                : reference.InverseTransformPoint(element.TransformPoint(new Vector3(element.rect.xMin, 0f))).x;
+
+        private static float RightEdge(RectTransform reference, RectTransform element) =>
+            element.parent == reference
+                ? element.localPosition.x + element.rect.xMax * element.localScale.x
+                : reference.InverseTransformPoint(element.TransformPoint(new Vector3(element.rect.xMax, 0f))).x;
+
+        private static float LabelEdge(Text label, RectTransform reference, bool right)
+        {
+            if (CreationFrames.TryGetValue(label, out var stock))
+                return right ? stock.y : stock.x;
+            var edges = new HorizontalEdges(LeftEdge(reference, label.rectTransform),
+                RightEdge(reference, label.rectTransform));
+            CreationFrames.Add(label, edges);
+            return right ? edges.y : edges.x;
+        }
+
+        private sealed class HorizontalEdges
+        {
+            internal readonly float x, y;
+            internal HorizontalEdges(float x, float y) { this.x = x; this.y = y; }
+        }
+
+        private static readonly ConditionalWeakTable<Text, HorizontalEdges> CreationFrames =
+            new ConditionalWeakTable<Text, HorizontalEdges>();
+
+        private static void FitCreationSpan(Text label, RectTransform reference, float left, float right, int max,
+            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false)
+        {
+            var box = label.rectTransform;
+            var bottom = box.localPosition.y + box.rect.yMin * box.localScale.y;
+            var top = box.localPosition.y + box.rect.yMax * box.localScale.y;
+            FitBoundedBox(label, reference, Rect.MinMaxRect(left, bottom, right, top), max, alignment, wrap);
+        }
+
+        private static void FitRandomizeHeader(Text label, RectTransform popup, bool hint)
+        {
+            var bounds = popup.rect;
+            var left = bounds.xMin + 12f;
+            if (!hint && popup.Find("_ico_confirmRandomizeBk") is RectTransform icon)
+                left = Mathf.Max(left, RightEdge(popup, icon) + 7f);
+            var bottom = bounds.yMax - (hint ? 84f : 52f);
+            var top = bounds.yMax - (hint ? 53f : 12f);
+            FitBoundedBox(label, popup, Rect.MinMaxRect(left, bottom, bounds.xMax - 12f, top),
+                hint ? 16 : 23, wrap: true);
+            if (!hint && label.transform.Find("_text_header_02") is Transform help)
+            {
+                var helpText = help.GetComponent<Text>();
+                if (helpText)
+                    FitRandomizeHeader(helpText, popup, true);
+            }
+        }
+
+        internal static void FitBoundedBox(Text label, RectTransform reference, Rect area, int max,
+            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false)
+        {
+            if (area.width <= 0f || area.height <= 0f || !(label.transform.parent is RectTransform parent))
+                return;
+            var min = reference == parent ? (Vector3)area.min : parent.InverseTransformPoint(reference.TransformPoint(area.min));
+            var upper = reference == parent ? (Vector3)area.max : parent.InverseTransformPoint(reference.TransformPoint(area.max));
+            var box = label.rectTransform;
+            if (box.localScale.x <= 0f || box.localScale.y <= 0f)
+                return;
+            var size = new Vector2((upper.x - min.x) / box.localScale.x, (upper.y - min.y) / box.localScale.y);
+            if (size.x <= 0f || size.y <= 0f)
+                return;
+            if (Mathf.Abs(box.rect.width - size.x) > 0.01f)
+                box.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x);
+            if (Mathf.Abs(box.rect.height - size.y) > 0.01f)
+                box.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, size.y);
+            var center = ((Vector2)min + (Vector2)upper) / 2f;
+            var delta = center - (Vector2)box.localPosition
+                - Vector2.Scale(box.rect.center, (Vector2)box.localScale);
+            if (delta.sqrMagnitude > 0.0001f)
+                box.anchoredPosition += delta;
+            if (label.alignment != alignment)
+                label.alignment = alignment;
+            SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 4f, max, wrap)).Fit();
+        }
+
+        private static readonly ConditionalWeakTable<Text, HudLabel> HudLabels =
+            new ConditionalWeakTable<Text, HudLabel>();
+
+        private sealed class HudLabel
+        {
+            private readonly Text label;
+            private readonly Vector2 position;
+
+            internal HudLabel(Text label)
+            {
+                this.label = label;
+                position = label.rectTransform.anchoredPosition;
+            }
+
+            internal void Fit()
+            {
+                if (label.name == "_text_fpsPingCounter")
+                    label.rectTransform.anchoredPosition = position -
+                        (LanguageManager.CurrentLanguage?.info.code == "ar-vnrevival"
+                            ? new Vector2(16f, 5f) : new Vector2(9f, 3f));
+                else
+                    label.rectTransform.anchoredPosition = position + new Vector2(0f, 8f);
+            }
+        }
+
+        internal static bool IsCreationProse(Text text) =>
+            (text.name == "_raceDescriptor" || text.name == "_initialSkillDescriptor")
+            && Under(text.transform, "Canvas_characterCreation");
+
+        private static readonly ConditionalWeakTable<TMP_Text, Text> LegacyCaptions =
+            new ConditionalWeakTable<TMP_Text, Text>();
+        private static readonly ConditionalWeakTable<TMP_Text, TmpCaptionFit> TmpCaptions =
+            new ConditionalWeakTable<TMP_Text, TmpCaptionFit>();
+        private static readonly ConditionalWeakTable<Component, TMP_Text> RecallSubtitles =
+            new ConditionalWeakTable<Component, TMP_Text>();
+        private static readonly ConditionalWeakTable<TMP_Text, Text> GameFeedLabels =
+            new ConditionalWeakTable<TMP_Text, Text>();
+
+        private static bool NeedsComplexCaption(string locale) =>
+            locale == "ar-vnrevival" || locale == "fa-vnrevival" || locale == "he-vnrevival"
+            || locale == "hi-vnrevival" || locale == "th-vnrevival" || locale == "ro-vnrevival";
+
+        private static Font PreferBundledFont(Font fallback)
+        {
+            return FontManager.Fonts.TryGetValue("unifont", out var font) && font ? font : fallback;
+        }
+
+        private static void FitGameFeed(object __instance)
+        {
+            if (!(chatAssets.GetValue(__instance) is Component assets) || !assets
+                || !(gameFeed.GetValue(assets) is TMP_Text stock) || !stock)
+                return;
+
+            var code = LanguageManager.CurrentLanguage?.info.code;
+            bool rightToLeft = code == "ar-vnrevival" || code == "fa-vnrevival" || code == "he-vnrevival";
+            var font = rightToLeft ? PreferBundledFont(null) : null;
+            if (!font)
+            {
+                if (GameFeedLabels.TryGetValue(stock, out var previous) && previous.enabled)
+                {
+                    previous.enabled = false;
+                    stock.enabled = true;
+                }
+                return;
+            }
+
+            var label = GameFeedLabels.GetValue(stock, source =>
+            {
+                var child = new GameObject("VNRevival Game Feed", typeof(RectTransform));
+                child.transform.SetParent(source.transform, false);
+                var box = (RectTransform)child.transform;
+                box.anchorMin = Vector2.zero;
+                box.anchorMax = Vector2.one;
+                box.offsetMin = new Vector2(8f, 8f);
+                box.offsetMax = new Vector2(-8f, 0f);
+                var display = child.AddComponent<Text>();
+                display.alignment = TextAnchor.LowerRight;
+                display.raycastTarget = false;
+                FitLabel(display, Mathf.Max(24, Mathf.RoundToInt(source.fontSize) + 3));
+                return display;
+            });
+            label.font = font;
+            label.color = stock.color;
+            label.text = stock.text?.TrimStart('\n') ?? string.Empty;
+            label.enabled = true;
+            stock.enabled = false;
+        }
+
+        private static void FitSkillEntry(Component __instance)
+        {
+            if (!(__instance.GetComponentInParent(skillsMenu) is Component menu)
+                || !(skillbookHeader.GetValue(menu) is Text header) || !header.font)
+                return;
+            var locale = LanguageManager.CurrentLanguage?.info.code;
+            bool needsLegacy = NeedsComplexCaption(locale);
+            var font = needsLegacy ? PreferBundledFont(header.font) : header.font;
+            FitCaption(skillName.GetValue(__instance) as TMP_Text, font, needsLegacy, false);
+            FitCaption(skillRank.GetValue(__instance) as TMP_Text, font, needsLegacy, false);
+        }
+
+        private static void FitRecallSubtitle(Component __instance)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (language == null || !(skillbookHeader.GetValue(__instance) is Text header) || !header.font)
+                return;
+            var caption = RecallSubtitles.GetValue(__instance, menu =>
+                menu.transform.Find("_skillContentGroups/Content_generalSkills/_skillsCell_skillListObject_recall/_text_skillRank")
+                    ?.GetComponent<TMP_Text>());
+            if (!caption || !caption.gameObject.activeInHierarchy)
+                return;
+            if (language.TryGetString("SKILL_RANK_SOULBOUND", out var localized) && caption.text != localized)
+                caption.text = localized;
+            var needsLegacy = NeedsComplexCaption(language.info.code);
+            FitCaption(caption, needsLegacy ? PreferBundledFont(header.font) : header.font, needsLegacy, false);
+        }
+
+        private static void FitMapCaption(object __instance)
+        {
+            if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
+                return;
+            var locale = LanguageManager.CurrentLanguage?.info.code;
+            FitCaption(mapCaption.GetValue(__instance) as TMP_Text, PreferBundledFont(clock.font),
+                NeedsComplexCaption(locale), true);
+        }
+
+        private static void FitSelectionPage(object __instance)
+        {
+            if (!(selectionPage.GetValue(__instance) is Text label) || !label.isActiveAndEnabled
+                || !(label.rectTransform.parent is RectTransform parent)
+                || !(previousSlotPage.GetValue(__instance) is Button previous)
+                || !(nextSlotPage.GetValue(__instance) is Button next))
+                return;
+            var left = (RectTransform)previous.transform;
+            var right = (RectTransform)next.transform;
+            var minimum = parent.InverseTransformPoint(left.TransformPoint(new Vector3(left.rect.xMax, 0f))).x;
+            var maximum = parent.InverseTransformPoint(right.TransformPoint(new Vector3(right.rect.xMin, 0f))).x;
+            FitHorizontalSpan(label, parent, minimum + 5f, maximum - 5f);
+        }
+
+        private static void FitHorizontalSpan(Text label, RectTransform parent, float left, float right)
+        {
+            var width = parent.rect.width;
+            if (width <= 0f || left >= right)
+                return;
+            var box = label.rectTransform;
+            var min = new Vector2((left - parent.rect.xMin) / width, box.anchorMin.y);
+            var max = new Vector2((right - parent.rect.xMin) / width, box.anchorMax.y);
+            if (box.anchorMin != min || box.anchorMax != max || box.offsetMin.x != 0f || box.offsetMax.x != 0f)
+            {
+                var bottom = box.offsetMin.y;
+                var top = box.offsetMax.y;
+                box.anchorMin = min;
+                box.anchorMax = max;
+                box.offsetMin = new Vector2(0f, bottom);
+                box.offsetMax = new Vector2(0f, top);
+            }
+            label.alignment = TextAnchor.MiddleCenter;
+            FitControl(label);
+        }
+
+        private static void FitEmptySlot(object __instance)
+        {
+            var file = slotFile.GetValue(__instance);
+            if (file == null || !(slotCaption.GetValue(__instance) is TMP_Text caption)
+                || !(slotNumber.GetValue(__instance) is Text number))
+                return;
+            var language = LanguageManager.CurrentLanguage;
+            SelectionFileNumbers.GetOrCreateValue(number).Refresh(number, language, (int)slotIndex.GetValue(__instance));
+            var locale = language?.info.code;
+            if ((bool)emptySlot.GetValue(file))
+                FitCaption(caption, PreferBundledFont(number.font), NeedsComplexCaption(locale), false);
+            else if (LegacyCaptions.TryGetValue(caption, out var overlay))
+            {
+                overlay.enabled = false;
+                caption.enabled = true;
+            }
+        }
+
+        private sealed class SelectionFileNumber
+        {
+            private Language language;
+            private int index = -1;
+            private string caption;
+
+            public void Refresh(Text label, Language current, int slot)
+            {
+                if (language != current || index != slot)
+                {
+                    language = current;
+                    index = slot;
+                    if (current == null || !current.TryGetString("VNREVIVAL_LITERAL_100666108_30", out var format))
+                        format = "File {0}";
+                    caption = string.Format(CultureInfo.InvariantCulture, format, slot + 1);
+                }
+                if (label.text != caption)
+                    label.text = caption;
+                FitControl(label);
+            }
+        }
+
+        private static void FitCaption(TMP_Text label, Font font, bool needsLegacy, bool map)
+        {
+            if (!label)
+                return;
+            if (!needsLegacy)
+            {
+                if (LegacyCaptions.TryGetValue(label, out var previous))
+                {
+                    previous.enabled = false;
+                    label.enabled = true;
+                }
+                if (!map)
+                    TmpCaptions.GetValue(label, value => new TmpCaptionFit(value)).Fit();
+                return;
+            }
+            var display = LegacyCaptions.GetValue(label, stock =>
+            {
+                var child = new GameObject("VNRevival Legacy Caption", typeof(RectTransform));
+                child.transform.SetParent(stock.transform, false);
+                var box = (RectTransform)child.transform;
+                box.anchorMin = Vector2.zero;
+                box.anchorMax = Vector2.one;
+                box.offsetMin = Vector2.zero;
+                box.offsetMax = new Vector2(-6f, 0f);
+                var overlay = child.AddComponent<Text>();
+                overlay.alignment = map ? TextAnchor.MiddleCenter : TextAnchor.MiddleLeft;
+                overlay.raycastTarget = false;
+                overlay.fontSize = Mathf.Max(map ? 22 : 16, Mathf.RoundToInt(stock.fontSize));
+                return overlay;
+            });
+            display.font = font;
+            display.color = Color.Lerp(label.color, Color.white, 0.25f);
+            display.text = label.text;
+            display.enabled = label.gameObject.activeInHierarchy && !string.IsNullOrEmpty(label.text);
+            SingleLineLabels.GetValue(display, value => new SingleLineLabel(value, 3f)).Fit();
+            label.enabled = false;
+        }
+
+        private sealed class TmpCaptionFit
+        {
+            private readonly TMP_Text label;
+            private readonly int originalSize;
+            private string caption;
+            private TMP_FontAsset font;
+            private float width;
+
+            internal TmpCaptionFit(TMP_Text label)
+            {
+                this.label = label;
+                originalSize = Mathf.RoundToInt(label.fontSize);
+            }
+
+            internal void Fit()
+            {
+                float available = label.rectTransform.rect.width - 8f;
+                if (available <= 0f || string.IsNullOrEmpty(label.text)
+                    || caption == label.text && font == label.font && width == available)
+                    return;
+                caption = label.text;
+                font = label.font;
+                width = available;
+                label.enableAutoSizing = false;
+                label.enableWordWrapping = false;
+                label.margin = new Vector4(0f, 0f, 6f, 0f);
+                for (var size = originalSize; size >= 7; --size)
+                {
+                    label.fontSize = size;
+                    if (label.GetPreferredValues(caption, float.PositiveInfinity, float.PositiveInfinity).x <= width)
+                        break;
+                }
+            }
+        }
+
+        private static bool Under(Transform item, string ancestor)
+        {
+            for (; item != null; item = item.parent)
+                if (item.name == ancestor)
+                    return true;
+            return false;
+        }
+
+        private static void FitLabel(Text text, int maximum)
+        {
+            text.horizontalOverflow = HorizontalWrapMode.Wrap;
+            text.verticalOverflow = VerticalWrapMode.Truncate;
+            text.resizeTextMinSize = 7;
+            text.resizeTextMaxSize = maximum;
+            text.resizeTextForBestFit = true;
+        }
+
+        internal static void FitControl(Text label) =>
+            SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 3f)).Fit();
+
+        private static bool FitsGameplayCaption(Text label, RectTransform parent)
+        {
+            if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
+                return true;
+            if (parent.name == "_button_applyAttributePoints" && Under(parent, "_cell_statsMenu"))
+                return true;
+            if (Under(parent, "_cell_optionsMenu") || Under(parent, "_dolly_multiplayerMenu"))
+                return parent.GetComponent<Button>() || label.name == "_text_skillsHeader";
+            if (Under(parent, "_dolly_worldPortal") || Under(parent, "_dolly_enchanterBox")
+                || Under(parent, "_dolly_storeBox") || Under(parent, "_dolly_storageBox"))
+                return parent.GetComponent<Button>() || label.name == "_text_mapName"
+                    || label.name == "_header_storeNameText" || label.name == "_header_storeTabText"
+                    || label.name == "_text_worldPortal_header" || label.name == "_text_header";
+            return label.name == "_text_questSelectionHeader" && Under(parent, "_dolly_questBox");
+        }
+
+        private static void FitVanityRaceLabels(bool ____isOpen, object ____scriptRace, Text ____colorMiscTag, Text ____miscTag)
+        {
+            if (!____isOpen || !(____scriptRace is UnityEngine.Object race) || !race)
+                return;
+            var key = "RACE_" + KeyUtil.Normalize((string)vanityRaceName.GetValue(race)) + "_MISC";
+            var language = LanguageManager.CurrentLanguage;
+            if (language == null || !language.TryGetString(key, out var caption))
+                return;
+            if (____colorMiscTag.text != caption)
+                ____colorMiscTag.text = caption;
+            if (____miscTag.text != caption)
+                ____miscTag.text = caption;
+            FitControl(____colorMiscTag);
+            FitControl(____miscTag);
+        }
+
+        internal static void FitQuestSlot(Text label) =>
+            QuestSlotLabels.GetValue(label, value => new QuestSlotLabel(value.rectTransform)).Fit(label);
+
+        private sealed class QuestSlotLabel
+        {
+            private readonly Vector2 stockMin, stockMax;
+            private string caption, locale;
+            private Vector2 extent;
+            private float panelHeight;
+            private Font font;
+
+            internal QuestSlotLabel(RectTransform box)
+            {
+                stockMin = box.offsetMin;
+                stockMax = box.offsetMax;
+            }
+
+            internal void Fit(Text label)
+            {
+                const int maximum = 28;
+                var activeLocale = LanguageManager.CurrentLanguage?.info.code;
+                var box = label.rectTransform;
+                if (!(box.parent is RectTransform panel))
+                    return;
+                var height = panel.rect.height;
+                var bounds = box.rect.size;
+                if (bounds.x <= 0f || bounds.y <= 0f
+                    || caption == label.text && font == label.font && extent == bounds && locale == activeLocale
+                        && panelHeight == height)
+                    return;
+
+                // Keep the title and level inside the stock card, including its border.
+                var bottom = height * box.anchorMin.y + stockMin.y;
+                var top = height * box.anchorMax.y + stockMax.y;
+                box.offsetMin = stockMin - new Vector2(0f, Mathf.Clamp(bottom - 2f, 0f, 6f));
+                box.offsetMax = stockMax + new Vector2(0f, Mathf.Clamp(height - top - 2f, 0f, 6f));
+                bounds = box.rect.size;
+                caption = label.text;
+                font = label.font;
+                extent = bounds;
+                locale = activeLocale;
+                panelHeight = height;
+                FitLabel(label, maximum);
+                if (!ComplexScriptText.TryMeasure(label, maximum, out _, out var renderedHeight))
+                    return;
+                var size = maximum;
+                while (renderedHeight > bounds.y && size > 7)
+                    ComplexScriptText.TryMeasure(label, --size, out _, out renderedHeight);
+                label.fontSize = size;
+                label.resizeTextForBestFit = false;
+            }
+        }
+
+        private static void RefitSingleLine(Text __instance)
+        {
+            if (SingleLineLabels.TryGetValue(__instance, out var layout))
+                layout.Fit();
+        }
+
+        private sealed class SingleLineLabel
+        {
+            private readonly Text label;
+            private readonly int originalSize;
+            private readonly float padding;
+            private readonly bool wrap, bounded;
+            private readonly TextGenerator measure = new TextGenerator();
+            private string caption;
+            private Font font;
+            private float width, scale, height;
+            private int fittedSize;
+
+            internal SingleLineLabel(Text label, float padding, int maximum = int.MaxValue, bool wrap = false)
+            {
+                this.label = label;
+                this.padding = padding;
+                this.wrap = wrap;
+                bounded = maximum != int.MaxValue;
+                originalSize = Mathf.Min(label.fontSize, maximum);
+            }
+
+            internal void Fit()
+            {
+                float available = label.rectTransform.rect.width - padding;
+                if (available <= 0f || !label.font || string.IsNullOrEmpty(label.text))
+                    return;
+                float availableHeight = label.rectTransform.rect.height;
+                if (caption == label.text && font == label.font && width == available && scale == label.pixelsPerUnit
+                    && (!bounded || height == availableHeight && label.fontSize == fittedSize
+                        && !label.resizeTextForBestFit))
+                    return;
+                caption = label.text;
+                font = label.font;
+                width = available;
+                scale = label.pixelsPerUnit;
+                height = availableHeight;
+                label.horizontalOverflow = wrap ? HorizontalWrapMode.Wrap : HorizontalWrapMode.Overflow;
+                var settings = label.GetGenerationSettings(wrap ? new Vector2(available, 0f) : Vector2.zero);
+                settings.verticalOverflow = VerticalWrapMode.Overflow;
+                settings.resizeTextForBestFit = false;
+                var size = originalSize;
+                for (; size > 1; --size)
+                {
+                    settings.fontSize = size;
+                    bool shaped = ComplexScriptText.TryMeasure(label, size, out var preferred, out var preferredHeight);
+                    if (!shaped)
+                    {
+                        if (!wrap)
+                            preferred = measure.GetPreferredWidth(caption, settings) / scale;
+                        if (bounded)
+                            preferredHeight = measure.GetPreferredHeight(caption, settings) / scale;
+                    }
+                    if ((wrap || preferred <= width) && (!bounded || preferredHeight <= height))
+                        break;
+                }
+                label.resizeTextForBestFit = false;
+                label.fontSize = size;
+                fittedSize = size;
+            }
+        }
+
+        private static void UpdateCreation(Component __instance)
+        {
+            if (!(nameInput.GetValue(__instance) is InputField input) || !input || !input.gameObject.activeInHierarchy)
+                return;
+            if (input.placeholder is Text hint && hint)
+            {
+                translatePlaceholder(hint, LanguageManager.CurrentLanguage);
+                FitLabel(hint, 25);
+            }
+            Panels.GetValue(__instance, component => new CreationLayout(
+                input, (Text)raceDescription.GetValue(component), (Text)skillDescription.GetValue(component),
+                (Button)createButton.GetValue(component))).Update();
+        }
+
+        private sealed class CreationLayout
+        {
+            private readonly Text race, skill;
+            private readonly RectTransform panel, button;
+            private readonly VerticalLayoutGroup stack;
+            private readonly SelectorLabel[] selectors;
+            private readonly SliderLabel[] sliders;
+            private readonly Text[] captions;
+            private readonly TextGenerator measure = new TextGenerator();
+            private string raceText, skillText;
+            private Font raceFont, skillFont;
+            private float lastWidth, lastBudget;
+
+            internal CreationLayout(InputField input, Text race, Text skill, Button create)
+            {
+                this.race = race;
+                this.skill = skill;
+                panel = race.rectTransform.parent as RectTransform;
+                stack = panel ? panel.GetComponent<VerticalLayoutGroup>() : null;
+                button = create.transform as RectTransform;
+                var canvasLabels = input.transform.parent.parent.GetComponentsInChildren<Text>(true);
+                selectors = canvasLabels
+                    .Where(label => label.name == "_characterButtonSelector" && label.transform.parent?.name == "_dolly_bodyColor")
+                    .Select(label => SelectorLabels.GetValue(label, value => new SelectorLabel(value))).ToArray();
+                sliders = canvasLabels
+                    .Where(label => label.name.StartsWith("Text (Legacy)", StringComparison.Ordinal)
+                        && label.transform.parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
+                        && Under(label.transform.parent, "_dolly_bodyColor"))
+                    .Select(label => SliderLabels.GetValue(label, value => new SliderLabel(value))).ToArray();
+                captions = canvasLabels.Where(label => label.rectTransform.parent is RectTransform parent
+                    && FitCreationTabText(label, parent)).ToArray();
+            }
+
+            internal void Update()
+            {
+                if (!stack || !button || !race.font || !skill.font)
+                    return;
+                foreach (var selector in selectors)
+                    selector.Fit();
+                foreach (var slider in sliders)
+                    slider.Fit();
+                foreach (var caption in captions)
+                    if (caption && caption.isActiveAndEnabled && caption.rectTransform.parent is RectTransform parent)
+                        FitCreationTabText(caption, parent);
+                var buttonTop = panel.InverseTransformPoint(button.TransformPoint(new Vector3(0f, button.rect.yMax))).y;
+                var budget = panel.rect.yMax - buttonTop - stack.padding.vertical - 6f;
+                var count = 0;
+                for (var i = 0; i < panel.childCount; i++)
+                {
+                    if (!(panel.GetChild(i) is RectTransform child) || !child.gameObject.activeSelf)
+                        continue;
+                    count++;
+                    if (child != race.rectTransform && child != skill.rectTransform)
+                        budget -= child.rect.height;
+                }
+                budget -= Mathf.Max(0, count - 1) * stack.spacing;
+                var width = race.rectTransform.rect.width;
+                if (budget <= 0f || width <= 0f || skill.rectTransform.rect.width <= 0f)
+                    return;
+                if (raceText == race.text && skillText == skill.text && raceFont == race.font && skillFont == skill.font
+                    && Mathf.Abs(lastWidth - width) < 0.5f && Mathf.Abs(lastBudget - budget) < 0.5f)
+                    return;
+                raceText = race.text;
+                skillText = skill.text;
+                raceFont = race.font;
+                skillFont = skill.font;
+                lastWidth = width;
+                lastBudget = budget;
+                for (var size = 20; size >= 8; size--)
+                {
+                    var skillSize = Mathf.Max(7, size - 2);
+                    if (size > 8 && (Height(race, size) + Height(skill, skillSize) > budget
+                        || BreaksBeforePunctuation(race, size) || BreaksBeforePunctuation(skill, skillSize)))
+                        continue;
+                    if (race.fontSize != size)
+                        race.fontSize = size;
+                    if (skill.fontSize != skillSize)
+                        skill.fontSize = skillSize;
+                    break;
+                }
+            }
+
+            private float Height(Text text, int size)
+            {
+                if (ComplexScriptText.TryMeasure(text, size, out _, out var height))
+                    return height;
+                var settings = text.GetGenerationSettings(new Vector2(text.rectTransform.rect.width, 0f));
+                settings.resizeTextForBestFit = false;
+                settings.fontSize = size;
+                return measure.GetPreferredHeight(text.text, settings) / text.pixelsPerUnit;
+            }
+
+            private bool BreaksBeforePunctuation(Text label, int size)
+            {
+                var locale = LanguageManager.CurrentLanguage?.info.code;
+                if (locale != "zh-vnrevival" && locale != "zh-TW-vnrevival" && locale != "ja-vnrevival")
+                    return false;
+                var settings = label.GetGenerationSettings(new Vector2(label.rectTransform.rect.width, 0f));
+                settings.resizeTextForBestFit = false;
+                settings.verticalOverflow = VerticalWrapMode.Overflow;
+                settings.fontSize = size;
+                measure.Populate(label.text, settings);
+                const string closing = "，。、；：！？）》」』】〉〕］”’";
+                for (var index = 1; index < measure.lineCount; index++)
+                {
+                    int start = measure.lines[index].startCharIdx;
+                    if (start >= 0 && start < label.text.Length && closing.IndexOf(label.text[start]) >= 0)
+                        return true;
+                }
+                return false;
+            }
+        }
+
+        private sealed class SliderLabel
+        {
+            private readonly Text label;
+            private readonly RectTransform row, track;
+            private readonly Vector2 stockSpan;
+            private readonly TextGenerator measure = new TextGenerator();
+            private string lastText;
+            private Font lastFont;
+            private Rect lastRow;
+            private int lastSize;
+
+            internal SliderLabel(Text label)
+            {
+                this.label = label;
+                row = label.rectTransform.parent as RectTransform;
+                var slider = row ? row.GetComponentInChildren<Slider>(true) : null;
+                track = slider ? slider.transform as RectTransform : null;
+                if (!track || track.parent != row)
+                    return;
+                var caption = label.rectTransform;
+                var left = Mathf.Min(caption.localPosition.x + caption.rect.xMin, track.localPosition.x + track.rect.xMin);
+                var right = Mathf.Max(caption.localPosition.x + caption.rect.xMax, track.localPosition.x + track.rect.xMax);
+                stockSpan = new Vector2(left, right) - Vector2.one * row.rect.center.x;
+            }
+
+            internal void Fit()
+            {
+                if (!label || !label.isActiveAndEnabled || !label.font || !track
+                    || track.parent != row || stockSpan.y <= stockSpan.x || row.rect.height <= 0f)
+                    return;
+                var bounds = row.rect;
+                if (lastText == label.text && lastFont == label.font && lastSize == label.fontSize && lastRow == bounds)
+                    return;
+                const int targetSize = 14;
+                var box = label.rectTransform;
+                // The stock track extends outside the narrow RectTransform that owns its caption.
+                // Use their combined stock span for both bands, preserving the panel's outer edges.
+                float width = stockSpan.y - stockSpan.x;
+                float center = bounds.center.x + (stockSpan.x + stockSpan.y) * 0.5f;
+                Place(box, new Vector2(center, bounds.center.y + 12f), width, 16f);
+                Place(track, new Vector2(center, bounds.center.y - 6f), width, track.rect.height);
+                label.alignment = TextAnchor.MiddleCenter;
+                label.raycastTarget = false;
+                label.horizontalOverflow = HorizontalWrapMode.Overflow;
+                label.verticalOverflow = VerticalWrapMode.Overflow;
+                label.resizeTextForBestFit = false;
+                var settings = label.GetGenerationSettings(Vector2.zero);
+                var size = targetSize;
+                for (; size > 8; size--)
+                {
+                    settings.fontSize = size;
+                    float textWidth = ComplexScriptText.TryMeasure(label, size, out var shaped, out _)
+                        ? shaped : measure.GetPreferredWidth(label.text, settings) / label.pixelsPerUnit;
+                    if (textWidth <= width - 3f)
+                        break;
+                }
+                label.fontSize = size;
+                lastText = label.text;
+                lastFont = label.font;
+                lastSize = size;
+                lastRow = bounds;
+            }
+
+            private static void Place(RectTransform element, Vector2 center, float width, float height)
+            {
+                element.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
+                element.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, height);
+                element.anchoredPosition += center - (Vector2)element.localPosition - element.rect.center;
+            }
+        }
+
+        private sealed class SelectorLabel
+        {
+            private readonly Text label;
+            private readonly RectTransform arrow;
+            private readonly TextGenerator measure = new TextGenerator();
+            private string lastText;
+            private Font lastFont;
+            private float lastWidth;
+
+            internal SelectorLabel(Text label)
+            {
+                this.label = label;
+                arrow = label.transform.Find("_button_rightSelect") as RectTransform;
+            }
+
+            internal void Fit()
+            {
+                if (!label || !label.isActiveAndEnabled || !arrow || !label.font)
+                    return;
+                var box = label.rectTransform;
+                var width = box.InverseTransformPoint(arrow.TransformPoint(new Vector3(arrow.rect.xMin, 0f))).x
+                    - box.rect.xMin - 5f;
+                if (width <= 0f || (lastText == label.text && lastFont == label.font && Mathf.Abs(lastWidth - width) < 0.5f))
+                    return;
+                lastText = label.text;
+                lastFont = label.font;
+                lastWidth = width;
+                var settings = label.GetGenerationSettings(Vector2.zero);
+                settings.resizeTextForBestFit = false;
+                var size = 16;
+                for (; size > 7; size--)
+                {
+                    settings.fontSize = size;
+                    if (measure.GetPreferredWidth(label.text, settings) / label.pixelsPerUnit <= width)
+                        break;
+                }
+                label.fontSize = size;
+            }
+        }
+    }
+}

@@ -1,0 +1,70 @@
+{
+  "source": ["Mods", "All", "Language", "Translator Mode", "WASD (8 Directional)", "- Select Waypoint -"],
+  "locales": {
+    "ar": ["التعديلات", "الكل", "اللغة", "وضع المترجم", "WASD (٨ اتجاهات)", "اختر نقطة انتقال"],
+    "bg": ["Модове", "Всичко", "Език", "Режим за преводачи", "WASD (8 посоки)", "Избери точка за пренос"],
+    "cs": ["Mody", "Vše", "Jazyk", "Režim pro překladatele", "WASD (8 směrů)", "Vyber bod přesunu"],
+    "de": ["Mods", "Alles", "Sprache", "Übersetzermodus", "WASD (8 Richtungen)", "Wegpunkt wählen"],
+    "el": ["Τροποποιήσεις", "Όλα", "Γλώσσα", "Λειτουργία μεταφραστή", "WASD (8 κατευθύνσεις)", "Επίλεξε σημείο μετάβασης"],
+    "es": ["Mods", "Todo", "Idioma", "Modo de traducción", "WASD (8 direcciones)", "Elige un punto de viaje"],
+    "es-419": ["Mods", "Todo", "Idioma", "Modo de traducción", "WASD (8 direcciones)", "Elige un punto de viaje"],
+    "fa": ["افزونه‌ها", "همه", "زبان", "حالت مترجم", "WASD (۸ جهت)", "نقطهٔ سفر را انتخاب کن"],
+    "fil": ["Mga Mod", "Lahat", "Wika", "Mode para sa tagasalin", "WASD (8 direksiyon)", "Pumili ng puntong pupuntahan"],
+    "fr": ["Mods", "Tout", "Langue", "Mode de traduction", "WASD (8 directions)", "Choisir un point de passage"],
+    "he": ["מודים", "הכול", "שפה", "מצב מתרגם", "WASD (8 כיוונים)", "בחרו נקודת מעבר"],
+    "hi": ["मॉड", "सभी", "भाषा", "अनुवादक मोड", "WASD (8 दिशाएँ)", "यात्रा बिंदु चुनें"],
+    "hu": ["Modok", "Mind", "Nyelv", "Fordítói mód", "WASD (8 irány)", "Válassz útjelzőt"],
+    "id": ["Mod", "Semua", "Bahasa", "Mode penerjemah", "WASD (8 arah)", "Pilih titik perjalanan"],
+    "it": ["Mod", "Tutto", "Lingua", "Modalità traduzione", "WASD (8 direzioni)", "Scegli un punto di viaggio"],
+    "ja": ["MOD", "すべて", "言語", "翻訳者モード", "WASD（8方向）", "転移先を選択"],
+    "ko": ["모드", "전체", "언어", "번역자 모드", "WASD (8방향)", "이동 지점 선택"],
+    "nl": ["Mods", "Alles", "Taal", "Vertalersmodus", "WASD (8 richtingen)", "Kies een reispunt"],
+    "pl": ["Mody", "Wszystko", "Język", "Tryb tłumacza", "WASD (8 kierunków)", "Wybierz punkt podróży"],
+    "pt-BR": ["Mods", "Tudo", "Idioma", "Modo de tradução", "WASD (8 direções)", "Selecione um ponto de viagem"],
+    "ro": ["Moduri", "Tot", "Limbă", "Mod pentru traducători", "WASD (8 direcții)", "Alege un punct de călătorie"],
+    "ru": ["Моды", "Всё", "Язык", "Режим переводчика", "WASD (8 направлений)", "Выбери точку перехода"],
+    "sr": ["Модови", "Све", "Језик", "Режим за преводиоце", "WASD (8 смерова)", "Изабери тачку путовања"],
+    "sw": ["Marekebisho", "Yote", "Lugha", "Hali ya mtafsiri", "WASD (mielekeo 8)", "Chagua sehemu ya kusafiria"],
+    "th": ["ม็อด", "ทั้งหมด", "ภาษา", "โหมดนักแปล", "WASD (8 ทิศทาง)", "เลือกจุดเดินทาง"],
+    "tr": ["Modlar", "Tümü", "Dil", "Çevirmen modu", "WASD (8 yön)", "Seyahat noktası seç"],
+    "uk": ["Моди", "Усе", "Мова", "Режим перекладача", "WASD (8 напрямків)", "Вибери точку переміщення"],
+    "vi": ["Bản mod", "Tất cả", "Ngôn ngữ", "Chế độ dịch thuật", "WASD (8 hướng)", "Chọn điểm dịch chuyển"],
+    "zh": ["模组", "全部", "语言", "翻译者模式", "WASD（8 个方向）", "选择传送点"],
+    "zh-TW": ["模組", "全部", "語言", "翻譯者模式", "WASD（8 個方向）", "選擇傳送點"]
+  },
+  "statsOverrides": {
+    "ar": {
+      "PHYS_CRITICAL": "حرج جسدي %",
+      "MAGIC_CRIT": "حرج سحري %"
+    },
+    "el": {
+      "PHYS_CRITICAL": "Φυσ. κρίσιμο (%)",
+      "MAGIC_CRIT": "Μαγ. κρίσιμο (%)"
+    },
+    "fa": {
+      "PHYS_CRITICAL": "بحرانی فیزیکی ٪",
+      "MAGIC_CRIT": "بحرانی جادویی ٪",
+      "MAGIC_POW": "قدرت جادویی",
+      "MAGIC_DEF": "دفاع جادویی"
+    },
+    "ko": {
+      "EXPERIENCE": "다음 레벨 경험치"
+    },
+    "nl": {
+      "MAX_STAMINA": "Max. uithouding"
+    },
+    "ro": {
+      "EXPERIENCE": "EXP pt. niv. urm.",
+      "RANGED_POWER": "Putere din Dex."
+    },
+    "ru": {
+      "MAX_STAMINA": "Макс. выносливость"
+    },
+    "sr": {
+      "EXPERIENCE": "Иск. до сл. нивоа"
+    },
+    "uk": {
+      "RANGED_POWER": "Потужн. спритн."
+    }
+  }
+}
