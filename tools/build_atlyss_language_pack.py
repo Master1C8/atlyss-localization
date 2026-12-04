@@ -169,6 +169,12 @@ UPSTREAM_DISPLAY_FRAGMENTS = {
 COMPARE_PREFIX_ID = ["managed", "Assembly-CSharp.dll", 100666230, 659]
 QUANTITY_ENTRY_ID = ["managed", "Assembly-CSharp.dll", 100665699, 178]
 LOADER_MENU_LABELS = {
+    "ENCHANTER_GUI_BUTTON_TRANSMUTE_STRENGTH_FREE":
+        (["managed", "Assembly-CSharp.dll", 100665477, 899], "Transmute Strength (Free)"),
+    "ENCHANTER_GUI_BUTTON_TRANSMUTE_DEXTERITY_FREE":
+        (["managed", "Assembly-CSharp.dll", 100665477, 948], "Transmute Dexterity (Free)"),
+    "ENCHANTER_GUI_BUTTON_TRANSMUTE_MIND_FREE":
+        (["managed", "Assembly-CSharp.dll", 100665477, 997], "Apply Flux Stone (Free)"),
     "DEATH_PROMPT_HEADER": (["asset", "level1", 19261, ["m_Text"]], "You Died."),
     "DEATH_PROMPT_RELEASE_SOUL_BUTTON": (["asset", "level1", 19447, ["m_Text"]], "Release Soul"),
     "INTERACT_REEL": (["managed", "Assembly-CSharp.dll", 100667166, 134], "REEL"),
