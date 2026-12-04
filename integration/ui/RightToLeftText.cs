@@ -19,7 +19,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo textField, fontDataField, alignmentField;
         private static Type itemTooltip;
         private static NativeVisualOrder order;
-        private static readonly Regex Counter = new Regex(@"\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
+        private static readonly Regex LeftToRightToken = new Regex(@"\(@XX\)|\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
             RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
             new ConditionalWeakTable<Text, RenderedLabel>();
@@ -145,7 +145,7 @@ namespace VNRevival.Atlyss
                 }
                 else
                 {
-                    var display = Counter.Replace(value, match =>
+                    var display = LeftToRightToken.Replace(value, match =>
                         "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");
                     var version = Application.version;
                     if (label.name == "_gameVersionText" && label.transform.parent?.name == "_backdrop_escapeMenu"
