@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
@@ -13,6 +15,7 @@ namespace VNRevival.Atlyss
 {
     internal static class SettingsTextLayout
     {
+        private const string RefreshRateUnitKey = "VNREVIVAL_LITERAL_100666219_261";
         private sealed class PickerLabel { }
         private sealed class LayoutRefresh
         {
@@ -36,7 +39,7 @@ namespace VNRevival.Atlyss
             menuEnabled = AccessTools.Field(openMenu.FieldType, "isEnabled");
             currentTab = AccessTools.Field(settings, "_currentSettingsMenuSelection");
             harmony.Patch(AccessTools.DeclaredMethod(settings, "Start"),
-                postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RegisterGamepadLabels))
+                postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RegisterSettingsLabels))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
             harmony.Patch(AccessTools.DeclaredMethod(settings, "Update"),
                 postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RefreshSettings)));
@@ -44,8 +47,19 @@ namespace VNRevival.Atlyss
                 postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RefreshDropdown)));
         }
 
-        private static void RegisterGamepadLabels(Component __instance)
+        private static void RegisterSettingsLabels(Component __instance, Dropdown ____fullScreenResolutionDropdown,
+            List<Resolution> ____filteredResolutions)
         {
+            var resolutionDropdown = ____fullScreenResolutionDropdown;
+            var resolutions = ____filteredResolutions;
+            if (resolutionDropdown && resolutions != null && resolutions.Count == resolutionDropdown.options.Count)
+            {
+                var captions = resolutions.Select<Resolution, Func<int, string>>(resolution => size =>
+                    string.Format(CultureInfo.InvariantCulture, "{0}x{1} {2}", resolution.width, resolution.height,
+                        resolution.refreshRate) + Localyssation.Localyssation.GetString(RefreshRateUnitKey, " Hz", size));
+                LangAdjustables.RegisterDropdown(resolutionDropdown, captions.ToList());
+                LangAdjustables.registeredDropdowns[resolutionDropdown].AdjustToLanguage(LanguageManager.CurrentLanguage);
+            }
             var canvas = __instance.transform.Find("Canvas_SettingsMenu");
             if (!canvas)
                 return;
