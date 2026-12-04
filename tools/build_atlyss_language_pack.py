@@ -1022,6 +1022,8 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
     require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
     map_zone_captions = gallery_labels["mapZoneCaptions"]
     require(map_zone_captions.keys() == gallery_labels["locales"].keys(), "Incomplete map zone captions")
+    lobby_search_captions = gallery_labels["lobbySearchCaptions"]
+    require(lobby_search_captions.keys() == gallery_labels["locales"].keys(), "Incomplete lobby search captions")
     rarity_labels = read(RARITY_LABELS)
     require(tuple(rarity_labels["source"]) == ITEM_RARITIES
             and rarity_labels["locales"].keys() == audit["locales"].keys(), "Incomplete item rarity labels")
@@ -1123,6 +1125,10 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
         require(len(zone_captions) == len(zone_names) and all(isinstance(label, str) and label.strip()
                 and "\n" not in label for label in zone_captions), f"Invalid map zone captions: {locale}")
         strings.update((f"VNREVIVAL_MAP_ZONE_{name}", label) for name, label in zip(zone_names, zone_captions))
+        lobby_search = lobby_search_captions[locale]
+        require(isinstance(lobby_search, str) and lobby_search.strip() and "\n" not in lobby_search,
+                f"Invalid lobby search caption: {locale}")
+        strings["STEAM_LOBBY_PLACEHOLDER_LOBBY_NAME_SEARCH"] = lobby_search
         gallery_values = gallery_labels["locales"][locale]
         mod_label, all_label, language_label, translator_mode_label, wasd_label, waypoint_label = gallery_values
         require(all(isinstance(label, str) and label.strip() and "\n" not in label
@@ -1205,6 +1211,10 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
                 continue
             strings[row["key"]] = values.pop()
             mapped.update(sources)
+        for row in static_rows:
+            if (row["stock"] == "Search Lobby Name..." and row["key"] in strings
+                    and row["path"].endswith("/_input_findLobby/Placeholder")):
+                strings[row["key"]] = lobby_search
         for template, key in template_routes.items():
             value = bind_template(templates[template], contracts[template]["parameters"])
             if template == "gear-modifier-display/3":

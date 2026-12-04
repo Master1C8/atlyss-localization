@@ -324,6 +324,29 @@ namespace VNRevival.Atlyss
 
         private static bool FitNetworkText(Text label, RectTransform parent)
         {
+            if (label.name == "Placeholder" && parent.name == "_input_findLobby")
+            {
+                FitBoundedBox(label, parent, Inset(parent.rect, 8f, 3f), 20, TextAnchor.MiddleLeft);
+                return true;
+            }
+            if (label.name == "Text (Legacy)" && parent.name == "_cancelLobbyFinderButton")
+            {
+                FitBoundedBox(label, parent, Inset(parent.rect, 4f, 3f), 20);
+                return true;
+            }
+            const string channelPrefix = "_channelButton_";
+            if (label.name == "_realmButton_text" && parent.name.StartsWith(channelPrefix, StringComparison.Ordinal))
+            {
+                var name = parent.name.Substring(channelPrefix.Length);
+                var icon = parent.Find("_channelIco_" + name) ?? parent.Find("_channelico_" + name);
+                if (icon is RectTransform realmIcon)
+                {
+                    var area = Inset(parent.rect, 4f, 3f);
+                    area.xMin = RightEdge(parent, realmIcon) + 4f;
+                    FitBoundedBox(label, parent, area, 18);
+                    return true;
+                }
+            }
             if (label.name == "_text_inputLobbyPassword" && parent.name == "_lobbyPasswordBackdrop")
             {
                 var bounds = parent.rect;
