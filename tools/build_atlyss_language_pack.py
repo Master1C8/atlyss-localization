@@ -51,8 +51,8 @@ QUICK_KEYS = {
 # formats. Shared health/stamina keys are excluded because the loader also
 # uses them in a different, uncolored surface.
 TEMPLATE_ROUTES = {
-    "lobby-result-count/1": "LOBBY_FOUNDED_COUNT_FORMAT_1",
-    "lobby-result-count/2": "LOBBY_FOUNDED_COUNT_FORMAT_PLURAL",
+    "lobby-result-count/1": "STEAM_LOBBY_LOBBY_FOUNDED_COUNT_FORMAT_1",
+    "lobby-result-count/2": "STEAM_LOBBY_LOBBY_FOUNDED_COUNT_FORMAT_PLURAL",
     "skill-tooltip-input-and-cost-macros/3": "FORMAT_SKILL_TOOLTIP_DESCRIPTOR_COOLDOWN",
     "skill-tooltip-input-and-cost-macros/4": "FORMAT_SKILL_TOOLTIP_DESCRIPTOR_MANACOST",
     "skill-tooltip-input-and-cost-macros/7": "FORMAT_SKILL_TOOLTIP_DESCRIPTOR_CAST_TIME",
@@ -110,6 +110,14 @@ CAMERA_COUNTERS = {
 # Localyssation 2.4.4 already uses these keys for the matching stock
 # literals or recreates the same display with the same source arguments.
 UPSTREAM_LOCAL_LITERALS = {
+    ("LobbyListManager", "Handle_HostingParameters", "Host Lobby"): "STEAM_LOBBY_LOBBY_HOST_HEADER",
+    ("LobbyListManager", "Handle_HostingParameters", "Steam is not Initialized."): "STEAM_LOBBY_LOBBY_HOST_HEADER_STEAM_UNAVAILABLE",
+    ("LobbyListManager", "Handle_HostingParameters", "Public lobbies will be advertised for anyone to join."): "STEAM_LOBBY_LOBBY_TYPE_DESCRIPTION_PUBLIC",
+    ("LobbyListManager", "Handle_HostingParameters", "Friend lobbies are joinable by invite or from the Steam friends list."): "STEAM_LOBBY_LOBBY_TYPE_DESCRIPTION_FRIENDS",
+    ("LobbyListManager", "Handle_HostingParameters", "Private lobbies are by invitation from Host only."): "STEAM_LOBBY_LOBBY_TYPE_DESCRIPTION_PRIVATE",
+    ("LobbyListManager", "Init_RefreshLobbyList", "Steam is not initialized."): "STEAM_LOBBY_STEAM_NOT_INITIALIZED",
+    ("LobbyListManager", "Init_RefreshLobbyList", "Searching..."): "STEAM_LOBBY_SEARCHING_FOR_LOBBIES",
+    ("LobbyListManager", "Init_ClearHiddenLobbyCache", "Cleared hidden lobby cache..."): "STEAM_LOBBY_CLEARED_HIDDEN_LOBBY_CACHE",
     ("DeathPromptManager", "Handle_DeathPromptWindow", "Use Tear (x{0})"): "USER_TIER_PROMPT_FORMAT",
     ("DungeonPortalManager", "Update", "Enter Dungeon (LV {0}-{1})"): "DUNGEON_PORTAL_ENTER_LEVELED_FORMAT",
     ("QuestMenuCell", "Handle_CellUpdate", "Quest Log ({0} / {1})"): "FORMAT_QUEST_MENU_CELL_QUEST_LOG_COUNTER",
@@ -156,6 +164,27 @@ UPSTREAM_DISPLAY_FRAGMENTS = {
 COMPARE_PREFIX_ID = ["managed", "Assembly-CSharp.dll", 100666230, 659]
 QUANTITY_ENTRY_ID = ["managed", "Assembly-CSharp.dll", 100665699, 178]
 LOADER_MENU_LABELS = {
+    "STEAM_LOBBY_TAG_LOBBY_NAME": (["asset", "level1", 16546, ["m_Text"]], "Lobby Name"),
+    "STEAM_LOBBY_TAG_LOBBY_PASSWORD": (["asset", "level1", 19897, ["m_Text"]], "Public Lobby Password"),
+    "STEAM_LOBBY_TAG_MOTD": (["asset", "level1", 17252, ["m_Text"]], "Message Of The Day"),
+    "STEAM_LOBBY_TAG_LOBBY_TYPE": (["asset", "level1", 17802, ["m_Text"]], "Lobby Type"),
+    "STEAM_LOBBY_TAG_MAX_PLAYERS": (["asset", "level1", 21148, ["m_Text"]], "Max Players"),
+    "STEAM_LOBBY_TAG_STREAM_MODE": (["asset", "level1", 20543, ["m_Text"]], "Stream Mode (Disable Chat)"),
+    "STEAM_LOBBY_TAG_LOBBY_REALM": (["asset", "level1", 17468, ["m_Text"]], "Lobby Realm"),
+    "STEAM_LOBBY_BUTTON_RETURN": (["asset", "level1", 17798, ["m_Text"]], "Return"),
+    "STEAM_LOBBY_BUTTON_HOST_LOBBY": (["asset", "level1", 18057, ["m_Text"]], "Host"),
+    "STEAM_LOBBY_PLACEHOLDER_LOBBY_NAME": (["asset", "level1", 18751, ["m_Text"]], "Enter text..."),
+    "STEAM_LOBBY_PLACEHOLDER_LOBBY_PASSWORD": (["asset", "level1", 17339, ["m_Text"]], "Enter Password..."),
+    "STEAM_LOBBY_PLACEHOLDER_MOTD": (["asset", "level1", 18664, ["m_Text"]], "Enter Message..."),
+    "STEAM_LOBBY_PLACEHOLDER_LOBBY_NAME_SEARCH": (["asset", "level1", 21142, ["m_Text"]], "Search Lobby Name..."),
+    "STEAM_LOBBY_CLEAR_HIDDEN_LOBBY_BUTTON": (["asset", "level1", 21129, ["m_Text"]], "Clear All"),
+    # Steam dropdowns use the loader's zero-based TranslationKey.Option index.
+    "STEAM_LOBBY_LOBBY_TYPE_OPTION_0": (["asset", "level1", 20037, ["m_Options", "m_Options", 0, "m_Text"]], "Public"),
+    "STEAM_LOBBY_LOBBY_TYPE_OPTION_1": (["asset", "level1", 20037, ["m_Options", "m_Options", 1, "m_Text"]], "Friends"),
+    "STEAM_LOBBY_LOBBY_TYPE_OPTION_2": (["asset", "level1", 20037, ["m_Options", "m_Options", 2, "m_Text"]], "Private"),
+    "STEAM_LOBBY_LOBBY_LIST_FILTER_OPTION_0": (["asset", "level1", 18023, ["m_Options", "m_Options", 0, "m_Text"]], "Nearby"),
+    "STEAM_LOBBY_LOBBY_LIST_FILTER_OPTION_1": (["asset", "level1", 18023, ["m_Options", "m_Options", 1, "m_Text"]], "Far"),
+    "STEAM_LOBBY_LOBBY_LIST_FILTER_OPTION_2": (["asset", "level1", 18023, ["m_Options", "m_Options", 2, "m_Text"]], "Worldwide"),
     "TAB_MENU_CELL_STATS_HEADER": (["asset", "level1", 16350, ["m_Text"]], "Stats"),
     "TAB_MENU_CELL_SKILLS_SKILL_POINT_COUNTER": (["asset", "level1", 16738, ["m_Text"]], "Skill Points"),
     "TAB_MENU_CELL_SKILLS_CLASS_HEADER_NOVICE": (["managed", "Assembly-CSharp.dll", 100665823, 99], "General Skillbook"),
@@ -906,18 +935,18 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             identity = encoded(["asset", row["file"], row["pathId"], ["m_Text"]])
             if identity in units:
                 camera_counters[identity] = units[identity]["sourceText"]
-    camera_scene_labels = {}
+    boot_settings_labels = {}
     for row in ui["bindings"]:
         identity = encoded(row["id"])
         if identity in units:
             require(row["stock"] == units[identity]["sourceText"], f"Stock UI label changed: {row['id']}")
             if identity not in camera_counters:
                 groups[row["key"]].add((identity, row["stock"]))
-                if ui_adapter and row["key"] in CAMERA_COUNTERS and row["id"][1] == "level0":
-                    require(row["key"] not in camera_scene_labels, f"Ambiguous boot camera label: {row['key']}")
-                    camera_scene_labels[row["key"]] = identity
+                if ui_adapter and row["key"].startswith("SETTINGS_") and row["id"][1] == "level0":
+                    boot_settings_labels.setdefault(row["key"], set()).add(identity)
     require(not ui_adapter or len(camera_counters) == 20, "Unexpected stock camera counter coverage")
-    require(not ui_adapter or camera_scene_labels.keys() == CAMERA_COUNTERS.keys(), "Incomplete boot camera label coverage")
+    require(not ui_adapter or all(len(boot_settings_labels.get(key, ())) == 1 for key in CAMERA_COUNTERS),
+            "Incomplete boot camera label coverage")
     upstream_local_hits = set()
     for row in rows(MANAGED_LITERALS):
         entry = (row["type"], row["method"], row["value"])
@@ -1103,13 +1132,16 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
                 strings[f"ENCHANTER_GUI_TRANSMUTE_TO_{stat.upper()}_FORMAT"] = targets[prefix] + "{0}" + targets[suffix]
                 mapped.update((prefix, suffix))
         for key, bindings in sorted(groups.items()):
-            if key in camera_scene_labels:
-                identity = camera_scene_labels[key]
+            translations = {(stock, targets.get(identity)) for identity, stock in bindings}
+            boot_labels = boot_settings_labels.get(key, ())
+            if len(boot_labels) == 1 and len({stock for stock, _ in translations}) == 1:
+                # Cloned settings panels may use the loader key before its path-specific
+                # variants register. Use the reviewed boot-scene wording as the fallback.
+                identity = next(iter(boot_labels))
                 target = targets[identity]
                 strings[key] = target
                 mapped.update(source_id for source_id, _ in bindings if targets.get(source_id) == target)
                 continue
-            translations = {(stock, targets.get(identity)) for identity, stock in bindings}
             if len(translations) != 1 or any(t is None for _, t in translations):
                 conflicts.append(key)
                 continue
@@ -1235,8 +1267,11 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             original = row["source"]
             with_breaks = row["withBreaks"]
             require(editions["th"][0].get(key) == original and with_breaks.replace("\u200b", "") == original,
-                    f"Stale Thai creation line breaks: {key}")
-            thai_creation_breaks[original] = with_breaks
+                    f"Stale Thai UI line breaks: {key}")
+            if key == "SKILL_RECALL_DESCRIPTION":
+                thai_creation_breaks[original.split("\n\n", 1)[0]] = with_breaks.split("\n\n", 1)[0]
+            else:
+                thai_creation_breaks[original] = with_breaks
 
         def available(row):
             return any(row["key"] in strings for strings, _ in editions.values())

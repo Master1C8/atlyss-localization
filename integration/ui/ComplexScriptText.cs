@@ -103,8 +103,18 @@ namespace VNRevival.Atlyss
 
         private static string DisplayText(Text label, int language)
         {
-            return language == 2 && thaiCreationBreaks != null && ScreenTextLayout.IsCreationProse(label)
-                && thaiCreationBreaks.TryGetValue(label.text, out var annotated) ? annotated : label.text;
+            var value = label.text;
+            if (language != 2 || thaiCreationBreaks == null)
+                return value;
+            if (ScreenTextLayout.IsCreationProse(label) && thaiCreationBreaks.TryGetValue(value, out var annotated))
+                return annotated;
+            if (GalleryTextSurfaces.IsTooltip(label.transform))
+            {
+                int end = value.IndexOf("\n\n", StringComparison.Ordinal);
+                if (end > 0 && thaiCreationBreaks.TryGetValue(value.Substring(0, end), out annotated))
+                    return annotated + value.Substring(end);
+            }
+            return value;
         }
 
         private static void UseSolidMaterial(Text __instance, ref Texture __result)

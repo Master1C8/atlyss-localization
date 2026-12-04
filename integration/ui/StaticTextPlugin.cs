@@ -271,6 +271,10 @@ namespace VNRevival.Atlyss
                 segments.Add(parent.name);
             segments.Reverse();
             var scene = component.gameObject.scene.name;
+            if (scene == "DontDestroyOnLoad" && segments[0] == "_SteamManager"
+                && component is Text steamCaption && steamCaption.GetComponentInParent<InputField>() is InputField entry
+                && entry.textComponent == steamCaption)
+                return;
             if (component is Dropdown dropdown)
             {
                 var changed = false;

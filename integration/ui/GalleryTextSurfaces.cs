@@ -12,6 +12,9 @@ namespace VNRevival.Atlyss
                 {
                     case "Canvas_MainMenu":
                     case "_dolly_multiplayerMenu":
+                    case "_dolly_hostWindow":
+                    case "_dolly_netplayDisclaimer":
+                    case "_dolly_lobbyFinderWindow":
                     case "Canvas_SettingsMenu":
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":

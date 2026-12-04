@@ -125,6 +125,8 @@ namespace VNRevival.Atlyss
             }
             if (FitTabTitle(text, parent))
                 return;
+            if (FitNetworkText(text, parent))
+                return;
             if (FitsGameplayCaption(text, parent))
                 FitControl(text);
             if (parent.name == "_whoListEntryHeader"
@@ -232,29 +234,67 @@ namespace VNRevival.Atlyss
 
         private static bool FitTabTitle(Text label, RectTransform parent)
         {
-            string iconName;
+            RectTransform icon;
             switch (label.name)
             {
                 case "_text_itemHeader" when parent.name == "_cell_itemMenu":
-                    iconName = "_tabMenu_ItemIco";
+                    icon = parent.Find("_tabMenu_ItemIco") as RectTransform;
                     break;
-                case "_text_skillsHeader" when parent.name == "_cell_skillsMenu" || parent.name == "_cell_optionsMenu":
-                    iconName = "_headerIcon";
-                    break;
+                case "_text_skillsHeader" when parent.name == "_headerIcon"
+                    && (parent.parent?.name == "_cell_skillsMenu" || parent.parent?.name == "_cell_optionsMenu"):
+                    float center = parent.rect.center.y - 4f;
+                    FitBoundedBox(label, parent, Rect.MinMaxRect(parent.rect.xMax + 6f, center - 20f,
+                        LabelEdge(label, parent, true), center + 20f), 30, TextAnchor.MiddleLeft);
+                    return true;
                 case "_text_statsHeader" when parent.name == "_cell_statsMenu":
-                    iconName = "_statsCell_header_ico";
+                    icon = parent.Find("_statsCell_header_ico") as RectTransform;
                     break;
                 case "_text_questsHeader" when parent.name == "_cell_questMenu":
                 case "_text_whoHeader" when parent.name == "_cell_whoMenu":
-                    iconName = "_icon";
+                    icon = parent.Find("_icon") as RectTransform;
                     break;
                 default:
                     return false;
             }
-            if (parent.Find(iconName) is RectTransform icon)
-                FitCreationSpan(label, parent, RightEdge(parent, icon) + 6f, LabelEdge(label, parent, true),
-                    30, TextAnchor.MiddleLeft);
+            if (icon)
+            {
+                float center = icon.localPosition.y + icon.rect.center.y * icon.localScale.y - 4f;
+                FitBoundedBox(label, parent, Rect.MinMaxRect(RightEdge(parent, icon) + 6f, center - 20f,
+                    LabelEdge(label, parent, true), center + 20f), 30, TextAnchor.MiddleLeft);
+            }
             return true;
+        }
+
+        private static bool FitNetworkText(Text label, RectTransform parent)
+        {
+            if (parent.name == "_dolly_netplayDisclaimer")
+            {
+                if (label.name == "_text_netplayDisclaimerHeader")
+                {
+                    FitCreationSpan(label, parent, parent.rect.xMin + 22f, parent.rect.xMax - 22f, 30);
+                    return true;
+                }
+                if (label.name == "_text_netplayDisclaimerDescriptor")
+                {
+                    FitBoundedBox(label, parent,
+                        Rect.MinMaxRect(parent.rect.xMin + 28f, -128f, parent.rect.xMax - 28f, 148f),
+                        20, TextAnchor.MiddleCenter, wrap: true);
+                    return true;
+                }
+            }
+            if (label.name == "_lobbyDropdownTooltip" && parent.name == "_backdrop_lobbyTypeInfo")
+            {
+                FitBoundedBox(label, parent, Inset(parent.rect, 10f, 2f), 18, wrap: true);
+                return true;
+            }
+            if (parent.name == "_dolly_hostLobbyTags" || parent.name == "Toggle_dontDisplayNetplayDisclaimer"
+                || (parent.GetComponent<Button>() &&
+                    (Under(parent, "_dolly_hostWindow") || Under(parent, "_dolly_netplayDisclaimer"))))
+            {
+                FitControl(label);
+                return true;
+            }
+            return false;
         }
 
         private static bool FitAppearanceColorText(Text text, RectTransform parent)

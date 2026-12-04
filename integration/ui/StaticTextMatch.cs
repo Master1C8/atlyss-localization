@@ -15,8 +15,13 @@ namespace VNRevival.Atlyss
         {
             if (stock == null)
                 return null;
-            if (bindings.TryGetValue(Locator(kind, scene, string.Join("/", segments)), out var candidates)
+            var path = string.Join("/", segments);
+            if (bindings.TryGetValue(Locator(kind, scene, path), out var candidates)
                 && candidates.TryGetValue(stock, out var key))
+                return key;
+            if (scene == "DontDestroyOnLoad" && segments.Count > 0 && segments[0] == "_SteamManager"
+                && bindings.TryGetValue(Locator(kind, "", path), out candidates)
+                && candidates.TryGetValue(stock, out key))
                 return key;
             const string clone = "(Clone)";
             for (var root = segments.Count - 1; root >= 0; root--)

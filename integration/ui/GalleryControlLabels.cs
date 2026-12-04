@@ -50,7 +50,7 @@ namespace VNRevival.Atlyss
         {
             if (!icon || !icon.sprite || !icon.gameObject.scene.isLoaded)
                 return;
-            var button = icon.GetComponentInParent<Button>();
+            var button = icon.GetComponentInParent<Button>(includeInactive: true);
             bool randomizeAll = button && (button.name == "_button_randomize" || button.name == "_button_randomizeAll")
                 && icon.name == "_ico01_01" && icon.sprite.name == "_ico_allFilter";
             if (!button || !randomizeAll && icon.sprite.name != "equipCell_filter_all")
@@ -70,7 +70,7 @@ namespace VNRevival.Atlyss
                     stock.Restore(arrow);
                 return;
             }
-            var canvas = icon.GetComponentInParent<Canvas>();
+            var canvas = icon.GetComponentInParent<Canvas>(includeInactive: true);
             if (!canvas)
                 return;
             var fontLabel = canvas.GetComponentInChildren<Text>(true);
