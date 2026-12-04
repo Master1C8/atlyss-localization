@@ -169,6 +169,12 @@ UPSTREAM_DISPLAY_FRAGMENTS = {
 COMPARE_PREFIX_ID = ["managed", "Assembly-CSharp.dll", 100666230, 659]
 QUANTITY_ENTRY_ID = ["managed", "Assembly-CSharp.dll", 100665699, 178]
 LOADER_MENU_LABELS = {
+    "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_1":
+        (["asset", "level0", 2970, ["m_Options", "m_Options", 0, "m_Text"]], "Hold Strafe Key"),
+    "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_2":
+        (["asset", "level0", 2970, ["m_Options", "m_Options", 1, "m_Text"]], "Toggle Strafe Key"),
+    "VNREVIVAL_SETTINGS_GAMEPAD_TOGGLE": (["asset", "level0", 2293, ["m_Text"]], "Toggle On / Off"),
+    "VNREVIVAL_SETTINGS_GAMEPAD_SELECT": (["asset", "level0", 2815, ["m_Text"]], "Select Option"),
     "STEAM_LOBBY_TAG_LOBBY_NAME": (["asset", "level1", 16546, ["m_Text"]], "Lobby Name"),
     "STEAM_LOBBY_TAG_LOBBY_PASSWORD": (["asset", "level1", 19897, ["m_Text"]], "Public Lobby Password"),
     "STEAM_LOBBY_TAG_MOTD": (["asset", "level1", 17252, ["m_Text"]], "Message Of The Day"),
@@ -996,6 +1002,8 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             and gallery_labels["locales"].keys() == audit["locales"].keys(), "Incomplete gallery control labels")
     stat_caption_overrides = gallery_labels["statsOverrides"]
     require(stat_caption_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown stats caption locale")
+    strafe_mode_captions = gallery_labels["strafeModeCaptions"]
+    require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
     rarity_labels = read(RARITY_LABELS)
     require(tuple(rarity_labels["source"]) == ITEM_RARITIES
             and rarity_labels["locales"].keys() == audit["locales"].keys(), "Incomplete item rarity labels")
@@ -1087,6 +1095,11 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             require(key in loader_label_ids and isinstance(caption, str) and caption.strip()
                     and "\n" not in caption, f"Invalid stats caption override: {locale}/{field}")
             strings[key] = caption
+        strafe_captions = strafe_mode_captions[locale]
+        require(len(strafe_captions) == 2 and all(isinstance(label, str) and label.strip() and "\n" not in label
+                for label in strafe_captions), f"Invalid strafe mode captions: {locale}")
+        for index, caption in enumerate(strafe_captions, 1):
+            strings[f"SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_{index}"] = caption
         gallery_values = gallery_labels["locales"][locale]
         mod_label, all_label, language_label, translator_mode_label, wasd_label, waypoint_label = gallery_values
         require(all(isinstance(label, str) and label.strip() and "\n" not in label

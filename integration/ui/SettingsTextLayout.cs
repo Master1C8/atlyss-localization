@@ -3,6 +3,7 @@ using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using HarmonyLib;
+using Localyssation.LangAdjutable;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
 using UnityEngine;
@@ -34,10 +35,32 @@ namespace VNRevival.Atlyss
             openMenu = AccessTools.Field(settings, "_settingsMenuElement");
             menuEnabled = AccessTools.Field(openMenu.FieldType, "isEnabled");
             currentTab = AccessTools.Field(settings, "_currentSettingsMenuSelection");
+            harmony.Patch(AccessTools.DeclaredMethod(settings, "Start"),
+                postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RegisterGamepadLabels))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
             harmony.Patch(AccessTools.DeclaredMethod(settings, "Update"),
                 postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RefreshSettings)));
             harmony.Patch(AccessTools.DeclaredMethod(typeof(Dropdown), nameof(Dropdown.Show)),
                 postfix: new HarmonyMethod(typeof(SettingsTextLayout), nameof(RefreshDropdown)));
+        }
+
+        private static void RegisterGamepadLabels(Component __instance)
+        {
+            var canvas = __instance.transform.Find("Canvas_SettingsMenu");
+            if (!canvas)
+                return;
+            foreach (var (name, key) in new[]
+            {
+                ("_gamepad_context_toggle", "VNREVIVAL_SETTINGS_GAMEPAD_TOGGLE"),
+                ("_gamepad_context_horizontalSelect", "VNREVIVAL_SETTINGS_GAMEPAD_SELECT"),
+            })
+            {
+                var label = canvas.Find(name + "/Text (Legacy)")?.GetComponent<Text>();
+                if (!label)
+                    continue;
+                var stock = label.text;
+                LangAdjustables.RegisterText(label, size => Localyssation.Localyssation.GetString(key, stock, size));
+            }
         }
 
         private static bool InSettings(Transform child)
@@ -87,6 +110,12 @@ namespace VNRevival.Atlyss
             {
                 if (row.parent?.name != "_dolly_tabButtons")
                     Fit(label, row, row.rect.xMax, 22, TextAnchor.MiddleCenter);
+                return;
+            }
+            if (label.name == "Text (Legacy)"
+                && (row.name == "_gamepad_context_toggle" || row.name == "_gamepad_context_horizontalSelect"))
+            {
+                ScreenTextLayout.FitControl(label);
                 return;
             }
             if (row.name.StartsWith("_header", StringComparison.OrdinalIgnoreCase))
