@@ -169,6 +169,16 @@ UPSTREAM_DISPLAY_FRAGMENTS = {
 COMPARE_PREFIX_ID = ["managed", "Assembly-CSharp.dll", 100666230, 659]
 QUANTITY_ENTRY_ID = ["managed", "Assembly-CSharp.dll", 100665699, 178]
 LOADER_MENU_LABELS = {
+    "DEATH_PROMPT_HEADER": (["asset", "level1", 19261, ["m_Text"]], "You Died."),
+    "DEATH_PROMPT_RELEASE_SOUL_BUTTON": (["asset", "level1", 19447, ["m_Text"]], "Release Soul"),
+    "INTERACT_REEL": (["managed", "Assembly-CSharp.dll", 100667166, 134], "REEL"),
+    "INTERACT_CANCEL": (["managed", "Assembly-CSharp.dll", 100667166, 151], "CANCEL"),
+    "INTERACT_REVIVE": (["managed", "Assembly-CSharp.dll", 100667167, 29], "REVIVE"),
+    "INTERACT_INTERACT": (["managed", "Assembly-CSharp.dll", 100667169, 29], "INTERACT"),
+    "INTERACT_HOLD": (["managed", "Assembly-CSharp.dll", 100667171, 29], "HOLD"),
+    "INTERACT_TELEPORT": (["managed", "Assembly-CSharp.dll", 100667178, 47], "TELEPORT"),
+    "INTERACT_OPEN": (["managed", "Assembly-CSharp.dll", 100667181, 29], "OPEN"),
+    "INTERACT_PICK_UP": (["managed", "Assembly-CSharp.dll", 100667185, 126], "PICK UP"),
     "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_1":
         (["asset", "level0", 2970, ["m_Options", "m_Options", 0, "m_Text"]], "Hold Strafe Key"),
     "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE_OPTION_2":

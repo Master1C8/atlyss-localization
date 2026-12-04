@@ -18,6 +18,7 @@ namespace VNRevival.Atlyss
                     case "Canvas_SettingsMenu":
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":
+                    case "Dolly_deathPromptWindow":
                     case "Canvas_Tooltips":
                     case "_dolly_dialogBox":
                     case "_dialogSelectionText":
@@ -36,6 +37,7 @@ namespace VNRevival.Atlyss
                     case "_dolly_vanityMirrorBox_01":
                         return true;
                     case "_mapNameCard_text":
+                    case "_contextPromptText":
                     case "_text_exp":
                     case "_text_fpsPingCounter":
                     case "VNRevival Game Feed":

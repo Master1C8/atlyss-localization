@@ -131,6 +131,29 @@ namespace VNRevival.Atlyss
                 return;
             if (FitNetworkText(text, parent))
                 return;
+            if (text.name == "_deathPromptHeader" && parent.name == "Dolly_deathPromptWindow")
+            {
+                VerticallyCenteredLabels.GetValue(text, _ => new object());
+                FitCreationSpan(text, parent, LabelEdge(text, parent, false) + 4f,
+                    LabelEdge(text, parent, true) - 4f, 26);
+                return;
+            }
+            if (Under(parent, "Dolly_deathPromptWindow") && parent.GetComponent<Button>())
+            {
+                var area = Inset(parent.rect, 8f, 3f);
+                string gamepadIcon = parent.name == "_button_useTearPrompt" ? "_gamepadIco_useTear" : "_gamepadIco_releaseSoul";
+                if (parent.Find(gamepadIcon) is RectTransform controller)
+                    area.xMin = Mathf.Max(area.xMin, RightEdge(parent, controller) + 5f);
+                if (parent.Find("_useTearIcon") is RectTransform tear)
+                    area.xMax = Mathf.Min(area.xMax, LeftEdge(parent, tear) - 5f);
+                FitBoundedBox(text, parent, area, 22);
+                return;
+            }
+            if (text.name == "_contextPromptText" && parent.name == "_contextPromptBackdrop02")
+            {
+                FitBoundedBox(text, parent, Inset(parent.rect, 8f, 3f), 22);
+                return;
+            }
             if (FitsGameplayCaption(text, parent))
                 FitControl(text);
             if (parent.name == "_whoListEntryHeader"
