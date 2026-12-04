@@ -23,7 +23,7 @@ namespace VNRevival.Atlyss
         private static readonly string[] MapZoneKeys =
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
         private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
-        private static FieldInfo slotCaption, slotNumber, slotFile, slotIndex, emptySlot;
+        private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed;
         private static FieldInfo vanityRaceName;
         private static FieldInfo activeDialogue, dialogueActor;
@@ -85,7 +85,10 @@ namespace VNRevival.Atlyss
                 { after = new[] { "org.sallys-workshop.localyssation" } });
             var slot = AccessTools.TypeByName("CharacterSelectListDataEntry");
             slotCaption = AccessTools.Field(slot, "_characterNicknameText");
+            slotDescription = AccessTools.Field(slot, "_characterInfoText");
+            slotClassIcon = AccessTools.Field(slot, "_classEmblemIcon");
             slotNumber = AccessTools.Field(slot, "_fileNumberText");
+            slotSelection = AccessTools.Field(slot, "_selectedImage");
             slotFile = AccessTools.Field(slot, "_characterFileData");
             slotIndex = AccessTools.Field(slot, "_dataID");
             emptySlot = AccessTools.Field(slotFile.FieldType, "_isEmptySlot");
@@ -970,6 +973,24 @@ namespace VNRevival.Atlyss
             FitControl(label);
         }
 
+        private static void SetHorizontalSpan(RectTransform box, RectTransform parent, float left, float right)
+        {
+            var width = parent.rect.width;
+            if (width <= 0f || left >= right)
+                return;
+            var min = new Vector2((left - parent.rect.xMin) / width, box.anchorMin.y);
+            var max = new Vector2((right - parent.rect.xMin) / width, box.anchorMax.y);
+            if (box.anchorMin != min || box.anchorMax != max || box.offsetMin.x != 0f || box.offsetMax.x != 0f)
+            {
+                var bottom = box.offsetMin.y;
+                var top = box.offsetMax.y;
+                box.anchorMin = min;
+                box.anchorMax = max;
+                box.offsetMin = new Vector2(0f, bottom);
+                box.offsetMax = new Vector2(0f, top);
+            }
+        }
+
         private static void FitEmptySlot(object __instance)
         {
             var file = slotFile.GetValue(__instance);
@@ -978,13 +999,40 @@ namespace VNRevival.Atlyss
                 return;
             var language = LanguageManager.CurrentLanguage;
             SelectionFileNumbers.GetOrCreateValue(number).Refresh(number, language, (int)slotIndex.GetValue(__instance));
+            if (number.rectTransform.parent is RectTransform parent
+                && slotSelection.GetValue(__instance) is Image decoration && decoration)
+            {
+                var border = decoration.rectTransform;
+                float left = LeftEdge(parent, border);
+                float right = RightEdge(parent, border);
+                // The selected sprite's corner ornaments extend inward from both edges.
+                float inset = (right - left) * .11f;
+                BoundedInkLabels.GetValue(number, _ => new object());
+                FitCreationSpan(number, parent, left + inset, right - inset, 20, number.alignment);
+            }
+            else
+                FitControl(number);
             var locale = language?.info.code;
-            if ((bool)emptySlot.GetValue(file))
-                FitCaption(caption, PreferBundledFont(number.font), NeedsComplexCaption(locale), false);
+            var font = PreferBundledFont(number.font);
+            bool useLegacy = NeedsComplexCaption(locale);
+            bool vacant = (bool)emptySlot.GetValue(file);
+            if (vacant)
+                FitCaption(caption, font, useLegacy, false);
             else if (LegacyCaptions.TryGetValue(caption, out var overlay))
             {
                 overlay.enabled = false;
                 caption.enabled = true;
+            }
+            if (slotDescription.GetValue(__instance) is TMP_Text info && info)
+            {
+                if (!vacant && info.rectTransform.parent is RectTransform row
+                    && slotClassIcon.GetValue(__instance) is Image emblem && emblem)
+                {
+                    SetHorizontalSpan(info.rectTransform, row, row.rect.xMin + 5f, LeftEdge(row, emblem.rectTransform) - 5f);
+                    FitCaption(info, font, useLegacy, false);
+                }
+                else if (vacant && LegacyCaptions.TryGetValue(info, out var infoOverlay))
+                    infoOverlay.enabled = false;
             }
         }
 
@@ -1006,7 +1054,6 @@ namespace VNRevival.Atlyss
                 }
                 if (label.text != caption)
                     label.text = caption;
-                FitControl(label);
             }
         }
 
