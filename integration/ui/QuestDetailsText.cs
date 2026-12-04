@@ -12,6 +12,8 @@ namespace VNRevival.Atlyss
     {
         private static FieldInfo header, summary, errands, currency, questName, level, reward;
         private static readonly Regex ProgressCounter = new Regex(@"\([0-9]+ */ *[0-9]+\)", RegexOptions.CultureInvariant);
+        private static readonly Regex StockExperience = new Regex(@"\AEXP ([0-9]+) / ([0-9]+) \(([^\r\n()]+)%\)\z",
+            RegexOptions.CultureInvariant);
         private static FieldInfo mainPlayer, playerQuesting, gameManager, statLogics, currencyName;
         private static MethodInfo isLocked;
 
@@ -40,6 +42,30 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(menu, "Handle_QuestProgressTracking"),
                 postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(KeepProgressTogether))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+            var selector = AccessTools.TypeByName("QuestSelectionManager");
+            harmony.Patch(AccessTools.DeclaredMethod(selector, "Handle_QuestSelector"),
+                postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeSelectorExperience))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+        }
+
+        private static void LocalizeSelectorExperience(Text ____text_experienceCounter)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (language == null || !____text_experienceCounter)
+                return;
+            var stock = ____text_experienceCounter.text;
+            if (stock == "MAX")
+            {
+                if (language.TryGetString("VNREVIVAL_LITERAL_100665537_262", out var maximum))
+                    ____text_experienceCounter.text = maximum;
+                return;
+            }
+            if (!stock.StartsWith("EXP ", StringComparison.Ordinal))
+                return;
+            var values = StockExperience.Match(stock);
+            if (values.Success && language.TryGetString("VNREVIVAL_LITERAL_100665537_119", out var format))
+                ____text_experienceCounter.text = string.Format(format,
+                    values.Groups[1].Value, values.Groups[2].Value, values.Groups[3].Value);
         }
 
         private static void KeepProgressTogether(object __instance)

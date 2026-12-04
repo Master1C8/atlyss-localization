@@ -19,7 +19,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo textField, fontDataField, alignmentField;
         private static Type itemTooltip;
         private static NativeVisualOrder order;
-        private static readonly Regex Counter = new Regex(@"\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
+        private static readonly Regex Counter = new Regex(@"\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
             RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
             new ConditionalWeakTable<Text, RenderedLabel>();
@@ -84,7 +84,8 @@ namespace VNRevival.Atlyss
             var alignment = __instance.alignment;
             __state = new RenderState { text = logical, fontData = fontData, alignment = alignment };
             textField.SetValue(__instance, visual);
-            if ((__instance.GetComponentInParent(itemTooltip) || GalleryTextSurfaces.IsDialogue(__instance.transform)
+            if ((__instance.GetComponentInParent(itemTooltip) || GalleryTextSurfaces.IsTooltip(__instance.transform)
+                    || GalleryTextSurfaces.IsDialogue(__instance.transform)
                     || ScreenTextLayout.IsCreationProse(__instance))
                 && (int)alignment % 3 == 0)
                 alignmentField.SetValue(fontData, (TextAnchor)((int)alignment + 2));

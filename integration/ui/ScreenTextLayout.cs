@@ -22,6 +22,8 @@ namespace VNRevival.Atlyss
         private static FieldInfo slotCaption, slotNumber, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed;
         private static FieldInfo vanityRaceName;
+        private static FieldInfo activeDialogue, dialogueActor;
+        private static FieldInfo menuElementEnabled;
         private static Type skillsMenu;
         private static Action<Text, Language> translatePlaceholder;
         private static readonly ConditionalWeakTable<Component, CreationLayout> Panels =
@@ -30,6 +32,8 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, SelectorLabel>();
         private static readonly ConditionalWeakTable<Text, SliderLabel> SliderLabels =
             new ConditionalWeakTable<Text, SliderLabel>();
+        private static readonly ConditionalWeakTable<RectTransform, MirrorColorPanel> MirrorColorPanels =
+            new ConditionalWeakTable<RectTransform, MirrorColorPanel>();
         private static readonly ConditionalWeakTable<Text, SingleLineLabel> SingleLineLabels =
             new ConditionalWeakTable<Text, SingleLineLabel>();
         private static readonly ConditionalWeakTable<Text, QuestSlotLabel> QuestSlotLabels =
@@ -93,6 +97,15 @@ namespace VNRevival.Atlyss
             gameFeed = AccessTools.Field(chatAssets.FieldType, "_gameLogicText");
             harmony.Patch(AccessTools.DeclaredMethod(chat, "Update"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitGameFeed)));
+            var shop = AccessTools.TypeByName("ShopkeepManager");
+            menuElementEnabled = AccessTools.Field(AccessTools.TypeByName("MenuElement"), "isEnabled");
+            harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepPromptWindows"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(KeepShopPromptsOnScreen)));
+            var dialogue = AccessTools.TypeByName("DialogManager");
+            activeDialogue = AccessTools.Field(dialogue, "_isDialogEnabled");
+            dialogueActor = AccessTools.Field(dialogue, "_currentDialogTrigger");
+            harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("DialogTrigger"), "Handle_NametagDistance"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitActiveActorNametag)));
         }
 
         internal static void Prepare(Text text)
@@ -110,8 +123,17 @@ namespace VNRevival.Atlyss
                     Rect.MinMaxRect(parent.rect.xMin + 8f, center - halfHeight,
                         parent.rect.xMax - 8f, center + halfHeight), 21);
             }
+            if (FitTabTitle(text, parent))
+                return;
             if (FitsGameplayCaption(text, parent))
                 FitControl(text);
+            if (parent.name == "_whoListEntryHeader"
+                && text.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal))
+            {
+                // The stock columns overlap by up to three canvas units.
+                SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 10f)).Fit();
+                return;
+            }
 
             if (Under(parent, "Canvas_characterSelect")
                 && (parent.name == "_button_deleteCharacter" || parent.name == "_button_select"
@@ -160,14 +182,6 @@ namespace VNRevival.Atlyss
             {
                 switch (text.name)
                 {
-                    case "_text_questsHeader":
-                        if (parent.name == "_cell_questMenu" && parent.Find("_icon") is RectTransform questIcon)
-                        {
-                            box.offsetMin = new Vector2(questIcon.offsetMax.x + 6f, box.offsetMin.y);
-                            text.alignment = TextAnchor.MiddleLeft;
-                            SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 3f)).Fit();
-                        }
-                        break;
                     case "_gamepad_contextPromptText_00":
                         FitLabel(text, 17);
                         break;
@@ -194,10 +208,19 @@ namespace VNRevival.Atlyss
             if (text.name == "_mapNameCard_text")
                 FitControl(text);
 
-            if (!Under(text.transform, "Canvas_characterCreation"))
+            bool vanity = Under(parent, "_dolly_vanityMirrorBox_00") || Under(parent, "_dolly_vanityMirrorBox_01");
+            if (!vanity && !Under(text.transform, "Canvas_characterCreation"))
                 return;
             if (FitCreationTabText(text, parent))
                 return;
+            if (FitAppearanceColorText(text, parent))
+                return;
+            if (vanity)
+            {
+                if (parent.GetComponent<Button>())
+                    FitControl(text);
+                return;
+            }
             if (text.name == "_initialSkill_nametag")
                 SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 7f)).Fit();
             if (text.name == "_text_header" && parent.name == "_text_header")
@@ -205,21 +228,93 @@ namespace VNRevival.Atlyss
                 FitLabel(text, 23);
                 return;
             }
+        }
+
+        private static bool FitTabTitle(Text label, RectTransform parent)
+        {
+            string iconName;
+            switch (label.name)
+            {
+                case "_text_itemHeader" when parent.name == "_cell_itemMenu":
+                    iconName = "_tabMenu_ItemIco";
+                    break;
+                case "_text_skillsHeader" when parent.name == "_cell_skillsMenu" || parent.name == "_cell_optionsMenu":
+                    iconName = "_headerIcon";
+                    break;
+                case "_text_statsHeader" when parent.name == "_cell_statsMenu":
+                    iconName = "_statsCell_header_ico";
+                    break;
+                case "_text_questsHeader" when parent.name == "_cell_questMenu":
+                case "_text_whoHeader" when parent.name == "_cell_whoMenu":
+                    iconName = "_icon";
+                    break;
+                default:
+                    return false;
+            }
+            if (parent.Find(iconName) is RectTransform icon)
+                FitCreationSpan(label, parent, RightEdge(parent, icon) + 6f, LabelEdge(label, parent, true),
+                    30, TextAnchor.MiddleLeft);
+            return true;
+        }
+
+        private static bool FitAppearanceColorText(Text text, RectTransform parent)
+        {
             if (parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
                 && Under(parent, "_dolly_bodyColor") && text.name.StartsWith("Text (Legacy)", StringComparison.Ordinal))
             {
                 SliderLabels.GetValue(text, value => new SliderLabel(value)).Fit();
-                return;
+                return true;
             }
             if (parent.name == "Toggle_lockColor" && text.name == "Label")
             {
+                var box = text.rectTransform;
                 box.offsetMin = new Vector2(30f, box.offsetMin.y);
                 box.offsetMax = new Vector2(-4f, box.offsetMax.y);
                 text.fontStyle = FontStyle.Normal;
                 FitControl(text);
+                return true;
             }
-            if (text.name == "_characterButtonSelector" && parent.name == "_dolly_bodyColor")
-                SelectorLabels.GetValue(text, value => new SelectorLabel(value)).Fit();
+            if (text.name != "_characterButtonSelector" || parent.name != "_dolly_bodyColor")
+                return false;
+            SelectorLabels.GetValue(text, value => new SelectorLabel(value)).Fit();
+            return true;
+        }
+
+        private static void KeepShopPromptsOnScreen(Component ____promptWindowElement,
+            Component ____sellPromptWindowElement)
+        {
+            KeepPromptOnScreen(____promptWindowElement);
+            KeepPromptOnScreen(____sellPromptWindowElement);
+        }
+
+        private static void KeepPromptOnScreen(Component prompt)
+        {
+            if (!prompt || !(bool)menuElementEnabled.GetValue(prompt)
+                || !(prompt.transform.Find("_backdrop") is RectTransform backdrop))
+                return;
+            var canvas = prompt.GetComponentInParent<Canvas>()?.rootCanvas.transform as RectTransform;
+            if (!canvas || !(prompt.transform is RectTransform box))
+                return;
+            var bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(canvas, backdrop);
+            var viewport = Inset(canvas.rect, 4f, 4f);
+            var shift = new Vector3(
+                Mathf.Max(0f, viewport.xMin - bounds.min.x) - Mathf.Max(0f, bounds.max.x - viewport.xMax),
+                Mathf.Max(0f, viewport.yMin - bounds.min.y) - Mathf.Max(0f, bounds.max.y - viewport.yMax));
+            if (shift.sqrMagnitude > 0.01f)
+                box.position += canvas.TransformVector(shift);
+        }
+
+        private static void FitActiveActorNametag(Component __instance, Component ____dialogManager,
+            Renderer ____nameTagRenderer, Renderer ____subNameTagRenderer)
+        {
+            if (!____dialogManager || !(bool)activeDialogue.GetValue(____dialogManager)
+                || dialogueActor.GetValue(____dialogManager) as Component != __instance)
+                return;
+            // The dialogue heading already names the speaker. Suppress its 3D duplicate during the conversation.
+            if (____nameTagRenderer)
+                ____nameTagRenderer.enabled = false;
+            if (____subNameTagRenderer)
+                ____subNameTagRenderer.enabled = false;
         }
 
         private static bool FitCreationTabText(Text text, RectTransform parent)
@@ -656,12 +751,16 @@ namespace VNRevival.Atlyss
 
         private static bool FitsGameplayCaption(Text label, RectTransform parent)
         {
+            if (label.name == "_dialogSelectionText" && parent.GetComponent<Button>())
+                return true;
             if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
                 return true;
             if (parent.name == "_button_applyAttributePoints" && Under(parent, "_cell_statsMenu"))
                 return true;
             if (Under(parent, "_cell_optionsMenu") || Under(parent, "_dolly_multiplayerMenu"))
-                return parent.GetComponent<Button>() || label.name == "_text_skillsHeader";
+                return parent.GetComponent<Button>();
+            if (Under(parent, "_sellPromptWindow"))
+                return parent.GetComponent<Button>();
             if (Under(parent, "_dolly_worldPortal") || Under(parent, "_dolly_enchanterBox")
                 || Under(parent, "_dolly_storeBox") || Under(parent, "_dolly_storageBox"))
                 return parent.GetComponent<Button>() || label.name == "_text_mapName"
@@ -743,6 +842,10 @@ namespace VNRevival.Atlyss
         {
             if (SingleLineLabels.TryGetValue(__instance, out var layout))
                 layout.Fit();
+            if (SliderLabels.TryGetValue(__instance, out var slider))
+                slider.Fit();
+            if (SelectorLabels.TryGetValue(__instance, out var selector))
+                selector.Fit();
         }
 
         private sealed class SingleLineLabel
@@ -938,6 +1041,8 @@ namespace VNRevival.Atlyss
             private readonly Text label;
             private readonly RectTransform row, track;
             private readonly Vector2 stockSpan;
+            private readonly RectTransform mirrorPanel;
+            private readonly Vector2 trackCenter, stockTrackSize;
             private readonly TextGenerator measure = new TextGenerator();
             private string lastText;
             private Font lastFont;
@@ -956,6 +1061,11 @@ namespace VNRevival.Atlyss
                 var left = Mathf.Min(caption.localPosition.x + caption.rect.xMin, track.localPosition.x + track.rect.xMin);
                 var right = Mathf.Max(caption.localPosition.x + caption.rect.xMax, track.localPosition.x + track.rect.xMax);
                 stockSpan = new Vector2(left, right) - Vector2.one * row.rect.center.x;
+                stockTrackSize = track.rect.size;
+                trackCenter = (Vector2)track.localPosition + track.rect.center;
+                if (Under(row, "_dolly_vanityMirrorBox_00") && row.parent?.parent is RectTransform panel
+                    && panel.name == "_customizer_color")
+                    mirrorPanel = panel;
             }
 
             internal void Fit()
@@ -968,13 +1078,28 @@ namespace VNRevival.Atlyss
                     return;
                 const int targetSize = 14;
                 var box = label.rectTransform;
-                // The stock track extends outside the narrow RectTransform that owns its caption.
-                // Use their combined stock span for both bands, preserving the panel's outer edges.
-                float width = stockSpan.y - stockSpan.x;
-                float center = bounds.center.x + (stockSpan.x + stockSpan.y) * 0.5f;
-                Place(box, new Vector2(center, bounds.center.y + 12f), width, 16f);
-                Place(track, new Vector2(center, bounds.center.y - 6f), width, track.rect.height);
-                label.alignment = TextAnchor.MiddleCenter;
+                float width;
+                if (mirrorPanel)
+                {
+                    MirrorColorPanels.GetValue(mirrorPanel, panel => new MirrorColorPanel(panel));
+                    var center = trackCenter + new Vector2(MirrorColorPanel.AddedWidth / 2f, 0f);
+                    float left = bounds.center.x + stockSpan.x - MirrorColorPanel.AddedWidth / 2f;
+                    float right = center.x - stockTrackSize.x / 2f - 7f;
+                    width = right - left;
+                    Place(box, new Vector2((left + right) / 2f, center.y), width, 18f);
+                    Place(track, center, stockTrackSize.x, stockTrackSize.y);
+                    label.alignment = TextAnchor.MiddleLeft;
+                    label.fontStyle = FontStyle.Normal;
+                }
+                else
+                {
+                    // Use the combined stock span for both bands, preserving the panel's outer edges.
+                    width = stockSpan.y - stockSpan.x;
+                    float center = bounds.center.x + (stockSpan.x + stockSpan.y) * 0.5f;
+                    Place(box, new Vector2(center, bounds.center.y + 12f), width, 16f);
+                    Place(track, new Vector2(center, bounds.center.y - 6f), width, track.rect.height);
+                    label.alignment = TextAnchor.MiddleCenter;
+                }
                 label.raycastTarget = false;
                 label.horizontalOverflow = HorizontalWrapMode.Overflow;
                 label.verticalOverflow = VerticalWrapMode.Overflow;
@@ -1001,6 +1126,23 @@ namespace VNRevival.Atlyss
                 element.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
                 element.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, height);
                 element.anchoredPosition += center - (Vector2)element.localPosition - element.rect.center;
+            }
+        }
+
+        private sealed class MirrorColorPanel
+        {
+            internal const float AddedWidth = 64f;
+
+            internal MirrorColorPanel(RectTransform panel)
+            {
+                panel.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, panel.rect.width + AddedWidth);
+                panel.anchoredPosition += Vector2.right * (AddedWidth * panel.pivot.x);
+                var content = panel.Find("_dolly_bodyColor");
+                if (!content)
+                    return;
+                foreach (var row in content.Cast<Transform>().OfType<RectTransform>())
+                    if (row.name.StartsWith("_divider_", StringComparison.Ordinal) || row.name == "_button_randomizeColor")
+                        row.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, row.rect.width + AddedWidth);
             }
         }
 
@@ -1037,7 +1179,9 @@ namespace VNRevival.Atlyss
                 for (; size > 7; size--)
                 {
                     settings.fontSize = size;
-                    if (measure.GetPreferredWidth(label.text, settings) / label.pixelsPerUnit <= width)
+                    var preferred = ComplexScriptText.TryMeasure(label, size, out var shaped, out _)
+                        ? shaped : measure.GetPreferredWidth(label.text, settings) / label.pixelsPerUnit;
+                    if (preferred <= width)
                         break;
                 }
                 label.fontSize = size;

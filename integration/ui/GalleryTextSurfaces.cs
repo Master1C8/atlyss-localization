@@ -15,17 +15,22 @@ namespace VNRevival.Atlyss
                     case "Canvas_SettingsMenu":
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":
+                    case "Canvas_Tooltips":
                     case "_dolly_dialogBox":
+                    case "_dialogSelectionText":
                     case "_cell_questMenu":
                     case "_cell_skillsMenu":
                     case "_cell_optionsMenu":
                     case "_cell_statsMenu":
+                    case "_cell_whoMenu":
                     case "_dolly_storageBox":
                     case "_dolly_storeBox":
+                    case "_sellPromptWindow":
                     case "_dolly_questBox":
                     case "_dolly_enchanterBox":
                     case "_dolly_worldPortal":
                     case "_dolly_vanityMirrorBox_00":
+                    case "_dolly_vanityMirrorBox_01":
                         return true;
                     case "_mapNameCard_text":
                     case "_text_exp":
@@ -41,6 +46,14 @@ namespace VNRevival.Atlyss
         {
             for (; parent != null; parent = parent.parent)
                 if (parent.name == "_dolly_dialogBox")
+                    return true;
+            return false;
+        }
+
+        internal static bool IsTooltip(Transform parent)
+        {
+            for (; parent != null; parent = parent.parent)
+                if (parent.name == "Canvas_Tooltips")
                     return true;
             return false;
         }

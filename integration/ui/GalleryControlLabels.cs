@@ -51,7 +51,7 @@ namespace VNRevival.Atlyss
             if (!icon || !icon.sprite || !icon.gameObject.scene.isLoaded)
                 return;
             var button = icon.GetComponentInParent<Button>();
-            bool randomizeAll = button && button.name == "_button_randomize"
+            bool randomizeAll = button && (button.name == "_button_randomize" || button.name == "_button_randomizeAll")
                 && icon.name == "_ico01_01" && icon.sprite.name == "_ico_allFilter";
             if (!button || !randomizeAll && icon.sprite.name != "equipCell_filter_all")
                 return;
