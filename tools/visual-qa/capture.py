@@ -579,7 +579,7 @@ def run(args):
                     request(inbox, "start-test")
                     time.sleep(1)
                     request(inbox, "create-test")
-                    time.sleep(1)
+                    proved_status(inbox, "creationReady=True", 30)
                     request(inbox, "enter-test")
                     proved_status(inbox, "In_Game player=ready test=True",
                                   220 if args.story_screens in ("gameplay-audit", "gameplay-matrix") else 100)

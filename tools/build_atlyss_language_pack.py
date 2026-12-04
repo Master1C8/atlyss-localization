@@ -1019,6 +1019,8 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             and gallery_labels["locales"].keys() == audit["locales"].keys(), "Incomplete gallery control labels")
     stat_caption_overrides = gallery_labels["statsOverrides"]
     require(stat_caption_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown stats caption locale")
+    player_column_overrides = gallery_labels["playerColumnOverrides"]
+    require(player_column_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown player column locale")
     strafe_mode_captions = gallery_labels["strafeModeCaptions"]
     require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
     map_zone_captions = gallery_labels["mapZoneCaptions"]
@@ -1216,6 +1218,20 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             if (row["stock"] == "Search Lobby Name..." and row["key"] in strings
                     and row["path"].endswith("/_input_findLobby/Placeholder")):
                 strings[row["key"]] = lobby_search
+        if locale == "tr":
+            magic_power = stat_caption_overrides[locale]["MAGIC_POW"]
+            strings["TAB_MENU_CELL_STATS_INFO_CELL_MAGIC_POW"] = magic_power
+            for row in [*static_rows, *(variant for variant, _ in variant_rows)]:
+                if row["stock"] == "Mgk. Power" and row["key"] in strings and row["path"].endswith(
+                        ("/_statInfoCell_magicPow/Image_01/Text", "/_statCell_magicPower/_statCell_magicPowerTag")):
+                    strings[row["key"]] = magic_power
+        for stock, caption in player_column_overrides.get(locale, {}).items():
+            suffix = {"Ping": "_listEntryHeader_ping", "Mute": "_listEntryHeader_muted"}.get(stock)
+            require(suffix and isinstance(caption, str) and caption.strip() and "\n" not in caption,
+                    f"Invalid player column caption: {locale}/{stock}")
+            for row in [*static_rows, *(variant for variant, _ in variant_rows)]:
+                if row["stock"] == stock and row["key"] in strings and row["path"].endswith("/_whoListEntryHeader/" + suffix):
+                    strings[row["key"]] = caption
         for template, key in template_routes.items():
             value = bind_template(templates[template], contracts[template]["parameters"])
             if template == "gear-modifier-display/3":

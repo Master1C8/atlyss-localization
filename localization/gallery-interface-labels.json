@@ -128,6 +128,15 @@
     "zh": "搜索大厅…",
     "zh-TW": "搜尋大廳…"
   },
+  "playerColumnOverrides": {
+    "ar": {"Ping": "التأخير"},
+    "bg": {"Mute": "Без звук"},
+    "el": {"Ping": "Πινγκ"},
+    "fa": {"Mute": "بی‌صدا"},
+    "fil": {"Mute": "Tahimik"},
+    "ro": {"Mute": "Mut"},
+    "sw": {"Ping": "Mwitikio"}
+  },
   "statsOverrides": {
     "ar": {
       "PHYS_CRITICAL": "حرج جسدي %",
@@ -158,6 +167,9 @@
     },
     "sr": {
       "EXPERIENCE": "Иск. до сл. нивоа"
+    },
+    "tr": {
+      "MAGIC_POW": "Büyü Gücü"
     },
     "uk": {
       "RANGED_POWER": "Потужн. спритн."

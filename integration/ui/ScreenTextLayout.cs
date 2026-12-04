@@ -40,6 +40,8 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<RectTransform, ColorPanelLayout>();
         private static readonly ConditionalWeakTable<Text, object> VerticallyCenteredLabels =
             new ConditionalWeakTable<Text, object>();
+        private static readonly ConditionalWeakTable<Text, object> BoundedInkLabels =
+            new ConditionalWeakTable<Text, object>();
         private static readonly ConditionalWeakTable<Text, HeadingFont> HeadingFonts =
             new ConditionalWeakTable<Text, HeadingFont>();
         private static readonly ConditionalWeakTable<Text, SingleLineLabel> SingleLineLabels =
@@ -147,6 +149,28 @@ namespace VNRevival.Atlyss
                 return;
             if (FitNetworkText(text, parent))
                 return;
+            if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
+            {
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Inset(parent.rect, 4f, 1f), 20, TextAnchor.MiddleLeft);
+                return;
+            }
+            if (text.name == "_text_attributeTag" && parent.name == "_attributeTagPanel"
+                && Under(parent, "_cell_statsMenu") && parent.Find("_attributeIcon") is RectTransform attributeIcon)
+            {
+                var space = Inset(parent.rect, 4f, 2f);
+                space.xMin = RightEdge(parent, attributeIcon) + 4f;
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, space, 20);
+                return;
+            }
+            if (text.name == "_text_attributePointCounter" && parent.name == "_button_applyAttributePoints"
+                && Under(parent, "_cell_statsMenu"))
+            {
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Inset(parent.rect, 4f, 3f), 20);
+                return;
+            }
             if (text.name == "_deathPromptHeader" && parent.name == "Dolly_deathPromptWindow")
             {
                 VerticallyCenteredLabels.GetValue(text, _ => new object());
@@ -175,8 +199,7 @@ namespace VNRevival.Atlyss
             if (parent.name == "_whoListEntryHeader"
                 && text.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal))
             {
-                // The stock columns overlap by up to three canvas units.
-                SingleLineLabels.GetValue(text, label => new SingleLineLabel(label, 10f)).Fit();
+                FitPlayerColumn(text, parent);
                 return;
             }
 
@@ -426,31 +449,67 @@ namespace VNRevival.Atlyss
             return true;
         }
 
+        private static void FitPlayerColumn(Text label, RectTransform header)
+        {
+            float left = LabelEdge(label, header, false);
+            float right = LabelEdge(label, header, true);
+            float center = (left + right) / 2f;
+            foreach (var neighbor in header.GetComponentsInChildren<Text>())
+            {
+                if (neighbor == label || neighbor.transform.parent != header
+                    || !neighbor.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal))
+                    continue;
+                float neighborLeft = LabelEdge(neighbor, header, false);
+                float neighborRight = LabelEdge(neighbor, header, true);
+                if ((neighborLeft + neighborRight) / 2f < center && neighborRight > left)
+                    left = (left + neighborRight) / 2f + 1.5f;
+                else if (neighborLeft < right && neighborLeft > center)
+                    right = (right + neighborLeft) / 2f - 1.5f;
+            }
+            BoundedInkLabels.GetValue(label, _ => new object());
+            FitCreationSpan(label, header, left, right, 20, padding: 2f);
+        }
+
         private static void CenterLabelInk(Text __instance, VertexHelper __0)
         {
-            if (!VerticallyCenteredLabels.TryGetValue(__instance, out _) || __0.currentVertCount == 0)
+            if (__0.currentVertCount == 0)
+                return;
+            if (SelectorLabels.TryGetValue(__instance, out var selector))
+                selector.KeepInkClear(__0);
+            bool boundInk = BoundedInkLabels.TryGetValue(__instance, out _);
+            if (!boundInk && !VerticallyCenteredLabels.TryGetValue(__instance, out _))
                 return;
 
             // Font line boxes can leave uneven space around the visible glyphs.
-            float left = float.PositiveInfinity, bottom = float.PositiveInfinity, top = float.NegativeInfinity;
+            float left = float.PositiveInfinity, right = float.NegativeInfinity;
+            float bottom = float.PositiveInfinity, top = float.NegativeInfinity;
             var vertex = default(UIVertex);
             for (int index = 0; index < __0.currentVertCount; index++)
             {
                 __0.PopulateUIVertex(ref vertex, index);
                 left = Mathf.Min(left, vertex.position.x);
+                right = Mathf.Max(right, vertex.position.x);
                 bottom = Mathf.Min(bottom, vertex.position.y);
                 top = Mathf.Max(top, vertex.position.y);
             }
             var box = __instance.rectTransform.rect;
             float center = (bottom + top) / 2f;
             float scale = 1f;
-            if (SliderLabels.TryGetValue(__instance, out var slider) && slider.IsColorPanel
+            float start = left;
+            if (boundInk && right > left && top > bottom && box.width > 2f && box.height > 2f)
+            {
+                // TextGenerator can underestimate painted width, including italic overhang.
+                scale = Mathf.Min(1f, (box.width - 2f) / (right - left),
+                    (box.height - 2f) / (top - bottom));
+                start = Mathf.Clamp(left, box.xMin + 1f, box.xMax - 1f - (right - left) * scale);
+            }
+            else if (SliderLabels.TryGetValue(__instance, out var slider) && slider.IsColorPanel
                 && top > bottom && box.height > 0f)
                 scale = Mathf.Min(1f, box.height / (top - bottom));
             for (int index = 0; index < __0.currentVertCount; index++)
             {
                 __0.PopulateUIVertex(ref vertex, index);
-                vertex.position.x = left + (vertex.position.x - left) * scale;
+                vertex.position.x = start + (vertex.position.x - left) * scale;
                 vertex.position.y = box.center.y + (vertex.position.y - center) * scale;
                 __0.SetUIVertex(vertex, index);
             }
@@ -513,6 +572,16 @@ namespace VNRevival.Atlyss
                         FitCreationSpan(text, parent, RightEdge(parent, check) + 5f,
                             parent.rect.xMax - 4f, 20, TextAnchor.MiddleLeft, wrap: true);
                     return true;
+                case "_characterButtonSelector_tail" when parent.name == "_dolly_bodyCustomizer":
+                case string selector when parent.name == "_dolly_headCustomizer"
+                    && selector.StartsWith("_characterButtons_", StringComparison.Ordinal):
+                    SelectorLabels.GetValue(text, label => new SelectorLabel(label, 22)).Fit();
+                    return true;
+                case "Text" when parent.name == "_button_resetAtbPoints"
+                    && parent.parent?.name == "_dolly_traitCustomizer":
+                    VerticallyCenteredLabels.GetValue(text, _ => new object());
+                    FitBoundedBox(text, parent, Inset(parent.rect, 6f, 2f), 20);
+                    return true;
                 case "_customizer_header_01" when parent.name == "_header_equipment":
                 case "_customizer_header_02" when parent.name == "_header_attributes":
                     FitBoundedBox(text, parent, Inset(parent.rect, 6f, 0f), 19);
@@ -539,6 +608,11 @@ namespace VNRevival.Atlyss
                 case "_text_header_02" when parent.name == "_text_header_01"
                     && parent.parent is RectTransform dialog && dialog.name == "_dolly_confirmRandomize":
                     FitRandomizeHeader(text, dialog, true);
+                    return true;
+                case "Text" when (parent.name == "_button_confirmRandomize" || parent.name == "_button_returnRandomize")
+                    && Under(parent, "_dolly_confirmRandomize"):
+                    BoundedInkLabels.GetValue(text, _ => new object());
+                    FitBoundedBox(text, parent, Inset(parent.rect, 8f, 5f), 24);
                     return true;
                 default:
                     return false;
@@ -579,12 +653,12 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, HorizontalEdges>();
 
         private static void FitCreationSpan(Text label, RectTransform reference, float left, float right, int max,
-            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false)
+            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false, float padding = 4f)
         {
             var box = label.rectTransform;
             var bottom = box.localPosition.y + box.rect.yMin * box.localScale.y;
             var top = box.localPosition.y + box.rect.yMax * box.localScale.y;
-            FitBoundedBox(label, reference, Rect.MinMaxRect(left, bottom, right, top), max, alignment, wrap);
+            FitBoundedBox(label, reference, Rect.MinMaxRect(left, bottom, right, top), max, alignment, wrap, padding);
         }
 
         private static void FitRandomizeHeader(Text label, RectTransform popup, bool hint)
@@ -606,7 +680,7 @@ namespace VNRevival.Atlyss
         }
 
         internal static void FitBoundedBox(Text label, RectTransform reference, Rect area, int max,
-            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false)
+            TextAnchor alignment = TextAnchor.MiddleCenter, bool wrap = false, float padding = 4f)
         {
             if (area.width <= 0f || area.height <= 0f || !(label.transform.parent is RectTransform parent))
                 return;
@@ -629,7 +703,7 @@ namespace VNRevival.Atlyss
                 box.anchoredPosition += delta;
             if (label.alignment != alignment)
                 label.alignment = alignment;
-            SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 4f, max, wrap)).Fit();
+            SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, padding, max, wrap)).Fit();
         }
 
         private static readonly ConditionalWeakTable<Text, HudLabel> HudLabels =
@@ -952,10 +1026,6 @@ namespace VNRevival.Atlyss
         {
             if (label.name == "_dialogSelectionText" && parent.GetComponent<Button>())
                 return true;
-            if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
-                return true;
-            if (parent.name == "_button_applyAttributePoints" && Under(parent, "_cell_statsMenu"))
-                return true;
             if (Under(parent, "_cell_optionsMenu") || Under(parent, "_dolly_multiplayerMenu"))
                 return parent.GetComponent<Button>();
             if (Under(parent, "_sellPromptWindow"))
@@ -1052,43 +1122,83 @@ namespace VNRevival.Atlyss
         {
             if (!label.font)
                 return;
-            if (label.font.name == "OLDSH___" || HeadingFonts.TryGetValue(label, out _))
+            if (label.font.name == "OLDSH___" || label.font.name == "terminal-grotesque" && label.text.Contains('Ü')
+                || UseStockRomanianFont(label)
+                || HeadingFonts.TryGetValue(label, out _))
                 HeadingFonts.GetValue(label, text => new HeadingFont(text.font)).Apply(label);
         }
 
+        private static bool UseStockRomanianFont(Text label)
+        {
+            if (LanguageManager.CurrentLanguage?.info.code != "ro-vnrevival")
+                return false;
+            var parent = label.transform.parent;
+            return parent && (parent.name == "_whoListEntryHeader"
+                && label.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal)
+                || UsesDecorativeCreationFont(label)
+                || parent.name.StartsWith("_characterSlider_", StringComparison.Ordinal)
+                && Under(parent, "_customizer_color"));
+        }
+
+        internal static bool UsesStockRomanianFont(Text label) =>
+            label.font && label.font.name == "LiberationSans" && UseStockRomanianFont(label);
+
+        private static bool UsesDecorativeCreationFont(Text label) =>
+            (label.font && label.font.name == "OLDSH___"
+                || HeadingFonts.TryGetValue(label, out var heading) && heading.IsDecorative)
+            && Under(label.transform, "Canvas_characterCreation");
+
         private sealed class HeadingFont
         {
-            // These composites in the stock OLDSH font contain only the base letter.
-            private const string BareComposites = "âãäêë";
+            // These stock OLDSH letters have a bare composite or no glyph in the font.
+            private const string IncompleteOldSheetGlyphs = "âãäêëçüÜöőűşğİıó";
             private readonly Font original;
             private Font substitute;
             private string value;
             private bool needsSubstitute;
+            private bool useCompleteCreationFont;
 
             internal HeadingFont(Font original) => this.original = original;
+            internal bool IsDecorative => original.name == "OLDSH___";
 
             internal void Apply(Text label)
             {
                 if (label.font != original && label.font != substitute)
                     return;
                 var caption = label.text ?? string.Empty;
-                if (value != caption)
+                var locale = LanguageManager.CurrentLanguage?.info.code;
+                // Keep the slider and selector families consistent where their stock face lacks
+                // letters or has uneven spacing in the localized captions.
+                bool complete = UseStockRomanianFont(label)
+                    || (locale == "cs-vnrevival" || locale == "hu-vnrevival"
+                    || locale == "pl-vnrevival" || locale == "pt-BR-vnrevival"
+                    || locale == "tr-vnrevival" || locale == "vi-vnrevival")
+                    && UsesDecorativeCreationFont(label);
+                if (value != caption || complete != useCompleteCreationFont)
                 {
                     value = caption;
-                    needsSubstitute = value.Any(character => BareComposites.IndexOf(character) >= 0
+                    useCompleteCreationFont = complete;
+                    needsSubstitute = complete || value.Any(character => IncompleteGlyph(original, character)
                         || character > 127 && char.IsLetter(character) && !original.HasCharacter(character));
                     if (needsSubstitute)
                     {
-                        var terminal = Resources.FindObjectsOfTypeAll<Font>()
-                            .FirstOrDefault(font => font.name == "terminal-grotesque");
-                        substitute = terminal && value.All(character => !char.IsLetter(character)
-                            || terminal.HasCharacter(character)) ? terminal : PreferBundledFont(original);
+                        var fonts = Resources.FindObjectsOfTypeAll<Font>();
+                        bool CoversCaption(Font font) => font && value.All(character => !char.IsLetter(character)
+                            || font.HasCharacter(character) && !IncompleteGlyph(font, character));
+                        substitute = (complete ? null
+                                : fonts.FirstOrDefault(font => font.name == "terminal-grotesque" && CoversCaption(font)))
+                            ?? fonts.FirstOrDefault(font => font.name == "LiberationSans" && CoversCaption(font))
+                            ?? PreferBundledFont(original);
                     }
                 }
                 var font = needsSubstitute && substitute ? substitute : original;
                 if (label.font != font)
                     label.font = font;
             }
+
+            private static bool IncompleteGlyph(Font font, char character) =>
+                font.name == "terminal-grotesque" && character == 'Ü'
+                || font.name == "OLDSH___" && IncompleteOldSheetGlyphs.IndexOf(character) >= 0;
         }
 
         private sealed class SingleLineLabel
@@ -1417,14 +1527,16 @@ namespace VNRevival.Atlyss
         {
             private readonly Text label;
             private readonly RectTransform arrow;
+            private readonly int maximumSize;
             private readonly TextGenerator measure = new TextGenerator();
             private string lastText;
             private Font lastFont;
             private float lastWidth;
 
-            internal SelectorLabel(Text label)
+            internal SelectorLabel(Text label, int maximumSize = 16)
             {
                 this.label = label;
+                this.maximumSize = maximumSize;
                 arrow = label.transform.Find("_button_rightSelect") as RectTransform;
             }
 
@@ -1442,7 +1554,7 @@ namespace VNRevival.Atlyss
                 lastWidth = width;
                 var settings = label.GetGenerationSettings(Vector2.zero);
                 settings.resizeTextForBestFit = false;
-                var size = 16;
+                var size = maximumSize;
                 for (; size > 7; size--)
                 {
                     settings.fontSize = size;
@@ -1452,6 +1564,41 @@ namespace VNRevival.Atlyss
                         break;
                 }
                 label.fontSize = size;
+            }
+
+            internal void KeepInkClear(VertexHelper vertices)
+            {
+                if (!arrow)
+                    return;
+                var box = label.rectTransform;
+                float safeLeft = box.rect.xMin + 2f;
+                float safeRight = LeftEdge(box, arrow) - 5f;
+                if (safeRight <= safeLeft)
+                    return;
+
+                var min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
+                var max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
+                var vertex = default(UIVertex);
+                for (int index = 0; index < vertices.currentVertCount; index++)
+                {
+                    vertices.PopulateUIVertex(ref vertex, index);
+                    min = Vector2.Min(min, vertex.position);
+                    max = Vector2.Max(max, vertex.position);
+                }
+                if (max.x <= safeRight && min.x >= safeLeft || max.x <= min.x)
+                    return;
+
+                // Reserve space for painted glyphs and their effects, including italic overhang.
+                float scale = Mathf.Min(1f, (safeRight - safeLeft) / (max.x - min.x));
+                float start = Mathf.Clamp(min.x, safeLeft, safeRight - (max.x - min.x) * scale);
+                float center = (min.y + max.y) / 2f;
+                for (int index = 0; index < vertices.currentVertCount; index++)
+                {
+                    vertices.PopulateUIVertex(ref vertex, index);
+                    vertex.position.x = start + (vertex.position.x - min.x) * scale;
+                    vertex.position.y = center + (vertex.position.y - center) * scale;
+                    vertices.SetUIVertex(vertex, index);
+                }
             }
         }
     }

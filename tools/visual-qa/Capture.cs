@@ -320,7 +320,11 @@ public sealed partial class Capture : BaseUnityPlugin
                 return "test character created in memory";
             case "enter-test":
                 Require(testPlayer && menu._mainMenuCondition == MainMenuCondition.CharacterSelect, "Expected test selection");
-                character._charSelectManager.Select_CharacterFile();
+                Require(menu._menuInputBuffer <= 0f, "Stock character selection is still buffered");
+                var selection = character._charSelectManager;
+                selection.Select_CharacterFile();
+                Require(!selection._characterSelectCanvasObject.activeSelf,
+                    "Stock character selection did not start the solo session");
                 return "starting local solo session";
             case "item":
                 Require(testPlayer, "Expected test player");

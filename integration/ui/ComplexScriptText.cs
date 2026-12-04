@@ -64,7 +64,9 @@ namespace VNRevival.Atlyss
                 default: return null;
             }
             if (hindi == null || thai == null || string.IsNullOrEmpty(label.text)
-                || !(language == 3 ? label.text.Any(IsRomanianCharacter) : label.text.Any(IsComplexCharacter))
+                || !(language == 3
+                    ? label.text.Any(IsRomanianCharacter) && !ScreenTextLayout.UsesStockRomanianFont(label)
+                    : label.text.Any(IsComplexCharacter))
                 || !IsScoped(label))
                 return null;
             return Cache.GetValue(label, _ => new CachedLayout()).Get(label, language);
