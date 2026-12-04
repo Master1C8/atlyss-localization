@@ -409,19 +409,26 @@ namespace VNRevival.Atlyss
                 return;
 
             // Font line boxes can leave uneven space around the visible glyphs.
-            float bottom = float.PositiveInfinity, top = float.NegativeInfinity;
+            float left = float.PositiveInfinity, bottom = float.PositiveInfinity, top = float.NegativeInfinity;
             var vertex = default(UIVertex);
             for (int index = 0; index < __0.currentVertCount; index++)
             {
                 __0.PopulateUIVertex(ref vertex, index);
+                left = Mathf.Min(left, vertex.position.x);
                 bottom = Mathf.Min(bottom, vertex.position.y);
                 top = Mathf.Max(top, vertex.position.y);
             }
-            float offset = __instance.rectTransform.rect.center.y - (bottom + top) / 2f;
+            var box = __instance.rectTransform.rect;
+            float center = (bottom + top) / 2f;
+            float scale = 1f;
+            if (SliderLabels.TryGetValue(__instance, out var slider) && slider.IsColorPanel
+                && top > bottom && box.height > 0f)
+                scale = Mathf.Min(1f, box.height / (top - bottom));
             for (int index = 0; index < __0.currentVertCount; index++)
             {
                 __0.PopulateUIVertex(ref vertex, index);
-                vertex.position.y += offset;
+                vertex.position.x = left + (vertex.position.x - left) * scale;
+                vertex.position.y = box.center.y + (vertex.position.y - center) * scale;
                 __0.SetUIVertex(vertex, index);
             }
         }
@@ -1260,6 +1267,8 @@ namespace VNRevival.Atlyss
             private string lastText;
             private Font lastFont;
             private Rect lastRow;
+
+            internal bool IsColorPanel => colorPanel;
             private int lastSize;
 
             internal SliderLabel(Text label)
@@ -1289,7 +1298,7 @@ namespace VNRevival.Atlyss
                 var bounds = row.rect;
                 if (lastText == label.text && lastFont == label.font && lastSize == label.fontSize && lastRow == bounds)
                     return;
-                const int targetSize = 14;
+                int targetSize = colorPanel ? 16 : 14;
                 var box = label.rectTransform;
                 float width;
                 if (colorPanel)
@@ -1299,10 +1308,12 @@ namespace VNRevival.Atlyss
                     float left = bounds.center.x + stockSpan.x - ColorPanelLayout.AddedWidth / 2f;
                     float right = center.x - stockTrackSize.x / 2f - 7f;
                     width = right - left;
-                    Place(box, new Vector2((left + right) / 2f, center.y), width, 18f);
+                    Place(box, new Vector2((left + right) / 2f, bounds.center.y), width,
+                        Mathf.Clamp(bounds.height - 2f, 1f, 22f));
                     Place(track, center, stockTrackSize.x, stockTrackSize.y);
                     label.alignment = TextAnchor.MiddleLeft;
                     label.fontStyle = FontStyle.Normal;
+                    VerticallyCenteredLabels.GetValue(label, _ => new object());
                 }
                 else
                 {
