@@ -181,6 +181,29 @@ namespace VNRevival.Atlyss
                 return;
             if (FitEnchanterText(text, parent))
                 return;
+            if (parent.name == "_dolly_equipHeader" && parent.parent is RectTransform equipmentPanel
+                && equipmentPanel.name == "equipToolTip_Interface" && equipmentPanel.parent?.name == "_itemToolTipBase"
+                && (text.name == "_text_itemNametag" || text.name == "_text_itemRarity")
+                && equipmentPanel.Find("_equip_iconBase") is RectTransform equipmentIcon)
+            {
+                var center = equipmentPanel.InverseTransformPoint(box.TransformPoint(box.rect.center)).y;
+                var halfHeight = box.rect.height * box.localScale.y / 2f;
+                var lane = Rect.MinMaxRect(RightEdge(equipmentPanel, equipmentIcon) + 7f, center - halfHeight,
+                    equipmentPanel.rect.xMax - 6f, center + halfHeight);
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, equipmentPanel, lane, int.MaxValue, text.alignment);
+                return;
+            }
+            if (text.name == "_text_compareEquip" && parent.name == "_dolly_compareEquipBk")
+            {
+                var lane = Inset(parent.rect, 4f, 1f);
+                if (parent.Find("_ico_gamepad_compareEquip") is RectTransform compareIcon
+                    && compareIcon.GetComponent<Image>() is Image image && image.isActiveAndEnabled)
+                    lane.xMax = LeftEdge(parent, compareIcon) - 3f;
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, lane, 18);
+                return;
+            }
             if (parent.parent?.name == "_tab_equipStats" && text.name.StartsWith("_statCell_", StringComparison.Ordinal)
                 && text.name.EndsWith("Tag", StringComparison.Ordinal)
                 && parent.Find(text.name.Substring(0, text.name.Length - 3) + "Counter"))
@@ -1497,6 +1520,92 @@ namespace VNRevival.Atlyss
             text.resizeTextMinSize = 7;
             text.resizeTextMaxSize = maximum;
             text.resizeTextForBestFit = true;
+        }
+
+        internal static void FitEquipmentType(Text label, RectTransform damageIcon, RectTransform weaponIcon)
+        {
+            if (!label || !(label.transform.parent is RectTransform row) || row.name != "_tab_equipType")
+                return;
+            var effect = label.GetComponent<ControlCaptionInk>() ?? label.gameObject.AddComponent<ControlCaptionInk>();
+            effect.Configure(row, damageIcon, weaponIcon);
+        }
+
+        private sealed class ControlCaptionInk : BaseMeshEffect
+        {
+            private RectTransform row, firstIcon, secondIcon;
+            private Rect painted;
+
+            internal void Configure(RectTransform field, RectTransform first, RectTransform second)
+            {
+                if (row == field && firstIcon == first && secondIcon == second)
+                    return;
+                row = field;
+                firstIcon = first;
+                secondIcon = second;
+                graphic.SetVerticesDirty();
+            }
+
+            private Rect CaptionLane()
+            {
+                var area = Inset(row.rect, 5f, 1.5f);
+                void Reserve(RectTransform icon)
+                {
+                    if (!icon || !icon.gameObject.activeInHierarchy)
+                        return;
+                    float left = LeftEdge(row, icon);
+                    float right = RightEdge(row, icon);
+                    if (right <= area.xMin || left >= area.xMax)
+                        return;
+                    if ((left + right) / 2f < row.rect.center.x)
+                        area.xMin = Mathf.Max(area.xMin, right + 4f);
+                    else
+                        area.xMax = Mathf.Min(area.xMax, left - 4f);
+                }
+                Reserve(firstIcon);
+                Reserve(secondIcon);
+                var box = graphic.rectTransform;
+                var minimum = box.InverseTransformPoint(row.TransformPoint(area.min));
+                var maximum = box.InverseTransformPoint(row.TransformPoint(area.max));
+                return Rect.MinMaxRect(minimum.x, minimum.y, maximum.x, maximum.y);
+            }
+
+            private void LateUpdate()
+            {
+                // The stock layout group and size fitter drive the label's rect after text updates.
+                if (row && CaptionLane() != painted)
+                    graphic.SetVerticesDirty();
+            }
+
+            public override void ModifyMesh(VertexHelper vertices)
+            {
+                if (!IsActive() || !row || vertices.currentVertCount == 0)
+                    return;
+                painted = CaptionLane();
+                if (painted.width <= 0f || painted.height <= 0f)
+                    return;
+                var min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
+                var max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
+                var vertex = default(UIVertex);
+                for (int i = 0; i < vertices.currentVertCount; i++)
+                {
+                    vertices.PopulateUIVertex(ref vertex, i);
+                    min = Vector2.Min(min, vertex.position);
+                    max = Vector2.Max(max, vertex.position);
+                }
+                var size = max - min;
+                if (size.x <= 0f || size.y <= 0f)
+                    return;
+                float scale = Mathf.Min(1f, painted.width / size.x, painted.height / size.y);
+                float leftEdge = Mathf.Clamp(min.x, painted.xMin, painted.xMax - size.x * scale);
+                float bottomEdge = painted.center.y - size.y * scale / 2f;
+                for (int i = 0; i < vertices.currentVertCount; i++)
+                {
+                    vertices.PopulateUIVertex(ref vertex, i);
+                    vertex.position.x = leftEdge + (vertex.position.x - min.x) * scale;
+                    vertex.position.y = bottomEdge + (vertex.position.y - min.y) * scale;
+                    vertices.SetUIVertex(vertex, i);
+                }
+            }
         }
 
         internal static void FitControl(Text label) =>

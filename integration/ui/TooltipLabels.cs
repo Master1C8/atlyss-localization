@@ -4,6 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
+using UnityEngine;
 using UnityEngine.UI;
 
 namespace VNRevival.Atlyss
@@ -89,15 +90,21 @@ namespace VNRevival.Atlyss
                 quantity <= 1 ? key : key + "_MULTIPLE", total, each);
         }
 
-        private static void WeaponType(object __0, object __1, bool ____isGambleItem, Text ____equipToolTipType)
+        private static void WeaponType(object __0, object __1, bool ____isGambleItem, Text ____equipToolTipType,
+            GameObject ____damageTypeIconParent, GameObject ____weaponTypeIconObject)
         {
             // The loader refreshes this caption even when the stock tooltip paint is throttled.
             if (!Alive(__0) || __1 == null || ____isGambleItem || !weaponType.DeclaringType.IsInstanceOfType(__0))
                 return;
             var type = weaponType.GetValue(__0);
             if (Alive(type) && weaponTag.GetValue(type) is string name && name.Length > 0)
+            {
                 Display(____equipToolTipType, "VNREVIVAL_TOOLTIP_WEAPON_TYPE", Translate("WEAPON_TYPE_", name),
                     Translate("DAMAGE_TYPE_", combatType.GetValue(type).ToString()));
+                ScreenTextLayout.FitEquipmentType(____equipToolTipType,
+                    ____damageTypeIconParent ? ____damageTypeIconParent.transform as RectTransform : null,
+                    ____weaponTypeIconObject ? ____weaponTypeIconObject.transform as RectTransform : null);
+            }
         }
 
         private static void SkillType(object __instance, UnityEngine.GameObject ____skillScaleTypeTabObject,

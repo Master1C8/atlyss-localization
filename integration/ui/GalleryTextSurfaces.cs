@@ -37,6 +37,7 @@ namespace VNRevival.Atlyss
                     case "_chatbox_inputField":
                     case "Canvas_ServerConsole":
                     case "_dolly_storageBox":
+                    case "dolly_errorPrompt":
                     case "_dolly_storeBox":
                     case "_sellPromptWindow":
                     case "_dolly_questBox":

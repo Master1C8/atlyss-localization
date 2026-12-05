@@ -24,6 +24,8 @@ namespace VNRevival.Atlyss
         private static readonly Regex LevelRange = new Regex(
             @"\(LV[ \u00a0]+[0-9]+[ \u00a0]*[-–][ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*[-–][ \u00a0]*[0-9]+",
             RegexOptions.CultureInvariant);
+        private static readonly Regex DialogueLatinUtterance = new Regex(
+            @"\b[A-Za-z]+(?:, [A-Za-z]+)+[!?]", RegexOptions.CultureInvariant);
         private static readonly Regex HostConsolePeer = new Regex(
             @"^(\[[^\r\n]+\]) (.+) (\[[0-9.,]+ms\]) *$", RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
@@ -161,8 +163,11 @@ namespace VNRevival.Atlyss
                 {
                     var display = LeftToRightToken.Replace(value, match =>
                         "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");
-                    if (label.name.StartsWith("_buttonText_enterDungeon_", StringComparison.Ordinal))
+                    if (label.name.StartsWith("_buttonText_enterDungeon_", StringComparison.Ordinal)
+                        || (label.name == "_statDisplayTag" && label.transform.parent?.name == "_tab_equipStats"))
                         display = LevelRange.Replace(display, match => "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");
+                    if (label.name == "_dialogText" && label.transform.parent?.name == "_dolly_dialogBox")
+                        display = DialogueLatinUtterance.Replace(display, match => "\u2066" + match.Value + "\u2069");
                     var version = Application.version;
                     if (label.name == "_gameVersionText" && label.transform.parent?.name == "_backdrop_escapeMenu"
                         && !string.IsNullOrEmpty(version) && display.EndsWith(" " + version, StringComparison.Ordinal))
