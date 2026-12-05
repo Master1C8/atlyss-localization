@@ -18,7 +18,6 @@ namespace VNRevival.Atlyss
         private static FieldInfo nameInput, raceDescription, skillDescription, createButton;
         private static FieldInfo skillName, skillRank, skillbookHeader;
         private static FieldInfo mapCaption, mapClock;
-        private static FieldInfo portalMap, portalCaption;
         private static FieldInfo mapBanner, mapBannerName, mapBannerZone, arenaFlagCaption;
         private static FieldInfo mainPlayer, playerCondition, playerZoneType;
         private static readonly string[] MapZoneKeys =
@@ -145,13 +144,7 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(hud, "Handle_InGameUI"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitMapCaption))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
-            var portal = AccessTools.TypeByName("WorldPortalManager");
-            var destination = AccessTools.Field(portal, "_selectedWorldPortalEntry").FieldType;
-            portalMap = AccessTools.Field(destination, "_scriptMapData");
-            portalCaption = AccessTools.Field(portalMap.FieldType, "_mapCaptionTitle");
-            harmony.Patch(AccessTools.DeclaredMethod(portal, "Update"),
-                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(LocalizePortalDestination))
-                { after = new[] { "org.sallys-workshop.localyssation" } });
+            RussianLocationNames.Register(harmony, hud, player);
             var chat = AccessTools.TypeByName("ChatBehaviour");
             chatAssets = AccessTools.Field(chat, "_chatAssets");
             gameFeed = AccessTools.Field(chatAssets.FieldType, "_gameLogicText");
@@ -1376,22 +1369,6 @@ namespace VNRevival.Atlyss
                 ____equipTabHeader.text = translated;
         }
 
-        private static void LocalizePortalDestination(bool ____isOpen, UnityEngine.Object ____selectedWorldPortalEntry,
-            Text ____mapEntryHeaderText)
-        {
-            var language = LanguageManager.CurrentLanguage;
-            if (!____isOpen || language?.info.code != "ru-vnrevival" || !____selectedWorldPortalEntry
-                || !____mapEntryHeaderText || !(portalMap.GetValue(____selectedWorldPortalEntry) is UnityEngine.Object map)
-                || !map || !(portalCaption.GetValue(map) is string stock) || stock.Length == 0)
-                return;
-
-            var current = ____mapEntryHeaderText.text;
-            bool decorated = current == " - " + stock + " -";
-            if ((current == stock || decorated)
-                && language.TryGetString("MAP_NAME_" + KeyUtil.Normalize(stock), out var translated))
-                ____mapEntryHeaderText.text = decorated ? " - " + translated + " -" : translated;
-        }
-
         private static void FitMapCaption(object __instance)
         {
             if (arenaFlagCaption.GetValue(__instance) is Text flag && flag.isActiveAndEnabled
@@ -1405,10 +1382,12 @@ namespace VNRevival.Atlyss
                 BoundedInkLabels.GetValue(flag, _ => new object());
                 FitBoundedBox(flag, bannerField, area, 24);
             }
-            if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
-                return;
             var language = LanguageManager.CurrentLanguage;
             var name = mapCaption.GetValue(__instance) as TMP_Text;
+            var player = mainPlayer.GetValue(null) as Component;
+            RussianLocationNames.ApplyHud(language, __instance, player, name);
+            if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
+                return;
             if (name && name.canvas && name.rectTransform.parent is RectTransform card
                 && card.Find("_dayNightPendulum") is RectTransform clockIcon)
             {
@@ -1427,7 +1406,7 @@ namespace VNRevival.Atlyss
                 || locale == "ja-vnrevival" || locale == "ko-vnrevival"
                 || locale == "zh-vnrevival" || locale == "zh-TW-vnrevival";
             FitCaption(name, PreferBundledFont(clock.font), legacyMap, true);
-            if (language == null || !name || !(mainPlayer.GetValue(null) is Component player) || !player
+            if (language == null || !name || !player
                 || !(mapBanner.GetValue(__instance) is CanvasGroup banner) || !banner)
                 return;
             bool show = playerCondition.GetValue(player)?.ToString() != "DEAD";

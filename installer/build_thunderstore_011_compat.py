@@ -96,6 +96,12 @@ def build(base, engine, adapter, output):
         "VNREVIVAL_HOMEBREWERY_SHOW_ITEM": "Показать",
         "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP": "Лавка Homebrewery?",
         "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE": "Азартная лавка?",
+        "MAP_REGION_TAG_CRESCENT_COVE": "Полулунная бухта",
+        "MAP_REGION_TAG_CRESCENT_GROVE": "Полулунная роща",
+        "MAP_REGION_TAG_AMMAGONS_HUT": "Хижина Аммагона",
+        "MAP_REGION_TAG_REDWOUD": "Редвуд",
+        "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Часовня старейшин",
+        "MAP_REGION_TAG_SANCTUM_CATACOMBS": "Катакомбы Санктума",
     }
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
