@@ -10,10 +10,13 @@ namespace VNRevival.Atlyss
 {
     internal static class QuestDetailsText
     {
-        private static FieldInfo header, summary, errands, currency, questName, level, reward;
+        private static FieldInfo header, summary, errands, currency, experience, questName, description, level, reward;
         private static readonly Regex ProgressCounter = new Regex(@"\([0-9]+ */ *[0-9]+\)", RegexOptions.CultureInvariant);
         private static readonly Regex StockExperience = new Regex(@"\AEXP ([0-9]+) / ([0-9]+) \(([^\r\n()]+)%\)\z",
             RegexOptions.CultureInvariant);
+        private static readonly Regex StockQuestLog = new Regex(@"\AQuest Log \(([0-9]+) / ([0-9]+)\)\z", RegexOptions.CultureInvariant);
+        private static readonly Regex StockCompleted = new Regex(@"\ACompleted Quests: ([0-9]+)\z", RegexOptions.CultureInvariant);
+        private static readonly Regex StockRewardExperience = new Regex(@"\A([0-9]+) exp\z", RegexOptions.CultureInvariant);
         private static FieldInfo mainPlayer, playerQuesting, gameManager, statLogics, currencyName;
         private static MethodInfo isLocked;
 
@@ -27,7 +30,9 @@ namespace VNRevival.Atlyss
             summary = AccessTools.Field(menu, "_questSummaryText");
             errands = AccessTools.Field(menu, "_questErrandsText");
             currency = AccessTools.Field(menu, "_rewardsPanelText_currency");
+            experience = AccessTools.Field(menu, "_rewardsPanelText_experience");
             questName = AccessTools.Field(quest, "_questName");
+            description = AccessTools.Field(quest, "_questDescription");
             level = AccessTools.Field(quest, "_questLevel");
             reward = AccessTools.Field(quest, "_questCurrencyReward");
             mainPlayer = AccessTools.Field(player, "_mainPlayer");
@@ -42,10 +47,34 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(menu, "Handle_QuestProgressTracking"),
                 postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(KeepProgressTogether))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+            harmony.Patch(AccessTools.DeclaredMethod(menu, "Handle_CellUpdate"),
+                postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeQuestCounters))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
             var selector = AccessTools.TypeByName("QuestSelectionManager");
             harmony.Patch(AccessTools.DeclaredMethod(selector, "Handle_QuestSelector"),
                 postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeSelectorExperience))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+        }
+
+        private static void LocalizeQuestCounters(Text ____questLogCounterText, Text ____finishedQuestCounterText)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (language?.info.code != "ru-vnrevival")
+                return;
+            LocalizeCounter(language, ____questLogCounterText, StockQuestLog, "FORMAT_QUEST_MENU_CELL_QUEST_LOG_COUNTER");
+            LocalizeCounter(language, ____finishedQuestCounterText, StockCompleted, "FORMAT_QUEST_MENU_CELL_FINISHED_QUEST_COUNTER");
+        }
+
+        private static void LocalizeCounter(Language language, Text label, Regex stock, string key)
+        {
+            if (!label || string.IsNullOrEmpty(label.text))
+                return;
+            var match = stock.Match(label.text);
+            if (!match.Success || !language.TryGetString(key, out var format))
+                return;
+            label.text = match.Groups.Count == 2
+                ? Format(label.text, format, match.Groups[1].Value)
+                : Format(label.text, format, match.Groups[1].Value, match.Groups[2].Value);
         }
 
         private static void LocalizeSelectorExperience(Text ____text_experienceCounter)
@@ -101,6 +130,15 @@ namespace VNRevival.Atlyss
                     label.text = locked;
                 return;
             }
+            if (language.info.code == "ru-vnrevival")
+            {
+                if (!string.IsNullOrEmpty(name) && summary.GetValue(__instance) is Text label && label
+                    && label.text == description.GetValue(quest) as string
+                    && language.TryGetString("QUEST_" + KeyUtil.Normalize(name) + "_DESCRIPTION", out var translated))
+                    label.text = translated;
+                LocalizeCounter(language, experience.GetValue(__instance) as Text, StockRewardExperience,
+                    "FORMAT_QUEST_MENU_CELL_REWARD_EXP");
+            }
             if (!(reward.GetValue(quest) is int amount) || amount <= 0
                 || !(currency.GetValue(__instance) is Text rewardLabel) || !rewardLabel
                 || !(gameManager.GetValue(null) is UnityEngine.Object manager) || !manager
@@ -112,11 +150,11 @@ namespace VNRevival.Atlyss
             rewardLabel.text = Format(rewardLabel.text, format, amount, CurrencyDisplay.CountedName(language, unit, amount));
         }
 
-        internal static string Format(string current, string template, object first, object second)
+        internal static string Format(string current, string template, params object[] arguments)
         {
             try
             {
-                return string.Format(template, first, second);
+                return string.Format(template, arguments);
             }
             catch (FormatException)
             {

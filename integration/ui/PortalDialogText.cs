@@ -45,7 +45,7 @@ namespace VNRevival.Atlyss
             buttons = AccessTools.Field(manager, "_selectionButtons");
             routes = rows.ToDictionary(row => row.objectName, StringComparer.Ordinal);
             const string loader = "org.sallys-workshop.localyssation";
-            SkritDialogText.Register(harmony, manager, branch, dialog, selection, loader);
+            ScriptedDialogText.Register(harmony, manager, branch, dialog, selection, loader);
             harmony.Patch(AccessTools.DeclaredMethod(manager, "Start_Dialog", new[] { branch, trigger }),
                 transpiler: new HarmonyMethod(typeof(PortalDialogText), nameof(SentenceQueue)) { after = new[] { loader } });
             harmony.Patch(AccessTools.DeclaredMethod(manager, "Create_DialogSelectionButton",
@@ -98,8 +98,8 @@ namespace VNRevival.Atlyss
         private static string Prompt(string original, object manager, object branch, Component trigger)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (SkritDialogText.TrySentence(language, manager, branch, original, out var skrit))
-                return skrit;
+            if (ScriptedDialogText.TrySentence(language, manager, branch, original, out var scripted))
+                return scripted;
             return original == "Where to?" && language != null && Match(trigger, branch, out var row, out _)
                 && language.TryGetString(row.prompt, out var text) ? text : original;
         }
@@ -109,7 +109,7 @@ namespace VNRevival.Atlyss
             var language = LanguageManager.CurrentLanguage;
             if (language?.info.code == "ru-vnrevival" && buttons.GetValue(__instance) is IList visible
                 && __0 >= 0 && __0 == visible.Count - 1 && visible[__0] is Button option && option)
-                SkritDialogText.ApplyChoice(language, __instance, __0, __1, option.GetComponentInChildren<Text>());
+                ScriptedDialogText.ApplyChoice(language, __instance, __0, __1, option.GetComponentInChildren<Text>());
             if (language == null || __0 != 0 || !(activeTrigger.GetValue(__instance) is Component trigger)
                 || !trigger || !Match(trigger, localBranch.GetValue(trigger), out var row, out var choice)
                 || !ReferenceEquals(__1, choice) || !language.TryGetString(row.cancel, out var text)
