@@ -18,6 +18,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo nameInput, raceDescription, skillDescription, createButton;
         private static FieldInfo skillName, skillRank, skillbookHeader;
         private static FieldInfo mapCaption, mapClock;
+        private static FieldInfo portalMap, portalCaption;
         private static FieldInfo mapBanner, mapBannerName, mapBannerZone, arenaFlagCaption;
         private static FieldInfo mainPlayer, playerCondition, playerZoneType;
         private static readonly string[] MapZoneKeys =
@@ -139,6 +140,13 @@ namespace VNRevival.Atlyss
             playerZoneType = AccessTools.Field(player, "_playerZoneType");
             harmony.Patch(AccessTools.DeclaredMethod(hud, "Handle_InGameUI"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitMapCaption))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
+            var portal = AccessTools.TypeByName("WorldPortalManager");
+            var destination = AccessTools.Field(portal, "_selectedWorldPortalEntry").FieldType;
+            portalMap = AccessTools.Field(destination, "_scriptMapData");
+            portalCaption = AccessTools.Field(portalMap.FieldType, "_mapCaptionTitle");
+            harmony.Patch(AccessTools.DeclaredMethod(portal, "Update"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(LocalizePortalDestination))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
             var chat = AccessTools.TypeByName("ChatBehaviour");
             chatAssets = AccessTools.Field(chat, "_chatAssets");
@@ -1347,6 +1355,22 @@ namespace VNRevival.Atlyss
                 caption.text = localized;
             var needsLegacy = NeedsComplexCaption(language.info.code);
             FitCaption(caption, needsLegacy ? PreferBundledFont(header.font) : header.font, needsLegacy, false);
+        }
+
+        private static void LocalizePortalDestination(bool ____isOpen, UnityEngine.Object ____selectedWorldPortalEntry,
+            Text ____mapEntryHeaderText)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (!____isOpen || language?.info.code != "ru-vnrevival" || !____selectedWorldPortalEntry
+                || !____mapEntryHeaderText || !(portalMap.GetValue(____selectedWorldPortalEntry) is UnityEngine.Object map)
+                || !map || !(portalCaption.GetValue(map) is string stock) || stock.Length == 0)
+                return;
+
+            var current = ____mapEntryHeaderText.text;
+            bool decorated = current == " - " + stock + " -";
+            if ((current == stock || decorated)
+                && language.TryGetString("MAP_NAME_" + KeyUtil.Normalize(stock), out var translated))
+                ____mapEntryHeaderText.text = decorated ? " - " + translated + " -" : translated;
         }
 
         private static void FitMapCaption(object __instance)
