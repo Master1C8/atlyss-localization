@@ -31,6 +31,9 @@ namespace VNRevival.Atlyss
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
             new ConditionalWeakTable<Text, RenderedLabel>();
 
+        private static readonly ConditionalWeakTable<Text, TextGenerator> DialogueLines =
+            new ConditionalWeakTable<Text, TextGenerator>();
+
         internal static void Register(Harmony harmony, string directory, Action<string> warn)
         {
             var library = Path.Combine(directory, "libfribidi-0.dll");
@@ -90,21 +93,58 @@ namespace VNRevival.Atlyss
             var code = SettingsTextLayout.ScriptForPickerLabel(__instance) ?? LanguageManager.CurrentLanguage?.info.code;
             bool consoleHistory = __instance.name == "_text_consoleTextField"
                 && __instance.transform.parent?.name == "Content";
-            if ((!IsLocale(code) && !consoleHistory) || !NativeVisualOrder.ContainsRightToLeft(logical)
-                || !__instance.font || !IsScoped(__instance))
+            bool rightToLeft = (IsLocale(code) || consoleHistory) && NativeVisualOrder.ContainsRightToLeft(logical);
+            bool eastAsianDialogue = __instance.name == "_dialogText" && __instance.transform.parent?.name == "_dolly_dialogBox"
+                && (code == "zh-vnrevival" || code == "zh-TW-vnrevival" || code == "ja-vnrevival" || code == "ko-vnrevival");
+            if ((!rightToLeft && !eastAsianDialogue) || !__instance.font || !IsScoped(__instance))
                 return;
-            var visual = Cache.GetValue(__instance, _ => new RenderedLabel()).Apply(__instance, logical, consoleHistory);
+            var visual = rightToLeft
+                ? Cache.GetValue(__instance, _ => new RenderedLabel()).Apply(__instance, logical, consoleHistory)
+                : KeepDialoguePunctuationTogether(__instance, logical);
             if (visual == null)
                 return;
             var fontData = fontDataField.GetValue(__instance);
             var alignment = __instance.alignment;
             __state = new RenderState { text = logical, fontData = fontData, alignment = alignment };
             textField.SetValue(__instance, visual);
-            if ((__instance.GetComponentInParent(itemTooltip) || GalleryTextSurfaces.IsTooltip(__instance.transform)
+            if (rightToLeft && (__instance.GetComponentInParent(itemTooltip) || GalleryTextSurfaces.IsTooltip(__instance.transform)
                     || GalleryTextSurfaces.IsParagraph(__instance.transform)
                     || ScreenTextLayout.IsCreationProse(__instance))
                 && (int)alignment % 3 == 0)
                 alignmentField.SetValue(fontData, (TextAnchor)((int)alignment + 2));
+        }
+
+        private static string KeepDialoguePunctuationTogether(Text label, string caption)
+        {
+            const string Closing = "、。，．！？：；）］｝〉》」』】〕〗〙〛….,!?)]}";
+            if (string.IsNullOrEmpty(caption) || caption.IndexOf('<') >= 0
+                || label.horizontalOverflow != HorizontalWrapMode.Wrap)
+                return null;
+            var measure = DialogueLines.GetValue(label, _ => new TextGenerator());
+            if (!measure.Populate(caption, label.GetGenerationSettings(label.rectTransform.rect.size)))
+                return null;
+            StringBuilder display = null;
+            var lines = measure.lines;
+            for (int i = lines.Count - 1; i > 0; i--)
+            {
+                int start = lines[i].startCharIdx;
+                if (start <= 0 || start >= caption.Length || Closing.IndexOf(caption[start]) < 0
+                    || char.IsWhiteSpace(caption[start - 1]))
+                    continue;
+                int previous = lines[i - 1].startCharIdx;
+                int split = start - 1;
+                while (split > previous && Closing.IndexOf(caption[split]) >= 0)
+                    split--;
+                if (char.IsLowSurrogate(caption[split]))
+                    split--;
+                if (split <= previous || char.IsWhiteSpace(caption[split]))
+                    continue;
+                if (display == null)
+                    display = new StringBuilder(caption);
+                display.Insert(split, '\n');
+            }
+            // The dialog controller compares its original string while the typewriter runs.
+            return display?.ToString();
         }
 
         private static Exception AfterRender(Text __instance, RenderState __state, Exception __exception)
