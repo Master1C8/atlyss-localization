@@ -23,8 +23,6 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, CachedLayout>();
         private static readonly ConditionalWeakTable<Text, object> VectorMaterial =
             new ConditionalWeakTable<Text, object>();
-        private static readonly ConditionalWeakTable<Text, Shadow> SuppressedJournalShadows =
-            new ConditionalWeakTable<Text, Shadow>();
 
         internal static void Register(Harmony harmony, string directory, Dictionary<string, string> lineBreaks,
             Action<string> warn)
@@ -41,6 +39,8 @@ namespace VNRevival.Atlyss
                 hindi = ComplexScriptFont.Open(native, Path.Combine(directory, "NotoSansDevanagari-Regular.ttf"));
                 harmony.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new[] { typeof(VertexHelper) }),
                     prefix: new HarmonyMethod(typeof(ComplexScriptText), nameof(Populate)));
+                harmony.Patch(AccessTools.DeclaredMethod(typeof(Shadow), nameof(Shadow.ModifyMesh), new[] { typeof(VertexHelper) }),
+                    prefix: new HarmonyMethod(typeof(ComplexScriptText), nameof(FitsShadowBudget)));
                 harmony.Patch(AccessTools.PropertyGetter(typeof(Text), nameof(Text.mainTexture)),
                     postfix: new HarmonyMethod(typeof(ComplexScriptText), nameof(UseSolidMaterial)));
                 harmony.Patch(AccessTools.PropertyGetter(typeof(Text), nameof(Text.preferredWidth)),
@@ -146,7 +146,6 @@ namespace VNRevival.Atlyss
             var layout = Get(__instance);
             if (layout == null)
             {
-                RestoreJournalShadow(__instance);
                 if (VectorMaterial.Remove(__instance))
                     __instance.canvasRenderer.SetTexture(__instance.mainTexture);
                 return true;
@@ -162,8 +161,7 @@ namespace VNRevival.Atlyss
             float top = rect.yMax - (rect.height - layout.Height) * vertical / 2f;
             var vertex = UIVertex.simpleVert;
             vertex.uv0 = new Vector4(0.5f, 0.5f, 0f, 0f);
-            bool journalSummary = __instance.name == "_text_questSummary"
-                && __instance.transform.parent?.name == "_scrollContent_questInfo";
+            bool needsIndexedGeometry = UsesIndexedGeometry(__instance);
             foreach (var line in layout.Lines)
             {
                 float left = rect.xMin + (rect.width - line.Width) * horizontal / 2f;
@@ -187,7 +185,7 @@ namespace VNRevival.Atlyss
                         }
 
                         int start = toFill.currentVertCount;
-                        if (journalSummary)
+                        if (needsIndexedGeometry)
                         {
                             var outline = cluster.Font.Indexed(glyph.Index);
                             foreach (var point in outline.Points)
@@ -209,28 +207,23 @@ namespace VNRevival.Atlyss
                 }
                 top -= line.Height;
             }
-            if (journalSummary)
-            {
-                // Unity's Shadow expands indexed triangles into a duplicated vertex stream.
-                if (toFill.currentIndexCount < 32500)
-                    RestoreJournalShadow(__instance);
-                else if (__instance.GetComponent<Shadow>() is Shadow shadow && shadow.enabled)
-                {
-                    SuppressedJournalShadows.GetValue(__instance, _ => shadow);
-                    shadow.enabled = false;
-                }
-            }
             return false;
         }
 
-        private static void RestoreJournalShadow(Text label)
+        private static bool UsesIndexedGeometry(Text label)
         {
-            if (!SuppressedJournalShadows.TryGetValue(label, out var shadow))
-                return;
-            SuppressedJournalShadows.Remove(label);
-            if (shadow)
-                shadow.enabled = true;
+            string parentName = label.transform.parent?.name;
+            return (label.name == "_text_questSummary" && parentName == "_scrollContent_questInfo")
+                || (label.name == "_text_netplayDisclaimerDescriptor" && parentName == "_dolly_netplayDisclaimer");
         }
+
+        // Unity's Shadow emits two expanded triangle streams. Skip that pass
+        // for large shaped paragraphs without invalidating the active rebuild.
+        private static bool FitsShadowBudget(Shadow __instance, VertexHelper __0) =>
+            __0.currentIndexCount < 32500
+            || !__instance.TryGetComponent<Text>(out var label)
+            || !VectorMaterial.TryGetValue(label, out _)
+            || !UsesIndexedGeometry(label);
 
         private sealed class CachedLayout
         {
