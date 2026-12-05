@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add VN Revival release provenance to the verified Thunderstore 0.1.1 package."""
+"""Add VN Revival release provenance to the verified Thunderstore 0.1.3 package."""
 
 import argparse
 import hashlib
@@ -10,9 +10,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/Master1C8/atlyss-localization"
-VERSION = "0.1.1"
-INPUT_SHA256 = "b03d0d07b36e74d77cc20138a6e81a931a4ac47478af9511a66006dfa1c0c4d9"
-RUNTIME_COMMIT = "5d19fa274eb9ea6c1d8b58d237c1f65b79b472bd"
+VERSION = "0.1.3"
+INPUT_SHA256 = "57c18fa652a9ffa2b457345ec9ffd148a99da0e036ae4c40771bddbdb11c543e"
+RUNTIME_COMMIT = "2cd4af0b818cc85b744c59c27c1b43f874a36536"
 PROVENANCE_NAME = "vnrevival-release.json"
 
 
