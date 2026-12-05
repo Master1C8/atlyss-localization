@@ -213,14 +213,12 @@ namespace VNRevival.Atlyss
                 FitBoundedBox(text, parent, lane, 18);
                 return;
             }
-            if (parent.parent?.name == "_tab_equipStats" && text.name.StartsWith("_statCell_", StringComparison.Ordinal)
+            if (parent.parent?.name == "_tab_equipStats" && parent.parent.parent is RectTransform statPanel
+                && statPanel.name == "_itemToolTipBase" && text.name.StartsWith("_statCell_", StringComparison.Ordinal)
                 && text.name.EndsWith("Tag", StringComparison.Ordinal)
-                && parent.Find(text.name.Substring(0, text.name.Length - 3) + "Counter"))
+                && parent.Find(text.name.Substring(0, text.name.Length - 3) + "Counter") is RectTransform statValue)
             {
-                // The stock row is a zero-size anchor. Its two children have independent fields.
-                BoundedInkLabels.GetValue(text, _ => new object());
-                // Its height is driven by the caption, so feeding that height back into font fitting collapses the row.
-                FitControl(text);
+                FitEquipmentStat(text, parent, statPanel, statValue);
                 return;
             }
             if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
@@ -1607,6 +1605,29 @@ namespace VNRevival.Atlyss
                 return;
             var effect = label.GetComponent<ControlCaptionInk>() ?? label.gameObject.AddComponent<ControlCaptionInk>();
             effect.Configure(row, damageIcon, weaponIcon);
+        }
+
+        private static void FitEquipmentStat(Text label, RectTransform row, RectTransform panel, RectTransform value)
+        {
+            // The row is a zero-size anchor. Use the tooltip backdrop for the width
+            // while retaining the stock icon clearance and the value's own field.
+            var caption = label.rectTransform;
+            float left = LeftEdge(row, caption);
+            float valueShift = RightEdge(row, panel) - 10f - RightEdge(row, value);
+            float right = LeftEdge(row, value) + valueShift - 6f;
+            if (panel.rect.width > 0f && right > left && caption.localScale.x > 0f)
+            {
+                if (Mathf.Abs(valueShift) > .01f)
+                    value.anchoredPosition += new Vector2(valueShift, 0f);
+                float width = (right - left) / caption.localScale.x;
+                if (Mathf.Abs(caption.rect.width - width) > .01f)
+                {
+                    caption.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
+                    caption.anchoredPosition += new Vector2(left - LeftEdge(row, caption), 0f);
+                }
+            }
+            BoundedInkLabels.GetValue(label, _ => new object());
+            FitControl(label);
         }
 
         private sealed class ControlCaptionInk : BaseMeshEffect
