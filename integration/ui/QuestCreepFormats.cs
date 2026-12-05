@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Reflection;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
@@ -12,10 +13,13 @@ namespace VNRevival.Atlyss
     {
         private static FieldInfo currentPlayer, playerQuesting, progressList, progressTag, killCounts;
         private static FieldInfo trackerQuest, trackerIndex, trackerLabel, questName, objective, itemRequirements;
+        private static FieldInfo itemAsset, itemName, requiredItems, itemCounts, triggerPrefix, triggerSuffix;
         private static FieldInfo creepRequirements, creepAsset, creepName, requiredKills, manager, settings, hide;
         private static FieldInfo triggerRequirements, requiredTriggers, triggerCounts;
         private static FieldInfo trackerTitle, questComplete, returnMessage;
         private static MethodInfo locateQuest, originalCreepLabel;
+        private static readonly Regex StockProgressNote = new Regex(@"\A(.+): \(([0-9]+) / ([0-9]+)\)\z",
+            RegexOptions.CultureInvariant);
 
         internal static void Register(Harmony harmony)
         {
@@ -39,13 +43,21 @@ namespace VNRevival.Atlyss
             returnMessage = AccessTools.Field(trackerQuest.FieldType, "_questCompleteReturnMessage");
             objective = AccessTools.Field(trackerQuest.FieldType, "_questObjective");
             itemRequirements = AccessTools.Field(objective.FieldType, "_questItemRequirements");
+            var itemRequirement = itemRequirements.FieldType.GetElementType();
+            itemAsset = AccessTools.Field(itemRequirement, "_questItem");
+            itemName = AccessTools.Field(itemAsset.FieldType, "_itemName");
+            requiredItems = AccessTools.Field(itemRequirement, "_itemsNeeded");
+            itemCounts = AccessTools.Field(progress, "_itemProgressValues");
             creepRequirements = AccessTools.Field(objective.FieldType, "_questCreepRequirements");
             var requirement = creepRequirements.FieldType.GetElementType();
             creepAsset = AccessTools.Field(requirement, "_questCreep");
             creepName = AccessTools.Field(creepAsset.FieldType, "_creepName");
             requiredKills = AccessTools.Field(requirement, "_creepsKilled");
             triggerRequirements = AccessTools.Field(objective.FieldType, "_questTriggerRequirements");
-            requiredTriggers = AccessTools.Field(triggerRequirements.FieldType.GetElementType(), "_triggerEmitsNeeded");
+            var triggerRequirement = triggerRequirements.FieldType.GetElementType();
+            requiredTriggers = AccessTools.Field(triggerRequirement, "_triggerEmitsNeeded");
+            triggerPrefix = AccessTools.Field(triggerRequirement, "_prefix");
+            triggerSuffix = AccessTools.Field(triggerRequirement, "_suffix");
             triggerCounts = AccessTools.Field(progress, "_triggerProgressValues");
             manager = AccessTools.Field(gameManager, "_current");
             locateQuest = AccessTools.DeclaredMethod(gameManager, "Locate_Quest", new[] { typeof(string) });
@@ -100,6 +112,8 @@ namespace VNRevival.Atlyss
             var lines = label.text.Split('\n');
             if (lines.Length < items.Length + creeps.Length)
                 return;
+            if (language.info.code == "ru-vnrevival")
+                RebindItemLines(language, progress, items, lines);
             for (var i = 0; i < creeps.Length; i++)
             {
                 var requirement = creeps.GetValue(i);
@@ -127,18 +141,41 @@ namespace VNRevival.Atlyss
                     lines[line] = color + translated + "</color>";
             }
             RebindTriggerLines(language, goals, progress, items.Length + creeps.Length, lines);
-            if (language.info.code == "ru-vnrevival")
-                RebindRussianTrackerText(language, __instance, quest, progress, lines);
             var text = string.Join("\n", lines);
+            if (language.info.code == "ru-vnrevival")
+                text = RebindRussianTrackerText(language, __instance, quest, progress, text);
             if (label.text != text)
                 label.text = text;
         }
 
-        private static void RebindRussianTrackerText(Language language, object tracker, object quest, object progress, string[] lines)
+        private static string ItemName(object requirement) =>
+            itemAsset.GetValue(requirement) is object item && IsLive(item) ? itemName.GetValue(item) as string : null;
+
+        private static void RebindItemLines(Language language, object progress, Array items, string[] lines)
+        {
+            if (itemCounts.GetValue(progress) is not int[] counts || counts.Length != items.Length
+                || !language.TryGetString("FORMAT_QUEST_PROGRESS", out var format))
+                return;
+            for (int i = 0; i < items.Length; i++)
+            {
+                var requirement = items.GetValue(i);
+                var name = ItemName(requirement);
+                int required = (int)requiredItems.GetValue(requirement);
+                var color = counts[i] < required ? "<color=white>" : "<color=lime>";
+                if (string.IsNullOrEmpty(name) || lines[i] != color + name + $": ({counts[i]} / {required})</color>"
+                    || !language.TryGetString("ITEM_" + KeyUtil.Normalize(name) + "_NAME", out var localized))
+                    continue;
+                var translated = Render(format, localized, counts[i], required);
+                if (translated != null)
+                    lines[i] = color + translated + "</color>";
+            }
+        }
+
+        private static string RebindRussianTrackerText(Language language, object tracker, object quest, object progress, string text)
         {
             var name = (string)questName.GetValue(quest);
             if (string.IsNullOrEmpty(name))
-                return;
+                return text;
 
             var key = "QUEST_" + KeyUtil.Normalize(name);
             if (trackerTitle.GetValue(tracker) is Text title && title
@@ -150,11 +187,10 @@ namespace VNRevival.Atlyss
                     title.text = "<color=cyan>" + localizedTitle + "</color>";
             }
 
-            if ((bool)questComplete.GetValue(progress)
-                && returnMessage.GetValue(quest) is string stock && stock.Length > 0
-                && lines[lines.Length - 1] == stock
-                && language.TryGetString(key + "_COMPLETE_RETURN_MESSAGE_TRACK", out var localizedReturn))
-                lines[lines.Length - 1] = localizedReturn;
+            if (!(bool)questComplete.GetValue(progress) || returnMessage.GetValue(quest) is not string stock
+                || stock.Length == 0 || !language.TryGetString(key + "_COMPLETE_RETURN_MESSAGE_TRACK", out var localizedReturn))
+                return text;
+            return QuestDetailsText.ReplaceReturnSuffix(text, stock, localizedReturn);
         }
 
         private static void RebindTriggerLines(Language language, object goals, object progress, int first, string[] lines)
@@ -190,8 +226,13 @@ namespace VNRevival.Atlyss
                 || progress == null || !IsLive(gameManager) || !(progressTag.GetValue(progress) is string tag))
                 return;
             var quest = locateQuest.Invoke(gameManager, new object[] { tag });
-            if (!TryRequirements(quest, progress, out _, out var creeps, out var kills))
+            if (!TryRequirements(quest, progress, out var goals, out var creeps, out var kills))
                 return;
+            if (language.info.code == "ru-vnrevival" && TryProgressNote(language, goals, __0, out var translatedNote))
+            {
+                __0 = translatedNote;
+                return;
+            }
             string selected = null;
             var progressFormat = Localyssation.Localyssation.GetString("FORMAT_QUEST_PROGRESS");
             for (var i = 0; i < creeps.Length; i++)
@@ -214,6 +255,41 @@ namespace VNRevival.Atlyss
             }
             if (selected != null)
                 __0 = selected;
+        }
+
+        private static bool TryProgressNote(Language language, object goals, string stock, out string translated)
+        {
+            translated = null;
+            if (string.IsNullOrEmpty(stock) || !language.TryGetString("FORMAT_QUEST_PROGRESS", out var format))
+                return false;
+            var match = StockProgressNote.Match(stock);
+            if (!match.Success || !int.TryParse(match.Groups[2].Value, out int count)
+                || !int.TryParse(match.Groups[3].Value, out int required))
+                return false;
+            var label = match.Groups[1].Value;
+            string localized = null;
+            if (itemRequirements.GetValue(goals) is Array items)
+                foreach (var item in items)
+                    if (label == ItemName(item) && required == (int)requiredItems.GetValue(item)
+                        && language.TryGetString("ITEM_" + KeyUtil.Normalize(label) + "_NAME", out var value))
+                        localized = value;
+            if (triggerRequirements.GetValue(goals) is Array triggers)
+                foreach (var trigger in triggers)
+                {
+                    if (trigger == null || label != (string)triggerPrefix.GetValue(trigger) + " " + (string)triggerSuffix.GetValue(trigger)
+                        || required != (int)requiredTriggers.GetValue(trigger))
+                        continue;
+                    var key = QuestTriggerLabels.KeyFor(trigger, language);
+                    if (!language.TryGetString(key + "_PREFIX", out var prefix)
+                        || !language.TryGetString(key + "_SUFFIX", out var suffix))
+                        continue;
+                    var value = (prefix + " " + suffix).Trim();
+                    if (localized != null && localized != value)
+                        return false;
+                    localized = value;
+                }
+            translated = localized == null ? null : Render(format, localized, count, required);
+            return translated != null;
         }
 
         private static bool TryRender(Language language, string name, int current, int required, string key, out string result)

@@ -11,6 +11,7 @@ namespace VNRevival.Atlyss
     internal static class QuestDetailsText
     {
         private static FieldInfo header, summary, errands, currency, experience, questName, description, level, reward;
+        private static FieldInfo selectedQuest, returnMessage;
         private static readonly Regex ProgressCounter = new Regex(@"\([0-9]+ */ *[0-9]+\)", RegexOptions.CultureInvariant);
         private static readonly Regex StockExperience = new Regex(@"\AEXP ([0-9]+) / ([0-9]+) \(([^\r\n()]+)%\)\z",
             RegexOptions.CultureInvariant);
@@ -33,6 +34,8 @@ namespace VNRevival.Atlyss
             experience = AccessTools.Field(menu, "_rewardsPanelText_experience");
             questName = AccessTools.Field(quest, "_questName");
             description = AccessTools.Field(quest, "_questDescription");
+            selectedQuest = AccessTools.Field(menu, "_selectedQuest");
+            returnMessage = AccessTools.Field(quest, "_questCompleteReturnMessage");
             level = AccessTools.Field(quest, "_questLevel");
             reward = AccessTools.Field(quest, "_questCurrencyReward");
             mainPlayer = AccessTools.Field(player, "_mainPlayer");
@@ -54,15 +57,64 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(selector, "Handle_QuestSelector"),
                 postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeSelectorExperience))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+            var loader = "org.sallys-workshop.localyssation";
+            harmony.Patch(AccessTools.DeclaredMethod(selector, "Handle_QuestSelector"),
+                postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeSelectorButton)) { after = new[] { loader } });
+            harmony.Patch(AccessTools.DeclaredMethod(selector, "Select_QuestEntry"),
+                postfix: new HarmonyMethod(typeof(QuestDetailsText), nameof(LocalizeSelectorButton)) { after = new[] { loader } });
         }
 
-        private static void LocalizeQuestCounters(Text ____questLogCounterText, Text ____finishedQuestCounterText)
+        private static void LocalizeSelectorButton(Text ____questAcceptButtonText)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (language?.info.code != "ru-vnrevival" || !____questAcceptButtonText)
+                return;
+            var state = ____questAcceptButtonText.text switch
+            {
+                "Accept Quest" => "ACCEPT",
+                "Quest Locked" => "LOCKED",
+                "Complete Quest" => "TURN_IN",
+                "Quest Incomplete" => "INCOMPLETE",
+                "Select a Quest" => "UNSELECTED",
+                _ => null,
+            };
+            if (state != null && language.TryGetString("QUEST_SELECTION_MANAGER_QUEST_ACCEPT_BUTTON_" + state, out var translated))
+                ____questAcceptButtonText.text = translated;
+        }
+
+        private static void LocalizeQuestCounters(object __instance, Text ____questLogCounterText, Text ____finishedQuestCounterText)
         {
             var language = LanguageManager.CurrentLanguage;
             if (language?.info.code != "ru-vnrevival")
                 return;
             LocalizeCounter(language, ____questLogCounterText, StockQuestLog, "FORMAT_QUEST_MENU_CELL_QUEST_LOG_COUNTER");
             LocalizeCounter(language, ____finishedQuestCounterText, StockCompleted, "FORMAT_QUEST_MENU_CELL_FINISHED_QUEST_COUNTER");
+            LocalizeJournalReturn(language, __instance);
+        }
+
+        private static void LocalizeJournalReturn(Language language, object menu)
+        {
+            if (selectedQuest.GetValue(menu) is not UnityEngine.Object quest || !quest
+                || errands.GetValue(menu) is not Text label || !label || string.IsNullOrEmpty(label.text)
+                || returnMessage.GetValue(quest) is not string stock || stock.Length == 0
+                || questName.GetValue(quest) is not string name || name.Length == 0)
+                return;
+            var key = "QUEST_" + KeyUtil.Normalize(name) + "_COMPLETE_RETURN_MESSAGE";
+            string prefix = "<color=yellow>" + stock + "</color>\n\n";
+            var text = label.text;
+            if (text.StartsWith(prefix, StringComparison.Ordinal) && language.TryGetString(key, out var localized))
+                text = "<color=yellow>" + localized + "</color>\n\n" + text.Substring(prefix.Length);
+            if (language.TryGetString(key + "_TRACK", out var track))
+                text = ReplaceReturnSuffix(text, stock, track);
+            if (label.text != text)
+                label.text = text;
+        }
+
+        internal static string ReplaceReturnSuffix(string current, string stock, string localized)
+        {
+            string suffix = "\n" + stock;
+            return current.EndsWith(suffix, StringComparison.Ordinal)
+                ? current.Substring(0, current.Length - stock.Length) + localized : current;
         }
 
         private static void LocalizeCounter(Language language, Text label, Regex stock, string key)

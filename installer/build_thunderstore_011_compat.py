@@ -102,6 +102,8 @@ def build(base, engine, adapter, output):
         "MAP_REGION_TAG_REDWOUD": "Редвуд",
         "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Часовня старейшин",
         "MAP_REGION_TAG_SANCTUM_CATACOMBS": "Катакомбы Санктума",
+        "VNREVIVAL_QUEST_COMPLETION_NOTICE": "{0} — выполнено!",
+        "VNREVIVAL_QUEST_ABANDON_NOTICE": "Отказ от задания: {0}.",
     }
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
