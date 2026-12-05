@@ -16,6 +16,7 @@ namespace VNRevival.Atlyss
                     case "_dolly_netplayDisclaimer":
                     case "_dolly_lobbyFinderWindow":
                     case "_dolly_lobbyPasswordWindow":
+                    case "Canvas_tutorialPanel":
                     case "Canvas_SettingsMenu":
                     case "Canvas_characterCreation":
                     case "Canvas_characterSelect":
@@ -78,10 +79,16 @@ namespace VNRevival.Atlyss
         {
             if (IsDialogue(label))
                 return true;
-            if (label.name != "_text_questSummary")
+            string root = label.name switch
+            {
+                "_text_questSummary" => "_cell_questMenu",
+                "_text_tutorial" => "Canvas_tutorialPanel",
+                _ => null
+            };
+            if (root == null)
                 return false;
             for (var parent = label.parent; parent != null; parent = parent.parent)
-                if (parent.name == "_cell_questMenu")
+                if (parent.name == root)
                     return true;
             return false;
         }

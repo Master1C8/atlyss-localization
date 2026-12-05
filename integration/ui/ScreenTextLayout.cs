@@ -58,6 +58,8 @@ namespace VNRevival.Atlyss
 
         private static readonly ConditionalWeakTable<RectTransform, object> CharacterDeleteLayouts =
             new ConditionalWeakTable<RectTransform, object>();
+        private static readonly ConditionalWeakTable<VerticalLayoutGroup, object> TutorialLayouts =
+            new ConditionalWeakTable<VerticalLayoutGroup, object>();
 
         internal static void Register(Harmony harmony, Action<Text, Language> translate)
         {
@@ -209,6 +211,21 @@ namespace VNRevival.Atlyss
             {
                 BoundedInkLabels.GetValue(text, _ => new object());
                 FitBoundedBox(text, parent, Inset(parent.rect, 4f, 3f), 20);
+                return;
+            }
+            if (text.name == "_text_tutorial" && parent.name == "_backdrop"
+                && Under(parent, "Canvas_tutorialPanel") && parent.GetComponent<VerticalLayoutGroup>() is VerticalLayoutGroup tutorial)
+            {
+                TutorialLayouts.GetValue(tutorial, stack =>
+                {
+                    // The text's layout height excludes overhang from the stock shadows.
+                    var padding = stack.padding;
+                    stack.padding = new RectOffset(padding.left, padding.right, padding.top + 10, padding.bottom + 10);
+                    // Each Shadow duplicates the entire mesh; retain one for long vector-script paragraphs.
+                    foreach (var shadow in text.GetComponents<Shadow>().Skip(1))
+                        shadow.enabled = false;
+                    return new object();
+                });
                 return;
             }
             if (parent.parent?.name == "_skillToolTipBase"
