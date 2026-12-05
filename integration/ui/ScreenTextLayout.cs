@@ -24,7 +24,7 @@ namespace VNRevival.Atlyss
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
         private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
         private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
-        private static FieldInfo chatAssets, gameFeed;
+        private static FieldInfo chatAssets, gameFeed, chatTranscript;
         private static FieldInfo vanityRaceName;
         private static FieldInfo activeDialogue, dialogueActor;
         private static FieldInfo menuElementEnabled;
@@ -122,6 +122,7 @@ namespace VNRevival.Atlyss
             var chat = AccessTools.TypeByName("ChatBehaviour");
             chatAssets = AccessTools.Field(chat, "_chatAssets");
             gameFeed = AccessTools.Field(chatAssets.FieldType, "_gameLogicText");
+            chatTranscript = AccessTools.Field(chatAssets.FieldType, "_chatText");
             harmony.Patch(AccessTools.DeclaredMethod(chat, "Update"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitGameFeed)));
             var shop = AccessTools.TypeByName("ShopkeepManager");
@@ -357,6 +358,40 @@ namespace VNRevival.Atlyss
 
         private static bool FitNetworkText(Text label, RectTransform parent)
         {
+            if (label.name == "text_partyInvitePrompt" && parent.name == "_backdrop_invitePrompt"
+                && parent.Find("Button_acceptParty") is RectTransform accept)
+            {
+                var aboveButton = parent.InverseTransformPoint(accept.TransformPoint(0f, accept.rect.yMax, 0f)).y;
+                var space = Rect.MinMaxRect(LeftEdge(parent, accept) + 6f, aboveButton + 4f,
+                    RightEdge(parent, accept) - 6f, aboveButton + 48f);
+                BoundedInkLabels.GetValue(label, _ => new object());
+                bool rightToLeft = IsRightToLeft(LanguageManager.CurrentLanguage?.info.code);
+                FitBoundedBox(label, parent, space, 22,
+                    rightToLeft ? TextAnchor.MiddleRight : TextAnchor.MiddleCenter, wrap: true);
+                return true;
+            }
+            if (label.name == "Text (Legacy)" && parent.parent?.name == "_backdrop_invitePrompt"
+                && (parent.name == "Button_acceptParty" || parent.name == "Button_declineParty"))
+            {
+                BoundedInkLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent, Inset(parent.rect, 7f, 3f), 22);
+                return true;
+            }
+            if ((label.name == "_text_globalButton" && parent.name == "_channelButton_global")
+                || (label.name == "_text_partyButton" && parent.name == "_channelButton_party")
+                || (label.name == "_text_roomButton" && parent.name == "_channelButton_zone"))
+            {
+                BoundedInkLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent, Inset(parent.rect, 4f, 2f), 18);
+                return true;
+            }
+            if (label.name == "Placeholder" && parent.name == "_chatbox_inputField")
+            {
+                var locale = LanguageManager.CurrentLanguage?.info.code;
+                var alignment = IsRightToLeft(locale) ? TextAnchor.MiddleRight : TextAnchor.MiddleLeft;
+                FitBoundedBox(label, parent, Inset(parent.rect, 6f, 3f), 18, alignment);
+                return true;
+            }
             if (label.name == "Placeholder" && parent.name == "_input_findLobby")
             {
                 FitBoundedBox(label, parent, Inset(parent.rect, 8f, 3f), 20, TextAnchor.MiddleLeft);
@@ -560,6 +595,12 @@ namespace VNRevival.Atlyss
                 return;
             if (SelectorLabels.TryGetValue(__instance, out var selector))
                 selector.KeepInkClear(__0);
+            if (__instance.name == "Placeholder" && __instance.transform.parent is RectTransform chatInput
+                && chatInput.name == "_chatbox_inputField")
+            {
+                var labelBox = __instance.rectTransform;
+                BoundHorizontalInk(__0, LeftEdge(labelBox, chatInput) + 6f, RightEdge(labelBox, chatInput) - 6f);
+            }
             bool boundInk = BoundedInkLabels.TryGetValue(__instance, out _);
             if (!boundInk && !VerticallyCenteredLabels.TryGetValue(__instance, out _))
                 return;
@@ -596,6 +637,36 @@ namespace VNRevival.Atlyss
                 vertex.position.x = start + (vertex.position.x - left) * scale;
                 vertex.position.y = box.center.y + (vertex.position.y - center) * scale;
                 __0.SetUIVertex(vertex, index);
+            }
+        }
+
+        private static void BoundHorizontalInk(VertexHelper vertices, float safeLeft, float safeRight)
+        {
+            if (safeRight <= safeLeft)
+                return;
+
+            var min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
+            var max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
+            var vertex = default(UIVertex);
+            for (int index = 0; index < vertices.currentVertCount; index++)
+            {
+                vertices.PopulateUIVertex(ref vertex, index);
+                min = Vector2.Min(min, vertex.position);
+                max = Vector2.Max(max, vertex.position);
+            }
+            if (max.x <= safeRight && min.x >= safeLeft || max.x <= min.x)
+                return;
+
+            // Keep the full glyph proportions when italic strokes or shaping exceed measured width.
+            float scale = Mathf.Min(1f, (safeRight - safeLeft) / (max.x - min.x));
+            float start = Mathf.Clamp(min.x, safeLeft, safeRight - (max.x - min.x) * scale);
+            float center = (min.y + max.y) / 2f;
+            for (int index = 0; index < vertices.currentVertCount; index++)
+            {
+                vertices.PopulateUIVertex(ref vertex, index);
+                vertex.position.x = start + (vertex.position.x - min.x) * scale;
+                vertex.position.y = center + (vertex.position.y - center) * scale;
+                vertices.SetUIVertex(vertex, index);
             }
         }
 
@@ -828,8 +899,14 @@ namespace VNRevival.Atlyss
         private static readonly ConditionalWeakTable<TMP_Text, Text> GameFeedLabels =
             new ConditionalWeakTable<TMP_Text, Text>();
 
+        private static readonly ConditionalWeakTable<TMP_Text, ChatTranscript> ChatTranscripts =
+            new ConditionalWeakTable<TMP_Text, ChatTranscript>();
+
+        private static bool IsRightToLeft(string locale) =>
+            locale == "ar-vnrevival" || locale == "fa-vnrevival" || locale == "he-vnrevival";
+
         private static bool NeedsComplexCaption(string locale) =>
-            locale == "ar-vnrevival" || locale == "fa-vnrevival" || locale == "he-vnrevival"
+            IsRightToLeft(locale)
             || locale == "hi-vnrevival" || locale == "th-vnrevival" || locale == "ro-vnrevival";
 
         private static Font PreferBundledFont(Font fallback)
@@ -844,8 +921,18 @@ namespace VNRevival.Atlyss
                 return;
 
             var code = LanguageManager.CurrentLanguage?.info.code;
-            bool rightToLeft = code == "ar-vnrevival" || code == "fa-vnrevival" || code == "he-vnrevival";
+            bool rightToLeft = IsRightToLeft(code);
             var font = rightToLeft ? PreferBundledFont(null) : null;
+            if (chatTranscript.GetValue(assets) is TMP_Text transcript && transcript)
+            {
+                bool needsShaping = rightToLeft || code == "hi-vnrevival" || code == "th-vnrevival";
+                var transcriptFont = needsShaping ? PreferBundledFont(null) : null;
+                if (transcriptFont)
+                    ChatTranscripts.GetValue(transcript, source => new ChatTranscript(source))
+                        .Render(transcriptFont, rightToLeft);
+                else if (ChatTranscripts.TryGetValue(transcript, out var previousTranscript))
+                    previousTranscript.Restore();
+            }
             if (!font)
             {
                 if (GameFeedLabels.TryGetValue(stock, out var previous) && previous.enabled)
@@ -876,6 +963,54 @@ namespace VNRevival.Atlyss
             label.text = stock.text?.TrimStart('\n') ?? string.Empty;
             label.enabled = true;
             stock.enabled = false;
+        }
+
+        private sealed class ChatTranscript
+        {
+            private readonly TMP_Text stock;
+            private readonly LayoutElement stockLayout;
+            private readonly CanvasGroup stockFade, displayFade;
+            private readonly Text display;
+
+            internal ChatTranscript(TMP_Text stock)
+            {
+                this.stock = stock;
+                stockLayout = stock.gameObject.AddComponent<LayoutElement>();
+                stockFade = stock.GetComponent<CanvasGroup>();
+                var child = new GameObject("VNRevival Chat Transcript", typeof(RectTransform));
+                child.transform.SetParent(stock.transform.parent, false);
+                child.transform.SetSiblingIndex(stock.transform.GetSiblingIndex() + 1);
+                displayFade = child.AddComponent<CanvasGroup>();
+                displayFade.interactable = false;
+                displayFade.blocksRaycasts = false;
+                display = child.AddComponent<Text>();
+                display.horizontalOverflow = HorizontalWrapMode.Wrap;
+                display.verticalOverflow = VerticalWrapMode.Overflow;
+                display.raycastTarget = false;
+                display.supportRichText = stock.richText;
+            }
+
+            internal void Render(Font font, bool rightToLeft)
+            {
+                stockLayout.ignoreLayout = true;
+                stock.enabled = false;
+                display.gameObject.SetActive(true);
+                display.alignment = rightToLeft ? TextAnchor.LowerRight : TextAnchor.LowerLeft;
+                display.font = font;
+                display.fontSize = Mathf.Max(1, Mathf.RoundToInt(stock.fontSize));
+                displayFade.alpha = stockFade ? stockFade.alpha : 1f;
+                display.color = stock.color;
+                display.text = stock.text?.TrimStart('\n') ?? string.Empty;
+            }
+
+            internal void Restore()
+            {
+                if (!display.gameObject.activeSelf)
+                    return;
+                display.gameObject.SetActive(false);
+                stockLayout.ignoreLayout = false;
+                stock.enabled = true;
+            }
         }
 
         private static void FitSkillEntry(Component __instance)
@@ -1701,34 +1836,7 @@ namespace VNRevival.Atlyss
                 if (!arrow)
                     return;
                 var box = label.rectTransform;
-                float safeLeft = box.rect.xMin + 2f;
-                float safeRight = LeftEdge(box, arrow) - 5f;
-                if (safeRight <= safeLeft)
-                    return;
-
-                var min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
-                var max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
-                var vertex = default(UIVertex);
-                for (int index = 0; index < vertices.currentVertCount; index++)
-                {
-                    vertices.PopulateUIVertex(ref vertex, index);
-                    min = Vector2.Min(min, vertex.position);
-                    max = Vector2.Max(max, vertex.position);
-                }
-                if (max.x <= safeRight && min.x >= safeLeft || max.x <= min.x)
-                    return;
-
-                // Reserve space for painted glyphs and their effects, including italic overhang.
-                float scale = Mathf.Min(1f, (safeRight - safeLeft) / (max.x - min.x));
-                float start = Mathf.Clamp(min.x, safeLeft, safeRight - (max.x - min.x) * scale);
-                float center = (min.y + max.y) / 2f;
-                for (int index = 0; index < vertices.currentVertCount; index++)
-                {
-                    vertices.PopulateUIVertex(ref vertex, index);
-                    vertex.position.x = start + (vertex.position.x - min.x) * scale;
-                    vertex.position.y = center + (vertex.position.y - center) * scale;
-                    vertices.SetUIVertex(vertex, index);
-                }
+                BoundHorizontalInk(vertices, box.rect.xMin + 2f, LeftEdge(box, arrow) - 5f);
             }
         }
     }

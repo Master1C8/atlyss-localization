@@ -29,6 +29,11 @@ namespace VNRevival.Atlyss
                     case "_cell_optionsMenu":
                     case "_cell_statsMenu":
                     case "_cell_whoMenu":
+                    case "_backdrop_invitePrompt":
+                    case "_channelButton_global":
+                    case "_channelButton_party":
+                    case "_channelButton_zone":
+                    case "_chatbox_inputField":
                     case "_dolly_storageBox":
                     case "_dolly_storeBox":
                     case "_sellPromptWindow":
@@ -43,6 +48,7 @@ namespace VNRevival.Atlyss
                     case "_text_exp":
                     case "_text_fpsPingCounter":
                     case "VNRevival Game Feed":
+                    case "VNRevival Chat Transcript":
                         return true;
                 }
             }

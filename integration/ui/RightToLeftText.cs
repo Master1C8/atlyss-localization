@@ -151,6 +151,15 @@ namespace VNRevival.Atlyss
                     if (label.name == "_gameVersionText" && label.transform.parent?.name == "_backdrop_escapeMenu"
                         && !string.IsNullOrEmpty(version) && display.EndsWith(" " + version, StringComparison.Ordinal))
                         display = display.Substring(0, display.Length - version.Length) + "\u2066" + version + "\u2069";
+                    if (label.name == "VNRevival Chat Transcript" && !string.IsNullOrEmpty(version))
+                        display = display.Replace(version, "\u2066" + version + "\u2069");
+                    if (label.name == "Placeholder" && label.transform.parent?.name == "_chatbox_inputField")
+                    {
+                        const string shortcuts = "(>/g, /p, /z)";
+                        if (display.EndsWith(shortcuts, StringComparison.Ordinal))
+                            display = display.Substring(0, display.Length - shortcuts.Length)
+                                + "\u2066" + shortcuts + "\u2069";
+                    }
                     output = order.Paragraphs(display, label.supportRichText, Fits);
                 }
                 return output;
