@@ -1287,7 +1287,24 @@ namespace VNRevival.Atlyss
                 return;
             var language = LanguageManager.CurrentLanguage;
             var name = mapCaption.GetValue(__instance) as TMP_Text;
-            FitCaption(name, PreferBundledFont(clock.font), NeedsComplexCaption(language?.info.code), true);
+            if (name && name.canvas && name.rectTransform.parent is RectTransform card
+                && card.Find("_dayNightPendulum") is RectTransform clockIcon)
+            {
+                var canvas = (RectTransform)name.canvas.rootCanvas.transform;
+                float left = card.InverseTransformPoint(canvas.TransformPoint(new Vector3(canvas.rect.xMin + 8f, 0f))).x;
+                var clockBounds = clockIcon.rect;
+                float Project(float x, float y) => card.InverseTransformPoint(clockIcon.TransformPoint(x, y, 0f)).x;
+                // The animated clock changes its projected width as it swings.
+                float clockLeft = Mathf.Min(Mathf.Min(Project(clockBounds.xMin, clockBounds.yMin),
+                    Project(clockBounds.xMin, clockBounds.yMax)), Mathf.Min(Project(clockBounds.xMax, clockBounds.yMin),
+                    Project(clockBounds.xMax, clockBounds.yMax)));
+                SetHorizontalSpan(name.rectTransform, card, left, Mathf.Floor(clockLeft) - 9f);
+            }
+            var locale = language?.info.code;
+            bool legacyMap = NeedsComplexCaption(locale)
+                || locale == "ja-vnrevival" || locale == "ko-vnrevival"
+                || locale == "zh-vnrevival" || locale == "zh-TW-vnrevival";
+            FitCaption(name, PreferBundledFont(clock.font), legacyMap, true);
             if (language == null || !name || !(mainPlayer.GetValue(null) is Component player) || !player
                 || !(mapBanner.GetValue(__instance) is CanvasGroup banner) || !banner)
                 return;
@@ -1452,8 +1469,7 @@ namespace VNRevival.Atlyss
                     previous.enabled = false;
                     label.enabled = true;
                 }
-                if (!map)
-                    TmpCaptions.GetValue(label, value => new TmpCaptionFit(value)).Fit();
+                TmpCaptions.GetValue(label, value => new TmpCaptionFit(value, map)).Fit();
                 return;
             }
             var display = LegacyCaptions.GetValue(label, stock =>
@@ -1483,13 +1499,15 @@ namespace VNRevival.Atlyss
         {
             private readonly TMP_Text label;
             private readonly int originalSize;
+            private readonly bool checkPaintedWidth;
             private string caption;
             private TMP_FontAsset font;
             private float width;
 
-            internal TmpCaptionFit(TMP_Text label)
+            internal TmpCaptionFit(TMP_Text label, bool checkPaintedWidth)
             {
                 this.label = label;
+                this.checkPaintedWidth = checkPaintedWidth;
                 originalSize = Mathf.RoundToInt(label.fontSize);
             }
 
@@ -1508,9 +1526,26 @@ namespace VNRevival.Atlyss
                 for (var size = originalSize; size >= 7; --size)
                 {
                     label.fontSize = size;
-                    if (label.GetPreferredValues(caption, float.PositiveInfinity, float.PositiveInfinity).x <= width)
+                    if (label.GetPreferredValues(caption, float.PositiveInfinity, float.PositiveInfinity).x <= width
+                        && (!checkPaintedWidth || PaintedTitleFits()))
                         break;
                 }
+            }
+
+            private bool PaintedTitleFits()
+            {
+                // TMP's preferred size measures advances rather than the painted glyph bounds.
+                label.ForceMeshUpdate();
+                var rect = label.rectTransform.rect;
+                var info = label.textInfo;
+                for (int index = 0; index < info.characterCount; index++)
+                {
+                    var character = info.characterInfo[index];
+                    if (character.isVisible && (character.bottomLeft.x < rect.xMin
+                        || character.topRight.x > rect.xMax))
+                        return false;
+                }
+                return true;
             }
         }
 
