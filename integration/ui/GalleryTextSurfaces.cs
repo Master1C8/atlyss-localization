@@ -72,5 +72,17 @@ namespace VNRevival.Atlyss
                     return true;
             return false;
         }
+
+        internal static bool IsParagraph(Transform label)
+        {
+            if (IsDialogue(label))
+                return true;
+            if (label.name != "_text_questSummary")
+                return false;
+            for (var parent = label.parent; parent != null; parent = parent.parent)
+                if (parent.name == "_cell_questMenu")
+                    return true;
+            return false;
+        }
     }
 }

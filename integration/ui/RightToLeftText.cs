@@ -99,7 +99,7 @@ namespace VNRevival.Atlyss
             __state = new RenderState { text = logical, fontData = fontData, alignment = alignment };
             textField.SetValue(__instance, visual);
             if ((__instance.GetComponentInParent(itemTooltip) || GalleryTextSurfaces.IsTooltip(__instance.transform)
-                    || GalleryTextSurfaces.IsDialogue(__instance.transform)
+                    || GalleryTextSurfaces.IsParagraph(__instance.transform)
                     || ScreenTextLayout.IsCreationProse(__instance))
                 && (int)alignment % 3 == 0)
                 alignmentField.SetValue(fontData, (TextAnchor)((int)alignment + 2));
