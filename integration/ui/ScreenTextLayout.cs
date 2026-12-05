@@ -211,6 +211,19 @@ namespace VNRevival.Atlyss
                 FitBoundedBox(text, parent, Inset(parent.rect, 4f, 3f), 20);
                 return;
             }
+            if (parent.parent?.name == "_skillToolTipBase"
+                && ((text.name == "_castTimeCounter_text" && parent.name == "_tab_castTimeCounter")
+                    || (text.name == "_cooldownCounter_text" && parent.name == "_tab_cooldownCounter")))
+            {
+                var row = parent.rect;
+                var stockX = parent.InverseTransformPoint(box.position).x;
+                var left = Mathf.Max(row.xMin, stockX + box.rect.xMin);
+                var right = Mathf.Min(row.xMax, stockX + box.rect.xMax);
+                BoundedInkLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Rect.MinMaxRect(left, row.yMin + 1f, right, row.yMax - 1f),
+                    22, TextAnchor.MiddleLeft);
+                return;
+            }
             if (text.name == "_deathPromptHeader" && parent.name == "Dolly_deathPromptWindow")
             {
                 VerticallyCenteredLabels.GetValue(text, _ => new object());
