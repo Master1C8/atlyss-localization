@@ -25,6 +25,11 @@ namespace VNRevival.Atlyss
         private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
         private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed, chatTranscript;
+        private static FieldInfo consoleElement, consoleMapEntries, consoleEntryLabel, consoleMap, consolePeers;
+        private static FieldInfo consoleMapName, consolePattern, consolePatternId;
+        private static MethodInfo applyConsolePeer;
+        private static readonly ConditionalWeakTable<Component, ConsoleLanguage> ConsoleLanguages =
+            new ConditionalWeakTable<Component, ConsoleLanguage>();
         private static FieldInfo vanityRaceName;
         private static FieldInfo activeDialogue, dialogueActor;
         private static FieldInfo menuElementEnabled;
@@ -125,6 +130,19 @@ namespace VNRevival.Atlyss
             chatTranscript = AccessTools.Field(chatAssets.FieldType, "_chatText");
             harmony.Patch(AccessTools.DeclaredMethod(chat, "Update"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitGameFeed)));
+            var console = AccessTools.TypeByName("HostConsole");
+            consoleElement = AccessTools.Field(console, "_hostConsoleElement");
+            consoleMapEntries = AccessTools.Field(console, "_instanceListEntries");
+            consolePeers = AccessTools.Field(console, "_peerListEntries");
+            applyConsolePeer = AccessTools.DeclaredMethod(AccessTools.TypeByName("HC_PeerListEntry"), "Apply_PeerDataEntry");
+            var consoleEntry = AccessTools.TypeByName("HC_InstanceListEntry");
+            consoleEntryLabel = AccessTools.Field(consoleEntry, "_dataNameText");
+            consoleMap = AccessTools.Field(consoleEntry, "_mapInstance");
+            consoleMapName = AccessTools.Field(consoleMap.FieldType, "_mapName");
+            consolePattern = AccessTools.Field(consoleMap.FieldType, "_patternInstance");
+            consolePatternId = AccessTools.Field(consolePattern.FieldType, "_instancePatternID");
+            harmony.Patch(AccessTools.DeclaredMethod(console, "Handle_ServerInfo"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(RefreshHostConsoleCaptions)));
             var shop = AccessTools.TypeByName("ShopkeepManager");
             menuElementEnabled = AccessTools.Field(AccessTools.TypeByName("MenuElement"), "isEnabled");
             harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepPromptWindows"),
@@ -368,6 +386,32 @@ namespace VNRevival.Atlyss
 
         private static bool FitNetworkText(Text label, RectTransform parent)
         {
+            if (Under(parent, "Canvas_ServerConsole"))
+            {
+                if (label.name == "_text_networkStatus" && parent.name == "_dolly_promptInfo")
+                {
+                    BoundedInkLabels.GetValue(label, _ => new object());
+                    SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 10f, 25)).Fit();
+                    return true;
+                }
+                if (label.name == "_text_serverPort" || label.name == "_text_connectionCounter"
+                    || label.name == "_text_serverPassword")
+                {
+                    BoundedInkLabels.GetValue(label, _ => new object());
+                    SingleLineLabels.GetValue(label, value => new SingleLineLabel(value, 8f, 18)).Fit();
+                    return true;
+                }
+                if (label.name == "Text" && parent.GetComponent<Button>())
+                {
+                    BoundedInkLabels.GetValue(label, _ => new object());
+                    FitBoundedBox(label, parent, Inset(parent.rect, 4f, 2f), 18);
+                }
+                else if (label.name == "Placeholder" && parent.name == "_input_console")
+                    FitBoundedBox(label, parent, Inset(parent.rect, 6f, 2f), 18, TextAnchor.MiddleLeft);
+                else if (label.name != "_text_consoleTextField" && label.name != "Text")
+                    FitControl(label);
+                return true;
+            }
             if (label.name == "text_partyInvitePrompt" && parent.name == "_backdrop_invitePrompt"
                 && parent.Find("Button_acceptParty") is RectTransform accept)
             {
@@ -980,6 +1024,49 @@ namespace VNRevival.Atlyss
         private static Font PreferBundledFont(Font fallback)
         {
             return FontManager.Fonts.TryGetValue("unifont", out var font) && font ? font : fallback;
+        }
+
+        private sealed class ConsoleLanguage
+        {
+            internal Language Current;
+        }
+
+        private static void RefreshHostConsoleCaptions(Component __instance)
+        {
+            if (!(consoleElement.GetValue(__instance) is Component panel) || !panel
+                || !(bool)menuElementEnabled.GetValue(panel)
+                || !(consoleMapEntries.GetValue(__instance) is System.Collections.IList entries))
+                return;
+            var language = LanguageManager.CurrentLanguage;
+            var previous = ConsoleLanguages.GetOrCreateValue(__instance);
+            if (previous.Current != language)
+            {
+                previous.Current = language;
+                if (consolePeers.GetValue(__instance) is System.Collections.IList peers)
+                    foreach (var peer in peers)
+                        if (peer is Component entry && entry)
+                            applyConsolePeer.Invoke(entry, null);
+            }
+            foreach (var entry in entries)
+            {
+                if (!(entry is Component item) || !item || !(consoleMap.GetValue(item) is Component map) || !map
+                    || !(consoleEntryLabel.GetValue(item) is Text label) || !label)
+                    continue;
+                string stock = consoleMapName.GetValue(map) as string;
+                if (string.IsNullOrEmpty(stock))
+                    continue;
+                string name = language != null && language.TryGetString("MAP_NAME_" + KeyUtil.Normalize(stock), out var local)
+                    ? local : stock;
+                string caption = name;
+                if (consolePattern.GetValue(map) is Component pattern && pattern)
+                {
+                    string format = language != null && language.TryGetString("VNREVIVAL_LITERAL_100666606_102", out var localized)
+                        ? localized : "{0} [Pattern: {1}]";
+                    caption = string.Format(CultureInfo.InvariantCulture, format, name, consolePatternId.GetValue(pattern));
+                }
+                if (label.text != caption)
+                    label.text = caption;
+            }
         }
 
         private static void FitGameFeed(object __instance)

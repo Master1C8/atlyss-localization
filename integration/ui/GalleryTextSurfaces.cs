@@ -34,6 +34,7 @@ namespace VNRevival.Atlyss
                     case "_channelButton_party":
                     case "_channelButton_zone":
                     case "_chatbox_inputField":
+                    case "Canvas_ServerConsole":
                     case "_dolly_storageBox":
                     case "_dolly_storeBox":
                     case "_sellPromptWindow":

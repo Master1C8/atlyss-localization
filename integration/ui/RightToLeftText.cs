@@ -21,6 +21,8 @@ namespace VNRevival.Atlyss
         private static NativeVisualOrder order;
         private static readonly Regex LeftToRightToken = new Regex(@"\(@XX\)|\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
             RegexOptions.CultureInvariant);
+        private static readonly Regex HostConsolePeer = new Regex(
+            @"^(\[[^\r\n]+\]) (.+) (\[[0-9.,]+ms\]) *$", RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
             new ConditionalWeakTable<Text, RenderedLabel>();
 
@@ -74,10 +76,12 @@ namespace VNRevival.Atlyss
         {
             var logical = __instance.text;
             var code = SettingsTextLayout.ScriptForPickerLabel(__instance) ?? LanguageManager.CurrentLanguage?.info.code;
-            if (!IsLocale(code) || !NativeVisualOrder.ContainsRightToLeft(logical)
+            bool consoleHistory = __instance.name == "_text_consoleTextField"
+                && __instance.transform.parent?.name == "Content";
+            if ((!IsLocale(code) && !consoleHistory) || !NativeVisualOrder.ContainsRightToLeft(logical)
                 || !__instance.font || !IsScoped(__instance))
                 return;
-            var visual = Cache.GetValue(__instance, _ => new RenderedLabel()).Apply(__instance, logical);
+            var visual = Cache.GetValue(__instance, _ => new RenderedLabel()).Apply(__instance, logical, consoleHistory);
             if (visual == null)
                 return;
             var fontData = fontDataField.GetValue(__instance);
@@ -116,7 +120,7 @@ namespace VNRevival.Atlyss
             private float width, scale;
             private TextGenerator measure;
 
-            internal string Apply(Text label, string value)
+            internal string Apply(Text label, string value, bool consoleHistory)
             {
                 float extent = label.rectTransform.rect.width;
                 if (input == value && font == label.font && size == label.fontSize && extent == width
@@ -160,7 +164,14 @@ namespace VNRevival.Atlyss
                             display = display.Substring(0, display.Length - shortcuts.Length)
                                 + "\u2066" + shortcuts + "\u2069";
                     }
-                    output = order.Paragraphs(display, label.supportRichText, Fits);
+                    if (consoleHistory)
+                        display = display.Replace("/help", "\u2066/help\u2069");
+                    if (label.name == "Text" && label.transform.parent?.name.StartsWith("Button_peerListEntry",
+                            StringComparison.Ordinal) == true)
+                        display = HostConsolePeer.Replace(display, entry =>
+                            entry.Groups[1].Value + " \u2068" + entry.Groups[2].Value + "\u2069 \u2066"
+                            + entry.Groups[3].Value + "\u2069");
+                    output = order.Paragraphs(display, label.supportRichText, Fits, consoleHistory);
                 }
                 return output;
             }
@@ -185,12 +196,13 @@ namespace VNRevival.Atlyss
         private static readonly Regex RichTag = new Regex(@"</?(?:color|b|i|size)(?:=[^<>]+)?>",
             RegexOptions.CultureInvariant | RegexOptions.IgnoreCase);
         private readonly LogToVisual reorder;
-        private readonly uint rtl;
+        private readonly uint rtl, neutral;
 
-        private NativeVisualOrder(LogToVisual reorder, uint rtl)
+        private NativeVisualOrder(LogToVisual reorder, uint rtl, uint neutral)
         {
             this.reorder = reorder;
             this.rtl = rtl;
+            this.neutral = neutral;
         }
 
         internal static NativeVisualOrder Load(string path)
@@ -202,8 +214,9 @@ namespace VNRevival.Atlyss
             var direction = GetProcAddress(module, "fribidi_get_bidi_type");
             if (visual == IntPtr.Zero || direction == IntPtr.Zero)
                 return null;
+            var bidiType = Marshal.GetDelegateForFunctionPointer<Direction>(direction);
             return new NativeVisualOrder(Marshal.GetDelegateForFunctionPointer<LogToVisual>(visual),
-                Marshal.GetDelegateForFunctionPointer<Direction>(direction)(0x05D0));
+                bidiType(0x05D0), bidiType('!'));
         }
 
         internal static bool ContainsRightToLeft(string text) =>
@@ -223,7 +236,7 @@ namespace VNRevival.Atlyss
             }
         }
 
-        internal string Paragraphs(string text, bool rich, Func<string, bool> fits)
+        internal string Paragraphs(string text, bool rich, Func<string, bool> fits, bool detectDirection = false)
         {
             var glyphs = Parse(text, rich);
             if (glyphs == null)
@@ -236,32 +249,32 @@ namespace VNRevival.Atlyss
                     continue;
                 if (glyph.code == '\n')
                 {
-                    result.Add(Visual(line));
+                    result.Add(Visual(line, detectDirection));
                     line.Clear();
                     continue;
                 }
                 line.Add(glyph);
-                if (line.Count < 2 || fits(Visual(line)))
+                if (line.Count < 2 || fits(Visual(line, detectDirection)))
                     continue;
                 int breakAt = line.FindLastIndex(value => value.code <= char.MaxValue
                     && value.code != 0x00A0 && char.IsWhiteSpace((char)value.code));
                 if (breakAt <= 0)
                     continue;
-                result.Add(Visual(line.GetRange(0, breakAt)));
+                result.Add(Visual(line.GetRange(0, breakAt), detectDirection));
                 line.RemoveRange(0, breakAt + 1);
             }
-            result.Add(Visual(line));
+            result.Add(Visual(line, detectDirection));
             return string.Join("\n", result);
         }
 
-        private string Visual(List<Glyph> line)
+        private string Visual(List<Glyph> line, bool detectDirection)
         {
             if (line.Count == 0)
                 return string.Empty;
             var input = line.Select(glyph => glyph.code).ToArray();
             var output = new uint[input.Length];
             var positions = new int[input.Length];
-            uint direction = rtl;
+            uint direction = detectDirection ? neutral : rtl;
             if (reorder(input, input.Length, ref direction, output, IntPtr.Zero, positions, IntPtr.Zero) == 0)
                 throw new InvalidOperationException("FriBidi could not shape the display line.");
             var text = new StringBuilder();

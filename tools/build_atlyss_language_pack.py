@@ -1038,6 +1038,10 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
     require(stat_caption_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown stats caption locale")
     player_column_overrides = gallery_labels["playerColumnOverrides"]
     require(player_column_overrides.keys() <= gallery_labels["locales"].keys(), "Unknown player column locale")
+    host_connection_labels = gallery_labels["hostConnectionLabels"]
+    require(host_connection_labels.keys() == gallery_labels["locales"].keys(), "Incomplete host connection labels")
+    host_connection_source = encoded(["managed", "Assembly-CSharp.dll", 100666611, 69])
+    require(units[host_connection_source]["sourceText"] == "[connID: {0}] {1} {2}", "Unexpected host client format")
     strafe_mode_captions = gallery_labels["strafeModeCaptions"]
     require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
     map_zone_captions = gallery_labels["mapZoneCaptions"]
@@ -1127,6 +1131,11 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
     bound_templates = template_routes.keys() | stock_templates.keys()
     for locale, targets, templates in target_layers(audit, units):
         require(locale not in editions and locale in names, f"Unexpected locale: {locale}")
+        connection = host_connection_labels[locale]
+        require(isinstance(connection, str) and connection.strip() and not any(c in connection for c in "\r\n{}[]<>"),
+                f"Invalid host connection label: {locale}")
+        separator = "：" if locale == "zh-TW" else ": "
+        targets[host_connection_source] = f"[{connection}{separator}{{0}}] {{1}} {{2}}"
         strings, conflicts = {}, []
         for key, identity in loader_label_ids.items():
             strings[key] = targets[identity]
