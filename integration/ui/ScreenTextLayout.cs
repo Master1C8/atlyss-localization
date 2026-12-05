@@ -127,6 +127,10 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(skillsMenu, "Handle_CellUpdate"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitRecallSubtitle))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+            var items = AccessTools.TypeByName("ItemMenuCell");
+            harmony.Patch(AccessTools.DeclaredMethod(items, "Handle_CellUpdate"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(LocalizeEquipTab))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
             var hud = AccessTools.TypeByName("InGameUI");
             mapCaption = AccessTools.Field(hud, "_text_sceneCardName");
             mapClock = AccessTools.Field(hud, "_worldTimeCounterText");
@@ -1355,6 +1359,21 @@ namespace VNRevival.Atlyss
                 caption.text = localized;
             var needsLegacy = NeedsComplexCaption(language.info.code);
             FitCaption(caption, needsLegacy ? PreferBundledFont(header.font) : header.font, needsLegacy, false);
+        }
+
+        private static void LocalizeEquipTab(Text ____equipTabHeader)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (!____equipTabHeader || language?.info.code != "ru-vnrevival")
+                return;
+            string key = ____equipTabHeader.text switch
+            {
+                "Equipment" => "TAB_MENU_CELL_ITEMS_EQUIP_TAB_HEADER_EQUIPMENT",
+                "Vanity" => "TAB_MENU_CELL_ITEMS_EQUIP_TAB_HEADER_VANITY",
+                _ => null,
+            };
+            if (key != null && language.TryGetString(key, out var translated))
+                ____equipTabHeader.text = translated;
         }
 
         private static void LocalizePortalDestination(bool ____isOpen, UnityEngine.Object ____selectedWorldPortalEntry,
