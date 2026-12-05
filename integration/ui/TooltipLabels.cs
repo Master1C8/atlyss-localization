@@ -14,7 +14,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo currentMenu, menuOpen, selectedCell, itemCell;
         private static FieldInfo currentGame, statLogics, currencyName, mainPlayer;
         private static FieldInfo weaponType, weaponTag, combatType;
-        private static FieldInfo itemFields, skillFields, skillDamage, cellEnabled;
+        private static FieldInfo itemFields, itemType, gambleItem, skillFields, skillDamage, cellEnabled;
         private static PriceFields itemPrice, gearPrice;
 
         internal static void Register(Harmony harmony)
@@ -32,6 +32,8 @@ namespace VNRevival.Atlyss
             weaponTag = AccessTools.Field(weaponType.FieldType, "_weaponTypeClassTag");
             combatType = AccessTools.Field(weaponType.FieldType, "_combatType");
             itemFields = Field("ItemToolTip", "_scriptItem");
+            itemType = AccessTools.Field(itemFields.FieldType, "_itemType");
+            gambleItem = Field("ItemToolTip", "_isGambleItem");
             skillFields = Field("SkillToolTip", "_scriptSkill");
             skillDamage = AccessTools.Field(skillFields.FieldType, "_skillDamageType");
             cellEnabled = Field("MenuElement", "isEnabled");
@@ -43,7 +45,14 @@ namespace VNRevival.Atlyss
                     postfix: new HarmonyMethod(typeof(TooltipLabels), postfix)
                     { after = new[] { "org.sallys-workshop.localyssation" } });
             }
-            Patch("ItemToolTip", "Apply_ItemStats", nameof(ItemPrice));
+            if (LocalyssationBuild.IsDesperaskiCompatibility)
+            {
+                var replacer = typeof(KeyUtil).Assembly.GetType("Localyssation.Patches.ReplaceText.RTReplacer");
+                var itemOverlay = AccessTools.DeclaredMethod(replacer, "ItemToolTip_Apply_ItemStats",
+                    new[] { itemFields.DeclaringType });
+                harmony.Patch(itemOverlay, prefix: new HarmonyMethod(typeof(TooltipLabels), nameof(KeepMysteryItemHidden)));
+            }
+            Patch("ItemToolTip", "Apply_ItemStats", nameof(ItemStats));
             Patch("EquipToolTip", "Update", nameof(GearPrice));
             Patch("EquipToolTip", "Apply_EquipStats", nameof(WeaponType));
             Patch("SkillToolTip", "Apply_SkillStats", nameof(SkillType));
@@ -65,10 +74,27 @@ namespace VNRevival.Atlyss
 
         private static bool Alive(object value) => value is UnityEngine.Object obj && obj;
 
-        private static void ItemPrice(object __instance, int ____setItemQuantity)
+        private static bool IsRussianMysteryItem(bool isGambleItem) =>
+            isGambleItem && LanguageManager.CurrentLanguage?.info.code == "ru-vnrevival";
+
+        private static bool KeepMysteryItemHidden(object __0) =>
+            // The loader's ordinary-item overlay reads the hidden asset and can call Replace with an empty description.
+            !IsRussianMysteryItem((bool)gambleItem.GetValue(__0));
+
+        private static void ItemStats(object __instance, int ____setItemQuantity, bool ____isGambleItem,
+            Text ____toolTipName, Text ____toolTipSubName, Text ____toolTipDescription, Text ____itemToolTipType)
         {
-            if (Alive(itemFields.GetValue(__instance)))
-                DisplayPrice(__instance, itemPrice, ____setItemQuantity, "VNREVIVAL_ITEM_VENDOR_PRICE");
+            var item = itemFields.GetValue(__instance);
+            if (!Alive(item))
+                return;
+            DisplayPrice(__instance, itemPrice, ____setItemQuantity, "VNREVIVAL_ITEM_VENDOR_PRICE");
+            if (!IsRussianMysteryItem(____isGambleItem))
+                return;
+
+            Display(____toolTipName, "ITEM_TOOLTIP_GAMBLE_ITEM_NAME");
+            Display(____toolTipSubName, "ITEM_TOOLTIP_GAMBLE_ITEM_RARITY");
+            Display(____toolTipDescription, "ITEM_TOOLTIP_GAMBLE_ITEM_DESCRIPTION");
+            Display(____itemToolTipType, "ITEM_TOOLTIP_TYPE_" + KeyUtil.Normalize(itemType.GetValue(item).ToString()));
         }
 
         private static void GearPrice(object __instance)
