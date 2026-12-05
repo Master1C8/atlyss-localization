@@ -768,6 +768,14 @@ namespace VNRevival.Atlyss
         {
             if (__0.currentVertCount == 0)
                 return;
+            if (__instance.rectTransform.parent is RectTransform itemButton
+                && (itemButton.name == "_button_transmogrify" || itemButton.name == "HB_showItemButton")
+                && itemButton.parent?.parent?.name == "_itemPromptWindow"
+                && LanguageManager.CurrentLanguage?.info.code == "ru-vnrevival")
+            {
+                var label = __instance.rectTransform;
+                BoundHorizontalInk(__0, LeftEdge(label, itemButton) + 3f, RightEdge(label, itemButton) - 3f);
+            }
             if (SelectorLabels.TryGetValue(__instance, out var selector))
                 selector.KeepInkClear(__0);
             if (__instance.name == "Placeholder" && __instance.transform.parent is RectTransform chatInput

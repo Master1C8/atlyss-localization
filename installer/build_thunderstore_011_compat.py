@@ -39,7 +39,7 @@ REPLACED_METHODS = {
 }
 
 
-def add_aliases(contents, locale):
+def add_aliases(contents, locale, overrides):
     text = contents.decode("utf-8")
     translations = {}
     for line in text.splitlines():
@@ -47,6 +47,10 @@ def add_aliases(contents, locale):
         if key in translations:
             raise ValueError(f"{locale}: duplicate translation key {key}")
         translations[key] = value
+    if overrides:
+        translations.update(overrides)
+        lines = [f"{json.dumps(key)}: {json.dumps(value)}" for key, value in translations.items()]
+        text = "\n".join(lines) + "\n"
     additions = []
     for key, original in ALIASES.items():
         value = translations[original]
@@ -79,12 +83,21 @@ def build(base, engine, adapter, output):
         raise ValueError("Missing original managed bindings.")
     bindings["managed"] = [entry for entry in bindings["managed"] if entry["token"] not in REPLACED_METHODS]
     files[bindings_file] = json.dumps(bindings, ensure_ascii=False, separators=(",", ":")).encode()
+    transmog = {
+        entry["key"]: "Сменить вид" for entry in bindings["bindings"]
+        if entry["stock"] == "Transmogrify"
+        and ("/" + entry["path"]).endswith("/_itemPromptWindow/_backdrop/_button_transmogrify/Text (Legacy)")
+    }
+    if not transmog:
+        raise ValueError("Missing original item prompt bindings.")
+    transmog["TAB_MENU_CELL_ITEMS_PROMPT_BUTTON_TRANSMOGRIFY"] = "Сменить вид"
+    russian_item_prompt = {**transmog, "VNREVIVAL_HOMEBREWERY_SHOW_ITEM": "Показать"}
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
         if json.loads(files[prefix + "localyssationLanguage.json"])["code"] != f"{locale}-vnrevival":
             raise ValueError(f"Unexpected locale descriptor for {locale}.")
         name = prefix + f"strings.{locale}-vnrevival.yml"
-        files[name] = add_aliases(files[name], locale)
+        files[name] = add_aliases(files[name], locale, russian_item_prompt if locale == "ru" else {})
     notice = ("\n\nThe bundled Localyssation 2.4.4 DLL includes VN Revival compatibility "
               "changes for Steam build 21474249. See `installer/localyssation-compat` "
               "in the VN Revival source repository.\n").encode()

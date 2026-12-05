@@ -9,6 +9,7 @@ namespace VNRevival.Atlyss
     internal static class GalleryControlLabels
     {
         private static readonly ConditionalWeakTable<Text, object> ModTabs = new ConditionalWeakTable<Text, object>();
+        private static readonly ConditionalWeakTable<Text, string> ShowItemCaptions = new ConditionalWeakTable<Text, string>();
         private static readonly ConditionalWeakTable<Image, Text> Filters = new ConditionalWeakTable<Image, Text>();
         private static readonly ConditionalWeakTable<RectTransform, ArrowPlacement> Arrows =
             new ConditionalWeakTable<RectTransform, ArrowPlacement>();
@@ -16,12 +17,35 @@ namespace VNRevival.Atlyss
         internal static void Register(Harmony harmony)
         {
             harmony.Patch(AccessTools.PropertySetter(typeof(Text), nameof(Text.text)),
-                postfix: new HarmonyMethod(typeof(GalleryControlLabels), nameof(RecaptionMods)));
+                postfix: new HarmonyMethod(typeof(GalleryControlLabels), nameof(RecaptionText)));
             harmony.Patch(AccessTools.Method(typeof(Image), "OnEnable"),
                 postfix: new HarmonyMethod(typeof(GalleryControlLabels), nameof(ApplyFilterOnEnable)));
         }
 
-        private static void RecaptionMods(Text __instance) => ApplyMods(__instance, LanguageManager.CurrentLanguage);
+        private static void RecaptionText(Text __instance)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            ApplyMods(__instance, language);
+            ApplyShowItem(__instance, language);
+        }
+
+        internal static void ApplyShowItem(Text label, Language language)
+        {
+            const string stock = "Show Off";
+            if (!label || label.transform.parent?.name != "HB_showItemButton"
+                || label.transform.parent.parent?.parent?.name != "_itemPromptWindow")
+                return;
+            ShowItemCaptions.TryGetValue(label, out var previous);
+            if (label.text != stock && label.text != previous)
+                return;
+            var caption = language?.info.code == "ru-vnrevival"
+                && language.TryGetString("VNREVIVAL_HOMEBREWERY_SHOW_ITEM", out var translated) ? translated : stock;
+            if (label.text == caption)
+                return;
+            ShowItemCaptions.Remove(label);
+            ShowItemCaptions.Add(label, caption);
+            label.text = caption;
+        }
 
         internal static void ApplyMods(Text label, Language language)
         {

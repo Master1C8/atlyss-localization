@@ -268,6 +268,7 @@ namespace VNRevival.Atlyss
                 ScreenTextLayout.Prepare(screenText);
                 SettingsTextLayout.Prepare(screenText);
                 GalleryControlLabels.ApplyMods(screenText, language);
+                GalleryControlLabels.ApplyShowItem(screenText, language);
                 if (IsCharacterPlaceholder(screenText))
                 {
                     ApplyCharacterPlaceholder(screenText, language);
