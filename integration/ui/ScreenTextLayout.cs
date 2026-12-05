@@ -25,6 +25,14 @@ namespace VNRevival.Atlyss
         private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
         private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed, chatTranscript;
+        private static readonly (string marker, string caption)[] ChatDockLabels =
+        {
+            ("_globalButton_highlight", "_text_globalButton"),
+            ("_partyButton_highlight", "_text_partyButton"),
+            ("_roomButton_highlight", "_text_roomButton"),
+        };
+        private static readonly ConditionalWeakTable<Component, object> ChatDockLayouts =
+            new ConditionalWeakTable<Component, object>();
         private static FieldInfo consoleElement, consoleMapEntries, consoleEntryLabel, consoleMap, consolePeers;
         private static FieldInfo consoleMapName, consolePattern, consolePatternId;
         private static MethodInfo applyConsolePeer;
@@ -1148,6 +1156,20 @@ namespace VNRevival.Atlyss
             if (!(chatAssets.GetValue(__instance) is Component assets) || !assets
                 || !(gameFeed.GetValue(assets) is TMP_Text stock) || !stock)
                 return;
+
+            ChatDockLayouts.GetValue(assets, target =>
+            {
+                foreach (var (markerField, caption) in ChatDockLabels)
+                {
+                    if (!(AccessTools.Field(target.GetType(), markerField)?.GetValue(target) is Image marker)
+                        || !marker || !(marker.transform.parent is RectTransform button)
+                        || !(button.Find(caption)?.GetComponent<Text>() is Text label))
+                        continue;
+                    var effect = label.GetComponent<ControlCaptionInk>() ?? label.gameObject.AddComponent<ControlCaptionInk>();
+                    effect.Configure(button, marker.rectTransform, null);
+                }
+                return new object();
+            });
 
             var code = LanguageManager.CurrentLanguage?.info.code;
             bool rightToLeft = IsRightToLeft(code);

@@ -26,6 +26,8 @@ namespace VNRevival.Atlyss
             RegexOptions.CultureInvariant);
         private static readonly Regex DialogueLatinUtterance = new Regex(
             @"\b[A-Za-z]+(?:, [A-Za-z]+)+[!?]", RegexOptions.CultureInvariant);
+        private static readonly Regex LatinChatChannel = new Regex(
+            @"(?<!=)#[A-Za-z][A-Za-z0-9_]*", RegexOptions.CultureInvariant);
         private static readonly Regex HostConsolePeer = new Regex(
             @"^(\[[^\r\n]+\]) (.+) (\[[0-9.,]+ms\]) *$", RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
@@ -212,8 +214,12 @@ namespace VNRevival.Atlyss
                     if (label.name == "_gameVersionText" && label.transform.parent?.name == "_backdrop_escapeMenu"
                         && !string.IsNullOrEmpty(version) && display.EndsWith(" " + version, StringComparison.Ordinal))
                         display = display.Substring(0, display.Length - version.Length) + "\u2066" + version + "\u2069";
-                    if (label.name == "VNRevival Chat Transcript" && !string.IsNullOrEmpty(version))
-                        display = display.Replace(version, "\u2066" + version + "\u2069");
+                    if (label.name == "VNRevival Chat Transcript")
+                    {
+                        display = LatinChatChannel.Replace(display, match => "\u2066" + match.Value + "\u2069");
+                        if (!string.IsNullOrEmpty(version))
+                            display = display.Replace(version, "\u2066" + version + "\u2069");
+                    }
                     if (label.name == "Placeholder" && label.transform.parent?.name == "_chatbox_inputField")
                     {
                         const string shortcuts = "(>/g, /p, /z)";
