@@ -167,6 +167,7 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepUIBehavior"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(LocalizeShopName))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
+            ShopFreePrice.Register(harmony);
             var dialogue = AccessTools.TypeByName("DialogManager");
             currentDialogue = AccessTools.Field(dialogue, "_current");
             activeDialogue = AccessTools.Field(dialogue, "_isDialogEnabled");
