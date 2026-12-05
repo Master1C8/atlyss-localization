@@ -1,0 +1,108 @@
+"""Build the ATLYSS 0.1.1 compatibility repair from the verified site release."""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+BASE_SHA256 = "1b08672a7ecaef8d7273c2d1bd8a4893b6f55fe46012215099f6625f30aa55ff"
+ENGINE_SHA256 = "d5bf2fce2d790c5d25e6153d8f2ffe399db0771ac984997398518309ae13ecb9"
+LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
+ENGINE = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/Localyssation.dll"
+LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()
+
+# Route the existing reviewed translations through the repaired engine hooks.
+ALIASES = {
+    "QUEST_LOG_FULL": "VNREVIVAL_LITERAL_100665534_267",
+    "QUEST_LOG_FULL_ACCEPT": "VNREVIVAL_LITERAL_100667485_35",
+    "ALREADY_ON_THIS_QUEST": "VNREVIVAL_LITERAL_100667485_60",
+    "LOBBY_FULL": "VNREVIVAL_LITERAL_100666677_475",
+    "LOBBY_PASSWORD_LOBBY": "VNREVIVAL_LITERAL_100666677_585",
+    "LOBBY_JOIN_FRIEND": "VNREVIVAL_LITERAL_100666677_620",
+    "LOBBY_DIFFERENT_VERSION": "VNREVIVAL_LITERAL_100666677_664",
+    "LOBBY_INVALID": "VNREVIVAL_LITERAL_100666677_693",
+    "UNTITLED_LOBBY": "VNREVIVAL_LITERAL_100666638_24",
+    "SKILL_TOOLTIP_DESCRIPTOR_CONDITION_CANCEL_ON_HIT": "VNREVIVAL_LITERAL_100666246_382",
+    "CHAT_BEHAVIOUR_DISABLE_PARTY_CHANNEL_MESSAGE": "VNREVIVAL_LITERAL_100666468_9",
+    "CHAT_BEHAVIOUR_ENABLE_PARTY_CHANNEL_MESSAGE": "VNREVIVAL_LITERAL_100666468_22",
+    "CHAT_BEHAVIOUR_GLOBAL_CHANNEL_DISABLED": "VNREVIVAL_LITERAL_100666483_455",
+    "CHAT_BEHAVIOUR_PARTY_CHANNEL_DISABLED": "VNREVIVAL_LITERAL_100666483_475",
+    "CHAT_BEHAVIOUR_ROOM_CHANNEL_DISABLED": "VNREVIVAL_LITERAL_100666483_495",
+}
+
+# These patched methods are covered by the compatibility loader or the
+# quest-error display hook. Applying a second literal transpiler would
+# compete for the same instructions.
+REPLACED_METHODS = {
+    100665534, 100666246, 100666468, 100666483, 100666638, 100666677, 100667485,
+}
+
+
+def add_aliases(contents, locale):
+    text = contents.decode("utf-8")
+    translations = {}
+    for line in text.splitlines():
+        key, value = map(json.loads, line.split(": ", 1))
+        if key in translations:
+            raise ValueError(f"{locale}: duplicate translation key {key}")
+        translations[key] = value
+    additions = []
+    for key, original in ALIASES.items():
+        value = translations[original]
+        if key in translations:
+            if translations[key] != value:
+                raise ValueError(f"{locale}: incompatible value for {key}")
+        else:
+            additions.append(f"{json.dumps(key)}: {json.dumps(value)}\n")
+    return (text.rstrip("\n") + "\n" + "".join(additions)).encode()
+
+
+def build(base, engine, adapter, output):
+    if hashlib.sha256(base.read_bytes()).hexdigest() != BASE_SHA256:
+        raise ValueError("Expected the verified VN Revival 0.1.1 site ZIP.")
+    with ZipFile(base) as archive:
+        files = {item.filename: archive.read(item) for item in archive.infolist()}
+    if json.loads(files["manifest.json"])["version_number"] != "0.1.1":
+        raise ValueError("Unexpected release version.")
+    # The old provenance describes the original archive. Reattach exact
+    # build provenance only when preparing a new publication.
+    del files["vnrevival-release.json"]
+    engine_contents = engine.read_bytes()
+    if hashlib.sha256(engine_contents).hexdigest() != ENGINE_SHA256:
+        raise ValueError("Expected the compatibility build of the bundled Localyssation DLL.")
+    files[ENGINE] = engine_contents
+    files[LANGUAGES + "VNRevival.Atlyss.Ui.dll"] = adapter.read_bytes()
+    bindings_file = LANGUAGES + "static-ui.json"
+    bindings = json.loads(files[bindings_file])
+    if not REPLACED_METHODS <= {entry["token"] for entry in bindings["managed"]}:
+        raise ValueError("Missing original managed bindings.")
+    bindings["managed"] = [entry for entry in bindings["managed"] if entry["token"] not in REPLACED_METHODS]
+    files[bindings_file] = json.dumps(bindings, ensure_ascii=False, separators=(",", ":")).encode()
+    for locale in LOCALES:
+        prefix = f"{LANGUAGES}{locale}/"
+        if json.loads(files[prefix + "localyssationLanguage.json"])["code"] != f"{locale}-vnrevival":
+            raise ValueError(f"Unexpected locale descriptor for {locale}.")
+        name = prefix + f"strings.{locale}-vnrevival.yml"
+        files[name] = add_aliases(files[name], locale)
+    notice = ("\n\nThe bundled Localyssation 2.4.4 DLL includes VN Revival compatibility "
+              "changes for Steam build 21474249. See `installer/localyssation-compat` "
+              "in the VN Revival source repository.\n").encode()
+    files["THIRD_PARTY_NOTICES.md"] += notice
+    with ZipFile(output, "x") as archive:
+        for name, contents in sorted(files.items()):
+            archive.writestr(ZipInfo(name), contents, ZIP_DEFLATED, 9)
+    with ZipFile(output) as archive:
+        if archive.testzip() is not None:
+            raise ValueError("Generated archive failed integrity verification.")
+    print(f"{len(LOCALES)} locales, SHA-256 {hashlib.sha256(output.read_bytes()).hexdigest()}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("base", type=Path)
+    parser.add_argument("engine", type=Path)
+    parser.add_argument("adapter", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    build(args.base, args.engine, args.adapter, args.output)

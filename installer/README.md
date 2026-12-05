@@ -30,3 +30,19 @@ In the dependency directory, provide these exact files:
 - `Desperaski.zip` from [Localyssation v2.4.4](https://github.com/Desperaski/Localyssation/releases/tag/v2.4.4).
 - `EasySettings.zip` from [EasySettings 1.2.1](https://thunderstore.io/c/atlyss/p/Nessie/EasySettings/v/1.2.1/), plus `EasySettings-LICENSE.txt` from the [upstream repository](https://github.com/Nestorboy/ATLYSS-EasySettings).
 - `python-3.14.9-embed-amd64.zip` from the [Python 3.14.9 release](https://www.python.org/downloads/release/python-3149/).
+
+## Rebuild the 0.1.1 r2modman compatibility package
+
+Use the original VN Revival 0.1.1 Windows ZIP with the release provenance file.
+The builder checks its SHA-256 before reading its 30 locales. Extract the
+original `Localyssation.dll` from that ZIP and keep it separate from the output.
+
+1. Run `dotnet run --project installer/localyssation-compat -c Release -- <upstream-dll> <compatibility-dll>`.
+2. Build `integration/ui/VNRevival.Atlyss.Ui.csproj` with `AtlyssManaged` set
+   to the Steam build 21474249 managed directory, `AtlyssBepInEx` set to the
+   BepInEx 5.4.23.5 core directory, and `AtlyssLocalyssation` set to the
+   directory containing the generated `Localyssation.dll`.
+3. Run `python3 -B installer/build_thunderstore_011_compat.py <original-zip> <compatibility-dll> <ui-dll> <new-zip>`.
+
+The output installs in r2modman with BepInExPack 5.4.2305 and EasySettings 1.2.1.
+Its engine changes are limited to the bundled Desperaski 2.4.4 build.

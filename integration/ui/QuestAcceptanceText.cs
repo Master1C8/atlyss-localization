@@ -20,6 +20,10 @@ namespace VNRevival.Atlyss
                 finalizer: new HarmonyMethod(typeof(QuestAcceptanceText), nameof(End)));
             harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("ChatBehaviour"), "Init_GameLogicMessage",
                 new[] { typeof(string) }), prefix: new HarmonyMethod(typeof(QuestAcceptanceText), nameof(FixAcceptanceNotice)));
+            if (LocalyssationBuild.IsDesperaskiCompatibility)
+                harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("ErrorPromptTextManager"),
+                    "Init_ErrorPrompt", new[] { typeof(string) }),
+                    prefix: new HarmonyMethod(typeof(QuestAcceptanceText), nameof(LocalizeQuestError)));
         }
 
         private static void Begin(object __0, out object __state)
@@ -29,6 +33,27 @@ namespace VNRevival.Atlyss
         }
 
         private static void End(object __state) => accepting = __state;
+
+        private static void LocalizeQuestError(ref string __0)
+        {
+            string key;
+            switch (__0)
+            {
+                case "Quest Locked":
+                    key = "VNREVIVAL_LITERAL_100665534_46";
+                    break;
+                case "Quest Incomplete":
+                    key = "VNREVIVAL_LITERAL_100665534_211";
+                    break;
+                case "Inventory full to accept quest":
+                    key = "VNREVIVAL_LITERAL_100667485_129";
+                    break;
+                default:
+                    return;
+            }
+            if (LanguageManager.CurrentLanguage?.TryGetString(key, out var translated) == true)
+                __0 = translated;
+        }
 
         private static void FixAcceptanceNotice(ref string __0)
         {

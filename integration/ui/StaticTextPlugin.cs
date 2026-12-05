@@ -108,7 +108,15 @@ namespace VNRevival.Atlyss
                 var callback = new HarmonyMethod(typeof(StaticTextPlugin), nameof(OnTextEnabled));
                 callback.after = new[] { LoaderId };
                 foreach (var type in new[] { typeof(Text), typeof(TextMeshProUGUI), typeof(TextMeshPro), typeof(Dropdown) })
+                {
+                    if (type == typeof(Dropdown) && LocalyssationBuild.IsDesperaskiCompatibility)
+                    {
+                        harmony.Patch(AccessTools.DeclaredMethod(typeof(Selectable), "OnEnable"),
+                            postfix: new HarmonyMethod(typeof(StaticTextPlugin), nameof(OnSelectableEnabled)) { after = callback.after });
+                        continue;
+                    }
                     harmony.Patch(AccessTools.Method(type, "OnEnable"), postfix: callback);
+                }
                 if (document.loaderUiVariants != null && document.loaderUiVariants.Length > 0)
                     LoaderUiVariants.Register(harmony, document.loaderUiVariants);
                 var fieldTokens = (document.displayFieldMethods ?? Array.Empty<LocalDisplayFields.MethodBinding>())
@@ -217,6 +225,12 @@ namespace VNRevival.Atlyss
 
         private static void OnTextEnabled(Component __instance) =>
             instance?.Apply(__instance, LanguageManager.CurrentLanguage);
+
+        private static void OnSelectableEnabled(Selectable __instance)
+        {
+            if (__instance is Dropdown dropdown)
+                OnTextEnabled(dropdown);
+        }
 
         private static void KeepCameraCountersLive(Component __instance)
         {

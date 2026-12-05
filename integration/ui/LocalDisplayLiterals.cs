@@ -40,6 +40,7 @@ namespace VNRevival.Atlyss
 
         private static readonly Dictionary<MethodBase, MethodBinding> Methods =
             new Dictionary<MethodBase, MethodBinding>();
+        private static readonly HashSet<MethodBase> CompatibilityMethods = new HashSet<MethodBase>();
         private static readonly Dictionary<string, LiteralBinding> Notices =
             new Dictionary<string, LiteralBinding>(StringComparer.Ordinal);
 
@@ -61,9 +62,11 @@ namespace VNRevival.Atlyss
                     continue;
                 }
                 var patches = Harmony.GetPatchInfo(method)?.Transpilers;
+                bool composeWithCompatibilityLoader = LocalyssationBuild.IsDesperaskiCompatibility
+                    && patches?.Count > 0 && patches.All(patch => patch.owner == loader);
                 bool preserveStockOrdinals = LocalyssationBuild.IsAlhenix && patches?.Count == 1
                     && IsAlhenixNameLabelPatch(method, patches[0], loader);
-                if (!preserveStockOrdinals && patches?.Any(patch =>
+                if (!composeWithCompatibilityLoader && !preserveStockOrdinals && patches?.Any(patch =>
                     !IsCompatibleLoaderPatch(method, patch, loader)) == true)
                 {
                     if (LocalyssationBuild.IsAlhenix && (entry.token == 100666001 || entry.token == 100666776))
@@ -73,6 +76,8 @@ namespace VNRevival.Atlyss
                     continue;
                 }
                 Methods.Add(method, entry);
+                if (composeWithCompatibilityLoader)
+                    CompatibilityMethods.Add(method);
                 foreach (var row in entry.bindings.Where(IsNotice))
                     Notices.Add(row.key, row);
                 harmony.Patch(method, transpiler: preserveStockOrdinals ? beforeLoader : transpiler);
@@ -106,39 +111,59 @@ namespace VNRevival.Atlyss
         internal static void Clear()
         {
             Methods.Clear();
+            CompatibilityMethods.Clear();
             Notices.Clear();
         }
 
         private static IEnumerable<CodeInstruction> Transpile(
             IEnumerable<CodeInstruction> instructions, MethodBase __originalMethod)
-            => ApplyBindings(instructions.ToList(), Methods[__originalMethod]);
+            => ApplyBindings(instructions.ToList(), Methods[__originalMethod],
+                CompatibilityMethods.Contains(__originalMethod));
 
-        internal static List<CodeInstruction> ApplyBindings(List<CodeInstruction> original, MethodBinding entry)
+        internal static List<CodeInstruction> ApplyBindings(List<CodeInstruction> original, MethodBinding entry,
+            bool composeWithLoader = false)
         {
             var literals = original.Select((instruction, index) => (instruction, index))
                 .Where(item => item.instruction.opcode == OpCodes.Ldstr).ToArray();
-            if (!entry.stock.SequenceEqual(literals.Select(item => item.instruction.operand as string)))
+            bool sameInventory = entry.stock.SequenceEqual(literals.Select(item => item.instruction.operand as string));
+            if (!sameInventory && !composeWithLoader)
                 return original;
 
             var inserts = new Dictionary<int, LiteralBinding>();
             foreach (var row in entry.bindings)
             {
-                if (row.ordinal < 0 || row.ordinal >= literals.Length)
+                if (row.ordinal < 0 || row.ordinal >= entry.stock.Length)
                     return original;
-                var site = literals[row.ordinal].index;
-                if (IsNotice(row))
+                int site;
+                if (sameInventory)
+                    site = literals[row.ordinal].index;
+                else
                 {
-                    site = FindNoticeConcat(original, site, row);
-                    if (site < 0)
-                        return original;
+                    // A loader rewrite may remove literals or insert its own. Only
+                    // bind a surviving unique literal with its original display sink.
+                    string stock = entry.stock[row.ordinal];
+                    if (entry.stock.Count(value => value == stock) != 1)
+                        continue;
+                    var candidates = literals.Where(item => Equals(item.instruction.operand, stock)).ToArray();
+                    if (candidates.Length != 1)
+                        continue;
+                    site = candidates[0].index;
                 }
+                if (IsNotice(row))
+                    site = FindNoticeConcat(original, site, row);
                 else if (row.formatDistance > 0 || !string.IsNullOrEmpty(row.followingOp))
                 {
                     if (!MatchesCompositeDisplay(original, site, row))
-                        return original;
+                        site = -1;
                 }
                 else if (!MatchesLocalDisplay(original, site, row.consumer))
+                    site = -1;
+                if (site < 0)
+                {
+                    if (composeWithLoader)
+                        continue;
                     return original;
+                }
                 inserts.Add(site, row);
             }
 
