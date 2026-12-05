@@ -157,13 +157,13 @@ namespace VNRevival.Atlyss
             if (!Alive(manager) || !(currencyName.GetValue(statLogics.GetValue(manager)) is string currency)
                 || currency.Length == 0)
                 return;
-            string unit = Translate("VNREVIVAL_CURRENCY_", currency, "_NAME");
+            string unit = CurrencyDisplay.CountedName(LanguageManager.CurrentLanguage, currency, total);
             Display(label, key, total, unit, each);
         }
 
-        private static string Translate(string prefix, string stock, string suffix = "")
+        private static string Translate(string prefix, string stock)
         {
-            var key = prefix + KeyUtil.Normalize(stock) + suffix;
+            var key = prefix + KeyUtil.Normalize(stock);
             return LanguageManager.CurrentLanguage?.TryGetString(key, out var value) == true ? value : stock;
         }
 

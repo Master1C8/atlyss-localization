@@ -109,9 +109,7 @@ namespace VNRevival.Atlyss
             var unit = (string)currencyName.GetValue(statLogics.GetValue(manager));
             if (string.IsNullOrEmpty(unit))
                 return;
-            if (!language.TryGetString("VNREVIVAL_CURRENCY_" + KeyUtil.Normalize(unit) + "_NAME", out var localized))
-                localized = unit;
-            rewardLabel.text = Format(rewardLabel.text, format, amount, localized);
+            rewardLabel.text = Format(rewardLabel.text, format, amount, CurrencyDisplay.CountedName(language, unit, amount));
         }
 
         internal static string Format(string current, string template, object first, object second)

@@ -42,6 +42,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo vanityRaceName;
         private static FieldInfo activeDialogue, dialogueActor, currentDialogue, dialogueText;
         private static FieldInfo menuElementEnabled;
+        private static FieldInfo shopName;
         private static Type skillsMenu;
         private static Action<Text, Language> translatePlaceholder;
         private static readonly ConditionalWeakTable<Component, CreationLayout> Panels =
@@ -159,9 +160,13 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(console, "Handle_ServerInfo"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(RefreshHostConsoleCaptions)));
             var shop = AccessTools.TypeByName("ShopkeepManager");
+            shopName = AccessTools.Field(AccessTools.Field(shop, "_scriptShopkeep").FieldType, "_shopName");
             menuElementEnabled = AccessTools.Field(AccessTools.TypeByName("MenuElement"), "isEnabled");
             harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepPromptWindows"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(KeepShopPromptsOnScreen)));
+            harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepUIBehavior"),
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(LocalizeShopName))
+                { after = new[] { "org.sallys-workshop.localyssation" } });
             var dialogue = AccessTools.TypeByName("DialogManager");
             currentDialogue = AccessTools.Field(dialogue, "_current");
             activeDialogue = AccessTools.Field(dialogue, "_isDialogEnabled");
@@ -888,6 +893,19 @@ namespace VNRevival.Atlyss
                 paintedRight = LeftEdge(label, first) - 6f;
                 BoundHorizontalInk(vertices, paintedLeft, paintedRight);
             }
+        }
+
+        private static void LocalizeShopName(UnityEngine.Object ____scriptShopkeep, Text ____shopkeepHeaderText)
+        {
+            var language = LanguageManager.CurrentLanguage;
+            if (language?.info.code != "ru-vnrevival" || !____scriptShopkeep || !____shopkeepHeaderText
+                || !(shopName.GetValue(____scriptShopkeep) is string stock) || stock.Length == 0)
+                return;
+            var current = ____shopkeepHeaderText.text;
+            bool decorated = current == "- " + stock + " -";
+            if ((current == stock || decorated)
+                && language.TryGetString("SHOP_KEEP_" + KeyUtil.Normalize(stock) + "_SHOP_NAME", out var translated))
+                ____shopkeepHeaderText.text = decorated ? "- " + translated + " -" : translated;
         }
 
         private static void KeepShopPromptsOnScreen(Component ____promptWindowElement,
