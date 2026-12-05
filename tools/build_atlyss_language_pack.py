@@ -318,6 +318,22 @@ def key_for(prefix, name, suffix):
     return "_".join(part for part in (prefix, normalize(name), suffix) if part)
 
 
+def equipment_stat_aliases(static_rows):
+    aliases = {}
+    prefix = "Canvas_Tooltips/_dolly_tooltips/_tooltip_equip/_itemToolTipBase/_tab_equipStats/"
+    for row in static_rows:
+        if row["scene"] != "01_rootScene" or not row["path"].startswith(prefix):
+            continue
+        tag = re.fullmatch(r"_statCell_([A-Za-z]+)Tag", row["path"].rsplit("/", 1)[-1])
+        if tag:
+            name = re.sub(r"[A-Z]", lambda letter: "_" + letter.group(), tag[1])
+            key = key_for("ITEM_STAT_DISPLAY", name, "")
+            require(key not in aliases, f"Duplicate equipment stat caption: {key}")
+            aliases[key] = row["key"]
+    require(len(aliases) == 17, "Incomplete stock equipment stat caption set")
+    return aliases
+
+
 def dialog_key(base, path, local=None):
     if local:
         if len(path) < 4 or path[:2] != ["_localDialogBranch", "dialogs"]:
@@ -1013,6 +1029,7 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
         field_rows = list(local_field_groups(units, groups))
         trigger_rows = list(stock_trigger_groups(units, objects, groups, contracts, template_routes))
         equipment_rows = list(equipment_bonus_groups(units, objects, groups))
+    equipment_aliases = equipment_stat_aliases(static_rows) if ui_adapter else {}
     names = locale_names()
     gallery_labels = read(ROOT / "localization/gallery-interface-labels.json")
     require(gallery_labels["source"] == ["Mods", "All", "Language", "Translator Mode", "WASD (8 Directional)", "- Select Waypoint -"]
@@ -1281,6 +1298,10 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             strings["SETTINGS_AUDIO_CELL_GUI_VOLUME"] = "Kiwango cha sauti ya kiolesura"
             strings["SETTINGS_AUDIO_CELL_MASTER_VOLUME"] = "Kiwango cha Jumla cha Sauti"
             strings["QUEST_TRIGGER_GATEWAYDISCOVERTRIGGER_PREFIX"] = "Lango"
+        for key, source in equipment_aliases.items():
+            require(source in strings and (key not in strings or strings[key] == strings[source]),
+                    f"Conflicting or missing equipment stat caption: {locale}/{key}")
+            strings[key] = strings[source]
         require(all(templates[name] == stock for name, stock in stock_templates.items()),
                 f"Native condition marker differs from the approved template: {locale}")
         mapped.update(identity for identity, uses in template_uses.items()

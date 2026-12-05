@@ -89,11 +89,10 @@ namespace VNRevival.Atlyss
                 quantity <= 1 ? key : key + "_MULTIPLE", total, each);
         }
 
-        private static void WeaponType(object __0, object __1, bool ____isGambleItem,
-            float ____dataDisplayBuffer, Text ____equipToolTipType)
+        private static void WeaponType(object __0, object __1, bool ____isGambleItem, Text ____equipToolTipType)
         {
-            if (!Alive(__0) || __1 == null || ____isGambleItem || ____dataDisplayBuffer >= 0.8f
-                || !weaponType.DeclaringType.IsInstanceOfType(__0))
+            // The loader refreshes this caption even when the stock tooltip paint is throttled.
+            if (!Alive(__0) || __1 == null || ____isGambleItem || !weaponType.DeclaringType.IsInstanceOfType(__0))
                 return;
             var type = weaponType.GetValue(__0);
             if (Alive(type) && weaponTag.GetValue(type) is string name && name.Length > 0)

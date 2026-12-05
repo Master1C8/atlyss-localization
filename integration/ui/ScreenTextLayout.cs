@@ -160,6 +160,16 @@ namespace VNRevival.Atlyss
                 return;
             if (FitEnchanterText(text, parent))
                 return;
+            if (parent.parent?.name == "_tab_equipStats" && text.name.StartsWith("_statCell_", StringComparison.Ordinal)
+                && text.name.EndsWith("Tag", StringComparison.Ordinal)
+                && parent.Find(text.name.Substring(0, text.name.Length - 3) + "Counter"))
+            {
+                // The stock row is a zero-size anchor. Its two children have independent fields.
+                BoundedInkLabels.GetValue(text, _ => new object());
+                // Its height is driven by the caption, so feeding that height back into font fitting collapses the row.
+                FitControl(text);
+                return;
+            }
             if (parent.name == "Image_01" && Under(parent, "_statsCell_infoStatPanel"))
             {
                 BoundedInkLabels.GetValue(text, _ => new object());
