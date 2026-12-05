@@ -23,6 +23,7 @@ namespace VNRevival.Atlyss
         private static readonly string[] MapZoneKeys =
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
         private static FieldInfo selectionCanvas, selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
+        private static FieldInfo selectionMode, slotAppearance, slotRace;
         private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed, chatTranscript;
         private static readonly (string marker, string caption)[] ChatDockLabels =
@@ -91,6 +92,7 @@ namespace VNRevival.Atlyss
             var selection = AccessTools.TypeByName("CharacterSelectManager");
             selectionCanvas = AccessTools.Field(selection, "_characterSelectCanvasObject");
             selectionPage = AccessTools.Field(selection, "_pageTextCounter");
+            selectionMode = AccessTools.Field(selection, "_gameModeTypeHeader");
             previousSlotPage = AccessTools.Field(selection, "_previousSlotPageButton");
             nextSlotPage = AccessTools.Field(selection, "_nextSlotPageButton");
             deleteConfirmation = AccessTools.Field(selection, "_characterDeleteConfirmInput");
@@ -105,6 +107,8 @@ namespace VNRevival.Atlyss
             slotNumber = AccessTools.Field(slot, "_fileNumberText");
             slotSelection = AccessTools.Field(slot, "_selectedImage");
             slotFile = AccessTools.Field(slot, "_characterFileData");
+            slotAppearance = AccessTools.Field(slotFile.FieldType, "_appearanceProfile");
+            slotRace = AccessTools.Field(slotAppearance.FieldType, "_setRaceTag");
             slotIndex = AccessTools.Field(slot, "_dataID");
             emptySlot = AccessTools.Field(slotFile.FieldType, "_isEmptySlot");
             harmony.Patch(AccessTools.DeclaredMethod(slot, "Update"),
@@ -1376,13 +1380,17 @@ namespace VNRevival.Atlyss
 
         private static void FitCharacterSelection(object __instance)
         {
+            var language = LanguageManager.CurrentLanguage;
             if ((bool)deletionOpen.GetValue(__instance)
                 && deleteConfirmation.GetValue(__instance) is InputField input && input
                 && input.placeholder is Text hint && hint)
-                translatePlaceholder(hint, LanguageManager.CurrentLanguage);
+                translatePlaceholder(hint, language);
             if (selectionCanvas.GetValue(__instance) is GameObject selection && selection.activeInHierarchy
                 && selection.transform is RectTransform canvas)
             {
+                if (language?.info.code == "ru-vnrevival")
+                    RussianCharacterSelectionText.ApplyMenu(language, canvas,
+                        selectionMode.GetValue(__instance) as Text, selectionPage.GetValue(__instance) as Text);
                 FitSelectionButton(canvas, "_button_select", "_text_button_selectCharacter", "_gamepadIco_selectSlot");
                 FitSelectionButton(canvas, "_button_return", "_text_button_return", "_gamepadIco_return");
             }
@@ -1471,6 +1479,14 @@ namespace VNRevival.Atlyss
             }
             if (slotDescription.GetValue(__instance) is TMP_Text info && info)
             {
+                var current = info.text;
+                if (!vacant && locale == "ru-vnrevival" && current?.StartsWith("Lv-", StringComparison.Ordinal) == true
+                    && slotAppearance.GetValue(file) is object appearance && slotRace.GetValue(appearance) is string race)
+                {
+                    var translated = RussianCharacterSelectionText.LocalizeSlot(language, current, race);
+                    if (translated != current)
+                        info.text = translated;
+                }
                 if (!vacant && info.rectTransform.parent is RectTransform row
                     && slotClassIcon.GetValue(__instance) is Image emblem && emblem)
                 {
