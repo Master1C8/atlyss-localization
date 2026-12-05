@@ -48,6 +48,7 @@ namespace VNRevival.Atlyss
             var module = Assembly.Load("Assembly-CSharp").ManifestModule;
             const string loader = "org.sallys-workshop.localyssation";
             var transpiler = new HarmonyMethod(typeof(LocalDisplayLiterals), nameof(Transpile)) { after = new[] { loader } };
+            var beforeLoader = new HarmonyMethod(typeof(LocalDisplayLiterals), nameof(Transpile)) { before = new[] { loader } };
             foreach (var entry in entries)
             {
                 var method = module.ResolveMethod(entry.token);
@@ -59,17 +60,33 @@ namespace VNRevival.Atlyss
                     harmony.Patch(sink, prefix: new HarmonyMethod(typeof(LocalDisplayLiterals), nameof(ResolvePartyChannelNotice)));
                     continue;
                 }
-                if (Harmony.GetPatchInfo(method)?.Transpilers.Any(patch =>
+                var patches = Harmony.GetPatchInfo(method)?.Transpilers;
+                bool preserveStockOrdinals = LocalyssationBuild.IsAlhenix && patches?.Count == 1
+                    && IsAlhenixNameLabelPatch(method, patches[0], loader);
+                if (!preserveStockOrdinals && patches?.Any(patch =>
                     !IsCompatibleLoaderPatch(method, patch, loader)) == true)
                 {
-                    warn($"Existing transpiler owns method {entry.token}.");
+                    if (LocalyssationBuild.IsAlhenix && (entry.token == 100666001 || entry.token == 100666776))
+                        warn($"Existing transpilers own method {entry.token}: {LocalyssationBuild.DescribePatches(patches)}.");
+                    else
+                        warn($"Existing transpiler owns method {entry.token}.");
                     continue;
                 }
                 Methods.Add(method, entry);
                 foreach (var row in entry.bindings.Where(IsNotice))
                     Notices.Add(row.key, row);
-                harmony.Patch(method, transpiler: transpiler);
+                harmony.Patch(method, transpiler: preserveStockOrdinals ? beforeLoader : transpiler);
             }
+        }
+
+        private static bool IsAlhenixNameLabelPatch(MethodBase method, Patch patch, string loader)
+        {
+            return (method.DeclaringType?.Name == "WhoListDataEntry" && method.Name == "Handle_WhoDataEntry"
+                && LocalyssationBuild.MatchesTranspiler(patch, loader,
+                    "Localyssation.Patches.ReplaceText.RTWhoListDataEntryPatch", "Transpiler"))
+                || (method.DeclaringType?.Name == "Player" && method.Name == "<Handle_ClientParameters>g__Handle_NameTagDisplay|81_0"
+                && LocalyssationBuild.MatchesTranspiler(patch, loader,
+                    "Localyssation.Patches.ReplaceText.RTPlayerNameTagPatch", "Transpiler"));
         }
 
         private static bool IsCompatibleLoaderPatch(MethodBase method, Patch patch, string loader)

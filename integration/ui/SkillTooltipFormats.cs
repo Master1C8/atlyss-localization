@@ -1,10 +1,8 @@
 using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Reflection.Emit;
-using System.Security.Cryptography;
 using HarmonyLib;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
@@ -14,7 +12,6 @@ namespace VNRevival.Atlyss
     internal static class SkillTooltipFormats
     {
         private const string LoaderId = "org.sallys-workshop.localyssation";
-        private const string LoaderSha = "02c65c25229eecc33aff4c59a0b38fd225caf08c08b24f7d14aec0eb8df89b56";
         private const string LoaderType = "Localyssation.Patches.ReplaceText.SkillToolTip_Apply_SkillDescriptorInfo";
 
         [Serializable]
@@ -39,20 +36,20 @@ namespace VNRevival.Atlyss
         internal static void Register(Harmony harmony, Row[] rows, Action<string> warn)
         {
             var assembly = typeof(KeyUtil).Assembly;
-            using (var stream = File.OpenRead(assembly.Location))
-            using (var sha = SHA256.Create())
-                if (BitConverter.ToString(sha.ComputeHash(stream)).Replace("-", "").ToLowerInvariant() != LoaderSha)
-                {
-                    warn("Additional skill tooltip formats require the pinned Localyssation 2.4.4 DLL.");
-                    return;
-                }
+            if (!LocalyssationBuild.HasVerifiedTooltipPatches)
+            {
+                warn("Additional skill tooltip formats require a verified Localyssation DLL.");
+                return;
+            }
             var owner = assembly.GetType(LoaderType);
             var target = AccessTools.DeclaredMethod(AccessTools.TypeByName("SkillToolTip"),
                 "<Apply_SkillDescriptorInfo>g__Init_TermMacros|23_0");
-            if (owner == null || target == null || Harmony.GetPatchInfo(target)?.Transpilers
-                    .Any(patch => patch.owner == LoaderId && patch.PatchMethod.DeclaringType == owner) != true)
+            var patches = target == null ? null : Harmony.GetPatchInfo(target)?.Transpilers;
+            if (owner == null || target == null || patches
+                    ?.Any(patch => LocalyssationBuild.MatchesTranspiler(patch, LoaderId, LoaderType, "Transpiler")) != true)
             {
-                warn("The pinned skill tooltip transpiler is absent.");
+                var active = LocalyssationBuild.DescribePatches(patches);
+                warn($"The pinned skill tooltip transpiler is absent. Target: {target}; current transpilers: {active}.");
                 return;
             }
             var macro = AccessTools.DeclaredMethod(owner, "AlterSkillDescription", new[] { typeof(string), typeof(string) });

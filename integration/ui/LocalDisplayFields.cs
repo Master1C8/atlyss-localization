@@ -51,16 +51,26 @@ namespace VNRevival.Atlyss
             var module = Assembly.Load("Assembly-CSharp").ManifestModule;
             literals = (managedLiterals ?? Array.Empty<LocalDisplayLiterals.MethodBinding>()).ToDictionary(row => row.token);
             var transpiler = new HarmonyMethod(typeof(LocalDisplayFields), nameof(Transpile));
+            const string loader = "org.sallys-workshop.localyssation";
+            var beforeLoader = new HarmonyMethod(typeof(LocalDisplayFields), nameof(Transpile)) { before = new[] { loader } };
             foreach (var entry in entries)
             {
                 var method = module.ResolveMethod(entry.token);
-                if (Harmony.GetPatchInfo(method)?.Transpilers.Any() == true)
+                var patches = Harmony.GetPatchInfo(method)?.Transpilers;
+                bool preserveResourceRead = LocalyssationBuild.IsAlhenix && patches?.Count == 1
+                    && method.DeclaringType?.Name == "PlayerInteract" && method.Name == "InteractQueue_ResourceEntity"
+                    && LocalyssationBuild.MatchesTranspiler(patches[0], loader,
+                        "Localyssation.Patches.ReplaceText.RTReplacer", "PlayerInteract_InteractQueue_ResourceEntity_Transpiler");
+                if (!preserveResourceRead && patches?.Any() == true)
                 {
-                    warn($"Existing transpiler owns display-field method {entry.token}.");
+                    if (LocalyssationBuild.IsAlhenix && entry.token == 100667168)
+                        warn($"Existing transpilers own display-field method {entry.token}: {LocalyssationBuild.DescribePatches(patches)}.");
+                    else
+                        warn($"Existing transpiler owns display-field method {entry.token}.");
                     continue;
                 }
                 Methods.Add(method, entry);
-                harmony.Patch(method, transpiler: transpiler);
+                harmony.Patch(method, transpiler: preserveResourceRead ? beforeLoader : transpiler);
             }
         }
 
