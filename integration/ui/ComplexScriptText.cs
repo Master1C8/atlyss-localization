@@ -23,6 +23,8 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, CachedLayout>();
         private static readonly ConditionalWeakTable<Text, object> VectorMaterial =
             new ConditionalWeakTable<Text, object>();
+        private static readonly ConditionalWeakTable<Text, Shadow> SuppressedJournalShadows =
+            new ConditionalWeakTable<Text, Shadow>();
 
         internal static void Register(Harmony harmony, string directory, Dictionary<string, string> lineBreaks,
             Action<string> warn)
@@ -144,6 +146,7 @@ namespace VNRevival.Atlyss
             var layout = Get(__instance);
             if (layout == null)
             {
+                RestoreJournalShadow(__instance);
                 if (VectorMaterial.Remove(__instance))
                     __instance.canvasRenderer.SetTexture(__instance.mainTexture);
                 return true;
@@ -159,6 +162,8 @@ namespace VNRevival.Atlyss
             float top = rect.yMax - (rect.height - layout.Height) * vertical / 2f;
             var vertex = UIVertex.simpleVert;
             vertex.uv0 = new Vector4(0.5f, 0.5f, 0f, 0f);
+            bool journalSummary = __instance.name == "_text_questSummary"
+                && __instance.transform.parent?.name == "_scrollContent_questInfo";
             foreach (var line in layout.Lines)
             {
                 float left = rect.xMin + (rect.width - line.Width) * horizontal / 2f;
@@ -172,28 +177,59 @@ namespace VNRevival.Atlyss
                     float scale = cluster.Size / Em;
                     foreach (var glyph in cluster.Glyphs)
                     {
-                        var vertices = cluster.Font.Outline(glyph.Index);
-                        for (int offset = 0; offset < vertices.Length; offset += 6)
+                        void AddPoint(float x, float y)
                         {
-                            int start = toFill.currentVertCount;
-                            for (int point = 0; point < 3; ++point)
-                            {
-                                float y = vertices[offset + point * 2 + 1];
-                                float x = vertices[offset + point * 2];
-                                if (cluster.Style.Italic)
-                                    x += y * 0.16f;
-                                vertex.position = new Vector3(left + (x + glyph.X) * scale,
-                                    baseline + (y + glyph.Y) * scale);
-                                toFill.AddVert(vertex);
-                            }
-                            toFill.AddTriangle(start, start + 1, start + 2);
+                            if (cluster.Style.Italic)
+                                x += y * 0.16f;
+                            vertex.position = new Vector3(left + (x + glyph.X) * scale,
+                                baseline + (y + glyph.Y) * scale);
+                            toFill.AddVert(vertex);
+                        }
+
+                        int start = toFill.currentVertCount;
+                        if (journalSummary)
+                        {
+                            var outline = cluster.Font.Indexed(glyph.Index);
+                            foreach (var point in outline.Points)
+                                AddPoint(point.x, point.y);
+                            var triangles = outline.Triangles;
+                            for (int i = 0; i < triangles.Length; i += 3)
+                                toFill.AddTriangle(start + triangles[i], start + triangles[i + 1], start + triangles[i + 2]);
+                        }
+                        else
+                        {
+                            var points = cluster.Font.Outline(glyph.Index);
+                            for (int i = 0; i < points.Length; i += 2)
+                                AddPoint(points[i], points[i + 1]);
+                            for (int index = start; index < toFill.currentVertCount; index += 3)
+                                toFill.AddTriangle(index, index + 1, index + 2);
                         }
                         left += glyph.Advance * scale;
                     }
                 }
                 top -= line.Height;
             }
+            if (journalSummary)
+            {
+                // Unity's Shadow expands indexed triangles into a duplicated vertex stream.
+                if (toFill.currentIndexCount < 32500)
+                    RestoreJournalShadow(__instance);
+                else if (__instance.GetComponent<Shadow>() is Shadow shadow && shadow.enabled)
+                {
+                    SuppressedJournalShadows.GetValue(__instance, _ => shadow);
+                    shadow.enabled = false;
+                }
+            }
             return false;
+        }
+
+        private static void RestoreJournalShadow(Text label)
+        {
+            if (!SuppressedJournalShadows.TryGetValue(label, out var shadow))
+                return;
+            SuppressedJournalShadows.Remove(label);
+            if (shadow)
+                shadow.enabled = true;
         }
 
         private sealed class CachedLayout

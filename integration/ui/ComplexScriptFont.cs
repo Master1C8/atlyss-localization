@@ -10,6 +10,7 @@ namespace VNRevival.Atlyss
         private readonly Native native;
         private readonly IntPtr font;
         private readonly Dictionary<uint, float[]> outlines = new Dictionary<uint, float[]>();
+        private readonly Dictionary<uint, IndexedOutline> indexedOutlines = new Dictionary<uint, IndexedOutline>();
         private readonly Dictionary<uint, bool> coverage = new Dictionary<uint, bool>();
 
         private ComplexScriptFont(Native native, IntPtr font)
@@ -67,6 +68,42 @@ namespace VNRevival.Atlyss
             finally
             {
                 native.OutlineClose(outline);
+            }
+        }
+
+        internal IndexedOutline Indexed(uint glyph)
+        {
+            if (indexedOutlines.TryGetValue(glyph, out var cached))
+                return cached;
+            var outline = Outline(glyph);
+            var points = new List<(float x, float y)>();
+            var pointIndices = new Dictionary<(float x, float y), int>();
+            var triangles = new int[outline.Length / 2];
+            for (int i = 0; i < triangles.Length; i++)
+            {
+                var point = (outline[i * 2], outline[i * 2 + 1]);
+                if (!pointIndices.TryGetValue(point, out int index))
+                {
+                    index = points.Count;
+                    points.Add(point);
+                    pointIndices.Add(point, index);
+                }
+                triangles[i] = index;
+            }
+            var result = new IndexedOutline(points.ToArray(), triangles);
+            indexedOutlines.Add(glyph, result);
+            return result;
+        }
+
+        internal sealed class IndexedOutline
+        {
+            internal readonly (float x, float y)[] Points;
+            internal readonly int[] Triangles;
+
+            internal IndexedOutline((float x, float y)[] points, int[] triangles)
+            {
+                Points = points;
+                Triangles = triangles;
             }
         }
 
