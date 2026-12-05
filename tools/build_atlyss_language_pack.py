@@ -1244,6 +1244,12 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             if (row["stock"] == "Search Lobby Name..." and row["key"] in strings
                     and row["path"].endswith("/_input_findLobby/Placeholder")):
                 strings[row["key"]] = lobby_search
+        body_texture_key = "CHARACTER_CREATION_CUSTOMIZER_COLOR_BODY_TEXTURE"
+        strings[body_texture_key] = re.sub(r" {2,}", " ", strings[body_texture_key])
+        for row in [*static_rows, *(variant for variant, _ in variant_rows)]:
+            if (row["stock"] == "Body  Texture" and row["key"] in strings
+                    and row["path"].endswith("/_customizer_color/_dolly_bodyColor/_characterButtonSelector")):
+                strings[row["key"]] = re.sub(r" {2,}", " ", strings[row["key"]])
         if locale == "tr":
             magic_power = stat_caption_overrides[locale]["MAGIC_POW"]
             strings["TAB_MENU_CELL_STATS_INFO_CELL_MAGIC_POW"] = magic_power
