@@ -11,7 +11,7 @@ namespace VNRevival.Atlyss
     internal static class LocalyssationBuild
     {
         private const string DesperaskiHash = "02c65c25229eecc33aff4c59a0b38fd225caf08c08b24f7d14aec0eb8df89b56";
-        private const string DesperaskiCompatibilityHash = "d5bf2fce2d790c5d25e6153d8f2ffe399db0771ac984997398518309ae13ecb9";
+        private const string DesperaskiCompatibilityHash = "099885fa8e191e6d039b7513f6096e2beb27467ec2b54cad7a66a8b26b844f5d";
         private const string AlhenixHash = "083daeebdac289046be2b8e00e6701010cc4d6921fde96980fe769191cdb99b1";
         private static readonly Lazy<string> Hash = new Lazy<string>(() =>
         {

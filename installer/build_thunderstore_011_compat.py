@@ -7,7 +7,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 BASE_SHA256 = "1b08672a7ecaef8d7273c2d1bd8a4893b6f55fe46012215099f6625f30aa55ff"
-ENGINE_SHA256 = "d5bf2fce2d790c5d25e6153d8f2ffe399db0771ac984997398518309ae13ecb9"
+ENGINE_SHA256 = "099885fa8e191e6d039b7513f6096e2beb27467ec2b54cad7a66a8b26b844f5d"
 LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
 ENGINE = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/Localyssation.dll"
 LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()

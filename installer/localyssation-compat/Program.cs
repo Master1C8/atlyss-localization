@@ -42,6 +42,17 @@ array.Previous.OpCode = OpCodes.Ldc_I4_6;
 ring.Next.Next.Next.OpCode = OpCodes.Ldc_I4_5;
 Remove(equipment, ring.Previous.Previous, 4);
 
+// Zone chat has a disabled-channel notice and no separate room-entry hint.
+var sendChat = Body(replacer, "ChatBehaviour__Send_ChatMessage__Transpiler");
+var roomHint = sendChat.Instructions.Single(i => i.Operand is FieldReference field
+    && field.Name == "ENTER_A_ROOM_HINT");
+var chatKeys = sendChat.Instructions.Single(i => i.OpCode == OpCodes.Newarr);
+Require(chatKeys.Previous.OpCode == OpCodes.Ldc_I4_4 && roomHint.Previous.OpCode == OpCodes.Ldc_I4_3
+    && roomHint.Previous.Previous.OpCode == OpCodes.Dup && roomHint.Next.OpCode == OpCodes.Stelem_Ref,
+    "legacy chat hint");
+chatKeys.Previous.OpCode = OpCodes.Ldc_I4_3;
+Remove(sendChat, roomHint.Previous.Previous, 4);
+
 // Apply the rarity spacer in the declared item-tooltip update, where the
 // tooltip exists. The original implementation already checks for duplicates.
 var itemPostfix = replacer.Methods.Single(method => method.Name == "ItemToolTip_Awake_Postfix");
@@ -54,12 +65,14 @@ patch.ConstructorArguments[1] = new CustomAttributeArgument(module.TypeSystem.St
 var settings = Body(replacer, "SettingsManager_Start");
 foreach (var path in new[] { "Image_06", "Image_07", "_cell_keybinding_lexicon", "_cell_defaultChatRoom",
     "Canvas_SettingsMenu/_dolly_settingsMenu/_dolly_videoSettingsTab(Clone)/_backdrop_videoTab/Scroll View_videoTab/Viewport_videoTab/Content_videoTab/EasySettings TabSelector(Clone)/Label" })
-{
-    var entry = String(settings, path);
-    Require(entry.Previous.OpCode == OpCodes.Dup && entry.Next.Next.Operand is MethodReference call
-        && call.Name == "Add" && call.DeclaringType.Name == "Dictionary`2", path);
-    Remove(settings, entry.Previous, 4);
-}
+    RemoveDictionaryEntry(settings, path);
+
+RemoveDictionaryEntry(Body(replacer, "MainMenuManager_Awake"), "_selector_weaponLoadout");
+// The live Recall subtitle uses TMP and is localized by the UI adapter.
+RemoveDictionaryEntry(Body(replacer, "SkillsMenuCell_Cell_OnAwake"),
+    "_skillContentGroups/Content_generalSkills/_skillsCell_skillListObject_recall/_text_skillRank");
+const string LobbyBack = "Canvas_SteamLobbyFinder/_dolly_lobbyFinderWindow/_dolly_finderOptions/_cancelLobbyFinderButton";
+String(Body(replacer, "SteamManager__Awake__Postfix"), LobbyBack).Operand = LobbyBack + "/Text (Legacy)";
 
 assembly.Write(args[1], new WriterParameters { DeterministicMvid = true });
 Console.WriteLine(Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(args[1]))).ToLowerInvariant());
@@ -108,6 +121,14 @@ static void Remove(MethodBody body, Instruction first, int count)
         il.Remove(first);
         first = next;
     }
+}
+
+static void RemoveDictionaryEntry(MethodBody body, string path)
+{
+    var entry = String(body, path);
+    Require(entry.Previous.OpCode == OpCodes.Dup && entry.Next.Next.Operand is MethodReference call
+        && call.Name == "Add" && call.DeclaringType.Name == "Dictionary`2", path);
+    Remove(body, entry.Previous, 4);
 }
 
 static void Require(bool condition, string site)
