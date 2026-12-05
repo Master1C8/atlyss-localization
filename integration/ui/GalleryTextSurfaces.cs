@@ -40,6 +40,7 @@ namespace VNRevival.Atlyss
                     case "_sellPromptWindow":
                     case "_dolly_questBox":
                     case "_dolly_enchanterBox":
+                    case "_dolly_dungeonPortal":
                     case "_dolly_worldPortal":
                     case "_dolly_vanityMirrorBox_00":
                     case "_dolly_vanityMirrorBox_01":

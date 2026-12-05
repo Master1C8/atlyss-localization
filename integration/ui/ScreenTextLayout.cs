@@ -233,6 +233,8 @@ namespace VNRevival.Atlyss
                 FitBoundedBox(text, parent, Inset(parent.rect, 8f, 3f), 22);
                 return;
             }
+            if (FitDungeonChoice(text, parent))
+                return;
             if (FitsGameplayCaption(text, parent))
                 FitControl(text);
             if (parent.name == "_whoListEntryHeader"
@@ -570,6 +572,24 @@ namespace VNRevival.Atlyss
                 return true;
             }
             return false;
+        }
+
+        private static bool FitDungeonChoice(Text label, RectTransform parent)
+        {
+            var iconName = label.name switch
+            {
+                "_buttonText_enterDungeon_easy" => "_ico_easyDungeon_bk",
+                "_buttonText_enterDungeon_normal" => "_ico_normalDungeon_bk",
+                "_buttonText_enterDungeon_hard" => "_icon_hardlDungeon_bk",
+                _ => null
+            };
+            if (iconName == null || !(parent.Find(iconName) is RectTransform icon))
+                return false;
+            var area = Inset(parent.rect, 8f, 4f);
+            area.xMin = RightEdge(parent, icon) + 6f;
+            VerticallyCenteredLabels.GetValue(label, _ => new object());
+            FitBoundedBox(label, parent, area, 22);
+            return true;
         }
 
         private static bool FitCharacterDeleteText(Text label, RectTransform parent)
