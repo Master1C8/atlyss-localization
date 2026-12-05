@@ -55,6 +55,13 @@ namespace VNRevival.Atlyss
         private static bool IsLocale(string code) =>
             code == "ar-vnrevival" || code == "fa-vnrevival" || code == "he-vnrevival";
 
+        internal static string WorldCaption(string value, bool rich, string locale)
+        {
+            if (order == null || !IsLocale(locale) || !NativeVisualOrder.ContainsRightToLeft(value))
+                return value;
+            return order.Paragraphs(value, rich, _ => true) ?? value;
+        }
+
         private static bool IsScoped(Text text)
         {
             if (text.GetComponentInParent(itemTooltip))

@@ -352,6 +352,11 @@ namespace VNRevival.Atlyss
             if (key == null && previous == null)
                 return current;
             var next = key != null && language.TryGetString(key, out var localized) ? localized : expected;
+            if (component is TextMeshPro world && !world.isRightToLeftText
+                && (world.name == "_text_npcName" || world.name == "_text_npcSubtitle"))
+                next = RightToLeftText.WorldCaption(next, world.richText, language.info.code);
+            if (next != expected && expected == "Host Console Log Terminal" && component.name == "_text_consoleTextField")
+                next += "\n";
             if (key != null && next != expected)
                 applied[slot] = new AppliedText(expected, next);
             else
