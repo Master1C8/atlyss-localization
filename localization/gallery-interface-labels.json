@@ -169,6 +169,25 @@
     "zh": "连接 ID",
     "zh-TW": "連線 ID"
   },
+  "arenaStatusCaptions": {
+    "ar": "مفعّل",
+    "bg": "АКТИВНО",
+    "es": "ACTIVO",
+    "fa": "فعال",
+    "fil": "AKTIBO",
+    "fr": "ACTIF",
+    "he": "פעיל",
+    "hi": "सक्रिय",
+    "ja": "有効",
+    "ko": "활성",
+    "nl": "ACTIEF",
+    "ro": "ACTIV",
+    "sw": "IMEWASHWA",
+    "th": "เปิดใช้",
+    "tr": "ETKİN",
+    "uk": "УВІМК.",
+    "zh-TW": "已啟用"
+  },
   "statsOverrides": {
     "ar": {
       "PHYS_CRITICAL": "حرج جسدي %",

@@ -49,6 +49,7 @@ namespace VNRevival.Atlyss
                     case "_contextPromptText":
                     case "_text_exp":
                     case "_text_fpsPingCounter":
+                    case "dolly_arenaPvPFlagCounter":
                     case "VNRevival Game Feed":
                     case "VNRevival Chat Transcript":
                         return true;

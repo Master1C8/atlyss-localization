@@ -1042,6 +1042,10 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
     require(host_connection_labels.keys() == gallery_labels["locales"].keys(), "Incomplete host connection labels")
     host_connection_source = encoded(["managed", "Assembly-CSharp.dll", 100666611, 69])
     require(units[host_connection_source]["sourceText"] == "[connID: {0}] {1} {2}", "Unexpected host client format")
+    arena_status_captions = gallery_labels["arenaStatusCaptions"]
+    require(arena_status_captions.keys() <= gallery_labels["locales"].keys(), "Unknown arena status locale")
+    arena_status_source = encoded(["managed", "Assembly-CSharp.dll", 100665281, 83])
+    require(units[arena_status_source]["sourceText"] == "SET", "Stock arena PvP status changed")
     strafe_mode_captions = gallery_labels["strafeModeCaptions"]
     require(strafe_mode_captions.keys() == gallery_labels["locales"].keys(), "Incomplete strafe mode captions")
     map_zone_captions = gallery_labels["mapZoneCaptions"]
@@ -1136,6 +1140,11 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
                 f"Invalid host connection label: {locale}")
         separator = "：" if locale == "zh-TW" else ": "
         targets[host_connection_source] = f"[{connection}{separator}{{0}}] {{1}} {{2}}"
+        if locale in arena_status_captions:
+            caption = arena_status_captions[locale]
+            require(arena_status_source in targets and isinstance(caption, str) and caption.strip()
+                    and not any(character in caption for character in "\r\n<>"), f"Invalid arena status: {locale}")
+            targets[arena_status_source] = caption
         strings, conflicts = {}, []
         for key, identity in loader_label_ids.items():
             strings[key] = targets[identity]

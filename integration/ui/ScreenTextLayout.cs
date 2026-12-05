@@ -18,7 +18,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo nameInput, raceDescription, skillDescription, createButton;
         private static FieldInfo skillName, skillRank, skillbookHeader;
         private static FieldInfo mapCaption, mapClock;
-        private static FieldInfo mapBanner, mapBannerName, mapBannerZone;
+        private static FieldInfo mapBanner, mapBannerName, mapBannerZone, arenaFlagCaption;
         private static FieldInfo mainPlayer, playerCondition, playerZoneType;
         private static readonly string[] MapZoneKeys =
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
@@ -117,6 +117,7 @@ namespace VNRevival.Atlyss
             mapBanner = AccessTools.Field(hud, "_mapInstanceTitleGroup");
             mapBannerName = AccessTools.Field(hud, "_mapNameText");
             mapBannerZone = AccessTools.Field(hud, "_mapZoneTypeText");
+            arenaFlagCaption = AccessTools.Field(hud, "_autoPVPFlagCounter");
             var player = AccessTools.TypeByName("Player");
             mainPlayer = AccessTools.Field(player, "_mainPlayer");
             playerCondition = AccessTools.Field(player, "_currentPlayerCondition");
@@ -1218,6 +1219,17 @@ namespace VNRevival.Atlyss
 
         private static void FitMapCaption(object __instance)
         {
+            if (arenaFlagCaption.GetValue(__instance) is Text flag && flag.isActiveAndEnabled
+                && flag.transform.parent is RectTransform bannerField
+                && bannerField.Find("_arenaPvpIcon") is RectTransform icon)
+            {
+                var area = Inset(bannerField.rect, 5f, 2f);
+                area.xMin = RightEdge(bannerField, icon) + 5f;
+                // The stock shadow extends below the centered text mesh.
+                area.yMin += 3f;
+                BoundedInkLabels.GetValue(flag, _ => new object());
+                FitBoundedBox(flag, bannerField, area, 24);
+            }
             if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
                 return;
             var language = LanguageManager.CurrentLanguage;
