@@ -12,6 +12,9 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+RELEASE_VERSION = "v83"
+RELEASE_PACKAGE = "ATLYSS-21474249-VNRevival-30-languages-v83-qa120.zip"
+REPOSITORY_URL = "https://github.com/Master1C8/atlyss-localization"
 
 ARCHIVES = {
     "python-3.14.9-embed-amd64.zip": "3c01d7cfc666f746a6f064f60fb2156ab0ec464d3d738ab796371a46a9bb24a2",
@@ -20,6 +23,7 @@ ARCHIVES = {
     "ATLYSS-21474249-VNRevival-30-languages-v75.zip": "eb0d4d3c71459d0ac618cfa2f4a6dd8841056c1956b3816c0d695c8629d57f5f",
     "ATLYSS-21474249-VNRevival-30-languages-v79.zip": "d4a01b8ec522da53d6b205a88d761428d6fe6bf23da409bed4df2baba5ce4207",
     "ATLYSS-21474249-VNRevival-30-languages-v82.zip": "4c374c64214ff5a70f416914a4c67a423df6d0c1fbbd9e076da9f38eabb554e4",
+    RELEASE_PACKAGE: "4ccc5e9a8ac29bc1a25af8a5e7f1591dd041614b03a173e4e0317a8952dd2ac3",
     "BepInEx.zip": "f752ce4e838f4c305b9da1404b6745f2cff23b8bfd494f79f0c84d0a01f59b46",
     "Desperaski.zip": "bfd5d1c5fca9ce299d3073331218495b90705a724cf3f6a81161f3cefdcb9f03",
     "EasySettings.zip": "2d520256a7a84869f1673a0630f6104ba9ccd0ea7e63c0a6bfe0893d41818d8b",
@@ -38,6 +42,25 @@ def checked_zip(path):
     if digest(path.read_bytes()) != ARCHIVES[path.name]:
         raise ValueError(f"Unexpected input archive: {path}")
     return ZipFile(path)
+
+
+def release_provenance():
+    def git(*arguments):
+        return subprocess.check_output(["git", *arguments], cwd=ROOT, text=True).strip()
+
+    if git("status", "--porcelain", "--untracked-files=all"):
+        raise ValueError("Build the release from a clean ATLYSS checkout.")
+    if git("remote", "get-url", "origin").removesuffix(".git") != REPOSITORY_URL:
+        raise ValueError("The release requires the canonical ATLYSS GitHub remote.")
+    return {
+        "schemaVersion": 1,
+        "gameSlug": "atlyss",
+        "platform": "windows",
+        "version": RELEASE_VERSION,
+        "repositoryUrl": REPOSITORY_URL,
+        "sourceCommit": git("rev-parse", "HEAD"),
+        "sourceTreeClean": True,
+    }
 
 
 def copy_entry(archive, source, root, dest):
@@ -139,6 +162,7 @@ def build_app(output, stock_exe):
 
 
 def build(package, dependencies, stock_exe, archive_path):
+    provenance = release_provenance() if package.name == RELEASE_PACKAGE else None
     archive_path = archive_path.resolve()
     archive_path.parent.mkdir(parents=True, exist_ok=True)
     if archive_path.exists():
@@ -152,6 +176,10 @@ def build(package, dependencies, stock_exe, archive_path):
                 copy_entry(runtime, name, output / "Runtime", name)
         shutil.copyfile(HERE / "windows/install.py", output / "install.py")
         shutil.copyfile(HERE / "README.md", output / "README.md")
+        if provenance is not None:
+            if release_provenance() != provenance:
+                raise ValueError("ATLYSS source changed while packaging the release.")
+            (output / "vnrevival-release.json").write_text(json.dumps(provenance, indent=2) + "\n")
         with ZipFile(archive_path, "x", ZIP_DEFLATED) as result:
             for path in sorted(output.rglob("*")):
                 if path.is_file():
@@ -161,7 +189,7 @@ def build(package, dependencies, stock_exe, archive_path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--package", type=Path, default=ROOT / "dist/ATLYSS-21474249-VNRevival-30-languages-v82.zip")
+    parser.add_argument("--package", type=Path, default=ROOT / "dist" / RELEASE_PACKAGE)
     parser.add_argument("--dependencies", type=Path, default=ROOT / ".asset-work/installer-inputs")
     parser.add_argument("--stock-exe", type=Path, required=True, help="Stock ATLYSS.exe from Steam build 21474249")
     parser.add_argument("--output", type=Path, required=True)

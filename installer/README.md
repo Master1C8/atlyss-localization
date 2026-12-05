@@ -9,16 +9,20 @@ The installer reuses the Sonic Win32 shell and its Steam discovery, checksum, st
 
 ## Rebuild
 
-Provide the verified VN Revival v82 language ZIP and the pinned inputs below. The
-build reads the icon from the checksum-verified Steam executable and packages
-only the extracted icon. With the x86-64 MinGW-w64 toolchain installed, run:
+Use a clean canonical checkout and the checksum-pinned v83 language ZIP from
+the QA120 run. The build embeds the source revision and release version in
+`vnrevival-release.json`. It reads the icon from the checksum-verified Steam
+executable and packages only the extracted icon. With the x86-64 MinGW-w64
+toolchain installed, run:
 
 ```sh
 uv run --with pefile==2024.8.26 python -B installer/build_windows.py \
   --stock-exe "/path/to/ATLYSS.exe" --output dist/VNRevival-ATLYSS-Windows.zip
 ```
 
-Use `--package` or `--dependencies` to point to those inputs explicitly.
+Use `--package` or `--dependencies` to point to those inputs explicitly. Older
+pinned language ZIPs remain available as local rebuild inputs. The embedded
+release manifest is generated for v83.
 
 In the dependency directory, provide these exact files:
 

@@ -39,7 +39,7 @@ namespace VNRevival.Atlyss
         private static readonly ConditionalWeakTable<Component, ConsoleLanguage> ConsoleLanguages =
             new ConditionalWeakTable<Component, ConsoleLanguage>();
         private static FieldInfo vanityRaceName;
-        private static FieldInfo activeDialogue, dialogueActor;
+        private static FieldInfo activeDialogue, dialogueActor, currentDialogue, dialogueText;
         private static FieldInfo menuElementEnabled;
         private static Type skillsMenu;
         private static Action<Text, Language> translatePlaceholder;
@@ -63,7 +63,6 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Text, QuestSlotLabel>();
         private static readonly ConditionalWeakTable<Text, SelectionFileNumber> SelectionFileNumbers =
             new ConditionalWeakTable<Text, SelectionFileNumber>();
-
         private static readonly ConditionalWeakTable<RectTransform, object> CharacterDeleteLayouts =
             new ConditionalWeakTable<RectTransform, object>();
         private static readonly ConditionalWeakTable<VerticalLayoutGroup, object> TutorialLayouts =
@@ -159,8 +158,10 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(shop, "Handle_ShopkeepPromptWindows"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(KeepShopPromptsOnScreen)));
             var dialogue = AccessTools.TypeByName("DialogManager");
+            currentDialogue = AccessTools.Field(dialogue, "_current");
             activeDialogue = AccessTools.Field(dialogue, "_isDialogEnabled");
             dialogueActor = AccessTools.Field(dialogue, "_currentDialogTrigger");
+            dialogueText = AccessTools.Field(dialogue, "_dialogTextField");
             harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("DialogTrigger"), "Handle_NametagDistance"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitActiveActorNametag)));
         }
@@ -295,6 +296,12 @@ namespace VNRevival.Atlyss
                 FitBoundedBox(text, parent, Inset(parent.rect, 8f, 3f), 22);
                 return;
             }
+            if (text.name == "_text_dungeonName" && parent.name == "_header_dungeonName")
+            {
+                VerticallyCenteredLabels.GetValue(text, _ => new object());
+                FitBoundedBox(text, parent, Inset(parent.rect, 8f, 1f), 24);
+                return;
+            }
             if (FitDungeonChoice(text, parent))
                 return;
             if (FitsGameplayCaption(text, parent))
@@ -387,6 +394,14 @@ namespace VNRevival.Atlyss
                 var canvas = text.canvas;
                 float halfWidth = canvas
                     ? Mathf.Min(340f, ((RectTransform)canvas.rootCanvas.transform).rect.width * .4f) : 340f;
+                if (!title && !text.GetComponent<Outline>())
+                {
+                    foreach (var shadow in text.GetComponents<Shadow>())
+                        shadow.enabled = false;
+                    var outline = text.gameObject.AddComponent<Outline>();
+                    outline.effectColor = new Color(.025f, .018f, .012f, .95f);
+                    outline.effectDistance = new Vector2(2f, -2f);
+                }
                 VerticallyCenteredLabels.GetValue(text, _ => new object());
                 FitBoundedBox(text, parent, Rect.MinMaxRect(-halfWidth, center - halfHeight,
                     halfWidth, center + halfHeight), title ? 36 : 22);
@@ -599,6 +614,27 @@ namespace VNRevival.Atlyss
             return false;
         }
 
+        private static void FitPlayerColumn(Text label, RectTransform header)
+        {
+            float left = LabelEdge(label, header, false);
+            float right = LabelEdge(label, header, true);
+            float center = (left + right) / 2f;
+            foreach (var neighbor in header.GetComponentsInChildren<Text>())
+            {
+                if (neighbor == label || neighbor.transform.parent != header
+                    || !neighbor.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal))
+                    continue;
+                float neighborLeft = LabelEdge(neighbor, header, false);
+                float neighborRight = LabelEdge(neighbor, header, true);
+                if ((neighborLeft + neighborRight) / 2f < center && neighborRight > left)
+                    left = (left + neighborRight) / 2f + 1.5f;
+                else if (neighborLeft < right && neighborLeft > center)
+                    right = (right + neighborLeft) / 2f - 1.5f;
+            }
+            BoundedInkLabels.GetValue(label, _ => new object());
+            FitCreationSpan(label, header, left, right, 20, padding: 2f);
+        }
+
         private static bool FitEnchanterText(Text label, RectTransform parent)
         {
             if (label.name == "_button_enchantItemText"
@@ -725,27 +761,6 @@ namespace VNRevival.Atlyss
             return true;
         }
 
-        private static void FitPlayerColumn(Text label, RectTransform header)
-        {
-            float left = LabelEdge(label, header, false);
-            float right = LabelEdge(label, header, true);
-            float center = (left + right) / 2f;
-            foreach (var neighbor in header.GetComponentsInChildren<Text>())
-            {
-                if (neighbor == label || neighbor.transform.parent != header
-                    || !neighbor.name.StartsWith("_listEntryHeader_", StringComparison.Ordinal))
-                    continue;
-                float neighborLeft = LabelEdge(neighbor, header, false);
-                float neighborRight = LabelEdge(neighbor, header, true);
-                if ((neighborLeft + neighborRight) / 2f < center && neighborRight > left)
-                    left = (left + neighborRight) / 2f + 1.5f;
-                else if (neighborLeft < right && neighborLeft > center)
-                    right = (right + neighborLeft) / 2f - 1.5f;
-            }
-            BoundedInkLabels.GetValue(label, _ => new object());
-            FitCreationSpan(label, header, left, right, 20, padding: 2f);
-        }
-
         private static void CenterLabelInk(Text __instance, VertexHelper __0)
         {
             if (__0.currentVertCount == 0)
@@ -867,11 +882,16 @@ namespace VNRevival.Atlyss
         private static void KeepShopPromptsOnScreen(Component ____promptWindowElement,
             Component ____sellPromptWindowElement)
         {
-            KeepPromptOnScreen(____promptWindowElement);
-            KeepPromptOnScreen(____sellPromptWindowElement);
+            KeepPromptOnScreen(____promptWindowElement, null);
+            RectTransform dialogueBox = null;
+            if (currentDialogue.GetValue(null) is Component dialogue && dialogue
+                && (bool)activeDialogue.GetValue(dialogue) && dialogueText.GetValue(dialogue) is Text text && text
+                && text.canvasRenderer.GetInheritedAlpha() > .35f)
+                dialogueBox = text.rectTransform.parent as RectTransform;
+            KeepPromptOnScreen(____sellPromptWindowElement, dialogueBox);
         }
 
-        private static void KeepPromptOnScreen(Component prompt)
+        private static void KeepPromptOnScreen(Component prompt, RectTransform obstruction)
         {
             if (!prompt || !(bool)menuElementEnabled.GetValue(prompt)
                 || !(prompt.transform.Find("_backdrop") is RectTransform backdrop))
@@ -884,6 +904,14 @@ namespace VNRevival.Atlyss
             var shift = new Vector3(
                 Mathf.Max(0f, viewport.xMin - bounds.min.x) - Mathf.Max(0f, bounds.max.x - viewport.xMax),
                 Mathf.Max(0f, viewport.yMin - bounds.min.y) - Mathf.Max(0f, bounds.max.y - viewport.yMax));
+            if (obstruction)
+            {
+                var blocked = RectTransformUtility.CalculateRelativeRectTransformBounds(canvas, obstruction);
+                if (bounds.min.x + shift.x < blocked.max.x && bounds.max.x + shift.x > blocked.min.x
+                    && bounds.min.y + shift.y < blocked.max.y + 5f && bounds.max.y + shift.y > blocked.min.y
+                    && blocked.max.y + bounds.size.y + 5f <= viewport.yMax)
+                    shift.y = blocked.max.y + 5f - bounds.min.y;
+            }
             if (shift.sqrMagnitude > 0.01f)
                 box.position += canvas.TransformVector(shift);
         }
@@ -1092,7 +1120,6 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<Component, TMP_Text>();
         private static readonly ConditionalWeakTable<TMP_Text, Text> GameFeedLabels =
             new ConditionalWeakTable<TMP_Text, Text>();
-
         private static readonly ConditionalWeakTable<TMP_Text, ChatTranscript> ChatTranscripts =
             new ConditionalWeakTable<TMP_Text, ChatTranscript>();
 
@@ -1368,21 +1395,7 @@ namespace VNRevival.Atlyss
 
         private static void FitHorizontalSpan(Text label, RectTransform parent, float left, float right)
         {
-            var width = parent.rect.width;
-            if (width <= 0f || left >= right)
-                return;
-            var box = label.rectTransform;
-            var min = new Vector2((left - parent.rect.xMin) / width, box.anchorMin.y);
-            var max = new Vector2((right - parent.rect.xMin) / width, box.anchorMax.y);
-            if (box.anchorMin != min || box.anchorMax != max || box.offsetMin.x != 0f || box.offsetMax.x != 0f)
-            {
-                var bottom = box.offsetMin.y;
-                var top = box.offsetMax.y;
-                box.anchorMin = min;
-                box.anchorMax = max;
-                box.offsetMin = new Vector2(0f, bottom);
-                box.offsetMax = new Vector2(0f, top);
-            }
+            SetHorizontalSpan(label.rectTransform, parent, left, right);
             label.alignment = TextAnchor.MiddleCenter;
             FitControl(label);
         }
@@ -1742,11 +1755,16 @@ namespace VNRevival.Atlyss
                         && panelHeight == height)
                     return;
 
-                // Keep the title and level inside the stock card, including its border.
+                // The selected row paints corner ornaments inside its stock border.
+                const float cornerClearance = 12f;
                 var bottom = height * box.anchorMin.y + stockMin.y;
                 var top = height * box.anchorMax.y + stockMax.y;
-                box.offsetMin = stockMin - new Vector2(0f, Mathf.Clamp(bottom - 2f, 0f, 6f));
-                box.offsetMax = stockMax + new Vector2(0f, Mathf.Clamp(height - top - 2f, 0f, 6f));
+                var left = panel.rect.width * box.anchorMin.x + stockMin.x;
+                var right = panel.rect.width * box.anchorMax.x + stockMax.x;
+                box.offsetMin = stockMin + new Vector2(Mathf.Max(0f, cornerClearance - left),
+                    -Mathf.Clamp(bottom - 2f, 0f, 6f));
+                box.offsetMax = stockMax + new Vector2(-Mathf.Max(0f, right + cornerClearance - panel.rect.width),
+                    Mathf.Clamp(height - top - 2f, 0f, 6f));
                 bounds = box.rect.size;
                 caption = label.text;
                 font = label.font;

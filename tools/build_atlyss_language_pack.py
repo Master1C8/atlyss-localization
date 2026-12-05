@@ -1233,6 +1233,13 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             _, value = translations.pop()
             strings[key] = value
             mapped.update(identity for identity, _ in bindings)
+        # The loader formats weapon and skill captions from DamageType enum keys.
+        # Their four attribute names already have reviewed translations.
+        for attribute in ("STRENGTH", "DEXTERITY", "MIND", "VITALITY"):
+            key = f"DAMAGE_TYPE_{attribute}"
+            target = strings[f"STAT_ATTRIBUTE_{attribute}_NAME"]
+            require(key not in strings or strings[key] == target, f"Conflicting damage type caption: {locale}/{attribute}")
+            strings[key] = target
         if locale == "sr":
             require(strings.get("SETTINGS_BUTTON_RESET") == "Врати подразумевано",
                     "Serbian reset caption changed since the settings layout audit")
@@ -1307,6 +1314,26 @@ def build(output, ui_adapter=None, rtl_library=None, shaping_files=None):
             strings["SKILL_RANK_SOULBOUND"] = recall_rank
         if locale == "es-419":
             strings["SKILL_POINT_COST_FORMAT"] = "Costo en puntos: {0}"
+        if locale == "nl":
+            strings["SKILL_POINT_COST_FORMAT"] = "Puntkosten: {0}"
+        if locale == "zh-TW":
+            key = "SKILL_RECALL_DESCRIPTION"
+            restriction = "<color=lime>只能在聖所外施放。</color>"
+            require(strings[key].count(restriction) == 1, "Traditional Chinese Recall restriction changed")
+            strings[key] = strings[key].replace(restriction, "<color=lime>僅限聖所外施放。</color>")
+        video_captions = {
+            "cs": (("SETTINGS_VIDEO_HEADER_POST_PROCESSING", "Post Processing", "Následné zpracování"),),
+            "fil": (
+                ("SETTINGS_VIDEO_CELL_VERTICAL_SYNC", "Vertical Sync", "Patayong pag-sync (VSync)"),
+                ("SETTINGS_VIDEO_CELL_HARDWARE_CURSOR", "Hardware Cursor Mode", "Gamitin ang cursor ng hardware"),
+            ),
+        }
+        for key, stock, caption in video_captions.get(locale, ()):
+            require(key in strings, f"Missing video caption binding: {locale}/{key}")
+            strings[key] = caption
+            for row in static_rows:
+                if row["stock"] == stock and row["key"] in strings and "/Content_videoTab/" in "/" + row["path"]:
+                    strings[row["key"]] = caption
         if locale == "fil":
             strings["SETTINGS_TAB_BUTTON_VIDEO"] = "Iskrin"
             strings["SKILL_RANK_SOULBOUND"] = "Nakabigkis sa Kaluluwa"

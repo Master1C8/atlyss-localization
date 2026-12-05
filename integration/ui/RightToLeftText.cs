@@ -19,7 +19,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo textField, fontDataField, alignmentField;
         private static Type itemTooltip;
         private static NativeVisualOrder order;
-        private static readonly Regex LeftToRightToken = new Regex(@"\(@XX\)|\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
+        private static readonly Regex LeftToRightToken = new Regex(@"\(@XX\)|\(x[0-9]+\)|\([0-9]+(?:[.,][0-9]+)?%\)|\([0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*/[ \u00a0]*[0-9]+",
             RegexOptions.CultureInvariant);
         private static readonly Regex LevelRange = new Regex(
             @"\(LV[ \u00a0]+[0-9]+[ \u00a0]*[-–][ \u00a0]*[0-9]+\)|[0-9]+[ \u00a0]*[-–][ \u00a0]*[0-9]+",
@@ -32,7 +32,6 @@ namespace VNRevival.Atlyss
             @"^(\[[^\r\n]+\]) (.+) (\[[0-9.,]+ms\]) *$", RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
             new ConditionalWeakTable<Text, RenderedLabel>();
-
         private static readonly ConditionalWeakTable<Text, TextGenerator> DialogueLines =
             new ConditionalWeakTable<Text, TextGenerator>();
 
