@@ -223,6 +223,7 @@ namespace VNRevival.Atlyss
                     if (label.name == "Placeholder" && label.transform.parent?.name == "_chatbox_inputField")
                     {
                         const string shortcuts = "(>/g, /p, /z)";
+                        display = LatinChatChannel.Replace(display, match => "\u2066" + match.Value + "\u2069");
                         if (display.EndsWith(shortcuts, StringComparison.Ordinal))
                             display = display.Substring(0, display.Length - shortcuts.Length)
                                 + "\u2066" + shortcuts + "\u2069";
