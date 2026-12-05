@@ -413,6 +413,27 @@ namespace VNRevival.Atlyss
                 return true;
             }
             const string channelPrefix = "_channelButton_";
+            if (label.name == "_tag_lobbyFocusType" && parent.name == "_dolly_hostLobbyTags"
+                && parent.parent is RectTransform backdrop && backdrop.name == "_backdrop_hostLobbySettings"
+                && backdrop.Find("_dolly_hostLobbySettings/_dropdown_lobbyFocusType/_channelButton_gaia")
+                    is RectTransform firstRealm)
+            {
+                var effect = label.GetComponent<HostRealmInk>() ?? label.gameObject.AddComponent<HostRealmInk>();
+                effect.Configure(backdrop, firstRealm);
+                FitControl(label);
+                return true;
+            }
+            if (label.name == "Text (Legacy)" && parent.parent?.name == "_dropdown_lobbyFocusType"
+                && parent.name.StartsWith(channelPrefix, StringComparison.Ordinal))
+            {
+                var area = Inset(parent.rect, 4f, 3f);
+                foreach (var icon in parent.Cast<Transform>().OfType<RectTransform>()
+                    .Where(child => child.name.StartsWith("_channelico_", StringComparison.OrdinalIgnoreCase)))
+                    area.xMin = Mathf.Max(area.xMin, RightEdge(parent, icon) + 4f);
+                BoundedInkLabels.GetValue(label, _ => new object());
+                FitBoundedBox(label, parent, area, 18);
+                return true;
+            }
             if (label.name == "_realmButton_text" && parent.name.StartsWith(channelPrefix, StringComparison.Ordinal))
             {
                 var name = parent.name.Substring(channelPrefix.Length);
@@ -677,6 +698,43 @@ namespace VNRevival.Atlyss
                 vertex.position.x = start + (vertex.position.x - min.x) * scale;
                 vertex.position.y = center + (vertex.position.y - center) * scale;
                 vertices.SetUIVertex(vertex, index);
+            }
+        }
+
+        private sealed class HostRealmInk : BaseMeshEffect
+        {
+            private RectTransform backdrop, first;
+            private float paintedLeft = float.NaN, paintedRight = float.NaN;
+
+            internal void Configure(RectTransform panel, RectTransform button)
+            {
+                if (backdrop == panel && first == button)
+                    return;
+                backdrop = panel;
+                first = button;
+                graphic.SetVerticesDirty();
+            }
+
+            private void LateUpdate()
+            {
+                if (!backdrop || !first)
+                    return;
+                var label = graphic.rectTransform;
+                float left = LeftEdge(label, backdrop) + 12f;
+                float right = LeftEdge(label, first) - 6f;
+                // The independent stock layout groups can move after the caption mesh was built.
+                if (!Mathf.Approximately(left, paintedLeft) || !Mathf.Approximately(right, paintedRight))
+                    graphic.SetVerticesDirty();
+            }
+
+            public override void ModifyMesh(VertexHelper vertices)
+            {
+                if (!IsActive() || !backdrop || !first || vertices.currentVertCount == 0)
+                    return;
+                var label = graphic.rectTransform;
+                paintedLeft = LeftEdge(label, backdrop) + 12f;
+                paintedRight = LeftEdge(label, first) - 6f;
+                BoundHorizontalInk(vertices, paintedLeft, paintedRight);
             }
         }
 
