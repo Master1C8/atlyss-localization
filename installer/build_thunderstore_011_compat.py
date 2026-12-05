@@ -91,13 +91,18 @@ def build(base, engine, adapter, output):
     if not transmog:
         raise ValueError("Missing original item prompt bindings.")
     transmog["TAB_MENU_CELL_ITEMS_PROMPT_BUTTON_TRANSMOGRIFY"] = "Сменить вид"
-    russian_item_prompt = {**transmog, "VNREVIVAL_HOMEBREWERY_SHOW_ITEM": "Показать"}
+    russian_overrides = {
+        **transmog,
+        "VNREVIVAL_HOMEBREWERY_SHOW_ITEM": "Показать",
+        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP": "Лавка Homebrewery?",
+        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE": "Азартная лавка?",
+    }
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
         if json.loads(files[prefix + "localyssationLanguage.json"])["code"] != f"{locale}-vnrevival":
             raise ValueError(f"Unexpected locale descriptor for {locale}.")
         name = prefix + f"strings.{locale}-vnrevival.yml"
-        files[name] = add_aliases(files[name], locale, russian_item_prompt if locale == "ru" else {})
+        files[name] = add_aliases(files[name], locale, russian_overrides if locale == "ru" else {})
     notice = ("\n\nThe bundled Localyssation 2.4.4 DLL includes VN Revival compatibility "
               "changes for Steam build 21474249. See `installer/localyssation-compat` "
               "in the VN Revival source repository.\n").encode()
