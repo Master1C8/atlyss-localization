@@ -14,6 +14,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo trackerQuest, trackerIndex, trackerLabel, questName, objective, itemRequirements;
         private static FieldInfo creepRequirements, creepAsset, creepName, requiredKills, manager, settings, hide;
         private static FieldInfo triggerRequirements, requiredTriggers, triggerCounts;
+        private static FieldInfo trackerTitle, questComplete, returnMessage;
         private static MethodInfo locateQuest, originalCreepLabel;
 
         internal static void Register(Harmony harmony)
@@ -29,10 +30,13 @@ namespace VNRevival.Atlyss
             progressList = AccessTools.Field(questing, "_questProgressData");
             progressTag = AccessTools.Field(progress, "_questTag");
             killCounts = AccessTools.Field(progress, "_creepKillProgressValues");
+            questComplete = AccessTools.Field(progress, "_questComplete");
             trackerQuest = AccessTools.Field(tracker, "_scriptQuest");
             trackerIndex = AccessTools.Field(tracker, "_questIndex");
             trackerLabel = AccessTools.Field(tracker, "_trackElementText");
+            trackerTitle = AccessTools.Field(tracker, "_trackQuestNameText");
             questName = AccessTools.Field(trackerQuest.FieldType, "_questName");
+            returnMessage = AccessTools.Field(trackerQuest.FieldType, "_questCompleteReturnMessage");
             objective = AccessTools.Field(trackerQuest.FieldType, "_questObjective");
             itemRequirements = AccessTools.Field(objective.FieldType, "_questItemRequirements");
             creepRequirements = AccessTools.Field(objective.FieldType, "_questCreepRequirements");
@@ -123,9 +127,34 @@ namespace VNRevival.Atlyss
                     lines[line] = color + translated + "</color>";
             }
             RebindTriggerLines(language, goals, progress, items.Length + creeps.Length, lines);
+            if (language.info.code == "ru-vnrevival")
+                RebindRussianTrackerText(language, __instance, quest, progress, lines);
             var text = string.Join("\n", lines);
             if (label.text != text)
                 label.text = text;
+        }
+
+        private static void RebindRussianTrackerText(Language language, object tracker, object quest, object progress, string[] lines)
+        {
+            var name = (string)questName.GetValue(quest);
+            if (string.IsNullOrEmpty(name))
+                return;
+
+            var key = "QUEST_" + KeyUtil.Normalize(name);
+            if (trackerTitle.GetValue(tracker) is Text title && title
+                && language.TryGetString(key + "_NAME", out var localizedTitle))
+            {
+                if (title.text == name)
+                    title.text = localizedTitle;
+                else if (title.text == "<color=cyan>" + name + "</color>")
+                    title.text = "<color=cyan>" + localizedTitle + "</color>";
+            }
+
+            if ((bool)questComplete.GetValue(progress)
+                && returnMessage.GetValue(quest) is string stock && stock.Length > 0
+                && lines[lines.Length - 1] == stock
+                && language.TryGetString(key + "_COMPLETE_RETURN_MESSAGE_TRACK", out var localizedReturn))
+                lines[lines.Length - 1] = localizedReturn;
         }
 
         private static void RebindTriggerLines(Language language, object goals, object progress, int first, string[] lines)
