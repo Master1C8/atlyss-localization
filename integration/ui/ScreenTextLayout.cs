@@ -1373,7 +1373,8 @@ namespace VNRevival.Atlyss
                 || !(slotNumber.GetValue(__instance) is Text number))
                 return;
             var language = LanguageManager.CurrentLanguage;
-            SelectionFileNumbers.GetOrCreateValue(number).Refresh(number, language, (int)slotIndex.GetValue(__instance));
+            SelectionFileNumbers.GetValue(number, label => new SelectionFileNumber(label.rectTransform.anchoredPosition.y))
+                .Refresh(number, language, (int)slotIndex.GetValue(__instance));
             if (number.rectTransform.parent is RectTransform parent
                 && slotSelection.GetValue(__instance) is Image decoration && decoration)
             {
@@ -1413,9 +1414,12 @@ namespace VNRevival.Atlyss
 
         private sealed class SelectionFileNumber
         {
+            private readonly float stockY;
             private Language language;
             private int index = -1;
             private string caption;
+
+            internal SelectionFileNumber(float stockY) => this.stockY = stockY;
 
             public void Refresh(Text label, Language current, int slot)
             {
@@ -1429,6 +1433,11 @@ namespace VNRevival.Atlyss
                 }
                 if (label.text != caption)
                     label.text = caption;
+                // Keep the Persian heading's lower strokes clear of the stock card rule.
+                float captionY = stockY + (current?.info.code == "fa-vnrevival" ? 8f : 0f);
+                var box = label.rectTransform;
+                if (!Mathf.Approximately(box.anchoredPosition.y, captionY))
+                    box.anchoredPosition = new Vector2(box.anchoredPosition.x, captionY);
             }
         }
 
