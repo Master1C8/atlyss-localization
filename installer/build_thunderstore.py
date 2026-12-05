@@ -7,6 +7,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 INPUT_SHA256 = "b03d0d07b36e74d77cc20138a6e81a931a4ac47478af9511a66006dfa1c0c4d9"
+VERSION = "0.1.3"
 LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()
 LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
 OLD_ENGINE = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/"
@@ -64,7 +65,7 @@ def build(source_path, output_path, ui_adapter):
         files = {name: previous.read(name) for name in previous.namelist() if not name.startswith(OLD_ENGINE)}
 
     manifest = json.loads(files["manifest.json"])
-    manifest["version_number"] = "0.1.2"
+    manifest["version_number"] = VERSION
     manifest["dependencies"] = [ENGINE_DEPENDENCY]
     files["manifest.json"] = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
 
@@ -94,6 +95,8 @@ def build(source_path, output_path, ui_adapter):
     files["THIRD_PARTY_NOTICES.md"] = notices.encode("utf-8")
     changelog = files["CHANGELOG.md"].decode("utf-8")
     files["CHANGELOG.md"] = (
+        f"# {VERSION}\n\n"
+        "- Keep character selection button captions clear of controller icons.\n\n"
         "# 0.1.2\n\n"
         "- Use the published Alhenix Localyssation package as a dependency.\n"
         "- Include all 30 VN Revival translations in one package.\n\n"

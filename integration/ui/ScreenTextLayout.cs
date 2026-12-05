@@ -22,7 +22,7 @@ namespace VNRevival.Atlyss
         private static FieldInfo mainPlayer, playerCondition, playerZoneType;
         private static readonly string[] MapZoneKeys =
             { "VNREVIVAL_MAP_ZONE_SAFE", "VNREVIVAL_MAP_ZONE_FIELD", "VNREVIVAL_MAP_ZONE_DUNGEON", "VNREVIVAL_MAP_ZONE_ARENA" };
-        private static FieldInfo selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
+        private static FieldInfo selectionCanvas, selectionPage, previousSlotPage, nextSlotPage, deleteConfirmation, deletionOpen;
         private static FieldInfo slotCaption, slotDescription, slotClassIcon, slotNumber, slotSelection, slotFile, slotIndex, emptySlot;
         private static FieldInfo chatAssets, gameFeed, chatTranscript;
         private static readonly (string marker, string caption)[] ChatDockLabels =
@@ -89,13 +89,14 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new[] { typeof(VertexHelper) }),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(CenterLabelInk)));
             var selection = AccessTools.TypeByName("CharacterSelectManager");
+            selectionCanvas = AccessTools.Field(selection, "_characterSelectCanvasObject");
             selectionPage = AccessTools.Field(selection, "_pageTextCounter");
             previousSlotPage = AccessTools.Field(selection, "_previousSlotPageButton");
             nextSlotPage = AccessTools.Field(selection, "_nextSlotPageButton");
             deleteConfirmation = AccessTools.Field(selection, "_characterDeleteConfirmInput");
             deletionOpen = AccessTools.Field(selection, "_deleteCharacterPrompt");
             harmony.Patch(AccessTools.DeclaredMethod(selection, "Update"),
-                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitSelectionPage))
+                postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitCharacterSelection))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
             var slot = AccessTools.TypeByName("CharacterSelectListDataEntry");
             slotCaption = AccessTools.Field(slot, "_characterNicknameText");
@@ -1373,12 +1374,18 @@ namespace VNRevival.Atlyss
             }
         }
 
-        private static void FitSelectionPage(object __instance)
+        private static void FitCharacterSelection(object __instance)
         {
             if ((bool)deletionOpen.GetValue(__instance)
                 && deleteConfirmation.GetValue(__instance) is InputField input && input
                 && input.placeholder is Text hint && hint)
                 translatePlaceholder(hint, LanguageManager.CurrentLanguage);
+            if (selectionCanvas.GetValue(__instance) is GameObject selection && selection.activeInHierarchy
+                && selection.transform is RectTransform canvas)
+            {
+                FitSelectionButton(canvas, "_button_select", "_text_button_selectCharacter", "_gamepadIco_selectSlot");
+                FitSelectionButton(canvas, "_button_return", "_text_button_return", "_gamepadIco_return");
+            }
             if (!(selectionPage.GetValue(__instance) is Text label) || !label.isActiveAndEnabled
                 || !(label.rectTransform.parent is RectTransform parent)
                 || !(previousSlotPage.GetValue(__instance) is Button previous)
@@ -1389,6 +1396,19 @@ namespace VNRevival.Atlyss
             var minimum = parent.InverseTransformPoint(left.TransformPoint(new Vector3(left.rect.xMax, 0f))).x;
             var maximum = parent.InverseTransformPoint(right.TransformPoint(new Vector3(right.rect.xMin, 0f))).x;
             FitHorizontalSpan(label, parent, minimum + 5f, maximum - 5f);
+        }
+
+        private static void FitSelectionButton(RectTransform canvas, string buttonName, string captionName, string iconName)
+        {
+            if (!(canvas.Find(buttonName) is RectTransform button)
+                || !(button.Find(captionName)?.GetComponent<Text>() is Text caption) || !caption.isActiveAndEnabled)
+                return;
+            var area = Inset(button.rect, 6f, 3f);
+            var icon = button.Find(iconName)?.GetComponent<Image>();
+            if (icon && icon.isActiveAndEnabled)
+                area.xMin = Mathf.Max(area.xMin, RightEdge(button, icon.rectTransform) + 5f);
+            BoundedInkLabels.GetValue(caption, _ => new object());
+            FitBoundedBox(caption, button, area, 24);
         }
 
         private static void FitHorizontalSpan(Text label, RectTransform parent, float left, float right)
