@@ -87,6 +87,8 @@ namespace VNRevival.Atlyss
 
         private void Awake()
         {
+            if (Config.Bind("Updates", "Automatic", true, "Download verified VN Revival updates and install them after ATLYSS closes.").Value)
+                ReleaseUpdater.Start(Info.Location, Logger);
             try
             {
                 using (var stream = File.OpenRead(Path.Combine(Application.dataPath, "Managed", "Assembly-CSharp.dll")))

@@ -5,6 +5,14 @@
 !/installer/README.md
 !/installer/build_windows.py
 !/installer/test_windows.py
+!/installer/update/
+/installer/update/*
+!/installer/update/*.cs
+!/installer/update/*.csproj
+!/installer/update/tests/
+/installer/update/tests/*
+!/installer/update/tests/*.cs
+!/installer/update/tests/*.csproj
 !/installer/windows/
 !/installer/windows/AtlyssInstaller.c
 !/installer/windows/Installer.manifest

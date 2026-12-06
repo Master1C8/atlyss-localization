@@ -47,6 +47,39 @@ original `Localyssation.dll` from that ZIP and keep it separate from the output.
 The output installs in r2modman with BepInExPack 5.4.2305 and EasySettings 1.2.1.
 Its engine changes are limited to the bundled Desperaski 2.4.4 build.
 
+### Automatic updates from VN Revival
+
+Import the first update-enabled ZIP into the existing profile as the same
+`VNRevival` mod. The plugin starts the self-contained Windows x64 worker in
+the background. It checks `https://vnrevival.fun/api/updates/atlyss/windows`
+for a newer release, verifies its size and SHA-256, and installs it after
+ATLYSS closes. The worker checks the game build and changes only the files
+listed in the localization inventories. The game can still start if the
+site is unavailable. A failed installation rolls back its changes.
+
+Set `Automatic = false` in the `[Updates]` section of
+`BepInEx/config/fun.vnrevival.atlyss.static-text.cfg` to opt out. The update
+log is stored at `BepInEx/cache/VNRevival.ATLYSS.Update/update.log`.
+
+Build the worker with .NET 8 and pass it and the intended public release version
+to the compatibility recipe:
+
+```sh
+dotnet publish installer/update/VNRevival.Atlyss.Update.csproj -c Release \
+  -r win-x64 --self-contained true -p:PublishSingleFile=true \
+  -p:EnableCompressionInSingleFile=true -p:PublishTrimmed=true -p:DebugType=None \
+  -o dist/update-worker
+python3 -B installer/build_thunderstore_011_compat.py --site-release \
+  --release-version 0.1.2 --update-worker dist/update-worker/VNRevival.Atlyss.Update.exe \
+  <original-zip> <compatibility-dll> <ui-dll> <new-zip>
+```
+
+Verify the installation and rollback on disposable files with
+`dotnet run --project installer/update/tests -c Release`. Increment the
+archive and public site release version together. The update endpoint serves a
+release once its current attachment matches the site's reviewed release registry.
+Activate and deploy the site endpoint before publishing the bootstrap package.
+
 ### Optional Russian Homebrewery localization
 
 The compatibility package includes the Homebrewery 4.7.13 Russian catalog

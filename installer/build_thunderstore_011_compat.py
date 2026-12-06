@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import re
 import subprocess
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -13,8 +14,10 @@ ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/Master1C8/atlyss-localization"
 VERSION = "0.1.1"
 PROVENANCE = "vnrevival-release.json"
+GAME_ASSEMBLY_SHA256 = "f7bac6d658923c85908fd207ba83665659c727fe6e43aa8b1037521089e72d52"
 LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
-ENGINE = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/Localyssation.dll"
+LOADER = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/"
+ENGINE = LOADER + "Localyssation.dll"
 LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()
 
 # Route the existing reviewed translations through the repaired engine hooks.
@@ -67,7 +70,7 @@ def add_aliases(contents, locale, overrides):
     return (text.rstrip("\n") + "\n" + "".join(additions)).encode()
 
 
-def release_provenance():
+def release_provenance(version):
     def git(*arguments):
         return subprocess.check_output(["git", *arguments], cwd=ROOT, text=True).strip()
 
@@ -79,15 +82,20 @@ def release_provenance():
         "schemaVersion": 1,
         "gameSlug": "atlyss",
         "platform": "windows",
-        "version": VERSION,
+        "version": version,
         "repositoryUrl": REPOSITORY,
         "sourceCommit": git("rev-parse", "HEAD"),
         "sourceTreeClean": True,
     }
 
 
-def build(base, engine, adapter, output, site_release=False):
-    provenance = release_provenance() if site_release else None
+def build(base, engine, adapter, output, site_release=False, update_worker=None, release_version=VERSION):
+    if not re.fullmatch(r"(0|[1-9][0-9]{0,5})(\.(0|[1-9][0-9]{0,5})){2}", release_version):
+        raise ValueError("Expected a three-component numeric release version.")
+    newer = tuple(map(int, release_version.split('.'))) > (0, 1, 1)
+    if bool(update_worker) != newer or release_version != VERSION and not newer:
+        raise ValueError("Packages with auto-update require its worker and a version newer than 0.1.1.")
+    provenance = release_provenance(release_version) if site_release else None
     if hashlib.sha256(base.read_bytes()).hexdigest() != BASE_SHA256:
         raise ValueError("Expected the verified VN Revival 0.1.1 site ZIP.")
     with ZipFile(base) as archive:
@@ -142,8 +150,29 @@ def build(base, engine, adapter, output, site_release=False):
               "changes for Steam build 21474249. See `installer/localyssation-compat` "
               "in the VN Revival source repository.\n").encode()
     files["THIRD_PARTY_NOTICES.md"] += notice
+    if update_worker is not None:
+        worker = update_worker.read_bytes()
+        if worker[:2] != b"MZ" or len(worker) > 70 * 1024 * 1024:
+            raise ValueError("Expected a Windows update worker.")
+        files[LANGUAGES + "VNRevival.Atlyss.Update.exe"] = worker
+        inventory = {kind + "/" + name[len(prefix):]: hashlib.sha256(contents).hexdigest()
+                     for kind, prefix in (("languages", LANGUAGES), ("loader", LOADER))
+                     for name, contents in files.items() if name.startswith(prefix)}
+        marker = {"schemaVersion": 1, "version": release_version,
+                  "gameAssemblySha256": GAME_ASSEMBLY_SHA256, "files": inventory}
+        files[LANGUAGES + "release-update.json"] = (json.dumps(marker, indent=2) + "\n").encode()
+        manifest = json.loads(files["manifest.json"])
+        manifest["version_number"] = release_version
+        files["manifest.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
+        files["README.md"] += (
+            b"\n## Automatic updates from VN Revival\n\n"
+            b"After the first import, the mod checks VN Revival for newer compatible releases. "
+            b"It verifies and installs updates after ATLYSS closes. "
+            b"Set `[Updates] Automatic = false` in `BepInEx/config/fun.vnrevival.atlyss.static-text.cfg` "
+            b"to turn automatic updates off.\n"
+        )
     if provenance is not None:
-        if provenance != release_provenance():
+        if provenance != release_provenance(release_version):
             raise ValueError("The checkout changed while preparing the release.")
         files[PROVENANCE] = (json.dumps(provenance, indent=2) + "\n").encode()
     with ZipFile(output, "x") as archive:
@@ -162,5 +191,7 @@ if __name__ == "__main__":
     parser.add_argument("adapter", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--site-release", action="store_true", help="Record clean Git provenance for VN Revival.")
+    parser.add_argument("--update-worker", type=Path)
+    parser.add_argument("--release-version", default=VERSION)
     args = parser.parse_args()
-    build(args.base, args.engine, args.adapter, args.output, args.site_release)
+    build(args.base, args.engine, args.adapter, args.output, args.site_release, args.update_worker, args.release_version)
