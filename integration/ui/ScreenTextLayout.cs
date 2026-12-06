@@ -1153,8 +1153,13 @@ namespace VNRevival.Atlyss
             new ConditionalWeakTable<TMP_Text, TmpCaptionFit>();
         private static readonly ConditionalWeakTable<Component, TMP_Text> RecallSubtitles =
             new ConditionalWeakTable<Component, TMP_Text>();
-        private static readonly ConditionalWeakTable<TMP_Text, Text> GameFeedLabels =
-            new ConditionalWeakTable<TMP_Text, Text>();
+        private static readonly ConditionalWeakTable<TMP_Text, GameFeedDisplay> GameFeedLabels =
+            new ConditionalWeakTable<TMP_Text, GameFeedDisplay>();
+        private static readonly ConditionalWeakTable<TMP_Text, GameFeedAppearance> GameFeedAppearances =
+            new ConditionalWeakTable<TMP_Text, GameFeedAppearance>();
+        private static readonly Color GameFeedInk = new Color(1f, .97f, .88f);
+        private static readonly Color GameFeedOutline = new Color(.025f, .018f, .012f, 1f);
+        private const float GameFeedWidth = 540f, GameFeedHeight = 225f;
         private static readonly ConditionalWeakTable<TMP_Text, ChatTranscript> ChatTranscripts =
             new ConditionalWeakTable<TMP_Text, ChatTranscript>();
 
@@ -1233,49 +1238,170 @@ namespace VNRevival.Atlyss
                 return new object();
             });
 
-            var code = LanguageManager.CurrentLanguage?.info.code;
+            var language = LanguageManager.CurrentLanguage;
+            var code = language?.info.code;
             bool rightToLeft = IsRightToLeft(code);
-            var font = rightToLeft ? PreferBundledFont(null) : null;
+            bool needsShaping = rightToLeft || code == "hi-vnrevival" || code == "th-vnrevival";
+            var font = needsShaping ? PreferBundledFont(null) : null;
             if (chatTranscript.GetValue(assets) is TMP_Text transcript && transcript)
             {
-                bool needsShaping = rightToLeft || code == "hi-vnrevival" || code == "th-vnrevival";
-                var transcriptFont = needsShaping ? PreferBundledFont(null) : null;
-                if (transcriptFont)
+                if (font)
                     ChatTranscripts.GetValue(transcript, source => new ChatTranscript(source))
-                        .Render(transcriptFont, rightToLeft);
+                        .Render(font, rightToLeft);
                 else if (ChatTranscripts.TryGetValue(transcript, out var previousTranscript))
                     previousTranscript.Restore();
             }
             if (!font)
             {
-                if (GameFeedLabels.TryGetValue(stock, out var previous) && previous.enabled)
-                {
-                    previous.enabled = false;
-                    stock.enabled = true;
-                }
+                if (StaticTextPlugin.UsesPackLocale(language))
+                    GameFeedAppearances.GetValue(stock, source => new GameFeedAppearance(source)).Apply();
+                else if (GameFeedAppearances.TryGetValue(stock, out var appearance))
+                    appearance.Restore();
+                if (GameFeedLabels.TryGetValue(stock, out var previous))
+                    previous.Restore();
                 return;
             }
 
-            var label = GameFeedLabels.GetValue(stock, source =>
+            GameFeedLabels.GetValue(stock, source => new GameFeedDisplay(source)).Render(font, rightToLeft);
+        }
+
+        private sealed class GameFeedDisplay
+        {
+            private readonly TMP_Text source;
+            private readonly RectTransform box;
+            private readonly Image backdrop;
+            private readonly Text label;
+            private const float Padding = 6f;
+
+            internal GameFeedDisplay(TMP_Text source)
             {
-                var child = new GameObject("VNRevival Game Feed", typeof(RectTransform));
+                this.source = source;
+                var child = new GameObject("VNRevival Feed Panel", typeof(RectTransform));
                 child.transform.SetParent(source.transform, false);
-                var box = (RectTransform)child.transform;
-                box.anchorMin = Vector2.zero;
-                box.anchorMax = Vector2.one;
-                box.offsetMin = new Vector2(8f, 8f);
-                box.offsetMax = new Vector2(-8f, 0f);
-                var display = child.AddComponent<Text>();
-                display.alignment = TextAnchor.LowerRight;
-                display.raycastTarget = false;
-                FitLabel(display, Mathf.Max(24, Mathf.RoundToInt(source.fontSize) + 3));
-                return display;
-            });
-            label.font = font;
-            label.color = stock.color;
-            label.text = stock.text?.TrimStart('\n') ?? string.Empty;
-            label.enabled = true;
-            stock.enabled = false;
+                box = (RectTransform)child.transform;
+                // The stock TMP box shrinks to its content and collapses when disabled.
+                box.anchorMin = box.anchorMax = box.pivot = Vector2.zero;
+                box.anchoredPosition = new Vector2(6f, 8f);
+                box.sizeDelta = new Vector2(GameFeedWidth, GameFeedHeight);
+
+                var background = new GameObject("Backdrop", typeof(RectTransform));
+                background.transform.SetParent(box, false);
+                backdrop = background.AddComponent<Image>();
+                var backgroundBox = backdrop.rectTransform;
+                backgroundBox.anchorMin = Vector2.zero;
+                backgroundBox.anchorMax = Vector2.right;
+                backgroundBox.pivot = Vector2.zero;
+                backgroundBox.anchoredPosition = Vector2.zero;
+                backdrop.raycastTarget = false;
+                backdrop.color = new Color(.025f, .018f, .012f, .88f);
+
+                var caption = new GameObject("VNRevival Game Feed", typeof(RectTransform));
+                caption.transform.SetParent(box, false);
+                label = caption.AddComponent<Text>();
+                var labelBox = label.rectTransform;
+                labelBox.anchorMin = Vector2.zero;
+                labelBox.anchorMax = Vector2.one;
+                labelBox.offsetMin = new Vector2(Padding, Padding);
+                labelBox.offsetMax = new Vector2(-Padding, 0f);
+                label.raycastTarget = false;
+                label.supportRichText = source.richText;
+                label.fontSize = Mathf.Max(28, Mathf.RoundToInt(source.fontSize));
+                label.color = GameFeedInk;
+                FitLabel(label, label.fontSize);
+            }
+
+            internal void Render(Font font, bool rightToLeft)
+            {
+                box.gameObject.SetActive(true);
+                label.alignment = rightToLeft ? TextAnchor.LowerRight : TextAnchor.LowerLeft;
+                label.font = font;
+                var text = source.text?.TrimStart('\n') ?? string.Empty;
+                if (label.text != text)
+                    label.text = text;
+                var height = Mathf.Min(GameFeedHeight, label.preferredHeight + Padding * 2f);
+                if (backdrop.rectTransform.sizeDelta.y != height)
+                    backdrop.rectTransform.sizeDelta = new Vector2(0f, height);
+                backdrop.enabled = text.Length > 0;
+                source.enabled = false;
+            }
+
+            internal void Restore()
+            {
+                if (!box.gameObject.activeSelf)
+                    return;
+                box.gameObject.SetActive(false);
+                source.enabled = true;
+            }
+        }
+
+        private sealed class GameFeedAppearance
+        {
+            private readonly TMP_Text text;
+            private readonly float size, outlineWidth;
+            private readonly Color color;
+            private readonly Color32 outlineColor;
+            private readonly Vector2 boxSize;
+            private readonly bool autoSize, wrapping;
+            private readonly ContentSizeFitter fitter;
+            private readonly ContentSizeFitter.FitMode horizontalFit, verticalFit;
+            private bool applied;
+
+            internal GameFeedAppearance(TMP_Text text)
+            {
+                this.text = text;
+                size = text.fontSize;
+                color = text.color;
+                outlineWidth = text.outlineWidth;
+                outlineColor = text.outlineColor;
+                boxSize = text.rectTransform.sizeDelta;
+                autoSize = text.autoSizeTextContainer;
+                wrapping = text.enableWordWrapping;
+                fitter = text.GetComponent<ContentSizeFitter>();
+                if (fitter)
+                {
+                    horizontalFit = fitter.horizontalFit;
+                    verticalFit = fitter.verticalFit;
+                }
+            }
+
+            internal void Apply()
+            {
+                if (applied)
+                    return;
+                text.fontSize = Mathf.Max(28f, size);
+                text.color = GameFeedInk;
+                text.outlineColor = GameFeedOutline;
+                text.outlineWidth = Mathf.Max(.18f, outlineWidth);
+                text.autoSizeTextContainer = false;
+                text.enableWordWrapping = true;
+                if (fitter)
+                {
+                    fitter.horizontalFit = ContentSizeFitter.FitMode.Unconstrained;
+                    fitter.verticalFit = ContentSizeFitter.FitMode.Unconstrained;
+                }
+                text.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, GameFeedWidth);
+                text.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, GameFeedHeight);
+                applied = true;
+            }
+
+            internal void Restore()
+            {
+                if (!applied)
+                    return;
+                text.fontSize = size;
+                text.color = color;
+                text.outlineColor = outlineColor;
+                text.outlineWidth = outlineWidth;
+                text.autoSizeTextContainer = autoSize;
+                text.enableWordWrapping = wrapping;
+                if (fitter)
+                {
+                    fitter.horizontalFit = horizontalFit;
+                    fitter.verticalFit = verticalFit;
+                }
+                text.rectTransform.sizeDelta = boxSize;
+                applied = false;
+            }
         }
 
         private sealed class ChatTranscript

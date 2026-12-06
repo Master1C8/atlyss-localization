@@ -28,6 +28,8 @@ namespace VNRevival.Atlyss
             @"\b[A-Za-z]+(?:, [A-Za-z]+)+[!?]", RegexOptions.CultureInvariant);
         private static readonly Regex LatinChatChannel = new Regex(
             @"(?<!=)#[A-Za-z][A-Za-z0-9_]*", RegexOptions.CultureInvariant);
+        private static readonly Regex GameFeedAmount = new Regex(
+            @"\(\+[0-9]+\)", RegexOptions.CultureInvariant);
         private static readonly Regex HostConsolePeer = new Regex(
             @"^(\[[^\r\n]+\]) (.+) (\[[0-9.,]+ms\]) *$", RegexOptions.CultureInvariant);
         private static readonly ConditionalWeakTable<Text, RenderedLabel> Cache =
@@ -204,6 +206,8 @@ namespace VNRevival.Atlyss
                 {
                     var display = LeftToRightToken.Replace(value, match =>
                         "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");
+                    if (label.name == "VNRevival Game Feed")
+                        display = GameFeedAmount.Replace(display, match => "\u2066" + match.Value + "\u2069");
                     if (label.name.StartsWith("_buttonText_enterDungeon_", StringComparison.Ordinal)
                         || (label.name == "_statDisplayTag" && label.transform.parent?.name == "_tab_equipStats"))
                         display = LevelRange.Replace(display, match => "\u2066" + match.Value.Replace(' ', '\u00a0') + "\u2069");

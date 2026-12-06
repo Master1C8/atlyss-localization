@@ -213,7 +213,8 @@ namespace VNRevival.Atlyss
         private static bool UsesIndexedGeometry(Text label)
         {
             string parentName = label.transform.parent?.name;
-            return (label.name == "_text_questSummary" && parentName == "_scrollContent_questInfo")
+            return label.name == "VNRevival Game Feed"
+                || (label.name == "_text_questSummary" && parentName == "_scrollContent_questInfo")
                 || (label.name == "_text_netplayDisclaimerDescriptor" && parentName == "_dolly_netplayDisclaimer");
         }
 

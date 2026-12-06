@@ -59,9 +59,12 @@ namespace VNRevival.Atlyss
             logicFormats = gameLogic;
             localLogicFormats = localLogic;
             emoteFormats = emotes;
-            RegisterReceiver("UserCode_Target_RecieveMessage__String", nameof(DisplayDirect), direct);
-            RegisterReceiver("UserCode_Target_GameLogicMessage__String", nameof(DisplayGameLogic), gameLogic);
-            RegisterReceiver("Init_GameLogicMessage", nameof(DisplayLocalLogic), localLogic);
+            if (direct != null && direct.Length > 0)
+                RegisterReceiver("UserCode_Target_RecieveMessage__String", nameof(DisplayDirect));
+            if (gameLogic != null && gameLogic.Length > 0)
+                RegisterReceiver("UserCode_Target_GameLogicMessage__String", nameof(DisplayGameLogic));
+            // The stock pickup fallback also serves packs without local format rules.
+            RegisterReceiver("Init_GameLogicMessage", nameof(DisplayLocalLogic));
             if (emotes != null && emotes.Length > 0)
             {
                 var channel = owner.GetNestedType("ChatChannel");
@@ -71,10 +74,8 @@ namespace VNRevival.Atlyss
                     { before = new[] { "org.sallys-workshop.localyssation" } });
             }
 
-            void RegisterReceiver(string name, string hook, Format[] entries)
+            void RegisterReceiver(string name, string hook)
             {
-                if (entries == null || entries.Length == 0)
-                    return;
                 var receive = AccessTools.DeclaredMethod(owner, name, new[] { typeof(string) });
                 if (receive == null)
                     throw new MissingMethodException(typeof(TriggerMessages).Name, name);
