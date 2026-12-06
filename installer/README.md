@@ -46,3 +46,22 @@ original `Localyssation.dll` from that ZIP and keep it separate from the output.
 
 The output installs in r2modman with BepInExPack 5.4.2305 and EasySettings 1.2.1.
 Its engine changes are limited to the bundled Desperaski 2.4.4 build.
+
+### Optional Russian Homebrewery localization
+
+The compatibility package includes the Homebrewery 4.7.13 Russian catalog
+from `localization/ru/homebrewery-4.7.13.json`. The adapter requires the
+matching original Homebrewery DLL and the `ru-vnrevival` locale. It uses the
+stock item identities from `Catman-Homebrewery` for display and preserves the
+identifiers used by saves, command parsing, and multiplayer. Player-installed
+content packs retain their own text.
+
+The catalog covers 117 bundled items, the phone and shop, configuration help,
+command help, and command feedback. The compatibility recipe adds the catalog
+alongside the existing UI adapter. It keeps Homebrewery's DLL and resources in
+the upstream package.
+
+Verify the original item resources, command syntax, and formatting with
+`python3 -B tools/verify_homebrewery_ru.py <original-homebrewery-4.7.13.zip>`.
+Static checks cover the authoring and code bindings. The independent editorial
+review and in-game checks remain pending for this catalog.

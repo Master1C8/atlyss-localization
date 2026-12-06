@@ -77,6 +77,8 @@ def build(base, engine, adapter, output):
         raise ValueError("Expected the compatibility build of the bundled Localyssation DLL.")
     files[ENGINE] = engine_contents
     files[LANGUAGES + "VNRevival.Atlyss.Ui.dll"] = adapter.read_bytes()
+    homebrewery = Path(__file__).resolve().parents[1] / "localization/ru/homebrewery-4.7.13.json"
+    files[LANGUAGES + "homebrewery-ru.json"] = homebrewery.read_bytes()
     bindings_file = LANGUAGES + "static-ui.json"
     bindings = json.loads(files[bindings_file])
     if not REPLACED_METHODS <= {entry["token"] for entry in bindings["managed"]}:

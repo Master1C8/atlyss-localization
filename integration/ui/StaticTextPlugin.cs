@@ -18,6 +18,7 @@ namespace VNRevival.Atlyss
 {
     [BepInPlugin(Id, "VN Revival ATLYSS Static Text", "1.0.0")]
     [BepInDependency("org.sallys-workshop.localyssation", "2.4.4")]
+    [BepInDependency("Homebrewery", BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class StaticTextPlugin : BaseUnityPlugin
     {
         private const string Id = "fun.vnrevival.atlyss.static-text";
@@ -162,6 +163,7 @@ namespace VNRevival.Atlyss
                 SettingsTextLayout.Register(harmony);
                 SortButtonIcon.Register(harmony);
                 GalleryControlLabels.Register(harmony);
+                HomebreweryRussian.Register(Path.GetDirectoryName(path), note => Logger.LogWarning(note));
                 RightToLeftText.Register(harmony, Path.GetDirectoryName(path), note => Logger.LogWarning(note));
                 ComplexScriptText.Register(harmony, Path.GetDirectoryName(path), document.thaiCreationBreaks,
                     note => Logger.LogWarning(note));
@@ -203,6 +205,7 @@ namespace VNRevival.Atlyss
             SceneManager.sceneLoaded -= OnSceneLoaded;
             SceneManager.sceneUnloaded -= ForgetDestroyed;
             harmony?.UnpatchSelf();
+            HomebreweryRussian.Stop();
             LocalDisplayLiterals.Clear();
             LocalDisplayFields.Clear();
             TriggerMessages.Clear();
@@ -257,6 +260,7 @@ namespace VNRevival.Atlyss
             foreach (var dropdown in Resources.FindObjectsOfTypeAll<Dropdown>())
                 Apply(dropdown, language);
             GalleryControlLabels.RefreshFilters(language);
+            HomebreweryRussian.Refresh();
         }
 
         private void Apply(Component component, Language language)
