@@ -238,7 +238,8 @@ namespace VNRevival.Atlyss
                         display = HostConsolePeer.Replace(display, entry =>
                             entry.Groups[1].Value + " \u2068" + entry.Groups[2].Value + "\u2069 \u2066"
                             + entry.Groups[3].Value + "\u2069");
-                    output = order.Paragraphs(display, label.supportRichText, Fits, consoleHistory);
+                    output = order.Paragraphs(display, label.supportRichText, Fits, consoleHistory,
+                        showNonJoiners: GalleryTextSurfaces.IsTooltip(label.transform));
                 }
                 return output;
             }
@@ -303,7 +304,8 @@ namespace VNRevival.Atlyss
             }
         }
 
-        internal string Paragraphs(string text, bool rich, Func<string, bool> fits, bool detectDirection = false)
+        internal string Paragraphs(string text, bool rich, Func<string, bool> fits, bool detectDirection = false,
+            bool showNonJoiners = false)
         {
             var glyphs = Parse(text, rich);
             if (glyphs == null)
@@ -316,25 +318,25 @@ namespace VNRevival.Atlyss
                     continue;
                 if (glyph.code == '\n')
                 {
-                    result.Add(Visual(line, detectDirection));
+                    result.Add(Visual(line, detectDirection, showNonJoiners));
                     line.Clear();
                     continue;
                 }
                 line.Add(glyph);
-                if (line.Count < 2 || fits(Visual(line, detectDirection)))
+                if (line.Count < 2 || fits(Visual(line, detectDirection, showNonJoiners)))
                     continue;
                 int breakAt = line.FindLastIndex(value => value.code <= char.MaxValue
                     && value.code != 0x00A0 && char.IsWhiteSpace((char)value.code));
                 if (breakAt <= 0)
                     continue;
-                result.Add(Visual(line.GetRange(0, breakAt), detectDirection));
+                result.Add(Visual(line.GetRange(0, breakAt), detectDirection, showNonJoiners));
                 line.RemoveRange(0, breakAt + 1);
             }
-            result.Add(Visual(line, detectDirection));
+            result.Add(Visual(line, detectDirection, showNonJoiners));
             return string.Join("\n", result);
         }
 
-        private string Visual(List<Glyph> line, bool detectDirection)
+        private string Visual(List<Glyph> line, bool detectDirection, bool showNonJoiners)
         {
             if (line.Count == 0)
                 return string.Empty;
@@ -349,7 +351,7 @@ namespace VNRevival.Atlyss
             for (int i = 0; i < output.Length; i++)
             {
                 uint code = output[i];
-                if (code == 0xFEFF || code == 0x200D || code == 0x200E || code == 0x200F
+                if (code == 0xFEFF || (code == 0x200C && !showNonJoiners) || code == 0x200D || code == 0x200E || code == 0x200F
                     || code >= 0x202A && code <= 0x202E || code >= 0x2066 && code <= 0x2069)
                     continue;
                 if (positions[i] < 0 || positions[i] >= line.Count)
