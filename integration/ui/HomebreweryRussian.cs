@@ -11,7 +11,9 @@ using BepInEx.Bootstrap;
 using BepInEx.Configuration;
 using HarmonyLib;
 using Localyssation.LanguageModule;
+using Localyssation.Util;
 using Newtonsoft.Json;
+using UnityEngine;
 using UnityEngine.UI;
 
 namespace VNRevival.Atlyss
@@ -200,24 +202,56 @@ namespace VNRevival.Atlyss
                 __result = row.nameRu;
         }
 
-        private static void ItemTip(object ____scriptItem, bool ____isGambleItem, Text ____toolTipName,
-            Text ____toolTipDescription) =>
-            ApplyItemTip(____scriptItem, ____isGambleItem, ____toolTipName, ____toolTipDescription);
+        private static void ItemTip(Component __instance, object ____scriptItem, bool ____isGambleItem,
+            Text ____toolTipName, Text ____toolTipDescription)
+        {
+            if (ApplyItemTip(____scriptItem, ____isGambleItem, ____toolTipName, ____toolTipDescription)
+                && __instance.transform is RectTransform panel && ____toolTipName && ____toolTipDescription)
+                ScreenTextLayout.FitItemTooltipTitle(____toolTipName, ____toolTipDescription.rectTransform, panel);
+        }
 
         private static void EquipmentTip(object __0, bool ____isGambleItem, Text ____toolTipName,
             Text ____toolTipDescription) =>
             ApplyItemTip(__0, ____isGambleItem, ____toolTipName, ____toolTipDescription);
 
-        private static void ApplyItemTip(object item, bool hidden, Text title, Text description)
+        private static bool ApplyItemTip(object item, bool hidden, Text title, Text description)
         {
             var row = hidden ? null : FindItem(item);
             if (row == null)
-                return;
-            ReplaceSuffix(title, (string)stockItemName.GetValue(item), row.nameRu);
+                return false;
+            var encodedName = (string)stockItemName.GetValue(item);
+            ReplaceSuffix(title, encodedName, row.nameRu);
             ReplaceSuffix(title, row.name, row.nameRu);
+            ApplyItemDescription(description, row, encodedName);
+            return true;
+        }
+
+        private static void ApplyItemDescription(Text label, Item row, string encodedName)
+        {
+            if (!label)
+                return;
             const string credit = "\n<color=yellow>[Catman-Homebrewery]</color>";
-            ReplaceSuffix(description, row.description + credit, row.descriptionRu + credit);
-            ReplaceSuffix(description, row.description, row.descriptionRu);
+            var current = label.text ?? string.Empty;
+            if (current.Contains(row.descriptionRu))
+                return;
+            int source = current.LastIndexOf(row.description, StringComparison.Ordinal);
+            if (source >= 0)
+            {
+                label.text = current.Substring(0, source) + row.descriptionRu
+                    + current.Substring(source + row.description.Length);
+            }
+            else
+            {
+                // The compatible loader can show the lookup key before the appended stat text.
+                var missingKey = "ITEM_" + KeyUtil.Normalize(encodedName) + "_DESCRIPTION";
+                if (current.StartsWith(missingKey, StringComparison.Ordinal))
+                    label.text = row.descriptionRu + credit + current.Substring(missingKey.Length);
+                else if (string.IsNullOrWhiteSpace(current))
+                    label.text = row.descriptionRu + credit;
+                else
+                    label.text = current + "\n\n" + row.descriptionRu + credit;
+            }
+            label.gameObject.SetActive(true);
         }
 
         private static void ReplaceSuffix(Text label, string source, string target)
@@ -230,15 +264,20 @@ namespace VNRevival.Atlyss
         private static object Field(object instance, string name) =>
             instance == null ? null : AccessTools.Field(instance.GetType(), name)?.GetValue(instance);
 
-        private static IEnumerable<object> Phones()
+        private static object PhoneData(string fieldName)
         {
             var current = phoneInstance?.GetValue(null);
             if (current == null)
-                yield break;
-            foreach (var number in new[] { "HBPhone", "BasedDep" })
+                return null;
+            // Read the backing field because the number's property can throw during initialization.
+            return Field(Field(current, fieldName), "DialogData");
+        }
+
+        private static IEnumerable<object> Phones()
+        {
+            foreach (var fieldName in new[] { "_hbPhone", "_basedDep" })
             {
-                // The property can throw during the initial creation of the phone.
-                var data = Field(Field(current, number == "HBPhone" ? "_hbPhone" : "_basedDep"), "DialogData");
+                var data = PhoneData(fieldName);
                 if (data != null)
                     yield return data;
             }
@@ -246,8 +285,14 @@ namespace VNRevival.Atlyss
 
         private static void BeginPhoneDialog(object __0)
         {
-            if (Phones().Any(data => ReferenceEquals(data, __0)))
-                ApplyPhone(__0);
+            if (!Phones().Any(data => ReferenceEquals(data, __0)))
+                return;
+            var introductions = AccessTools.Field(__0.GetType(), "_introductionBranches");
+            // The compatible loader indexes both branch collections. Homebrewery's phone
+            // has no introduction branches, so normalize it to the game's empty array.
+            if (introductions?.GetValue(__0) == null && introductions?.FieldType.IsArray == true)
+                introductions.SetValue(__0, Array.CreateInstance(introductions.FieldType.GetElementType(), 0));
+            ApplyPhone(__0);
         }
 
         private static void ApplyPhone(object data)
@@ -273,12 +318,14 @@ namespace VNRevival.Atlyss
             var data = Field(__instance, "_scriptableDialog");
             if (data == null)
                 return;
-            if (Field(data, "_nameTag") is string stock && phone.TryGetValue(stock, out var translated)
-                && Phones().Any(entry => ReferenceEquals(entry, data))
+            bool basedContact = ReferenceEquals(data, PhoneData("_basedDep"));
+            if ((basedContact || ReferenceEquals(data, PhoneData("_hbPhone")))
+                && Field(data, "_nameTag") is string stock && Equals(Field(__instance, "_isDialogEnabled"), true)
                 && Field(__instance, "_characterNameText") is Text name && name)
             {
-                if (name.text == stock || name.text == translated)
-                    Assign(name, Russian ? translated : stock);
+                // The bundled JSON uses "name", but the phone's serialized field is "Name".
+                var source = basedContact ? "The Based Department" : stock;
+                Assign(name, Russian && phone.TryGetValue(source, out var translated) ? translated : stock);
             }
             if (!Equals(Field(Field(__instance, "_currentDialog"), "_dialogKey"), "#HB")
                 || !(Field(__instance, "_selectionButtons") is IEnumerable buttons))
@@ -298,9 +345,11 @@ namespace VNRevival.Atlyss
             var stock = Field(activeShop, "_shopName") as string;
             if (stock == null || !ui.TryGetValue(stock, out var translated))
                 return;
+            var missingKey = "SHOP_KEEP_" + KeyUtil.Normalize(stock) + "_SHOP_NAME";
             if (label.text == stock || label.text == translated)
                 Assign(label, Russian ? translated : stock);
-            else if (label.text == "- " + stock + " -" || label.text == "- " + translated + " -")
+            else if (label.text == "- " + stock + " -" || label.text == "- " + translated + " -"
+                || label.text == "- " + missingKey + " -")
                 Assign(label, "- " + (Russian ? translated : stock) + " -");
         }
 

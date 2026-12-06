@@ -53,12 +53,70 @@ public sealed partial class Capture
             label.isActiveAndEnabled && label.canvasRenderer.GetInheritedAlpha() > .15f
             && !string.IsNullOrWhiteSpace(label.text) && IsCreationTabCaption(label.name)).ToArray();
         Require(labels.Length >= (popup ? 2 : 4), "Expected visible localized labels");
+        foreach (var label in labels.Where(label => label.text.Any(character => "âãäêëçüöőűşğİıó".Contains(character))))
+        {
+            Require(label.font && label.font.name != "OLDSH___",
+                "Creation caption still uses a stock font with incomplete glyphs: " + label.text);
+        }
 
         var findings = labels.Select(InspectCreationCaption).Where(finding => finding != null).ToArray();
         var summary = labels.Length + " labels; " + (findings.Length == 0 ? "bounds-ok" : string.Join(" | ", findings));
+        if (index == 0)
+            summary += "; " + CheckAppearanceColorBounds((RectTransform)panel);
+        if (index == 1 || index == 2)
+            CheckAppearanceSelectors(panel);
+        if (popup)
+        {
+            foreach (string field in new[] { "_confirmRandomize_confirmButton", "_confirmRandomize_returnButton" })
+            {
+                var button = Field<Button>(creator, field);
+                CheckAppearanceCaptionInk(button.GetComponentInChildren<Text>(), (RectTransform)button.transform,
+                    button.name, 3f);
+            }
+        }
+        if (index == 3)
+        {
+            var reset = panel.GetComponentsInChildren<Button>().Single(button => button.name == "_button_resetAtbPoints");
+            var caption = reset.GetComponentInChildren<Text>();
+            Canvas.ForceUpdateCanvases();
+            CheckAppearanceCaptionInk(caption, (RectTransform)reset.transform, "reset points");
+        }
         var kind = popup ? "randomize" : CreationTabs[index];
-        return action[1] == "frame" ? SaveStoryFrame("creation-" + kind, summary) : summary;
+        return action[1] == "frame"
+            ? AuditSurface("creation-" + kind, panel, summary, screenshotPrefix: "")
+            : summary;
     }
+
+    private static void CheckAppearanceSelectors(Transform panel)
+    {
+        Canvas.ForceUpdateCanvases();
+        foreach (var label in panel.GetComponentsInChildren<Text>().Where(text => IsAppearanceSelector(text.name)
+            && text.isActiveAndEnabled && !string.IsNullOrWhiteSpace(text.text)))
+        {
+            var arrow = (RectTransform)label.transform.Find("_button_rightSelect");
+            Require(arrow, "Expected the first stock arrow for " + label.name);
+            var mesh = label.canvasRenderer.GetMesh();
+            Require(mesh && mesh.vertexCount > 0, "The appearance selector caption did not render: " + label.name);
+            float arrowStart = label.rectTransform.InverseTransformPoint(arrow.TransformPoint(arrow.rect.min)).x;
+            Require(mesh.bounds.max.x <= arrowStart - 2f,
+                $"The appearance selector caption touches its first arrow: {label.text}; ink {mesh.bounds.max.x:F2}; arrow {arrowStart:F2}; font {label.font.name}");
+        }
+    }
+
+    private static void CheckAppearanceCaptionInk(Text caption, RectTransform field, string control, float inset = 0f)
+    {
+        var mesh = caption ? caption.canvasRenderer.GetMesh() : null;
+        Require(mesh && mesh.vertexCount > 0, "No readable caption for " + control);
+        var minimum = field.InverseTransformPoint(caption.rectTransform.TransformPoint(mesh.bounds.min));
+        var maximum = field.InverseTransformPoint(caption.rectTransform.TransformPoint(mesh.bounds.max));
+        Require(minimum.x >= field.rect.xMin + inset && maximum.x <= field.rect.xMax - inset
+            && minimum.y >= field.rect.yMin + inset && maximum.y <= field.rect.yMax - inset,
+            $"Caption exceeds the stock field for {control}: {caption.text}; "
+            + $"ink {minimum} to {maximum}; field {field.rect}");
+    }
+
+    private static bool IsAppearanceSelector(string name) => name == "_characterButtonSelector_tail"
+        || name.StartsWith("_characterButtons_", StringComparison.Ordinal);
 
     private static bool IsCreationTabCaption(string name) => name == "_customizer_header"
         || name == "_text_header_01" || name == "_text_header_02"
@@ -66,7 +124,8 @@ public sealed partial class Capture
         || name == "_text_gearDye" || name == "_text_atbHeader" || name == "_tag"
         || name == "_text_strengthAttribute" || name == "_text_mindAttribute"
         || name == "_text_dexterityAttribute" || name == "_text_vitalityAttribute"
-        || name == "Label" || name.StartsWith("Text (Legacy)", StringComparison.Ordinal);
+        || IsAppearanceSelector(name) || name == "Label"
+        || name.StartsWith("Text (Legacy)", StringComparison.Ordinal);
 
     private static string InspectCreationCaption(Text label)
     {

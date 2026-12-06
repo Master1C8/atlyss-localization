@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using HarmonyLib;
@@ -24,6 +25,80 @@ public sealed partial class Capture
         }
         Require(Field<MenuElement>(manager, "_settingsMenuElement").isEnabled, "The settings window is closed");
 
+        if (command.StartsWith("settings-audit-language ", StringComparison.Ordinal))
+        {
+            string code = command.Substring("settings-audit-language ".Length);
+            var name = SceneLanguageName(code);
+            var picker = FindLanguagePicker(canvas);
+            int option = picker.options.FindIndex(item => item.text == name);
+            Require(option >= 0, "Missing the stock dropdown option for " + code);
+            if (picker.value != option)
+                picker.value = option;
+            else if (LanguageManager.CurrentLanguage.info.code != code)
+                picker.onValueChanged.Invoke(option);
+            Require(LanguageManager.CurrentLanguage.info.code == code && picker.captionText.text == name,
+                "The stock language picker did not apply " + code);
+            return code + " selected in the language picker";
+        }
+        if (command.StartsWith("settings-audit-strafe-", StringComparison.Ordinal))
+        {
+            var strafe = manager._inputStrafeMode;
+            const string key = "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE";
+            if (command == "settings-audit-strafe-open")
+            {
+                var scroll = strafe.GetComponentInParent<ScrollRect>();
+                Require((int)manager._currentSettingsMenuSelection == 2 && scroll && strafe.isActiveAndEnabled,
+                    "Expected the keyboard strafe setting");
+                AssertDropdownOptions(strafe, key, 2);
+                FocusPickerOption(scroll, strafe.captionText);
+                strafe.Show();
+                return "opened the stock strafe options";
+            }
+            if (command == "settings-audit-strafe-close")
+            {
+                strafe.Hide();
+                return "closed the stock strafe options";
+            }
+            var list = strafe.transform.Find("Dropdown List");
+            Require(command == "settings-audit-strafe-frame" && list, "Expected the open strafe options");
+            var options = list.GetComponentsInChildren<Text>().Where(item => item.name == "Item Label");
+            Require(options.Select(item => item.text).SequenceEqual(new[] { SceneText(key + "_OPTION_1"), SceneText(key + "_OPTION_2") }),
+                "Expected both localized strafe choices in stock order");
+            return AuditSurface("settings-strafe-options", canvas, screenshotPrefix: "");
+        }
+        if (command.StartsWith("settings-audit-bind-", StringComparison.Ordinal))
+        {
+            var bindings = Field<KeyBindButton[]>(manager, "keyBindButtons");
+            var binding = bindings[0];
+            var waiting = AccessTools.Field(typeof(SettingsManager), "_waitingForKey");
+            var current = AccessTools.Field(typeof(SettingsManager), "_currentKeyBindButton");
+            if (command == "settings-audit-bind-open")
+            {
+                Require((int)manager._currentSettingsMenuSelection == 2 && !Input.anyKey
+                    && bindings.All(item => item._button.interactable), "Expected the keyboard bindings in their idle state");
+                var scroll = binding._button.GetComponentInParent<ScrollRect>();
+                Require(scroll && binding._button.isActiveAndEnabled, "Expected the stock keyboard binding control");
+                FocusPickerOption(scroll, binding._buttonLabel);
+                binding._button.onClick.Invoke();
+                Require(binding.waitForKeyPress && ReferenceEquals(current.GetValue(manager), binding),
+                    "The stock binding picker did not start");
+                return "opened the stock key capture";
+            }
+            Require(binding.waitForKeyPress && (bool)waiting.GetValue(manager), "The stock key capture is inactive");
+            if (command == "settings-audit-bind-frame")
+            {
+                Require(binding._buttonLabel.text == SceneText("VNREVIVAL_LITERAL_100666207_223"),
+                    "The key capture prompt is untranslated: " + binding._buttonLabel.text);
+                return AuditSurface("settings-keybind-listening", canvas, screenshotPrefix: "");
+            }
+            Require(command == "settings-audit-bind-cancel", "Unknown binding audit action");
+            binding.waitForKeyPress = false;
+            current.SetValue(manager, null);
+            waiting.SetValue(manager, false);
+            foreach (var item in bindings)
+                item._button.interactable = true;
+            return "reset the waiting state without binding a key";
+        }
         if (command == "settings-audit-picker-open")
         {
             var type = AccessTools.TypeByName("Nessie.ATLYSS.EasySettings.Settings");
@@ -74,14 +149,19 @@ public sealed partial class Capture
                 return labels.Length + " language options, positioned at Hindi";
             }
             var nativeNames = new[] { "hi-vnrevival", "th-vnrevival", "he-vnrevival", "ar-vnrevival", "fa-vnrevival" };
+            string hindiShape = null;
             foreach (var code in nativeNames)
             {
                 var label = labels.FirstOrDefault(x => x.text == SceneLanguageName(code));
                 Require(label, "No picker entry for " + code);
                 if (code == "hi-vnrevival")
+                {
                     AssertVisibleOption(label, scroll.viewport);
+                    hindiShape = AssertHindiPickerShape(label);
+                }
             }
-            return SaveStoryFrame("settings-language-picker", labels.Length + " language entries; Hindi renders");
+            return AuditSurface("settings-language-picker", canvas, labels.Length + " language entries; " + hindiShape,
+                screenshotPrefix: "");
         }
 
         var args = command.Split('-');
@@ -103,15 +183,44 @@ public sealed partial class Capture
         {
             if (tab == 0)
             {
+                AssertResolutionCaptions(manager);
                 AssertDropdownOptions(Field<Dropdown>(manager, "_screenModeDropdown"), "SETTINGS_VIDEO_CELL_SCREEN_MODE", 3);
                 AssertDropdownOptions(Field<Dropdown>(manager, "_textureFilterDropdown"), "SETTINGS_VIDEO_CELL_TEXTURE_FILTERING", 2);
+                AssertSettingCaption(contentRoot, "_cell_setCursor", "SETTINGS_VIDEO_CELL_CURSOR_GRAPHIC");
+                if (LanguageManager.CurrentLanguage.info.code == "cs-vnrevival")
+                    AssertSettingCaption(contentRoot, "_header_PostProcessing", "SETTINGS_VIDEO_HEADER_POST_PROCESSING");
+                if (LanguageManager.CurrentLanguage.info.code == "fil-vnrevival")
+                {
+                    AssertSettingCaption(contentRoot, "_cell_verticalSync", "SETTINGS_VIDEO_CELL_VERTICAL_SYNC");
+                    AssertSettingCaption(contentRoot, "_cell_useHardwareCursor", "SETTINGS_VIDEO_CELL_HARDWARE_CURSOR");
+                }
             }
             if (tab == 2)
+            {
+                if (page == 0)
+                    AssertCameraSensitivityGap(manager);
                 AssertDropdownOptions(manager._inputAxisTypeDropdown, "SETTINGS_INPUT_CELL_AXIS_TYPE", 1);
+                AssertDropdownOptions(manager._inputStrafeMode, "SETTINGS_INPUT_CELL_KEYBINDING_STRAFE_MODE", 2);
+                AssertSettingCaption(canvas, "_gamepad_context_toggle", "VNREVIVAL_SETTINGS_GAMEPAD_TOGGLE", "Text (Legacy)");
+                AssertSettingCaption(canvas, "_gamepad_context_horizontalSelect", "VNREVIVAL_SETTINGS_GAMEPAD_SELECT", "Text (Legacy)");
+            }
+            if (tab == 3)
+                AssertSettingCaption(contentRoot, "_cell_displayHostTag", "SETTINGS_NETWORK_CELL_DISPLAY_HOST_TAG");
             var text = contentRoot.GetComponentsInChildren<Text>().Where(label =>
                 label.isActiveAndEnabled && !label.canvasRenderer.cull
                 && label.canvasRenderer.GetInheritedAlpha() > .2f
                 && !string.IsNullOrWhiteSpace(label.text)).ToArray();
+            foreach (var section in text.Where(label => label.name == "Text"
+                && label.transform.parent.name.StartsWith("Header_", StringComparison.Ordinal)))
+            {
+                var heading = (RectTransform)section.transform.parent;
+                var mesh = section.canvasRenderer.GetMesh();
+                Require(mesh && mesh.vertexCount > 0, "The binding section heading did not render: " + section.text);
+                float bottom = heading.InverseTransformPoint(section.rectTransform.TransformPoint(mesh.bounds.min)).y;
+                float top = heading.InverseTransformPoint(section.rectTransform.TransformPoint(mesh.bounds.max)).y;
+                Require(bottom >= heading.rect.yMin && top <= heading.rect.yMax,
+                    "The binding section caption spills out of its heading: " + section.text);
+            }
             var findings = text.Where(label =>
                 label.transform.parent.name.StartsWith("_cell_", StringComparison.Ordinal)
                 || label.GetComponentInParent<Button>() || label.transform.parent.name.StartsWith("_header_", StringComparison.OrdinalIgnoreCase))
@@ -119,9 +228,16 @@ public sealed partial class Capture
             var marker = text.Length + " active labels; " + (findings.Length == 0 ? "bounds-ok" : string.Join(" | ", findings));
             if (args[2] == "check")
                 return marker;
-            return SaveStoryFrame("settings-" + SettingPages[tab] + "-" + page, marker);
+            return AuditSurface("settings-" + SettingPages[tab] + "-" + page, contentRoot, marker, screenshotPrefix: "");
         }
         throw new InvalidOperationException("Unknown settings audit action");
+    }
+
+    private static void AssertSettingCaption(Transform content, string row, string key, string name = "Text")
+    {
+        var label = content.Find(row + "/" + name)?.GetComponent<Text>();
+        Require(label, $"Missing stock caption transform {row}/{name} for {key}");
+        Require(label.text == SceneText(key), $"Unexpected caption for {key}: {label.text}");
     }
 
     private static void AssertDropdownOptions(Dropdown dropdown, string key, int count)
@@ -132,6 +248,37 @@ public sealed partial class Capture
                 && dropdown.options[index].text == translated,
                 $"Options for {dropdown.name} are stale: option {index + 1} reads {dropdown.options[index].text}");
         Require(dropdown.captionText.text == dropdown.options[dropdown.value].text, $"Caption for {dropdown.name} is stale");
+    }
+
+    private static void AssertResolutionCaptions(SettingsManager manager)
+    {
+        var resolutions = Field<List<Resolution>>(manager, "_filteredResolutions");
+        var dropdown = Field<Dropdown>(manager, "_fullScreenResolutionDropdown");
+        var unit = SceneText("VNREVIVAL_LITERAL_100666219_261");
+        Require(dropdown.options.Count == resolutions.Count, "Resolution options changed count");
+        for (int index = 0; index < resolutions.Count; index++)
+        {
+            var mode = resolutions[index];
+            var expected = FormattableString.Invariant($"{mode.width}x{mode.height} {mode.refreshRate}{unit}");
+            Require(dropdown.options[index].text == expected,
+                "The resolution option is stale: " + dropdown.options[index].text + " / " + expected);
+        }
+        Require(resolutions.Count == 0 || dropdown.captionText.text == dropdown.options[dropdown.value].text,
+            "The selected resolution caption is stale");
+    }
+
+    private static void AssertCameraSensitivityGap(SettingsManager manager)
+    {
+        var value = Field<Text>(manager, "_cameraSensitivityText");
+        Require(value && value.isActiveAndEnabled && !value.canvasRenderer.cull,
+            "Expected the stock camera-sensitivity readout on the first input page");
+        var row = (RectTransform)value.transform.parent;
+        var caption = row.Find("Text")?.GetComponent<Text>();
+        var ink = caption ? caption.canvasRenderer.GetMesh() : null;
+        Require(ink && ink.vertexCount > 0, "Camera-sensitivity caption did not render");
+        float captionRight = row.InverseTransformPoint(caption.rectTransform.TransformPoint(ink.bounds.max)).x;
+        float valueLeft = row.InverseTransformPoint(value.rectTransform.TransformPoint(value.rectTransform.rect.min)).x;
+        Require(captionRight + 2f <= valueLeft, $"Camera-sensitivity caption overlaps its readout: {caption.text}");
     }
 
     private static void FocusPickerOption(ScrollRect scroll, Text label)
@@ -152,6 +299,23 @@ public sealed partial class Capture
         var max = viewport.InverseTransformPoint(label.rectTransform.TransformPoint(mesh.bounds.max));
         Require(viewport.rect.Contains(min) && viewport.rect.Contains(max),
             $"Language name falls outside the visible list: {label.text}, {min}, {max}, viewport {viewport.rect}");
+    }
+
+    private static string AssertHindiPickerShape(Text label)
+    {
+        Require(label.text == "हिन्दी" && label.mainTexture == Texture2D.whiteTexture,
+            "Expected the stock Hindi label to use the vector renderer");
+        var renderer = AccessTools.TypeByName("VNRevival.Atlyss.ComplexScriptText");
+        var layout = AccessTools.DeclaredMethod(renderer, "Get", new[] { typeof(Text) }).Invoke(null, new object[] { label });
+        Require(layout != null, "No complex-script layout was produced for the Hindi picker row");
+        var line = Field<System.Collections.IEnumerable>(layout, "Lines").Cast<object>().Single();
+        var glyphs = Field<System.Collections.IEnumerable>(line, "Clusters").Cast<object>()
+            .SelectMany(cluster => Field<System.Collections.IEnumerable>(cluster, "Glyphs").Cast<object>())
+            .Select(glyph => Field<uint>(glyph, "Index")).ToArray();
+        // Reference IDs for हिन्दी from HarfBuzz using the packaged Noto Sans Devanagari face.
+        uint[] expected = { 544, 88, 245, 73, 33 };
+        Require(glyphs.SequenceEqual(expected), "Hindi picker glyph order or half-form is incorrect: " + string.Join(",", glyphs));
+        return "Hindi vector glyphs " + string.Join(",", glyphs);
     }
 
     private static string SceneLanguageName(string code)

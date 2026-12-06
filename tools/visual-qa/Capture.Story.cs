@@ -15,7 +15,7 @@ public sealed partial class Capture
     private ScriptableQuest sceneQuest;
     private SkillListDataEntry sceneSkill;
 
-    private void RecordStoryText(string screen, Text slot = null)
+    private void RecordStoryText(string screen, Text slot = null, params Text[] captions)
     {
         var chat = Player._mainPlayer._chatBehaviour?._chatAssets;
         if (!chat)
@@ -32,7 +32,8 @@ public sealed partial class Capture
                 + overlay.text : string.Empty,
             slot ? $"Quest slot bounds={slot.rectTransform.rect.size} font={slot.font.name} size={slot.fontSize} "
                 + $"fit={slot.cachedTextGenerator.fontSizeUsedForBestFit}: {slot.text}" : string.Empty,
-        });
+        }.Concat(captions.Where(label => label && label.isActiveAndEnabled)
+            .Select(label => label.name + ": " + label.text)));
     }
 
     private void PositionSkillTooltip()
@@ -43,6 +44,44 @@ public sealed partial class Capture
         skillTip.Set_TooltipAnchorPos(new Vector3(Screen.width * 0.23f, Screen.height * 0.48f) - origin);
         skillTip._toolTipMenuElement.isEnabled = true;
         skillTip._tooltipGroup.alpha = 1f;
+    }
+
+    private string AuditRecallTiming(SkillToolTip tooltip)
+    {
+        Require(tooltip._scriptSkill && tooltip._scriptSkill._skillName == "Recall",
+            "Expected the original Recall timing values");
+        var parameters = tooltip._scriptSkill._skillRankParams;
+        var cast = Field<Text>(tooltip, "_castTime");
+        var cooldown = Field<Text>(tooltip, "_coolDown");
+        foreach (var (caption, expected) in new[]
+        {
+            (cast, string.Format(SceneText("FORMAT_SKILL_TOOLTIP_CAST_TIME"), parameters._baseCastTime)),
+            (cooldown, string.Format(SceneText("FORMAT_SKILL_TOOLTIP_COOLDOWN"), parameters._baseCooldown)),
+        })
+        {
+            var row = (RectTransform)caption.transform.parent;
+            var mesh = caption.canvasRenderer.GetMesh();
+            Require(caption.isActiveAndEnabled && caption.text == expected && mesh && mesh.vertexCount > 0,
+                "Expected the stock skill timing and authored label: " + expected + " / " + caption.text);
+            var low = row.InverseTransformPoint(caption.rectTransform.TransformPoint(mesh.bounds.min));
+            var high = row.InverseTransformPoint(caption.rectTransform.TransformPoint(mesh.bounds.max));
+            Require(low.x >= row.rect.xMin && high.x <= row.rect.xMax
+                && low.y >= row.rect.yMin && high.y <= row.rect.yMax,
+                $"Skill timing ink crosses {row.name}: {caption.text} at {low}–{high} vs {row.rect}");
+        }
+        var locale = LanguageManager.CurrentLanguage.info.code;
+        var skills = TabMenu._current._skillsCell;
+        var grid = skills.GetComponentsInChildren<TMP_Text>()
+            .Where(label => label.isActiveAndEnabled && !string.IsNullOrWhiteSpace(label.text))
+            .ToArray();
+        if (locale == "nl-vnrevival")
+        {
+            string onePoint = string.Format(SceneText("SKILL_POINT_COST_FORMAT"), 1);
+            Require(grid.Any(label => label.text == onePoint), "Missing the authored one-point cost in the stock skill grid");
+        }
+        File.WriteAllLines(Path.Combine(root, locale + "-skill-grid-text.txt"),
+            grid.Select(label => label.name + ": " + label.text));
+        return AuditSurface("skill-recall", tooltip.transform, "authored cast and cooldown captions in separate rows");
     }
 
     private static string SceneText(string key)
@@ -75,7 +114,7 @@ public sealed partial class Capture
         var name = locale + "-" + suffix + ".png";
         var dest = Path.Combine(root, name);
         Require(!File.Exists(dest), "Capture already exists");
-        ScreenCapture.CaptureScreenshot(dest);
+        ScreenCapture.CaptureScreenshot(dest, storyCaptureScale);
         return code + " " + name + " marker=" + marker;
     }
 
@@ -140,7 +179,14 @@ public sealed partial class Capture
                 PositionSkillTooltip();
                 return "Recall selected";
             case "scene-skills":
+            case "scene-skills-audit":
+                Require(sceneSkill && TabMenu._current._isOpen && TabMenu._current.CurrentCellSelection == 2,
+                    "Select Recall in the stock skills list before capturing its tooltip");
+                PositionSkillTooltip();
+                Canvas.ForceUpdateCanvases();
                 var skills = SceneText("TAB_MENU_CELL_SKILLS_HEADER");
+                var headingLayout = HeadingClearance(TabMenu._current._skillsCell.transform,
+                    "_headerIcon", "_headerIcon/_text_skillsHeader");
                 var name = SceneText("SKILL_RECALL_NAME");
                 var tip = ToolTipManager._current._skillToolTip;
                 var summary = SceneText("SKILL_RECALL_DESCRIPTION").Split('$')[0].TrimEnd();
@@ -150,7 +196,9 @@ public sealed partial class Capture
                     && tip._toolTipDescription.text.Contains(summary),
                     $"Expected localized Recall; header={HasActiveText(skills)}, tooltip={tip._toolTipMenuElement.isEnabled}, "
                     + $"alpha={tip._tooltipGroup.alpha}, name={tip._toolTipName.text}, text={tip._toolTipDescription.text}");
-                return SaveStoryFrame("02-skill-recall", skills + "; " + name);
+                if (command == "scene-skills-audit")
+                    return AuditRecallTiming(tip);
+                return SaveStoryFrame("02-skill-recall", skills + "; " + name + "; " + headingLayout);
             case "scene-skills-list":
                 sceneSkill = null;
                 ClearTooltip();
@@ -189,7 +237,28 @@ public sealed partial class Capture
                 var page = Field<Text>(select, "_pageTextCounter");
                 Require(page.isActiveAndEnabled && page.fontSize >= 7,
                     "Page counter is hidden or below the readable minimum");
-                return SaveStoryFrame("character-selection", enter.text + "; " + empty + "; " + page.text);
+                var selectionCanvas = select._characterSelectCanvasObject.transform;
+                CheckSelectedSlotNumber(selectionCanvas);
+                var visibleCaptions = selectionCanvas.GetComponentsInChildren<Text>().Where(label =>
+                    label.isActiveAndEnabled && !string.IsNullOrWhiteSpace(label.text)).ToArray();
+                var expectedCaptions = new System.Collections.Generic.List<string>
+                {
+                    "Page\t" + page.text,
+                    "Create\t" + enter.text,
+                    "Empty slot\t" + empty
+                };
+                foreach (var key in new[] { "HEADER", "HEADER_GAME_MODE_SINGLEPLAYER", "BUTTON_RETURN", "BUTTON_DELETE_CHARACTER" })
+                {
+                    var expected = SceneText("CHARACTER_SELECT_" + key);
+                    Require(visibleCaptions.Any(label => label.text == expected),
+                        "The character-selection caption does not match " + key + ": " + expected);
+                    expectedCaptions.Add(key + "\t" + expected);
+                }
+                expectedCaptions.AddRange(slots.Take(7).Select(slot => "Slot number\t" + slot._fileNumberText.text));
+                string selectionLocale = LanguageManager.CurrentLanguage.info.code;
+                File.WriteAllLines(Path.Combine(root, selectionLocale + "-character-selection-expected.tsv"), expectedCaptions);
+                return AuditSurface("character-selection", selectionCanvas, "localized headings, actions and empty slots",
+                    screenshotPrefix: "");
             case "scene-character":
                 Require(!testPlayer && menu._mainMenuCondition == MainMenuCondition.CharacterCreation,
                     "Expected localized character creation with color controls");
@@ -320,7 +389,9 @@ public sealed partial class Capture
                 var slotLabel = activeSlot ? Field<Text>(activeSlot, "_slotTag") : null;
                 Require(slotLabel && slotLabel.isActiveAndEnabled && slotLabel.text.Contains(title),
                     "Localized quest title is missing from its journal slot");
-                RecordStoryText("journal", slotLabel);
+                RecordStoryText("journal", slotLabel, Field<Text>(questCell, "_questHeaderText"),
+                    Field<Text>(questCell, "_questSummaryText"), Field<Text>(questCell, "_questErrandsText"),
+                    capacity, completed);
                 return SaveStoryFrame("07-quest-journal", title + "; heading clears emblem; localized objectives="
                     + sceneQuest._questObjective._questTriggerRequirements.Length);
             default:

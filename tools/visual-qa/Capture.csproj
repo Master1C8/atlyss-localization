@@ -12,9 +12,12 @@
 
     <Reference Include="Assembly-CSharp" HintPath="$(Game)/Assembly-CSharp.dll" Private="false" />
     <Reference Include="Mirror" HintPath="$(Game)/Mirror.dll" Private="false" />
+    <Reference Include="Mirror.Components" HintPath="$(Game)/Mirror.Components.dll" Private="false" />
+    <Reference Include="com.rlabrecque.steamworks.net" HintPath="$(Game)/com.rlabrecque.steamworks.net.dll" Private="false" />
     <Reference Include="UnityEngine" HintPath="$(Game)/UnityEngine.dll" Private="false" />
     <Reference Include="UnityEngine.CoreModule" HintPath="$(Game)/UnityEngine.CoreModule.dll" Private="false" />
     <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(Game)/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(Game)/UnityEngine.PhysicsModule.dll" Private="false" />
     <Reference Include="UnityEngine.UI" HintPath="$(Game)/UnityEngine.UI.dll" Private="false" />
     <Reference Include="UnityEngine.UIModule" HintPath="$(Game)/UnityEngine.UIModule.dll" Private="false" />
     <Reference Include="Unity.TextMeshPro" HintPath="$(Game)/Unity.TextMeshPro.dll" Private="false" />

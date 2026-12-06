@@ -32,4 +32,7 @@
 !/tools/visual-qa/Capture.csproj
 !/tools/visual-qa/capture.py
 !/tools/visual-qa/capture_candidate.py
+!/tools/visual-qa/gameplay_recheck.py
+!/tools/visual-qa/front_end_audit.py
+!/tools/visual-qa/inspect_gameplay_text.py
 !/tools/visual-qa/read_frame.swift

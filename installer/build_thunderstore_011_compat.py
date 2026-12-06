@@ -3,11 +3,16 @@
 import argparse
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 BASE_SHA256 = "1b08672a7ecaef8d7273c2d1bd8a4893b6f55fe46012215099f6625f30aa55ff"
 ENGINE_SHA256 = "099885fa8e191e6d039b7513f6096e2beb27467ec2b54cad7a66a8b26b844f5d"
+ROOT = Path(__file__).resolve().parents[1]
+REPOSITORY = "https://github.com/Master1C8/atlyss-localization"
+VERSION = "0.1.1"
+PROVENANCE = "vnrevival-release.json"
 LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
 ENGINE = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/Localyssation.dll"
 LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()
@@ -62,22 +67,42 @@ def add_aliases(contents, locale, overrides):
     return (text.rstrip("\n") + "\n" + "".join(additions)).encode()
 
 
-def build(base, engine, adapter, output):
+def release_provenance():
+    def git(*arguments):
+        return subprocess.check_output(["git", *arguments], cwd=ROOT, text=True).strip()
+
+    if git("status", "--porcelain", "--untracked-files=all"):
+        raise ValueError("Build the site archive from a clean committed checkout.")
+    if git("remote", "get-url", "origin").removesuffix(".git") != REPOSITORY:
+        raise ValueError("The configured origin does not match the release repository.")
+    return {
+        "schemaVersion": 1,
+        "gameSlug": "atlyss",
+        "platform": "windows",
+        "version": VERSION,
+        "repositoryUrl": REPOSITORY,
+        "sourceCommit": git("rev-parse", "HEAD"),
+        "sourceTreeClean": True,
+    }
+
+
+def build(base, engine, adapter, output, site_release=False):
+    provenance = release_provenance() if site_release else None
     if hashlib.sha256(base.read_bytes()).hexdigest() != BASE_SHA256:
         raise ValueError("Expected the verified VN Revival 0.1.1 site ZIP.")
     with ZipFile(base) as archive:
         files = {item.filename: archive.read(item) for item in archive.infolist()}
-    if json.loads(files["manifest.json"])["version_number"] != "0.1.1":
+    if json.loads(files["manifest.json"])["version_number"] != VERSION:
         raise ValueError("Unexpected release version.")
     # The old provenance describes the original archive. Reattach exact
     # build provenance only when preparing a new publication.
-    del files["vnrevival-release.json"]
+    del files[PROVENANCE]
     engine_contents = engine.read_bytes()
     if hashlib.sha256(engine_contents).hexdigest() != ENGINE_SHA256:
         raise ValueError("Expected the compatibility build of the bundled Localyssation DLL.")
     files[ENGINE] = engine_contents
     files[LANGUAGES + "VNRevival.Atlyss.Ui.dll"] = adapter.read_bytes()
-    homebrewery = Path(__file__).resolve().parents[1] / "localization/ru/homebrewery-4.7.13.json"
+    homebrewery = ROOT / "localization/ru/homebrewery-4.7.13.json"
     files[LANGUAGES + "homebrewery-ru.json"] = homebrewery.read_bytes()
     bindings_file = LANGUAGES + "static-ui.json"
     bindings = json.loads(files[bindings_file])
@@ -117,6 +142,10 @@ def build(base, engine, adapter, output):
               "changes for Steam build 21474249. See `installer/localyssation-compat` "
               "in the VN Revival source repository.\n").encode()
     files["THIRD_PARTY_NOTICES.md"] += notice
+    if provenance is not None:
+        if provenance != release_provenance():
+            raise ValueError("The checkout changed while preparing the release.")
+        files[PROVENANCE] = (json.dumps(provenance, indent=2) + "\n").encode()
     with ZipFile(output, "x") as archive:
         for name, contents in sorted(files.items()):
             archive.writestr(ZipInfo(name), contents, ZIP_DEFLATED, 9)
@@ -132,5 +161,6 @@ if __name__ == "__main__":
     parser.add_argument("engine", type=Path)
     parser.add_argument("adapter", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--site-release", action="store_true", help="Record clean Git provenance for VN Revival.")
     args = parser.parse_args()
-    build(args.base, args.engine, args.adapter, args.output)
+    build(args.base, args.engine, args.adapter, args.output, args.site_release)

@@ -94,7 +94,7 @@ def proved_status(inbox, marker, seconds):
     raise TimeoutError(marker)
 
 
-def capture_frame(inbox, output, command, locale, filename):
+def capture_frame(inbox, output, command, locale, filename, *, size=(1280, 720)):
     result = request(inbox, command)
     require(f"{locale}-vnrevival {filename} " in result, f"Capture returned a different locale: {result}")
     raw = inbox / filename
@@ -107,11 +107,12 @@ def capture_frame(inbox, output, command, locale, filename):
             return data
 
     data = wait_for(read_frame, 12, f"PNG did not finish: {filename}")
-    require(struct.unpack(">II", data[16:24]) == (1280, 720), f"Unexpected frame size: {filename}")
+    actual_size = struct.unpack(">II", data[16:24])
+    require(actual_size == size, f"{filename}: expected {size}, captured {actual_size}")
     target = output / "screenshots" / filename
     require(not target.exists(), f"Already captured: {target}")
     target.write_bytes(data)
-    return {"file": filename, "width": 1280, "height": 720, "sha256": digest(target), "runtime": result}
+    return {"file": filename, "width": size[0], "height": size[1], "sha256": digest(target), "runtime": result}
 
 
 STORY_SCENES = {
@@ -202,8 +203,10 @@ def capture_story(inbox, output, locale, frames, before_world=False, journal_onl
         request(inbox, "scene-reset")
 
 
-def audit_gameplay(inbox, output, locale, record, remaining=False, services_only=False, services=None):
-    checks = record.setdefault("gameplayChecks", {})
+def audit_gameplay(inbox, output, locale, record, remaining=False, services_only=False, services=None,
+                   checks=None, quick_reveal=False, service_tabs=False):
+    if checks is None:
+        checks = record.setdefault("gameplayChecks", {})
 
     def take(scene, command):
         frame = capture_frame(inbox, output, command, locale, f"{locale}-{scene}.png")
@@ -243,7 +246,7 @@ def audit_gameplay(inbox, output, locale, record, remaining=False, services_only
 
     if not services_only:
         prior = len(record["frames"])
-        capture_story(inbox, output, locale, record["frames"])
+        capture_story(inbox, output, locale, record["frames"], quick_reveal=quick_reveal)
         for frame in record["frames"][prior:]:
             checks[frame["file"]] = {"status": "captured", "runtime": frame["runtime"]}
 
@@ -284,6 +287,16 @@ def audit_gameplay(inbox, output, locale, record, remaining=False, services_only
                 continue
             time.sleep(0.7)
         surface(name, "gameplay-service-check " + name)
+        if service_tabs and mode == "STORAGE":
+            for page in (1, 7, 0):
+                request(inbox, f"extended-storage-tab {page}")
+                time.sleep(0.65)
+                surface(f"storage-tab-{page}", f"extended-storage-check {page}")
+        if service_tabs and mode == "VANITY_MIRROR":
+            for tab in (1, 2, 0):
+                request(inbox, f"extended-vanity-tab {tab}")
+                time.sleep(0.65)
+                surface(f"vanity-tab-{tab}", f"extended-vanity-check {tab}")
         if mode == "SHOP CONSUMABLE":
             for field, category in (("_gearTabButton", "gear"), ("_consumableTabButton", "consumables"),
                                     ("_tradeTabButton", "trade-items"), ("_buybackButton", "buyback")):
@@ -307,6 +320,19 @@ def audit_gameplay(inbox, output, locale, record, remaining=False, services_only
         request(inbox, "scene-select-skill")
         time.sleep(0.7)
         take(CORRECTION_SKILL, "scene-skills")
+    if service_tabs:
+        checks["portal-inventory"] = {"status": "discovered", "runtime": request(inbox, "extended-portal-list")}
+
+
+def audit_gameplay_batch(inbox, output, locales, catalog, record, args):
+    checks = record.setdefault("gameplayAudit", {})
+    for locale in locales:
+        request(inbox, "scene-reset")
+        request(inbox, "gameplay-reset-quest")
+        request(inbox, "locale " + catalog[locale], timeout=100)
+        audit_gameplay(inbox, output, locale, record, args.gameplay_remaining,
+                       args.gameplay_services_only, args.gameplay_service, checks.setdefault(locale, {}),
+                       quick_reveal=True, service_tabs=args.gameplay_service_tabs)
 
 
 def check_gameplay_locales(inbox, locales, catalog, checks, *, menu=False):
@@ -342,10 +368,11 @@ def check_quit_confirmations(inbox, output, locales, catalog, record):
         request(inbox, "locale " + catalog[locale], timeout=100)
         request(inbox, "gameplay-quit-prompt")
         time.sleep(0.5)
-        checks[locale] = {"quit-confirmation": request(inbox, "gameplay-quit-verify")}
-        if locale == "ru":
-            record["frames"].append(capture_frame(inbox, output, "gameplay-quit-check", locale,
-                f"{locale}-qa-pause-quit-confirmation.png"))
+        proof = request(inbox, "gameplay-quit-verify")
+        checks[locale] = {"quit-confirmation": proof}
+        require(proof.endswith("bounds-ok"), proof)
+        record["frames"].append(capture_frame(inbox, output, "gameplay-quit-check", locale,
+            f"{locale}-qa-pause-quit-confirmation.png"))
         request(inbox, "gameplay-quit-cancel")
 
 
@@ -376,10 +403,31 @@ def run(args):
         require(all(locale in catalog and re.fullmatch(r"[a-z]{2,3}(?:-(?:[A-Z]{2}|[0-9]{3}))?", locale)
                     for locale in locales),
                 "A requested locale is not in the package")
-        if args.story_screens and args.story_screens not in ("batch", "selection", "creation-tabs", "settings-audit", "gameplay-matrix"):
+        multiple_locales = ("batch", "selection", "creation-tabs", "settings-audit", "gameplay-matrix",
+                            "front-end-audit")
+        if args.gameplay_batch:
+            require(args.story_screens == "gameplay-audit", "A gameplay batch requires gameplay audit mode")
+            multiple_locales += ("gameplay-audit",)
+        if (args.gameplay_recheck or args.gameplay_travel or args.gameplay_mirror
+                or args.gameplay_town or args.gameplay_items or args.gameplay_journal or args.gameplay_skills
+                or args.gameplay_panels or args.gameplay_network):
+            require(args.gameplay_batch and args.story_screens == "gameplay-audit",
+                    "Gameplay rechecks and travel require the isolated gameplay batch")
+        if args.gameplay_headings:
+            require(args.gameplay_mirror, "Heading rechecks use the mirror regression batch")
+        require(not args.gameplay_panel or args.gameplay_panels, "A panel filter requires gameplay panel mode")
+        require(not args.network_focus or args.gameplay_network, "A network filter requires private lobby audit mode")
+        require(not args.storage_only or args.gameplay_items, "A storage filter requires item audit mode")
+        if args.front_end_lobby_types or args.front_end_occupied or args.front_end_finder:
+            require(args.story_screens == "front-end-audit", "Focused front-end checks require front-end audit mode")
+        require(not args.front_end_lobby_types or not (args.front_end_occupied or args.front_end_finder),
+                "Host privacy checks run separately from the finder and character selection")
+        if args.settings_strafe_only or args.settings_locale_check or args.settings_picker_detail:
+            require(args.story_screens == "settings-audit", "Focused checks require settings audit mode")
+        if args.story_screens and args.story_screens not in multiple_locales:
             require(len(locales) == 1 and not (args.probe_font or args.probe_bundled_font or args.probe_system_font),
                     "Story capture requires a single packaged locale without a font probe")
-        if args.story_screens in ("batch", "selection", "creation-tabs", "settings-audit", "gameplay-matrix"):
+        if args.story_screens in multiple_locales:
             require(not (args.probe_font or args.probe_bundled_font or args.probe_system_font),
                     "Batch story capture cannot run a font probe")
         roles = None
@@ -411,6 +459,22 @@ def run(args):
     run_tag = marker.rsplit("-", 1)[-1]
     record = {"build": 21474249, "package": package.name, "packageSha256": package_sha,
               "requested": locales, "frames": [], "visualReview": "pending", "restoration": "pending"}
+    require(not args.creation_hd or args.story_screens == "creation-tabs"
+            and (args.creation_tab or args.creation_capture_all),
+            "Higher detail requires capture of a specific creation tab or all creation tabs")
+    require(not (args.gameplay_death_only or args.gameplay_field_only or args.gameplay_map_banner
+                 or args.gameplay_arena_banner or args.gameplay_difficulty_only) or args.gameplay_travel,
+            "Focused checks require gameplay travel mode")
+    require(not args.gameplay_mirror_detail or args.gameplay_mirror,
+            "Higher mirror detail requires gameplay mirror mode")
+    require(not args.character_selection_detail or args.story_screens == "selection"
+            or args.story_screens == "front-end-audit" and args.front_end_occupied,
+            "Higher selection detail requires a character picker capture")
+    require(not args.creation_capture_all or args.story_screens == "creation-tabs",
+            "Capturing all creation screenshots requires creation tab mode")
+    high_detail = (args.creation_hd or args.settings_picker_detail or args.gameplay_mirror_detail
+                   or args.character_selection_detail or args.gameplay_panels or args.gameplay_network)
+    size = (2560, 1440) if high_detail else (1280, 720)
     creation_tabs = tuple(enumerate(("color", "head", "body", "trait", "randomize")))
     if args.creation_tab:
         require(args.story_screens == "creation-tabs", "A creation tab filter requires creation tab mode")
@@ -468,10 +532,14 @@ def run(args):
                      "-screen-fullscreen", "0", "-screen-width", "1280", "-screen-height", "720", marker],
                     cwd=game, stdout=output_log, stderr=subprocess.STDOUT,
                 )
-                boot_timeout = 420 if args.story_screens in ("creation-tabs", "settings-audit", "gameplay-audit", "gameplay-matrix") else 140
+                boot_timeout = 420 if args.story_screens in (
+                    "creation-tabs", "settings-audit", "gameplay-audit", "gameplay-matrix", "front-end-audit") else 140
                 wait_for(lambda: (inbox / "ready").is_file(), boot_timeout, "Temporary game bridge did not start")
                 require(len(game_processes(marker)) == 1, "The current game process did not identify itself")
-                proved_status(inbox, "MainMenu player=none", 230 if args.story_screens in ("creation-tabs", "settings-audit") else 100)
+                proved_status(inbox, "MainMenu player=none", 230 if args.story_screens in (
+                    "creation-tabs", "settings-audit", "front-end-audit") else 100)
+                if high_detail:
+                    record["captureRenderer"] = request(inbox, "capture-render-2x")
                 if args.story_screens == "batch":
                     capture_batch_stage(inbox, output, locales, catalog, record["frames"], record["sceneFailures"], "menu", roles)
                 elif args.story_screens and args.story_screens != "creation-tabs":
@@ -479,7 +547,11 @@ def run(args):
                     time.sleep(2)
                     if args.story_screens == "gameplay-matrix" and not args.gameplay_quit_only:
                         check_gameplay_locales(inbox, locales, catalog, record.setdefault("gameplayMatrix", {}), menu=True)
-                    elif args.story_screens == "gameplay-audit" and not (args.gameplay_remaining or args.gameplay_services_only):
+                    elif args.story_screens == "gameplay-audit" and not (
+                            args.gameplay_remaining or args.gameplay_services_only or args.gameplay_recheck
+                            or args.gameplay_travel or args.gameplay_mirror or args.gameplay_town
+                            or args.gameplay_items or args.gameplay_journal or args.gameplay_skills
+                            or args.gameplay_panels or args.gameplay_network):
                         record["frames"].append(capture_frame(inbox, output, "scene-menu", locales[0],
                             f"{locales[0]}-03-main-menu.png"))
                         request(inbox, "gameplay-multiplayer-open")
@@ -494,44 +566,39 @@ def run(args):
                         time.sleep(2)
                         record["frames"].append(capture_frame(inbox, output, "scene-audio", locales[0],
                             f"{locales[0]}-{STORY_SCENES['scene-audio']}.png"))
-                if args.story_screens == "settings-audit":
-                    locale = locales[0]
-                    request(inbox, "settings-audit-open")
-                    for tab, name in enumerate(("video", "audio", "input", "network")):
-                        for page in range(3):
-                            request(inbox, f"settings-audit-open-{tab}-{page}")
-                            time.sleep(0.7)
-                            record["frames"].append(capture_frame(inbox, output,
-                                f"settings-audit-layout-{tab}-{page}", locale, f"{locale}-settings-{name}-{page}.png"))
-                    request(inbox, "settings-audit-picker-open")
-                    time.sleep(0.8)
-                    request(inbox, "settings-audit-picker-focus")
-                    time.sleep(0.7)
-                    record["frames"].append(capture_frame(inbox, output, "settings-audit-picker-frame",
-                        locale, f"{locale}-settings-language-picker.png"))
-                    record["pickerChecks"] = []
-                    for index in range(31):
-                        request(inbox, f"settings-audit-picker-position-{index}")
-                        try:
-                            check = request(inbox, f"settings-audit-picker-option-{index}")
-                        except RuntimeError as error:
-                            check = str(error).splitlines()[0]
-                        record["pickerChecks"].append(check)
-                    request(inbox, "settings-audit-picker-close")
-                    for locale in locales[1:]:
-                        request(inbox, "locale " + catalog[locale], timeout=100)
-                        checks = record.setdefault("settingsChecks", {}).setdefault(locale, {})
-                        for tab, name in enumerate(("video", "audio", "input", "network")):
-                            request(inbox, f"settings-audit-open-{tab}-1")
-                            time.sleep(0.6)
-                            checks[name] = request(inbox, f"settings-audit-check-{tab}-1")
+                if args.story_screens == "front-end-audit":
+                    from functools import partial
+                    from front_end_audit import characters, lobby_finder, menus, network, occupied_character
+                    front_frame = partial(capture_frame, size=size)
+                    if args.front_end_lobby_types:
+                        network(inbox, output, locales, catalog, record, request=request, capture=front_frame,
+                                check_types=True)
+                    elif args.front_end_occupied or args.front_end_finder:
+                        if args.front_end_finder:
+                            lobby_finder(inbox, output, locales, catalog, record, request=request, capture=front_frame)
+                        if args.front_end_occupied:
+                            occupied_character(inbox, output, locales, catalog, record, request=request,
+                                               capture=front_frame, status=proved_status)
+                    else:
+                        menus(inbox, output, locales, catalog, record, request=request, capture=front_frame)
+                        characters(inbox, output, locales, catalog, record, request=request, capture=front_frame,
+                                   status=proved_status)
+                elif args.story_screens == "settings-audit":
+                    from front_end_audit import picker_detail, settings as audit_settings, strafe_settings
+                    if args.settings_strafe_only:
+                        strafe_settings(inbox, output, locales, catalog, record, request=request, capture=capture_frame)
+                    elif args.settings_picker_detail:
+                        picker_detail(inbox, output, locales, catalog, record, request=request, capture=capture_frame, size=size)
+                    else:
+                        audit_settings(inbox, output, locales, catalog, record, request=request, capture=capture_frame,
+                                       locale_check=args.settings_locale_check)
                 elif args.story_screens == "selection":
                     request(inbox, "open-selection")
                     proved_status(inbox, "CharacterSelect player=none", 20)
                     for locale in locales:
                         request(inbox, "locale " + catalog[locale])
                         record["frames"].append(capture_frame(inbox, output, "scene-character-selection",
-                            locale, f"{locale}-character-selection.png"))
+                            locale, f"{locale}-character-selection.png", size=size))
                 elif args.story_screens == "creation-tabs":
                     request(inbox, "open-selection", timeout=100)
                     proved_status(inbox, "CharacterSelect player=none", 75)
@@ -541,24 +608,37 @@ def run(args):
                     request(inbox, "imp", timeout=50)
                     for locale in locales:
                         request(inbox, "locale " + catalog[locale], timeout=100)
-                        action = "frame" if locale == "ru" else "check"
+                        action = "frame" if args.creation_tab or args.creation_capture_all or locale == "ru" else "check"
                         for index, name in creation_tabs:
                             address = index if index < 4 else name
                             request(inbox, f"tab-open-{address}")
                             time.sleep(0.6)
                             if action == "frame":
                                 record["frames"].append(capture_frame(inbox, output, f"tab-frame-{address}",
-                                    locale, f"{locale}-creation-{name}.png"))
+                                    locale, f"{locale}-creation-{name}.png", size=size))
                             else:
                                 result = request(inbox, f"tab-check-{address}")
                                 record.setdefault("tabChecks", {}).setdefault(locale, {})[name] = result
                             if name == "randomize":
                                 request(inbox, "tab-cancel-randomize")
                 elif args.story_screens in ("gameplay-audit", "gameplay-matrix"):
-                    request(inbox, "open-selection")
+                    if args.gameplay_network:
+                        from gameplay_recheck import prepare_network_host
+                        prepare_network_host(inbox, request=request)
+                    else:
+                        request(inbox, "open-selection")
                     proved_status(inbox, "CharacterSelect player=none", 75)
                     proved_status(inbox, "creationReady=True", 45)
-                    if args.story_screens == "gameplay-audit" and not (args.gameplay_remaining or args.gameplay_services_only):
+                    if args.gameplay_network and args.network_focus in (None, "session"):
+                        from functools import partial
+                        from gameplay_recheck import network_host_picker
+                        network_host_picker(inbox, output, locales, catalog, record, request=request,
+                                            capture=partial(capture_frame, size=size))
+                    if args.story_screens == "gameplay-audit" and not (
+                            args.gameplay_remaining or args.gameplay_services_only or args.gameplay_recheck
+                            or args.gameplay_travel or args.gameplay_mirror or args.gameplay_town
+                            or args.gameplay_items or args.gameplay_journal or args.gameplay_skills
+                            or args.gameplay_panels or args.gameplay_network):
                         record["frames"].append(capture_frame(inbox, output, "scene-character-selection", locales[0],
                             f"{locales[0]}-character-selection.png"))
                     request(inbox, "select-empty")
@@ -575,7 +655,7 @@ def run(args):
                     time.sleep(2)
                     record["frames"].append(capture_frame(
                         inbox, output, "scene-character", locales[0], f"{locales[0]}-05-character-creation.png"))
-                if args.story_screens not in ("selection", "creation-tabs", "settings-audit") and (roles is None or any(slots & {1, 2, 6, 7} for slots in roles.values())):
+                if args.story_screens not in ("selection", "creation-tabs", "settings-audit", "front-end-audit") and (roles is None or any(slots & {1, 2, 6, 7} for slots in roles.values())):
                     request(inbox, "start-test")
                     time.sleep(1)
                     request(inbox, "create-test")
@@ -586,8 +666,65 @@ def run(args):
                     if args.story_screens == "batch":
                         capture_batch_stage(inbox, output, locales, catalog, record["frames"], record["sceneFailures"], "world", roles)
                     elif args.story_screens == "gameplay-audit":
-                        audit_gameplay(inbox, output, locales[0], record, args.gameplay_remaining,
-                                       args.gameplay_services_only, args.gameplay_service)
+                        if args.gameplay_recheck:
+                            from gameplay_recheck import recheck
+                            recheck(inbox, output, locales, catalog, record, request=request,
+                                    wait_for=wait_for, capture=capture_frame, story=capture_story)
+                        elif args.gameplay_travel:
+                            from gameplay_recheck import explore
+                            scope = "full"
+                            if args.gameplay_death_only:
+                                scope = "death"
+                            elif args.gameplay_field_only:
+                                scope = "field"
+                            elif args.gameplay_map_banner:
+                                scope = "banner"
+                            elif args.gameplay_arena_banner:
+                                scope = "arena"
+                            elif args.gameplay_difficulty_only:
+                                scope = "difficulty"
+                            explore(inbox, output, locales, catalog, record, request=request,
+                                    wait_for=wait_for, capture=capture_frame, scope=scope)
+                        elif args.gameplay_mirror:
+                            from gameplay_recheck import mirror_matrix
+                            def mirror_frame(inbox, output, command, locale, filename):
+                                return capture_frame(inbox, output, command, locale, filename, size=size)
+
+                            mirror_matrix(inbox, output, locales, catalog, record, request=request,
+                                          wait_for=wait_for, capture=mirror_frame, headings=args.gameplay_headings)
+                        elif args.gameplay_town:
+                            from gameplay_recheck import town_services
+                            town_services(inbox, output, locales, catalog, record, request=request,
+                                          wait_for=wait_for, capture=capture_frame)
+                        elif args.gameplay_items:
+                            from gameplay_recheck import item_services
+                            item_services(inbox, output, locales, catalog, record, request=request,
+                                          wait_for=wait_for, capture=capture_frame, storage_only=args.storage_only)
+                        elif args.gameplay_journal:
+                            from gameplay_recheck import journal_matrix
+                            journal_matrix(inbox, output, locales, catalog, record, request=request,
+                                           capture=capture_frame)
+                        elif args.gameplay_skills:
+                            from gameplay_recheck import skill_matrix
+                            skill_matrix(inbox, output, locales, catalog, record, request=request,
+                                         capture=capture_frame)
+                        elif args.gameplay_panels:
+                            from functools import partial
+                            from gameplay_recheck import panel_matrix
+                            panel_matrix(inbox, output, locales, catalog, record, request=request,
+                                         capture=partial(capture_frame, size=size), selected=args.gameplay_panel)
+                        elif args.gameplay_network:
+                            from functools import partial
+                            from gameplay_recheck import network_matrix
+                            network_matrix(inbox, output, locales, catalog, record, request=request,
+                                           wait_for=wait_for, capture=partial(capture_frame, size=size),
+                                           selected=args.network_focus)
+                        elif args.gameplay_batch:
+                            audit_gameplay_batch(inbox, output, locales, catalog, record, args)
+                        else:
+                            audit_gameplay(inbox, output, locales[0], record, args.gameplay_remaining,
+                                           args.gameplay_services_only, args.gameplay_service,
+                                           service_tabs=args.gameplay_service_tabs)
                     elif args.story_screens == "gameplay-matrix":
                         if args.gameplay_quit_only:
                             check_quit_confirmations(inbox, output, locales, catalog, record)
@@ -690,12 +827,46 @@ if __name__ == "__main__":
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--bottle", default="Steam")
     parser.add_argument("--locales", nargs="+")
-    parser.add_argument("--story-screens", nargs="?", choices=("all", "journal", "corrections", "world-corrections", "batch", "selection", "creation-tabs", "settings-audit", "gameplay-audit", "gameplay-matrix"), const="all",
+    parser.add_argument("--story-screens", nargs="?", choices=("all", "journal", "corrections", "world-corrections", "batch", "selection", "creation-tabs", "settings-audit", "gameplay-audit", "gameplay-matrix", "front-end-audit"), const="all",
                         help="Capture the story set, the journal, or the revised skills, settings and journal frames")
     parser.add_argument("--batch-repair", type=Path, help="JSON object from locale code to requested scene slots")
     parser.add_argument("--creation-tab", choices=("color", "head", "body", "trait", "randomize"))
+    parser.add_argument("--creation-hd", action="store_true", help="Render a selected creation tab using Unity's 2x screenshot mode")
+    parser.add_argument("--creation-capture-all", action="store_true", help="Save every checked creation tab in all requested locales")
+    parser.add_argument("--character-selection-detail", action="store_true", help="Capture native 2x character selection detail")
     parser.add_argument("--gameplay-remaining", action="store_true", help="Resume gameplay audit from inventory and NPC services")
+    parser.add_argument("--gameplay-batch", action="store_true", help="Audit each requested locale with a fresh in-memory quest")
     parser.add_argument("--gameplay-services-only", action="store_true", help="Replay original NPC dialogue branches")
+    parser.add_argument("--gameplay-service-tabs", action="store_true", help="Exercise storage pages and vanity mirror tabs")
+    gameplay_scope = parser.add_mutually_exclusive_group()
+    gameplay_scope.add_argument("--gameplay-recheck", action="store_true", help="Recheck changed gameplay surfaces")
+    travel_scope = parser.add_mutually_exclusive_group()
+    travel_scope.add_argument("--gameplay-death-only", action="store_true", help="Recheck only death prompts during gameplay travel")
+    travel_scope.add_argument("--gameplay-field-only", action="store_true", help="Check Catacombs tutorials and target display")
+    travel_scope.add_argument("--gameplay-map-banner", action="store_true", help="Check zone arrival titles and death overlay clearance")
+    travel_scope.add_argument("--gameplay-arena-banner", action="store_true", help="Check the stock Sanctum Arena arrival title")
+    travel_scope.add_argument("--gameplay-difficulty-only", action="store_true", help="Verify Catacombs difficulty title and controls")
+    gameplay_scope.add_argument("--gameplay-travel", action="store_true", help="Exercise gated travel and field UI")
+    gameplay_scope.add_argument("--gameplay-mirror", action="store_true", help="Verify mirror layout and full-width slider tracks")
+    parser.add_argument("--gameplay-mirror-detail", action="store_true", help="Capture native 2x vanity mirror detail")
+    gameplay_scope.add_argument("--gameplay-town", action="store_true", help="Verify stock merchant and enchanter item states")
+    gameplay_scope.add_argument("--gameplay-items", action="store_true", help="Verify gear tooltips, storage transfers and rejection")
+    parser.add_argument("--storage-only", action="store_true", help="Verify only stock storage cases")
+    gameplay_scope.add_argument("--gameplay-journal", action="store_true", help="Verify the selected quest and detail scrolling")
+    gameplay_scope.add_argument("--gameplay-skills", action="store_true", help="Verify the skill card timing captions")
+    gameplay_scope.add_argument("--gameplay-panels", action="store_true", help="Capture the five stock pause and player panels at native 2x")
+    gameplay_scope.add_argument("--gameplay-network", action="store_true", help="Audit an owned private Steam lobby at native 2x")
+    parser.add_argument("--network-focus", choices=("arena", "chat", "console", "console-fresh", "party-controls", "party-tooltips", "session"),
+                        help="Limit a private-lobby audit to the selected interface group")
+    parser.add_argument("--gameplay-panel", choices=("pause", "character-stats", "inventory", "empty-journal", "players"))
+    parser.add_argument("--gameplay-headings", action="store_true", help="Include text and emblem clearance checks")
+    settings_scope = parser.add_mutually_exclusive_group()
+    settings_scope.add_argument("--settings-strafe-only", action="store_true", help="Verify the strafe selector and gamepad captions")
+    settings_scope.add_argument("--settings-locale-check", action="store_true", help="Verify resolution units and global name tags")
+    settings_scope.add_argument("--settings-picker-detail", action="store_true", help="Capture native 2x language-picker detail")
+    parser.add_argument("--front-end-lobby-types", action="store_true", help="Verify each privacy option in the lobby form")
+    parser.add_argument("--front-end-occupied", action="store_true", help="Verify occupied slots, pagination and delete confirmation")
+    parser.add_argument("--front-end-finder", action="store_true", help="Verify local lobby filters and password form")
     parser.add_argument("--gameplay-quit-only", action="store_true", help="Verify only the save-and-quit window in the gameplay matrix")
     parser.add_argument("--gameplay-service", nargs="+",
                         choices=("npc-quest-list", "storage", "merchant", "enchanter", "vanity-mirror",

@@ -1692,6 +1692,16 @@ namespace VNRevival.Atlyss
             effect.Configure(row, damageIcon, weaponIcon);
         }
 
+        internal static void FitItemTooltipTitle(Text label, RectTransform description, RectTransform panel)
+        {
+            var box = label.rectTransform;
+            var min = panel.InverseTransformPoint(box.TransformPoint(box.rect.min));
+            var max = panel.InverseTransformPoint(box.TransformPoint(box.rect.max));
+            FitBoundedBox(label, panel,
+                Rect.MinMaxRect(min.x, min.y, RightEdge(panel, description), max.y),
+                int.MaxValue, label.alignment);
+        }
+
         private static void FitEquipmentStat(Text label, RectTransform row, RectTransform panel, RectTransform value)
         {
             // The row is a zero-size anchor. Use the tooltip backdrop for the width

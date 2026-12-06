@@ -6,16 +6,20 @@ using BepInEx;
 using HarmonyLib;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
+using Mirror;
 using UnityEngine;
 using UnityEngine.UI;
 
 [BepInPlugin("fun.vnrevival.atlyss.capture-session", "VN Revival temporary capture session", "1.0.0")]
 [BepInDependency("fun.vnrevival.atlyss.static-text")]
+[DefaultExecutionOrder(10000)]
 public sealed partial class Capture : BaseUnityPlugin
 {
     private string root;
     private float nextCheck;
     private bool testPlayer;
+    private CharacterFile testCharacterFile;
+    private int storyCaptureScale = 1;
     private Font probeFont;
     private readonly Dictionary<Text, Font> originalFonts = new Dictionary<Text, Font>();
     private static ScriptableItem frameItem;
@@ -26,17 +30,19 @@ public sealed partial class Capture : BaseUnityPlugin
         root = Path.Combine(Paths.ConfigPath, "vnrevival-capture");
         Directory.CreateDirectory(root);
         var harmony = new Harmony("fun.vnrevival.atlyss.capture-session");
+        var preventWrite = new HarmonyMethod(typeof(Capture), nameof(PreventPersistentWrite));
         foreach (var name in new[] { "Save_ProfileData", "Save_BackupFile", "Save_ItemStorageData",
-                                     "Save_HostSettingsData", "Save_TutorialData" })
-            harmony.Patch(AccessTools.DeclaredMethod(typeof(ProfileDataManager), name),
-                prefix: new HarmonyMethod(typeof(Capture), nameof(PreventProfileWrite)));
+                                     "Save_HostSettingsData", "Save_TutorialData", "Delete_ProfileData" })
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(ProfileDataManager), name), prefix: preventWrite);
+        foreach (var name in new[] { "Init_EarnAchievement", "AddStatValue" })
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(SteamAchievementManager), name), prefix: preventWrite);
         active = this;
         harmony.Patch(AccessTools.DeclaredMethod(typeof(ToolTipManager), "Update"),
             postfix: new HarmonyMethod(typeof(Capture), nameof(KeepCaptureTooltips)));
-        File.WriteAllText(Path.Combine(root, "ready"), "Profile writes intercepted");
+        File.WriteAllText(Path.Combine(root, "ready"), "Profile and Steam progress writes intercepted");
     }
 
-    private static bool PreventProfileWrite() => false;
+    private static bool PreventPersistentWrite() => false;
 
     private static void KeepCaptureTooltips(ToolTipManager __instance)
     {
@@ -50,6 +56,17 @@ public sealed partial class Capture : BaseUnityPlugin
     {
         if (!active || !frameItem || !TabMenu._current || !TabMenu._current._isOpen)
             return;
+        if (frameItem is ScriptableWeapon weapon && active.auditWeapon != null)
+        {
+            __instance.Apply_EquipDataToolTip(weapon, false);
+            var gear = __instance._equipToolTip;
+            gear._setItemData = active.auditWeapon;
+            gear._toolTipMenuElement.isEnabled = true;
+            gear._tooltipGroup.alpha = 1f;
+            var cursor = Cursor.visible ? Input.mousePosition : new Vector3(Screen.width / 2f, Screen.height / 2f);
+            gear.Set_TooltipAnchorPos(new Vector3(Screen.width * .22f, Screen.height * .42f) - cursor);
+            return;
+        }
         var tooltip = __instance._itemToolTip;
         __instance.Apply_ItemDataToolTip(frameItem, false);
         if (active.probeFont)
@@ -201,7 +218,14 @@ public sealed partial class Capture : BaseUnityPlugin
         {
             Require(menu._mainMenuCondition == MainMenuCondition.MainMenu
                 || (menu._mainMenuCondition == MainMenuCondition.CharacterCreation && !testPlayer)
-                || (menu._mainMenuCondition == MainMenuCondition.CharacterSelect && !testPlayer)
+                || (menu._mainMenuCondition == MainMenuCondition.CharacterSelect
+                    && !Player._mainPlayer && !NetworkServer.active && !NetworkClient.active)
+                || (menu._mainMenuCondition == MainMenuCondition.ServerMenu && !testPlayer
+                    && !Player._mainPlayer && !NetworkServer.active && !NetworkClient.active
+                    && LobbyListManager._current
+                    && (LobbyListManager._current._lobbyHostWindow_element.isEnabled
+                        || LobbyListManager._current.lobbyListWindow_element.isEnabled
+                        || LobbyListManager._current.passwordWindow_element.isEnabled))
                 || (testPlayer && Player._mainPlayer && !Player._mainPlayer._bufferingStatus
                     && TabMenu._current && !DialogManager._current._isDialogEnabled),
                 "Expected a menu or a ready disposable solo scene");
@@ -223,6 +247,18 @@ public sealed partial class Capture : BaseUnityPlugin
         }
         if (command.StartsWith("gameplay-", StringComparison.Ordinal))
             return AuditGameplay(command, menu);
+        if (command.StartsWith("extended-", StringComparison.Ordinal))
+            return AuditExtendedGameplay(command, menu);
+        if (command.StartsWith("item-audit-", StringComparison.Ordinal))
+            return AuditItems(command, menu);
+        if (command.StartsWith("travel-", StringComparison.Ordinal))
+            return AuditTravelFixture(command, menu);
+        if (command.StartsWith("network-ui-", StringComparison.Ordinal))
+            return AuditNetworkMenus(command, menu);
+        if (command.StartsWith("network-session-", StringComparison.Ordinal))
+            return AuditPrivateNetworkSession(command, menu);
+        if (command.StartsWith("selection-audit-", StringComparison.Ordinal))
+            return AuditCharacterSelection(command, menu);
         if (command.StartsWith("settings-audit-", StringComparison.Ordinal))
             return AuditSettings(command, menu);
         if (command.StartsWith("tab-", StringComparison.Ordinal))
@@ -270,6 +306,12 @@ public sealed partial class Capture : BaseUnityPlugin
                     + " test=" + testPlayer + " settings=" + Field<GameObject>(menu, "_mainMenuCanvasObject").activeSelf
                     + " creationReady=" + (menu._mainMenuCondition == MainMenuCondition.CharacterCreation
                         || menu._mainMenuCondition == MainMenuCondition.CharacterSelect && menu._menuInputBuffer <= 0f);
+            case "capture-render-2x":
+                Require(menu._mainMenuCondition == MainMenuCondition.MainMenu && !testPlayer,
+                    "Set the verification capture scale only at the main menu");
+                Require(Screen.width == 1280 && Screen.height == 720, "Unexpected game view size before high-detail capture");
+                storyCaptureScale = 2;
+                return "enabled the Unity screenshot renderer at 2x";
             case "open-selection":
             case "creation":
                 Require(menu._mainMenuCondition == MainMenuCondition.MainMenu, "Expected main menu");
@@ -316,16 +358,25 @@ public sealed partial class Capture : BaseUnityPlugin
                 var file = ProfileDataManager._current._characterFile;
                 Require(string.Equals(file._nickName, "VNReview", StringComparison.OrdinalIgnoreCase) && file._isNewCharacter, "Stock creation did not complete");
                 file._isEmptySlot = false;
+                testCharacterFile = file;
                 testPlayer = true;
                 return "test character created in memory";
             case "enter-test":
                 Require(testPlayer && menu._mainMenuCondition == MainMenuCondition.CharacterSelect, "Expected test selection");
                 Require(menu._menuInputBuffer <= 0f, "Stock character selection is still buffered");
+                if (auditHosting)
+                {
+                    var lobby = LobbyListManager._current;
+                    Require(menu._networkInitCondition == NetworkInitCondition.Host_Multiplayer
+                        && lobby._lobbyTypeDropdown.value == 2 && lobby._lobbyNameInput.text == AuditLobbyName,
+                        $"Expected the private QA host before starting: mode {menu._networkInitCondition}, "
+                        + $"privacy {lobby._lobbyTypeDropdown.value}, audit name {lobby._lobbyNameInput.text == AuditLobbyName}");
+                }
                 var selection = character._charSelectManager;
                 selection.Select_CharacterFile();
                 Require(!selection._characterSelectCanvasObject.activeSelf,
-                    "Stock character selection did not start the solo session");
-                return "starting local solo session";
+                    "Stock character selection did not start the test session");
+                return auditHosting ? "starting the private test lobby" : "starting local solo session";
             case "item":
                 Require(testPlayer, "Expected test player");
                 OpenTab(3);
@@ -362,6 +413,7 @@ public sealed partial class Capture : BaseUnityPlugin
                 Require(frameItem, "Expected the Bunpot tooltip");
                 return CaptureFrame("item-tooltip");
             case "quit":
+                LeaveAuditLobby();
                 Application.Quit();
                 return "quit requested";
             default:
