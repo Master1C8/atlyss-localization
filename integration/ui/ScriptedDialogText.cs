@@ -61,7 +61,7 @@ namespace VNRevival.Atlyss
         internal static bool TrySentence(Language language, object manager, object branch, string original, out string text)
         {
             text = null;
-            if (language?.info.code != "ru-vnrevival" || string.IsNullOrEmpty(original)
+            if (!StaticTextPlugin.UsesPackLocale(language) || string.IsNullOrEmpty(original)
                 || BranchKey(manager, branch) is not string key || dialogs.GetValue(branch) is not Array lines)
                 return false;
             for (int i = 0; i < lines.Length; i++)
@@ -88,7 +88,7 @@ namespace VNRevival.Atlyss
 
         internal static void ApplyChoice(Language language, object manager, int index, object selection, Text label)
         {
-            if (!label || language?.info.code != "ru-vnrevival"
+            if (!label || !StaticTextPlugin.UsesPackLocale(language)
                 || currentBranch.GetValue(manager) is not Array lines || BranchKey(manager, lines) is not string branch
                 || currentDialog.GetValue(manager) is not object dialog || choices.GetValue(dialog) is not Array options
                 || index < 0 || index >= options.Length || !ReferenceEquals(selection, options.GetValue(index))
@@ -113,7 +113,7 @@ namespace VNRevival.Atlyss
         private static void DisplayName(object __instance)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code == "ru-vnrevival" && Asset(__instance) is UnityEngine.Object asset && asset
+            if (StaticTextPlugin.UsesPackLocale(language) && Asset(__instance) is UnityEngine.Object asset && asset
                 && nameLabel.GetValue(__instance) is Text label && label && Equals(actorName.GetValue(asset), label.text)
                 && language.TryGetString(KeyUtil.Normalize(asset.name) + "_NAME_TAG", out var translated))
                 label.text = translated;

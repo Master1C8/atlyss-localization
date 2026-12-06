@@ -67,7 +67,7 @@ namespace VNRevival.Atlyss
         private static void LocalizeSelectorButton(Text ____questAcceptButtonText)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code != "ru-vnrevival" || !____questAcceptButtonText)
+            if (!StaticTextPlugin.UsesPackLocale(language) || !____questAcceptButtonText)
                 return;
             var state = ____questAcceptButtonText.text switch
             {
@@ -85,7 +85,7 @@ namespace VNRevival.Atlyss
         private static void LocalizeQuestCounters(object __instance, Text ____questLogCounterText, Text ____finishedQuestCounterText)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code != "ru-vnrevival")
+            if (!StaticTextPlugin.UsesPackLocale(language))
                 return;
             LocalizeCounter(language, ____questLogCounterText, StockQuestLog, "FORMAT_QUEST_MENU_CELL_QUEST_LOG_COUNTER");
             LocalizeCounter(language, ____finishedQuestCounterText, StockCompleted, "FORMAT_QUEST_MENU_CELL_FINISHED_QUEST_COUNTER");
@@ -100,12 +100,22 @@ namespace VNRevival.Atlyss
                 || questName.GetValue(quest) is not string name || name.Length == 0)
                 return;
             var key = "QUEST_" + KeyUtil.Normalize(name) + "_COMPLETE_RETURN_MESSAGE";
-            string prefix = "<color=yellow>" + stock + "</color>\n\n";
             var text = label.text;
-            if (text.StartsWith(prefix, StringComparison.Ordinal) && language.TryGetString(key, out var localized))
-                text = "<color=yellow>" + localized + "</color>\n\n" + text.Substring(prefix.Length);
-            if (language.TryGetString(key + "_TRACK", out var track))
+            var hasTrack = language.TryGetString(key + "_TRACK", out var track);
+            var hasHeader = false;
+            if (language.TryGetString(key, out var localized))
+            {
+                var stockHeader = "<color=yellow>" + stock + "</color>\n\n";
+                var translatedHeader = "<color=yellow>" + localized + "</color>\n\n";
+                if (text.StartsWith(stockHeader, StringComparison.Ordinal))
+                    text = translatedHeader + text.Substring(stockHeader.Length);
+                hasHeader = text.StartsWith(translatedHeader, StringComparison.Ordinal);
+            }
+            if (hasTrack)
                 text = ReplaceReturnSuffix(text, stock, track);
+            var repeated = "\n" + (hasTrack ? track : stock);
+            if (hasHeader && text.EndsWith(repeated, StringComparison.Ordinal))
+                text = text.Substring(0, text.Length - repeated.Length).TrimEnd('\n');
             if (label.text != text)
                 label.text = text;
         }
@@ -182,7 +192,7 @@ namespace VNRevival.Atlyss
                     label.text = locked;
                 return;
             }
-            if (language.info.code == "ru-vnrevival")
+            if (StaticTextPlugin.UsesPackLocale(language))
             {
                 if (!string.IsNullOrEmpty(name) && summary.GetValue(__instance) is Text label && label
                     && label.text == description.GetValue(quest) as string

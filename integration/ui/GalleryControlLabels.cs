@@ -38,7 +38,7 @@ namespace VNRevival.Atlyss
             ShowItemCaptions.TryGetValue(label, out var previous);
             if (label.text != stock && label.text != previous)
                 return;
-            var caption = language?.info.code == "ru-vnrevival"
+            var caption = StaticTextPlugin.UsesPackLocale(language)
                 && language.TryGetString("VNREVIVAL_HOMEBREWERY_SHOW_ITEM", out var translated) ? translated : stock;
             if (label.text == caption)
                 return;

@@ -9,7 +9,8 @@ const string worker = "languages/VNRevival.Atlyss.Update.exe";
 const string marker = "languages/release-update.json";
 const string newFile = "languages/ru/new.yml";
 const string removed = "languages/ru/old.yml";
-var root = Directory.CreateTempSubdirectory("atlyss-updater-test-").FullName;
+var root = args.Length == 0 ? Directory.CreateTempSubdirectory("atlyss-updater-test-").FullName
+    : Directory.CreateDirectory(Path.Combine(Path.GetFullPath(args[0]), "atlyss-updater-test-" + Guid.NewGuid())).FullName;
 if (OperatingSystem.IsMacOS() && root.StartsWith("/var/", StringComparison.Ordinal))
     root = "/private" + root;
 try
@@ -31,6 +32,14 @@ try
     var gameHash = Hash("game build");
     Put(layout.Target(marker), Inventory("0.1.2", gameHash, originalFiles));
     var installed = Updater.ReadMarker(File.ReadAllBytes(layout.Target(marker)));
+
+    if (!OperatingSystem.IsWindows())
+    {
+        var redirected = Path.Combine(languages, "redirected");
+        Directory.CreateSymbolicLink(redirected, Path.GetDirectoryName(settings)!);
+        Expect<IOException>(() => layout.Target("languages/redirected/localyssation.cfg"), "filesystem link");
+        Directory.Delete(redirected);
+    }
 
     using (var invalid = Package(newFiles, gameHash, tamper: true))
         Expect<InvalidDataException>(() => Updater.Stage(invalid, layout, installed, new Version(0, 1, 3)), "checksum");

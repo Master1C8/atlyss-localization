@@ -112,7 +112,7 @@ namespace VNRevival.Atlyss
             var lines = label.text.Split('\n');
             if (lines.Length < items.Length + creeps.Length)
                 return;
-            if (language.info.code == "ru-vnrevival")
+            if (StaticTextPlugin.UsesPackLocale(language))
                 RebindItemLines(language, progress, items, lines);
             for (var i = 0; i < creeps.Length; i++)
             {
@@ -142,8 +142,8 @@ namespace VNRevival.Atlyss
             }
             RebindTriggerLines(language, goals, progress, items.Length + creeps.Length, lines);
             var text = string.Join("\n", lines);
-            if (language.info.code == "ru-vnrevival")
-                text = RebindRussianTrackerText(language, __instance, quest, progress, text);
+            if (StaticTextPlugin.UsesPackLocale(language))
+                text = RebindTrackerText(language, __instance, quest, progress, text);
             if (label.text != text)
                 label.text = text;
         }
@@ -171,7 +171,7 @@ namespace VNRevival.Atlyss
             }
         }
 
-        private static string RebindRussianTrackerText(Language language, object tracker, object quest, object progress, string text)
+        private static string RebindTrackerText(Language language, object tracker, object quest, object progress, string text)
         {
             var name = (string)questName.GetValue(quest);
             if (string.IsNullOrEmpty(name))
@@ -228,7 +228,7 @@ namespace VNRevival.Atlyss
             var quest = locateQuest.Invoke(gameManager, new object[] { tag });
             if (!TryRequirements(quest, progress, out var goals, out var creeps, out var kills))
                 return;
-            if (language.info.code == "ru-vnrevival" && TryProgressNote(language, goals, __0, out var translatedNote))
+            if (StaticTextPlugin.UsesPackLocale(language) && TryProgressNote(language, goals, __0, out var translatedNote))
             {
                 __0 = translatedNote;
                 return;

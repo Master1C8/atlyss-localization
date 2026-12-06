@@ -35,7 +35,7 @@ namespace VNRevival.Atlyss
             if (!____priceText || !____priceIcon)
                 return;
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code == "ru-vnrevival" && language.TryGetString(FreeKey, out var free)
+            if (StaticTextPlugin.UsesPackLocale(language) && language.TryGetString(FreeKey, out var free)
                 && (____priceText.text == free || ____priceText.text == "FREE")
                 && __instance.transform is RectTransform cell
                 && ____priceText.rectTransform.parent is RectTransform parent)

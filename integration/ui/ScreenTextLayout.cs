@@ -144,7 +144,7 @@ namespace VNRevival.Atlyss
             harmony.Patch(AccessTools.DeclaredMethod(hud, "Handle_InGameUI"),
                 postfix: new HarmonyMethod(typeof(ScreenTextLayout), nameof(FitMapCaption))
                 { after = new[] { "org.sallys-workshop.localyssation" } });
-            RussianLocationNames.Register(harmony, hud, player);
+            LocationDisplayText.Register(harmony, hud, player);
             var chat = AccessTools.TypeByName("ChatBehaviour");
             chatAssets = AccessTools.Field(chat, "_chatAssets");
             gameFeed = AccessTools.Field(chatAssets.FieldType, "_gameLogicText");
@@ -782,7 +782,7 @@ namespace VNRevival.Atlyss
             if (__instance.rectTransform.parent is RectTransform itemButton
                 && (itemButton.name == "_button_transmogrify" || itemButton.name == "HB_showItemButton")
                 && itemButton.parent?.parent?.name == "_itemPromptWindow"
-                && LanguageManager.CurrentLanguage?.info.code == "ru-vnrevival")
+                && StaticTextPlugin.UsesPackLocale(LanguageManager.CurrentLanguage))
             {
                 var label = __instance.rectTransform;
                 BoundHorizontalInk(__0, LeftEdge(label, itemButton) + 3f, RightEdge(label, itemButton) - 3f);
@@ -904,13 +904,13 @@ namespace VNRevival.Atlyss
         private static void LocalizeShopName(UnityEngine.Object ____scriptShopkeep, Text ____shopkeepHeaderText)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code != "ru-vnrevival" || !____scriptShopkeep || !____shopkeepHeaderText
+            if (!StaticTextPlugin.UsesPackLocale(language) || !____scriptShopkeep || !____shopkeepHeaderText
                 || !(shopName.GetValue(____scriptShopkeep) is string stock) || stock.Length == 0)
                 return;
             var current = ____shopkeepHeaderText.text;
-            bool decorated = current == "- " + stock + " -";
-            if ((current == stock || decorated)
-                && language.TryGetString("SHOP_KEEP_" + KeyUtil.Normalize(stock) + "_SHOP_NAME", out var translated))
+            var key = "SHOP_KEEP_" + KeyUtil.Normalize(stock) + "_SHOP_NAME";
+            bool decorated = current == "- " + stock + " -" || current == "- " + key + " -";
+            if ((current == stock || current == key || decorated) && language.TryGetString(key, out var translated))
                 ____shopkeepHeaderText.text = decorated ? "- " + translated + " -" : translated;
         }
 
@@ -1357,7 +1357,7 @@ namespace VNRevival.Atlyss
         private static void LocalizeEquipTab(Text ____equipTabHeader)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (!____equipTabHeader || language?.info.code != "ru-vnrevival")
+            if (!____equipTabHeader || !StaticTextPlugin.UsesPackLocale(language))
                 return;
             string key = ____equipTabHeader.text switch
             {
@@ -1385,7 +1385,7 @@ namespace VNRevival.Atlyss
             var language = LanguageManager.CurrentLanguage;
             var name = mapCaption.GetValue(__instance) as TMP_Text;
             var player = mainPlayer.GetValue(null) as Component;
-            RussianLocationNames.ApplyHud(language, __instance, player, name);
+            LocationDisplayText.ApplyHud(language, __instance, player, name);
             if (!(mapClock.GetValue(__instance) is Text clock) || !clock.font)
                 return;
             if (name && name.canvas && name.rectTransform.parent is RectTransform card
@@ -1437,8 +1437,8 @@ namespace VNRevival.Atlyss
             if (selectionCanvas.GetValue(__instance) is GameObject selection && selection.activeInHierarchy
                 && selection.transform is RectTransform canvas)
             {
-                if (language?.info.code == "ru-vnrevival")
-                    RussianCharacterSelectionText.ApplyMenu(language, canvas,
+                if (StaticTextPlugin.UsesPackLocale(language))
+                    CharacterSelectionLabels.ApplyMenu(language, canvas,
                         selectionMode.GetValue(__instance) as Text, selectionPage.GetValue(__instance) as Text);
                 FitSelectionButton(canvas, "_button_select", "_text_button_selectCharacter", "_gamepadIco_selectSlot");
                 FitSelectionButton(canvas, "_button_return", "_text_button_return", "_gamepadIco_return");
@@ -1529,10 +1529,10 @@ namespace VNRevival.Atlyss
             if (slotDescription.GetValue(__instance) is TMP_Text info && info)
             {
                 var current = info.text;
-                if (!vacant && locale == "ru-vnrevival" && current?.StartsWith("Lv-", StringComparison.Ordinal) == true
+                if (!vacant && StaticTextPlugin.UsesPackLocale(language) && current?.StartsWith("Lv-", StringComparison.Ordinal) == true
                     && slotAppearance.GetValue(file) is object appearance && slotRace.GetValue(appearance) is string race)
                 {
-                    var translated = RussianCharacterSelectionText.LocalizeSlot(language, current, race);
+                    var translated = CharacterSelectionLabels.LocalizeSlot(language, current, race);
                     if (translated != current)
                         info.text = translated;
                 }

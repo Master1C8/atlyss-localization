@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using Localyssation.LanguageModule;
 using Localyssation.Util;
@@ -39,6 +41,7 @@ namespace VNRevival.Atlyss
         private static Format[] localLogicFormats;
         private static Format[] emoteFormats;
         private static readonly Dictionary<string, string> NoExactMessages = new Dictionary<string, string>();
+        private static readonly Regex StockPickup = new Regex(@"\APicked up ([^\r\n]+)\. \(\+([0-9]+)\)\z", RegexOptions.CultureInvariant);
 
         internal static void Register(Harmony harmony, ExactMessage[] rows, Format[] patterns,
             Format[] direct, Format[] gameLogic, Format[] localLogic, Format[] emotes)
@@ -95,7 +98,24 @@ namespace VNRevival.Atlyss
 
         private static void DisplayGameLogic(ref string __0) => RenderWithLanguage(ref __0, NoExactMessages, logicFormats);
 
-        private static void DisplayLocalLogic(ref string __0) => RenderWithLanguage(ref __0, NoExactMessages, localLogicFormats);
+        private static void DisplayLocalLogic(ref string __0)
+        {
+            var stock = __0;
+            RenderWithLanguage(ref __0, NoExactMessages, localLogicFormats);
+            var language = LanguageManager.CurrentLanguage;
+            if (stock == null || __0 != stock || !StaticTextPlugin.UsesPackLocale(language)
+                || !language.TryGetString("VNREVIVAL_LITERAL_100667248_157", out var format))
+                return;
+
+            // The Homebrewery hook can supply the translated item name while the system message remains stock.
+            var match = StockPickup.Match(stock);
+            if (!match.Success || !int.TryParse(match.Groups[2].Value, NumberStyles.None, CultureInfo.InvariantCulture, out var amount))
+                return;
+            var name = match.Groups[1].Value;
+            if (language.TryGetString("ITEM_" + KeyUtil.Normalize(name) + "_NAME", out var localized))
+                name = localized;
+            __0 = QuestDetailsText.Format(stock, format, name, amount);
+        }
 
         private static void DisplayEmote(ref string __0, bool __1)
         {

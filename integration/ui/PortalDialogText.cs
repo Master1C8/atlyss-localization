@@ -107,7 +107,7 @@ namespace VNRevival.Atlyss
         private static void SelectionButton(object __instance, int __0, object __1)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code == "ru-vnrevival" && buttons.GetValue(__instance) is IList visible
+            if (StaticTextPlugin.UsesPackLocale(language) && buttons.GetValue(__instance) is IList visible
                 && __0 >= 0 && __0 == visible.Count - 1 && visible[__0] is Button option && option)
                 ScriptedDialogText.ApplyChoice(language, __instance, __0, __1, option.GetComponentInChildren<Text>());
             if (language == null || __0 != 0 || !(activeTrigger.GetValue(__instance) is Component trigger)

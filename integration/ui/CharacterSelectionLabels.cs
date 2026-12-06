@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 namespace VNRevival.Atlyss
 {
-    internal static class RussianCharacterSelectionText
+    internal static class CharacterSelectionLabels
     {
         private static readonly Regex Page = new Regex(@"\APage \( ([0-9]+) / ([0-9]+) \)\z", RegexOptions.CultureInvariant);
         private static readonly Regex Slot = new Regex(@"\ALv-([0-9]+) (.+)\z", RegexOptions.CultureInvariant);

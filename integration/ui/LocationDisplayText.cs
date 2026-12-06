@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 namespace VNRevival.Atlyss
 {
-    internal static class RussianLocationNames
+    internal static class LocationDisplayText
     {
         private static FieldInfo waypointMap, waypointCaption, dungeonCaption, regionTitle, mapName, remoteMapName;
         private static PropertyInfo playerMap;
@@ -29,21 +29,21 @@ namespace VNRevival.Atlyss
 
             const string loader = "org.sallys-workshop.localyssation";
             harmony.Patch(AccessTools.DeclaredMethod(worldPortal, "Update"),
-                postfix: new HarmonyMethod(typeof(RussianLocationNames), nameof(WorldPortal)) { after = new[] { loader } });
+                postfix: new HarmonyMethod(typeof(LocationDisplayText), nameof(WorldPortal)) { after = new[] { loader } });
             harmony.Patch(AccessTools.DeclaredMethod(dungeonPortal, "Update"),
-                postfix: new HarmonyMethod(typeof(RussianLocationNames), nameof(DungeonPortal)) { after = new[] { loader } });
+                postfix: new HarmonyMethod(typeof(LocationDisplayText), nameof(DungeonPortal)) { after = new[] { loader } });
             harmony.Patch(AccessTools.DeclaredMethod(hud, "PortalCaptionPrompt", new[] { typeof(string) }),
-                prefix: new HarmonyMethod(typeof(RussianLocationNames), nameof(PortalPrompt)) { after = new[] { loader } });
+                prefix: new HarmonyMethod(typeof(LocationDisplayText), nameof(PortalPrompt)) { after = new[] { loader } });
             harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("PartyUIDataEntry"), "Update"),
-                postfix: new HarmonyMethod(typeof(RussianLocationNames), nameof(PartyLocation)) { after = new[] { loader } });
+                postfix: new HarmonyMethod(typeof(LocationDisplayText), nameof(PartyLocation)) { after = new[] { loader } });
             harmony.Patch(AccessTools.DeclaredMethod(AccessTools.TypeByName("WhoListDataEntry"), "Handle_WhoDataEntry"),
-                postfix: new HarmonyMethod(typeof(RussianLocationNames), nameof(PlayerListLocation)) { after = new[] { loader } });
+                postfix: new HarmonyMethod(typeof(LocationDisplayText), nameof(PlayerListLocation)) { after = new[] { loader } });
         }
 
         private static void WorldPortal(bool ____isOpen, UnityEngine.Object ____selectedWorldPortalEntry, Text ____mapEntryHeaderText)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (____isOpen && language?.info.code == "ru-vnrevival" && ____selectedWorldPortalEntry && ____mapEntryHeaderText
+            if (____isOpen && StaticTextPlugin.UsesPackLocale(language) && ____selectedWorldPortalEntry && ____mapEntryHeaderText
                 && waypointMap.GetValue(____selectedWorldPortalEntry) is UnityEngine.Object map && map)
                 ApplyLabel(language, ____mapEntryHeaderText, waypointCaption.GetValue(map) as string);
         }
@@ -51,7 +51,7 @@ namespace VNRevival.Atlyss
         private static void DungeonPortal(bool ____isOpen, object ____scenePortal, Text ____dungeonNameHeaderText)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (____isOpen && language?.info.code == "ru-vnrevival" && ____scenePortal != null && ____dungeonNameHeaderText)
+            if (____isOpen && StaticTextPlugin.UsesPackLocale(language) && ____scenePortal != null && ____dungeonNameHeaderText)
                 ApplyLabel(language, ____dungeonNameHeaderText, dungeonCaption.GetValue(____scenePortal) as string);
         }
 
@@ -67,7 +67,7 @@ namespace VNRevival.Atlyss
         private static void ApplyPlayerLocation(UnityEngine.Object player, Text label)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code == "ru-vnrevival" && player && label)
+            if (StaticTextPlugin.UsesPackLocale(language) && player && label)
                 ApplyLabel(language, label, remoteMapName.GetValue(player) as string);
         }
 
@@ -80,7 +80,7 @@ namespace VNRevival.Atlyss
 
         internal static void ApplyHud(Language language, object hud, UnityEngine.Component player, TMP_Text label)
         {
-            if (language?.info.code != "ru-vnrevival" || !player || !label)
+            if (!StaticTextPlugin.UsesPackLocale(language) || !player || !label)
                 return;
             var current = label.text;
             var region = regionTitle.GetValue(hud) as string;
@@ -100,14 +100,20 @@ namespace VNRevival.Atlyss
 
         internal static string Translate(Language language, string current, string stock, bool region = false)
         {
-            if (language?.info.code != "ru-vnrevival" || string.IsNullOrWhiteSpace(stock))
+            if (!StaticTextPlugin.UsesPackLocale(language) || string.IsNullOrWhiteSpace(stock))
                 return current;
 
-            string leading = current == " - " + stock + " -" ? " - " : current == "- " + stock + " -" ? "- " : null;
-            if (current != stock && leading == null)
+            var identity = KeyUtil.Normalize(stock);
+            var mapKey = "MAP_NAME_" + identity;
+            var regionKey = "MAP_REGION_TAG_" + identity;
+            var key = region ? regionKey : mapKey;
+            string leading = current == " - " + stock + " -" || current == " - " + key + " -" ? " - "
+                : current == "- " + stock + " -" || current == "- " + key + " -" ? "- " : null;
+            if (current != stock && current != key && leading == null)
                 return current;
-            var key = (region ? "MAP_REGION_TAG_" : "MAP_NAME_") + KeyUtil.Normalize(stock);
-            if (!language.TryGetString(key, out var translated) || string.IsNullOrWhiteSpace(translated))
+            if (!(region && language.TryGetString(regionKey, out var translated)
+                    && !string.IsNullOrWhiteSpace(translated))
+                && (!language.TryGetString(mapKey, out translated) || string.IsNullOrWhiteSpace(translated)))
                 return current;
             return leading == null ? translated : leading + translated + " -";
         }

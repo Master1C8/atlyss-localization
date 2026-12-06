@@ -27,8 +27,13 @@
 !/localization/
 /localization/*
 !/localization/atlyss-language-pack.md
+!/localization/homebrewery-menu-labels.json
 !/localization/gallery-interface-labels.json
 !/localization/item-rarity-labels.json
+!/localization/map-region-labels.json
+!/localization/homebrewery/
+/localization/homebrewery/*
+!/localization/homebrewery/homebrewery-*.json
 !/localization/thai-creation-breaks.json
 !/tools/
 /tools/*

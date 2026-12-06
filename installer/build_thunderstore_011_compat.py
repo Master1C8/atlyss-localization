@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import re
+import runpy
 import subprocess
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -15,6 +16,7 @@ REPOSITORY = "https://github.com/Master1C8/atlyss-localization"
 VERSION = "0.1.1"
 PROVENANCE = "vnrevival-release.json"
 GAME_ASSEMBLY_SHA256 = "f7bac6d658923c85908fd207ba83665659c727fe6e43aa8b1037521089e72d52"
+REGION_KEYS = {"MAP_REGION_TAG_AMMAGONS_HUT", "MAP_REGION_TAG_CRESCENT_COVE", "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS"}
 LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
 LOADER = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/"
 ENGINE = LOADER + "Localyssation.dll"
@@ -47,6 +49,16 @@ REPLACED_METHODS = {
 }
 
 
+def read_locale_labels(filename, keys):
+    labels = json.loads((ROOT / "localization" / filename).read_text(encoding="utf-8"))
+    if set(labels) != set(LOCALES) or any(
+        set(rows) != keys or not all(isinstance(value, str) and value.strip() for value in rows.values())
+        for rows in labels.values()
+    ):
+        raise ValueError(f"{filename}: expected the complete set of labels for all released locales.")
+    return labels
+
+
 def add_aliases(contents, locale, overrides):
     text = contents.decode("utf-8")
     translations = {}
@@ -55,11 +67,16 @@ def add_aliases(contents, locale, overrides):
         if key in translations:
             raise ValueError(f"{locale}: duplicate translation key {key}")
         translations[key] = value
-    if overrides:
+    additions = []
+    if any(key in translations and translations[key] != value for key, value in overrides.items()):
         translations.update(overrides)
         lines = [f"{json.dumps(key)}: {json.dumps(value)}" for key, value in translations.items()]
         text = "\n".join(lines) + "\n"
-    additions = []
+    else:
+        for key, value in overrides.items():
+            if key not in translations:
+                translations[key] = value
+                additions.append(f"{json.dumps(key)}: {json.dumps(value)}\n")
     for key, original in ALIASES.items():
         value = translations[original]
         if key in translations:
@@ -112,6 +129,16 @@ def build(base, engine, adapter, output, site_release=False, update_worker=None,
     files[LANGUAGES + "VNRevival.Atlyss.Ui.dll"] = adapter.read_bytes()
     homebrewery = ROOT / "localization/ru/homebrewery-4.7.13.json"
     files[LANGUAGES + "homebrewery-ru.json"] = homebrewery.read_bytes()
+    catalogs = ROOT / "localization/homebrewery"
+    localized_catalogs = [(locale, catalogs / f"homebrewery-{locale}.json") for locale in LOCALES if locale != "ru"]
+    if any(path.is_file() for _, path in localized_catalogs):
+        stock = json.loads(files[LANGUAGES + "homebrewery-ru.json"])
+        validate_locale = runpy.run_path(str(ROOT / "tools/verify_homebrewery_ru.py"))["validate_locale"]
+        for locale, path in localized_catalogs:
+            if path.is_file():
+                content = path.read_bytes()
+                validate_locale(stock, json.loads(content), locale)
+                files[LANGUAGES + path.name] = content
     bindings_file = LANGUAGES + "static-ui.json"
     bindings = json.loads(files[bindings_file])
     if not REPLACED_METHODS <= {entry["token"] for entry in bindings["managed"]}:
@@ -128,24 +155,27 @@ def build(base, engine, adapter, output, site_release=False, update_worker=None,
     transmog["TAB_MENU_CELL_ITEMS_PROMPT_BUTTON_TRANSMOGRIFY"] = "Сменить вид"
     russian_overrides = {
         **transmog,
-        "VNREVIVAL_HOMEBREWERY_SHOW_ITEM": "Показать",
-        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP": "Лавка Homebrewery?",
-        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE": "Азартная лавка?",
-        "MAP_REGION_TAG_CRESCENT_COVE": "Полулунная бухта",
         "MAP_REGION_TAG_CRESCENT_GROVE": "Полулунная роща",
-        "MAP_REGION_TAG_AMMAGONS_HUT": "Хижина Аммагона",
         "MAP_REGION_TAG_REDWOUD": "Редвуд",
-        "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Часовня старейшин",
         "MAP_REGION_TAG_SANCTUM_CATACOMBS": "Катакомбы Санктума",
         "VNREVIVAL_QUEST_COMPLETION_NOTICE": "{0} — выполнено!",
         "VNREVIVAL_QUEST_ABANDON_NOTICE": "Отказ от задания: {0}.",
     }
+    region_labels = read_locale_labels("map-region-labels.json", REGION_KEYS)
+    homebrewery_labels = read_locale_labels("homebrewery-menu-labels.json", {
+        "VNREVIVAL_HOMEBREWERY_SHOW_ITEM",
+        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP",
+        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE",
+    })
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
         if json.loads(files[prefix + "localyssationLanguage.json"])["code"] != f"{locale}-vnrevival":
             raise ValueError(f"Unexpected locale descriptor for {locale}.")
         name = prefix + f"strings.{locale}-vnrevival.yml"
-        files[name] = add_aliases(files[name], locale, russian_overrides if locale == "ru" else {})
+        overrides = {**region_labels[locale], **homebrewery_labels[locale]}
+        if locale == "ru":
+            overrides = {**overrides, **russian_overrides}
+        files[name] = add_aliases(files[name], locale, overrides)
     notice = ("\n\nThe bundled Localyssation 2.4.4 DLL includes VN Revival compatibility "
               "changes for Steam build 21474249. See `installer/localyssation-compat` "
               "in the VN Revival source repository.\n").encode()

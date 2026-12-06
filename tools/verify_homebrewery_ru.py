@@ -1,4 +1,4 @@
-"""Verify the Russian Homebrewery text against the original 4.7.13 package."""
+"""Verify Homebrewery 4.7.13 source and complete locale catalogs."""
 
 import argparse
 from collections import Counter
@@ -75,6 +75,38 @@ def validate_managed(document, managed):
     return len(document["methods"])
 
 
+def source_inventory(document):
+    """Keep source identities and exact technical values independent of the target wording."""
+    return {
+        **{key: document[key] for key in ("version", "sha256", "mvid", "pack")},
+        "items": [{key: row[key] for key in ("id", "sha256", "name", "description")}
+                  for row in document["items"]],
+        "strings": {category: [{key: row[key] for key in ("source", "locations")} for row in rows]
+                    for category, rows in document["strings"].items()},
+        "methods": [{**{key: row[key] for key in ("token", "type", "name", "stock")},
+                     "bindings": [binding["index"] for binding in row["bindings"]]}
+                    for row in document["methods"]],
+    }
+
+
+def validate_locale(stock, target, locale):
+    require(target["locale"] == locale + "-vnrevival", f"Unexpected catalog locale: {locale}")
+    require(source_inventory(target) == source_inventory(stock), f"Source inventory differs: {locale}")
+    for row in target["items"]:
+        validate_pair(row["name"], row["targetName"], row["id"] + "/name")
+        validate_pair(row["description"], row["targetDescription"], row["id"] + "/description")
+    for category, rows in target["strings"].items():
+        for row in rows:
+            source, translated = row["source"], row["target"]
+            validate_pair(source, translated, source[:80])
+            if category == "help" and source.startswith("/hb"):
+                require(source.splitlines()[0] == translated.splitlines()[0], f"Command syntax changed: {source[:80]}")
+    for method in target["methods"]:
+        for binding in method["bindings"]:
+            source = method["stock"][binding["index"]]
+            validate_pair(source, binding["target"], f"{method['token']}/{binding['index']}")
+
+
 def validate(document, package, managed_path=None):
     require(document["version"] == "4.7.13" and document["locale"] == "ru-vnrevival"
             and document["pack"] == "Catman-Homebrewery", "Unexpected profile binding")
@@ -127,9 +159,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("original_package", type=Path)
     parser.add_argument("--managed-inventory", type=Path)
+    parser.add_argument("--source-inventory", type=Path)
+    parser.add_argument("--translation", type=Path)
     args = parser.parse_args()
     document = json.loads(DOCUMENT.read_text())
-    print(json.dumps(validate(document, args.original_package, args.managed_inventory), ensure_ascii=False))
+    result = validate(document, args.original_package, args.managed_inventory)
+    if args.translation:
+        locale = args.translation.stem.removeprefix("homebrewery-")
+        validate_locale(document, json.loads(args.translation.read_text()), locale)
+        result["validated_translation"] = locale
+    if args.source_inventory:
+        with args.source_inventory.open("x", encoding="utf-8") as output:
+            json.dump(source_inventory(document), output, ensure_ascii=False, indent=2)
+            output.write("\n")
+    print(json.dumps(result, ensure_ascii=False))
 
 
 if __name__ == "__main__":

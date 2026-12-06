@@ -1,0 +1,152 @@
+{
+  "ru": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Хижина Аммагона",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Полулунная бухта",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Часовня старейшин"
+  },
+  "zh": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "阿玛贡的小屋",
+    "MAP_REGION_TAG_CRESCENT_COVE": "新月湾",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "长老礼拜堂"
+  },
+  "es": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Cabaña de Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Cala de la Media Luna",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Capilla de los Ancianos"
+  },
+  "es-419": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Cabaña de Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Caleta de la Media Luna",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Capilla de los Ancianos"
+  },
+  "pt-BR": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Cabana de Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Enseada da Lua Crescente",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Capela dos Anciãos"
+  },
+  "ja": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "アンマゴンの小屋",
+    "MAP_REGION_TAG_CRESCENT_COVE": "三日月の入り江",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "長老の礼拝堂"
+  },
+  "de": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagons Hütte",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Sichelbucht",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kapelle der Ältesten"
+  },
+  "ko": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "암마곤의 오두막",
+    "MAP_REGION_TAG_CRESCENT_COVE": "초승달 만",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "원로의 예배당"
+  },
+  "fr": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Cabane d’Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Crique du Croissant",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Chapelle des Anciens"
+  },
+  "tr": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagon’un Kulübesi",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Hilal Koyu",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kadimlerin Şapeli"
+  },
+  "pl": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Chata Ammagona",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Zatoka Półksiężyca",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kaplica Starszych"
+  },
+  "zh-TW": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagon 的小屋",
+    "MAP_REGION_TAG_CRESCENT_COVE": "新月灣",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "長老禮拜堂"
+  },
+  "it": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Capanna di Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Cala della Mezzaluna",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Cappella degli Anziani"
+  },
+  "th": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "กระท่อมของ Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "อ่าวจันทร์เสี้ยว",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "วิหารผู้อาวุโส"
+  },
+  "vi": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Túp lều của Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Vịnh Trăng Khuyết",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Nhà Nguyện Trưởng Lão"
+  },
+  "id": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Pondok Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Teluk Sabit",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kapel Para Tetua"
+  },
+  "uk": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Хатина Аммаґона",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Бухта Півмісяця",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Каплиця Старійшин"
+  },
+  "ar": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "كوخ أماغون",
+    "MAP_REGION_TAG_CRESCENT_COVE": "خليج الهلال",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "مصلى الشيوخ"
+  },
+  "cs": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagonova chýše",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Zátoka Půlměsíce",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kaple starších"
+  },
+  "hu": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagon kunyhója",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Holdsarló-öböl",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "A Vének kápolnája"
+  },
+  "nl": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Ammagons hut",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Halvemaanbaai",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kapel der Oudsten"
+  },
+  "fa": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "کلبهٔ اماگون",
+    "MAP_REGION_TAG_CRESCENT_COVE": "خلیجک هلال",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "نمازخانهٔ بزرگان"
+  },
+  "ro": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Coliba lui Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Golful Semilunii",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Capela Bătrânilor"
+  },
+  "hi": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "अमागॉन की झोपड़ी",
+    "MAP_REGION_TAG_CRESCENT_COVE": "अर्धचंद्र खाड़ी",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "बुज़ुर्गों का प्रार्थनालय"
+  },
+  "fil": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Kubo ni Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Look ng Gasuklay",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kapilya ng Matatanda"
+  },
+  "el": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Καλύβα του Άμαγκον",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Όρμος της Ημισελήνου",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Παρεκκλήσι των Γηραιών"
+  },
+  "bg": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Хижата на Амагон",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Заливът на полумесеца",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Параклисът на старейшините"
+  },
+  "sr": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Амагонова колиба",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Увала Полумесеца",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Капела старешина"
+  },
+  "sw": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "Kibanda cha Ammagon",
+    "MAP_REGION_TAG_CRESCENT_COVE": "Ghuba ya Hilali",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "Kanisa Dogo la Wazee"
+  },
+  "he": {
+    "MAP_REGION_TAG_AMMAGONS_HUT": "הבקתה של אמגון",
+    "MAP_REGION_TAG_CRESCENT_COVE": "מפרץ הסהר",
+    "MAP_REGION_TAG_CHAPEL_OF_THE_ELDERS": "קפלת הזקנים"
+  }
+}

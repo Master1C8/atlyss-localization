@@ -74,12 +74,12 @@ namespace VNRevival.Atlyss
 
         private static bool Alive(object value) => value is UnityEngine.Object obj && obj;
 
-        private static bool IsRussianMysteryItem(bool isGambleItem) =>
-            isGambleItem && LanguageManager.CurrentLanguage?.info.code == "ru-vnrevival";
+        private static bool IsLocalizedMysteryItem(bool isGambleItem) =>
+            isGambleItem && StaticTextPlugin.UsesPackLocale(LanguageManager.CurrentLanguage);
 
         private static bool KeepMysteryItemHidden(object __0) =>
             // The loader's ordinary-item overlay reads the hidden asset and can call Replace with an empty description.
-            !IsRussianMysteryItem((bool)gambleItem.GetValue(__0));
+            !IsLocalizedMysteryItem((bool)gambleItem.GetValue(__0));
 
         private static void ItemStats(object __instance, int ____setItemQuantity, bool ____isGambleItem,
             Text ____toolTipName, Text ____toolTipSubName, Text ____toolTipDescription, Text ____itemToolTipType)
@@ -88,7 +88,7 @@ namespace VNRevival.Atlyss
             if (!Alive(item))
                 return;
             DisplayPrice(__instance, itemPrice, ____setItemQuantity, "VNREVIVAL_ITEM_VENDOR_PRICE");
-            if (!IsRussianMysteryItem(____isGambleItem))
+            if (!IsLocalizedMysteryItem(____isGambleItem))
                 return;
 
             Display(____toolTipName, "ITEM_TOOLTIP_GAMBLE_ITEM_NAME");

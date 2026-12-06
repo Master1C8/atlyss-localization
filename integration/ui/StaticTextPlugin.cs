@@ -24,6 +24,9 @@ namespace VNRevival.Atlyss
         private const string Id = "fun.vnrevival.atlyss.static-text";
         private const string GameSha = "f7bac6d658923c85908fd207ba83665659c727fe6e43aa8b1037521089e72d52";
         private const string LoaderId = "org.sallys-workshop.localyssation";
+        internal static bool UsesPackLocale(Language language) =>
+            language?.info.code?.EndsWith("-vnrevival", StringComparison.Ordinal) == true;
+
         private static StaticTextPlugin instance;
         private Harmony harmony;
         private FieldInfo[] cameraCounters;
@@ -165,7 +168,7 @@ namespace VNRevival.Atlyss
                 SettingsTextLayout.Register(harmony);
                 SortButtonIcon.Register(harmony);
                 GalleryControlLabels.Register(harmony);
-                HomebreweryRussian.Register(Path.GetDirectoryName(path), note => Logger.LogWarning(note));
+                HomebreweryText.Register(Path.GetDirectoryName(path), note => Logger.LogWarning(note));
                 RightToLeftText.Register(harmony, Path.GetDirectoryName(path), note => Logger.LogWarning(note));
                 ComplexScriptText.Register(harmony, Path.GetDirectoryName(path), document.thaiCreationBreaks,
                     note => Logger.LogWarning(note));
@@ -207,7 +210,7 @@ namespace VNRevival.Atlyss
             SceneManager.sceneLoaded -= OnSceneLoaded;
             SceneManager.sceneUnloaded -= ForgetDestroyed;
             harmony?.UnpatchSelf();
-            HomebreweryRussian.Stop();
+            HomebreweryText.Stop();
             LocalDisplayLiterals.Clear();
             LocalDisplayFields.Clear();
             TriggerMessages.Clear();
@@ -262,7 +265,7 @@ namespace VNRevival.Atlyss
             foreach (var dropdown in Resources.FindObjectsOfTypeAll<Dropdown>())
                 Apply(dropdown, language);
             GalleryControlLabels.RefreshFilters(language);
-            HomebreweryRussian.Refresh();
+            HomebreweryText.Refresh();
         }
 
         private void Apply(Component component, Language language)

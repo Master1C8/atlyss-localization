@@ -362,8 +362,14 @@ internal static class Updater
 
         private static void RejectLinks(string path)
         {
+            var root = Path.GetPathRoot(path);
             for (var current = path; current != null; current = Path.GetDirectoryName(current))
             {
+                // Wine can expose a DOS drive root as a reparse point. The drive root is
+                // already the path anchor, while any link below it can redirect writes.
+                if (OperatingSystem.IsWindows() && root?.Length == 3 && root[1] == ':'
+                    && current.Equals(root, StringComparison.OrdinalIgnoreCase))
+                    break;
                 if ((File.Exists(current) || Directory.Exists(current)) && File.GetAttributes(current).HasFlag(FileAttributes.ReparsePoint))
                     throw new IOException("Update destination has a filesystem link: " + current);
             }

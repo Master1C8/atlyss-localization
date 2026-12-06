@@ -46,7 +46,7 @@ namespace VNRevival.Atlyss
         private static void BeginIndexed(object __instance, int __0, out string __state)
         {
             __state = indexedQuest;
-            indexedQuest = LanguageManager.CurrentLanguage?.info.code == "ru-vnrevival"
+            indexedQuest = StaticTextPlugin.UsesPackLocale(LanguageManager.CurrentLanguage)
                 && progress.GetValue(__instance) is IList list && __0 >= 0 && __0 < list.Count
                 && list[__0] is object row ? questTag.GetValue(row) as string : null;
         }
@@ -77,14 +77,23 @@ namespace VNRevival.Atlyss
         private static void FixQuestNotice(ref string __0)
         {
             var language = LanguageManager.CurrentLanguage;
-            if (language?.info.code == "ru-vnrevival" && indexedQuest != null)
+            if (StaticTextPlugin.UsesPackLocale(language) && indexedQuest != null
+                && language.TryGetString("QUEST_" + KeyUtil.Normalize(indexedQuest) + "_NAME", out var localized))
             {
-                string key = __0 == indexedQuest + " Completed!" ? "VNREVIVAL_QUEST_COMPLETION_NOTICE"
-                    : __0 == "Abandoned Quest: " + indexedQuest + "." ? "VNREVIVAL_QUEST_ABANDON_NOTICE" : null;
-                if (key != null && language.TryGetString(key, out var template)
-                    && language.TryGetString("QUEST_" + KeyUtil.Normalize(indexedQuest) + "_NAME", out var localized))
+                var hasSuffix = language.TryGetString("VNREVIVAL_LITERAL_100667508_277", out var suffix);
+                if (__0 == indexedQuest + " Completed!" || (hasSuffix && __0 == indexedQuest + suffix))
                 {
-                    __0 = QuestDetailsText.Format(__0, template, localized);
+                    if (language.TryGetString("VNREVIVAL_QUEST_COMPLETION_NOTICE", out var template))
+                        __0 = QuestDetailsText.Format(__0, template, localized);
+                    else if (hasSuffix)
+                        __0 = localized + suffix;
+                    return;
+                }
+                if (__0 == "Abandoned Quest: " + indexedQuest + "."
+                    && (language.TryGetString("VNREVIVAL_QUEST_ABANDON_NOTICE", out var abandon)
+                        || language.TryGetString("TAB_MENU_DROP_ITEM_ABANDON_QUEST_FORMAT", out abandon)))
+                {
+                    __0 = QuestDetailsText.Format(__0, abandon, localized);
                     return;
                 }
             }
