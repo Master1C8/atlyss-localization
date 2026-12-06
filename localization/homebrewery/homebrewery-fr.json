@@ -2382,14 +2382,14 @@
         "locations": [
           25274
         ],
-        "target": "Caméra libre activée en mode verrouillé !"
+        "target": "Caméra libre activée. Sa position reste fixe !"
       },
       {
         "source": "Freecam Movement lock switched ",
         "locations": [
           25289
         ],
-        "target": "Blocage des déplacements de la caméra libre : "
+        "target": "Blocage des déplacements du personnage : "
       },
       {
         "source": "Freecam move axis switched to ",
@@ -4316,11 +4316,11 @@
         },
         {
           "index": 7,
-          "target": "Caméra libre activée en mode verrouillé !"
+          "target": "Caméra libre activée. Sa position reste fixe !"
         },
         {
           "index": 8,
-          "target": "Blocage des déplacements de la caméra libre : "
+          "target": "Blocage des déplacements du personnage : "
         },
         {
           "index": 9,
