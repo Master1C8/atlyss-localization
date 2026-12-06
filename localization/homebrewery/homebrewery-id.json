@@ -1,0 +1,4912 @@
+{
+  "locale": "id-vnrevival",
+  "version": "4.7.13",
+  "sha256": "bcc311c618c7e86ccd9f8c2b45b3c31303c29dd54e9a4f0292a98a5e0b1108d0",
+  "mvid": "a14e752d-a254-442d-bed1-e6b1ddc07037",
+  "pack": "Catman-Homebrewery",
+  "items": [
+    {
+      "id": "Cape/Catman_OhYeahCapesExist",
+      "sha256": "222c6fa370d08f3800fb07c4d957b40b3ebc1d993dd70cd7be00d550cf2bbc8e",
+      "name": "Just a cape",
+      "description": "Yeah it's just a cape, I don't see what the big deal is...",
+      "targetName": "Cuma Jubah",
+      "targetDescription": "Ya, ini cuma jubah. Kenapa sampai diributkan…"
+    },
+    {
+      "id": "Cape/Catman_WingsCape",
+      "sha256": "fcdca754cb3147ba2c630be85a50656d80e0f259ba8ac570b2977a69a626a288",
+      "name": "Wings (Very Serious)",
+      "description": "Take these broken wings and learn to fly again...\nIcon by Remedy.",
+      "targetName": "Sayap (Sangat Serius)",
+      "targetDescription": "Ambil sayap yang patah ini dan belajarlah terbang lagi…\nIkon oleh Remedy."
+    },
+    {
+      "id": "Cape/DyableCape",
+      "sha256": "001a1b80ce32de0bb423becd85237a7c4c8de0c55038e8bad526d6c243d46b25",
+      "name": "Cape (Dyable)",
+      "description": "You can Dye this cape.",
+      "targetName": "Jubah yang Bisa Diwarnai",
+      "targetDescription": "Kamu bisa mewarnai jubah ini."
+    },
+    {
+      "id": "Cape/Kiruex_KeepYourTailDown",
+      "sha256": "bfa5773b9553d5dcff45f836aebd1887bf969e6888c45aca817d181d10be4f41",
+      "name": "Invisible Weight",
+      "description": "Don't lift your tail to strangers.\nContributed by Kiruex.",
+      "targetName": "Pemberat Tak Terlihat",
+      "targetDescription": "Jangan angkat ekormu di depan orang asing.\nSumbangan dari Kiruex."
+    },
+    {
+      "id": "Cape/SaucyGoblin_LeashCape",
+      "sha256": "f9440dbfd5adb1a475756f9eef937c5cf27914306461aafd210e11c24f3b8fe2",
+      "name": "Chain Leash",
+      "description": "For when you need to stop the Tank from running off ahead and pulling most of the dungeon by themselves.\nCreated by SaucyGoblin",
+      "targetName": "Tali Penuntun Berantai",
+      "targetDescription": "Buat menahan tank supaya tidak lari duluan dan memancing hampir semua musuh di ruang bawah tanah sendirian.\nDibuat oleh SaucyGoblin"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_CollarExample",
+      "sha256": "e61a75eba7d4ed53f9d70c2a3fe4632dfa4f8bc9243b2f37896e68b1ca912774",
+      "name": "Good Puppy Collar",
+      "description": "Just an example really, but I'm sure someone will really enjoy this.\nMesh by SaucyGoblin, Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Kalung Anak Anjing Baik",
+      "targetDescription": "Hanya contoh, sih, tapi pasti ada yang bakal suka sekali.\nModel oleh SaucyGoblin, tekstur oleh Cowpy, ikon oleh Remedy."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChest",
+      "sha256": "5ce5f8c7885f8c1f8de129bdb69d30e84590406ce13d3dfe7e8887863645dd07",
+      "name": "Meat's 'Chestplate'",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "“Pelindung Dada” Meat",
+      "targetDescription": "Memusatkan perhatian padamu agar serangan mengenai kamu, bukan rekanmu.\nDibuat oleh SaucyGoblin."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChestAlt",
+      "sha256": "ae693aabfd4d800e1654f4591e919a74ab622c46d191810d50127ff8cf8d81f5",
+      "name": "Meat's 'Chestplate' (Alt)",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "“Pelindung Dada” Meat (Alternatif)",
+      "targetDescription": "Memusatkan perhatian padamu agar serangan mengenai kamu, bukan rekanmu.\nDibuat oleh SaucyGoblin."
+    },
+    {
+      "id": "Consumable/500Ciggies",
+      "sha256": "44570066fd93c7ba4dc654f7c84846926c23acce0d1b12a0124b5c3211084c74",
+      "name": "Five Hundred Cigarettes",
+      "description": "Smoking Kills... and this will do it 500 times faster! 'It is not food!'\n(Thanks to Remedy for the icon)",
+      "targetName": "Lima Ratus Batang Rokok",
+      "targetDescription": "Merokok membunuhmu… Yang ini membunuh 500 kali lebih cepat! “Ini bukan makanan!”\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/99pFlake",
+      "sha256": "c715d143aa8525e6cc0cfc6bf2fbf981dcf7fa0e28ffa1c634a22a361d3feee3",
+      "name": "99p Flake",
+      "description": "The epitome of ice cream van offerings. Doesn't cost 99p though.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Flake 99 Peni",
+      "targetDescription": "Andalan gerobak es krim. Harganya saja yang bukan 99 peni.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/AirCone",
+      "sha256": "999eb6ddc82f8348da81012eef9f6deb7aaf62dca1b1d7b9c38b21dd89dbe1eb",
+      "name": "Air Ice Cream Cone",
+      "description": "Fat free, lactose free, hopefully gluten free too.\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Udara dalam Cone",
+      "targetDescription": "Bebas lemak, bebas laktosa, semoga bebas gluten juga.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/AirSS",
+      "sha256": "7899ae610c91151ed2af64bc0d52af8145914c5d40b7e8408b728b65ac1da497",
+      "name": "Empty Softserve Cone",
+      "description": "'Sorry, the ice cream machine's broken.'\nMmm, tastes like cardboard!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cone Es Krim Lembut Kosong",
+      "targetDescription": "“Maaf, mesin es krimnya rusak.”\nMmm, rasanya seperti kardus!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/BoiledPearlpeas",
+      "sha256": "0e2c251c68bd7102725e253e1afcbe4ec85aa90f6830d1871ec43b48bf7443e6",
+      "name": "Boiled Pearlpeas",
+      "description": "A bowl of rather bland boiled Pearlpeas.\n(Created by Remedy)",
+      "targetName": "Kacang Polong Mutiara Rebus",
+      "targetDescription": "Semangkuk kacang polong mutiara rebus yang agak hambar.\n(Dibuat oleh Remedy)"
+    },
+    {
+      "id": "Consumable/BoneHurtingJuice",
+      "sha256": "f7779a6015471f2adb9d0aab5848590359c3733be20d88e10c9166adb844332c",
+      "name": "Bone Hurting Juice",
+      "description": "Oof! Owie! Ouch! My bones!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Jus Bikin Tulang Sakit",
+      "targetDescription": "Oh! Aduh! Auw! Tulangku!\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "Consumable/CanofWhoopass",
+      "sha256": "9b9d715a4c59ac24205959b44e888b782a7aaa49086290ec37f151085110c612",
+      "name": "Can of Whoop Ass",
+      "description": "You do not want to open it!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kaleng Hajar-hajaran",
+      "targetDescription": "Kamu pasti tidak mau membukanya!\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChilliPepper",
+      "sha256": "1377764b0124eed5823ff6f94fb6ab25daad6adda9204564fa928e9d9b63dae7",
+      "name": "Chilli Pepper",
+      "description": "Hotter than a summer's day in hell!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cabai",
+      "targetDescription": "Lebih pedas daripada teriknya musim panas di neraka!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoChipCone",
+      "sha256": "98bc3546aeb265374f3c7cc72929ebdfb92bc286ff0365d0f31dc2b3c79240be",
+      "name": "Choc Chip Ice Cream Cone",
+      "description": "Can't have too much of a good thing, so here's chocolate in your chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone dengan Butiran Cokelat",
+      "targetDescription": "Yang enak tidak pernah kebanyakan, jadi ini cokelat di dalam cokelatmu.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoCone",
+      "sha256": "a81a43fb0aba62b85a0bbe841297b0b210e553f5c52c5fb3165c49f05de384b9",
+      "name": "Chocolate Ice Cream Cone",
+      "description": "Made with real chocolate, as opposed to unreal chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cokelat dalam Cone",
+      "targetDescription": "Dibuat dari cokelat sungguhan, bukan cokelat khayalan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoFla",
+      "sha256": "cbc7c6449609aff9f22e470881131d876c78f912d6c943e1ca571886fcd42981",
+      "name": "Choc Softserve w/ Flake",
+      "description": "You can't get enough chocolate, can you?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Cokelat dengan Flake",
+      "targetDescription": "Kamu tidak pernah bosan makan cokelat, ya?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoFlaSpr",
+      "sha256": "625da8d2e24e267e023f58fc8e0855c09148d8406be22c001d2d92d4bb01cf8b",
+      "name": "Choc w/ Flake & Sprinkles",
+      "description": "Not chocolate sprinkles for the clean sweep, but who's complaining?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cokelat dengan Flake dan Taburan",
+      "targetDescription": "Kalau taburannya juga cokelat, semuanya serba cokelat. Tapi siapa yang mau protes?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoSS",
+      "sha256": "8280daf1785e9f537b8f07e4f25adc5d1eef6ad51ebda337757d776bf11c1e80",
+      "name": "Chocolate Softserve",
+      "description": "Artificially flavoured chocolate still tastes great somehow.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Cokelat",
+      "targetDescription": "Entah kenapa rasa cokelat buatan tetap enak.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoSSSpr",
+      "sha256": "cb9e2db804685dc1a72953cea97620801e726e7aa834daf51ea9b81c7c4c80f8",
+      "name": "Choc Softserve w/ Sprinkles",
+      "description": "Chocolate with sprinkles?!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Cokelat dengan Taburan",
+      "targetDescription": "Cokelat pakai taburan?!\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/ChoccyMilk",
+      "sha256": "82624fd887a4764e9e0952c155c59875a832150e755173ad177f9d1f08753d95",
+      "name": "Here, some choccy milk",
+      "description": "because your epic\n(Thanks to Remedy for the icon)",
+      "targetName": "Nih, Susu Cokelat",
+      "targetDescription": "soalnya kamu keren\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/Croissant",
+      "sha256": "05c4feafdbae22143613fd67a0ddf907c9d0d3e2c8b5a716e67084d287b3955e",
+      "name": "Croissant (Food)",
+      "description": "Easier to just eat it than try to explain how to pronounce it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kroisan (Makanan)",
+      "targetDescription": "Lebih gampang dimakan daripada dijelaskan cara mengucapkannya.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DanceFever",
+      "sha256": "dd36a5ebe358afd7dc6106192ae6477d8dde15c20c52193b5fb265f5c64228a6",
+      "name": "Dance Fever",
+      "description": "You won't be able to control your feet!\n(Thanks to Remedy for the icon)",
+      "targetName": "Demam Dansa",
+      "targetDescription": "Kakimu tidak akan bisa kamu kendalikan!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DogBiscuit",
+      "sha256": "49069a0b7908be2ab67dcdc01f1948d1f3d5c26ce6b7c215d12fbd24e21397a1",
+      "name": "Dog Biscuit",
+      "description": "Their actual name is trademarked by some meddlesome kids.\n(Thanks to Remedy for the icon)",
+      "targetName": "Biskuit Anjing",
+      "targetDescription": "Nama aslinya sudah didaftarkan sebagai merek dagang oleh bocah-bocah yang suka ikut campur.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/Donut",
+      "sha256": "ded29d5dd5f0b36fda5f171005c70d925a4cf691ea6f4497c77c10925665e7bf",
+      "name": "Ring Donut",
+      "description": "Mysterious sugar bagel.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat Cincin",
+      "targetDescription": "Bagel gula yang misterius.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutBB",
+      "sha256": "34ae526b22535151d5248c3d74b1cf1b29d7c9bd33a0bb44fe36893806ff29cc",
+      "name": "Blueberry Glazed Donut",
+      "description": "Fortunately, the blueberry flavouring won't turn you into one.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat dengan Glasir Bluberi",
+      "targetDescription": "Untungnya, perisa bluberi tidak akan mengubahmu menjadi bluberi.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutChoc",
+      "sha256": "0b2a418d056f8f002f292908b8f2510641901934696379921fd5e18a2895ecff",
+      "name": "Choc Glazed Ring Donut",
+      "description": "A bit of chocolate improves almost everything.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat Cincin dengan Glasir Cokelat",
+      "targetDescription": "Sedikit cokelat membuat hampir semua makanan lebih enak.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutChocS",
+      "sha256": "531ad0513f2fd51e5b6038b34ac50fa7c45d1b0e4e557d02f65f814efcf49a45",
+      "name": "Choc Glazed Donut w/ Sprinkles",
+      "description": "Decorated haphazardly with colourful sprinkles.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat dengan Glasir Cokelat dan Taburan",
+      "targetDescription": "Dihiasi taburan warna-warni secara asal-asalan.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutJamRing",
+      "sha256": "33b97d7af7ac512eef564d77106a652fde167584460f9712a73519a705ebca1d",
+      "name": "Jelly-filled Ring Donut",
+      "description": "Somehow they found the space to fill this ring donut, maybe if you're lucky you'll taste a bit of that filling.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat Cincin Isi Selai",
+      "targetDescription": "Entah bagaimana mereka masih menemukan ruang untuk isian di donat bolong ini. Kalau beruntung, kamu bisa mencicipi sedikit isiannya.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutJellyFilled",
+      "sha256": "410570b7a642e84ee8bd4eb95d28a23d7ffb1bec58571caf0f31826c7919637f",
+      "name": "Jelly-filled Donut",
+      "description": "These Donuts are great! Jelly-Filled are my favorite! Nothing beats a Jelly-Filled Donut!\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat Isi Selai",
+      "targetDescription": "Donat ini enak sekali! Yang isi selai favoritku! Tidak ada yang mengalahkan donat isi selai!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/DonutLemon",
+      "sha256": "46bcf7258d9f1b4e0399268c0ad9b8d7451d637c42be4c74926ad5617de9d297",
+      "name": "Lemon Glazed Donut",
+      "description": "Far more convenient than a Lemon Drizzle Cake.\n(Thanks to Remedy for the icon)",
+      "targetName": "Donat dengan Glasir Lemon",
+      "targetDescription": "Jauh lebih praktis daripada kue dengan sirup lemon.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/Enderios",
+      "sha256": "884f027c841410a6232bf118b52f4ee8a48aaf13bfb4150efd16fd1e62921eb0",
+      "name": "Enderios",
+      "description": "253g of sugar, 53g of fat, and 394g of Ender dust. Part of a complete nutritious breakfast!\n(Created by Remedy)",
+      "targetName": "Enderios",
+      "targetDescription": "253 g gula, 53 g lemak, dan 394 g bubuk Ender. Bagian dari sarapan lengkap bergizi!\n(Dibuat oleh Remedy)"
+    },
+    {
+      "id": "Consumable/FizzyLiftingDrink",
+      "sha256": "1c1e4cb7a9caebd4989bec0cda6ac79991fa964b4558f72b93e1572ae8b84a8d",
+      "name": "Flutter Fizz Pop",
+      "description": "Acquired from a 'Billy Bonka Inc.' factory. Warning: Don't jump!\n(Thanks to Remedy for the icon)",
+      "targetName": "Soda Bikin Melayang",
+      "targetDescription": "Didapat dari pabrik “Billy Bonka Inc.”. Awas, jangan lompat!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/FizzyStatic",
+      "sha256": "502bb661d5ec7e22c43d89fe45e9509d8acc4861a4a12c5b184e09255d38c402",
+      "name": "Large Fizzy Static",
+      "description": "You can't remember what this tastes like.\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Soda Desis Ukuran Besar",
+      "targetDescription": "Kamu tidak ingat rasanya.\nMinuman ini akan membuatmu merasa hampa.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/HairWashDye",
+      "sha256": "32f15b61973a39aec88799d06585b85b7dccf0e303d39b3de6aff540da513094",
+      "name": "Hair Dye Remover",
+      "description": "Only removes the dye, not the hair along with it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Penghapus Pewarna Rambut",
+      "targetDescription": "Hanya menghapus warna, rambutnya tidak ikut lepas.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/HotDrink",
+      "sha256": "42930d349e6a20a5417180f85883d0007a939b132689a50581b59778cd5c6c5e",
+      "name": "Mug of Drink (Hot)",
+      "description": "I can't tell if it's coffee, hot chocolate, or black tea, but it's definitely Hot!\n(Thanks to Tea for the icon)",
+      "targetName": "Cangkir Minuman Panas",
+      "targetDescription": "Aku tidak tahu ini kopi, cokelat panas, atau teh hitam, tapi yang pasti PANAS!\n(Terima kasih kepada Tea atas ikonnya)"
+    },
+    {
+      "id": "Consumable/LazyTownCone",
+      "sha256": "9c31c578f6cd0c8d9a07291e4a288d166dc79b1dd344bd1e2d2c79f921fbf686",
+      "name": "An Ice Cream about... this high!",
+      "description": "'What do I owe you?' 'Nothing! It's for free!'\n'HEY! ROBBIE ROTTEN?!'\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Kira-kira… Setinggi Ini!",
+      "targetDescription": "“Berapa harganya?” “Tidak usah bayar! Gratis!”\n“HEI! ROBBIE ROTTEN?!”\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/MinChipCone",
+      "sha256": "147957f6982ae482856a12aea310959e00eaa29ae9969f9fb81e206febeb13e9",
+      "name": "Mint Choc Chip Ice Cream Cone",
+      "description": "Whoever thought of putting chocolate chips with mint ice cream was clearly a genius.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Mint dengan Butiran Cokelat",
+      "targetDescription": "Orang yang punya ide menambahkan butiran cokelat ke es krim mint jelas genius.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/MinCone",
+      "sha256": "1360ec405cd1094c40de20c4de88dade504660b80f74fcf6240b1d82c43bb85c",
+      "name": "Mint Ice Cream Cone",
+      "description": "Minty Fresh! Not good for sensitive teeth.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Mint dalam Cone",
+      "targetDescription": "Mint yang segar! Tidak cocok untuk gigi sensitif.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/Mjolk",
+      "sha256": "2afa4b02bed4710bec8aba31b139b075bff79d02d666ec1738676ef54989dae3",
+      "name": "Bottle of Milk",
+      "description": "Fresh whole milk. Locally sourced.\n(Thanks to Tea for the icon)",
+      "targetName": "Sebotol Susu",
+      "targetDescription": "Susu segar berlemak penuh, dari peternak setempat.\n(Terima kasih kepada Tea atas ikonnya)"
+    },
+    {
+      "id": "Consumable/MjolkMega",
+      "sha256": "08fc267b365f42811e0ef8fbd6b726747a0cf8a9d5c4e4b325286dc55a2c9cc6",
+      "name": "Prize-winning Milk",
+      "description": "Contains all the nutrition you need to grow big.\n(Thanks to Remedy for the icon)",
+      "targetName": "Susu Pemenang Penghargaan",
+      "targetDescription": "Mengandung semua nutrisi yang kamu butuhkan untuk tumbuh besar.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/MoonChews",
+      "sha256": "b1b7591dd02aa0364fb6d1d2298a206c848786c4ad3c77844dff2defbf58c961",
+      "name": "Moon Chews",
+      "description": "Fortunately they don't actually taste like the moon, that would be far too cheesy.\n(Thanks to Remedy for the icon)",
+      "targetName": "Permen Kenyal Bulan",
+      "targetDescription": "Untung rasanya tidak benar-benar seperti bulan. Nanti terlalu terasa kejunya.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/NeoSS",
+      "sha256": "9a1843902f2cdd85f92310a348fc510c9c4b9d40b569144fd426531515de8224",
+      "name": "Neopolitan Softserve",
+      "description": "Indecisive? Greedy? Nah, you just want a piece of ALL of the action!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Napolitan",
+      "targetDescription": "Bingung memilih? Rakus? Ah, kamu cuma mau mencicipi SEMUANYA!\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/NeoSSFla",
+      "sha256": "60d8dea829421b5d6c69038d58f077417fcf4e65401c43aa42f2e09b9edf06fc",
+      "name": "Neop w/ Flake",
+      "description": "Featuring the most mixed up tasting piece of chocolate you've had for a while.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Napolitan dengan Flake",
+      "targetDescription": "Dengan sepotong cokelat yang campuran rasanya paling aneh di antara yang pernah kamu cicipi belakangan ini.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/NeoSSSpr",
+      "sha256": "a6868823e726ee0c220033e783fe173174d6abfeafc395aaf357f0b72a0a7b97",
+      "name": "Neop w/ Sprinkles",
+      "description": "This neopolitan softserve is about as colourful as it gets.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Napolitan dengan Taburan",
+      "targetDescription": "Es krim lembut napolitan tidak bisa lebih warna-warni lagi dari ini.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/NeoSSSprFla",
+      "sha256": "3478634e9658710317b865bc45d5992f0d6e7f286af5277c9c9e3be0d9e44b61",
+      "name": "Neopolitan Deluxe",
+      "description": "Absolutely everything? I bet that would cost a pretty penny.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Napolitan Mewah",
+      "targetDescription": "Pakai semua tambahan? Pasti mahal sekali harganya.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/NitroCoffee",
+      "sha256": "b7db6eeb1d517306dc3f6e0455b71c67da8b51d3663c0b7eef593e518f3f0021",
+      "name": "Mug of Nitro Coffee",
+      "description": "Gives you a short turbo boost!\n(Thanks to Remedy for the icon)",
+      "targetName": "Secangkir Kopi Nitro",
+      "targetDescription": "Memberimu dorongan turbo sebentar!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/Objection",
+      "sha256": "92ca6e7b2caee53f0b19c4018f453ce230d226c14b8364a92fdc05bbe164b168",
+      "name": "Objection!",
+      "description": "Interject with style!",
+      "targetName": "Keberatan!",
+      "targetDescription": "Potong pembicaraan dengan gaya!"
+    },
+    {
+      "id": "Consumable/PisChipCone",
+      "sha256": "f29a7ed650318b1c9343b0a4f787c76a884dea17750a664892673a49ee0a8d41",
+      "name": "Pistachio Choc Chip Ice Cream Cone",
+      "description": "A lot of things are better with chocolate chips added to them, and this is no exception.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Pistacio dengan Butiran Cokelat",
+      "targetDescription": "Banyak hal lebih enak kalau ditambahi butiran cokelat, termasuk yang ini.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/PisCone",
+      "sha256": "267664873b71e06991d49caa2bf99207b8a1f9464f4f725ef62b191d1ac98650",
+      "name": "Pistachio Ice Cream Cone",
+      "description": "Apparently a species called 'Americans' love this green, nutty flavour.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Pistacio dalam Cone",
+      "targetDescription": "Konon ada spesies bernama “orang Amerika” yang menyukai es krim hijau rasa kacang ini.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/PizzaSlice",
+      "sha256": "28bf360760929ed021da83eef9f4442c4d6fd8ed1764fc5eeaee262fd8fc5232",
+      "name": "A slice of takeaway Pizza",
+      "description": "The magical nature of this pizza allows it to have pineapple on it, but only if you want it to.\n(Thanks to Tea for the icon)",
+      "targetName": "Sepotong Piza Bawa Pulang",
+      "targetDescription": "Berkat sihirnya, piza ini bisa diberi nanas, tapi hanya kalau kamu mau.\n(Terima kasih kepada Tea atas ikonnya)"
+    },
+    {
+      "id": "Consumable/RainbowFurDye",
+      "sha256": "edcf851457801a4c87a592d5893873be29dbe9bfc7823eb867185fec0d8f194c",
+      "name": "Kae's Rainbow Fur Dye",
+      "description": "Does this make your fur invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Pewarna Bulu Pelangi dari Kae",
+      "targetDescription": "Apa ini membuat bulumu kebal? Aku tidak mau menyentuhnya untuk mencari tahu!\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "Consumable/RainbowHairDye",
+      "sha256": "0990e464e312ecbb086228be6e5e2c234dbcb39bba0412c215376c28531ea27b",
+      "name": "Kae's Rainbow Hair Dye",
+      "description": "Does this make your hair invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Pewarna Rambut Pelangi dari Kae",
+      "targetDescription": "Apa ini membuat rambutmu kebal? Aku tidak mau menyentuhnya untuk mencari tahu!\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "Consumable/RainbowMiscDye",
+      "sha256": "fa48f065ba62aa75068377c46f57356d274c7ac1732d899650db2552fe070b71",
+      "name": "Kae's Rainbow Misc Dye",
+      "description": "Does this make your misc parts invincible? I'm not touching them to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Pewarna Pelangi Kae untuk Bagian Tubuh Lain",
+      "targetDescription": "Apa ini juga membuat bagian tubuh lainnya kebal? Aku tidak mau menyentuhnya untuk mencari tahu!\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "Consumable/RockCake",
+      "sha256": "66cd0d5b87df9c2bd0895884098de634614c44d85fadad740091a854396e41b5",
+      "name": "Dwarven Rock Cake",
+      "description": "Ouch! Only for dwarf consumption.\n(Created by SaucyGoblin)",
+      "targetName": "Kue Batu Kurcaci",
+      "targetDescription": "Aduh! Hanya boleh dimakan kurcaci.\n(Dibuat oleh SaucyGoblin)"
+    },
+    {
+      "id": "Consumable/ShrbCone",
+      "sha256": "c1c13b6b16c163d43bb524617aad39eb76378a978f5c9449058c6d3588375ff4",
+      "name": "Sherbet Ice Cream Cone",
+      "description": "What's with that sour look on your face?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Serbat dalam Cone",
+      "targetDescription": "Kenapa mukamu masam begitu?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/SlipOverBackwards",
+      "sha256": "3a403c7c3360036687cd46098c68466e0d68846bab480792dbcb54b287cf1d89",
+      "name": "Wet Floor Sign (Slip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Rambu “Lantai Basah” (Terpeleset)",
+      "targetDescription": "Pernah mengalami kecelakaan yang bukan salahmu?\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/SlipOverForwards",
+      "sha256": "2f8bc781b77a411db819fa2323d4c64fbf2ddb172ca57527a70d289ee03868d6",
+      "name": "Wet Floor Sign (Trip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Rambu “Lantai Basah” (Tersandung)",
+      "targetDescription": "Pernah mengalami kecelakaan yang bukan salahmu?\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/SmokeBomb",
+      "sha256": "87ddded17f8ba4d346f551610ac7ac0db2e4f75b8e246b5633c308090e305f83",
+      "name": "Smoke Bomb",
+      "description": "The perfect getaway tool!\n(Thanks to Remedy for the icon)",
+      "targetName": "Bom Asap",
+      "targetDescription": "Alat yang sempurna untuk kabur!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/SpinTheBottle",
+      "sha256": "ed2c90b56e9e59aa091d1431ef6e3422202e4a492a091221b2aa364464d0d6eb",
+      "name": "Bottle of Spin",
+      "description": "Made of daring truths and truthful dares.\n(Thanks to Remedy for the icon)",
+      "targetName": "Sebotol Putaran",
+      "targetDescription": "Terbuat dari pengakuan yang berani dan tantangan yang jujur.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/SpringLatte",
+      "sha256": "3850a651838fe74f3450fec03d3309aaada52138ec83e83caf26ea66f183bc5e",
+      "name": "Spring Latte",
+      "description": "Very briefly puts a big spring in your step, mind the ceiling!\n(Thanks to Remedy for the icon)",
+      "targetName": "Late Peloncat",
+      "targetDescription": "Membuatmu melompat lebih tinggi sesaat. Awas langit-langit!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraChipCone",
+      "sha256": "b87022502ad89660f940f1f91c8085cf23108fa2a8052970e61dbf9bfd33e2e7",
+      "name": "Strawberry Choc Chip Ice Cream Cone",
+      "description": "Putting all these ice cream custom items together has made me crave ice cream something fierce, unfortunately it's nearly 3am.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Stroberi dengan Butiran Cokelat",
+      "targetDescription": "Setelah membuat semua es krim khusus ini, aku jadi ngidam es krim. Sayang, sudah hampir pukul tiga pagi.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraCone",
+      "sha256": "1ad0a025239a13af00eb85238080acfccbf01b773f9744636be1ff3b4c7de25a",
+      "name": "Strawberry Ice Cream Cone",
+      "description": "If you're a little lad who loves berries and cream, this one's for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Stroberi dalam Cone",
+      "targetDescription": "Kalau kamu suka beri dan krim seperti bocah di iklan itu, yang ini buat kamu.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraFla",
+      "sha256": "7a6ebbfea5c7deb0c48c6d0e558df098b7bed960cd7cf73d4c44d636dd08eb40",
+      "name": "Strawb Softserve w/ Flake",
+      "description": "Do you eat the Flake with the ice cream, or save it for last?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Stroberi dengan Flake",
+      "targetDescription": "Flake-nya kamu makan bareng es krim atau disimpan untuk terakhir?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraFlaSpr",
+      "sha256": "4bed05d3219f5a6a947f9e5c812b1757f29194a3d2be714b5e32ae92fab234ca",
+      "name": "Strawb w/ Flake & Sprinkles",
+      "description": "You'll feel like sweet shop royalty with this one.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Stroberi dengan Flake dan Taburan",
+      "targetDescription": "Es krim ini membuatmu merasa seperti bangsawan toko manisan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraSS",
+      "sha256": "ed0ddf24385e187e23f819506da375b66ae43715b334f51565a267a292867948",
+      "name": "Strawberry Softserve",
+      "description": "Tastes like strawberry laces.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Stroberi",
+      "targetDescription": "Rasanya seperti permen tali stroberi.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StraSSSpr",
+      "sha256": "a3a51ac149021280a662308b95d3b754f7774da4472e99d4606f4d04a72fd2bf",
+      "name": "Strawb Softserve w/ Sprinkles",
+      "description": "Contains natural and artificial sweeteners, because strawberry clearly wasn't sweet enough already.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Stroberi dengan Taburan",
+      "targetDescription": "Mengandung pemanis alami dan buatan, karena rupanya stroberi belum cukup manis.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/StuckInPlace",
+      "sha256": "0005c9ec25005738b9d27ae771115e0c13f4545db78a039e254751164cf3e98c",
+      "name": "Immovable Object Gummy",
+      "description": "They really make you have to stop and savour them.\n(Thanks to Remedy for the icon)",
+      "targetName": "Permen Kenyal Tak Tergoyahkan",
+      "targetDescription": "Bikin kamu benar-benar harus berhenti sejenak untuk menikmatinya.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/UntexTonic",
+      "sha256": "f86032160847fe7fb1fcd2310f338ea2e2303ae05678a020af785964c14e6776",
+      "name": "Untextured Tonic",
+      "description": "Why does Sally have all those kegs of this?\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Tonik Tanpa Tekstur",
+      "targetDescription": "Untuk apa Sally menyimpan bertong-tong minuman ini?\nMinuman ini akan membuatmu merasa hampa.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanChipCone",
+      "sha256": "a15f974dd22fd7934c584eafb9c3aa8564c1cd12152e4a04e5cb3f02a674d475",
+      "name": "Vanilla Choc Chip Ice Cream Cone",
+      "description": "If you're lucky, they might actually be brownie chunks.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Vanila dengan Butiran Cokelat",
+      "targetDescription": "Kalau beruntung, mungkin itu potongan brownies sungguhan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanChoSS",
+      "sha256": "7199e0933cf35a0ee237fff439b6270aeb2151cf9ea3a119fd25c908e0189da5",
+      "name": "Van & Choc Softserve",
+      "description": "The perfect combination.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Vanila dan Cokelat",
+      "targetDescription": "Kombinasi sempurna.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanChoSSFla",
+      "sha256": "b8bcd2e9ca5ef8715f4c7688743a88044d19ae56dfa8429bcb508b573aae72ed",
+      "name": "Van & Choc w/ Flake",
+      "description": "Perfection for your pocket money.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Cokelat dengan Flake",
+      "targetDescription": "Rasa sempurna seharga uang jajan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanChoSSSpr",
+      "sha256": "5482e29ff9bacc68cc083be7c7ae194284d52a8300bc3bf099ec15ab4389c292",
+      "name": "Van & Choc w/ Sprinkles",
+      "description": "Hard to believe adding sprinkles adds that much to the price, good thing it's free for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Cokelat dengan Taburan",
+      "targetDescription": "Sulit dipercaya taburan bisa menaikkan harga sebanyak itu. Untungnya kamu dapat gratis.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanChoSSSprFla",
+      "sha256": "128d7aee4595d9e5af7592beebdab9d35fe48fd5ddae25d1318da68122442826",
+      "name": "Van & Choc Deluxe",
+      "description": "No expense was spared for this chocolate fix.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Cokelat Mewah",
+      "targetDescription": "Demi memuaskan hasrat makan cokelat, biaya berapa pun dikeluarkan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanCone",
+      "sha256": "9ba9f079a1ca732569464c2806009d46ddd402f86146f4314b4b9641f68f8d81",
+      "name": "Vanilla Ice Cream Cone",
+      "description": "Made with 'cornish' ice cream from a made up sounding place called 'Cornwall'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dalam Cone",
+      "targetDescription": "Dibuat dari es krim “Cornish”, dari tempat bernama “Cornwall” yang kedengaran seperti nama karangan.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanFlaSpr",
+      "sha256": "7d8811bab64b3db586ce437be32c953a69b1c36a4c8a4553dfe8a3d01b094f0b",
+      "name": "99p Flake w/ Sprinkles",
+      "description": "Ooh, with the sprinkles on top?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Cone Flake 99 Peni dengan Taburan",
+      "targetDescription": "Wah, ada taburannya juga?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanSS",
+      "sha256": "f8c288e78099ebc94e436b3d626a2c7a42df4da6decaea4e88a31732bb8c75c2",
+      "name": "Vanilla Softserve",
+      "description": "How much of this stuff gets dispensed every day do you think?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Vanila",
+      "targetDescription": "Menurutmu, berapa banyak es krim yang keluar dari mesin itu setiap hari?\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanSSSpr",
+      "sha256": "10b0fba3fef1b49ddef82f40529558c661e2385056ed0e94df780b2bd8fc46a3",
+      "name": "Vanilla Softserve w/ Sprinkles",
+      "description": "Sometimes they go by the name 'Hundreds and Thousands'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Vanila dengan Taburan",
+      "targetDescription": "Taburan ini kadang disebut “ratusan dan ribuan”.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanStraSS",
+      "sha256": "31a4cb2a23073416e94defce37c5935f72403a07490870ba5c80e0594c8fd32e",
+      "name": "Van & Strawb Softserve",
+      "description": "Like strawberries dipped in cream, but way colder.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Lembut Vanila dan Stroberi",
+      "targetDescription": "Seperti stroberi yang dicelup ke dalam krim, tapi jauh lebih dingin.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanStraSSFla",
+      "sha256": "c018bf43b722939f94880ee63fa16f069d888b3c34e5826776065f40f5f3d8df",
+      "name": "Strawb w/ Flake",
+      "description": "Maybe you've had chocolate dipped strawberries before, now we're turning the tables.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Stroberi dengan Flake",
+      "targetDescription": "Mungkin kamu pernah makan stroberi celup cokelat. Kali ini kita balik.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanStraSSSpr",
+      "sha256": "6b78110fba697b815e3c27b68c079fec87a471102d4ebc12bcd545150f4c7235",
+      "name": "Van & Strawb w/ Sprinkles",
+      "description": "You don't want too many sprinkles or else half of them will be on the floor by the time you take your first bite!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Stroberi dengan Taburan",
+      "targetDescription": "Jangan terlalu banyak taburannya, nanti separuh sudah jatuh ke lantai sebelum kamu sempat mencicipi!\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/VanStraSSSprFla",
+      "sha256": "badc52ee502d9e3430cd00f5969174f23b964de3035d5002e27244515dd6c713",
+      "name": "Van & Strawb Deluxe",
+      "description": "Made using only the finest competitively priced ingredients.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Es Krim Vanila dan Stroberi Mewah",
+      "targetDescription": "Hanya dibuat dari bahan terbaik dengan harga bersaing.\nKalau dimakan terlalu cepat, dinginnya bikin kepala nyeri!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Consumable/WorcestershireSauce",
+      "sha256": "fd75ac332ae2439f62d96aaf6b231a274e3b2c95acf04029bc45b2c126b2735e",
+      "name": "Worcestershire Sauce",
+      "description": "Warsheshersh... Werchesters Shire... Wurshish- AWW FORGET IT!\n(Created by Remedy)",
+      "targetName": "Saus Worcestershire",
+      "targetDescription": "Warsyersyer… Wercesyter Syair… Wursyis… AH, SUDAHLAH!\n(Dibuat oleh Remedy)"
+    },
+    {
+      "id": "Dye/Homebrewery_Dye_Test",
+      "sha256": "5cc305040a12ad1d3fd17ff3172044e84f5b7d482833ad383656084c1cd7a0f8",
+      "name": "TEST Dye",
+      "description": "A vial of homebrewed TEST dye. Use it to make your gear dye color TEST???",
+      "targetName": "Pewarna UJI",
+      "targetDescription": "Sebotol kecil pewarna UJI buatan sendiri. Pakai untuk mewarnai perlengkapanmu dengan warna UJI???"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Pink",
+      "sha256": "75cfa3dafa6ac0e1bbbf143078f5a326378341144f1ceeadb296eaabf0323e1d",
+      "name": "Pink Dye",
+      "description": "Jaytwoster's finetuned pink dye. Use it to make your gear dye color pink.",
+      "targetName": "Pewarna Merah Muda",
+      "targetDescription": "Pewarna merah muda yang diracik dengan cermat oleh Jaytwoster. Pakai untuk mewarnai perlengkapanmu menjadi merah muda."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Purple",
+      "sha256": "d22c458a520bf312017ed7195ae36d2cba5e633d77b5a5668b4eee8a206224dd",
+      "name": "Purple Dye",
+      "description": "A vial of homebrewed Purple dye. Use it to make your gear dye color Purple. Strangely, you have the urge to stuff children in Animatronic suits...",
+      "targetName": "Pewarna Ungu",
+      "targetDescription": "Sebotol kecil pewarna ungu buatan sendiri. Pakai untuk mewarnai perlengkapanmu menjadi ungu. Entah kenapa, kamu jadi ingin memasukkan anak-anak ke dalam kostum animatronik…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Teal",
+      "sha256": "1085794537ef04f460fce7ebdfb6c16bc930aff00ded29aea1d869dff3c880a0",
+      "name": "Teal Dye",
+      "description": "Jaytwoster's homebrewed Teal dye. Use it to make your gear dye color Teal.",
+      "targetName": "Pewarna Hijau Kebiruan",
+      "targetDescription": "Pewarna hijau kebiruan buatan Jaytwoster. Pakai untuk mewarnai perlengkapanmu menjadi hijau kebiruan."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Violet",
+      "sha256": "89e97423f284e441c187d372e05a508b170cfab1aa7e05716545b33dab4d2116",
+      "name": "Violet Dye",
+      "description": "A vial of homebrewed Violet dye. Use it to make your gear dye color Violet. You suddenly feel like royalty...",
+      "targetName": "Pewarna Violet",
+      "targetDescription": "Sebotol kecil pewarna violet buatan sendiri. Pakai untuk mewarnai perlengkapanmu menjadi violet. Tiba-tiba kamu merasa seperti keluarga kerajaan…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Yellow",
+      "sha256": "9672bbf73c6b6cad100838ea0768f613fc5fbe1c78d6740a8006e4e6ca16cb7a",
+      "name": "Yellow Dye",
+      "description": "A vial of homebrewed Yellow dye. Use it to make your gear dye color Yellow. You feel electrifying!",
+      "targetName": "Pewarna Kuning",
+      "targetDescription": "Sebotol kecil pewarna kuning buatan sendiri. Pakai untuk mewarnai perlengkapanmu menjadi kuning. Rasanya kamu bisa menyetrum orang!"
+    },
+    {
+      "id": "Dye/Mad_Milk",
+      "sha256": "a1033e860140ff641ee0d618a7e3d4f2ce9bc9f09b46218e7fa6612248c306b9",
+      "name": "Mad Milk",
+      "description": "A jar of what seems to be milk",
+      "targetName": "Susu Gila",
+      "targetDescription": "Setoples cairan yang kelihatannya seperti susu"
+    },
+    {
+      "id": "Dye/Zoé_Jarate_Dye",
+      "sha256": "85e0f3c60a016bc0033285380c1458e023bd520d7b1d0760474a9d38852b8367",
+      "name": "Jarate",
+      "description": "eww is this just a jar of piss?",
+      "targetName": "Jarate",
+      "targetDescription": "ih, ini cuma setoples kencing?"
+    },
+    {
+      "id": "Dye/blackdye",
+      "sha256": "d22d6137e0a6691d6db59e277b3ab8c0b53e40283d0c6e937558eca4be690445",
+      "name": "Black Dye",
+      "description": "A vial of homebrewed black dye. Use it to make your gear dye color black.",
+      "targetName": "Pewarna Hitam",
+      "targetDescription": "Sebotol kecil pewarna hitam buatan sendiri. Pakai untuk mewarnai perlengkapanmu menjadi hitam."
+    },
+    {
+      "id": "Dye/flashbangdye",
+      "sha256": "77aa4530c28610a451836963e86b9fa2c6f6a25563c49acdfecdf9f8220467d5",
+      "name": "Flashbang Dye",
+      "description": "fucken eyes WHY",
+      "targetName": "Pewarna Granat Kilat",
+      "targetDescription": "sial mataku KENAPA"
+    },
+    {
+      "id": "Dye/voiddye",
+      "sha256": "092882b85e221789a251ea8d8eb633cbe20584fe63765d1f83b8538ec197b313",
+      "name": "Void Dye",
+      "description": "goodbye textures",
+      "targetName": "Pewarna Kehampaan",
+      "targetDescription": "selamat tinggal, tekstur"
+    },
+    {
+      "id": "Helm/BunhostEars",
+      "sha256": "8561789a4ae4423691394354fc8746e5ab6d7cc3e5655aa90bfe3cd29ca33b3f",
+      "name": "Bunhost Ears",
+      "description": "What kind of bunny suit doesn't have the ears?\nMesh by SaucyGoblin. Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Telinga Kelinci Bunhost",
+      "targetDescription": "Mana ada kostum kelinci tanpa telinga?\nModel oleh SaucyGoblin. Tekstur oleh Cowpy, ikon oleh Remedy."
+    },
+    {
+      "id": "Helm/Catman_Cheater'sLament",
+      "sha256": "de8d8c33aa7d8f7129a8ed0ba5c3ccdea749c60843c578f20c2ef857bf8444cc",
+      "name": "Cheater's Lament",
+      "description": "Though some would stop at nothing to achieve hats, you remained resolute and incorruptible in your quest for head decorations. For that, you have been rewarded.",
+      "targetName": "Ratapan Si Curang",
+      "targetDescription": "Ada yang rela berbuat apa saja demi mendapat topi. Kamu tetap teguh dan jujur dalam mencari hiasan kepala. Ini hadiah untukmu."
+    },
+    {
+      "id": "Helm/ConeOfShame",
+      "sha256": "e3991e519774f0fc647cb69d607f2f75dd65885be900e92b2ad78ff584f406df",
+      "name": "Cone of Shame",
+      "description": "Proof that we have the technology, now let's work on the aesthetics!",
+      "targetName": "Corong Malu",
+      "targetDescription": "Bukti bahwa kita sudah punya teknologinya. Sekarang tinggal membenahi tampilannya!"
+    },
+    {
+      "id": "Helm/Kiruex_DoYourPlumes",
+      "sha256": "81189cb15c4dd3426910941833f278b92f0922c7a492ddc5364ab9649837c4f5",
+      "name": "Hairpin",
+      "description": "A quick and cheap disguise, might not always work.\nContributed by Kiruex.",
+      "targetName": "Jepit Rambut",
+      "targetDescription": "Penyamaran yang cepat dan murah. Belum tentu selalu berhasil.\nSumbangan dari Kiruex."
+    },
+    {
+      "id": "Leggings/SaucyGoblin_MeatOutfitLeggings",
+      "sha256": "2298c3ba64912065afd2830040682f3182b20a6c2e40e0f054df8383d2204674",
+      "name": "Meat's Greaves",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Pelindung Betis Meat",
+      "targetDescription": "Memusatkan perhatian padamu agar serangan mengenai kamu, bukan rekanmu.\nDibuat oleh SaucyGoblin."
+    },
+    {
+      "id": "Shield/SaucyGoblin_MeatShield",
+      "sha256": "17e208968837f27370f2636342b1e7f77da142df3bca8964ca8f275b806a2e76",
+      "name": "Meat's (lack of) Shield",
+      "description": "'If I blocked the damage I wouldn't\nbe taking it, would I?' - Meat",
+      "targetName": "Perisai Meat (yang Tidak Ada)",
+      "targetDescription": "“Kalau kutangkis serangannya,\nbukan aku yang kena, kan?” — Meat"
+    },
+    {
+      "id": "TradeItem/AABattery",
+      "sha256": "6af0a2fa98063575dddb9853a1137bcd256f67acc12edc5fd3850257ae4e6b31",
+      "name": "AA Battery",
+      "description": "Pink Poons seem to love these, and never stop going on about how much longer they can last than others.\n(Thanks to Remedy for the icon)",
+      "targetName": "Baterai AA",
+      "targetDescription": "Poon merah muda rupanya suka sekali dengan baterai ini. Mereka terus membual kalau bisa bertahan jauh lebih lama dengan baterai ini daripada yang lain.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/CanOfWorms",
+      "sha256": "4499953ab8625a797555432069b3976f4776e476fd2f7d0ace97469a9009b280",
+      "name": "Can of Worms",
+      "description": "No point opening it, they're not the fishing kind.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kaleng Cacing",
+      "targetDescription": "Percuma dibuka. Ini bukan cacing umpan pancing.\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/CarBattery",
+      "sha256": "c1a2a5709bd0f692f9a6ed03b2c413ed5fffc4303651ec1092ce64221cbec872",
+      "name": "Car Battery (12V)",
+      "description": "It yearns for the ocean.\n(Thanks to Remedy for the icon)",
+      "targetName": "Aki Mobil (12 V)",
+      "targetDescription": "Ia merindukan lautan.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/CardboardBox",
+      "sha256": "5aa5e0b9cf571762fdce1951f39a434d885205c9689cf8b33f5347fdd2e23249",
+      "name": "Cardboard Box (Empty)",
+      "description": "We have it on good authority that cats and snakes love these.\n(Thanks to Tea for the icon)",
+      "targetName": "Kotak Kardus (Kosong)",
+      "targetDescription": "Menurut sumber tepercaya, kucing dan ular suka sekali benda ini.\n(Terima kasih kepada Tea atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/Croissant",
+      "sha256": "3128c7e6235f97b759fc69432bc8251aad83608e4047ae8dafbf32d0de8ee7c4",
+      "name": "Croissant (Reaction)",
+      "description": "We have Chika to thank for this lifetime supply of reactionary all-butter croissants.\n(Icon is literally the emote from Discord)",
+      "targetName": "Kroisan (Reaksi)",
+      "targetDescription": "Berkat Chika, kita punya stok kroisan mentega untuk bereaksi terhadap apa saja seumur hidup.\n(Ikonnya diambil langsung dari emoji Discord)"
+    },
+    {
+      "id": "TradeItem/EstusFlask",
+      "sha256": "7e554e05603113046fd44be3559b91d0e88a4bffe8ffc55c53bc5667d13e362a",
+      "name": "Estus Flask",
+      "description": "Chosen Undead chug these like it's the nectar of life. Won't do anything for you though, you're very much alive.\n(Thanks to Remedy for the icon)",
+      "targetName": "Labu Estus",
+      "targetDescription": "Para Mayat Hidup Terpilih menenggaknya seperti nektar kehidupan. Tidak ada efeknya bagimu, kamu masih hidup segar bugar.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/ExpensiveVase",
+      "sha256": "1b7061862db6a238e4d1489b96aedfd9e435db89fa00601b9d7fa00395f90660",
+      "name": "Expensive Vase",
+      "description": "You wouldn't believe how valuable this was to the people we got it from, don't drop it!\n(Thanks to Remedy for the icon)",
+      "targetName": "Vas Mahal",
+      "targetDescription": "Kamu tidak akan menyangka betapa berharganya vas ini bagi pemilik sebelumnya. Jangan sampai jatuh!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/HDTV",
+      "sha256": "2051c2002e013f6c1d0614a1255cf862c05162b04cb7af47b98fd84ff76597d6",
+      "name": "JG 42\" HDTV",
+      "description": "SRP: $599. Now $489.\nIt's Christmas in July!\n(Thanks to Remedy for the icon)",
+      "targetName": "HDTV JG 42 Inci",
+      "targetDescription": "Harga eceran yang disarankan: $599. Kini $489.\nNatal datang bulan Juli!\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/JokerCard",
+      "sha256": "8e274b16675c6e8bca238f8d1601cc5f5ac28e6da3ce7ac3bf12c8f85c6fbe23",
+      "name": "Joker (Playing Card)",
+      "description": "It won't help you win that next ante.\n(Thanks to Remedy for the icon)",
+      "targetName": "Joker (Kartu Remi)",
+      "targetDescription": "Kartu ini tidak akan membantumu memenangi taruhan berikutnya.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/LuckyHorseshoe",
+      "sha256": "3c12f6427dc6810f02b2de2a5c6e330fdf00949371470706a40a36bbaf1c6161",
+      "name": "Lucky Horseshoe",
+      "description": "'Lucky', the same could not be said about the rest of the horse.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Tapal Kuda Keberuntungan",
+      "targetDescription": "“Beruntung”. Selebihnya, si kuda jelas tidak seberuntung itu.\n(Terima kasih kepada SaucyGoblin atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/ManaPotion",
+      "sha256": "ebc0f4f39d41427b25d14045e1ef83bce9710b8ee74fa38b3ca76689dadb1153",
+      "name": "Mana Potion",
+      "description": "The label on the neck of the bottle says it recovers 100 Mana, on the other side it says 'PROP'.\n(Thanks to Remedy for the icon)",
+      "targetName": "Ramuan Mana",
+      "targetDescription": "Label di leher botolnya bilang ramuan ini memulihkan 100 Mana. Di baliknya tertulis “PROPERTI PANGGUNG”.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "TradeItem/ScrapMetal",
+      "sha256": "4733dde7d3eb541ddafc158ac4c08c83da56adf1e911bce4bb80b125096eb49a",
+      "name": "Scrap Metal",
+      "description": "Stout Shako for two Refined?",
+      "targetName": "Logam Rongsok",
+      "targetDescription": "Satu Stout Shako ditukar dengan dua Logam Olahan?"
+    },
+    {
+      "id": "Weapon/Catman_InvisKatars",
+      "sha256": "4b163b031bbdd078591ae9d82b2a9224414f1c7d6207e8391c4311cda6437133",
+      "name": "The Emperor's New Fists",
+      "description": "The most beautiful pair of pugilist's arms you will never see.\n(Thanks to Remedy for the icon)",
+      "targetName": "Tinju Baru Kaisar",
+      "targetDescription": "Sepasang lengan petinju terindah yang tidak akan pernah kamu lihat.\n(Terima kasih kepada Remedy atas ikonnya)"
+    },
+    {
+      "id": "Weapon/Saxxy",
+      "sha256": "891bbadab5d2ab99fc620ea033947d37ebad5d13408f17399f5079569aefb7b7",
+      "name": "Strange Saxxy",
+      "description": "<color=#756B5E>Strange Award - Kills: 99</color>\n<color=#99CCFF>Imbued with an ancient power</color>\n(From WilsonHough as a thanks for Catman)",
+      "targetName": "Saxxy Aneh",
+      "targetDescription": "<color=#756B5E>Penghargaan Aneh - Jumlah Bunuhan: 99</color>\n<color=#99CCFF>Dijiwai kekuatan kuno</color>\n(Dari WilsonHough sebagai ucapan terima kasih untuk Catman)"
+    },
+    {
+      "id": "Weapon/WolfKann_FryingPanPort",
+      "sha256": "49bf8ee931544e00c76386e1f4411c87d55e5d8e0af498b4dd6ead8a6322e3dd",
+      "name": "Frying Pan",
+      "description": "<color=#756B5E>Level 5 Frying Pan</color>\nCLANG! CLANG! CLANG! CLANG!\n(Thanks to WolfKann for porting the mesh and texture.)",
+      "targetName": "Wajan",
+      "targetDescription": "<color=#756B5E>Wajan Tingkat 5</color>\nTRANG! TRANG! TRANG! TRANG!\n(Terima kasih kepada WolfKann yang telah memindahkan model dan teksturnya.)"
+    }
+  ],
+  "strings": {
+    "ui": [
+      {
+        "source": "Thank you for using Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRemember: don't store custom items!\r\nClose: 'T' | Ctrl+P to open HB Phone!",
+        "locations": [
+          1879
+        ],
+        "target": "Terima kasih telah memakai Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nIngat, jangan masukkan barang dari mod ke penyimpanan!\r\nTutup: 'T' | Buka Telepon HB: Ctrl+P"
+      },
+      {
+        "source": "HB - Nudging you out of terrain.",
+        "locations": [
+          3501
+        ],
+        "target": "HB: Mendorongmu keluar dari medan."
+      },
+      {
+        "source": "& Knuckles",
+        "locations": [
+          3530
+        ],
+        "target": "dan Knuckles"
+      },
+      {
+        "source": "& Homebrewery 4.7.13",
+        "locations": [
+          3530
+        ],
+        "target": "dan Homebrewery 4.7.13"
+      },
+      {
+        "source": "Un-Dye...",
+        "locations": [
+          4286
+        ],
+        "target": "Hapus Warna…"
+      },
+      {
+        "source": "All Gear",
+        "locations": [
+          4299,
+          4397
+        ],
+        "target": "Semua Perlengkapan"
+      },
+      {
+        "source": "Helm",
+        "locations": [
+          4313
+        ],
+        "target": "Helm"
+      },
+      {
+        "source": "Cape",
+        "locations": [
+          4327
+        ],
+        "target": "Jubah"
+      },
+      {
+        "source": "Chest",
+        "locations": [
+          4341
+        ],
+        "target": "Pelindung Dada"
+      },
+      {
+        "source": "Legs",
+        "locations": [
+          4355
+        ],
+        "target": "Celana"
+      },
+      {
+        "source": "Eyes",
+        "locations": [
+          4369
+        ],
+        "target": "Mata"
+      },
+      {
+        "source": "Mouth",
+        "locations": [
+          4383
+        ],
+        "target": "Mulut"
+      },
+      {
+        "source": "Just Helm",
+        "locations": [
+          4411
+        ],
+        "target": "Hanya Helm"
+      },
+      {
+        "source": "Just Cape",
+        "locations": [
+          4425
+        ],
+        "target": "Hanya Jubah"
+      },
+      {
+        "source": "Just Chest",
+        "locations": [
+          4439
+        ],
+        "target": "Hanya Pelindung Dada"
+      },
+      {
+        "source": "Just Legs",
+        "locations": [
+          4453
+        ],
+        "target": "Hanya Celana"
+      },
+      {
+        "source": "Dye Eyes?",
+        "locations": [
+          4467
+        ],
+        "target": "Warnai Mata?"
+      },
+      {
+        "source": "Dye Mouth?",
+        "locations": [
+          4481
+        ],
+        "target": "Warnai Mulut?"
+      },
+      {
+        "source": "Show Off",
+        "locations": [
+          4495
+        ],
+        "target": "Pamerkan"
+      },
+      {
+        "source": "Too Full to Eat",
+        "locations": [
+          5670
+        ],
+        "target": "Kamu Terlalu Kenyang untuk Makan"
+      },
+      {
+        "source": "Hgamblingery?",
+        "locations": [
+          8839
+        ],
+        "target": "Toko judi?"
+      },
+      {
+        "source": "Homebrewery?",
+        "locations": [
+          8839
+        ],
+        "target": "Toko Homebrewery?"
+      },
+      {
+        "source": "All Items",
+        "locations": [
+          8863
+        ],
+        "target": "Semua Barang"
+      },
+      {
+        "source": "Thanks!",
+        "locations": [
+          8909
+        ],
+        "target": "Terima kasih!"
+      },
+      {
+        "source": "Next Page ->",
+        "locations": [
+          8915
+        ],
+        "target": "Halaman Berikutnya ->"
+      },
+      {
+        "source": "<- Previous Page",
+        "locations": [
+          8921
+        ],
+        "target": "<- Halaman Sebelumnya"
+      },
+      {
+        "source": "Next Source ->",
+        "locations": [
+          8927
+        ],
+        "target": "Sumber Berikutnya ->"
+      },
+      {
+        "source": "<- Previous Source",
+        "locations": [
+          8933
+        ],
+        "target": "<- Sumber Sebelumnya"
+      },
+      {
+        "source": "Homebrewery Phone",
+        "locations": [
+          9861
+        ],
+        "target": "Telepon Homebrewery"
+      },
+      {
+        "source": "Exit",
+        "locations": [
+          9874,
+          9878,
+          9905,
+          9909
+        ],
+        "target": "Keluar"
+      },
+      {
+        "source": "Vanity Mirror",
+        "locations": [
+          9914,
+          9918
+        ],
+        "target": "Cermin Ilusi"
+      },
+      {
+        "source": "Return",
+        "locations": [
+          9934,
+          9938,
+          9963,
+          9967,
+          9992,
+          9996,
+          10021,
+          10025
+        ],
+        "target": "Kembali"
+      },
+      {
+        "source": "World Portal",
+        "locations": [
+          9943,
+          9947
+        ],
+        "target": "Portal Dunia"
+      },
+      {
+        "source": "Storage",
+        "locations": [
+          9972,
+          9976
+        ],
+        "target": "Penyimpanan Barang"
+      },
+      {
+        "source": "Dungeon Portal",
+        "locations": [
+          10001,
+          10005
+        ],
+        "target": "Portal Ruang Bawah Tanah"
+      },
+      {
+        "source": "X: Vanilla",
+        "locations": [
+          21600,
+          22941
+        ],
+        "target": "X: Gim Dasar"
+      },
+      {
+        "source": "{0}: Vanilla",
+        "locations": [
+          21642,
+          22961
+        ],
+        "target": "{0}: Gim Dasar"
+      },
+      {
+        "source": "Condition Effects list is full",
+        "locations": [
+          22006
+        ],
+        "target": "Daftar efek status sudah penuh"
+      },
+      {
+        "source": "Condition is for Safe Zones Only",
+        "locations": [
+          22011
+        ],
+        "target": "Efek status hanya berlaku di Zona Aman"
+      },
+      {
+        "source": "HB Phone is rescuing you from the void!",
+        "locations": [
+          22726
+        ],
+        "target": "Telepon HB menyelamatkanmu dari kehampaan!"
+      },
+      {
+        "source": "<size=18>Previous: ",
+        "locations": [],
+        "target": "<size=18>Sebelumnya: "
+      },
+      {
+        "source": ".\r\nCurrent: ",
+        "locations": [],
+        "target": ".\r\nSaat ini: "
+      },
+      {
+        "source": ".\r\nNext: ",
+        "locations": [],
+        "target": ".\r\nBerikutnya: "
+      },
+      {
+        "source": "Small Mods",
+        "locations": [],
+        "target": "Mod Kecil"
+      },
+      {
+        "source": "Vanilla Items",
+        "locations": [],
+        "target": "Barang Gim Dasar"
+      },
+      {
+        "source": "Teaches the user ",
+        "locations": [],
+        "target": "Mengajarkan “"
+      },
+      {
+        "source": ", applying it to the general skillbook.",
+        "locations": [],
+        "target": "” dan menambahkannya ke buku keahlian umum."
+      }
+    ],
+    "phone": [
+      {
+        "source": "The Based Department",
+        "locations": [
+          "name"
+        ],
+        "target": "Departemen Anti-Basa-Basi"
+      },
+      {
+        "source": "You've reached The Based Department, how may we help you?",
+        "locations": [
+          "DiaIntroText"
+        ],
+        "target": "Anda terhubung dengan Departemen Anti-Basa-Basi. Ada yang bisa kami bantu?"
+      },
+      {
+        "source": "Wrong number...",
+        "locations": [
+          "SelIntroExitText"
+        ],
+        "target": "Salah sambung…"
+      },
+      {
+        "source": "Have a nice day and stay based!",
+        "locations": [
+          "DiaExitText"
+        ],
+        "target": "Semoga hari Anda menyenangkan. Tetap blak-blakan, ya!"
+      },
+      {
+        "source": "Anything else?",
+        "locations": [
+          "DiaMainText"
+        ],
+        "target": "Ada lagi?"
+      },
+      {
+        "source": "Catch you later!",
+        "locations": [
+          "SelExitText"
+        ],
+        "target": "Sampai jumpa!"
+      },
+      {
+        "source": "Business in the front...",
+        "locations": [
+          "SelVanityText"
+        ],
+        "target": "Bagian depannya rapi buat kerja…"
+      },
+      {
+        "source": "Abso-lutely!",
+        "locations": [
+          "DiaVanityText"
+        ],
+        "target": "Pas-ti!"
+      },
+      {
+        "source": "Actually, no...",
+        "locations": [
+          "SelVanityReturnText"
+        ],
+        "target": "Ah, tidak jadi…"
+      },
+      {
+        "source": "I gotta travel...",
+        "locations": [
+          "SelWPortalText"
+        ],
+        "target": "Aku harus pergi…"
+      },
+      {
+        "source": "Charging teleporter!",
+        "locations": [
+          "DiaWPortalText"
+        ],
+        "target": "Teleporter sedang kami isi dayanya!"
+      },
+      {
+        "source": "I left the stove on...",
+        "locations": [
+          "SelWPortalReturnText"
+        ],
+        "target": "Aku lupa mematikan kompor…"
+      },
+      {
+        "source": "Check my inventory...",
+        "locations": [
+          "SelStorageText"
+        ],
+        "target": "Aku mau cek barangku…"
+      },
+      {
+        "source": "Here's your things!",
+        "locations": [
+          "DiaStorageText"
+        ],
+        "target": "Ini barang-barang Anda!"
+      },
+      {
+        "source": "Got what I needed...",
+        "locations": [
+          "SelStorageReturnText"
+        ],
+        "target": "Sudah dapat yang kubutuhkan…"
+      },
+      {
+        "source": "I'm going in...",
+        "locations": [
+          "SelDPortalText"
+        ],
+        "target": "Aku masuk…"
+      },
+      {
+        "source": "Watch your back!",
+        "locations": [
+          "DiaDPortalText"
+        ],
+        "target": "Hati-hati di dalam!"
+      },
+      {
+        "source": "Wait a moment...",
+        "locations": [
+          "SelDPortalReturnText"
+        ],
+        "target": "Tunggu sebentar…"
+      }
+    ],
+    "config": [
+      {
+        "source": "Stiffness determines how wide of an angle the bone can deviate relative to the parent bone.",
+        "locations": [
+          19104
+        ],
+        "target": "Kekakuan menentukan sudut maksimum penyimpangan tulang dari tulang induknya."
+      },
+      {
+        "source": "Elasticity determines how fast the bone snaps back towards the original position.",
+        "locations": [
+          19105
+        ],
+        "target": "Elastisitas menentukan seberapa cepat tulang kembali ke posisi awal."
+      },
+      {
+        "source": "Damping determines how much velocity is lost when reaching the original position, a very low value will mean jiggling will last a long time.",
+        "locations": [
+          19106
+        ],
+        "target": "Peredaman menentukan seberapa banyak kecepatan berkurang saat tulang mencapai posisi awalnya. Pada nilai yang sangat rendah, goyangan bertahan lama."
+      },
+      {
+        "source": "Inert determines how resistant the bone is to moving away from the original position, the inertia.",
+        "locations": [
+          19107
+        ],
+        "target": "Inersia menentukan seberapa besar tulang menahan gerakan menjauhi posisi awal."
+      },
+      {
+        "source": "Set to true to enable the custom Jiggle settings. The defaults Homebrewery comes with are very silly!",
+        "locations": [
+          19114
+        ],
+        "target": "Atur ke true untuk mengaktifkan pengaturan goyangan khusus. Nilai bawaan Homebrewery konyol sekali!"
+      },
+      {
+        "source": "Homebrewery's log output level:\r\n-1 cancels all logs.\r\n0 shows everything - the higher levels exclude the previous levels.\r\n1 for Debug level logs (Not printed in console by default BIE settings).\r\n2 for Messages.\r\n3 for Cautions.\r\n4 for Warnings.",
+        "locations": [
+          19184
+        ],
+        "target": "Tingkat pencatatan log Homebrewery:\r\n-1 menonaktifkan pencatatan log.\r\n0 menampilkan semuanya. Tingkat yang lebih tinggi menampilkan lebih sedikit kategori.\r\n1 menampilkan pesan debug, pesan biasa, peringatan, dan galat. Secara bawaan, BepInEx tidak menampilkan pesan debug di konsol.\r\n2 menampilkan pesan biasa, peringatan, dan galat.\r\n3 menampilkan peringatan dan galat.\r\n4 hanya menampilkan galat."
+      },
+      {
+        "source": "This setting lets you customise where HB will output to when using chat commands, you can have it output to the chatbox, the logic message feed (bottom left corner of the screen) and the Bepin console.",
+        "locations": [
+          19186
+        ],
+        "target": "Pilih tempat balasan perintah obrolan Homebrewery ditampilkan. Balasan bisa muncul bersamaan di kotak obrolan, aliran pesan gim di kiri bawah, dan konsol BepInEx."
+      },
+      {
+        "source": "This config value caches what the Texture Filtering setting was set to last time it was changed so that HB doesn't need to wait for the settings to load.\r\n0 stands for Point filtering, which the game labels as 'Nearest (Crunchy).'\r\n1 stands for Bilinear, which the game labels as 'Bilnear (Smooth)', but IMO they should call it 'Blurry as fuck'.",
+        "locations": [
+          19188
+        ],
+        "target": "Mengingat nilai terakhir “Penyaringan Tekstur” supaya Homebrewery tidak perlu menunggu pengaturan gim dimuat.\r\n0 berarti penyaringan titik, yang diberi nama “Tetangga Terdekat (Berpiksel)” di gim.\r\n1 berarti penyaringan bilinear, yang diberi nama “Bilinear (Halus)” di gim. Tapi menurutku seharusnya namanya “Buram Banget, Sialan”."
+      },
+      {
+        "source": "Set this to false if you for some reason don't want the blinking improvement this mod implements (Using the closed eyes texture when the blink 'squish' animation plays).",
+        "locations": [
+          19190
+        ],
+        "target": "Atur ke false jika kamu ingin menonaktifkan perbaikan kedipan mata. Fitur ini memakai tekstur mata tertutup selama animasi mata menyipit saat berkedip."
+      },
+      {
+        "source": "This integer lets you customise the point in the eye squish blendshape that the eyes will invoke the closed eyes state.\r\nIt is 30 by default (previously 87) because that seemed alright to me, but it seems to be very FPS dependant and hasn't worked for everyone.\r\nSet it to a lower number to increase the range. Setting it any higher would be redundant if it already works for you.",
+        "locations": [
+          19192
+        ],
+        "target": "Bilangan bulat ini menentukan kapan mata beralih ke keadaan tertutup selama animasi menyipit.\r\nNilai bawaannya 30 (dulu 87). Menurutku pas, tetapi hasilnya sangat bergantung pada laju bingkai dan tidak berfungsi untuk semua orang.\r\nTurunkan nilainya untuk memperlebar rentang. Tidak perlu menaikkannya kalau sudah berfungsi."
+      },
+      {
+        "source": "Controls whether the mod's hotkeys are on by default.",
+        "locations": [
+          19194
+        ],
+        "target": "Menentukan apakah tombol pintasan mod aktif secara bawaan."
+      },
+      {
+        "source": "Set this to false if you want the mod to NOT backfill missing SkinTextureGroup fields using vanilla textures. This means they will be transparent when absent!",
+        "locations": [
+          19196
+        ],
+        "target": "Atur ke false agar mod tidak mengisi bidang yang kosong dalam SkinTextureGroup dengan tekstur gim dasar. Bagian tanpa tekstur akan jadi transparan!"
+      },
+      {
+        "source": "Adjusts the Bumpscosity.",
+        "locations": [
+          19198
+        ],
+        "target": "Mengatur kekentalan tonjolan (Bumpscosity)."
+      },
+      {
+        "source": "HB uses this value for the max of Math.Random(minInclusive, maxExclusive) for easter eggs. The default value should represent 1 in 20 odds. Setting it to 1 will effectively mean 100%, 0 or below will make HB consider it as 0%.",
+        "locations": [
+          19200
+        ],
+        "target": "Homebrewery memakai nilai ini sebagai batas atas Math.Random(minInclusive, maxExclusive) untuk memilih kejutan tersembunyi. Peluang bawaannya 1 banding 20. Nilai 1 memberi peluang 100%, sedangkan 0 atau kurang memberi peluang 0%."
+      },
+      {
+        "source": "This controls whether the mod copies and distributes every race's vanilla parts (eyes, mouths, skins) to the other races.",
+        "locations": [
+          19202
+        ],
+        "target": "Menentukan apakah mod menyalin mata, mulut, dan kulit bawaan dari setiap ras, lalu menyediakannya untuk ras lain."
+      },
+      {
+        "source": "A number the mod checks to simply determine if the mod has updated since the last time it loaded.\r\nLets me put a little update message up to say what has changed in the current version.",
+        "locations": [
+          19204
+        ],
+        "target": "Mod memeriksa angka ini untuk mengetahui apakah telah diperbarui sejak terakhir kali dimuat.\r\nDengan begitu aku bisa menampilkan pesan singkat tentang perubahan di versi ini."
+      },
+      {
+        "source": "Set this to true to prevent the UpdateMessage number from changing, so it will always show the message.",
+        "locations": [
+          19206
+        ],
+        "target": "Atur ke true agar angka UpdateMessage tetap sama dan pesannya selalu ditampilkan."
+      },
+      {
+        "source": "Set this to true to never be prevented from eating custom food consumables due to the food capacity stat.",
+        "locations": [
+          19208
+        ],
+        "target": "Atur ke true agar kamu masih bisa makan makanan dari mod meskipun sudah mencapai batas kenyang."
+      },
+      {
+        "source": "Change this to raise or lower your food capacity, minimum value is 2 (because otherwise you'd barely be able to eat anything at all!).",
+        "locations": [
+          19210
+        ],
+        "target": "Menaikkan atau menurunkan batas kenyangmu. Nilai minimumnya 2, karena kalau lebih kecil kamu nyaris tidak bisa makan apa-apa!"
+      },
+      {
+        "source": "Change this to speed up or slow down the rate at which your food level lowers back to 0. Default value represents -1 per 40 seconds, roughly one in-game hour, minimum value is 1.",
+        "locations": [
+          19212
+        ],
+        "target": "Mengatur kecepatan rasa kenyang turun kembali ke 0. Nilai bawaannya berkurang 1 setiap 40 detik, kira-kira satu jam dalam gim. Nilai minimumnya 1."
+      },
+      {
+        "source": "When set to true, all effects that alter the character's proportions, either from using an item or using the chat commands 'fx' and 'scale', will also update the values in the character's save file. This makes them permanent!",
+        "locations": [
+          19216
+        ],
+        "target": "Jika true, semua perubahan proporsi karakter dari efek barang atau perintah obrolan 'fx' dan 'scale' juga ditulis ke berkas simpanan karakter. Jadi perubahannya permanen!"
+      },
+      {
+        "source": "If True, your ZoneType is set to 'Field' rather than 'Safe' in any zone that would normally be 'Safe', meaning you can die there!\n I don't know why I called it '...Sanctuary' instead of '...Sanctum'",
+        "locations": [
+          19218
+        ],
+        "target": "Jika True, ZoneType menjadi 'Field' alih-alih 'Safe' di semua zona yang biasanya aman. Artinya kamu bisa mati di sana!\nEntah kenapa kuberi nama '...Sanctuary' dan bukan '...Sanctum'."
+      },
+      {
+        "source": "If a content pack has less than or equal item count than the number set here, it will have its ModShop removed and the items will be relocated to a new small mods ModShop.",
+        "locations": [
+          19220
+        ],
+        "target": "Jika jumlah barang dalam satu paket konten tidak lebih dari angka ini, toko ModShop khusus paket itu dihapus. Barangnya dipindahkan ke toko gabungan untuk mod kecil."
+      },
+      {
+        "source": "Holding WASD in the mod shop will cycle through the mods and pages, this value is used as an interval so it can't change every single frame.",
+        "locations": [
+          19222
+        ],
+        "target": "Tahan WASD di toko mod untuk berpindah antarmod dan halaman. Nilai ini menentukan jeda antarperpindahan agar tidak berpindah pada setiap bingkai."
+      },
+      {
+        "source": "If True, HB will not instantiate the custom item shop component, meaning no dialogue option on Skrit.",
+        "locations": [
+          19224
+        ],
+        "target": "Jika True, Homebrewery tidak membuat komponen toko barang dari mod. Opsi percakapannya tidak muncul saat berbicara dengan Skrit."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom hitsounds at.",
+        "locations": [
+          19226
+        ],
+        "target": "Mengatur volume suara benturan khusus."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom swing sounds at.",
+        "locations": [
+          19228
+        ],
+        "target": "Mengatur volume suara ayunan senjata khusus."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom draw sounds at.",
+        "locations": [
+          19230
+        ],
+        "target": "Mengatur volume suara penghunusan senjata khusus."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom consumable sounds at. (Min 0.00 / Max 1.00)",
+        "locations": [
+          19232
+        ],
+        "target": "Mengatur volume suara khusus barang habis pakai. (Min 0.00 / Max 1.00)"
+      },
+      {
+        "source": "This is the length in seconds that a custom sound effect can be before the AudioSource gets stopped before a new sound is played, to prevent annoying overlapping.",
+        "locations": [
+          19234
+        ],
+        "target": "Ambang durasi efek suara khusus, dalam detik. Jika efek baru lebih panjang dari ambang ini, Homebrewery menghentikan AudioSource sebelum memutarnya agar kedua suara tidak bertumpuk."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
+        "locations": [
+          19236
+        ],
+        "target": "Atur ke true sebelum menjalankan gim agar Homebrewery memberi semua perlengkapan dari mod statistik bawaan (semuanya nol)."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom weapons the default weapon stats and prevent them from having condition effects attached too.",
+        "locations": [
+          19238
+        ],
+        "target": "Atur ke true sebelum menjalankan gim agar Homebrewery memberi semua senjata dari mod statistik senjata bawaan dan mencegah penambahan efek status pada senjata tersebut."
+      },
+      {
+        "source": "If True when loading the game, Homebrewery will edit the Unarmed weapon type to give it a dive jump (no hitbox).",
+        "locations": [
+          19240
+        ],
+        "target": "Jika True saat gim dimuat, Homebrewery menambahkan lompatan menukik tanpa area serangan ke jenis senjata “Tanpa Senjata”."
+      },
+      {
+        "source": "Set this to true to enable the other camera related properties.",
+        "locations": [
+          19242
+        ],
+        "target": "Atur ke true untuk mengaktifkan pengaturan kamera lainnya."
+      },
+      {
+        "source": "Set this to true to make the player never hide when the camera is very close to them.",
+        "locations": [
+          19244
+        ],
+        "target": "Atur ke true agar karakter tetap terlihat walaupun kamera berada sangat dekat."
+      },
+      {
+        "source": "Set this to true to make the camera orbit the head bone instead of the Player object itself.",
+        "locations": [
+          19246
+        ],
+        "target": "Atur ke true agar kamera berputar mengelilingi tulang kepala, bukan objek Player."
+      },
+      {
+        "source": "Use this setting to adjust the minimum distance that the camera can be zoomed in or pushed towards you when hitting terrain.",
+        "locations": [
+          19248
+        ],
+        "target": "Mengatur jarak minimum kamera saat didekatkan atau terdorong ke arah karakter karena membentur medan."
+      },
+      {
+        "source": "Use this setting to adjust the maximum distance that the camera can be zoomed out to.",
+        "locations": [
+          19250
+        ],
+        "target": "Mengatur jarak terjauh yang dapat dicapai saat kamera dijauhkan."
+      },
+      {
+        "source": "Set this to true to make the camera not be pushed towards you when it would normally collide with something.",
+        "locations": [
+          19252
+        ],
+        "target": "Atur ke true agar kamera tidak terdorong mendekati karakter saat seharusnya membentur sesuatu."
+      },
+      {
+        "source": "Use this setting to adjust the amount the camera zooms per individual input, like per scroll of the scrollwheel.",
+        "locations": [
+          19254
+        ],
+        "target": "Mengatur besar perubahan jarak kamera untuk setiap input, misalnya satu takik roda tetikus."
+      },
+      {
+        "source": "Use this setting to adjust the rate the camera zooms when holding an input, like the Dpad controls.",
+        "locations": [
+          19256
+        ],
+        "target": "Mengatur kecepatan perubahan jarak kamera saat tombol ditahan, misalnya tombol arah pada pengendali."
+      },
+      {
+        "source": "Set this to true to enable extra keybinds for camera zooming, by default PageUp and PageDown.",
+        "locations": [
+          19258
+        ],
+        "target": "Atur ke true untuk mengaktifkan tombol zum tambahan. Tombol bawaannya PageUp dan PageDown."
+      },
+      {
+        "source": "Extra keybind for zooming in. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19260
+        ],
+        "target": "Tombol tambahan untuk mendekatkan kamera. Homebrewery mencoba membaca teks atau angka ini sebagai KeyCode UnityEngine. Huruf besar dan kecil dibedakan!"
+      },
+      {
+        "source": "Extra keybind for zooming out. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19262
+        ],
+        "target": "Tombol tambahan untuk menjauhkan kamera. Homebrewery mencoba membaca teks atau angka ini sebagai KeyCode UnityEngine. Huruf besar dan kecil dibedakan!"
+      },
+      {
+        "source": "Set this to true to make the extra keybinds for camera zooming work like the scrollwheel input does rather than how the controller Dpad input does.",
+        "locations": [
+          19264
+        ],
+        "target": "Atur ke true agar tombol zum tambahan bekerja seperti roda tetikus, bukan seperti tombol arah pada pengendali."
+      },
+      {
+        "source": "Set this to true to make HB override the Camera Render Distance setting, which configures the distance to the Far Clip Plane on the camera.",
+        "locations": [
+          19266
+        ],
+        "target": "Atur ke true agar Homebrewery mengganti pengaturan “Jarak Tampilan”, yang menentukan jarak ke bidang kliping jauh kamera."
+      },
+      {
+        "source": "This setting is used for overriding the Far Clip Plane distance, if OverrideFarClipPlane is on.",
+        "locations": [
+          19268
+        ],
+        "target": "Menentukan jarak ke bidang kliping jauh jika OverrideFarClipPlane aktif."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Vertical camera position slider, which makes the camera move downwards into the ground.",
+        "locations": [
+          19270
+        ],
+        "target": "Mengganti batas kiri penggeser “Posisi Y Kamera” di pengaturan. Di batas ini, kamera bergerak turun menembus tanah."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Vertical camera position slider, which makes the camera move upwards into the air.",
+        "locations": [
+          19272
+        ],
+        "target": "Mengganti batas kanan penggeser “Posisi Y Kamera” di pengaturan. Di batas ini, kamera bergerak naik ke udara."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your left shoulder.",
+        "locations": [
+          19274
+        ],
+        "target": "Mengganti batas kiri penggeser “Posisi X Kamera” di pengaturan. Di batas ini, kamera bergeser ke atas bahu kirimu."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your right shoulder.",
+        "locations": [
+          19276
+        ],
+        "target": "Mengganti batas kanan penggeser “Posisi X Kamera” di pengaturan. Di batas ini, kamera bergeser ke atas bahu kananmu."
+      },
+      {
+        "source": "Use this setting to configure the movement speed of the FreeCam, which by default is the speed players move at.",
+        "locations": [
+          19278
+        ],
+        "target": "Mengatur kecepatan gerak kamera bebas. Kecepatan bawaannya sama dengan kecepatan gerak pemain."
+      },
+      {
+        "source": "If true, forward slash will open the chat with a slash already added.",
+        "locations": [
+          19280
+        ],
+        "target": "Jika true, tombol / membuka obrolan dengan tanda / yang sudah terisi."
+      },
+      {
+        "source": "If true, HB will override the character customisation proportions sliders with the values from the YourLimits cfg files. You will want to set ClampPlayerProportions to true as well unless you use another mod that deals with proportions uncapping, or else the vanilla limits will still be enforced!",
+        "locations": [
+          19282
+        ],
+        "target": "Jika true, Homebrewery memakai nilai dari berkas _YourLimits.cfg sebagai rentang penggeser proporsi pada penyunting karakter. Atur juga ClampPlayerProportions ke true kecuali kamu memakai mod lain yang menghapus batas proporsi. Kalau tidak, batas gim dasar masih berlaku!"
+      },
+      {
+        "source": "If true, HB will override the vanilla player proportions limits using the values from the OthersLimits cfg files, if false it will leave it to the game itself or other mods. The default values in the YourLimits and OtherLimits Cfg files are quite a bit larger than the vanilla limits and should be reasonably adequately 'uncapped' for most people, if you have another mod that delimits the proportions entirely you will want to set this to false so HB doesn't fight with it!",
+        "locations": [
+          19284
+        ],
+        "target": "Jika true, Homebrewery mengganti batas proporsi gim dasar. Berkas _YourLimits.cfg dipakai untuk karaktermu, dan _OthersLimits.cfg untuk karakter lain. Jika false, batas ditentukan oleh gim atau mod lain. Batas bawaan kedua jenis berkas jauh lebih longgar daripada batas gim dasar dan mestinya cukup untuk kebanyakan pemain. Jika mod lain menghapus semua batas, atur ke false agar tidak bentrok."
+      },
+      {
+        "source": "If true, RenderSettings.fog will be forcibly turned off.",
+        "locations": [
+          19286
+        ],
+        "target": "Jika true, RenderSettings.fog dipaksa nonaktif."
+      },
+      {
+        "source": "If true, the loading screen particle effects will stay switched off during /hb call usage.",
+        "locations": [
+          19288
+        ],
+        "target": "Jika true, efek partikel layar pemuatan tetap nonaktif selama penggunaan /hb call."
+      },
+      {
+        "source": "If you somehow end up falling infinitely (like if the map deloaded), and you fall past a certain threshold, Homebrewery will force teleport you back to Sanctum or Sanctum Courtyard. This setting allows you to turn that off, for whatever reason.",
+        "locations": [
+          19290
+        ],
+        "target": "Jika kamu terus jatuh tanpa henti, misalnya karena peta dikeluarkan dari memori, Homebrewery memindahkanmu kembali ke Suaka atau pelatarannya setelah jatuh melewati ketinggian tertentu. Pengaturan ini bisa menonaktifkan penyelamatan tersebut."
+      },
+      {
+        "source": "If true, NPC bounceback hitboxes will be disabled, allowing you to stand on top of them.",
+        "locations": [
+          19292
+        ],
+        "target": "Jika true, area benturan yang mementalkanmu dari NPC dinonaktifkan. Kamu pun bisa berdiri di atas mereka."
+      },
+      {
+        "source": "If true, NPC collision hitboxes will be disabled, allowing you to walk through them. This doesn't turn off the hitbox that bounces you away when you jump at them.",
+        "locations": [
+          19294
+        ],
+        "target": "Jika true, benturan dengan NPC dinonaktifkan sehingga kamu bisa berjalan menembus mereka. Kamu masih akan terpental kalau melompat ke arah mereka."
+      },
+      {
+        "source": "Use this setting to configure the distance that nametags will display within, if there's line of sight to them.",
+        "locations": [
+          19296
+        ],
+        "target": "Mengatur jarak kemunculan label nama selama tidak ada yang menghalangi pandangan."
+      }
+    ],
+    "chat": [
+      {
+        "source": "Cannot turn off CameraDX while using Freecam!",
+        "locations": [
+          23267
+        ],
+        "target": "CameraDX tidak bisa dinonaktifkan saat kamera bebas digunakan!"
+      },
+      {
+        "source": "CameraDX is now on",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX sekarang aktif"
+      },
+      {
+        "source": "CameraDX is now off",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX sekarang nonaktif"
+      },
+      {
+        "source": "Argument not recognised!",
+        "locations": [
+          23292,
+          24500,
+          24550,
+          25168,
+          25213,
+          25493,
+          25511,
+          25540,
+          25714,
+          25757
+        ],
+        "target": "Argumen tidak dikenali!"
+      },
+      {
+        "source": "No Effect specified!",
+        "locations": [
+          24113
+        ],
+        "target": "Efek belum ditentukan!"
+      },
+      {
+        "source": "Invalid Effect Name: ",
+        "locations": [
+          24119
+        ],
+        "target": "Nama efek tidak valid: "
+      },
+      {
+        "source": "Applying {0} for {1}s at {2} power!",
+        "locations": [
+          24131
+        ],
+        "target": "Menerapkan {0} selama {1} detik dengan kekuatan {2}!"
+      },
+      {
+        "source": "No Slider specified!",
+        "locations": [
+          24152,
+          24855
+        ],
+        "target": "Penggeser belum ditentukan!"
+      },
+      {
+        "source": "Saved current values to your save file!",
+        "locations": [
+          24175
+        ],
+        "target": "Nilai saat ini sudah ditulis ke berkas simpananmu!"
+      },
+      {
+        "source": "Reloaded values from your save file!",
+        "locations": [
+          24204
+        ],
+        "target": "Nilai sudah dimuat ulang dari berkas simpananmu!"
+      },
+      {
+        "source": "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "locations": [
+          24222
+        ],
+        "target": "Payudara sedang nonaktif! Maksudmu 'torso'/'chest'?"
+      },
+      {
+        "source": "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "locations": [
+          24235
+        ],
+        "target": "Payudara sedang aktif! Maksudmu 'boobs'/'tits'?"
+      },
+      {
+        "source": "Value for {0} is {1:N2}",
+        "locations": [
+          24331
+        ],
+        "target": "Nilai untuk {0}: {1:N2}"
+      },
+      {
+        "source": "Current value for ",
+        "locations": [
+          24339
+        ],
+        "target": "Nilai saat ini untuk “"
+      },
+      {
+        "source": " is already outside of scales limits!",
+        "locations": [
+          24339
+        ],
+        "target": "” sudah di luar rentang yang diizinkan!"
+      },
+      {
+        "source": "Endpoint value is outside of ",
+        "locations": [
+          24344
+        ],
+        "target": "Nilai akhir untuk “"
+      },
+      {
+        "source": " scales limits!",
+        "locations": [
+          24344
+        ],
+        "target": "” di luar rentang yang diizinkan!"
+      },
+      {
+        "source": "{0} scaling from {1:N2} to {2} over {3}s",
+        "locations": [
+          24349
+        ],
+        "target": "Nilai penggeser {0} berubah dari {1:N2} ke {2} dalam {3} detik"
+      },
+      {
+        "source": "Couldn't parse endpoint value!",
+        "locations": [
+          24367
+        ],
+        "target": "Nilai akhir tidak bisa dibaca!"
+      },
+      {
+        "source": "Unrecognised slider name!",
+        "locations": [
+          24372,
+          25063
+        ],
+        "target": "Nama penggeser tidak dikenali!"
+      },
+      {
+        "source": "No State specified!",
+        "locations": [
+          24382
+        ],
+        "target": "Keadaan belum ditentukan!"
+      },
+      {
+        "source": "Setting eyes to {0}!",
+        "locations": [
+          24391
+        ],
+        "target": "Mengatur keadaan mata ke {0}!"
+      },
+      {
+        "source": "Opening mouth!",
+        "locations": [
+          24401
+        ],
+        "target": "Membuka mulut!"
+      },
+      {
+        "source": "Food level is currently: {0}",
+        "locations": [
+          24420
+        ],
+        "target": "Tingkat kenyang saat ini: {0}"
+      },
+      {
+        "source": "BypassFoodCapacity is now {0}",
+        "locations": [
+          24430
+        ],
+        "target": "BypassFoodCapacity sekarang {0}"
+      },
+      {
+        "source": "FoodDigestRate is now {0}",
+        "locations": [
+          24456
+        ],
+        "target": "FoodDigestRate sekarang {0}"
+      },
+      {
+        "source": "FoodCapacity is now {0}",
+        "locations": [
+          24482
+        ],
+        "target": "FoodCapacity sekarang {0}"
+      },
+      {
+        "source": "Food level is now: {0}",
+        "locations": [
+          24489
+        ],
+        "target": "Tingkat kenyang sekarang: {0}"
+      },
+      {
+        "source": "Fatlyss Mode is now ",
+        "locations": [
+          24496
+        ],
+        "target": "Mode Fatlyss: "
+      },
+      {
+        "source": "On",
+        "locations": [
+          24496
+        ],
+        "target": "aktif"
+      },
+      {
+        "source": "Off",
+        "locations": [
+          24496
+        ],
+        "target": "nonaktif"
+      },
+      {
+        "source": "BlinkPatch is now on",
+        "locations": [
+          24515,
+          24525
+        ],
+        "target": "BlinkPatch sekarang aktif"
+      },
+      {
+        "source": "BlinkPatch is now off",
+        "locations": [
+          24515,
+          24532
+        ],
+        "target": "BlinkPatch sekarang nonaktif"
+      },
+      {
+        "source": "BlinkPercent set to default (30)",
+        "locations": [
+          24539
+        ],
+        "target": "BlinkPercent dikembalikan ke nilai bawaan (30)"
+      },
+      {
+        "source": "BlinkPercent is now {0}",
+        "locations": [
+          24546
+        ],
+        "target": "BlinkPercent sekarang {0}"
+      },
+      {
+        "source": "Nudged you slightly.",
+        "locations": [
+          24558
+        ],
+        "target": "Kamu sudah didorong sedikit."
+      },
+      {
+        "source": "Called HB Phone",
+        "locations": [
+          24576
+        ],
+        "target": "Telepon HB dipanggil"
+      },
+      {
+        "source": "Contact unavailable!",
+        "locations": [
+          24669
+        ],
+        "target": "Kontak tidak tersedia!"
+      },
+      {
+        "source": "Index was out of range, using #0!",
+        "locations": [
+          24680
+        ],
+        "target": "Indeks di luar rentang. Menggunakan #0 sebagai gantinya!"
+      },
+      {
+        "source": "Called {0} (Skipped to branch #{1})",
+        "locations": [
+          24687
+        ],
+        "target": "Memanggil {0} (melompat ke cabang dialog #{1})"
+      },
+      {
+        "source": "Called ",
+        "locations": [
+          24694
+        ],
+        "target": "Memanggil "
+      },
+      {
+        "source": "World Portal unavailable!",
+        "locations": [
+          24710
+        ],
+        "target": "Portal Dunia tidak tersedia!"
+      },
+      {
+        "source": "Called World Portal",
+        "locations": [
+          24713
+        ],
+        "target": "Memanggil Portal Dunia"
+      },
+      {
+        "source": "Opening Homebrewery Wiki Homepage!",
+        "locations": [
+          24733
+        ],
+        "target": "Membuka halaman utama wiki Homebrewery!"
+      },
+      {
+        "source": "Opening Chat Commands page!",
+        "locations": [
+          24745,
+          24753
+        ],
+        "target": "Membuka halaman perintah obrolan!"
+      },
+      {
+        "source": "Opening How to make Anything page!",
+        "locations": [
+          24761
+        ],
+        "target": "Membuka panduan membuat konten!"
+      },
+      {
+        "source": "Opening All-Items Properties page!",
+        "locations": [
+          24769
+        ],
+        "target": "Membuka halaman properti yang berlaku untuk semua barang!"
+      },
+      {
+        "source": "Opening All-Armor Properties page!",
+        "locations": [
+          24777
+        ],
+        "target": "Membuka halaman properti yang berlaku untuk semua zirah!"
+      },
+      {
+        "source": "Opening Only-Capes Properties page!",
+        "locations": [
+          24785
+        ],
+        "target": "Membuka halaman properti khusus jubah!"
+      },
+      {
+        "source": "Opening Only-Consumables Properties page!",
+        "locations": [
+          24793
+        ],
+        "target": "Membuka halaman properti khusus barang habis pakai!"
+      },
+      {
+        "source": "Opening Only-Dyes Properties page!",
+        "locations": [
+          24801
+        ],
+        "target": "Membuka halaman properti khusus pewarna!"
+      },
+      {
+        "source": "Opening Only-Weapons Properties page!",
+        "locations": [
+          24811
+        ],
+        "target": "Membuka halaman properti khusus senjata!"
+      },
+      {
+        "source": "Searching wiki for your args!",
+        "locations": [
+          24823
+        ],
+        "target": "Mencari istilah yang kamu masukkan di wiki Homebrewery di GitHub!"
+      },
+      {
+        "source": "Your position is:\nX: {0},\nY: {1},\nZ: {2}",
+        "locations": [
+          24837
+        ],
+        "target": "Posisimu:\nX: {0},\nY: {1},\nZ: {2}"
+      },
+      {
+        "source": "No Race specified!",
+        "locations": [
+          24855
+        ],
+        "target": "Ras belum ditentukan!"
+      },
+      {
+        "source": "Your {0} range for {1} is {2}",
+        "locations": [
+          25002
+        ],
+        "target": "Rentang penggeser “{1}” untuk ras “{0}”: {2}"
+      },
+      {
+        "source": "No value given!",
+        "locations": [
+          25007
+        ],
+        "target": "Belum ada nilai yang dimasukkan!"
+      },
+      {
+        "source": "Couldn't parse value!",
+        "locations": [
+          25018,
+          25030,
+          25044,
+          25650
+        ],
+        "target": "Nilai tidak bisa dibaca!"
+      },
+      {
+        "source": "Your {0} range for {1} is now {2}",
+        "locations": [
+          25052
+        ],
+        "target": "Rentang baru penggeser “{1}” untuk ras “{0}”: {2}"
+      },
+      {
+        "source": "Unrecognised race name!",
+        "locations": [
+          25057
+        ],
+        "target": "Nama ras tidak dikenali!"
+      },
+      {
+        "source": "Unrecognised subcommand! / Couldn't parse min value!",
+        "locations": [
+          25060
+        ],
+        "target": "Subperintah tidak dikenali atau nilai minimum tidak bisa dibaca!"
+      },
+      {
+        "source": "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "locations": [
+          25088,
+          25152
+        ],
+        "target": "Pewarna UJI: rona {0:N2}, saturasi {1:N2}, kecerahan {2:N2}, kontras {3:N2}"
+      },
+      {
+        "source": "Spawned a TEST Dye!",
+        "locations": [
+          25108
+        ],
+        "target": "Pewarna UJI telah dibuat!"
+      },
+      {
+        "source": "TEST Dye Hue is now: {0:N2}",
+        "locations": [
+          25115
+        ],
+        "target": "Rona pewarna UJI sekarang: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Saturation is now: {0:N2}",
+        "locations": [
+          25123
+        ],
+        "target": "Saturasi pewarna UJI sekarang: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Brightness is now: {0:N2}",
+        "locations": [
+          25131
+        ],
+        "target": "Kecerahan pewarna UJI sekarang: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Contrast is now: {0:N2}",
+        "locations": [
+          25139
+        ],
+        "target": "Kontras pewarna UJI sekarang: {0:N2}"
+      },
+      {
+        "source": "LogCommands in console is now on!",
+        "locations": [
+          25194
+        ],
+        "target": "Pencatatan perintah di konsol diaktifkan!"
+      },
+      {
+        "source": "LogCommands in console is now off!",
+        "locations": [
+          25200
+        ],
+        "target": "Pencatatan perintah di konsol dinonaktifkan!"
+      },
+      {
+        "source": "Freecam requires CameraDX to be on!",
+        "locations": [
+          25248
+        ],
+        "target": "CameraDX harus aktif untuk memakai kamera bebas!"
+      },
+      {
+        "source": "Couldn't switch on Freecam!",
+        "locations": [
+          25253
+        ],
+        "target": "Kamera bebas gagal diaktifkan!"
+      },
+      {
+        "source": "Freecam switched ",
+        "locations": [
+          25265
+        ],
+        "target": "Kamera bebas: "
+      },
+      {
+        "source": "on",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "aktif"
+      },
+      {
+        "source": "off",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "nonaktif"
+      },
+      {
+        "source": "Freecam switched on into Locked Mode!",
+        "locations": [
+          25274
+        ],
+        "target": "Kamera bebas diaktifkan dengan posisi terkunci!"
+      },
+      {
+        "source": "Freecam Movement lock switched ",
+        "locations": [
+          25289
+        ],
+        "target": "Kunci gerakan karakter: "
+      },
+      {
+        "source": "Freecam move axis switched to ",
+        "locations": [
+          25295
+        ],
+        "target": "Acuan sumbu gerakan kamera bebas: "
+      },
+      {
+        "source": "world",
+        "locations": [
+          25295
+        ],
+        "target": "dunia"
+      },
+      {
+        "source": "camera",
+        "locations": [
+          25295
+        ],
+        "target": "kamera"
+      },
+      {
+        "source": "Freecam move speed is {0:N2}!",
+        "locations": [
+          25304
+        ],
+        "target": "Kecepatan gerak kamera bebas: {0:N2}!"
+      },
+      {
+        "source": "No item to show!",
+        "locations": [
+          25322
+        ],
+        "target": "Tidak ada barang untuk dipamerkan!"
+      },
+      {
+        "source": "No matching item found!",
+        "locations": [
+          25328
+        ],
+        "target": "Tidak ditemukan barang yang cocok!"
+      },
+      {
+        "source": "NoFog is now ",
+        "locations": [
+          25378
+        ],
+        "target": "Peniadaan kabut: "
+      },
+      {
+        "source": "Cannot use this command as a client!",
+        "locations": [
+          25418,
+          25666
+        ],
+        "target": "Perintah ini hanya bisa dipakai saat bermain sendiri atau ketika kamu menjadi host server!"
+      },
+      {
+        "source": "No argument given!",
+        "locations": [
+          25423
+        ],
+        "target": "Belum ada argumen yang dimasukkan!"
+      },
+      {
+        "source": "ZA WARUDO! Toki yo tomare!",
+        "locations": [
+          25433
+        ],
+        "target": "ZA WARUDO! Berhentilah, waktu!"
+      },
+      {
+        "source": "Time has stopped!",
+        "locations": [
+          25433
+        ],
+        "target": "Waktu berhenti!"
+      },
+      {
+        "source": "...Soshite toki wa ugokidasu.",
+        "locations": [
+          25440
+        ],
+        "target": "…Dan waktu kembali berjalan."
+      },
+      {
+        "source": "Time has resumed!",
+        "locations": [
+          25440
+        ],
+        "target": "Waktu kembali berjalan!"
+      },
+      {
+        "source": "Time set to Sunrise (6am)!",
+        "locations": [
+          25449
+        ],
+        "target": "Waktu diatur ke matahari terbit (06.00)!"
+      },
+      {
+        "source": "Time set to Midday (12pm)!",
+        "locations": [
+          25458
+        ],
+        "target": "Waktu diatur ke tengah hari (12.00)!"
+      },
+      {
+        "source": "Time set to Sunset (8pm)!",
+        "locations": [
+          25467
+        ],
+        "target": "Waktu diatur ke matahari terbenam (20.00)!"
+      },
+      {
+        "source": "Time set to Midnight (0am/12am)!",
+        "locations": [
+          25476
+        ],
+        "target": "Waktu diatur ke tengah malam (00.00)!"
+      },
+      {
+        "source": "Time set to {0}am!",
+        "locations": [
+          25489
+        ],
+        "target": "Waktu diatur ke pukul {0} am!"
+      },
+      {
+        "source": "Time set to {0}pm!",
+        "locations": [
+          25507
+        ],
+        "target": "Waktu diatur ke pukul {0} pm!"
+      },
+      {
+        "source": "Time set to {0}{1}!",
+        "locations": [
+          25536
+        ],
+        "target": "Waktu diatur ke pukul {0} {1}!"
+      },
+      {
+        "source": "Custom Jiggle is now ",
+        "locations": [
+          25560
+        ],
+        "target": "Goyangan khusus: "
+      },
+      {
+        "source": "Reloaded JiggleSettings.cfg file!",
+        "locations": [
+          25582
+        ],
+        "target": "Berkas JiggleSettings.cfg dimuat ulang!"
+      },
+      {
+        "source": "Unrecognised body part name!",
+        "locations": [
+          25588
+        ],
+        "target": "Nama bagian tubuh tidak dikenali!"
+      },
+      {
+        "source": "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "locations": [
+          25595
+        ],
+        "target": "{0}: kekakuan {1:N2}, elastisitas {2:N2}, peredaman {3:N2}, inersia {4:N2}"
+      },
+      {
+        "source": "Failed to get a ConfigEntry!",
+        "locations": [
+          25606
+        ],
+        "target": "Entri ConfigEntry tidak bisa diambil!"
+      },
+      {
+        "source": "Unrecognised property name!",
+        "locations": [
+          25613
+        ],
+        "target": "Nama properti tidak dikenali!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2}",
+        "locations": [
+          25620
+        ],
+        "target": "{0}: {1}: {2:N2}"
+      },
+      {
+        "source": "Failed to get the ConfigEntry!",
+        "locations": [
+          25624,
+          25645
+        ],
+        "target": "Entri ConfigEntry tidak bisa diambil!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2} => {3:N2}",
+        "locations": [
+          25634
+        ],
+        "target": "{0}: {1}: {2:N2} => {3:N2}"
+      },
+      {
+        "source": "This map does not have Weather!",
+        "locations": [
+          25672
+        ],
+        "target": "Peta ini tidak memiliki efek cuaca!"
+      },
+      {
+        "source": "Weather forced on (Cycle stopped)",
+        "locations": [
+          25695
+        ],
+        "target": "Efek cuaca dipaksa aktif (siklus berhenti)"
+      },
+      {
+        "source": "Weather forced off (Cycle stopped)",
+        "locations": [
+          25703
+        ],
+        "target": "Efek cuaca dipaksa nonaktif (siklus berhenti)"
+      },
+      {
+        "source": "Weather cycle resumed",
+        "locations": [
+          25710
+        ],
+        "target": "Siklus cuaca dilanjutkan"
+      },
+      {
+        "source": "TailMode is currently: {0}",
+        "locations": [
+          25725
+        ],
+        "target": "Nilai TailMode saat ini: {0}"
+      },
+      {
+        "source": "TailMode set to: {0}",
+        "locations": [
+          25752
+        ],
+        "target": "TailMode diatur ke {0}"
+      },
+      {
+        "source": "Toggled Weather ",
+        "locations": [],
+        "target": "Efek cuaca: "
+      },
+      {
+        "source": " (Cycle ",
+        "locations": [],
+        "target": " (siklus: "
+      },
+      {
+        "source": "running",
+        "locations": [],
+        "target": "berjalan"
+      },
+      {
+        "source": "stopped",
+        "locations": [],
+        "target": "berhenti"
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "target": "CameraDX, putaran mengelilingi kepala: "
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "target": "CameraDX, selalu tampilkan karakter: "
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "target": "CameraDX, abaikan benturan: "
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "target": "Rentang zum CameraDX dikembalikan ke bawaan (0.6 - 60)"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "target": "Langkah dan kecepatan zum CameraDX dikembalikan ke bawaan (35.5 dan 65.5)"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "target": "Opsi CameraDX diatur ke false"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "target": "Jarak minimum zum CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "target": "Jarak maksimum zum CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "target": "CameraDX, minimum: {0}, maksimum: {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "target": "Langkah zum CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "target": "Kecepatan zum CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "target": "Tombol zum tambahan CameraDX: "
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "target": " bukan KeyCode!"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "target": "Tombol tambahan CameraDX untuk mendekat: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "target": "Tombol tambahan CameraDX untuk menjauh: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "target": "CameraDX, mode roda tetikus untuk tombol zum tambahan: "
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "target": "Tombol tambahan CameraDX untuk mendekat dikembalikan ke {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "target": "Tombol tambahan CameraDX untuk menjauh dikembalikan ke {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "target": "Rentang Posisi X Kamera: {0} hingga {1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "target": "Rentang Posisi Y Kamera: {0} hingga {1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "target": "Batas atas Posisi Y Kamera: {0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "target": "Batas bawah Posisi Y Kamera: {0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "target": "Batas kiri Posisi X Kamera: {0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "target": "Batas kanan Posisi X Kamera: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Rentang Posisi X Kamera dikembalikan ke {0} hingga {1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Rentang Posisi Y Kamera dikembalikan ke {0} hingga {1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "target": "Penggantian Jarak Tampilan: "
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "target": "Jarak ke bidang kliping jauh: {0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "target": "Jarak baru ke bidang kliping jauh: {0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "target": "Nilai tidak bisa dibaca!"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "target": "LogLevel: -1 (pencatatan nonaktif)"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "target": "LogLevel: 0 (semuanya)"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 1 (debug, pesan, peringatan, galat)"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 2 (pesan, peringatan, galat)"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 3 (peringatan, galat)"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "target": "LogLevel: 4 (hanya galat)"
+      }
+    ],
+    "help": [
+      {
+        "source": "Applies consumable effects",
+        "locations": [
+          23893
+        ],
+        "target": "Menerapkan efek barang habis pakai"
+      },
+      {
+        "source": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]",
+        "locations": [
+          23893
+        ],
+        "target": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]"
+      },
+      {
+        "source": "Adjust character scales",
+        "locations": [
+          23902
+        ],
+        "target": "Mengatur proporsi karakter"
+      },
+      {
+        "source": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]",
+        "locations": [
+          23902
+        ],
+        "target": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]"
+      },
+      {
+        "source": "Mess with eye state",
+        "locations": [
+          23911
+        ],
+        "target": "Mengubah keadaan mata"
+      },
+      {
+        "source": "/hb look [Eye State, string] [duration, float: 2]",
+        "locations": [
+          23911
+        ],
+        "target": "/hb look [Eye State, string] [duration, float: 2]"
+      },
+      {
+        "source": "Mess with mouth state",
+        "locations": [
+          23920
+        ],
+        "target": "Mengubah keadaan mulut"
+      },
+      {
+        "source": "/hb mouth [duration, float: 2]",
+        "locations": [
+          23920
+        ],
+        "target": "/hb mouth [duration, float: 2]"
+      },
+      {
+        "source": "CameraDX controls",
+        "locations": [
+          23928
+        ],
+        "target": "Kontrol CameraDX"
+      },
+      {
+        "source": "/hb cam [subcommand, string] [value1, float] [value2, float]\nUse `/hb wiki commands` for subcommands!",
+        "locations": [
+          23928
+        ],
+        "target": "/hb cam [subcommand, string] [value1, float] [value2, float]\nGunakan `/hb wiki commands` untuk melihat subperintah!"
+      },
+      {
+        "source": "Food level controls",
+        "locations": [
+          23937
+        ],
+        "target": "Pengaturan rasa kenyang"
+      },
+      {
+        "source": "/hb food [subcommand, string or value, float]",
+        "locations": [
+          23937
+        ],
+        "target": "/hb food [subcommand, string or value, float]"
+      },
+      {
+        "source": "Controls config values for BlinkPatch",
+        "locations": [
+          23945
+        ],
+        "target": "Mengatur konfigurasi BlinkPatch"
+      },
+      {
+        "source": "/hb blink [subcommand, string or value, float]",
+        "locations": [
+          23945
+        ],
+        "target": "/hb blink [subcommand, string or value, float]"
+      },
+      {
+        "source": "Nudges you slightly to get unstuck",
+        "locations": [
+          23953
+        ],
+        "target": "Mendorongmu sedikit agar lepas saat tersangkut"
+      },
+      {
+        "source": "Interact with NPCs remotely!",
+        "locations": [
+          23962
+        ],
+        "target": "Berinteraksi dengan NPC dari jarak jauh!"
+      },
+      {
+        "source": "/hb call [contact, string] [index, integer]",
+        "locations": [
+          23962
+        ],
+        "target": "/hb call [contact, string] [index, integer]"
+      },
+      {
+        "source": "Opens Homebrewery Wiki pages",
+        "locations": [
+          23971
+        ],
+        "target": "Membuka halaman wiki Homebrewery"
+      },
+      {
+        "source": "/hb wiki [keyword, string]\r\nValid keywords: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nAnything else will be URLEncoded and searched in the github repo",
+        "locations": [
+          23971
+        ],
+        "target": "/hb wiki [keyword, string]\r\nKata kunci yang valid: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nIstilah lainnya dikodekan untuk URL, lalu dicari di wiki repositori Homebrewery di GitHub."
+      },
+      {
+        "source": "Displays your current XYZ coordinates",
+        "locations": [
+          23979
+        ],
+        "target": "Menampilkan koordinat XYZ saat ini"
+      },
+      {
+        "source": "Edit the values in your proportions limits cfg files in-game.",
+        "locations": [
+          23987
+        ],
+        "target": "Mengubah batas proporsi dalam berkas cfg saat bermain."
+      },
+      {
+        "source": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]",
+        "locations": [
+          23987
+        ],
+        "target": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]"
+      },
+      {
+        "source": "Use this to alter the values of TEST Dye instead of the hotkeys. Without any subcommands, this will just print the current values.",
+        "locations": [
+          23995
+        ],
+        "target": "Mengubah nilai pewarna UJI tanpa memakai pintasan. Tanpa subperintah, hanya menampilkan nilai saat ini."
+      },
+      {
+        "source": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]",
+        "locations": [
+          23995
+        ],
+        "target": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]"
+      },
+      {
+        "source": "Controls logging of Homebrewery commands to the HB log file",
+        "locations": [
+          24003
+        ],
+        "target": "Tanpa argumen, perintah ini menampilkan tingkat pencatatan log. Masukkan angka untuk mengubahnya. Subperintah cmd mengaktifkan atau menonaktifkan pencatatan perintah di konsol BepInEx."
+      },
+      {
+        "source": "/hb log [subcommand, string or value, int]",
+        "locations": [
+          24003
+        ],
+        "target": "/hb log [subcommand, string or value, int]"
+      },
+      {
+        "source": "Toggles Freecam mode on/off",
+        "locations": [
+          24011
+        ],
+        "target": "Mengaktifkan atau menonaktifkan kamera bebas"
+      },
+      {
+        "source": "/hb fc [subcommand, string] [value, float]",
+        "locations": [
+          24011
+        ],
+        "target": "/hb fc [subcommand, string] [value, float]"
+      },
+      {
+        "source": "Lets you use the emote that shows off an item",
+        "locations": [
+          24020
+        ],
+        "target": "Memainkan animasi untuk memamerkan barang"
+      },
+      {
+        "source": "Toggles fog on or off.",
+        "locations": [
+          24028
+        ],
+        "target": "Mengaktifkan atau menonaktifkan kabut."
+      },
+      {
+        "source": "Lets you customise the DynamicBone properties responsible for the jiggle physics",
+        "locations": [
+          24036
+        ],
+        "target": "Mengatur properti DynamicBone yang mengendalikan goyangan"
+      },
+      {
+        "source": "/hb jiggle [part, string] [property, string] [value, float]",
+        "locations": [
+          24036
+        ],
+        "target": "/hb jiggle [part, string] [property, string] [value, float]"
+      },
+      {
+        "source": "Allows you to force the tail to stay up or down independant from whatever a Cape wants to do. States: 'cape', 'up', 'down'.",
+        "locations": [
+          24044
+        ],
+        "target": "Dalam mode 'cape', jubah menentukan posisi ekor. Dalam mode 'up' ekor tetap terangkat, dan dalam mode 'down' ekor tetap turun, apa pun pengaturan jubahnya."
+      },
+      {
+        "source": "/hb tail [state, string]",
+        "locations": [
+          24044
+        ],
+        "target": "/hb tail [state, string]"
+      },
+      {
+        "source": "Lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24053
+        ],
+        "target": "Mengubah siklus siang dan malam. Hanya bisa dipakai saat bermain sendiri atau ketika kamu menjadi host server."
+      },
+      {
+        "source": "/hb time [subcommand, string or float]",
+        "locations": [
+          24053
+        ],
+        "target": "/hb time [subcommand, string or float]"
+      },
+      {
+        "source": "Lets you toggle the weather, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24061
+        ],
+        "target": "Mengaktifkan atau menonaktifkan efek cuaca. Hanya bisa dipakai saat bermain sendiri atau ketika kamu menjadi host server."
+      },
+      {
+        "source": "/hb weather [subcommand, string]",
+        "locations": [
+          24061
+        ],
+        "target": "/hb weather [subcommand, string]"
+      },
+      {
+        "source": "Homebrewery Commands",
+        "locations": [],
+        "target": "Perintah Homebrewery"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "token": 100663387,
+      "type": "Homebrewery.HB",
+      "name": "Nudge",
+      "stock": [
+        "HB - Nudging you out of terrain."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "HB: Mendorongmu keluar dari medan."
+        }
+      ]
+    },
+    {
+      "token": 100663389,
+      "type": "Homebrewery.HB",
+      "name": "MainMenuLabel",
+      "stock": [
+        "_GameUI_MainMenu/_mainMenu/Canvas_MainMenu/_text_versionDisplay",
+        "HomebreweryMainMenuLabel",
+        "& Homebrewery 4.7.13",
+        "& Knuckles"
+      ],
+      "bindings": [
+        {
+          "index": 2,
+          "target": "dan Homebrewery 4.7.13"
+        },
+        {
+          "index": 3,
+          "target": "dan Knuckles"
+        }
+      ]
+    },
+    {
+      "token": 100663390,
+      "type": "Homebrewery.HB",
+      "name": "MakeASkill",
+      "stock": [
+        "SKILL_Cool Skill",
+        "Cool Skill",
+        "joker",
+        "Skill Scroll (",
+        ")",
+        "Teaches the user ",
+        ", applying it to the general skillbook.",
+        "joker"
+      ],
+      "bindings": [
+        {
+          "index": 5,
+          "target": "Mengajarkan “"
+        },
+        {
+          "index": 6,
+          "target": "” dan menambahkannya ke buku keahlian umum."
+        }
+      ]
+    },
+    {
+      "token": 100663415,
+      "type": "Homebrewery.Patches.ItemMenuCell_Patches",
+      "name": "Cell_OnAwakePatch",
+      "stock": [
+        "HB_undyeButton",
+        "Un-Dye...",
+        "HB_undyeAllButton",
+        "All Gear",
+        "HB_undyeHelmButton",
+        "Helm",
+        "HB_undyeCapeButton",
+        "Cape",
+        "HB_undyeChestpieceButton",
+        "Chest",
+        "HB_undyeLeggingsButton",
+        "Legs",
+        "HB_undyeEyesButton",
+        "Eyes",
+        "HB_undyeMouthButton",
+        "Mouth",
+        "HB_dyeAllButton",
+        "All Gear",
+        "HB_dyeHelmButton",
+        "Just Helm",
+        "HB_dyeCapeButton",
+        "Just Cape",
+        "HB_dyeChestpieceButton",
+        "Just Chest",
+        "HB_dyeLeggingsButton",
+        "Just Legs",
+        "HB_dyeEyesButton",
+        "Dye Eyes?",
+        "HB_dyeMouthButton",
+        "Dye Mouth?",
+        "HB_showItemButton",
+        "Show Off"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Hapus Warna…"
+        },
+        {
+          "index": 3,
+          "target": "Semua Perlengkapan"
+        },
+        {
+          "index": 5,
+          "target": "Helm"
+        },
+        {
+          "index": 7,
+          "target": "Jubah"
+        },
+        {
+          "index": 9,
+          "target": "Pelindung Dada"
+        },
+        {
+          "index": 11,
+          "target": "Celana"
+        },
+        {
+          "index": 13,
+          "target": "Mata"
+        },
+        {
+          "index": 15,
+          "target": "Mulut"
+        },
+        {
+          "index": 17,
+          "target": "Semua Perlengkapan"
+        },
+        {
+          "index": 19,
+          "target": "Hanya Helm"
+        },
+        {
+          "index": 21,
+          "target": "Hanya Jubah"
+        },
+        {
+          "index": 23,
+          "target": "Hanya Pelindung Dada"
+        },
+        {
+          "index": 25,
+          "target": "Hanya Celana"
+        },
+        {
+          "index": 27,
+          "target": "Warnai Mata?"
+        },
+        {
+          "index": 29,
+          "target": "Warnai Mulut?"
+        },
+        {
+          "index": 31,
+          "target": "Pamerkan"
+        }
+      ]
+    },
+    {
+      "token": 100663476,
+      "type": "Homebrewery.Patches.ScriptableStatusConsumable_Patches",
+      "name": "FoodStat",
+      "stock": [
+        "Too Full to Eat"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Kamu Terlalu Kenyang untuk Makan"
+        }
+      ]
+    },
+    {
+      "token": 100663630,
+      "type": "Homebrewery.Code.Shop",
+      "name": "ShopText",
+      "stock": [
+        "<size=18>Previous: ",
+        ".\r\nCurrent: ",
+        ".\r\nNext: ",
+        ".</size>"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "<size=18>Sebelumnya: "
+        },
+        {
+          "index": 1,
+          "target": ".\r\nSaat ini: "
+        },
+        {
+          "index": 2,
+          "target": ".\r\nBerikutnya: "
+        }
+      ]
+    },
+    {
+      "token": 100664082,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: Gim Dasar"
+        }
+      ]
+    },
+    {
+      "token": 100664084,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: Gim Dasar"
+        }
+      ]
+    },
+    {
+      "token": 100664105,
+      "type": "Homebrewery.Code.Component.CondEffectManager",
+      "name": "AddEffect",
+      "stock": [
+        "Condition Effects list is full",
+        "Condition is for Safe Zones Only"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Daftar efek status sudah penuh"
+        },
+        {
+          "index": 1,
+          "target": "Efek status hanya berlaku di Zona Aman"
+        }
+      ]
+    },
+    {
+      "token": 100664141,
+      "type": "Homebrewery.Code.Component.Phone",
+      "name": "RescuePlayer",
+      "stock": [
+        "Assets/Scenes/00_zone_forest/_zone00_sanctumArena.unity",
+        "spawnPoint",
+        "Assets/Scenes/00_zone_forest/_zone00_sanctum.unity",
+        "respawnPoint",
+        "HB Phone is rescuing you from the void!",
+        "Idle"
+      ],
+      "bindings": [
+        {
+          "index": 4,
+          "target": "Telepon HB menyelamatkanmu dari kehampaan!"
+        }
+      ]
+    },
+    {
+      "token": 100664153,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: Gim Dasar"
+        }
+      ]
+    },
+    {
+      "token": 100664155,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: Gim Dasar"
+        }
+      ]
+    },
+    {
+      "token": 100664175,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "Cam",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off",
+        "CameraDX is now on",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX tidak bisa dinonaktifkan saat kamera bebas digunakan!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX sekarang nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX sekarang aktif"
+        },
+        {
+          "index": 3,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664176,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOn",
+      "stock": [
+        "CameraDX is now on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX sekarang aktif"
+        }
+      ]
+    },
+    {
+      "token": 100664177,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOff",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX tidak bisa dinonaktifkan saat kamera bebas digunakan!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX sekarang nonaktif"
+        }
+      ]
+    },
+    {
+      "token": 100664187,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXKeys",
+      "stock": [
+        "CameraDX ExtraKeys are now ",
+        "off",
+        "on",
+        "in",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "out",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "step",
+        "CameraDX ExtraKeysStepMode is now ",
+        "off",
+        "on",
+        "reset",
+        "PageDown",
+        "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "PageUp",
+        "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tombol zum tambahan CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        },
+        {
+          "index": 4,
+          "target": " bukan KeyCode!"
+        },
+        {
+          "index": 5,
+          "target": "Tombol tambahan CameraDX untuk mendekat: {0}"
+        },
+        {
+          "index": 7,
+          "target": " bukan KeyCode!"
+        },
+        {
+          "index": 8,
+          "target": "Tombol tambahan CameraDX untuk menjauh: {0}"
+        },
+        {
+          "index": 10,
+          "target": "CameraDX, mode roda tetikus untuk tombol zum tambahan: "
+        },
+        {
+          "index": 11,
+          "target": "nonaktif"
+        },
+        {
+          "index": 12,
+          "target": "aktif"
+        },
+        {
+          "index": 15,
+          "target": "Tombol tambahan CameraDX untuk mendekat dikembalikan ke {0}"
+        },
+        {
+          "index": 17,
+          "target": "Tombol tambahan CameraDX untuk menjauh dikembalikan ke {0}"
+        },
+        {
+          "index": 18,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664188,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraOffset",
+      "stock": [
+        "Camera Horizontal offset range is {0} to {1}",
+        "Camera Vertical offset range is {0} to {1}",
+        "up",
+        "Camera max Vertical offset (Up) is {0}",
+        "down",
+        "Camera min Vertical offset (Down) is {0}",
+        "left",
+        "Camera min Horizontal offset (Left) is {0}",
+        "right",
+        "Camera max Horizontal offset (Right) is {0}",
+        "reset",
+        "Camera Horizontal offset range reset: {0} to {1}",
+        "Camera Vertical offset range reset: {0} to {1}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Rentang Posisi X Kamera: {0} hingga {1}"
+        },
+        {
+          "index": 1,
+          "target": "Rentang Posisi Y Kamera: {0} hingga {1}"
+        },
+        {
+          "index": 3,
+          "target": "Batas atas Posisi Y Kamera: {0}"
+        },
+        {
+          "index": 5,
+          "target": "Batas bawah Posisi Y Kamera: {0}"
+        },
+        {
+          "index": 7,
+          "target": "Batas kiri Posisi X Kamera: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Batas kanan Posisi X Kamera: {0}"
+        },
+        {
+          "index": 11,
+          "target": "Rentang Posisi X Kamera dikembalikan ke {0} hingga {1}"
+        },
+        {
+          "index": 12,
+          "target": "Rentang Posisi Y Kamera dikembalikan ke {0} hingga {1}"
+        },
+        {
+          "index": 13,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664197,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Effects",
+      "stock": [
+        "No Effect specified!",
+        "Invalid Effect Name: ",
+        "Applying {0} for {1}s at {2} power!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Efek belum ditentukan!"
+        },
+        {
+          "index": 1,
+          "target": "Nama efek tidak valid: "
+        },
+        {
+          "index": 2,
+          "target": "Menerapkan {0} selama {1} detik dengan kekuatan {2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664198,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Scale",
+      "stock": [
+        "No Slider specified!",
+        "save",
+        "Saved current values to your save file!",
+        "reset",
+        "Reloaded values from your save file!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "torso",
+        "chest",
+        "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "size",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Value for {0} is {1:N2}",
+        "Couldn't parse endpoint value!",
+        "Current value for ",
+        " is already outside of scales limits!",
+        "Endpoint value is outside of ",
+        " scales limits!",
+        "{0} scaling from {1:N2} to {2} over {3}s"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Penggeser belum ditentukan!"
+        },
+        {
+          "index": 2,
+          "target": "Nilai saat ini sudah ditulis ke berkas simpananmu!"
+        },
+        {
+          "index": 4,
+          "target": "Nilai sudah dimuat ulang dari berkas simpananmu!"
+        },
+        {
+          "index": 9,
+          "target": "Payudara sedang nonaktif! Maksudmu 'torso'/'chest'?"
+        },
+        {
+          "index": 12,
+          "target": "Payudara sedang aktif! Maksudmu 'boobs'/'tits'?"
+        },
+        {
+          "index": 25,
+          "target": "Nama penggeser tidak dikenali!"
+        },
+        {
+          "index": 26,
+          "target": "Nilai untuk {0}: {1:N2}"
+        },
+        {
+          "index": 27,
+          "target": "Nilai akhir tidak bisa dibaca!"
+        },
+        {
+          "index": 28,
+          "target": "Nilai saat ini untuk “"
+        },
+        {
+          "index": 29,
+          "target": "” sudah di luar rentang yang diizinkan!"
+        },
+        {
+          "index": 30,
+          "target": "Nilai akhir untuk “"
+        },
+        {
+          "index": 31,
+          "target": "” di luar rentang yang diizinkan!"
+        },
+        {
+          "index": 32,
+          "target": "Nilai penggeser {0} berubah dari {1:N2} ke {2} dalam {3} detik"
+        }
+      ]
+    },
+    {
+      "token": 100664199,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Look",
+      "stock": [
+        "No State specified!",
+        "Setting eyes to {0}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Keadaan belum ditentukan!"
+        },
+        {
+          "index": 1,
+          "target": "Mengatur keadaan mata ke {0}!"
+        }
+      ]
+    },
+    {
+      "token": 100664200,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Mouth",
+      "stock": [
+        "Opening mouth!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Membuka mulut!"
+        }
+      ]
+    },
+    {
+      "token": 100664201,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Food",
+      "stock": [
+        "Food level is currently: {0}",
+        "bypass",
+        "BypassFoodCapacity is now {0}",
+        "rate",
+        "FoodDigestRate is now {0}",
+        "cap",
+        "FoodCapacity is now {0}",
+        "Food level is now: {0}",
+        "fatlyss",
+        "Fatlyss Mode is now ",
+        "Off",
+        "On",
+        "!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tingkat kenyang saat ini: {0}"
+        },
+        {
+          "index": 2,
+          "target": "BypassFoodCapacity sekarang {0}"
+        },
+        {
+          "index": 4,
+          "target": "FoodDigestRate sekarang {0}"
+        },
+        {
+          "index": 6,
+          "target": "FoodCapacity sekarang {0}"
+        },
+        {
+          "index": 7,
+          "target": "Tingkat kenyang sekarang: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Mode Fatlyss: "
+        },
+        {
+          "index": 10,
+          "target": "nonaktif"
+        },
+        {
+          "index": 11,
+          "target": "aktif"
+        },
+        {
+          "index": 13,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664202,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Blink",
+      "stock": [
+        "BlinkPatch is now off",
+        "BlinkPatch is now on",
+        "on",
+        "BlinkPatch is now on",
+        "off",
+        "BlinkPatch is now off",
+        "reset",
+        "BlinkPercent set to default (30)",
+        "BlinkPercent is now {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "BlinkPatch sekarang nonaktif"
+        },
+        {
+          "index": 1,
+          "target": "BlinkPatch sekarang aktif"
+        },
+        {
+          "index": 3,
+          "target": "BlinkPatch sekarang aktif"
+        },
+        {
+          "index": 5,
+          "target": "BlinkPatch sekarang nonaktif"
+        },
+        {
+          "index": 7,
+          "target": "BlinkPercent dikembalikan ke nilai bawaan (30)"
+        },
+        {
+          "index": 8,
+          "target": "BlinkPercent sekarang {0}"
+        },
+        {
+          "index": 9,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664203,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Unstuck",
+      "stock": [
+        "Nudged you slightly."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Kamu sudah didorong sedikit."
+        }
+      ]
+    },
+    {
+      "token": 100664204,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Call",
+      "stock": [
+        "Called HB Phone",
+        "_npc_",
+        "HB",
+        "HB",
+        "Based",
+        "Based",
+        "Portal",
+        "WorldPortal",
+        "World Portal",
+        "portal",
+        "Torta",
+        "Fisher",
+        "_npc_fisher",
+        "Torta",
+        "Vanity",
+        "Mirror",
+        "VanityMirror",
+        "Vanity Mirror",
+        "_npc_vanityMirror",
+        "Vanity",
+        "Frankie",
+        "_npc_sallyWorker_frankie_01",
+        "Craig",
+        "_npc_sallyWorker_craig",
+        "Trip",
+        "_npc_dyeMerchant",
+        "Mad Statue",
+        "MadStatue",
+        "_npc_madStatue",
+        "Ammagon",
+        "Porky",
+        "_npc_ammagon",
+        "Contact unavailable!",
+        "Index was out of range, using #0!",
+        "{0}",
+        "Called {0} (Skipped to branch #{1})",
+        "Called "
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Telepon HB dipanggil"
+        },
+        {
+          "index": 32,
+          "target": "Kontak tidak tersedia!"
+        },
+        {
+          "index": 33,
+          "target": "Indeks di luar rentang. Menggunakan #0 sebagai gantinya!"
+        },
+        {
+          "index": 35,
+          "target": "Memanggil {0} (melompat ke cabang dialog #{1})"
+        },
+        {
+          "index": 36,
+          "target": "Memanggil "
+        }
+      ]
+    },
+    {
+      "token": 100664205,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CallWorldPortal",
+      "stock": [
+        "_entity_worldPortal",
+        "World Portal unavailable!",
+        "Called World Portal"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Portal Dunia tidak tersedia!"
+        },
+        {
+          "index": 2,
+          "target": "Memanggil Portal Dunia"
+        }
+      ]
+    },
+    {
+      "token": 100664206,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Wiki",
+      "stock": [
+        "Opening Homebrewery Wiki Homepage!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
+        "commands",
+        "cmd",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands",
+        "effects",
+        "effect",
+        "fx",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List",
+        "guide",
+        "Opening How to make Anything page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything",
+        "item",
+        "items",
+        "Opening All-Items Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have",
+        "armor",
+        "armour",
+        "gear",
+        "clothes",
+        "clothing",
+        "Opening All-Armor Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have",
+        "cape",
+        "capes",
+        "Opening Only-Capes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have",
+        "consumable",
+        "consumables",
+        "food",
+        "Opening Only-Consumables Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have",
+        "dye",
+        "dyes",
+        "Opening Only-Dyes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have",
+        "weapon",
+        "weapons",
+        "Opening Only-Weapons Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have",
+        "Searching wiki for your args!",
+        "https://github.com/search?q=repo%3ACatman-232%2FHomebrewery+",
+        "&type=wikis"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Membuka halaman utama wiki Homebrewery!"
+        },
+        {
+          "index": 4,
+          "target": "Membuka halaman perintah obrolan!"
+        },
+        {
+          "index": 9,
+          "target": "Membuka halaman daftar efek barang habis pakai!"
+        },
+        {
+          "index": 12,
+          "target": "Membuka panduan membuat konten!"
+        },
+        {
+          "index": 16,
+          "target": "Membuka halaman properti yang berlaku untuk semua barang!"
+        },
+        {
+          "index": 23,
+          "target": "Membuka halaman properti yang berlaku untuk semua zirah!"
+        },
+        {
+          "index": 27,
+          "target": "Membuka halaman properti khusus jubah!"
+        },
+        {
+          "index": 32,
+          "target": "Membuka halaman properti khusus barang habis pakai!"
+        },
+        {
+          "index": 36,
+          "target": "Membuka halaman properti khusus pewarna!"
+        },
+        {
+          "index": 40,
+          "target": "Membuka halaman properti khusus senjata!"
+        },
+        {
+          "index": 42,
+          "target": "Mencari istilah yang kamu masukkan di wiki Homebrewery di GitHub!"
+        }
+      ]
+    },
+    {
+      "token": 100664207,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Xyz",
+      "stock": [
+        "Your position is:\nX: {0},\nY: {1},\nZ: {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Posisimu:\nX: {0},\nY: {1},\nZ: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664208,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "MyLimits",
+      "stock": [
+        "No Slider specified!",
+        "No Race specified!",
+        "byrdle",
+        "bird",
+        "chang",
+        "rat",
+        "imp",
+        "goblin",
+        "gob",
+        "kubold",
+        "kobold",
+        "poon",
+        "pon",
+        "me",
+        "Unrecognised race name!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "torso",
+        "chest",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Your {0} range for {1} is {2}",
+        "No value given!",
+        "min",
+        "Couldn't parse value!",
+        "max",
+        "Couldn't parse value!",
+        "Couldn't parse value!",
+        "Unrecognised subcommand! / Couldn't parse min value!",
+        "Your {0} range for {1} is now {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Penggeser belum ditentukan!"
+        },
+        {
+          "index": 1,
+          "target": "Ras belum ditentukan!"
+        },
+        {
+          "index": 14,
+          "target": "Nama ras tidak dikenali!"
+        },
+        {
+          "index": 32,
+          "target": "Nama penggeser tidak dikenali!"
+        },
+        {
+          "index": 33,
+          "target": "Rentang penggeser “{1}” untuk ras “{0}”: {2}"
+        },
+        {
+          "index": 34,
+          "target": "Belum ada nilai yang dimasukkan!"
+        },
+        {
+          "index": 36,
+          "target": "Nilai tidak bisa dibaca!"
+        },
+        {
+          "index": 38,
+          "target": "Nilai tidak bisa dibaca!"
+        },
+        {
+          "index": 39,
+          "target": "Nilai tidak bisa dibaca!"
+        },
+        {
+          "index": 40,
+          "target": "Subperintah tidak dikenali atau nilai minimum tidak bisa dibaca!"
+        },
+        {
+          "index": 41,
+          "target": "Rentang baru penggeser “{1}” untuk ras “{0}”: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664209,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "TestDye",
+      "stock": [
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "give",
+        "spawn",
+        "drop",
+        "Spawned a TEST Dye!",
+        "hue",
+        "TEST Dye Hue is now: {0:N2}",
+        "sat",
+        "saturation",
+        "TEST Dye Saturation is now: {0:N2}",
+        "bri",
+        "brightness",
+        "TEST Dye Brightness is now: {0:N2}",
+        "con",
+        "contrast",
+        "TEST Dye Contrast is now: {0:N2}",
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Pewarna UJI: rona {0:N2}, saturasi {1:N2}, kecerahan {2:N2}, kontras {3:N2}"
+        },
+        {
+          "index": 4,
+          "target": "Pewarna UJI telah dibuat!"
+        },
+        {
+          "index": 6,
+          "target": "Rona pewarna UJI sekarang: {0:N2}"
+        },
+        {
+          "index": 9,
+          "target": "Saturasi pewarna UJI sekarang: {0:N2}"
+        },
+        {
+          "index": 12,
+          "target": "Kecerahan pewarna UJI sekarang: {0:N2}"
+        },
+        {
+          "index": 15,
+          "target": "Kontras pewarna UJI sekarang: {0:N2}"
+        },
+        {
+          "index": 16,
+          "target": "Pewarna UJI: rona {0:N2}, saturasi {1:N2}, kecerahan {2:N2}, kontras {3:N2}"
+        },
+        {
+          "index": 17,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664210,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogCFG",
+      "stock": [
+        "cmd",
+        "LogCommands in console is now on!",
+        "LogCommands in console is now off!",
+        "LogCommands in console is now off!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Pencatatan perintah di konsol diaktifkan!"
+        },
+        {
+          "index": 2,
+          "target": "Pencatatan perintah di konsol dinonaktifkan!"
+        },
+        {
+          "index": 3,
+          "target": "Pencatatan perintah di konsol dinonaktifkan!"
+        },
+        {
+          "index": 4,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664212,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Freecam",
+      "stock": [
+        "Freecam requires CameraDX to be on!",
+        "Couldn't switch on Freecam!",
+        "Freecam switched ",
+        "off",
+        "on",
+        "!",
+        "lock",
+        "Freecam switched on into Locked Mode!",
+        "Freecam Movement lock switched ",
+        "off",
+        "on",
+        "!",
+        "axis",
+        "Freecam move axis switched to ",
+        "camera",
+        "world",
+        "!",
+        "speed",
+        "Freecam move speed is {0:N2}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX harus aktif untuk memakai kamera bebas!"
+        },
+        {
+          "index": 1,
+          "target": "Kamera bebas gagal diaktifkan!"
+        },
+        {
+          "index": 2,
+          "target": "Kamera bebas: "
+        },
+        {
+          "index": 3,
+          "target": "nonaktif"
+        },
+        {
+          "index": 4,
+          "target": "aktif"
+        },
+        {
+          "index": 7,
+          "target": "Kamera bebas diaktifkan dengan posisi terkunci!"
+        },
+        {
+          "index": 8,
+          "target": "Kunci gerakan karakter: "
+        },
+        {
+          "index": 9,
+          "target": "nonaktif"
+        },
+        {
+          "index": 10,
+          "target": "aktif"
+        },
+        {
+          "index": 13,
+          "target": "Acuan sumbu gerakan kamera bebas: "
+        },
+        {
+          "index": 14,
+          "target": "kamera"
+        },
+        {
+          "index": 15,
+          "target": "dunia"
+        },
+        {
+          "index": 18,
+          "target": "Kecepatan gerak kamera bebas: {0:N2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664213,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Show",
+      "stock": [
+        "No item to show!",
+        "No matching item found!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tidak ada barang untuk dipamerkan!"
+        },
+        {
+          "index": 1,
+          "target": "Tidak ditemukan barang yang cocok!"
+        }
+      ]
+    },
+    {
+      "token": 100664216,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Fog",
+      "stock": [
+        "NoFog is now ",
+        "off",
+        "on",
+        "!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Peniadaan kabut: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        }
+      ]
+    },
+    {
+      "token": 100664217,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Time",
+      "stock": [
+        "Cannot use this command as a client!",
+        "No argument given!",
+        "stop",
+        "freeze",
+        "pause",
+        "Time has stopped!",
+        "ZA WARUDO! Toki yo tomare!",
+        "go",
+        "resume",
+        "start",
+        "Time has resumed!",
+        "...Soshite toki wa ugokidasu.",
+        "morning",
+        "Time set to Sunrise (6am)!",
+        "day",
+        "Time set to Midday (12pm)!",
+        "evening",
+        "Time set to Sunset (8pm)!",
+        "night",
+        "Time set to Midnight (0am/12am)!",
+        "am",
+        "Time set to {0}am!",
+        "Argument not recognised!",
+        "pm",
+        "Time set to {0}pm!",
+        "Argument not recognised!",
+        "am",
+        "pm",
+        "Time set to {0}{1}!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Perintah ini hanya bisa dipakai saat bermain sendiri atau ketika kamu menjadi host server!"
+        },
+        {
+          "index": 1,
+          "target": "Belum ada argumen yang dimasukkan!"
+        },
+        {
+          "index": 5,
+          "target": "Waktu berhenti!"
+        },
+        {
+          "index": 6,
+          "target": "ZA WARUDO! Berhentilah, waktu!"
+        },
+        {
+          "index": 10,
+          "target": "Waktu kembali berjalan!"
+        },
+        {
+          "index": 11,
+          "target": "…Dan waktu kembali berjalan."
+        },
+        {
+          "index": 13,
+          "target": "Waktu diatur ke matahari terbit (06.00)!"
+        },
+        {
+          "index": 15,
+          "target": "Waktu diatur ke tengah hari (12.00)!"
+        },
+        {
+          "index": 17,
+          "target": "Waktu diatur ke matahari terbenam (20.00)!"
+        },
+        {
+          "index": 19,
+          "target": "Waktu diatur ke tengah malam (00.00)!"
+        },
+        {
+          "index": 21,
+          "target": "Waktu diatur ke pukul {0} am!"
+        },
+        {
+          "index": 22,
+          "target": "Argumen tidak dikenali!"
+        },
+        {
+          "index": 24,
+          "target": "Waktu diatur ke pukul {0} pm!"
+        },
+        {
+          "index": 25,
+          "target": "Argumen tidak dikenali!"
+        },
+        {
+          "index": 28,
+          "target": "Waktu diatur ke pukul {0} {1}!"
+        },
+        {
+          "index": 29,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664218,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "JiggleSettings",
+      "stock": [
+        "Custom Jiggle is now ",
+        "off",
+        "on",
+        "!",
+        "reload",
+        "Reloaded JiggleSettings.cfg file!",
+        "Unrecognised body part name!",
+        "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "Failed to get a ConfigEntry!",
+        "Unrecognised property name!",
+        "{0}: {1}: {2:N2}",
+        "Failed to get the ConfigEntry!",
+        "{0}: {1}: {2:N2} => {3:N2}",
+        "Failed to get the ConfigEntry!",
+        "Couldn't parse value!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Goyangan khusus: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        },
+        {
+          "index": 5,
+          "target": "Berkas JiggleSettings.cfg dimuat ulang!"
+        },
+        {
+          "index": 6,
+          "target": "Nama bagian tubuh tidak dikenali!"
+        },
+        {
+          "index": 7,
+          "target": "{0}: kekakuan {1:N2}, elastisitas {2:N2}, peredaman {3:N2}, inersia {4:N2}"
+        },
+        {
+          "index": 8,
+          "target": "Entri ConfigEntry tidak bisa diambil!"
+        },
+        {
+          "index": 9,
+          "target": "Nama properti tidak dikenali!"
+        },
+        {
+          "index": 11,
+          "target": "Entri ConfigEntry tidak bisa diambil!"
+        },
+        {
+          "index": 13,
+          "target": "Entri ConfigEntry tidak bisa diambil!"
+        },
+        {
+          "index": 14,
+          "target": "Nilai tidak bisa dibaca!"
+        }
+      ]
+    },
+    {
+      "token": 100664219,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Weather",
+      "stock": [
+        "Cannot use this command as a client!",
+        "This map does not have Weather!",
+        "Toggled Weather ",
+        "Off",
+        "On",
+        " (Cycle ",
+        "running",
+        "stopped",
+        ")",
+        "on",
+        "Weather forced on (Cycle stopped)",
+        "off",
+        "Weather forced off (Cycle stopped)",
+        "reset",
+        "Weather cycle resumed",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Perintah ini hanya bisa dipakai saat bermain sendiri atau ketika kamu menjadi host server!"
+        },
+        {
+          "index": 1,
+          "target": "Peta ini tidak memiliki efek cuaca!"
+        },
+        {
+          "index": 2,
+          "target": "Efek cuaca: "
+        },
+        {
+          "index": 3,
+          "target": "nonaktif"
+        },
+        {
+          "index": 4,
+          "target": "aktif"
+        },
+        {
+          "index": 5,
+          "target": " (siklus: "
+        },
+        {
+          "index": 6,
+          "target": "berjalan"
+        },
+        {
+          "index": 7,
+          "target": "berhenti"
+        },
+        {
+          "index": 10,
+          "target": "Efek cuaca dipaksa aktif (siklus berhenti)"
+        },
+        {
+          "index": 12,
+          "target": "Efek cuaca dipaksa nonaktif (siklus berhenti)"
+        },
+        {
+          "index": 14,
+          "target": "Siklus cuaca dilanjutkan"
+        },
+        {
+          "index": 15,
+          "target": "Argumen tidak dikenali!"
+        }
+      ]
+    },
+    {
+      "token": 100664220,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CapeTailMode",
+      "stock": [
+        "TailMode is currently: {0}",
+        "Argument not recognised!",
+        "cape",
+        "up",
+        "down",
+        "TailMode set to: {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nilai TailMode saat ini: {0}"
+        },
+        {
+          "index": 1,
+          "target": "Argumen tidak dikenali!"
+        },
+        {
+          "index": 5,
+          "target": "TailMode diatur ke {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX, putaran mengelilingi kepala: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX, selalu tampilkan karakter: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX, abaikan benturan: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Rentang zum CameraDX dikembalikan ke bawaan (0.6 - 60)"
+        },
+        {
+          "index": 1,
+          "target": "Langkah dan kecepatan zum CameraDX dikembalikan ke bawaan (35.5 dan 65.5)"
+        },
+        {
+          "index": 2,
+          "target": "Opsi CameraDX diatur ke false"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Jarak minimum zum CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Jarak maksimum zum CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX, minimum: {0}, maksimum: {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Langkah zum CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Kecepatan zum CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Penggantian Jarak Tampilan: "
+        },
+        {
+          "index": 1,
+          "target": "nonaktif"
+        },
+        {
+          "index": 2,
+          "target": "aktif"
+        },
+        {
+          "index": 4,
+          "target": "Jarak ke bidang kliping jauh: {0}"
+        },
+        {
+          "index": 5,
+          "target": "Jarak baru ke bidang kliping jauh: {0}"
+        },
+        {
+          "index": 6,
+          "target": "Nilai tidak bisa dibaca!"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel: -1 (pencatatan nonaktif)"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel: 0 (semuanya)"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel: 1 (debug, pesan, peringatan, galat)"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel: 2 (pesan, peringatan, galat)"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel: 3 (peringatan, galat)"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel: 4 (hanya galat)"
+        }
+      ]
+    }
+  ]
+}
