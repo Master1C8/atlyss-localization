@@ -1,0 +1,4912 @@
+{
+  "locale": "cs-vnrevival",
+  "version": "4.7.13",
+  "sha256": "bcc311c618c7e86ccd9f8c2b45b3c31303c29dd54e9a4f0292a98a5e0b1108d0",
+  "mvid": "a14e752d-a254-442d-bed1-e6b1ddc07037",
+  "pack": "Catman-Homebrewery",
+  "items": [
+    {
+      "id": "Cape/Catman_OhYeahCapesExist",
+      "sha256": "222c6fa370d08f3800fb07c4d957b40b3ebc1d993dd70cd7be00d550cf2bbc8e",
+      "name": "Just a cape",
+      "description": "Yeah it's just a cape, I don't see what the big deal is...",
+      "targetName": "Jen plášť",
+      "targetDescription": "Jo, je to jen plášť. Nechápu, co je na tom tak zvláštního…"
+    },
+    {
+      "id": "Cape/Catman_WingsCape",
+      "sha256": "fcdca754cb3147ba2c630be85a50656d80e0f259ba8ac570b2977a69a626a288",
+      "name": "Wings (Very Serious)",
+      "description": "Take these broken wings and learn to fly again...\nIcon by Remedy.",
+      "targetName": "Křídla (zcela vážně)",
+      "targetDescription": "Vezmi si ta zlomená křídla a nauč se znovu létat…\nIkona: Remedy."
+    },
+    {
+      "id": "Cape/DyableCape",
+      "sha256": "001a1b80ce32de0bb423becd85237a7c4c8de0c55038e8bad526d6c243d46b25",
+      "name": "Cape (Dyable)",
+      "description": "You can Dye this cape.",
+      "targetName": "Plášť (lze obarvit)",
+      "targetDescription": "Tenhle plášť se dá obarvit."
+    },
+    {
+      "id": "Cape/Kiruex_KeepYourTailDown",
+      "sha256": "bfa5773b9553d5dcff45f836aebd1887bf969e6888c45aca817d181d10be4f41",
+      "name": "Invisible Weight",
+      "description": "Don't lift your tail to strangers.\nContributed by Kiruex.",
+      "targetName": "Neviditelné závaží",
+      "targetDescription": "Nezvedej ocas před cizími lidmi.\nOd Kiruex."
+    },
+    {
+      "id": "Cape/SaucyGoblin_LeashCape",
+      "sha256": "f9440dbfd5adb1a475756f9eef937c5cf27914306461aafd210e11c24f3b8fe2",
+      "name": "Chain Leash",
+      "description": "For when you need to stop the Tank from running off ahead and pulling most of the dungeon by themselves.\nCreated by SaucyGoblin",
+      "targetName": "Řetězové vodítko",
+      "targetDescription": "Pro případ, že potřebuješ zastavit tanka, než se rozběhne napřed a natáhne na sebe většinu nepřátel v podzemí.\nAutorství: SaucyGoblin"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_CollarExample",
+      "sha256": "e61a75eba7d4ed53f9d70c2a3fe4632dfa4f8bc9243b2f37896e68b1ca912774",
+      "name": "Good Puppy Collar",
+      "description": "Just an example really, but I'm sure someone will really enjoy this.\nMesh by SaucyGoblin, Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Obojek pro hodného pejska",
+      "targetDescription": "Je to vlastně jen ukázka, ale někomu se to určitě bude hodně líbit.\nModel: SaucyGoblin, textura: Cowpy, ikona: Remedy."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChest",
+      "sha256": "5ce5f8c7885f8c1f8de129bdb69d30e84590406ce13d3dfe7e8887863645dd07",
+      "name": "Meat's 'Chestplate'",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meatův „hrudní plát“",
+      "targetDescription": "Přitahuje útoky, takže zranění schytáš ty místo svých spojenců.\nAutorství: SaucyGoblin."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChestAlt",
+      "sha256": "ae693aabfd4d800e1654f4591e919a74ab622c46d191810d50127ff8cf8d81f5",
+      "name": "Meat's 'Chestplate' (Alt)",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meatův „hrudní plát“ (varianta)",
+      "targetDescription": "Přitahuje útoky, takže zranění schytáš ty místo svých spojenců.\nAutorství: SaucyGoblin."
+    },
+    {
+      "id": "Consumable/500Ciggies",
+      "sha256": "44570066fd93c7ba4dc654f7c84846926c23acce0d1b12a0124b5c3211084c74",
+      "name": "Five Hundred Cigarettes",
+      "description": "Smoking Kills... and this will do it 500 times faster! 'It is not food!'\n(Thanks to Remedy for the icon)",
+      "targetName": "Pět set cigaret",
+      "targetDescription": "Kouření zabíjí… a s tímhle to půjde 500krát rychleji! „To není k jídlu!“\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/99pFlake",
+      "sha256": "c715d143aa8525e6cc0cfc6bf2fbf981dcf7fa0e28ffa1c634a22a361d3feee3",
+      "name": "99p Flake",
+      "description": "The epitome of ice cream van offerings. Doesn't cost 99p though.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Zmrzlina s Flake za 99 pencí",
+      "targetDescription": "Klasika ze zmrzlinářského vozu. Jenže za 99 pencí ji nedostaneš.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/AirCone",
+      "sha256": "999eb6ddc82f8348da81012eef9f6deb7aaf62dca1b1d7b9c38b21dd89dbe1eb",
+      "name": "Air Ice Cream Cone",
+      "description": "Fat free, lactose free, hopefully gluten free too.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout vzduchové zmrzliny",
+      "targetDescription": "Bez tuku, bez laktózy a snad i bez lepku.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/AirSS",
+      "sha256": "7899ae610c91151ed2af64bc0d52af8145914c5d40b7e8408b728b65ac1da497",
+      "name": "Empty Softserve Cone",
+      "description": "'Sorry, the ice cream machine's broken.'\nMmm, tastes like cardboard!\n(Thanks to Remedy for the icon)",
+      "targetName": "Prázdný kornout na točenou zmrzlinu",
+      "targetDescription": "„Promiňte, zmrzlinovač je rozbitý.“\nMňam, chutná jako karton!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/BoiledPearlpeas",
+      "sha256": "0e2c251c68bd7102725e253e1afcbe4ec85aa90f6830d1871ec43b48bf7443e6",
+      "name": "Boiled Pearlpeas",
+      "description": "A bowl of rather bland boiled Pearlpeas.\n(Created by Remedy)",
+      "targetName": "Vařený perlový hrášek",
+      "targetDescription": "Miska poněkud mdlého vařeného perlového hrášku.\n(Autorství: Remedy)"
+    },
+    {
+      "id": "Consumable/BoneHurtingJuice",
+      "sha256": "f7779a6015471f2adb9d0aab5848590359c3733be20d88e10c9166adb844332c",
+      "name": "Bone Hurting Juice",
+      "description": "Oof! Owie! Ouch! My bones!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Džus, ze kterého bolí kosti",
+      "targetDescription": "Uf! Jau! Au! Moje kosti!\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "Consumable/CanofWhoopass",
+      "sha256": "9b9d715a4c59ac24205959b44e888b782a7aaa49086290ec37f151085110c612",
+      "name": "Can of Whoop Ass",
+      "description": "You do not want to open it!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Plechovka na nakládačku",
+      "targetDescription": "Radši ji neotvírej!\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "Consumable/ChilliPepper",
+      "sha256": "1377764b0124eed5823ff6f94fb6ab25daad6adda9204564fa928e9d9b63dae7",
+      "name": "Chilli Pepper",
+      "description": "Hotter than a summer's day in hell!\n(Thanks to Remedy for the icon)",
+      "targetName": "Chilli paprička",
+      "targetDescription": "Pálí víc než letní den v pekle!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoChipCone",
+      "sha256": "98bc3546aeb265374f3c7cc72929ebdfb92bc286ff0365d0f31dc2b3c79240be",
+      "name": "Choc Chip Ice Cream Cone",
+      "description": "Can't have too much of a good thing, so here's chocolate in your chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout čokoládové zmrzliny s kousky čokolády",
+      "targetDescription": "Dobrého není nikdy dost, tak tady máš čokoládu v čokoládě.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoCone",
+      "sha256": "a81a43fb0aba62b85a0bbe841297b0b210e553f5c52c5fb3165c49f05de384b9",
+      "name": "Chocolate Ice Cream Cone",
+      "description": "Made with real chocolate, as opposed to unreal chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout čokoládové zmrzliny",
+      "targetDescription": "Z pravé čokolády, žádná nepravá čokoláda.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoFla",
+      "sha256": "cbc7c6449609aff9f22e470881131d876c78f912d6c943e1ca571886fcd42981",
+      "name": "Choc Softserve w/ Flake",
+      "description": "You can't get enough chocolate, can you?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená čokoládová zmrzlina s Flake",
+      "targetDescription": "Čokolády nemáš nikdy dost, co?\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoFlaSpr",
+      "sha256": "625da8d2e24e267e023f58fc8e0855c09148d8406be22c001d2d92d4bb01cf8b",
+      "name": "Choc w/ Flake & Sprinkles",
+      "description": "Not chocolate sprinkles for the clean sweep, but who's complaining?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená čokoládová zmrzlina s Flake a posypkou",
+      "targetDescription": "Až na posypku je všechno čokoládové. Ale kdo by si stěžoval?\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoSS",
+      "sha256": "8280daf1785e9f537b8f07e4f25adc5d1eef6ad51ebda337757d776bf11c1e80",
+      "name": "Chocolate Softserve",
+      "description": "Artificially flavoured chocolate still tastes great somehow.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená čokoládová zmrzlina",
+      "targetDescription": "I s umělou čokoládovou příchutí kupodivu chutná skvěle.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoSSSpr",
+      "sha256": "cb9e2db804685dc1a72953cea97620801e726e7aa834daf51ea9b81c7c4c80f8",
+      "name": "Choc Softserve w/ Sprinkles",
+      "description": "Chocolate with sprinkles?!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená čokoládová zmrzlina s posypkou",
+      "targetDescription": "Čokoládová s posypkou?!\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/ChoccyMilk",
+      "sha256": "82624fd887a4764e9e0952c155c59875a832150e755173ad177f9d1f08753d95",
+      "name": "Here, some choccy milk",
+      "description": "because your epic\n(Thanks to Remedy for the icon)",
+      "targetName": "Na, čokoládový mlíčko",
+      "targetDescription": "protože si super\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/Croissant",
+      "sha256": "05c4feafdbae22143613fd67a0ddf907c9d0d3e2c8b5a716e67084d287b3955e",
+      "name": "Croissant (Food)",
+      "description": "Easier to just eat it than try to explain how to pronounce it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Croissant (jídlo)",
+      "targetDescription": "Sníst ho je jednodušší než vysvětlovat, jak se to čte.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DanceFever",
+      "sha256": "dd36a5ebe358afd7dc6106192ae6477d8dde15c20c52193b5fb265f5c64228a6",
+      "name": "Dance Fever",
+      "description": "You won't be able to control your feet!\n(Thanks to Remedy for the icon)",
+      "targetName": "Taneční horečka",
+      "targetDescription": "Nohy tě přestanou poslouchat!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DogBiscuit",
+      "sha256": "49069a0b7908be2ab67dcdc01f1948d1f3d5c26ce6b7c215d12fbd24e21397a1",
+      "name": "Dog Biscuit",
+      "description": "Their actual name is trademarked by some meddlesome kids.\n(Thanks to Remedy for the icon)",
+      "targetName": "Psí sušenka",
+      "targetDescription": "Její pravý název si zaregistrovala parta všetečných děcek.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/Donut",
+      "sha256": "ded29d5dd5f0b36fda5f171005c70d925a4cf691ea6f4497c77c10925665e7bf",
+      "name": "Ring Donut",
+      "description": "Mysterious sugar bagel.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s dírou",
+      "targetDescription": "Záhadný cukrový bagel.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutBB",
+      "sha256": "34ae526b22535151d5248c3d74b1cf1b29d7c9bd33a0bb44fe36893806ff29cc",
+      "name": "Blueberry Glazed Donut",
+      "description": "Fortunately, the blueberry flavouring won't turn you into one.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s borůvkovou polevou",
+      "targetDescription": "Borůvkové aroma tě naštěstí v borůvku nepromění.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutChoc",
+      "sha256": "0b2a418d056f8f002f292908b8f2510641901934696379921fd5e18a2895ecff",
+      "name": "Choc Glazed Ring Donut",
+      "description": "A bit of chocolate improves almost everything.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s dírou a čokoládovou polevou",
+      "targetDescription": "Trocha čokolády vylepší skoro všechno.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutChocS",
+      "sha256": "531ad0513f2fd51e5b6038b34ac50fa7c45d1b0e4e557d02f65f814efcf49a45",
+      "name": "Choc Glazed Donut w/ Sprinkles",
+      "description": "Decorated haphazardly with colourful sprinkles.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s čokoládovou polevou a posypkou",
+      "targetDescription": "Barevná posypka je na ní naházená jen tak ledabyle.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutJamRing",
+      "sha256": "33b97d7af7ac512eef564d77106a652fde167584460f9712a73519a705ebca1d",
+      "name": "Jelly-filled Ring Donut",
+      "description": "Somehow they found the space to fill this ring donut, maybe if you're lucky you'll taste a bit of that filling.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s dírou plněná džemem",
+      "targetDescription": "Nějak se jim podařilo udělat v téhle koblize s dírou místo na náplň. S trochou štěstí ucítíš i trochu džemu.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutJellyFilled",
+      "sha256": "410570b7a642e84ee8bd4eb95d28a23d7ffb1bec58571caf0f31826c7919637f",
+      "name": "Jelly-filled Donut",
+      "description": "These Donuts are great! Jelly-Filled are my favorite! Nothing beats a Jelly-Filled Donut!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha plněná džemem",
+      "targetDescription": "Tyhle koblihy jsou skvělé! Nejradši mám ty s džemem! Na koblihu s džemem nic nemá!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/DonutLemon",
+      "sha256": "46bcf7258d9f1b4e0399268c0ad9b8d7451d637c42be4c74926ad5617de9d297",
+      "name": "Lemon Glazed Donut",
+      "description": "Far more convenient than a Lemon Drizzle Cake.\n(Thanks to Remedy for the icon)",
+      "targetName": "Kobliha s citronovou polevou",
+      "targetDescription": "Mnohem praktičtější než citronový moučník prolitý sirupem.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/Enderios",
+      "sha256": "884f027c841410a6232bf118b52f4ee8a48aaf13bfb4150efd16fd1e62921eb0",
+      "name": "Enderios",
+      "description": "253g of sugar, 53g of fat, and 394g of Ender dust. Part of a complete nutritious breakfast!\n(Created by Remedy)",
+      "targetName": "Enderios",
+      "targetDescription": "253 g cukru, 53 g tuku a 394 g prachu z Endu. Součást plnohodnotné výživné snídaně!\n(Autorství: Remedy)"
+    },
+    {
+      "id": "Consumable/FizzyLiftingDrink",
+      "sha256": "1c1e4cb7a9caebd4989bec0cda6ac79991fa964b4558f72b93e1572ae8b84a8d",
+      "name": "Flutter Fizz Pop",
+      "description": "Acquired from a 'Billy Bonka Inc.' factory. Warning: Don't jump!\n(Thanks to Remedy for the icon)",
+      "targetName": "Létavá limonáda",
+      "targetDescription": "Pochází z továrny „Billy Bonka Inc.“. Varování: Neskákej!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/FizzyStatic",
+      "sha256": "502bb661d5ec7e22c43d89fe45e9509d8acc4861a4a12c5b184e09255d38c402",
+      "name": "Large Fizzy Static",
+      "description": "You can't remember what this tastes like.\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Velká šumivá statika",
+      "targetDescription": "Nevzpomínáš si, jak to chutná.\nZůstane po ní pocit vnitřní prázdnoty.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/HairWashDye",
+      "sha256": "32f15b61973a39aec88799d06585b85b7dccf0e303d39b3de6aff540da513094",
+      "name": "Hair Dye Remover",
+      "description": "Only removes the dye, not the hair along with it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Odstraňovač barvy na vlasy",
+      "targetDescription": "Odstraní jen barvu. Vlasy zůstanou na místě.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/HotDrink",
+      "sha256": "42930d349e6a20a5417180f85883d0007a939b132689a50581b59778cd5c6c5e",
+      "name": "Mug of Drink (Hot)",
+      "description": "I can't tell if it's coffee, hot chocolate, or black tea, but it's definitely Hot!\n(Thanks to Tea for the icon)",
+      "targetName": "Hrnek horkého nápoje",
+      "targetDescription": "Těžko říct, jestli je to káva, horká čokoláda nebo černý čaj. Ale tutově to pálí!\n(Díky Tea za ikonu)"
+    },
+    {
+      "id": "Consumable/LazyTownCone",
+      "sha256": "9c31c578f6cd0c8d9a07291e4a288d166dc79b1dd344bd1e2d2c79f921fbf686",
+      "name": "An Ice Cream about... this high!",
+      "description": "'What do I owe you?' 'Nothing! It's for free!'\n'HEY! ROBBIE ROTTEN?!'\n(Thanks to Remedy for the icon)",
+      "targetName": "Zmrzlina vysoká asi… takhle!",
+      "targetDescription": "„Kolik dlužím?“ „Nic! Je zadarmo!“\n„HEJ! ROBBIE ROTTEN?!“\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/MinChipCone",
+      "sha256": "147957f6982ae482856a12aea310959e00eaa29ae9969f9fb81e206febeb13e9",
+      "name": "Mint Choc Chip Ice Cream Cone",
+      "description": "Whoever thought of putting chocolate chips with mint ice cream was clearly a genius.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout mátové zmrzliny s kousky čokolády",
+      "targetDescription": "Kdo vymyslel dát do mátové zmrzliny kousky čokolády, zaslouží si metál.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/MinCone",
+      "sha256": "1360ec405cd1094c40de20c4de88dade504660b80f74fcf6240b1d82c43bb85c",
+      "name": "Mint Ice Cream Cone",
+      "description": "Minty Fresh! Not good for sensitive teeth.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout mátové zmrzliny",
+      "targetDescription": "Svěží máta! Pro citlivé zuby nic moc.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/Mjolk",
+      "sha256": "2afa4b02bed4710bec8aba31b139b075bff79d02d666ec1738676ef54989dae3",
+      "name": "Bottle of Milk",
+      "description": "Fresh whole milk. Locally sourced.\n(Thanks to Tea for the icon)",
+      "targetName": "Lahev mléka",
+      "targetDescription": "Čerstvé plnotučné mléko z místního zdroje.\n(Díky Tea za ikonu)"
+    },
+    {
+      "id": "Consumable/MjolkMega",
+      "sha256": "08fc267b365f42811e0ef8fbd6b726747a0cf8a9d5c4e4b325286dc55a2c9cc6",
+      "name": "Prize-winning Milk",
+      "description": "Contains all the nutrition you need to grow big.\n(Thanks to Remedy for the icon)",
+      "targetName": "Oceněné mléko",
+      "targetDescription": "Obsahuje všechny živiny, které potřebuješ k růstu.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/MoonChews",
+      "sha256": "b1b7591dd02aa0364fb6d1d2298a206c848786c4ad3c77844dff2defbf58c961",
+      "name": "Moon Chews",
+      "description": "Fortunately they don't actually taste like the moon, that would be far too cheesy.\n(Thanks to Remedy for the icon)",
+      "targetName": "Měsíční žvýkací bonbony",
+      "targetDescription": "Naštěstí nechutnají jako opravdový Měsíc. Bylo by v nich moc sýra. A vtip by byl pěkně trapný.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/NeoSS",
+      "sha256": "9a1843902f2cdd85f92310a348fc510c9c4b9d40b569144fd426531515de8224",
+      "name": "Neopolitan Softserve",
+      "description": "Indecisive? Greedy? Nah, you just want a piece of ALL of the action!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená neapolská zmrzlina",
+      "targetDescription": "Nemůžeš si vybrat? Máš velké oči? Ale kdepak, chceš prostě od VŠEHO trochu!\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/NeoSSFla",
+      "sha256": "60d8dea829421b5d6c69038d58f077417fcf4e65401c43aa42f2e09b9edf06fc",
+      "name": "Neop w/ Flake",
+      "description": "Featuring the most mixed up tasting piece of chocolate you've had for a while.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená neapolská zmrzlina s Flake",
+      "targetDescription": "S kouskem čokolády s tou nejpodivnější směsí chutí za poslední dobu.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/NeoSSSpr",
+      "sha256": "a6868823e726ee0c220033e783fe173174d6abfeafc395aaf357f0b72a0a7b97",
+      "name": "Neop w/ Sprinkles",
+      "description": "This neopolitan softserve is about as colourful as it gets.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená neapolská zmrzlina s posypkou",
+      "targetDescription": "Tahle neapolská už snad ani nemůže být barevnější.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/NeoSSSprFla",
+      "sha256": "3478634e9658710317b865bc45d5992f0d6e7f286af5277c9c9e3be0d9e44b61",
+      "name": "Neopolitan Deluxe",
+      "description": "Absolutely everything? I bet that would cost a pretty penny.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Luxusní točená neapolská zmrzlina",
+      "targetDescription": "Se vším všudy? To určitě stojí pěkný balík.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/NitroCoffee",
+      "sha256": "b7db6eeb1d517306dc3f6e0455b71c67da8b51d3663c0b7eef593e518f3f0021",
+      "name": "Mug of Nitro Coffee",
+      "description": "Gives you a short turbo boost!\n(Thanks to Remedy for the icon)",
+      "targetName": "Hrnek nitro kávy",
+      "targetDescription": "Na chvilku tě pořádně nakopne!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/Objection",
+      "sha256": "92ca6e7b2caee53f0b19c4018f453ce230d226c14b8364a92fdc05bbe164b168",
+      "name": "Objection!",
+      "description": "Interject with style!",
+      "targetName": "Námitka!",
+      "targetDescription": "Skoč do řeči stylově!"
+    },
+    {
+      "id": "Consumable/PisChipCone",
+      "sha256": "f29a7ed650318b1c9343b0a4f787c76a884dea17750a664892673a49ee0a8d41",
+      "name": "Pistachio Choc Chip Ice Cream Cone",
+      "description": "A lot of things are better with chocolate chips added to them, and this is no exception.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout pistáciové zmrzliny s kousky čokolády",
+      "targetDescription": "Spousta věcí je lepší s kousky čokolády a tahle zmrzlina není výjimka.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/PisCone",
+      "sha256": "267664873b71e06991d49caa2bf99207b8a1f9464f4f725ef62b191d1ac98650",
+      "name": "Pistachio Ice Cream Cone",
+      "description": "Apparently a species called 'Americans' love this green, nutty flavour.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout pistáciové zmrzliny",
+      "targetDescription": "Tuhle zelenou, oříškovou příchuť prý miluje druh zvaný „Američané“.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/PizzaSlice",
+      "sha256": "28bf360760929ed021da83eef9f4442c4d6fd8ed1764fc5eeaee262fd8fc5232",
+      "name": "A slice of takeaway Pizza",
+      "description": "The magical nature of this pizza allows it to have pineapple on it, but only if you want it to.\n(Thanks to Tea for the icon)",
+      "targetName": "Kousek pizzy s sebou",
+      "targetDescription": "Tahle pizza je kouzelná: může na ní být ananas, ale jen když ho chceš.\n(Díky Tea za ikonu)"
+    },
+    {
+      "id": "Consumable/RainbowFurDye",
+      "sha256": "edcf851457801a4c87a592d5893873be29dbe9bfc7823eb867185fec0d8f194c",
+      "name": "Kae's Rainbow Fur Dye",
+      "description": "Does this make your fur invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Duhová barva na srst od Kae",
+      "targetDescription": "Bude tvoje srst nezničitelná? Sahat na ni kvůli tomu nebudu!\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "Consumable/RainbowHairDye",
+      "sha256": "0990e464e312ecbb086228be6e5e2c234dbcb39bba0412c215376c28531ea27b",
+      "name": "Kae's Rainbow Hair Dye",
+      "description": "Does this make your hair invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Duhová barva na vlasy od Kae",
+      "targetDescription": "Budou tvoje vlasy nezničitelné? Sahat na ně kvůli tomu nebudu!\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "Consumable/RainbowMiscDye",
+      "sha256": "fa48f065ba62aa75068377c46f57356d274c7ac1732d899650db2552fe070b71",
+      "name": "Kae's Rainbow Misc Dye",
+      "description": "Does this make your misc parts invincible? I'm not touching them to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Duhová barva na ostatní části těla od Kae",
+      "targetDescription": "Bude zbytek tvého těla nezničitelný? Sahat na něj kvůli tomu nebudu!\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "Consumable/RockCake",
+      "sha256": "66cd0d5b87df9c2bd0895884098de634614c44d85fadad740091a854396e41b5",
+      "name": "Dwarven Rock Cake",
+      "description": "Ouch! Only for dwarf consumption.\n(Created by SaucyGoblin)",
+      "targetName": "Trpasličí kamenný koláč",
+      "targetDescription": "Au! Jen pro trpaslíky.\n(Autorství: SaucyGoblin)"
+    },
+    {
+      "id": "Consumable/ShrbCone",
+      "sha256": "c1c13b6b16c163d43bb524617aad39eb76378a978f5c9449058c6d3588375ff4",
+      "name": "Sherbet Ice Cream Cone",
+      "description": "What's with that sour look on your face?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout ovocného šerbetu",
+      "targetDescription": "Proč se tváříš tak kysele?\nKdyž ho sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/SlipOverBackwards",
+      "sha256": "3a403c7c3360036687cd46098c68466e0d68846bab480792dbcb54b287cf1d89",
+      "name": "Wet Floor Sign (Slip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Cedule „Mokrá podlaha“ (uklouznutí)",
+      "targetDescription": "Stala se vám někdy nehoda, která nebyla vaší vinou?\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/SlipOverForwards",
+      "sha256": "2f8bc781b77a411db819fa2323d4c64fbf2ddb172ca57527a70d289ee03868d6",
+      "name": "Wet Floor Sign (Trip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Cedule „Mokrá podlaha“ (zakopnutí)",
+      "targetDescription": "Stala se vám někdy nehoda, která nebyla vaší vinou?\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/SmokeBomb",
+      "sha256": "87ddded17f8ba4d346f551610ac7ac0db2e4f75b8e246b5633c308090e305f83",
+      "name": "Smoke Bomb",
+      "description": "The perfect getaway tool!\n(Thanks to Remedy for the icon)",
+      "targetName": "Dýmovnice",
+      "targetDescription": "Ideální, když potřebuješ vzít nohy na ramena!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/SpinTheBottle",
+      "sha256": "ed2c90b56e9e59aa091d1431ef6e3422202e4a492a091221b2aa364464d0d6eb",
+      "name": "Bottle of Spin",
+      "description": "Made of daring truths and truthful dares.\n(Thanks to Remedy for the icon)",
+      "targetName": "Roztáčecí lahev",
+      "targetDescription": "Z odvážných pravd a pravdomluvných úkolů.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/SpringLatte",
+      "sha256": "3850a651838fe74f3450fec03d3309aaada52138ec83e83caf26ea66f183bc5e",
+      "name": "Spring Latte",
+      "description": "Very briefly puts a big spring in your step, mind the ceiling!\n(Thanks to Remedy for the icon)",
+      "targetName": "Skákavé latté",
+      "targetDescription": "Na chviličku ti pořádně odpruží kroky. Pozor na strop!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraChipCone",
+      "sha256": "b87022502ad89660f940f1f91c8085cf23108fa2a8052970e61dbf9bfd33e2e7",
+      "name": "Strawberry Choc Chip Ice Cream Cone",
+      "description": "Putting all these ice cream custom items together has made me crave ice cream something fierce, unfortunately it's nearly 3am.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout jahodové zmrzliny s kousky čokolády",
+      "targetDescription": "Po výrobě všech těch zmrzlinových předmětů mám na zmrzlinu děsnou chuť. Jenže už jsou skoro tři ráno.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraCone",
+      "sha256": "1ad0a025239a13af00eb85238080acfccbf01b773f9744636be1ff3b4c7de25a",
+      "name": "Strawberry Ice Cream Cone",
+      "description": "If you're a little lad who loves berries and cream, this one's for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout jahodové zmrzliny",
+      "targetDescription": "Jestli stejně jako ten klučina z reklamy miluješ lesní plody se smetanou, tahle zmrzlina je pro tebe.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraFla",
+      "sha256": "7a6ebbfea5c7deb0c48c6d0e558df098b7bed960cd7cf73d4c44d636dd08eb40",
+      "name": "Strawb Softserve w/ Flake",
+      "description": "Do you eat the Flake with the ice cream, or save it for last?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená jahodová zmrzlina s Flake",
+      "targetDescription": "Sníš Flake se zmrzlinou, nebo si ho necháš nakonec?\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraFlaSpr",
+      "sha256": "4bed05d3219f5a6a947f9e5c812b1757f29194a3d2be714b5e32ae92fab234ca",
+      "name": "Strawb w/ Flake & Sprinkles",
+      "description": "You'll feel like sweet shop royalty with this one.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená jahodová zmrzlina s Flake a posypkou",
+      "targetDescription": "S touhle zmrzlinou si budeš připadat jako na cukrářském trůnu.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraSS",
+      "sha256": "ed0ddf24385e187e23f819506da375b66ae43715b334f51565a267a292867948",
+      "name": "Strawberry Softserve",
+      "description": "Tastes like strawberry laces.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená jahodová zmrzlina",
+      "targetDescription": "Chutná jako jahodové želatinové tkaničky.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StraSSSpr",
+      "sha256": "a3a51ac149021280a662308b95d3b754f7774da4472e99d4606f4d04a72fd2bf",
+      "name": "Strawb Softserve w/ Sprinkles",
+      "description": "Contains natural and artificial sweeteners, because strawberry clearly wasn't sweet enough already.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená jahodová zmrzlina s posypkou",
+      "targetDescription": "Obsahuje přírodní i umělá sladidla. Samotné jahody zjevně nebyly dost sladké.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/StuckInPlace",
+      "sha256": "0005c9ec25005738b9d27ae771115e0c13f4545db78a039e254751164cf3e98c",
+      "name": "Immovable Object Gummy",
+      "description": "They really make you have to stop and savour them.\n(Thanks to Remedy for the icon)",
+      "targetName": "Želé bonbon „Nehybný předmět“",
+      "targetDescription": "Opravdu tě donutí zastavit se a vychutnat si ho.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/UntexTonic",
+      "sha256": "f86032160847fe7fb1fcd2310f338ea2e2303ae05678a020af785964c14e6776",
+      "name": "Untextured Tonic",
+      "description": "Why does Sally have all those kegs of this?\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Tonik bez textury",
+      "targetDescription": "Proč má Sally tolik sudů tohohle pití?\nZůstane po něm pocit vnitřní prázdnoty.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanChipCone",
+      "sha256": "a15f974dd22fd7934c584eafb9c3aa8564c1cd12152e4a04e5cb3f02a674d475",
+      "name": "Vanilla Choc Chip Ice Cream Cone",
+      "description": "If you're lucky, they might actually be brownie chunks.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout vanilkové zmrzliny s kousky čokolády",
+      "targetDescription": "S trochou štěstí to můžou být kousky brownies.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanChoSS",
+      "sha256": "7199e0933cf35a0ee237fff439b6270aeb2151cf9ea3a119fd25c908e0189da5",
+      "name": "Van & Choc Softserve",
+      "description": "The perfect combination.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-čokoládová zmrzlina",
+      "targetDescription": "Dokonalá kombinace.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanChoSSFla",
+      "sha256": "b8bcd2e9ca5ef8715f4c7688743a88044d19ae56dfa8429bcb508b573aae72ed",
+      "name": "Van & Choc w/ Flake",
+      "description": "Perfection for your pocket money.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-čokoládová zmrzlina s Flake",
+      "targetDescription": "Dokonalost za kapesné.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanChoSSSpr",
+      "sha256": "5482e29ff9bacc68cc083be7c7ae194284d52a8300bc3bf099ec15ab4389c292",
+      "name": "Van & Choc w/ Sprinkles",
+      "description": "Hard to believe adding sprinkles adds that much to the price, good thing it's free for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-čokoládová zmrzlina s posypkou",
+      "targetDescription": "Těžko uvěřit, že trocha posypky tak zvedne cenu. Ještě že ji máš zdarma.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanChoSSSprFla",
+      "sha256": "128d7aee4595d9e5af7592beebdab9d35fe48fd5ddae25d1318da68122442826",
+      "name": "Van & Choc Deluxe",
+      "description": "No expense was spared for this chocolate fix.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Luxusní točená vanilkovo-čokoládová zmrzlina",
+      "targetDescription": "Na ukojení téhle čokoládové chuti se nešetřilo.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanCone",
+      "sha256": "9ba9f079a1ca732569464c2806009d46ddd402f86146f4314b4b9641f68f8d81",
+      "name": "Vanilla Ice Cream Cone",
+      "description": "Made with 'cornish' ice cream from a made up sounding place called 'Cornwall'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Kornout vanilkové zmrzliny",
+      "targetDescription": "Z „cornwallské“ zmrzliny z místa jménem „Cornwall“, které zní jako vymyšlené.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanFlaSpr",
+      "sha256": "7d8811bab64b3db586ce437be32c953a69b1c36a4c8a4553dfe8a3d01b094f0b",
+      "name": "99p Flake w/ Sprinkles",
+      "description": "Ooh, with the sprinkles on top?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Zmrzlina s Flake za 99 pencí a s posypkou",
+      "targetDescription": "Jé, ještě i posypka navrch?\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanSS",
+      "sha256": "f8c288e78099ebc94e436b3d626a2c7a42df4da6decaea4e88a31732bb8c75c2",
+      "name": "Vanilla Softserve",
+      "description": "How much of this stuff gets dispensed every day do you think?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilková zmrzlina",
+      "targetDescription": "Kolik myslíš, že jí z automatu za den vytočí?\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanSSSpr",
+      "sha256": "10b0fba3fef1b49ddef82f40529558c661e2385056ed0e94df780b2bd8fc46a3",
+      "name": "Vanilla Softserve w/ Sprinkles",
+      "description": "Sometimes they go by the name 'Hundreds and Thousands'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilková zmrzlina s posypkou",
+      "targetDescription": "Téhle posypce se někdy říká „stovky a tisíce“.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanStraSS",
+      "sha256": "31a4cb2a23073416e94defce37c5935f72403a07490870ba5c80e0594c8fd32e",
+      "name": "Van & Strawb Softserve",
+      "description": "Like strawberries dipped in cream, but way colder.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-jahodová zmrzlina",
+      "targetDescription": "Jako jahody máčené ve smetaně, jen o dost studenější.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanStraSSFla",
+      "sha256": "c018bf43b722939f94880ee63fa16f069d888b3c34e5826776065f40f5f3d8df",
+      "name": "Strawb w/ Flake",
+      "description": "Maybe you've had chocolate dipped strawberries before, now we're turning the tables.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-jahodová zmrzlina s Flake",
+      "targetDescription": "Možná už znáš jahody v čokoládě. Teď to obrátíme.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanStraSSSpr",
+      "sha256": "6b78110fba697b815e3c27b68c079fec87a471102d4ebc12bcd545150f4c7235",
+      "name": "Van & Strawb w/ Sprinkles",
+      "description": "You don't want too many sprinkles or else half of them will be on the floor by the time you take your first bite!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Točená vanilkovo-jahodová zmrzlina s posypkou",
+      "targetDescription": "S posypkou to nepřežeň, jinak půlka skončí na podlaze, než se stihneš poprvé zakousnout!\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/VanStraSSSprFla",
+      "sha256": "badc52ee502d9e3430cd00f5969174f23b964de3035d5002e27244515dd6c713",
+      "name": "Van & Strawb Deluxe",
+      "description": "Made using only the finest competitively priced ingredients.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Luxusní točená vanilkovo-jahodová zmrzlina",
+      "targetDescription": "Jen z těch nejlepších surovin za konkurenceschopné ceny.\nKdyž ji sníš moc rychle, rozbolí tě hlava z chladu!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Consumable/WorcestershireSauce",
+      "sha256": "fd75ac332ae2439f62d96aaf6b231a274e3b2c95acf04029bc45b2c126b2735e",
+      "name": "Worcestershire Sauce",
+      "description": "Warsheshersh... Werchesters Shire... Wurshish- AWW FORGET IT!\n(Created by Remedy)",
+      "targetName": "Worcesterská omáčka",
+      "targetDescription": "Vorčestr… Verčestr Šajr… Vuršiš… ÁLE, KAŠLU NA TO!\n(Autorství: Remedy)"
+    },
+    {
+      "id": "Dye/Homebrewery_Dye_Test",
+      "sha256": "5cc305040a12ad1d3fd17ff3172044e84f5b7d482833ad383656084c1cd7a0f8",
+      "name": "TEST Dye",
+      "description": "A vial of homebrewed TEST dye. Use it to make your gear dye color TEST???",
+      "targetName": "ZKUŠEBNÍ barvivo",
+      "targetDescription": "Lahvička domácího ZKUŠEBNÍHO barviva. Použij ji a obarvi výbavu na… ZKUŠEBNO???"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Pink",
+      "sha256": "75cfa3dafa6ac0e1bbbf143078f5a326378341144f1ceeadb296eaabf0323e1d",
+      "name": "Pink Dye",
+      "description": "Jaytwoster's finetuned pink dye. Use it to make your gear dye color pink.",
+      "targetName": "Růžové barvivo",
+      "targetDescription": "Pečlivě vyladěné růžové barvivo od Jaytwoster. Obarví výbavu narůžovo."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Purple",
+      "sha256": "d22c458a520bf312017ed7195ae36d2cba5e633d77b5a5668b4eee8a206224dd",
+      "name": "Purple Dye",
+      "description": "A vial of homebrewed Purple dye. Use it to make your gear dye color Purple. Strangely, you have the urge to stuff children in Animatronic suits...",
+      "targetName": "Purpurové barvivo",
+      "targetDescription": "Lahvička domácího purpurového barviva. Obarví výbavu na purpurovo. Z nějakého důvodu tě láká nacpat děti do kostýmů animatroniků…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Teal",
+      "sha256": "1085794537ef04f460fce7ebdfb6c16bc930aff00ded29aea1d869dff3c880a0",
+      "name": "Teal Dye",
+      "description": "Jaytwoster's homebrewed Teal dye. Use it to make your gear dye color Teal.",
+      "targetName": "Modrozelené barvivo",
+      "targetDescription": "Domácí modrozelené barvivo od Jaytwoster. Obarví výbavu na modrozeleno."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Violet",
+      "sha256": "89e97423f284e441c187d372e05a508b170cfab1aa7e05716545b33dab4d2116",
+      "name": "Violet Dye",
+      "description": "A vial of homebrewed Violet dye. Use it to make your gear dye color Violet. You suddenly feel like royalty...",
+      "targetName": "Fialové barvivo",
+      "targetDescription": "Lahvička domácího fialového barviva. Obarví výbavu na fialovo. Najednou si připadáš jako šlechta…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Yellow",
+      "sha256": "9672bbf73c6b6cad100838ea0768f613fc5fbe1c78d6740a8006e4e6ca16cb7a",
+      "name": "Yellow Dye",
+      "description": "A vial of homebrewed Yellow dye. Use it to make your gear dye color Yellow. You feel electrifying!",
+      "targetName": "Žluté barvivo",
+      "targetDescription": "Lahvička domácího žlutého barviva. Obarví výbavu nažluto. Úplně to v tobě jiskří!"
+    },
+    {
+      "id": "Dye/Mad_Milk",
+      "sha256": "a1033e860140ff641ee0d618a7e3d4f2ce9bc9f09b46218e7fa6612248c306b9",
+      "name": "Mad Milk",
+      "description": "A jar of what seems to be milk",
+      "targetName": "Šílené mléko",
+      "targetDescription": "Sklenice něčeho, co vypadá jako mléko"
+    },
+    {
+      "id": "Dye/Zoé_Jarate_Dye",
+      "sha256": "85e0f3c60a016bc0033285380c1458e023bd520d7b1d0760474a9d38852b8367",
+      "name": "Jarate",
+      "description": "eww is this just a jar of piss?",
+      "targetName": "Jarate",
+      "targetDescription": "fuj to je prostě sklenice chcánek?"
+    },
+    {
+      "id": "Dye/blackdye",
+      "sha256": "d22d6137e0a6691d6db59e277b3ab8c0b53e40283d0c6e937558eca4be690445",
+      "name": "Black Dye",
+      "description": "A vial of homebrewed black dye. Use it to make your gear dye color black.",
+      "targetName": "Černé barvivo",
+      "targetDescription": "Lahvička domácího černého barviva. Obarví výbavu načerno."
+    },
+    {
+      "id": "Dye/flashbangdye",
+      "sha256": "77aa4530c28610a451836963e86b9fa2c6f6a25563c49acdfecdf9f8220467d5",
+      "name": "Flashbang Dye",
+      "description": "fucken eyes WHY",
+      "targetName": "Oslepující barvivo",
+      "targetDescription": "do prdele moje oči PROČ"
+    },
+    {
+      "id": "Dye/voiddye",
+      "sha256": "092882b85e221789a251ea8d8eb633cbe20584fe63765d1f83b8538ec197b313",
+      "name": "Void Dye",
+      "description": "goodbye textures",
+      "targetName": "Barvivo prázdnoty",
+      "targetDescription": "sbohem textury"
+    },
+    {
+      "id": "Helm/BunhostEars",
+      "sha256": "8561789a4ae4423691394354fc8746e5ab6d7cc3e5655aa90bfe3cd29ca33b3f",
+      "name": "Bunhost Ears",
+      "description": "What kind of bunny suit doesn't have the ears?\nMesh by SaucyGoblin. Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Bunhostovy králičí uši",
+      "targetDescription": "Co by to bylo za králičí kostým bez uší?\nModel: SaucyGoblin, textura: Cowpy, ikona: Remedy."
+    },
+    {
+      "id": "Helm/Catman_Cheater'sLament",
+      "sha256": "de8d8c33aa7d8f7129a8ed0ba5c3ccdea749c60843c578f20c2ef857bf8444cc",
+      "name": "Cheater's Lament",
+      "description": "Though some would stop at nothing to achieve hats, you remained resolute and incorruptible in your quest for head decorations. For that, you have been rewarded.",
+      "targetName": "Nářek podvodníka",
+      "targetDescription": "Někdo by pro klobouky udělal cokoli. Při tvém hledání ozdob na hlavu ale podvádění nepřipadalo v úvahu. Za to ti náleží odměna."
+    },
+    {
+      "id": "Helm/ConeOfShame",
+      "sha256": "e3991e519774f0fc647cb69d607f2f75dd65885be900e92b2ad78ff584f406df",
+      "name": "Cone of Shame",
+      "description": "Proof that we have the technology, now let's work on the aesthetics!",
+      "targetName": "Límec hanby",
+      "targetDescription": "Důkaz, že technologii už máme. Teď ještě zapracovat na vzhledu!"
+    },
+    {
+      "id": "Helm/Kiruex_DoYourPlumes",
+      "sha256": "81189cb15c4dd3426910941833f278b92f0922c7a492ddc5364ab9649837c4f5",
+      "name": "Hairpin",
+      "description": "A quick and cheap disguise, might not always work.\nContributed by Kiruex.",
+      "targetName": "Sponka do vlasů",
+      "targetDescription": "Rychlá a levná maska. Nemusí fungovat pokaždé.\nOd Kiruex."
+    },
+    {
+      "id": "Leggings/SaucyGoblin_MeatOutfitLeggings",
+      "sha256": "2298c3ba64912065afd2830040682f3182b20a6c2e40e0f054df8383d2204674",
+      "name": "Meat's Greaves",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meatovy holenice",
+      "targetDescription": "Přitahuje útoky, takže zranění schytáš ty místo svých spojenců.\nAutorství: SaucyGoblin."
+    },
+    {
+      "id": "Shield/SaucyGoblin_MeatShield",
+      "sha256": "17e208968837f27370f2636342b1e7f77da142df3bca8964ca8f275b806a2e76",
+      "name": "Meat's (lack of) Shield",
+      "description": "'If I blocked the damage I wouldn't\nbe taking it, would I?' - Meat",
+      "targetName": "Meatův (neexistující) štít",
+      "targetDescription": "„Když útok zablokuju,\ntak ho neschytám, ne?“ — Meat"
+    },
+    {
+      "id": "TradeItem/AABattery",
+      "sha256": "6af0a2fa98063575dddb9853a1137bcd256f67acc12edc5fd3850257ae4e6b31",
+      "name": "AA Battery",
+      "description": "Pink Poons seem to love these, and never stop going on about how much longer they can last than others.\n(Thanks to Remedy for the icon)",
+      "targetName": "Baterie AA",
+      "targetDescription": "Růžoví Poonové je asi zbožňují a pořád básní o tom, jak vydrží mnohem déle než ostatní.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/CanOfWorms",
+      "sha256": "4499953ab8625a797555432069b3976f4776e476fd2f7d0ace97469a9009b280",
+      "name": "Can of Worms",
+      "description": "No point opening it, they're not the fishing kind.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Plechovka červů",
+      "targetDescription": "Nemá cenu ji otevírat. Tihle červi nejsou na ryby.\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "TradeItem/CarBattery",
+      "sha256": "c1a2a5709bd0f692f9a6ed03b2c413ed5fffc4303651ec1092ce64221cbec872",
+      "name": "Car Battery (12V)",
+      "description": "It yearns for the ocean.\n(Thanks to Remedy for the icon)",
+      "targetName": "Autobaterie (12 V)",
+      "targetDescription": "Touží po oceánu.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/CardboardBox",
+      "sha256": "5aa5e0b9cf571762fdce1951f39a434d885205c9689cf8b33f5347fdd2e23249",
+      "name": "Cardboard Box (Empty)",
+      "description": "We have it on good authority that cats and snakes love these.\n(Thanks to Tea for the icon)",
+      "targetName": "Kartonová krabice (prázdná)",
+      "targetDescription": "Z dobrého zdroje víme, že kočky a hadi takové krabice milují.\n(Díky Tea za ikonu)"
+    },
+    {
+      "id": "TradeItem/Croissant",
+      "sha256": "3128c7e6235f97b759fc69432bc8251aad83608e4047ae8dafbf32d0de8ee7c4",
+      "name": "Croissant (Reaction)",
+      "description": "We have Chika to thank for this lifetime supply of reactionary all-butter croissants.\n(Icon is literally the emote from Discord)",
+      "targetName": "Croissant (reakce)",
+      "targetDescription": "Díky Chika máme doživotní zásobu pravých máslových croissantů na každou reakci.\n(Ikona je doslova ten emotikon z Discordu)"
+    },
+    {
+      "id": "TradeItem/EstusFlask",
+      "sha256": "7e554e05603113046fd44be3559b91d0e88a4bffe8ffc55c53bc5667d13e362a",
+      "name": "Estus Flask",
+      "description": "Chosen Undead chug these like it's the nectar of life. Won't do anything for you though, you're very much alive.\n(Thanks to Remedy for the icon)",
+      "targetName": "Láhev s estusem",
+      "targetDescription": "Vyvolení nemrtví to hltají jako nektar života. Tobě to ale nepomůže, vždyť v tobě pořád koluje život.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/ExpensiveVase",
+      "sha256": "1b7061862db6a238e4d1489b96aedfd9e435db89fa00601b9d7fa00395f90660",
+      "name": "Expensive Vase",
+      "description": "You wouldn't believe how valuable this was to the people we got it from, don't drop it!\n(Thanks to Remedy for the icon)",
+      "targetName": "Drahá váza",
+      "targetDescription": "Ani netušíš, jakou cenu měla pro předchozí majitele. Ať ti nespadne!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/HDTV",
+      "sha256": "2051c2002e013f6c1d0614a1255cf862c05162b04cb7af47b98fd84ff76597d6",
+      "name": "JG 42\" HDTV",
+      "description": "SRP: $599. Now $489.\nIt's Christmas in July!\n(Thanks to Remedy for the icon)",
+      "targetName": "Televizor JG HD, 42 palců",
+      "targetDescription": "Doporučená cena: 599 dolarů. Teď za 489 dolarů.\nVánoce v červenci!\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/JokerCard",
+      "sha256": "8e274b16675c6e8bca238f8d1601cc5f5ac28e6da3ce7ac3bf12c8f85c6fbe23",
+      "name": "Joker (Playing Card)",
+      "description": "It won't help you win that next ante.\n(Thanks to Remedy for the icon)",
+      "targetName": "Žolík (hrací karta)",
+      "targetDescription": "S ním příští bank nevyhraješ.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/LuckyHorseshoe",
+      "sha256": "3c12f6427dc6810f02b2de2a5c6e330fdf00949371470706a40a36bbaf1c6161",
+      "name": "Lucky Horseshoe",
+      "description": "'Lucky', the same could not be said about the rest of the horse.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Podkova pro štěstí",
+      "targetDescription": "„Pro štěstí“. O zbytku koně se to říct nedá.\n(Díky SaucyGoblin za ikonu)"
+    },
+    {
+      "id": "TradeItem/ManaPotion",
+      "sha256": "ebc0f4f39d41427b25d14045e1ef83bce9710b8ee74fa38b3ca76689dadb1153",
+      "name": "Mana Potion",
+      "description": "The label on the neck of the bottle says it recovers 100 Mana, on the other side it says 'PROP'.\n(Thanks to Remedy for the icon)",
+      "targetName": "Lektvar many",
+      "targetDescription": "Na štítku na hrdle stojí, že obnovuje 100 bodů many. Na druhé straně je napsáno „REKVIZITA“.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "TradeItem/ScrapMetal",
+      "sha256": "4733dde7d3eb541ddafc158ac4c08c83da56adf1e911bce4bb80b125096eb49a",
+      "name": "Scrap Metal",
+      "description": "Stout Shako for two Refined?",
+      "targetName": "Kovový šrot",
+      "targetDescription": "Bytelné čáko za dva kusy rafinovaného kovu?"
+    },
+    {
+      "id": "Weapon/Catman_InvisKatars",
+      "sha256": "4b163b031bbdd078591ae9d82b2a9224414f1c7d6207e8391c4311cda6437133",
+      "name": "The Emperor's New Fists",
+      "description": "The most beautiful pair of pugilist's arms you will never see.\n(Thanks to Remedy for the icon)",
+      "targetName": "Císařovy nové pěsti",
+      "targetDescription": "Nejkrásnější pár boxerských paží, jaký nikdy neuvidíš.\n(Díky Remedy za ikonu)"
+    },
+    {
+      "id": "Weapon/Saxxy",
+      "sha256": "891bbadab5d2ab99fc620ea033947d37ebad5d13408f17399f5079569aefb7b7",
+      "name": "Strange Saxxy",
+      "description": "<color=#756B5E>Strange Award - Kills: 99</color>\n<color=#99CCFF>Imbued with an ancient power</color>\n(From WilsonHough as a thanks for Catman)",
+      "targetName": "Podivný Saxxy",
+      "targetDescription": "<color=#756B5E>Podivná cena – Počet zabití: 99</color>\n<color=#99CCFF>Prosycená prastarou mocí</color>\n(Od WilsonHough jako poděkování Catmanovi)"
+    },
+    {
+      "id": "Weapon/WolfKann_FryingPanPort",
+      "sha256": "49bf8ee931544e00c76386e1f4411c87d55e5d8e0af498b4dd6ead8a6322e3dd",
+      "name": "Frying Pan",
+      "description": "<color=#756B5E>Level 5 Frying Pan</color>\nCLANG! CLANG! CLANG! CLANG!\n(Thanks to WolfKann for porting the mesh and texture.)",
+      "targetName": "Pánev",
+      "targetDescription": "<color=#756B5E>Pánev 5. úrovně</color>\nBŘINK! BŘINK! BŘINK! BŘINK!\n(Díky WolfKann za přenesení modelu a textury.)"
+    }
+  ],
+  "strings": {
+    "ui": [
+      {
+        "source": "Thank you for using Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRemember: don't store custom items!\r\nClose: 'T' | Ctrl+P to open HB Phone!",
+        "locations": [
+          1879
+        ],
+        "target": "Díky, že používáš Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nNezapomeň: předměty z modů nedávej do úložiště!\r\nZavřít: 'T' | Otevřít telefon Homebrewery: Ctrl+P"
+      },
+      {
+        "source": "HB - Nudging you out of terrain.",
+        "locations": [
+          3501
+        ],
+        "target": "HB: vyprošťujeme tě z překážky."
+      },
+      {
+        "source": "& Knuckles",
+        "locations": [
+          3530
+        ],
+        "target": "a Knuckles"
+      },
+      {
+        "source": "& Homebrewery 4.7.13",
+        "locations": [
+          3530
+        ],
+        "target": "a Homebrewery 4.7.13"
+      },
+      {
+        "source": "Un-Dye...",
+        "locations": [
+          4286
+        ],
+        "target": "Odstranit barvu…"
+      },
+      {
+        "source": "All Gear",
+        "locations": [
+          4299,
+          4397
+        ],
+        "target": "Veškerá výbava"
+      },
+      {
+        "source": "Helm",
+        "locations": [
+          4313
+        ],
+        "target": "Přilba"
+      },
+      {
+        "source": "Cape",
+        "locations": [
+          4327
+        ],
+        "target": "Plášť"
+      },
+      {
+        "source": "Chest",
+        "locations": [
+          4341
+        ],
+        "target": "Výbava na trup"
+      },
+      {
+        "source": "Legs",
+        "locations": [
+          4355
+        ],
+        "target": "Výbava na nohy"
+      },
+      {
+        "source": "Eyes",
+        "locations": [
+          4369
+        ],
+        "target": "Oči"
+      },
+      {
+        "source": "Mouth",
+        "locations": [
+          4383
+        ],
+        "target": "Ústa"
+      },
+      {
+        "source": "Just Helm",
+        "locations": [
+          4411
+        ],
+        "target": "Jen přilbu"
+      },
+      {
+        "source": "Just Cape",
+        "locations": [
+          4425
+        ],
+        "target": "Jen plášť"
+      },
+      {
+        "source": "Just Chest",
+        "locations": [
+          4439
+        ],
+        "target": "Jen výbavu na trup"
+      },
+      {
+        "source": "Just Legs",
+        "locations": [
+          4453
+        ],
+        "target": "Jen výbavu na nohy"
+      },
+      {
+        "source": "Dye Eyes?",
+        "locations": [
+          4467
+        ],
+        "target": "Obarvit oči?"
+      },
+      {
+        "source": "Dye Mouth?",
+        "locations": [
+          4481
+        ],
+        "target": "Obarvit ústa?"
+      },
+      {
+        "source": "Show Off",
+        "locations": [
+          4495
+        ],
+        "target": "Ukázat"
+      },
+      {
+        "source": "Too Full to Eat",
+        "locations": [
+          5670
+        ],
+        "target": "Víc jídla se do tebe nevejde"
+      },
+      {
+        "source": "Hgamblingery?",
+        "locations": [
+          8839
+        ],
+        "target": "Hazardní obchod Homebrewery?"
+      },
+      {
+        "source": "Homebrewery?",
+        "locations": [
+          8839
+        ],
+        "target": "Obchod Homebrewery?"
+      },
+      {
+        "source": "All Items",
+        "locations": [
+          8863
+        ],
+        "target": "Všechny předměty"
+      },
+      {
+        "source": "Thanks!",
+        "locations": [
+          8909
+        ],
+        "target": "Díky!"
+      },
+      {
+        "source": "Next Page ->",
+        "locations": [
+          8915
+        ],
+        "target": "Další stránka ->"
+      },
+      {
+        "source": "<- Previous Page",
+        "locations": [
+          8921
+        ],
+        "target": "<- Předchozí stránka"
+      },
+      {
+        "source": "Next Source ->",
+        "locations": [
+          8927
+        ],
+        "target": "Další zdroj ->"
+      },
+      {
+        "source": "<- Previous Source",
+        "locations": [
+          8933
+        ],
+        "target": "<- Předchozí zdroj"
+      },
+      {
+        "source": "Homebrewery Phone",
+        "locations": [
+          9861
+        ],
+        "target": "Telefon Homebrewery"
+      },
+      {
+        "source": "Exit",
+        "locations": [
+          9874,
+          9878,
+          9905,
+          9909
+        ],
+        "target": "Odejít"
+      },
+      {
+        "source": "Vanity Mirror",
+        "locations": [
+          9914,
+          9918
+        ],
+        "target": "Zrcadlo iluzí"
+      },
+      {
+        "source": "Return",
+        "locations": [
+          9934,
+          9938,
+          9963,
+          9967,
+          9992,
+          9996,
+          10021,
+          10025
+        ],
+        "target": "Zpět"
+      },
+      {
+        "source": "World Portal",
+        "locations": [
+          9943,
+          9947
+        ],
+        "target": "Portál světa"
+      },
+      {
+        "source": "Storage",
+        "locations": [
+          9972,
+          9976
+        ],
+        "target": "Úložiště předmětů"
+      },
+      {
+        "source": "Dungeon Portal",
+        "locations": [
+          10001,
+          10005
+        ],
+        "target": "Portál do podzemí"
+      },
+      {
+        "source": "X: Vanilla",
+        "locations": [
+          21600,
+          22941
+        ],
+        "target": "X: základní hra"
+      },
+      {
+        "source": "{0}: Vanilla",
+        "locations": [
+          21642,
+          22961
+        ],
+        "target": "{0}: základní hra"
+      },
+      {
+        "source": "Condition Effects list is full",
+        "locations": [
+          22006
+        ],
+        "target": "Seznam stavových efektů je plný"
+      },
+      {
+        "source": "Condition is for Safe Zones Only",
+        "locations": [
+          22011
+        ],
+        "target": "Tento stavový efekt platí jen v bezpečné zóně"
+      },
+      {
+        "source": "HB Phone is rescuing you from the void!",
+        "locations": [
+          22726
+        ],
+        "target": "Telefon Homebrewery tě zachraňuje z prázdnoty!"
+      },
+      {
+        "source": "<size=18>Previous: ",
+        "locations": [],
+        "target": "<size=18>Předchozí: "
+      },
+      {
+        "source": ".\r\nCurrent: ",
+        "locations": [],
+        "target": ".\r\nAktuální: "
+      },
+      {
+        "source": ".\r\nNext: ",
+        "locations": [],
+        "target": ".\r\nNásledující: "
+      },
+      {
+        "source": "Small Mods",
+        "locations": [],
+        "target": "Malé mody"
+      },
+      {
+        "source": "Vanilla Items",
+        "locations": [],
+        "target": "Předměty ze základní hry"
+      },
+      {
+        "source": "Teaches the user ",
+        "locations": [],
+        "target": "Naučí tě dovednost „"
+      },
+      {
+        "source": ", applying it to the general skillbook.",
+        "locations": [],
+        "target": "“ a přidá ji do knihy obecných dovedností."
+      }
+    ],
+    "phone": [
+      {
+        "source": "The Based Department",
+        "locations": [
+          "name"
+        ],
+        "target": "Oddělení pevných názorů"
+      },
+      {
+        "source": "You've reached The Based Department, how may we help you?",
+        "locations": [
+          "DiaIntroText"
+        ],
+        "target": "Tady Oddělení pevných názorů. Jak vám můžeme pomoct?"
+      },
+      {
+        "source": "Wrong number...",
+        "locations": [
+          "SelIntroExitText"
+        ],
+        "target": "To je omyl…"
+      },
+      {
+        "source": "Have a nice day and stay based!",
+        "locations": [
+          "DiaExitText"
+        ],
+        "target": "Hezký den a stůjte si za svým!"
+      },
+      {
+        "source": "Anything else?",
+        "locations": [
+          "DiaMainText"
+        ],
+        "target": "Ještě něco?"
+      },
+      {
+        "source": "Catch you later!",
+        "locations": [
+          "SelExitText"
+        ],
+        "target": "Tak zatím!"
+      },
+      {
+        "source": "Business in the front...",
+        "locations": [
+          "SelVanityText"
+        ],
+        "target": "Vpředu seriózní sestřih…"
+      },
+      {
+        "source": "Abso-lutely!",
+        "locations": [
+          "DiaVanityText"
+        ],
+        "target": "Sa-mozřejmě!"
+      },
+      {
+        "source": "Actually, no...",
+        "locations": [
+          "SelVanityReturnText"
+        ],
+        "target": "Vlastně ne…"
+      },
+      {
+        "source": "I gotta travel...",
+        "locations": [
+          "SelWPortalText"
+        ],
+        "target": "Musím někam vyrazit…"
+      },
+      {
+        "source": "Charging teleporter!",
+        "locations": [
+          "DiaWPortalText"
+        ],
+        "target": "Nabíjím teleport!"
+      },
+      {
+        "source": "I left the stove on...",
+        "locations": [
+          "SelWPortalReturnText"
+        ],
+        "target": "Mám zapnutý sporák…"
+      },
+      {
+        "source": "Check my inventory...",
+        "locations": [
+          "SelStorageText"
+        ],
+        "target": "Chci se podívat na věci v úložišti…"
+      },
+      {
+        "source": "Here's your things!",
+        "locations": [
+          "DiaStorageText"
+        ],
+        "target": "Tady máte svoje věci!"
+      },
+      {
+        "source": "Got what I needed...",
+        "locations": [
+          "SelStorageReturnText"
+        ],
+        "target": "Víc už nepotřebuju…"
+      },
+      {
+        "source": "I'm going in...",
+        "locations": [
+          "SelDPortalText"
+        ],
+        "target": "Jdu dovnitř…"
+      },
+      {
+        "source": "Watch your back!",
+        "locations": [
+          "DiaDPortalText"
+        ],
+        "target": "Hlídejte si záda!"
+      },
+      {
+        "source": "Wait a moment...",
+        "locations": [
+          "SelDPortalReturnText"
+        ],
+        "target": "Chviličku…"
+      }
+    ],
+    "config": [
+      {
+        "source": "Stiffness determines how wide of an angle the bone can deviate relative to the parent bone.",
+        "locations": [
+          19104
+        ],
+        "target": "Tuhost určuje největší úhel, o který se kost může odchýlit od nadřazené kosti."
+      },
+      {
+        "source": "Elasticity determines how fast the bone snaps back towards the original position.",
+        "locations": [
+          19105
+        ],
+        "target": "Pružnost určuje, jak rychle se kost vrátí do původní polohy."
+      },
+      {
+        "source": "Damping determines how much velocity is lost when reaching the original position, a very low value will mean jiggling will last a long time.",
+        "locations": [
+          19106
+        ],
+        "target": "Tlumení určuje, kolik rychlosti kost ztratí při návratu do původní polohy. Při velmi nízké hodnotě budou kmity trvat dlouho."
+      },
+      {
+        "source": "Inert determines how resistant the bone is to moving away from the original position, the inertia.",
+        "locations": [
+          19107
+        ],
+        "target": "Setrvačnost určuje, jak moc kost odolává pohybu z původní polohy."
+      },
+      {
+        "source": "Set to true to enable the custom Jiggle settings. The defaults Homebrewery comes with are very silly!",
+        "locations": [
+          19114
+        ],
+        "target": "Nastav true, pokud chceš zapnout vlastní nastavení kmitání. Výchozí hodnoty Homebrewery jsou fakt praštěné!"
+      },
+      {
+        "source": "Homebrewery's log output level:\r\n-1 cancels all logs.\r\n0 shows everything - the higher levels exclude the previous levels.\r\n1 for Debug level logs (Not printed in console by default BIE settings).\r\n2 for Messages.\r\n3 for Cautions.\r\n4 for Warnings.",
+        "locations": [
+          19184
+        ],
+        "target": "Úroveň protokolování Homebrewery:\r\n-1 vypne veškeré protokolování.\r\n0 zobrazí vše. Vyšší úrovně postupně vynechávají nižší kategorie záznamů.\r\n1 zahrnuje ladění, zprávy, varování a chyby. Ve výchozím nastavení BepInEx se ladění v konzoli nezobrazuje.\r\n2 zahrnuje zprávy, varování a chyby.\r\n3 zahrnuje varování a chyby.\r\n4 zahrnuje jen chyby."
+      },
+      {
+        "source": "This setting lets you customise where HB will output to when using chat commands, you can have it output to the chatbox, the logic message feed (bottom left corner of the screen) and the Bepin console.",
+        "locations": [
+          19186
+        ],
+        "target": "Vyber, kde se zobrazují výsledky příkazů Homebrewery. Lze je posílat současně do chatu, do herních zpráv v levém dolním rohu i do konzole BepInEx."
+      },
+      {
+        "source": "This config value caches what the Texture Filtering setting was set to last time it was changed so that HB doesn't need to wait for the settings to load.\r\n0 stands for Point filtering, which the game labels as 'Nearest (Crunchy).'\r\n1 stands for Bilinear, which the game labels as 'Bilnear (Smooth)', but IMO they should call it 'Blurry as fuck'.",
+        "locations": [
+          19188
+        ],
+        "target": "Uchovává poslední nastavení filtrování textur, aby Homebrewery nemusel čekat na načtení nastavení hry.\r\n0 znamená bodové filtrování, které hra označuje jako „Nejbližší bod (ostré)“.\r\n1 znamená bilineární filtrování, které hra označuje jako „Bilineární (hladké)“. Já bych tomu říkal „Rozmazané jak prase“."
+      },
+      {
+        "source": "Set this to false if you for some reason don't want the blinking improvement this mod implements (Using the closed eyes texture when the blink 'squish' animation plays).",
+        "locations": [
+          19190
+        ],
+        "target": "Nastav false, pokud chceš vypnout vylepšené mrkání. Vylepšení používá texturu zavřených očí při animaci přimhouření očí."
+      },
+      {
+        "source": "This integer lets you customise the point in the eye squish blendshape that the eyes will invoke the closed eyes state.\r\nIt is 30 by default (previously 87) because that seemed alright to me, but it seems to be very FPS dependant and hasn't worked for everyone.\r\nSet it to a lower number to increase the range. Setting it any higher would be redundant if it already works for you.",
+        "locations": [
+          19192
+        ],
+        "target": "Toto celé číslo určuje bod deformace očí, od kterého se zapne stav zavřených očí.\r\nVýchozí hodnota je 30 (dříve 87). Připadalo mi, že funguje dobře, ale zřejmě záleží na snímkové frekvenci a nefunguje to všem.\r\nNižší hodnota rozšíří rozsah. Pokud ti mrkání už funguje, zvyšovat ji nemá smysl."
+      },
+      {
+        "source": "Controls whether the mod's hotkeys are on by default.",
+        "locations": [
+          19194
+        ],
+        "target": "Určuje, zda jsou klávesové zkratky modu ve výchozím stavu zapnuté."
+      },
+      {
+        "source": "Set this to false if you want the mod to NOT backfill missing SkinTextureGroup fields using vanilla textures. This means they will be transparent when absent!",
+        "locations": [
+          19196
+        ],
+        "target": "Nastav false, aby mod nedoplňoval chybějící pole SkinTextureGroup texturami ze základní hry. Pokud chybí, příslušná místa budou průhledná!"
+      },
+      {
+        "source": "Adjusts the Bumpscosity.",
+        "locations": [
+          19198
+        ],
+        "target": "Upravuje viskozitu výčnělků (Bumpscosity)."
+      },
+      {
+        "source": "HB uses this value for the max of Math.Random(minInclusive, maxExclusive) for easter eggs. The default value should represent 1 in 20 odds. Setting it to 1 will effectively mean 100%, 0 or below will make HB consider it as 0%.",
+        "locations": [
+          19200
+        ],
+        "target": "Homebrewery tuto hodnotu používá jako horní mez Math.Random(minInclusive, maxExclusive) při losování skrytých vtípků. Výchozí šance je zhruba 1 ku 20. Hodnota 1 znamená 100 %, 0 nebo méně znamená 0 %."
+      },
+      {
+        "source": "This controls whether the mod copies and distributes every race's vanilla parts (eyes, mouths, skins) to the other races.",
+        "locations": [
+          19202
+        ],
+        "target": "Určuje, zda mod kopíruje základní části vzhledu každé rasy (oči, ústa, kůži) a zpřístupňuje je ostatním rasám."
+      },
+      {
+        "source": "A number the mod checks to simply determine if the mod has updated since the last time it loaded.\r\nLets me put a little update message up to say what has changed in the current version.",
+        "locations": [
+          19204
+        ],
+        "target": "Podle tohoto čísla mod pozná, zda se od posledního načtení aktualizoval.\r\nDíky tomu můžu zobrazit krátkou zprávu o změnách v aktuální verzi."
+      },
+      {
+        "source": "Set this to true to prevent the UpdateMessage number from changing, so it will always show the message.",
+        "locations": [
+          19206
+        ],
+        "target": "Při true se číslo UpdateMessage nemění a zpráva se zobrazí pokaždé."
+      },
+      {
+        "source": "Set this to true to never be prevented from eating custom food consumables due to the food capacity stat.",
+        "locations": [
+          19208
+        ],
+        "target": "Při true se dá jíst jídlo z modů i po dosažení limitu sytosti."
+      },
+      {
+        "source": "Change this to raise or lower your food capacity, minimum value is 2 (because otherwise you'd barely be able to eat anything at all!).",
+        "locations": [
+          19210
+        ],
+        "target": "Zvyšuje nebo snižuje limit sytosti. Minimum je 2, jinak by se toho skoro nic nedalo sníst!"
+      },
+      {
+        "source": "Change this to speed up or slow down the rate at which your food level lowers back to 0. Default value represents -1 per 40 seconds, roughly one in-game hour, minimum value is 1.",
+        "locations": [
+          19212
+        ],
+        "target": "Zrychluje nebo zpomaluje pokles sytosti k nule. Ve výchozím nastavení klesá o 1 každých 40 sekund, tedy zhruba každou herní hodinu. Minimum je 1."
+      },
+      {
+        "source": "When set to true, all effects that alter the character's proportions, either from using an item or using the chat commands 'fx' and 'scale', will also update the values in the character's save file. This makes them permanent!",
+        "locations": [
+          19216
+        ],
+        "target": "Při true se všechny změny proporcí postavy zapíšou také do uložené hry. Platí to při použití předmětu i příkazů v chatu 'fx' a 'scale'. Změny tak zůstanou natrvalo!"
+      },
+      {
+        "source": "If True, your ZoneType is set to 'Field' rather than 'Safe' in any zone that would normally be 'Safe', meaning you can die there!\n I don't know why I called it '...Sanctuary' instead of '...Sanctum'",
+        "locations": [
+          19218
+        ],
+        "target": "Při true se v běžně bezpečných zónách změní ZoneType z 'Safe' na 'Field'. Dá se tam tedy zemřít!\nNevím, proč mě napadlo pojmenovat to „...Sanctuary“ místo „...Sanctum“."
+      },
+      {
+        "source": "If a content pack has less than or equal item count than the number set here, it will have its ModShop removed and the items will be relocated to a new small mods ModShop.",
+        "locations": [
+          19220
+        ],
+        "target": "Pokud má balíček obsahu nejvýše tolik předmětů, kolik je zde nastaveno, jeho vlastní obchod (ModShop) zmizí a předměty se přesunou do nového společného obchodu pro malé mody."
+      },
+      {
+        "source": "Holding WASD in the mod shop will cycle through the mods and pages, this value is used as an interval so it can't change every single frame.",
+        "locations": [
+          19222
+        ],
+        "target": "Podržením kláves WASD v obchodě modů se přepínají mody a stránky. Tento interval brání přepínání v každém snímku."
+      },
+      {
+        "source": "If True, HB will not instantiate the custom item shop component, meaning no dialogue option on Skrit.",
+        "locations": [
+          19224
+        ],
+        "target": "Při true Homebrewery nevytvoří komponentu obchodu s předměty z modů. Příslušná možnost rozhovoru se u Skrita nezobrazí."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom hitsounds at.",
+        "locations": [
+          19226
+        ],
+        "target": "Upravuje hlasitost vlastních zvuků zásahu."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom swing sounds at.",
+        "locations": [
+          19228
+        ],
+        "target": "Upravuje hlasitost vlastních zvuků švihnutí zbraní."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom draw sounds at.",
+        "locations": [
+          19230
+        ],
+        "target": "Upravuje hlasitost vlastních zvuků tasení zbraně."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom consumable sounds at. (Min 0.00 / Max 1.00)",
+        "locations": [
+          19232
+        ],
+        "target": "Upravuje hlasitost vlastních zvuků při použití spotřebních předmětů (minimum 0.00, maximum 1.00)."
+      },
+      {
+        "source": "This is the length in seconds that a custom sound effect can be before the AudioSource gets stopped before a new sound is played, to prevent annoying overlapping.",
+        "locations": [
+          19234
+        ],
+        "target": "Určuje, po kolika sekundách může nový zvuk přerušit přehrávaný vlastní zvukový efekt. Při přehrání nového zvuku se potom nejprve zastaví AudioSource, aby se zvuky nepřekrývaly."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
+        "locations": [
+          19236
+        ],
+        "target": "Nastav true před spuštěním hry, aby veškerá výbava z modů používala výchozí statistiky (samé nuly)."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom weapons the default weapon stats and prevent them from having condition effects attached too.",
+        "locations": [
+          19238
+        ],
+        "target": "Nastav true před spuštěním hry, aby zbraně z modů měly výchozí statistiky a nebylo k nim možné připojit stavové efekty."
+      },
+      {
+        "source": "If True when loading the game, Homebrewery will edit the Unarmed weapon type to give it a dive jump (no hitbox).",
+        "locations": [
+          19240
+        ],
+        "target": "Pokud je při spuštění hry nastaveno true, Homebrewery přidá typu zbraně „Beze zbraně“ skok střemhlav (bez oblasti zásahu)."
+      },
+      {
+        "source": "Set this to true to enable the other camera related properties.",
+        "locations": [
+          19242
+        ],
+        "target": "Nastav true, aby se zapnula ostatní nastavení kamery."
+      },
+      {
+        "source": "Set this to true to make the player never hide when the camera is very close to them.",
+        "locations": [
+          19244
+        ],
+        "target": "Nastav true, aby byla postava vidět, i když je kamera hodně blízko."
+      },
+      {
+        "source": "Set this to true to make the camera orbit the head bone instead of the Player object itself.",
+        "locations": [
+          19246
+        ],
+        "target": "Nastav true, aby kamera obíhala kolem kosti hlavy místo kolem objektu Player."
+      },
+      {
+        "source": "Use this setting to adjust the minimum distance that the camera can be zoomed in or pushed towards you when hitting terrain.",
+        "locations": [
+          19248
+        ],
+        "target": "Určuje nejmenší vzdálenost, na kterou se může kamera přiblížit pomocí zoomu nebo při střetu s terénem, který ji tlačí k postavě."
+      },
+      {
+        "source": "Use this setting to adjust the maximum distance that the camera can be zoomed out to.",
+        "locations": [
+          19250
+        ],
+        "target": "Určuje největší vzdálenost, na kterou lze kameru oddálit."
+      },
+      {
+        "source": "Set this to true to make the camera not be pushed towards you when it would normally collide with something.",
+        "locations": [
+          19252
+        ],
+        "target": "Nastav true, aby se kamera při běžné kolizi s překážkou neposunula směrem k postavě."
+      },
+      {
+        "source": "Use this setting to adjust the amount the camera zooms per individual input, like per scroll of the scrollwheel.",
+        "locations": [
+          19254
+        ],
+        "target": "Upravuje změnu vzdálenosti kamery na jeden vstup, například na jeden krok kolečka myši."
+      },
+      {
+        "source": "Use this setting to adjust the rate the camera zooms when holding an input, like the Dpad controls.",
+        "locations": [
+          19256
+        ],
+        "target": "Upravuje rychlost přibližování a oddalování při podržení ovládacího prvku, například směrového kříže ovladače."
+      },
+      {
+        "source": "Set this to true to enable extra keybinds for camera zooming, by default PageUp and PageDown.",
+        "locations": [
+          19258
+        ],
+        "target": "Nastav true, aby se zapnuly další klávesy pro zoom. Výchozí jsou PageUp a PageDown."
+      },
+      {
+        "source": "Extra keybind for zooming in. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19260
+        ],
+        "target": "Další klávesa pro přiblížení kamery. Homebrewery se pokusí převést text nebo číslo na UnityEngine KeyCode. Záleží na velikosti písmen!"
+      },
+      {
+        "source": "Extra keybind for zooming out. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19262
+        ],
+        "target": "Další klávesa pro oddálení kamery. Homebrewery se pokusí převést text nebo číslo na UnityEngine KeyCode. Záleží na velikosti písmen!"
+      },
+      {
+        "source": "Set this to true to make the extra keybinds for camera zooming work like the scrollwheel input does rather than how the controller Dpad input does.",
+        "locations": [
+          19264
+        ],
+        "target": "Nastav true, aby další klávesy měnily vzdálenost po krocích jako kolečko myši, místo plynulého pohybu jako u směrového kříže ovladače."
+      },
+      {
+        "source": "Set this to true to make HB override the Camera Render Distance setting, which configures the distance to the Far Clip Plane on the camera.",
+        "locations": [
+          19266
+        ],
+        "target": "Nastav true, aby Homebrewery přepsal nastavení „Vzdálenost vykreslování“. To určuje vzdálenost od kamery ke vzdálené ořezové rovině."
+      },
+      {
+        "source": "This setting is used for overriding the Far Clip Plane distance, if OverrideFarClipPlane is on.",
+        "locations": [
+          19268
+        ],
+        "target": "Vzdálenost ke vzdálené ořezové rovině, pokud je zapnuté OverrideFarClipPlane."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Vertical camera position slider, which makes the camera move downwards into the ground.",
+        "locations": [
+          19270
+        ],
+        "target": "Přepisuje levou krajní hodnotu posuvníku svislé polohy kamery v nastavení. V této poloze se kamera posune dolů k zemi."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Vertical camera position slider, which makes the camera move upwards into the air.",
+        "locations": [
+          19272
+        ],
+        "target": "Přepisuje pravou krajní hodnotu posuvníku svislé polohy kamery v nastavení. V této poloze se kamera posune nahoru do vzduchu."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your left shoulder.",
+        "locations": [
+          19274
+        ],
+        "target": "Přepisuje levou krajní hodnotu posuvníku vodorovné polohy kamery v nastavení. V této poloze se kamera posune nad levé rameno."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your right shoulder.",
+        "locations": [
+          19276
+        ],
+        "target": "Přepisuje pravou krajní hodnotu posuvníku vodorovné polohy kamery v nastavení. V této poloze se kamera posune nad pravé rameno."
+      },
+      {
+        "source": "Use this setting to configure the movement speed of the FreeCam, which by default is the speed players move at.",
+        "locations": [
+          19278
+        ],
+        "target": "Nastavuje rychlost pohybu volné kamery. Ve výchozím stavu se pohybuje stejně rychle jako postavy."
+      },
+      {
+        "source": "If true, forward slash will open the chat with a slash already added.",
+        "locations": [
+          19280
+        ],
+        "target": "Při true klávesa / otevře chat s předem napsaným lomítkem."
+      },
+      {
+        "source": "If true, HB will override the character customisation proportions sliders with the values from the YourLimits cfg files. You will want to set ClampPlayerProportions to true as well unless you use another mod that deals with proportions uncapping, or else the vanilla limits will still be enforced!",
+        "locations": [
+          19282
+        ],
+        "target": "Při true Homebrewery použije hodnoty ze souborů s koncovkou _YourLimits.cfg pro posuvníky proporcí při úpravě postavy. Nastav také ClampPlayerProportions na true, pokud nepoužíváš jiný mod, který omezení odstraňuje. Jinak zůstanou v platnosti limity základní hry!"
+      },
+      {
+        "source": "If true, HB will override the vanilla player proportions limits using the values from the OthersLimits cfg files, if false it will leave it to the game itself or other mods. The default values in the YourLimits and OtherLimits Cfg files are quite a bit larger than the vanilla limits and should be reasonably adequately 'uncapped' for most people, if you have another mod that delimits the proportions entirely you will want to set this to false so HB doesn't fight with it!",
+        "locations": [
+          19284
+        ],
+        "target": "Při true Homebrewery nahradí základní limity proporcí hodnotami z konfiguračních souborů. Pro vlastní postavu používá soubory s koncovkou _YourLimits.cfg, pro ostatní postavy soubory s koncovkou _OthersLimits.cfg. Při false o limitech rozhoduje hra nebo jiné mody. Výchozí rozsahy obou sad souborů jsou mnohem širší než v základní hře a měly by většině lidí stačit. Pokud jiný mod limity zcela odstraňuje, nastav false, aby se mody nepřely."
+      },
+      {
+        "source": "If true, RenderSettings.fog will be forcibly turned off.",
+        "locations": [
+          19286
+        ],
+        "target": "Při true Homebrewery vynutí vypnutí RenderSettings.fog."
+      },
+      {
+        "source": "If true, the loading screen particle effects will stay switched off during /hb call usage.",
+        "locations": [
+          19288
+        ],
+        "target": "Při true zůstanou částicové efekty načítací obrazovky při použití /hb call vypnuté."
+      },
+      {
+        "source": "If you somehow end up falling infinitely (like if the map deloaded), and you fall past a certain threshold, Homebrewery will force teleport you back to Sanctum or Sanctum Courtyard. This setting allows you to turn that off, for whatever reason.",
+        "locations": [
+          19290
+        ],
+        "target": "Pokud padáš bez konce, například po uvolnění mapy z paměti, Homebrewery tě po překročení stanovené hloubky teleportuje zpět do Svatyně nebo na její nádvoří. Tato volba umožňuje záchranu vypnout."
+      },
+      {
+        "source": "If true, NPC bounceback hitboxes will be disabled, allowing you to stand on top of them.",
+        "locations": [
+          19292
+        ],
+        "target": "Při true se vypnou zóny odrazu nehráčských postav, takže na nich můžeš stát."
+      },
+      {
+        "source": "If true, NPC collision hitboxes will be disabled, allowing you to walk through them. This doesn't turn off the hitbox that bounces you away when you jump at them.",
+        "locations": [
+          19294
+        ],
+        "target": "Při true se vypnou kolizní zóny nehráčských postav, takže jimi můžeš procházet. Oblast, která tě při skoku na ně odrazí, zůstane činná."
+      },
+      {
+        "source": "Use this setting to configure the distance that nametags will display within, if there's line of sight to them.",
+        "locations": [
+          19296
+        ],
+        "target": "Určuje maximální vzdálenost, na kterou se zobrazují jmenovky, pokud je nic nezakrývá."
+      }
+    ],
+    "chat": [
+      {
+        "source": "Cannot turn off CameraDX while using Freecam!",
+        "locations": [
+          23267
+        ],
+        "target": "Při použití volné kamery nelze CameraDX vypnout!"
+      },
+      {
+        "source": "CameraDX is now on",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX zapnuto"
+      },
+      {
+        "source": "CameraDX is now off",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX vypnuto"
+      },
+      {
+        "source": "Argument not recognised!",
+        "locations": [
+          23292,
+          24500,
+          24550,
+          25168,
+          25213,
+          25493,
+          25511,
+          25540,
+          25714,
+          25757
+        ],
+        "target": "Neznámý argument!"
+      },
+      {
+        "source": "No Effect specified!",
+        "locations": [
+          24113
+        ],
+        "target": "Nebyl zadán efekt!"
+      },
+      {
+        "source": "Invalid Effect Name: ",
+        "locations": [
+          24119
+        ],
+        "target": "Neplatný název efektu: "
+      },
+      {
+        "source": "Applying {0} for {1}s at {2} power!",
+        "locations": [
+          24131
+        ],
+        "target": "Aplikuji {0} na {1} s se silou {2}!"
+      },
+      {
+        "source": "No Slider specified!",
+        "locations": [
+          24152,
+          24855
+        ],
+        "target": "Nebyl zadán posuvník proporcí!"
+      },
+      {
+        "source": "Saved current values to your save file!",
+        "locations": [
+          24175
+        ],
+        "target": "Aktuální hodnoty byly zapsány do uložené hry!"
+      },
+      {
+        "source": "Reloaded values from your save file!",
+        "locations": [
+          24204
+        ],
+        "target": "Hodnoty byly znovu načteny z uložené hry!"
+      },
+      {
+        "source": "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "locations": [
+          24222
+        ],
+        "target": "Zobrazení prsou je vypnuté! Máš na mysli 'torso'/'chest'?"
+      },
+      {
+        "source": "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "locations": [
+          24235
+        ],
+        "target": "Zobrazení prsou je zapnuté! Máš na mysli 'boobs'/'tits'?"
+      },
+      {
+        "source": "Value for {0} is {1:N2}",
+        "locations": [
+          24331
+        ],
+        "target": "Hodnota nastavení „{0}“: {1:N2}"
+      },
+      {
+        "source": "Current value for ",
+        "locations": [
+          24339
+        ],
+        "target": "Aktuální hodnota pro „"
+      },
+      {
+        "source": " is already outside of scales limits!",
+        "locations": [
+          24339
+        ],
+        "target": "“ už je mimo rozsah nastavení!"
+      },
+      {
+        "source": "Endpoint value is outside of ",
+        "locations": [
+          24344
+        ],
+        "target": "Cílová hodnota pro „"
+      },
+      {
+        "source": " scales limits!",
+        "locations": [
+          24344
+        ],
+        "target": "“ je mimo rozsah nastavení!"
+      },
+      {
+        "source": "{0} scaling from {1:N2} to {2} over {3}s",
+        "locations": [
+          24349
+        ],
+        "target": "Změna nastavení „{0}“ z {1:N2} na {2} během {3} s"
+      },
+      {
+        "source": "Couldn't parse endpoint value!",
+        "locations": [
+          24367
+        ],
+        "target": "Cílovou hodnotu nelze přečíst!"
+      },
+      {
+        "source": "Unrecognised slider name!",
+        "locations": [
+          24372,
+          25063
+        ],
+        "target": "Neznámý název posuvníku proporcí!"
+      },
+      {
+        "source": "No State specified!",
+        "locations": [
+          24382
+        ],
+        "target": "Nebyl zadán stav!"
+      },
+      {
+        "source": "Setting eyes to {0}!",
+        "locations": [
+          24391
+        ],
+        "target": "Nastavuji stav očí na {0}!"
+      },
+      {
+        "source": "Opening mouth!",
+        "locations": [
+          24401
+        ],
+        "target": "Otevírám ústa!"
+      },
+      {
+        "source": "Food level is currently: {0}",
+        "locations": [
+          24420
+        ],
+        "target": "Aktuální sytost: {0}"
+      },
+      {
+        "source": "BypassFoodCapacity is now {0}",
+        "locations": [
+          24430
+        ],
+        "target": "Nová hodnota BypassFoodCapacity: {0}"
+      },
+      {
+        "source": "FoodDigestRate is now {0}",
+        "locations": [
+          24456
+        ],
+        "target": "Nová hodnota FoodDigestRate: {0}"
+      },
+      {
+        "source": "FoodCapacity is now {0}",
+        "locations": [
+          24482
+        ],
+        "target": "Nová hodnota FoodCapacity: {0}"
+      },
+      {
+        "source": "Food level is now: {0}",
+        "locations": [
+          24489
+        ],
+        "target": "Nová úroveň sytosti: {0}"
+      },
+      {
+        "source": "Fatlyss Mode is now ",
+        "locations": [
+          24496
+        ],
+        "target": "Režim Fatlyss: "
+      },
+      {
+        "source": "On",
+        "locations": [
+          24496
+        ],
+        "target": "zapnuto"
+      },
+      {
+        "source": "Off",
+        "locations": [
+          24496
+        ],
+        "target": "vypnuto"
+      },
+      {
+        "source": "BlinkPatch is now on",
+        "locations": [
+          24515,
+          24525
+        ],
+        "target": "BlinkPatch zapnuto"
+      },
+      {
+        "source": "BlinkPatch is now off",
+        "locations": [
+          24515,
+          24532
+        ],
+        "target": "BlinkPatch vypnuto"
+      },
+      {
+        "source": "BlinkPercent set to default (30)",
+        "locations": [
+          24539
+        ],
+        "target": "Obnovena výchozí hodnota BlinkPercent (30)"
+      },
+      {
+        "source": "BlinkPercent is now {0}",
+        "locations": [
+          24546
+        ],
+        "target": "Nová hodnota BlinkPercent: {0}"
+      },
+      {
+        "source": "Nudged you slightly.",
+        "locations": [
+          24558
+        ],
+        "target": "Tvoje postava se o kousek posunula."
+      },
+      {
+        "source": "Called HB Phone",
+        "locations": [
+          24576
+        ],
+        "target": "Telefon Homebrewery byl otevřen"
+      },
+      {
+        "source": "Contact unavailable!",
+        "locations": [
+          24669
+        ],
+        "target": "Kontakt není dostupný!"
+      },
+      {
+        "source": "Index was out of range, using #0!",
+        "locations": [
+          24680
+        ],
+        "target": "Číslo je mimo rozsah. Používám číslo 0!"
+      },
+      {
+        "source": "Called {0} (Skipped to branch #{1})",
+        "locations": [
+          24687
+        ],
+        "target": "Volaný kontakt: {0} (přechod na větev rozhovoru č. {1})"
+      },
+      {
+        "source": "Called ",
+        "locations": [
+          24694
+        ],
+        "target": "Volaný kontakt: "
+      },
+      {
+        "source": "World Portal unavailable!",
+        "locations": [
+          24710
+        ],
+        "target": "Portál světa není dostupný!"
+      },
+      {
+        "source": "Called World Portal",
+        "locations": [
+          24713
+        ],
+        "target": "Portál světa byl otevřen"
+      },
+      {
+        "source": "Opening Homebrewery Wiki Homepage!",
+        "locations": [
+          24733
+        ],
+        "target": "Otevírám hlavní stránku wiki Homebrewery!"
+      },
+      {
+        "source": "Opening Chat Commands page!",
+        "locations": [
+          24745,
+          24753
+        ],
+        "target": "Otevírám stránku příkazů chatu!"
+      },
+      {
+        "source": "Opening How to make Anything page!",
+        "locations": [
+          24761
+        ],
+        "target": "Otevírám návod k tvorbě libovolného obsahu!"
+      },
+      {
+        "source": "Opening All-Items Properties page!",
+        "locations": [
+          24769
+        ],
+        "target": "Otevírám stránku vlastností společných všem předmětům!"
+      },
+      {
+        "source": "Opening All-Armor Properties page!",
+        "locations": [
+          24777
+        ],
+        "target": "Otevírám stránku vlastností všech zbrojí!"
+      },
+      {
+        "source": "Opening Only-Capes Properties page!",
+        "locations": [
+          24785
+        ],
+        "target": "Otevírám stránku vlastností specifických pro pláště!"
+      },
+      {
+        "source": "Opening Only-Consumables Properties page!",
+        "locations": [
+          24793
+        ],
+        "target": "Otevírám stránku vlastností specifických pro spotřební předměty!"
+      },
+      {
+        "source": "Opening Only-Dyes Properties page!",
+        "locations": [
+          24801
+        ],
+        "target": "Otevírám stránku vlastností specifických pro barviva!"
+      },
+      {
+        "source": "Opening Only-Weapons Properties page!",
+        "locations": [
+          24811
+        ],
+        "target": "Otevírám stránku vlastností specifických pro zbraně!"
+      },
+      {
+        "source": "Searching wiki for your args!",
+        "locations": [
+          24823
+        ],
+        "target": "Hledám zadané argumenty na wiki!"
+      },
+      {
+        "source": "Your position is:\nX: {0},\nY: {1},\nZ: {2}",
+        "locations": [
+          24837
+        ],
+        "target": "Tvoje poloha:\nX: {0},\nY: {1},\nZ: {2}"
+      },
+      {
+        "source": "No Race specified!",
+        "locations": [
+          24855
+        ],
+        "target": "Nebyla zadána rasa!"
+      },
+      {
+        "source": "Your {0} range for {1} is {2}",
+        "locations": [
+          25002
+        ],
+        "target": "Rozsah nastavení „{1}“ pro rasu „{0}“: {2}"
+      },
+      {
+        "source": "No value given!",
+        "locations": [
+          25007
+        ],
+        "target": "Nebyla zadána hodnota!"
+      },
+      {
+        "source": "Couldn't parse value!",
+        "locations": [
+          25018,
+          25030,
+          25044,
+          25650
+        ],
+        "target": "Hodnotu nelze přečíst!"
+      },
+      {
+        "source": "Your {0} range for {1} is now {2}",
+        "locations": [
+          25052
+        ],
+        "target": "Nový rozsah nastavení „{1}“ pro rasu „{0}“: {2}"
+      },
+      {
+        "source": "Unrecognised race name!",
+        "locations": [
+          25057
+        ],
+        "target": "Neznámý název rasy!"
+      },
+      {
+        "source": "Unrecognised subcommand! / Couldn't parse min value!",
+        "locations": [
+          25060
+        ],
+        "target": "Neznámý podpříkaz nebo nečitelná minimální hodnota!"
+      },
+      {
+        "source": "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "locations": [
+          25088,
+          25152
+        ],
+        "target": "ZKUŠEBNÍ barvivo: odstín {0:N2}, sytost {1:N2}, jas {2:N2}, kontrast {3:N2}"
+      },
+      {
+        "source": "Spawned a TEST Dye!",
+        "locations": [
+          25108
+        ],
+        "target": "ZKUŠEBNÍ barvivo vytvořeno!"
+      },
+      {
+        "source": "TEST Dye Hue is now: {0:N2}",
+        "locations": [
+          25115
+        ],
+        "target": "Nový odstín ZKUŠEBNÍHO barviva: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Saturation is now: {0:N2}",
+        "locations": [
+          25123
+        ],
+        "target": "Nová sytost ZKUŠEBNÍHO barviva: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Brightness is now: {0:N2}",
+        "locations": [
+          25131
+        ],
+        "target": "Nový jas ZKUŠEBNÍHO barviva: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Contrast is now: {0:N2}",
+        "locations": [
+          25139
+        ],
+        "target": "Nový kontrast ZKUŠEBNÍHO barviva: {0:N2}"
+      },
+      {
+        "source": "LogCommands in console is now on!",
+        "locations": [
+          25194
+        ],
+        "target": "Zápis příkazů do konzole (LogCommands) byl zapnut!"
+      },
+      {
+        "source": "LogCommands in console is now off!",
+        "locations": [
+          25200
+        ],
+        "target": "Zápis příkazů do konzole (LogCommands) byl vypnut!"
+      },
+      {
+        "source": "Freecam requires CameraDX to be on!",
+        "locations": [
+          25248
+        ],
+        "target": "Volná kamera vyžaduje zapnuté CameraDX!"
+      },
+      {
+        "source": "Couldn't switch on Freecam!",
+        "locations": [
+          25253
+        ],
+        "target": "Volnou kameru se nepodařilo zapnout!"
+      },
+      {
+        "source": "Freecam switched ",
+        "locations": [
+          25265
+        ],
+        "target": "Volná kamera: "
+      },
+      {
+        "source": "on",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "zapnuto"
+      },
+      {
+        "source": "off",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "vypnuto"
+      },
+      {
+        "source": "Freecam switched on into Locked Mode!",
+        "locations": [
+          25274
+        ],
+        "target": "Volná kamera byla zapnuta v pevné poloze!"
+      },
+      {
+        "source": "Freecam Movement lock switched ",
+        "locations": [
+          25289
+        ],
+        "target": "Uzamčení pohybu postavy: "
+      },
+      {
+        "source": "Freecam move axis switched to ",
+        "locations": [
+          25295
+        ],
+        "target": "Souřadnicová soustava pro pohyb volné kamery: "
+      },
+      {
+        "source": "world",
+        "locations": [
+          25295
+        ],
+        "target": "světová"
+      },
+      {
+        "source": "camera",
+        "locations": [
+          25295
+        ],
+        "target": "kamery"
+      },
+      {
+        "source": "Freecam move speed is {0:N2}!",
+        "locations": [
+          25304
+        ],
+        "target": "Rychlost pohybu volné kamery: {0:N2}!"
+      },
+      {
+        "source": "No item to show!",
+        "locations": [
+          25322
+        ],
+        "target": "Není co ukázat!"
+      },
+      {
+        "source": "No matching item found!",
+        "locations": [
+          25328
+        ],
+        "target": "Nebyl nalezen odpovídající předmět!"
+      },
+      {
+        "source": "NoFog is now ",
+        "locations": [
+          25378
+        ],
+        "target": "Režim bez mlhy (NoFog): "
+      },
+      {
+        "source": "Cannot use this command as a client!",
+        "locations": [
+          25418,
+          25666
+        ],
+        "target": "Tento příkaz je dostupný jen pro hostitele nebo ve hře jednoho hráče!"
+      },
+      {
+        "source": "No argument given!",
+        "locations": [
+          25423
+        ],
+        "target": "Nebyl zadán argument!"
+      },
+      {
+        "source": "ZA WARUDO! Toki yo tomare!",
+        "locations": [
+          25433
+        ],
+        "target": "ZA WARUDO! Čase, zastav se!"
+      },
+      {
+        "source": "Time has stopped!",
+        "locations": [
+          25433
+        ],
+        "target": "Čas se zastavil!"
+      },
+      {
+        "source": "...Soshite toki wa ugokidasu.",
+        "locations": [
+          25440
+        ],
+        "target": "…A čas znovu plyne."
+      },
+      {
+        "source": "Time has resumed!",
+        "locations": [
+          25440
+        ],
+        "target": "Čas opět plyne!"
+      },
+      {
+        "source": "Time set to Sunrise (6am)!",
+        "locations": [
+          25449
+        ],
+        "target": "Čas byl nastaven na úsvit (6:00)!"
+      },
+      {
+        "source": "Time set to Midday (12pm)!",
+        "locations": [
+          25458
+        ],
+        "target": "Čas byl nastaven na poledne (12:00)!"
+      },
+      {
+        "source": "Time set to Sunset (8pm)!",
+        "locations": [
+          25467
+        ],
+        "target": "Čas byl nastaven na západ slunce (20:00)!"
+      },
+      {
+        "source": "Time set to Midnight (0am/12am)!",
+        "locations": [
+          25476
+        ],
+        "target": "Čas byl nastaven na půlnoc (0:00)!"
+      },
+      {
+        "source": "Time set to {0}am!",
+        "locations": [
+          25489
+        ],
+        "target": "Čas byl nastaven na {0} am!"
+      },
+      {
+        "source": "Time set to {0}pm!",
+        "locations": [
+          25507
+        ],
+        "target": "Čas byl nastaven na {0} pm!"
+      },
+      {
+        "source": "Time set to {0}{1}!",
+        "locations": [
+          25536
+        ],
+        "target": "Čas byl nastaven na {0} {1}!"
+      },
+      {
+        "source": "Custom Jiggle is now ",
+        "locations": [
+          25560
+        ],
+        "target": "Vlastní nastavení kmitání: "
+      },
+      {
+        "source": "Reloaded JiggleSettings.cfg file!",
+        "locations": [
+          25582
+        ],
+        "target": "Soubor JiggleSettings.cfg byl znovu načten!"
+      },
+      {
+        "source": "Unrecognised body part name!",
+        "locations": [
+          25588
+        ],
+        "target": "Neznámý název části těla!"
+      },
+      {
+        "source": "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "locations": [
+          25595
+        ],
+        "target": "{0}: tuhost {1:N2}, pružnost {2:N2}, tlumení {3:N2}, setrvačnost {4:N2}"
+      },
+      {
+        "source": "Failed to get a ConfigEntry!",
+        "locations": [
+          25606
+        ],
+        "target": "Nepodařilo se získat konfigurační položku (ConfigEntry)!"
+      },
+      {
+        "source": "Unrecognised property name!",
+        "locations": [
+          25613
+        ],
+        "target": "Neznámý název vlastnosti!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2}",
+        "locations": [
+          25620
+        ],
+        "target": "{0}: {1}: {2:N2}"
+      },
+      {
+        "source": "Failed to get the ConfigEntry!",
+        "locations": [
+          25624,
+          25645
+        ],
+        "target": "Nepodařilo se získat danou konfigurační položku (ConfigEntry)!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2} => {3:N2}",
+        "locations": [
+          25634
+        ],
+        "target": "{0}: {1}: {2:N2} => {3:N2}"
+      },
+      {
+        "source": "This map does not have Weather!",
+        "locations": [
+          25672
+        ],
+        "target": "Tato mapa nemá efekty počasí!"
+      },
+      {
+        "source": "Weather forced on (Cycle stopped)",
+        "locations": [
+          25695
+        ],
+        "target": "Efekty počasí byly nuceně zapnuty (cyklus zastaven)"
+      },
+      {
+        "source": "Weather forced off (Cycle stopped)",
+        "locations": [
+          25703
+        ],
+        "target": "Efekty počasí byly nuceně vypnuty (cyklus zastaven)"
+      },
+      {
+        "source": "Weather cycle resumed",
+        "locations": [
+          25710
+        ],
+        "target": "Cyklus počasí byl obnoven"
+      },
+      {
+        "source": "TailMode is currently: {0}",
+        "locations": [
+          25725
+        ],
+        "target": "Aktuální režim ocasu (TailMode): {0}"
+      },
+      {
+        "source": "TailMode set to: {0}",
+        "locations": [
+          25752
+        ],
+        "target": "Nový režim ocasu (TailMode): {0}"
+      },
+      {
+        "source": "Toggled Weather ",
+        "locations": [],
+        "target": "Efekty počasí: "
+      },
+      {
+        "source": " (Cycle ",
+        "locations": [],
+        "target": " (cyklus: "
+      },
+      {
+        "source": "running",
+        "locations": [],
+        "target": "probíhá"
+      },
+      {
+        "source": "stopped",
+        "locations": [],
+        "target": "zastaven"
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "target": "Obíhání kamery kolem hlavy v CameraDX: "
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "target": "Trvalé zobrazení postavy v CameraDX: "
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "target": "Ignorování kolizí v CameraDX: "
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "target": "Rozsah vzdálenosti kamery v CameraDX byl obnoven (0.6–60)"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "target": "Krok a rychlost zoomu v CameraDX byly obnoveny (35.5 a 65.5)"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "target": "Trvalé zobrazení postavy, obíhání kolem hlavy a ignorování kolizí v CameraDX byly vypnuty"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "target": "Nová minimální vzdálenost kamery v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "target": "Nová maximální vzdálenost kamery v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "target": "Vzdálenost kamery v CameraDX: minimum {0}, maximum {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "target": "Nový krok zoomu v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "target": "Nová rychlost zoomu v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "target": "Další klávesy zoomu v CameraDX: "
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "target": " není platný kód klávesy (KeyCode)!"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "target": "Nová další klávesa pro přiblížení v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "target": "Nová další klávesa pro oddálení v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "target": "Krokový zoom dalšími klávesami v CameraDX: "
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "target": "Obnovena výchozí klávesa pro přiblížení v CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "target": "Obnovena výchozí klávesa pro oddálení v CameraDX: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "target": "Rozsah vodorovného posunu kamery: od {0} do {1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "target": "Rozsah svislého posunu kamery: od {0} do {1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "target": "Horní mez svislého posunu kamery: {0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "target": "Dolní mez svislého posunu kamery: {0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "target": "Levá mez vodorovného posunu kamery: {0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "target": "Pravá mez vodorovného posunu kamery: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Rozsah vodorovného posunu kamery byl obnoven: od {0} do {1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Rozsah svislého posunu kamery byl obnoven: od {0} do {1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "target": "Přepsání vzdálené ořezové roviny (OverrideFarClipPlane): "
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "target": "Vzdálenost vzdálené ořezové roviny (FarClipPlane): {0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "target": "Nová vzdálenost vzdálené ořezové roviny (FarClipPlane): {0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "target": "Hodnotu nelze přečíst!"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "target": "LogLevel: -1 (protokolování vypnuto)"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "target": "LogLevel: 0 (vše)"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 1 (ladění, zprávy, varování a chyby)"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 2 (zprávy, varování a chyby)"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 3 (varování a chyby)"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "target": "LogLevel: 4 (jen chyby)"
+      }
+    ],
+    "help": [
+      {
+        "source": "Applies consumable effects",
+        "locations": [
+          23893
+        ],
+        "target": "Aplikuje efekty spotřebních předmětů"
+      },
+      {
+        "source": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]",
+        "locations": [
+          23893
+        ],
+        "target": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]"
+      },
+      {
+        "source": "Adjust character scales",
+        "locations": [
+          23902
+        ],
+        "target": "Upravuje proporce postavy"
+      },
+      {
+        "source": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]",
+        "locations": [
+          23902
+        ],
+        "target": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]"
+      },
+      {
+        "source": "Mess with eye state",
+        "locations": [
+          23911
+        ],
+        "target": "Mění stav očí"
+      },
+      {
+        "source": "/hb look [Eye State, string] [duration, float: 2]",
+        "locations": [
+          23911
+        ],
+        "target": "/hb look [Eye State, string] [duration, float: 2]"
+      },
+      {
+        "source": "Mess with mouth state",
+        "locations": [
+          23920
+        ],
+        "target": "Mění stav úst"
+      },
+      {
+        "source": "/hb mouth [duration, float: 2]",
+        "locations": [
+          23920
+        ],
+        "target": "/hb mouth [duration, float: 2]"
+      },
+      {
+        "source": "CameraDX controls",
+        "locations": [
+          23928
+        ],
+        "target": "Ovládání CameraDX"
+      },
+      {
+        "source": "/hb cam [subcommand, string] [value1, float] [value2, float]\nUse `/hb wiki commands` for subcommands!",
+        "locations": [
+          23928
+        ],
+        "target": "/hb cam [subcommand, string] [value1, float] [value2, float]\nSeznam podpříkazů najdeš přes `/hb wiki commands`."
+      },
+      {
+        "source": "Food level controls",
+        "locations": [
+          23937
+        ],
+        "target": "Ovládá sytost"
+      },
+      {
+        "source": "/hb food [subcommand, string or value, float]",
+        "locations": [
+          23937
+        ],
+        "target": "/hb food [subcommand, string or value, float]"
+      },
+      {
+        "source": "Controls config values for BlinkPatch",
+        "locations": [
+          23945
+        ],
+        "target": "Mění konfiguraci BlinkPatch"
+      },
+      {
+        "source": "/hb blink [subcommand, string or value, float]",
+        "locations": [
+          23945
+        ],
+        "target": "/hb blink [subcommand, string or value, float]"
+      },
+      {
+        "source": "Nudges you slightly to get unstuck",
+        "locations": [
+          23953
+        ],
+        "target": "Trochu posune postavu, aby se uvolnila z překážky"
+      },
+      {
+        "source": "Interact with NPCs remotely!",
+        "locations": [
+          23962
+        ],
+        "target": "Umožní komunikovat s nehráčskými postavami na dálku!"
+      },
+      {
+        "source": "/hb call [contact, string] [index, integer]",
+        "locations": [
+          23962
+        ],
+        "target": "/hb call [contact, string] [index, integer]"
+      },
+      {
+        "source": "Opens Homebrewery Wiki pages",
+        "locations": [
+          23971
+        ],
+        "target": "Otevírá stránky wiki Homebrewery"
+      },
+      {
+        "source": "/hb wiki [keyword, string]\r\nValid keywords: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nAnything else will be URLEncoded and searched in the github repo",
+        "locations": [
+          23971
+        ],
+        "target": "/hb wiki [keyword, string]\r\nPlatná klíčová slova: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nJiné výrazy se zakódují pro použití v URL a vyhledají na wiki repozitáře Homebrewery na GitHubu."
+      },
+      {
+        "source": "Displays your current XYZ coordinates",
+        "locations": [
+          23979
+        ],
+        "target": "Zobrazuje aktuální souřadnice X, Y a Z"
+      },
+      {
+        "source": "Edit the values in your proportions limits cfg files in-game.",
+        "locations": [
+          23987
+        ],
+        "target": "Umožňuje ve hře měnit hodnoty v konfiguračních souborech limitů proporcí."
+      },
+      {
+        "source": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]",
+        "locations": [
+          23987
+        ],
+        "target": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]"
+      },
+      {
+        "source": "Use this to alter the values of TEST Dye instead of the hotkeys. Without any subcommands, this will just print the current values.",
+        "locations": [
+          23995
+        ],
+        "target": "Mění hodnoty ZKUŠEBNÍHO barviva bez klávesových zkratek. Bez podpříkazu jen zobrazí aktuální hodnoty."
+      },
+      {
+        "source": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]",
+        "locations": [
+          23995
+        ],
+        "target": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]"
+      },
+      {
+        "source": "Controls logging of Homebrewery commands to the HB log file",
+        "locations": [
+          24003
+        ],
+        "target": "Zobrazí nebo změní úroveň protokolování. Příkaz /hb log cmd zapne nebo vypne zápis příkazů do konzole."
+      },
+      {
+        "source": "/hb log [subcommand, string or value, int]",
+        "locations": [
+          24003
+        ],
+        "target": "/hb log [subcommand, string or value, int]"
+      },
+      {
+        "source": "Toggles Freecam mode on/off",
+        "locations": [
+          24011
+        ],
+        "target": "Zapíná nebo vypíná volnou kameru"
+      },
+      {
+        "source": "/hb fc [subcommand, string] [value, float]",
+        "locations": [
+          24011
+        ],
+        "target": "/hb fc [subcommand, string] [value, float]"
+      },
+      {
+        "source": "Lets you use the emote that shows off an item",
+        "locations": [
+          24020
+        ],
+        "target": "Provede gesto, kterým ukážeš předmět"
+      },
+      {
+        "source": "Toggles fog on or off.",
+        "locations": [
+          24028
+        ],
+        "target": "Zapíná nebo vypíná mlhu."
+      },
+      {
+        "source": "Lets you customise the DynamicBone properties responsible for the jiggle physics",
+        "locations": [
+          24036
+        ],
+        "target": "Umožňuje upravit vlastnosti DynamicBone, které řídí fyziku kmitání"
+      },
+      {
+        "source": "/hb jiggle [part, string] [property, string] [value, float]",
+        "locations": [
+          24036
+        ],
+        "target": "/hb jiggle [part, string] [property, string] [value, float]"
+      },
+      {
+        "source": "Allows you to force the tail to stay up or down independant from whatever a Cape wants to do. States: 'cape', 'up', 'down'.",
+        "locations": [
+          24044
+        ],
+        "target": "Při nastavení 'cape' určuje polohu ocasu plášť. Hodnoty 'up' a 'down' drží ocas nahoře nebo dole bez ohledu na plášť."
+      },
+      {
+        "source": "/hb tail [state, string]",
+        "locations": [
+          24044
+        ],
+        "target": "/hb tail [state, string]"
+      },
+      {
+        "source": "Lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24053
+        ],
+        "target": "Umožňuje měnit cyklus dne a noci. K dispozici jen pro hostitele nebo ve hře jednoho hráče."
+      },
+      {
+        "source": "/hb time [subcommand, string or float]",
+        "locations": [
+          24053
+        ],
+        "target": "/hb time [subcommand, string or float]"
+      },
+      {
+        "source": "Lets you toggle the weather, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24061
+        ],
+        "target": "Zapíná nebo vypíná efekty počasí. K dispozici jen pro hostitele nebo ve hře jednoho hráče."
+      },
+      {
+        "source": "/hb weather [subcommand, string]",
+        "locations": [
+          24061
+        ],
+        "target": "/hb weather [subcommand, string]"
+      },
+      {
+        "source": "Homebrewery Commands",
+        "locations": [],
+        "target": "Příkazy Homebrewery"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "token": 100663387,
+      "type": "Homebrewery.HB",
+      "name": "Nudge",
+      "stock": [
+        "HB - Nudging you out of terrain."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "HB: vyprošťujeme tě z překážky."
+        }
+      ]
+    },
+    {
+      "token": 100663389,
+      "type": "Homebrewery.HB",
+      "name": "MainMenuLabel",
+      "stock": [
+        "_GameUI_MainMenu/_mainMenu/Canvas_MainMenu/_text_versionDisplay",
+        "HomebreweryMainMenuLabel",
+        "& Homebrewery 4.7.13",
+        "& Knuckles"
+      ],
+      "bindings": [
+        {
+          "index": 2,
+          "target": "a Homebrewery 4.7.13"
+        },
+        {
+          "index": 3,
+          "target": "a Knuckles"
+        }
+      ]
+    },
+    {
+      "token": 100663390,
+      "type": "Homebrewery.HB",
+      "name": "MakeASkill",
+      "stock": [
+        "SKILL_Cool Skill",
+        "Cool Skill",
+        "joker",
+        "Skill Scroll (",
+        ")",
+        "Teaches the user ",
+        ", applying it to the general skillbook.",
+        "joker"
+      ],
+      "bindings": [
+        {
+          "index": 5,
+          "target": "Naučí tě dovednost „"
+        },
+        {
+          "index": 6,
+          "target": "“ a přidá ji do knihy obecných dovedností."
+        }
+      ]
+    },
+    {
+      "token": 100663415,
+      "type": "Homebrewery.Patches.ItemMenuCell_Patches",
+      "name": "Cell_OnAwakePatch",
+      "stock": [
+        "HB_undyeButton",
+        "Un-Dye...",
+        "HB_undyeAllButton",
+        "All Gear",
+        "HB_undyeHelmButton",
+        "Helm",
+        "HB_undyeCapeButton",
+        "Cape",
+        "HB_undyeChestpieceButton",
+        "Chest",
+        "HB_undyeLeggingsButton",
+        "Legs",
+        "HB_undyeEyesButton",
+        "Eyes",
+        "HB_undyeMouthButton",
+        "Mouth",
+        "HB_dyeAllButton",
+        "All Gear",
+        "HB_dyeHelmButton",
+        "Just Helm",
+        "HB_dyeCapeButton",
+        "Just Cape",
+        "HB_dyeChestpieceButton",
+        "Just Chest",
+        "HB_dyeLeggingsButton",
+        "Just Legs",
+        "HB_dyeEyesButton",
+        "Dye Eyes?",
+        "HB_dyeMouthButton",
+        "Dye Mouth?",
+        "HB_showItemButton",
+        "Show Off"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Odstranit barvu…"
+        },
+        {
+          "index": 3,
+          "target": "Veškerá výbava"
+        },
+        {
+          "index": 5,
+          "target": "Přilba"
+        },
+        {
+          "index": 7,
+          "target": "Plášť"
+        },
+        {
+          "index": 9,
+          "target": "Výbava na trup"
+        },
+        {
+          "index": 11,
+          "target": "Výbava na nohy"
+        },
+        {
+          "index": 13,
+          "target": "Oči"
+        },
+        {
+          "index": 15,
+          "target": "Ústa"
+        },
+        {
+          "index": 17,
+          "target": "Veškerá výbava"
+        },
+        {
+          "index": 19,
+          "target": "Jen přilbu"
+        },
+        {
+          "index": 21,
+          "target": "Jen plášť"
+        },
+        {
+          "index": 23,
+          "target": "Jen výbavu na trup"
+        },
+        {
+          "index": 25,
+          "target": "Jen výbavu na nohy"
+        },
+        {
+          "index": 27,
+          "target": "Obarvit oči?"
+        },
+        {
+          "index": 29,
+          "target": "Obarvit ústa?"
+        },
+        {
+          "index": 31,
+          "target": "Ukázat"
+        }
+      ]
+    },
+    {
+      "token": 100663476,
+      "type": "Homebrewery.Patches.ScriptableStatusConsumable_Patches",
+      "name": "FoodStat",
+      "stock": [
+        "Too Full to Eat"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Víc jídla se do tebe nevejde"
+        }
+      ]
+    },
+    {
+      "token": 100663630,
+      "type": "Homebrewery.Code.Shop",
+      "name": "ShopText",
+      "stock": [
+        "<size=18>Previous: ",
+        ".\r\nCurrent: ",
+        ".\r\nNext: ",
+        ".</size>"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "<size=18>Předchozí: "
+        },
+        {
+          "index": 1,
+          "target": ".\r\nAktuální: "
+        },
+        {
+          "index": 2,
+          "target": ".\r\nNásledující: "
+        }
+      ]
+    },
+    {
+      "token": 100664082,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: základní hra"
+        }
+      ]
+    },
+    {
+      "token": 100664084,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: základní hra"
+        }
+      ]
+    },
+    {
+      "token": 100664105,
+      "type": "Homebrewery.Code.Component.CondEffectManager",
+      "name": "AddEffect",
+      "stock": [
+        "Condition Effects list is full",
+        "Condition is for Safe Zones Only"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Seznam stavových efektů je plný"
+        },
+        {
+          "index": 1,
+          "target": "Tento stavový efekt platí jen v bezpečné zóně"
+        }
+      ]
+    },
+    {
+      "token": 100664141,
+      "type": "Homebrewery.Code.Component.Phone",
+      "name": "RescuePlayer",
+      "stock": [
+        "Assets/Scenes/00_zone_forest/_zone00_sanctumArena.unity",
+        "spawnPoint",
+        "Assets/Scenes/00_zone_forest/_zone00_sanctum.unity",
+        "respawnPoint",
+        "HB Phone is rescuing you from the void!",
+        "Idle"
+      ],
+      "bindings": [
+        {
+          "index": 4,
+          "target": "Telefon Homebrewery tě zachraňuje z prázdnoty!"
+        }
+      ]
+    },
+    {
+      "token": 100664153,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: základní hra"
+        }
+      ]
+    },
+    {
+      "token": 100664155,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: základní hra"
+        }
+      ]
+    },
+    {
+      "token": 100664175,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "Cam",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off",
+        "CameraDX is now on",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Při použití volné kamery nelze CameraDX vypnout!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX zapnuto"
+        },
+        {
+          "index": 3,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664176,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOn",
+      "stock": [
+        "CameraDX is now on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX zapnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664177,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOff",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Při použití volné kamery nelze CameraDX vypnout!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX vypnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664187,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXKeys",
+      "stock": [
+        "CameraDX ExtraKeys are now ",
+        "off",
+        "on",
+        "in",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "out",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "step",
+        "CameraDX ExtraKeysStepMode is now ",
+        "off",
+        "on",
+        "reset",
+        "PageDown",
+        "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "PageUp",
+        "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Další klávesy zoomu v CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        },
+        {
+          "index": 4,
+          "target": " není platný kód klávesy (KeyCode)!"
+        },
+        {
+          "index": 5,
+          "target": "Nová další klávesa pro přiblížení v CameraDX: {0}"
+        },
+        {
+          "index": 7,
+          "target": " není platný kód klávesy (KeyCode)!"
+        },
+        {
+          "index": 8,
+          "target": "Nová další klávesa pro oddálení v CameraDX: {0}"
+        },
+        {
+          "index": 10,
+          "target": "Krokový zoom dalšími klávesami v CameraDX: "
+        },
+        {
+          "index": 11,
+          "target": "vypnuto"
+        },
+        {
+          "index": 12,
+          "target": "zapnuto"
+        },
+        {
+          "index": 15,
+          "target": "Obnovena výchozí klávesa pro přiblížení v CameraDX: {0}"
+        },
+        {
+          "index": 17,
+          "target": "Obnovena výchozí klávesa pro oddálení v CameraDX: {0}"
+        },
+        {
+          "index": 18,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664188,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraOffset",
+      "stock": [
+        "Camera Horizontal offset range is {0} to {1}",
+        "Camera Vertical offset range is {0} to {1}",
+        "up",
+        "Camera max Vertical offset (Up) is {0}",
+        "down",
+        "Camera min Vertical offset (Down) is {0}",
+        "left",
+        "Camera min Horizontal offset (Left) is {0}",
+        "right",
+        "Camera max Horizontal offset (Right) is {0}",
+        "reset",
+        "Camera Horizontal offset range reset: {0} to {1}",
+        "Camera Vertical offset range reset: {0} to {1}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Rozsah vodorovného posunu kamery: od {0} do {1}"
+        },
+        {
+          "index": 1,
+          "target": "Rozsah svislého posunu kamery: od {0} do {1}"
+        },
+        {
+          "index": 3,
+          "target": "Horní mez svislého posunu kamery: {0}"
+        },
+        {
+          "index": 5,
+          "target": "Dolní mez svislého posunu kamery: {0}"
+        },
+        {
+          "index": 7,
+          "target": "Levá mez vodorovného posunu kamery: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Pravá mez vodorovného posunu kamery: {0}"
+        },
+        {
+          "index": 11,
+          "target": "Rozsah vodorovného posunu kamery byl obnoven: od {0} do {1}"
+        },
+        {
+          "index": 12,
+          "target": "Rozsah svislého posunu kamery byl obnoven: od {0} do {1}"
+        },
+        {
+          "index": 13,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664197,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Effects",
+      "stock": [
+        "No Effect specified!",
+        "Invalid Effect Name: ",
+        "Applying {0} for {1}s at {2} power!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nebyl zadán efekt!"
+        },
+        {
+          "index": 1,
+          "target": "Neplatný název efektu: "
+        },
+        {
+          "index": 2,
+          "target": "Aplikuji {0} na {1} s se silou {2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664198,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Scale",
+      "stock": [
+        "No Slider specified!",
+        "save",
+        "Saved current values to your save file!",
+        "reset",
+        "Reloaded values from your save file!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "torso",
+        "chest",
+        "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "size",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Value for {0} is {1:N2}",
+        "Couldn't parse endpoint value!",
+        "Current value for ",
+        " is already outside of scales limits!",
+        "Endpoint value is outside of ",
+        " scales limits!",
+        "{0} scaling from {1:N2} to {2} over {3}s"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nebyl zadán posuvník proporcí!"
+        },
+        {
+          "index": 2,
+          "target": "Aktuální hodnoty byly zapsány do uložené hry!"
+        },
+        {
+          "index": 4,
+          "target": "Hodnoty byly znovu načteny z uložené hry!"
+        },
+        {
+          "index": 9,
+          "target": "Zobrazení prsou je vypnuté! Máš na mysli 'torso'/'chest'?"
+        },
+        {
+          "index": 12,
+          "target": "Zobrazení prsou je zapnuté! Máš na mysli 'boobs'/'tits'?"
+        },
+        {
+          "index": 25,
+          "target": "Neznámý název posuvníku proporcí!"
+        },
+        {
+          "index": 26,
+          "target": "Hodnota nastavení „{0}“: {1:N2}"
+        },
+        {
+          "index": 27,
+          "target": "Cílovou hodnotu nelze přečíst!"
+        },
+        {
+          "index": 28,
+          "target": "Aktuální hodnota pro „"
+        },
+        {
+          "index": 29,
+          "target": "“ už je mimo rozsah nastavení!"
+        },
+        {
+          "index": 30,
+          "target": "Cílová hodnota pro „"
+        },
+        {
+          "index": 31,
+          "target": "“ je mimo rozsah nastavení!"
+        },
+        {
+          "index": 32,
+          "target": "Změna nastavení „{0}“ z {1:N2} na {2} během {3} s"
+        }
+      ]
+    },
+    {
+      "token": 100664199,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Look",
+      "stock": [
+        "No State specified!",
+        "Setting eyes to {0}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nebyl zadán stav!"
+        },
+        {
+          "index": 1,
+          "target": "Nastavuji stav očí na {0}!"
+        }
+      ]
+    },
+    {
+      "token": 100664200,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Mouth",
+      "stock": [
+        "Opening mouth!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Otevírám ústa!"
+        }
+      ]
+    },
+    {
+      "token": 100664201,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Food",
+      "stock": [
+        "Food level is currently: {0}",
+        "bypass",
+        "BypassFoodCapacity is now {0}",
+        "rate",
+        "FoodDigestRate is now {0}",
+        "cap",
+        "FoodCapacity is now {0}",
+        "Food level is now: {0}",
+        "fatlyss",
+        "Fatlyss Mode is now ",
+        "Off",
+        "On",
+        "!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Aktuální sytost: {0}"
+        },
+        {
+          "index": 2,
+          "target": "Nová hodnota BypassFoodCapacity: {0}"
+        },
+        {
+          "index": 4,
+          "target": "Nová hodnota FoodDigestRate: {0}"
+        },
+        {
+          "index": 6,
+          "target": "Nová hodnota FoodCapacity: {0}"
+        },
+        {
+          "index": 7,
+          "target": "Nová úroveň sytosti: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Režim Fatlyss: "
+        },
+        {
+          "index": 10,
+          "target": "vypnuto"
+        },
+        {
+          "index": 11,
+          "target": "zapnuto"
+        },
+        {
+          "index": 13,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664202,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Blink",
+      "stock": [
+        "BlinkPatch is now off",
+        "BlinkPatch is now on",
+        "on",
+        "BlinkPatch is now on",
+        "off",
+        "BlinkPatch is now off",
+        "reset",
+        "BlinkPercent set to default (30)",
+        "BlinkPercent is now {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "BlinkPatch vypnuto"
+        },
+        {
+          "index": 1,
+          "target": "BlinkPatch zapnuto"
+        },
+        {
+          "index": 3,
+          "target": "BlinkPatch zapnuto"
+        },
+        {
+          "index": 5,
+          "target": "BlinkPatch vypnuto"
+        },
+        {
+          "index": 7,
+          "target": "Obnovena výchozí hodnota BlinkPercent (30)"
+        },
+        {
+          "index": 8,
+          "target": "Nová hodnota BlinkPercent: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664203,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Unstuck",
+      "stock": [
+        "Nudged you slightly."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tvoje postava se o kousek posunula."
+        }
+      ]
+    },
+    {
+      "token": 100664204,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Call",
+      "stock": [
+        "Called HB Phone",
+        "_npc_",
+        "HB",
+        "HB",
+        "Based",
+        "Based",
+        "Portal",
+        "WorldPortal",
+        "World Portal",
+        "portal",
+        "Torta",
+        "Fisher",
+        "_npc_fisher",
+        "Torta",
+        "Vanity",
+        "Mirror",
+        "VanityMirror",
+        "Vanity Mirror",
+        "_npc_vanityMirror",
+        "Vanity",
+        "Frankie",
+        "_npc_sallyWorker_frankie_01",
+        "Craig",
+        "_npc_sallyWorker_craig",
+        "Trip",
+        "_npc_dyeMerchant",
+        "Mad Statue",
+        "MadStatue",
+        "_npc_madStatue",
+        "Ammagon",
+        "Porky",
+        "_npc_ammagon",
+        "Contact unavailable!",
+        "Index was out of range, using #0!",
+        "{0}",
+        "Called {0} (Skipped to branch #{1})",
+        "Called "
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Telefon Homebrewery byl otevřen"
+        },
+        {
+          "index": 32,
+          "target": "Kontakt není dostupný!"
+        },
+        {
+          "index": 33,
+          "target": "Číslo je mimo rozsah. Používám číslo 0!"
+        },
+        {
+          "index": 35,
+          "target": "Volaný kontakt: {0} (přechod na větev rozhovoru č. {1})"
+        },
+        {
+          "index": 36,
+          "target": "Volaný kontakt: "
+        }
+      ]
+    },
+    {
+      "token": 100664205,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CallWorldPortal",
+      "stock": [
+        "_entity_worldPortal",
+        "World Portal unavailable!",
+        "Called World Portal"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Portál světa není dostupný!"
+        },
+        {
+          "index": 2,
+          "target": "Portál světa byl otevřen"
+        }
+      ]
+    },
+    {
+      "token": 100664206,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Wiki",
+      "stock": [
+        "Opening Homebrewery Wiki Homepage!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
+        "commands",
+        "cmd",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands",
+        "effects",
+        "effect",
+        "fx",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List",
+        "guide",
+        "Opening How to make Anything page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything",
+        "item",
+        "items",
+        "Opening All-Items Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have",
+        "armor",
+        "armour",
+        "gear",
+        "clothes",
+        "clothing",
+        "Opening All-Armor Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have",
+        "cape",
+        "capes",
+        "Opening Only-Capes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have",
+        "consumable",
+        "consumables",
+        "food",
+        "Opening Only-Consumables Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have",
+        "dye",
+        "dyes",
+        "Opening Only-Dyes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have",
+        "weapon",
+        "weapons",
+        "Opening Only-Weapons Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have",
+        "Searching wiki for your args!",
+        "https://github.com/search?q=repo%3ACatman-232%2FHomebrewery+",
+        "&type=wikis"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Otevírám hlavní stránku wiki Homebrewery!"
+        },
+        {
+          "index": 4,
+          "target": "Otevírám stránku příkazů chatu!"
+        },
+        {
+          "index": 9,
+          "target": "Otevírám seznam efektů spotřebních předmětů!"
+        },
+        {
+          "index": 12,
+          "target": "Otevírám návod k tvorbě libovolného obsahu!"
+        },
+        {
+          "index": 16,
+          "target": "Otevírám stránku vlastností společných všem předmětům!"
+        },
+        {
+          "index": 23,
+          "target": "Otevírám stránku vlastností všech zbrojí!"
+        },
+        {
+          "index": 27,
+          "target": "Otevírám stránku vlastností specifických pro pláště!"
+        },
+        {
+          "index": 32,
+          "target": "Otevírám stránku vlastností specifických pro spotřební předměty!"
+        },
+        {
+          "index": 36,
+          "target": "Otevírám stránku vlastností specifických pro barviva!"
+        },
+        {
+          "index": 40,
+          "target": "Otevírám stránku vlastností specifických pro zbraně!"
+        },
+        {
+          "index": 42,
+          "target": "Hledám zadané argumenty na wiki!"
+        }
+      ]
+    },
+    {
+      "token": 100664207,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Xyz",
+      "stock": [
+        "Your position is:\nX: {0},\nY: {1},\nZ: {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tvoje poloha:\nX: {0},\nY: {1},\nZ: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664208,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "MyLimits",
+      "stock": [
+        "No Slider specified!",
+        "No Race specified!",
+        "byrdle",
+        "bird",
+        "chang",
+        "rat",
+        "imp",
+        "goblin",
+        "gob",
+        "kubold",
+        "kobold",
+        "poon",
+        "pon",
+        "me",
+        "Unrecognised race name!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "torso",
+        "chest",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Your {0} range for {1} is {2}",
+        "No value given!",
+        "min",
+        "Couldn't parse value!",
+        "max",
+        "Couldn't parse value!",
+        "Couldn't parse value!",
+        "Unrecognised subcommand! / Couldn't parse min value!",
+        "Your {0} range for {1} is now {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nebyl zadán posuvník proporcí!"
+        },
+        {
+          "index": 1,
+          "target": "Nebyla zadána rasa!"
+        },
+        {
+          "index": 14,
+          "target": "Neznámý název rasy!"
+        },
+        {
+          "index": 32,
+          "target": "Neznámý název posuvníku proporcí!"
+        },
+        {
+          "index": 33,
+          "target": "Rozsah nastavení „{1}“ pro rasu „{0}“: {2}"
+        },
+        {
+          "index": 34,
+          "target": "Nebyla zadána hodnota!"
+        },
+        {
+          "index": 36,
+          "target": "Hodnotu nelze přečíst!"
+        },
+        {
+          "index": 38,
+          "target": "Hodnotu nelze přečíst!"
+        },
+        {
+          "index": 39,
+          "target": "Hodnotu nelze přečíst!"
+        },
+        {
+          "index": 40,
+          "target": "Neznámý podpříkaz nebo nečitelná minimální hodnota!"
+        },
+        {
+          "index": 41,
+          "target": "Nový rozsah nastavení „{1}“ pro rasu „{0}“: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664209,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "TestDye",
+      "stock": [
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "give",
+        "spawn",
+        "drop",
+        "Spawned a TEST Dye!",
+        "hue",
+        "TEST Dye Hue is now: {0:N2}",
+        "sat",
+        "saturation",
+        "TEST Dye Saturation is now: {0:N2}",
+        "bri",
+        "brightness",
+        "TEST Dye Brightness is now: {0:N2}",
+        "con",
+        "contrast",
+        "TEST Dye Contrast is now: {0:N2}",
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "ZKUŠEBNÍ barvivo: odstín {0:N2}, sytost {1:N2}, jas {2:N2}, kontrast {3:N2}"
+        },
+        {
+          "index": 4,
+          "target": "ZKUŠEBNÍ barvivo vytvořeno!"
+        },
+        {
+          "index": 6,
+          "target": "Nový odstín ZKUŠEBNÍHO barviva: {0:N2}"
+        },
+        {
+          "index": 9,
+          "target": "Nová sytost ZKUŠEBNÍHO barviva: {0:N2}"
+        },
+        {
+          "index": 12,
+          "target": "Nový jas ZKUŠEBNÍHO barviva: {0:N2}"
+        },
+        {
+          "index": 15,
+          "target": "Nový kontrast ZKUŠEBNÍHO barviva: {0:N2}"
+        },
+        {
+          "index": 16,
+          "target": "ZKUŠEBNÍ barvivo: odstín {0:N2}, sytost {1:N2}, jas {2:N2}, kontrast {3:N2}"
+        },
+        {
+          "index": 17,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664210,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogCFG",
+      "stock": [
+        "cmd",
+        "LogCommands in console is now on!",
+        "LogCommands in console is now off!",
+        "LogCommands in console is now off!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Zápis příkazů do konzole (LogCommands) byl zapnut!"
+        },
+        {
+          "index": 2,
+          "target": "Zápis příkazů do konzole (LogCommands) byl vypnut!"
+        },
+        {
+          "index": 3,
+          "target": "Zápis příkazů do konzole (LogCommands) byl vypnut!"
+        },
+        {
+          "index": 4,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664212,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Freecam",
+      "stock": [
+        "Freecam requires CameraDX to be on!",
+        "Couldn't switch on Freecam!",
+        "Freecam switched ",
+        "off",
+        "on",
+        "!",
+        "lock",
+        "Freecam switched on into Locked Mode!",
+        "Freecam Movement lock switched ",
+        "off",
+        "on",
+        "!",
+        "axis",
+        "Freecam move axis switched to ",
+        "camera",
+        "world",
+        "!",
+        "speed",
+        "Freecam move speed is {0:N2}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Volná kamera vyžaduje zapnuté CameraDX!"
+        },
+        {
+          "index": 1,
+          "target": "Volnou kameru se nepodařilo zapnout!"
+        },
+        {
+          "index": 2,
+          "target": "Volná kamera: "
+        },
+        {
+          "index": 3,
+          "target": "vypnuto"
+        },
+        {
+          "index": 4,
+          "target": "zapnuto"
+        },
+        {
+          "index": 7,
+          "target": "Volná kamera byla zapnuta v pevné poloze!"
+        },
+        {
+          "index": 8,
+          "target": "Uzamčení pohybu postavy: "
+        },
+        {
+          "index": 9,
+          "target": "vypnuto"
+        },
+        {
+          "index": 10,
+          "target": "zapnuto"
+        },
+        {
+          "index": 13,
+          "target": "Souřadnicová soustava pro pohyb volné kamery: "
+        },
+        {
+          "index": 14,
+          "target": "kamery"
+        },
+        {
+          "index": 15,
+          "target": "světová"
+        },
+        {
+          "index": 18,
+          "target": "Rychlost pohybu volné kamery: {0:N2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664213,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Show",
+      "stock": [
+        "No item to show!",
+        "No matching item found!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Není co ukázat!"
+        },
+        {
+          "index": 1,
+          "target": "Nebyl nalezen odpovídající předmět!"
+        }
+      ]
+    },
+    {
+      "token": 100664216,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Fog",
+      "stock": [
+        "NoFog is now ",
+        "off",
+        "on",
+        "!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Režim bez mlhy (NoFog): "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664217,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Time",
+      "stock": [
+        "Cannot use this command as a client!",
+        "No argument given!",
+        "stop",
+        "freeze",
+        "pause",
+        "Time has stopped!",
+        "ZA WARUDO! Toki yo tomare!",
+        "go",
+        "resume",
+        "start",
+        "Time has resumed!",
+        "...Soshite toki wa ugokidasu.",
+        "morning",
+        "Time set to Sunrise (6am)!",
+        "day",
+        "Time set to Midday (12pm)!",
+        "evening",
+        "Time set to Sunset (8pm)!",
+        "night",
+        "Time set to Midnight (0am/12am)!",
+        "am",
+        "Time set to {0}am!",
+        "Argument not recognised!",
+        "pm",
+        "Time set to {0}pm!",
+        "Argument not recognised!",
+        "am",
+        "pm",
+        "Time set to {0}{1}!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tento příkaz je dostupný jen pro hostitele nebo ve hře jednoho hráče!"
+        },
+        {
+          "index": 1,
+          "target": "Nebyl zadán argument!"
+        },
+        {
+          "index": 5,
+          "target": "Čas se zastavil!"
+        },
+        {
+          "index": 6,
+          "target": "ZA WARUDO! Čase, zastav se!"
+        },
+        {
+          "index": 10,
+          "target": "Čas opět plyne!"
+        },
+        {
+          "index": 11,
+          "target": "…A čas znovu plyne."
+        },
+        {
+          "index": 13,
+          "target": "Čas byl nastaven na úsvit (6:00)!"
+        },
+        {
+          "index": 15,
+          "target": "Čas byl nastaven na poledne (12:00)!"
+        },
+        {
+          "index": 17,
+          "target": "Čas byl nastaven na západ slunce (20:00)!"
+        },
+        {
+          "index": 19,
+          "target": "Čas byl nastaven na půlnoc (0:00)!"
+        },
+        {
+          "index": 21,
+          "target": "Čas byl nastaven na {0} am!"
+        },
+        {
+          "index": 22,
+          "target": "Neznámý argument!"
+        },
+        {
+          "index": 24,
+          "target": "Čas byl nastaven na {0} pm!"
+        },
+        {
+          "index": 25,
+          "target": "Neznámý argument!"
+        },
+        {
+          "index": 28,
+          "target": "Čas byl nastaven na {0} {1}!"
+        },
+        {
+          "index": 29,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664218,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "JiggleSettings",
+      "stock": [
+        "Custom Jiggle is now ",
+        "off",
+        "on",
+        "!",
+        "reload",
+        "Reloaded JiggleSettings.cfg file!",
+        "Unrecognised body part name!",
+        "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "Failed to get a ConfigEntry!",
+        "Unrecognised property name!",
+        "{0}: {1}: {2:N2}",
+        "Failed to get the ConfigEntry!",
+        "{0}: {1}: {2:N2} => {3:N2}",
+        "Failed to get the ConfigEntry!",
+        "Couldn't parse value!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Vlastní nastavení kmitání: "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        },
+        {
+          "index": 5,
+          "target": "Soubor JiggleSettings.cfg byl znovu načten!"
+        },
+        {
+          "index": 6,
+          "target": "Neznámý název části těla!"
+        },
+        {
+          "index": 7,
+          "target": "{0}: tuhost {1:N2}, pružnost {2:N2}, tlumení {3:N2}, setrvačnost {4:N2}"
+        },
+        {
+          "index": 8,
+          "target": "Nepodařilo se získat konfigurační položku (ConfigEntry)!"
+        },
+        {
+          "index": 9,
+          "target": "Neznámý název vlastnosti!"
+        },
+        {
+          "index": 11,
+          "target": "Nepodařilo se získat danou konfigurační položku (ConfigEntry)!"
+        },
+        {
+          "index": 13,
+          "target": "Nepodařilo se získat danou konfigurační položku (ConfigEntry)!"
+        },
+        {
+          "index": 14,
+          "target": "Hodnotu nelze přečíst!"
+        }
+      ]
+    },
+    {
+      "token": 100664219,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Weather",
+      "stock": [
+        "Cannot use this command as a client!",
+        "This map does not have Weather!",
+        "Toggled Weather ",
+        "Off",
+        "On",
+        " (Cycle ",
+        "running",
+        "stopped",
+        ")",
+        "on",
+        "Weather forced on (Cycle stopped)",
+        "off",
+        "Weather forced off (Cycle stopped)",
+        "reset",
+        "Weather cycle resumed",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tento příkaz je dostupný jen pro hostitele nebo ve hře jednoho hráče!"
+        },
+        {
+          "index": 1,
+          "target": "Tato mapa nemá efekty počasí!"
+        },
+        {
+          "index": 2,
+          "target": "Efekty počasí: "
+        },
+        {
+          "index": 3,
+          "target": "vypnuto"
+        },
+        {
+          "index": 4,
+          "target": "zapnuto"
+        },
+        {
+          "index": 5,
+          "target": " (cyklus: "
+        },
+        {
+          "index": 6,
+          "target": "probíhá"
+        },
+        {
+          "index": 7,
+          "target": "zastaven"
+        },
+        {
+          "index": 10,
+          "target": "Efekty počasí byly nuceně zapnuty (cyklus zastaven)"
+        },
+        {
+          "index": 12,
+          "target": "Efekty počasí byly nuceně vypnuty (cyklus zastaven)"
+        },
+        {
+          "index": 14,
+          "target": "Cyklus počasí byl obnoven"
+        },
+        {
+          "index": 15,
+          "target": "Neznámý argument!"
+        }
+      ]
+    },
+    {
+      "token": 100664220,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CapeTailMode",
+      "stock": [
+        "TailMode is currently: {0}",
+        "Argument not recognised!",
+        "cape",
+        "up",
+        "down",
+        "TailMode set to: {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Aktuální režim ocasu (TailMode): {0}"
+        },
+        {
+          "index": 1,
+          "target": "Neznámý argument!"
+        },
+        {
+          "index": 5,
+          "target": "Nový režim ocasu (TailMode): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Obíhání kamery kolem hlavy v CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Trvalé zobrazení postavy v CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Ignorování kolizí v CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Rozsah vzdálenosti kamery v CameraDX byl obnoven (0.6–60)"
+        },
+        {
+          "index": 1,
+          "target": "Krok a rychlost zoomu v CameraDX byly obnoveny (35.5 a 65.5)"
+        },
+        {
+          "index": 2,
+          "target": "Trvalé zobrazení postavy, obíhání kolem hlavy a ignorování kolizí v CameraDX byly vypnuty"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nová minimální vzdálenost kamery v CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nová maximální vzdálenost kamery v CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Vzdálenost kamery v CameraDX: minimum {0}, maximum {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nový krok zoomu v CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nová rychlost zoomu v CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Přepsání vzdálené ořezové roviny (OverrideFarClipPlane): "
+        },
+        {
+          "index": 1,
+          "target": "vypnuto"
+        },
+        {
+          "index": 2,
+          "target": "zapnuto"
+        },
+        {
+          "index": 4,
+          "target": "Vzdálenost vzdálené ořezové roviny (FarClipPlane): {0}"
+        },
+        {
+          "index": 5,
+          "target": "Nová vzdálenost vzdálené ořezové roviny (FarClipPlane): {0}"
+        },
+        {
+          "index": 6,
+          "target": "Hodnotu nelze přečíst!"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel: -1 (protokolování vypnuto)"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel: 0 (vše)"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel: 1 (ladění, zprávy, varování a chyby)"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel: 2 (zprávy, varování a chyby)"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel: 3 (varování a chyby)"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel: 4 (jen chyby)"
+        }
+      ]
+    }
+  ]
+}
