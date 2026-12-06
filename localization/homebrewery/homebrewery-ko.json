@@ -1,0 +1,4912 @@
+{
+  "locale": "ko-vnrevival",
+  "version": "4.7.13",
+  "sha256": "bcc311c618c7e86ccd9f8c2b45b3c31303c29dd54e9a4f0292a98a5e0b1108d0",
+  "mvid": "a14e752d-a254-442d-bed1-e6b1ddc07037",
+  "pack": "Catman-Homebrewery",
+  "items": [
+    {
+      "id": "Cape/Catman_OhYeahCapesExist",
+      "sha256": "222c6fa370d08f3800fb07c4d957b40b3ebc1d993dd70cd7be00d550cf2bbc8e",
+      "name": "Just a cape",
+      "description": "Yeah it's just a cape, I don't see what the big deal is...",
+      "targetName": "그냥 망토",
+      "targetDescription": "그래, 그냥 망토야. 뭐가 그렇게 대단한지 모르겠네…"
+    },
+    {
+      "id": "Cape/Catman_WingsCape",
+      "sha256": "fcdca754cb3147ba2c630be85a50656d80e0f259ba8ac570b2977a69a626a288",
+      "name": "Wings (Very Serious)",
+      "description": "Take these broken wings and learn to fly again...\nIcon by Remedy.",
+      "targetName": "날개 (아주 진지함)",
+      "targetDescription": "부러진 이 날개를 받아, 다시 날아오르는 법을 배워 봐…\n아이콘: Remedy."
+    },
+    {
+      "id": "Cape/DyableCape",
+      "sha256": "001a1b80ce32de0bb423becd85237a7c4c8de0c55038e8bad526d6c243d46b25",
+      "name": "Cape (Dyable)",
+      "description": "You can Dye this cape.",
+      "targetName": "망토 (염색 가능)",
+      "targetDescription": "염색할 수 있는 망토입니다."
+    },
+    {
+      "id": "Cape/Kiruex_KeepYourTailDown",
+      "sha256": "bfa5773b9553d5dcff45f836aebd1887bf969e6888c45aca817d181d10be4f41",
+      "name": "Invisible Weight",
+      "description": "Don't lift your tail to strangers.\nContributed by Kiruex.",
+      "targetName": "보이지 않는 추",
+      "targetDescription": "낯선 사람 앞에서 꼬리를 치켜들지 마세요.\nKiruex 제공."
+    },
+    {
+      "id": "Cape/SaucyGoblin_LeashCape",
+      "sha256": "f9440dbfd5adb1a475756f9eef937c5cf27914306461aafd210e11c24f3b8fe2",
+      "name": "Chain Leash",
+      "description": "For when you need to stop the Tank from running off ahead and pulling most of the dungeon by themselves.\nCreated by SaucyGoblin",
+      "targetName": "쇠사슬 목줄",
+      "targetDescription": "탱커가 먼저 달려가서 혼자 던전 몬스터 대부분을 끌고 오려 할 때 말리는 용도.\n제작: SaucyGoblin"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_CollarExample",
+      "sha256": "e61a75eba7d4ed53f9d70c2a3fe4632dfa4f8bc9243b2f37896e68b1ca912774",
+      "name": "Good Puppy Collar",
+      "description": "Just an example really, but I'm sure someone will really enjoy this.\nMesh by SaucyGoblin, Texture by Cowpy, Icon by Remedy.",
+      "targetName": "착한 강아지 목걸이",
+      "targetDescription": "사실 그냥 예시지만, 틀림없이 아주 마음에 들어 할 사람도 있겠죠.\n모델: SaucyGoblin, 텍스처: Cowpy, 아이콘: Remedy."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChest",
+      "sha256": "5ce5f8c7885f8c1f8de129bdb69d30e84590406ce13d3dfe7e8887863645dd07",
+      "name": "Meat's 'Chestplate'",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat의 ‘흉갑’",
+      "targetDescription": "공격을 한곳으로 끌어모아 아군이 받을 피해를 대신 받습니다.\n제작: SaucyGoblin."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChestAlt",
+      "sha256": "ae693aabfd4d800e1654f4591e919a74ab622c46d191810d50127ff8cf8d81f5",
+      "name": "Meat's 'Chestplate' (Alt)",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat의 ‘흉갑’ (변형)",
+      "targetDescription": "공격을 한곳으로 끌어모아 아군이 받을 피해를 대신 받습니다.\n제작: SaucyGoblin."
+    },
+    {
+      "id": "Consumable/500Ciggies",
+      "sha256": "44570066fd93c7ba4dc654f7c84846926c23acce0d1b12a0124b5c3211084c74",
+      "name": "Five Hundred Cigarettes",
+      "description": "Smoking Kills... and this will do it 500 times faster! 'It is not food!'\n(Thanks to Remedy for the icon)",
+      "targetName": "담배 오백 개비",
+      "targetDescription": "흡연은 사람을 죽입니다… 이건 500배나 빨리 죽이죠! ‘먹는 거 아니야!’\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/99pFlake",
+      "sha256": "c715d143aa8525e6cc0cfc6bf2fbf981dcf7fa0e28ffa1c634a22a361d3feee3",
+      "name": "99p Flake",
+      "description": "The epitome of ice cream van offerings. Doesn't cost 99p though.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "99펜스 플레이크 아이스크림",
+      "targetDescription": "아이스크림 트럭의 대표 메뉴. 가격은 99펜스가 아니지만요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/AirCone",
+      "sha256": "999eb6ddc82f8348da81012eef9f6deb7aaf62dca1b1d7b9c38b21dd89dbe1eb",
+      "name": "Air Ice Cream Cone",
+      "description": "Fat free, lactose free, hopefully gluten free too.\n(Thanks to Remedy for the icon)",
+      "targetName": "공기 아이스크림 콘",
+      "targetDescription": "무지방, 무유당, 아마 무글루텐이기도 할 거예요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/AirSS",
+      "sha256": "7899ae610c91151ed2af64bc0d52af8145914c5d40b7e8408b728b65ac1da497",
+      "name": "Empty Softserve Cone",
+      "description": "'Sorry, the ice cream machine's broken.'\nMmm, tastes like cardboard!\n(Thanks to Remedy for the icon)",
+      "targetName": "빈 소프트아이스크림 콘",
+      "targetDescription": "‘죄송하지만 아이스크림 기계가 고장 났어요.’\n음, 종이 상자 맛!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/BoiledPearlpeas",
+      "sha256": "0e2c251c68bd7102725e253e1afcbe4ec85aa90f6830d1871ec43b48bf7443e6",
+      "name": "Boiled Pearlpeas",
+      "description": "A bowl of rather bland boiled Pearlpeas.\n(Created by Remedy)",
+      "targetName": "삶은 진주콩",
+      "targetDescription": "싱거운 삶은 진주콩 한 그릇.\n(Remedy 제작)"
+    },
+    {
+      "id": "Consumable/BoneHurtingJuice",
+      "sha256": "f7779a6015471f2adb9d0aab5848590359c3733be20d88e10c9166adb844332c",
+      "name": "Bone Hurting Juice",
+      "description": "Oof! Owie! Ouch! My bones!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "뼈가 아파지는 주스",
+      "targetDescription": "으윽! 아야! 아파! 내 뼈!\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/CanofWhoopass",
+      "sha256": "9b9d715a4c59ac24205959b44e888b782a7aaa49086290ec37f151085110c612",
+      "name": "Can of Whoop Ass",
+      "description": "You do not want to open it!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "한 방 먹이는 통조림",
+      "targetDescription": "안 여는 게 좋을걸요!\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChilliPepper",
+      "sha256": "1377764b0124eed5823ff6f94fb6ab25daad6adda9204564fa928e9d9b63dae7",
+      "name": "Chilli Pepper",
+      "description": "Hotter than a summer's day in hell!\n(Thanks to Remedy for the icon)",
+      "targetName": "고추",
+      "targetDescription": "지옥의 한여름보다 더 맵습니다!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoChipCone",
+      "sha256": "98bc3546aeb265374f3c7cc72929ebdfb92bc286ff0365d0f31dc2b3c79240be",
+      "name": "Choc Chip Ice Cream Cone",
+      "description": "Can't have too much of a good thing, so here's chocolate in your chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "초콜릿 칩 아이스크림 콘",
+      "targetDescription": "좋은 건 많을수록 좋잖아요. 초콜릿에 초콜릿을 더 넣어 드렸어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoCone",
+      "sha256": "a81a43fb0aba62b85a0bbe841297b0b210e553f5c52c5fb3165c49f05de384b9",
+      "name": "Chocolate Ice Cream Cone",
+      "description": "Made with real chocolate, as opposed to unreal chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "초콜릿 아이스크림 콘",
+      "targetDescription": "가짜 초콜릿 말고 진짜 초콜릿으로 만들었어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoFla",
+      "sha256": "cbc7c6449609aff9f22e470881131d876c78f912d6c943e1ca571886fcd42981",
+      "name": "Choc Softserve w/ Flake",
+      "description": "You can't get enough chocolate, can you?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크 초콜릿 소프트아이스크림",
+      "targetDescription": "초콜릿은 아무리 먹어도 질리지 않죠?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoFlaSpr",
+      "sha256": "625da8d2e24e267e023f58fc8e0855c09148d8406be22c001d2d92d4bb01cf8b",
+      "name": "Choc w/ Flake & Sprinkles",
+      "description": "Not chocolate sprinkles for the clean sweep, but who's complaining?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크와 스프링클을 얹은 초콜릿 소프트아이스크림",
+      "targetDescription": "스프링클까지 초콜릿 맛이면 완벽했겠지만, 그걸 누가 불평하겠어요?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoSS",
+      "sha256": "8280daf1785e9f537b8f07e4f25adc5d1eef6ad51ebda337757d776bf11c1e80",
+      "name": "Chocolate Softserve",
+      "description": "Artificially flavoured chocolate still tastes great somehow.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "초콜릿 소프트아이스크림",
+      "targetDescription": "신기하게도 인공 초콜릿 향을 넣은 아이스크림도 맛있어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoSSSpr",
+      "sha256": "cb9e2db804685dc1a72953cea97620801e726e7aa834daf51ea9b81c7c4c80f8",
+      "name": "Choc Softserve w/ Sprinkles",
+      "description": "Chocolate with sprinkles?!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 초콜릿 소프트아이스크림",
+      "targetDescription": "초콜릿에 스프링클이라고요?!\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/ChoccyMilk",
+      "sha256": "82624fd887a4764e9e0952c155c59875a832150e755173ad177f9d1f08753d95",
+      "name": "Here, some choccy milk",
+      "description": "because your epic\n(Thanks to Remedy for the icon)",
+      "targetName": "자, 초코우유",
+      "targetDescription": "너 쩌러서\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/Croissant",
+      "sha256": "05c4feafdbae22143613fd67a0ddf907c9d0d3e2c8b5a716e67084d287b3955e",
+      "name": "Croissant (Food)",
+      "description": "Easier to just eat it than try to explain how to pronounce it.\n(Thanks to Remedy for the icon)",
+      "targetName": "크루아상 (음식)",
+      "targetDescription": "이름을 어떻게 발음하는지 설명하느니 그냥 먹는 게 편해요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DanceFever",
+      "sha256": "dd36a5ebe358afd7dc6106192ae6477d8dde15c20c52193b5fb265f5c64228a6",
+      "name": "Dance Fever",
+      "description": "You won't be able to control your feet!\n(Thanks to Remedy for the icon)",
+      "targetName": "댄스 열풍",
+      "targetDescription": "발이 말을 듣지 않을 거예요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DogBiscuit",
+      "sha256": "49069a0b7908be2ab67dcdc01f1948d1f3d5c26ce6b7c215d12fbd24e21397a1",
+      "name": "Dog Biscuit",
+      "description": "Their actual name is trademarked by some meddlesome kids.\n(Thanks to Remedy for the icon)",
+      "targetName": "강아지 비스킷",
+      "targetDescription": "진짜 이름은 참견하기 좋아하는 애들이 상표 등록해 버렸어요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/Donut",
+      "sha256": "ded29d5dd5f0b36fda5f171005c70d925a4cf691ea6f4497c77c10925665e7bf",
+      "name": "Ring Donut",
+      "description": "Mysterious sugar bagel.\n(Thanks to Remedy for the icon)",
+      "targetName": "링 도넛",
+      "targetDescription": "정체불명의 설탕 베이글.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutBB",
+      "sha256": "34ae526b22535151d5248c3d74b1cf1b29d7c9bd33a0bb44fe36893806ff29cc",
+      "name": "Blueberry Glazed Donut",
+      "description": "Fortunately, the blueberry flavouring won't turn you into one.\n(Thanks to Remedy for the icon)",
+      "targetName": "블루베리 글레이즈 도넛",
+      "targetDescription": "다행히 블루베리 향을 먹는다고 블루베리로 변하지는 않아요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutChoc",
+      "sha256": "0b2a418d056f8f002f292908b8f2510641901934696379921fd5e18a2895ecff",
+      "name": "Choc Glazed Ring Donut",
+      "description": "A bit of chocolate improves almost everything.\n(Thanks to Remedy for the icon)",
+      "targetName": "초콜릿 글레이즈 링 도넛",
+      "targetDescription": "초콜릿을 조금 더하면 웬만한 건 다 맛있어져요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutChocS",
+      "sha256": "531ad0513f2fd51e5b6038b34ac50fa7c45d1b0e4e557d02f65f814efcf49a45",
+      "name": "Choc Glazed Donut w/ Sprinkles",
+      "description": "Decorated haphazardly with colourful sprinkles.\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 초콜릿 글레이즈 도넛",
+      "targetDescription": "알록달록한 스프링클을 되는대로 뿌렸어요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutJamRing",
+      "sha256": "33b97d7af7ac512eef564d77106a652fde167584460f9712a73519a705ebca1d",
+      "name": "Jelly-filled Ring Donut",
+      "description": "Somehow they found the space to fill this ring donut, maybe if you're lucky you'll taste a bit of that filling.\n(Thanks to Remedy for the icon)",
+      "targetName": "잼을 채운 링 도넛",
+      "targetDescription": "이 링 도넛 어디에 잼을 채웠는지는 몰라도, 운이 좋으면 잼 맛을 조금 느낄 수 있을 거예요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutJellyFilled",
+      "sha256": "410570b7a642e84ee8bd4eb95d28a23d7ffb1bec58571caf0f31826c7919637f",
+      "name": "Jelly-filled Donut",
+      "description": "These Donuts are great! Jelly-Filled are my favorite! Nothing beats a Jelly-Filled Donut!\n(Thanks to Remedy for the icon)",
+      "targetName": "잼 도넛",
+      "targetDescription": "도넛 정말 맛있어요! 저는 잼 도넛이 제일 좋아요! 잼 도넛보다 맛있는 건 없어요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/DonutLemon",
+      "sha256": "46bcf7258d9f1b4e0399268c0ad9b8d7451d637c42be4c74926ad5617de9d297",
+      "name": "Lemon Glazed Donut",
+      "description": "Far more convenient than a Lemon Drizzle Cake.\n(Thanks to Remedy for the icon)",
+      "targetName": "레몬 글레이즈 도넛",
+      "targetDescription": "레몬 시럽을 끼얹은 케이크보다 훨씬 간편해요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/Enderios",
+      "sha256": "884f027c841410a6232bf118b52f4ee8a48aaf13bfb4150efd16fd1e62921eb0",
+      "name": "Enderios",
+      "description": "253g of sugar, 53g of fat, and 394g of Ender dust. Part of a complete nutritious breakfast!\n(Created by Remedy)",
+      "targetName": "엔더리오스",
+      "targetDescription": "설탕 253g, 지방 53g, 엔더 가루 394g. 영양 만점 아침 식사의 일부입니다!\n(Remedy 제작)"
+    },
+    {
+      "id": "Consumable/FizzyLiftingDrink",
+      "sha256": "1c1e4cb7a9caebd4989bec0cda6ac79991fa964b4558f72b93e1572ae8b84a8d",
+      "name": "Flutter Fizz Pop",
+      "description": "Acquired from a 'Billy Bonka Inc.' factory. Warning: Don't jump!\n(Thanks to Remedy for the icon)",
+      "targetName": "둥실둥실 탄산음료",
+      "targetDescription": "‘빌리 봉카 주식회사’ 공장에서 가져왔어요. 경고: 점프하지 마세요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/FizzyStatic",
+      "sha256": "502bb661d5ec7e22c43d89fe45e9509d8acc4861a4a12c5b184e09255d38c402",
+      "name": "Large Fizzy Static",
+      "description": "You can't remember what this tastes like.\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "대용량 정전기 탄산음료",
+      "targetDescription": "무슨 맛이었는지 기억나지 않아요.\n마시고 나면 속이 텅 빈 기분이 들 거예요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/HairWashDye",
+      "sha256": "32f15b61973a39aec88799d06585b85b7dccf0e303d39b3de6aff540da513094",
+      "name": "Hair Dye Remover",
+      "description": "Only removes the dye, not the hair along with it.\n(Thanks to Remedy for the icon)",
+      "targetName": "머리 염색 제거제",
+      "targetDescription": "염색만 지워집니다. 머리카락까지 빠지진 않아요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/HotDrink",
+      "sha256": "42930d349e6a20a5417180f85883d0007a939b132689a50581b59778cd5c6c5e",
+      "name": "Mug of Drink (Hot)",
+      "description": "I can't tell if it's coffee, hot chocolate, or black tea, but it's definitely Hot!\n(Thanks to Tea for the icon)",
+      "targetName": "머그잔에 든 음료 (뜨거움)",
+      "targetDescription": "커피인지, 핫초코인지, 홍차인지 모르겠지만 뜨겁다는 건 확실해요!\n(아이콘을 제공한 Tea에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/LazyTownCone",
+      "sha256": "9c31c578f6cd0c8d9a07291e4a288d166dc79b1dd344bd1e2d2c79f921fbf686",
+      "name": "An Ice Cream about... this high!",
+      "description": "'What do I owe you?' 'Nothing! It's for free!'\n'HEY! ROBBIE ROTTEN?!'\n(Thanks to Remedy for the icon)",
+      "targetName": "대략… 이만큼 큰 아이스크림!",
+      "targetDescription": "‘얼마예요?’ ‘돈 안 받아요! 공짜예요!’\n‘어! 로비 로튼?!’\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/MinChipCone",
+      "sha256": "147957f6982ae482856a12aea310959e00eaa29ae9969f9fb81e206febeb13e9",
+      "name": "Mint Choc Chip Ice Cream Cone",
+      "description": "Whoever thought of putting chocolate chips with mint ice cream was clearly a genius.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "민트 초콜릿 칩 아이스크림 콘",
+      "targetDescription": "민트 아이스크림에 초콜릿 칩을 넣을 생각을 한 사람은 분명 천재였어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/MinCone",
+      "sha256": "1360ec405cd1094c40de20c4de88dade504660b80f74fcf6240b1d82c43bb85c",
+      "name": "Mint Ice Cream Cone",
+      "description": "Minty Fresh! Not good for sensitive teeth.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "민트 아이스크림 콘",
+      "targetDescription": "상쾌한 민트 맛! 이가 시리다면 피하세요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/Mjolk",
+      "sha256": "2afa4b02bed4710bec8aba31b139b075bff79d02d666ec1738676ef54989dae3",
+      "name": "Bottle of Milk",
+      "description": "Fresh whole milk. Locally sourced.\n(Thanks to Tea for the icon)",
+      "targetName": "우유 한 병",
+      "targetDescription": "이 지역에서 생산한 신선한 전지 우유.\n(아이콘을 제공한 Tea에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/MjolkMega",
+      "sha256": "08fc267b365f42811e0ef8fbd6b726747a0cf8a9d5c4e4b325286dc55a2c9cc6",
+      "name": "Prize-winning Milk",
+      "description": "Contains all the nutrition you need to grow big.\n(Thanks to Remedy for the icon)",
+      "targetName": "상을 받은 우유",
+      "targetDescription": "키 크는 데 필요한 영양소가 다 들어 있어요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/MoonChews",
+      "sha256": "b1b7591dd02aa0364fb6d1d2298a206c848786c4ad3c77844dff2defbf58c961",
+      "name": "Moon Chews",
+      "description": "Fortunately they don't actually taste like the moon, that would be far too cheesy.\n(Thanks to Remedy for the icon)",
+      "targetName": "달나라 젤리",
+      "targetDescription": "다행히 진짜 달 맛은 안 나요. 달 맛까지 났다간 맛도 농담도 치즈 범벅이었겠죠.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/NeoSS",
+      "sha256": "9a1843902f2cdd85f92310a348fc510c9c4b9d40b569144fd426531515de8224",
+      "name": "Neopolitan Softserve",
+      "description": "Indecisive? Greedy? Nah, you just want a piece of ALL of the action!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "나폴리탄 소프트아이스크림",
+      "targetDescription": "결정을 못 하겠다고요? 욕심이라고요? 아니죠, 그냥 모든 맛을 조금씩 먹어 보고 싶은 거예요!\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/NeoSSFla",
+      "sha256": "60d8dea829421b5d6c69038d58f077417fcf4e65401c43aa42f2e09b9edf06fc",
+      "name": "Neop w/ Flake",
+      "description": "Featuring the most mixed up tasting piece of chocolate you've had for a while.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크 나폴리탄 소프트아이스크림",
+      "targetDescription": "요 근래 먹어 본 초콜릿 중 맛이 가장 뒤죽박죽인 조각을 얹었어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/NeoSSSpr",
+      "sha256": "a6868823e726ee0c220033e783fe173174d6abfeafc395aaf357f0b72a0a7b97",
+      "name": "Neop w/ Sprinkles",
+      "description": "This neopolitan softserve is about as colourful as it gets.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 나폴리탄 소프트아이스크림",
+      "targetDescription": "이 나폴리탄 소프트아이스크림은 더 알록달록해질 수가 없어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/NeoSSSprFla",
+      "sha256": "3478634e9658710317b865bc45d5992f0d6e7f286af5277c9c9e3be0d9e44b61",
+      "name": "Neopolitan Deluxe",
+      "description": "Absolutely everything? I bet that would cost a pretty penny.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "나폴리탄 소프트아이스크림 디럭스",
+      "targetDescription": "토핑을 하나도 빠짐없이 넣었다고요? 돈 좀 들었겠는데요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/NitroCoffee",
+      "sha256": "b7db6eeb1d517306dc3f6e0455b71c67da8b51d3663c0b7eef593e518f3f0021",
+      "name": "Mug of Nitro Coffee",
+      "description": "Gives you a short turbo boost!\n(Thanks to Remedy for the icon)",
+      "targetName": "니트로 커피 한 잔",
+      "targetDescription": "잠깐 터보 부스트가 걸려요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/Objection",
+      "sha256": "92ca6e7b2caee53f0b19c4018f453ce230d226c14b8364a92fdc05bbe164b168",
+      "name": "Objection!",
+      "description": "Interject with style!",
+      "targetName": "이의 있음!",
+      "targetDescription": "멋지게 끼어드세요!"
+    },
+    {
+      "id": "Consumable/PisChipCone",
+      "sha256": "f29a7ed650318b1c9343b0a4f787c76a884dea17750a664892673a49ee0a8d41",
+      "name": "Pistachio Choc Chip Ice Cream Cone",
+      "description": "A lot of things are better with chocolate chips added to them, and this is no exception.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "피스타치오 초콜릿 칩 아이스크림 콘",
+      "targetDescription": "초콜릿 칩을 넣으면 맛있어지는 게 참 많죠. 이것도 마찬가지고요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/PisCone",
+      "sha256": "267664873b71e06991d49caa2bf99207b8a1f9464f4f725ef62b191d1ac98650",
+      "name": "Pistachio Ice Cream Cone",
+      "description": "Apparently a species called 'Americans' love this green, nutty flavour.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "피스타치오 아이스크림 콘",
+      "targetDescription": "‘미국인’이라는 종족이 이 초록색 견과류 맛을 아주 좋아한대요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/PizzaSlice",
+      "sha256": "28bf360760929ed021da83eef9f4442c4d6fd8ed1764fc5eeaee262fd8fc5232",
+      "name": "A slice of takeaway Pizza",
+      "description": "The magical nature of this pizza allows it to have pineapple on it, but only if you want it to.\n(Thanks to Tea for the icon)",
+      "targetName": "포장 피자 한 조각",
+      "targetDescription": "마법이 걸린 피자라서 원할 때만 파인애플을 올릴 수 있어요.\n(아이콘을 제공한 Tea에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/RainbowFurDye",
+      "sha256": "edcf851457801a4c87a592d5893873be29dbe9bfc7823eb867185fec0d8f194c",
+      "name": "Kae's Rainbow Fur Dye",
+      "description": "Does this make your fur invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae의 무지개 털 염료",
+      "targetDescription": "이걸 쓰면 털이 무적이 될까요? 알아보겠다고 손댈 생각은 없어요!\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/RainbowHairDye",
+      "sha256": "0990e464e312ecbb086228be6e5e2c234dbcb39bba0412c215376c28531ea27b",
+      "name": "Kae's Rainbow Hair Dye",
+      "description": "Does this make your hair invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae의 무지개 머리 염료",
+      "targetDescription": "이걸 쓰면 머리카락이 무적이 될까요? 알아보겠다고 손댈 생각은 없어요!\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/RainbowMiscDye",
+      "sha256": "fa48f065ba62aa75068377c46f57356d274c7ac1732d899650db2552fe070b71",
+      "name": "Kae's Rainbow Misc Dye",
+      "description": "Does this make your misc parts invincible? I'm not touching them to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae의 무지개 기타 부위 염료",
+      "targetDescription": "이걸 쓰면 나머지 부위가 무적이 될까요? 알아보겠다고 만져 볼 생각은 없어요!\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/RockCake",
+      "sha256": "66cd0d5b87df9c2bd0895884098de634614c44d85fadad740091a854396e41b5",
+      "name": "Dwarven Rock Cake",
+      "description": "Ouch! Only for dwarf consumption.\n(Created by SaucyGoblin)",
+      "targetName": "드워프의 돌 케이크",
+      "targetDescription": "아야! 드워프만 드세요.\n(SaucyGoblin 제작)"
+    },
+    {
+      "id": "Consumable/ShrbCone",
+      "sha256": "c1c13b6b16c163d43bb524617aad39eb76378a978f5c9449058c6d3588375ff4",
+      "name": "Sherbet Ice Cream Cone",
+      "description": "What's with that sour look on your face?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "셔벗 콘",
+      "targetDescription": "무슨 신 거라도 먹은 표정이네요?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/SlipOverBackwards",
+      "sha256": "3a403c7c3360036687cd46098c68466e0d68846bab480792dbcb54b287cf1d89",
+      "name": "Wet Floor Sign (Slip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "미끄럼 주의 표지판 (미끄러짐)",
+      "targetDescription": "본인 잘못이 아닌 사고를 당한 적이 있습니까?\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/SlipOverForwards",
+      "sha256": "2f8bc781b77a411db819fa2323d4c64fbf2ddb172ca57527a70d289ee03868d6",
+      "name": "Wet Floor Sign (Trip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "미끄럼 주의 표지판 (걸려 넘어짐)",
+      "targetDescription": "본인 잘못이 아닌 사고를 당한 적이 있습니까?\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/SmokeBomb",
+      "sha256": "87ddded17f8ba4d346f551610ac7ac0db2e4f75b8e246b5633c308090e305f83",
+      "name": "Smoke Bomb",
+      "description": "The perfect getaway tool!\n(Thanks to Remedy for the icon)",
+      "targetName": "연막탄",
+      "targetDescription": "도망칠 때 이만한 도구가 없어요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/SpinTheBottle",
+      "sha256": "ed2c90b56e9e59aa091d1431ef6e3422202e4a492a091221b2aa364464d0d6eb",
+      "name": "Bottle of Spin",
+      "description": "Made of daring truths and truthful dares.\n(Thanks to Remedy for the icon)",
+      "targetName": "돌리는 병",
+      "targetDescription": "대담한 진실과 진심 어린 도전으로 만들었어요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/SpringLatte",
+      "sha256": "3850a651838fe74f3450fec03d3309aaada52138ec83e83caf26ea66f183bc5e",
+      "name": "Spring Latte",
+      "description": "Very briefly puts a big spring in your step, mind the ceiling!\n(Thanks to Remedy for the icon)",
+      "targetName": "통통 튀는 라테",
+      "targetDescription": "아주 잠깐, 발을 디딜 때마다 높이 튈 거예요. 천장 조심!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraChipCone",
+      "sha256": "b87022502ad89660f940f1f91c8085cf23108fa2a8052970e61dbf9bfd33e2e7",
+      "name": "Strawberry Choc Chip Ice Cream Cone",
+      "description": "Putting all these ice cream custom items together has made me crave ice cream something fierce, unfortunately it's nearly 3am.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "딸기 초콜릿 칩 아이스크림 콘",
+      "targetDescription": "아이스크림 아이템을 이렇게 많이 만들고 나니 너무 먹고 싶어졌어요. 그런데 벌써 새벽 세 시가 다 됐네요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraCone",
+      "sha256": "1ad0a025239a13af00eb85238080acfccbf01b773f9744636be1ff3b4c7de25a",
+      "name": "Strawberry Ice Cream Cone",
+      "description": "If you're a little lad who loves berries and cream, this one's for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "딸기 아이스크림 콘",
+      "targetDescription": "그 꼬마처럼 베리와 크림을 좋아한다면, 이 아이스크림이 딱이에요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraFla",
+      "sha256": "7a6ebbfea5c7deb0c48c6d0e558df098b7bed960cd7cf73d4c44d636dd08eb40",
+      "name": "Strawb Softserve w/ Flake",
+      "description": "Do you eat the Flake with the ice cream, or save it for last?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크 딸기 소프트아이스크림",
+      "targetDescription": "플레이크를 아이스크림과 같이 먹나요, 아니면 마지막에 먹으려고 남겨 두나요?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraFlaSpr",
+      "sha256": "4bed05d3219f5a6a947f9e5c812b1757f29194a3d2be714b5e32ae92fab234ca",
+      "name": "Strawb w/ Flake & Sprinkles",
+      "description": "You'll feel like sweet shop royalty with this one.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크와 스프링클을 얹은 딸기 소프트아이스크림",
+      "targetDescription": "이걸 먹으면 사탕 가게에서 왕족 대접을 받는 기분이 들 거예요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraSS",
+      "sha256": "ed0ddf24385e187e23f819506da375b66ae43715b334f51565a267a292867948",
+      "name": "Strawberry Softserve",
+      "description": "Tastes like strawberry laces.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "딸기 소프트아이스크림",
+      "targetDescription": "딸기 맛 끈 젤리를 먹는 것 같아요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StraSSSpr",
+      "sha256": "a3a51ac149021280a662308b95d3b754f7774da4472e99d4606f4d04a72fd2bf",
+      "name": "Strawb Softserve w/ Sprinkles",
+      "description": "Contains natural and artificial sweeteners, because strawberry clearly wasn't sweet enough already.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 딸기 소프트아이스크림",
+      "targetDescription": "천연 감미료와 인공 감미료가 들어 있어요. 아무래도 딸기만으로는 덜 달았나 봐요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/StuckInPlace",
+      "sha256": "0005c9ec25005738b9d27ae771115e0c13f4545db78a039e254751164cf3e98c",
+      "name": "Immovable Object Gummy",
+      "description": "They really make you have to stop and savour them.\n(Thanks to Remedy for the icon)",
+      "targetName": "움직일 수 없는 물체 젤리",
+      "targetDescription": "정말로 발길을 멈추고 맛보게 돼요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/UntexTonic",
+      "sha256": "f86032160847fe7fb1fcd2310f338ea2e2303ae05678a020af785964c14e6776",
+      "name": "Untextured Tonic",
+      "description": "Why does Sally have all those kegs of this?\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "텍스처 없는 토닉",
+      "targetDescription": "샐리는 왜 이 음료를 통으로 잔뜩 쌓아 둔 걸까요?\n마시고 나면 속이 텅 빈 기분이 들 거예요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanChipCone",
+      "sha256": "a15f974dd22fd7934c584eafb9c3aa8564c1cd12152e4a04e5cb3f02a674d475",
+      "name": "Vanilla Choc Chip Ice Cream Cone",
+      "description": "If you're lucky, they might actually be brownie chunks.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라 초콜릿 칩 아이스크림 콘",
+      "targetDescription": "운이 좋으면 사실 브라우니 조각일지도 몰라요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanChoSS",
+      "sha256": "7199e0933cf35a0ee237fff439b6270aeb2151cf9ea3a119fd25c908e0189da5",
+      "name": "Van & Choc Softserve",
+      "description": "The perfect combination.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라·초콜릿 소프트아이스크림",
+      "targetDescription": "완벽한 조합.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanChoSSFla",
+      "sha256": "b8bcd2e9ca5ef8715f4c7688743a88044d19ae56dfa8429bcb508b573aae72ed",
+      "name": "Van & Choc w/ Flake",
+      "description": "Perfection for your pocket money.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크를 얹은 바닐라·초콜릿 소프트아이스크림",
+      "targetDescription": "용돈으로 누리는 완벽함.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanChoSSSpr",
+      "sha256": "5482e29ff9bacc68cc083be7c7ae194284d52a8300bc3bf099ec15ab4389c292",
+      "name": "Van & Choc w/ Sprinkles",
+      "description": "Hard to believe adding sprinkles adds that much to the price, good thing it's free for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클을 얹은 바닐라·초콜릿 소프트아이스크림",
+      "targetDescription": "스프링클을 조금 얹었다고 이렇게 비싸다니. 공짜로 먹을 수 있으니 다행이네요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanChoSSSprFla",
+      "sha256": "128d7aee4595d9e5af7592beebdab9d35fe48fd5ddae25d1318da68122442826",
+      "name": "Van & Choc Deluxe",
+      "description": "No expense was spared for this chocolate fix.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라·초콜릿 소프트아이스크림 디럭스",
+      "targetDescription": "초콜릿이 당기는 입맛을 만족시키려고 돈을 아끼지 않았어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanCone",
+      "sha256": "9ba9f079a1ca732569464c2806009d46ddd402f86146f4314b4b9641f68f8d81",
+      "name": "Vanilla Ice Cream Cone",
+      "description": "Made with 'cornish' ice cream from a made up sounding place called 'Cornwall'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라 아이스크림 콘",
+      "targetDescription": "‘콘월’이라는, 지어낸 이름 같은 곳에서 만든 ‘콘월식’ 아이스크림을 썼어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanFlaSpr",
+      "sha256": "7d8811bab64b3db586ce437be32c953a69b1c36a4c8a4553dfe8a3d01b094f0b",
+      "name": "99p Flake w/ Sprinkles",
+      "description": "Ooh, with the sprinkles on top?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 99펜스 플레이크 아이스크림",
+      "targetDescription": "오, 위에 스프링클까지요?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanSS",
+      "sha256": "f8c288e78099ebc94e436b3d626a2c7a42df4da6decaea4e88a31732bb8c75c2",
+      "name": "Vanilla Softserve",
+      "description": "How much of this stuff gets dispensed every day do you think?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라 소프트아이스크림",
+      "targetDescription": "하루에 이게 얼마나 많이 뽑혀 나올까요?\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanSSSpr",
+      "sha256": "10b0fba3fef1b49ddef82f40529558c661e2385056ed0e94df780b2bd8fc46a3",
+      "name": "Vanilla Softserve w/ Sprinkles",
+      "description": "Sometimes they go by the name 'Hundreds and Thousands'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클 바닐라 소프트아이스크림",
+      "targetDescription": "이 스프링클을 ‘수백 수천 알’이라고 부르기도 해요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanStraSS",
+      "sha256": "31a4cb2a23073416e94defce37c5935f72403a07490870ba5c80e0594c8fd32e",
+      "name": "Van & Strawb Softserve",
+      "description": "Like strawberries dipped in cream, but way colder.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라·딸기 소프트아이스크림",
+      "targetDescription": "딸기에 크림을 찍어 먹는 맛이에요. 훨씬 차갑지만요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanStraSSFla",
+      "sha256": "c018bf43b722939f94880ee63fa16f069d888b3c34e5826776065f40f5f3d8df",
+      "name": "Strawb w/ Flake",
+      "description": "Maybe you've had chocolate dipped strawberries before, now we're turning the tables.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "플레이크를 얹은 바닐라·딸기 소프트아이스크림",
+      "targetDescription": "초콜릿을 입힌 딸기는 먹어 봤을지도 모르죠. 이번엔 반대로 해 볼게요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanStraSSSpr",
+      "sha256": "6b78110fba697b815e3c27b68c079fec87a471102d4ebc12bcd545150f4c7235",
+      "name": "Van & Strawb w/ Sprinkles",
+      "description": "You don't want too many sprinkles or else half of them will be on the floor by the time you take your first bite!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "스프링클을 얹은 바닐라·딸기 소프트아이스크림",
+      "targetDescription": "스프링클을 너무 많이 뿌리면 첫입도 먹기 전에 절반이 바닥에 떨어질걸요!\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/VanStraSSSprFla",
+      "sha256": "badc52ee502d9e3430cd00f5969174f23b964de3035d5002e27244515dd6c713",
+      "name": "Van & Strawb Deluxe",
+      "description": "Made using only the finest competitively priced ingredients.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "바닐라·딸기 소프트아이스크림 디럭스",
+      "targetDescription": "경쟁력 있는 가격의 최고급 재료만 써서 만들었어요.\n너무 빨리 먹으면 머리가 띵해요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Consumable/WorcestershireSauce",
+      "sha256": "fd75ac332ae2439f62d96aaf6b231a274e3b2c95acf04029bc45b2c126b2735e",
+      "name": "Worcestershire Sauce",
+      "description": "Warsheshersh... Werchesters Shire... Wurshish- AWW FORGET IT!\n(Created by Remedy)",
+      "targetName": "우스터셔 소스",
+      "targetDescription": "워셰셰… 웨르체스터 셔… 우시시… 아, 됐어!\n(Remedy 제작)"
+    },
+    {
+      "id": "Dye/Homebrewery_Dye_Test",
+      "sha256": "5cc305040a12ad1d3fd17ff3172044e84f5b7d482833ad383656084c1cd7a0f8",
+      "name": "TEST Dye",
+      "description": "A vial of homebrewed TEST dye. Use it to make your gear dye color TEST???",
+      "targetName": "테스트 염료",
+      "targetDescription": "직접 만든 테스트 염료 한 병. 장비를 테스트색으로 염색해 보세요???"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Pink",
+      "sha256": "75cfa3dafa6ac0e1bbbf143078f5a326378341144f1ceeadb296eaabf0323e1d",
+      "name": "Pink Dye",
+      "description": "Jaytwoster's finetuned pink dye. Use it to make your gear dye color pink.",
+      "targetName": "분홍색 염료",
+      "targetDescription": "Jaytwoster가 정교하게 조색한 분홍색 염료. 장비를 분홍색으로 염색해 보세요."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Purple",
+      "sha256": "d22c458a520bf312017ed7195ae36d2cba5e633d77b5a5668b4eee8a206224dd",
+      "name": "Purple Dye",
+      "description": "A vial of homebrewed Purple dye. Use it to make your gear dye color Purple. Strangely, you have the urge to stuff children in Animatronic suits...",
+      "targetName": "자주색 염료",
+      "targetDescription": "직접 만든 자주색 염료 한 병. 장비를 자주색으로 염색해 보세요. 어쩐지 아이들을 애니매트로닉스 인형 탈에 집어넣고 싶어져요…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Teal",
+      "sha256": "1085794537ef04f460fce7ebdfb6c16bc930aff00ded29aea1d869dff3c880a0",
+      "name": "Teal Dye",
+      "description": "Jaytwoster's homebrewed Teal dye. Use it to make your gear dye color Teal.",
+      "targetName": "청록색 염료",
+      "targetDescription": "Jaytwoster가 직접 만든 청록색 염료. 장비를 청록색으로 염색해 보세요."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Violet",
+      "sha256": "89e97423f284e441c187d372e05a508b170cfab1aa7e05716545b33dab4d2116",
+      "name": "Violet Dye",
+      "description": "A vial of homebrewed Violet dye. Use it to make your gear dye color Violet. You suddenly feel like royalty...",
+      "targetName": "제비꽃색 염료",
+      "targetDescription": "직접 만든 제비꽃색 염료 한 병. 장비를 제비꽃색으로 염색해 보세요. 갑자기 왕족이 된 기분이 들어요…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Yellow",
+      "sha256": "9672bbf73c6b6cad100838ea0768f613fc5fbe1c78d6740a8006e4e6ca16cb7a",
+      "name": "Yellow Dye",
+      "description": "A vial of homebrewed Yellow dye. Use it to make your gear dye color Yellow. You feel electrifying!",
+      "targetName": "노란색 염료",
+      "targetDescription": "직접 만든 노란색 염료 한 병. 장비를 노란색으로 염색해 보세요. 온몸에 전기가 흐르는 기분이에요!"
+    },
+    {
+      "id": "Dye/Mad_Milk",
+      "sha256": "a1033e860140ff641ee0d618a7e3d4f2ce9bc9f09b46218e7fa6612248c306b9",
+      "name": "Mad Milk",
+      "description": "A jar of what seems to be milk",
+      "targetName": "미치광이 우유",
+      "targetDescription": "우유처럼 보이는 것이 든 병"
+    },
+    {
+      "id": "Dye/Zoé_Jarate_Dye",
+      "sha256": "85e0f3c60a016bc0033285380c1458e023bd520d7b1d0760474a9d38852b8367",
+      "name": "Jarate",
+      "description": "eww is this just a jar of piss?",
+      "targetName": "병수도",
+      "targetDescription": "으엑, 그냥 오줌 한 병 아니야?"
+    },
+    {
+      "id": "Dye/blackdye",
+      "sha256": "d22d6137e0a6691d6db59e277b3ab8c0b53e40283d0c6e937558eca4be690445",
+      "name": "Black Dye",
+      "description": "A vial of homebrewed black dye. Use it to make your gear dye color black.",
+      "targetName": "검은색 염료",
+      "targetDescription": "직접 만든 검은색 염료 한 병. 장비를 검은색으로 염색해 보세요."
+    },
+    {
+      "id": "Dye/flashbangdye",
+      "sha256": "77aa4530c28610a451836963e86b9fa2c6f6a25563c49acdfecdf9f8220467d5",
+      "name": "Flashbang Dye",
+      "description": "fucken eyes WHY",
+      "targetName": "섬광탄 염료",
+      "targetDescription": "씨발 내 눈 대체 왜"
+    },
+    {
+      "id": "Dye/voiddye",
+      "sha256": "092882b85e221789a251ea8d8eb633cbe20584fe63765d1f83b8538ec197b313",
+      "name": "Void Dye",
+      "description": "goodbye textures",
+      "targetName": "공허 염료",
+      "targetDescription": "텍스처야 안녕"
+    },
+    {
+      "id": "Helm/BunhostEars",
+      "sha256": "8561789a4ae4423691394354fc8746e5ab6d7cc3e5655aa90bfe3cd29ca33b3f",
+      "name": "Bunhost Ears",
+      "description": "What kind of bunny suit doesn't have the ears?\nMesh by SaucyGoblin. Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Bunhost의 토끼 귀",
+      "targetDescription": "귀가 없으면 무슨 토끼 옷이에요?\n모델: SaucyGoblin, 텍스처: Cowpy, 아이콘: Remedy."
+    },
+    {
+      "id": "Helm/Catman_Cheater'sLament",
+      "sha256": "de8d8c33aa7d8f7129a8ed0ba5c3ccdea749c60843c578f20c2ef857bf8444cc",
+      "name": "Cheater's Lament",
+      "description": "Though some would stop at nothing to achieve hats, you remained resolute and incorruptible in your quest for head decorations. For that, you have been rewarded.",
+      "targetName": "부정행위자의 비탄",
+      "targetDescription": "모자라면 무슨 짓이든 할 사람이 있지만, 당신은 머리 장식을 찾는 동안 굳은 결심으로 정직함을 지켰습니다. 그 보답으로 이 상을 드립니다."
+    },
+    {
+      "id": "Helm/ConeOfShame",
+      "sha256": "e3991e519774f0fc647cb69d607f2f75dd65885be900e92b2ad78ff584f406df",
+      "name": "Cone of Shame",
+      "description": "Proof that we have the technology, now let's work on the aesthetics!",
+      "targetName": "수치의 깔때기",
+      "targetDescription": "기술이 있다는 건 증명했으니, 이제 보기 좋게 만들어 볼까요!"
+    },
+    {
+      "id": "Helm/Kiruex_DoYourPlumes",
+      "sha256": "81189cb15c4dd3426910941833f278b92f0922c7a492ddc5364ab9649837c4f5",
+      "name": "Hairpin",
+      "description": "A quick and cheap disguise, might not always work.\nContributed by Kiruex.",
+      "targetName": "머리핀",
+      "targetDescription": "간단하고 저렴한 변장 도구. 늘 통하지는 않아요.\nKiruex 제공."
+    },
+    {
+      "id": "Leggings/SaucyGoblin_MeatOutfitLeggings",
+      "sha256": "2298c3ba64912065afd2830040682f3182b20a6c2e40e0f054df8383d2204674",
+      "name": "Meat's Greaves",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat의 정강이 보호대",
+      "targetDescription": "공격을 한곳으로 끌어모아 아군이 받을 피해를 대신 받습니다.\n제작: SaucyGoblin."
+    },
+    {
+      "id": "Shield/SaucyGoblin_MeatShield",
+      "sha256": "17e208968837f27370f2636342b1e7f77da142df3bca8964ca8f275b806a2e76",
+      "name": "Meat's (lack of) Shield",
+      "description": "'If I blocked the damage I wouldn't\nbe taking it, would I?' - Meat",
+      "targetName": "Meat의 (사실은 없는) 방패",
+      "targetDescription": "‘내가 피해를 막으면\n대신 맞을 수가 없잖아?’ — Meat"
+    },
+    {
+      "id": "TradeItem/AABattery",
+      "sha256": "6af0a2fa98063575dddb9853a1137bcd256f67acc12edc5fd3850257ae4e6b31",
+      "name": "AA Battery",
+      "description": "Pink Poons seem to love these, and never stop going on about how much longer they can last than others.\n(Thanks to Remedy for the icon)",
+      "targetName": "AA 건전지",
+      "targetDescription": "분홍색 푼들이 이 건전지를 무척 좋아하나 봐요. 다른 것보다 얼마나 오래 가는지 자랑을 멈추지 않네요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/CanOfWorms",
+      "sha256": "4499953ab8625a797555432069b3976f4776e476fd2f7d0ace97469a9009b280",
+      "name": "Can of Worms",
+      "description": "No point opening it, they're not the fishing kind.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "벌레 통조림",
+      "targetDescription": "열어 봐야 소용없어요. 낚시용 벌레는 아니거든요.\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/CarBattery",
+      "sha256": "c1a2a5709bd0f692f9a6ed03b2c413ed5fffc4303651ec1092ce64221cbec872",
+      "name": "Car Battery (12V)",
+      "description": "It yearns for the ocean.\n(Thanks to Remedy for the icon)",
+      "targetName": "자동차 배터리 (12V)",
+      "targetDescription": "바다를 그리워합니다.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/CardboardBox",
+      "sha256": "5aa5e0b9cf571762fdce1951f39a434d885205c9689cf8b33f5347fdd2e23249",
+      "name": "Cardboard Box (Empty)",
+      "description": "We have it on good authority that cats and snakes love these.\n(Thanks to Tea for the icon)",
+      "targetName": "종이 상자 (비어 있음)",
+      "targetDescription": "믿을 만한 소식에 따르면 고양이와 뱀이 이런 상자를 아주 좋아한대요.\n(아이콘을 제공한 Tea에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/Croissant",
+      "sha256": "3128c7e6235f97b759fc69432bc8251aad83608e4047ae8dafbf32d0de8ee7c4",
+      "name": "Croissant (Reaction)",
+      "description": "We have Chika to thank for this lifetime supply of reactionary all-butter croissants.\n(Icon is literally the emote from Discord)",
+      "targetName": "크루아상 (리액션)",
+      "targetDescription": "Chika 덕분에 리액션에 쓸 순버터 크루아상을 평생 쓸 만큼 얻었어요.\n(아이콘은 말 그대로 Discord 이모트예요)"
+    },
+    {
+      "id": "TradeItem/EstusFlask",
+      "sha256": "7e554e05603113046fd44be3559b91d0e88a4bffe8ffc55c53bc5667d13e362a",
+      "name": "Estus Flask",
+      "description": "Chosen Undead chug these like it's the nectar of life. Won't do anything for you though, you're very much alive.\n(Thanks to Remedy for the icon)",
+      "targetName": "에스트 병",
+      "targetDescription": "선택받은 불사자들이 생명의 감로수처럼 벌컥벌컥 마시는 물건. 멀쩡히 살아 있는 몸에는 아무 효과도 없어요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/ExpensiveVase",
+      "sha256": "1b7061862db6a238e4d1489b96aedfd9e435db89fa00601b9d7fa00395f90660",
+      "name": "Expensive Vase",
+      "description": "You wouldn't believe how valuable this was to the people we got it from, don't drop it!\n(Thanks to Remedy for the icon)",
+      "targetName": "값비싼 꽃병",
+      "targetDescription": "이걸 전에 갖고 있던 사람들에겐 상상도 못 할 만큼 귀한 물건이었어요. 떨어뜨리지 마세요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/HDTV",
+      "sha256": "2051c2002e013f6c1d0614a1255cf862c05162b04cb7af47b98fd84ff76597d6",
+      "name": "JG 42\" HDTV",
+      "description": "SRP: $599. Now $489.\nIt's Christmas in July!\n(Thanks to Remedy for the icon)",
+      "targetName": "JG 42인치 HDTV",
+      "targetDescription": "권장 소비자가: 599달러. 현재 가격: 489달러.\n7월에 크리스마스가 찾아왔어요!\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/JokerCard",
+      "sha256": "8e274b16675c6e8bca238f8d1601cc5f5ac28e6da3ce7ac3bf12c8f85c6fbe23",
+      "name": "Joker (Playing Card)",
+      "description": "It won't help you win that next ante.\n(Thanks to Remedy for the icon)",
+      "targetName": "조커 (트럼프 카드)",
+      "targetDescription": "다음 판에서 판돈을 따는 데는 도움이 되지 않아요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/LuckyHorseshoe",
+      "sha256": "3c12f6427dc6810f02b2de2a5c6e330fdf00949371470706a40a36bbaf1c6161",
+      "name": "Lucky Horseshoe",
+      "description": "'Lucky', the same could not be said about the rest of the horse.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "행운의 편자",
+      "targetDescription": "‘행운의’ 편자라지만, 말의 나머지 부분에는 행운이 없었나 봐요.\n(아이콘을 제공한 SaucyGoblin에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/ManaPotion",
+      "sha256": "ebc0f4f39d41427b25d14045e1ef83bce9710b8ee74fa38b3ca76689dadb1153",
+      "name": "Mana Potion",
+      "description": "The label on the neck of the bottle says it recovers 100 Mana, on the other side it says 'PROP'.\n(Thanks to Remedy for the icon)",
+      "targetName": "마나 물약",
+      "targetDescription": "병목의 라벨에는 마나를 100 회복한다고 적혀 있어요. 뒤집어 보니 ‘소품’이라고 적혀 있네요.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "TradeItem/ScrapMetal",
+      "sha256": "4733dde7d3eb541ddafc158ac4c08c83da56adf1e911bce4bb80b125096eb49a",
+      "name": "Scrap Metal",
+      "description": "Stout Shako for two Refined?",
+      "targetName": "고철",
+      "targetDescription": "튼튼한 샤코를 정제 금속 두 개에?"
+    },
+    {
+      "id": "Weapon/Catman_InvisKatars",
+      "sha256": "4b163b031bbdd078591ae9d82b2a9224414f1c7d6207e8391c4311cda6437133",
+      "name": "The Emperor's New Fists",
+      "description": "The most beautiful pair of pugilist's arms you will never see.\n(Thanks to Remedy for the icon)",
+      "targetName": "벌거벗은 임금님의 새 주먹",
+      "targetDescription": "절대 볼 수 없을, 세상에서 가장 아름다운 권투 선수의 무기 한 쌍.\n(아이콘을 제공한 Remedy에게 감사드립니다)"
+    },
+    {
+      "id": "Weapon/Saxxy",
+      "sha256": "891bbadab5d2ab99fc620ea033947d37ebad5d13408f17399f5079569aefb7b7",
+      "name": "Strange Saxxy",
+      "description": "<color=#756B5E>Strange Award - Kills: 99</color>\n<color=#99CCFF>Imbued with an ancient power</color>\n(From WilsonHough as a thanks for Catman)",
+      "targetName": "이상한 색시",
+      "targetDescription": "<color=#756B5E>이상한 트로피 - 처치 수: 99</color>\n<color=#99CCFF>고대의 힘이 깃들어 있음</color>\n(WilsonHough가 Catman에게 감사를 전하며)"
+    },
+    {
+      "id": "Weapon/WolfKann_FryingPanPort",
+      "sha256": "49bf8ee931544e00c76386e1f4411c87d55e5d8e0af498b4dd6ead8a6322e3dd",
+      "name": "Frying Pan",
+      "description": "<color=#756B5E>Level 5 Frying Pan</color>\nCLANG! CLANG! CLANG! CLANG!\n(Thanks to WolfKann for porting the mesh and texture.)",
+      "targetName": "프라이팬",
+      "targetDescription": "<color=#756B5E>레벨 5 프라이팬</color>\n깡! 깡! 깡! 깡!\n(모델과 텍스처를 이식한 WolfKann에게 감사드립니다.)"
+    }
+  ],
+  "strings": {
+    "ui": [
+      {
+        "source": "Thank you for using Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRemember: don't store custom items!\r\nClose: 'T' | Ctrl+P to open HB Phone!",
+        "locations": [
+          1879
+        ],
+        "target": "Homebrewery 4.7.13을 사용해 주셔서 감사합니다!\r\n\r\n\r\n\r\n\r\n\r\n주의: 커스텀 아이템을 보관함에 넣지 마세요!\r\n닫기: 'T' | Homebrewery 전화 열기: Ctrl+P"
+      },
+      {
+        "source": "HB - Nudging you out of terrain.",
+        "locations": [
+          3501
+        ],
+        "target": "HB: 지형에서 벗어나도록 조금 밀어 드립니다."
+      },
+      {
+        "source": "& Knuckles",
+        "locations": [
+          3530
+        ],
+        "target": "& 너클즈"
+      },
+      {
+        "source": "& Homebrewery 4.7.13",
+        "locations": [
+          3530
+        ],
+        "target": "& Homebrewery 4.7.13"
+      },
+      {
+        "source": "Un-Dye...",
+        "locations": [
+          4286
+        ],
+        "target": "염색 제거…"
+      },
+      {
+        "source": "All Gear",
+        "locations": [
+          4299,
+          4397
+        ],
+        "target": "모든 장비"
+      },
+      {
+        "source": "Helm",
+        "locations": [
+          4313
+        ],
+        "target": "투구"
+      },
+      {
+        "source": "Cape",
+        "locations": [
+          4327
+        ],
+        "target": "망토"
+      },
+      {
+        "source": "Chest",
+        "locations": [
+          4341
+        ],
+        "target": "상의"
+      },
+      {
+        "source": "Legs",
+        "locations": [
+          4355
+        ],
+        "target": "하의"
+      },
+      {
+        "source": "Eyes",
+        "locations": [
+          4369
+        ],
+        "target": "눈"
+      },
+      {
+        "source": "Mouth",
+        "locations": [
+          4383
+        ],
+        "target": "입"
+      },
+      {
+        "source": "Just Helm",
+        "locations": [
+          4411
+        ],
+        "target": "투구만"
+      },
+      {
+        "source": "Just Cape",
+        "locations": [
+          4425
+        ],
+        "target": "망토만"
+      },
+      {
+        "source": "Just Chest",
+        "locations": [
+          4439
+        ],
+        "target": "상의만"
+      },
+      {
+        "source": "Just Legs",
+        "locations": [
+          4453
+        ],
+        "target": "하의만"
+      },
+      {
+        "source": "Dye Eyes?",
+        "locations": [
+          4467
+        ],
+        "target": "눈을 염색할까요?"
+      },
+      {
+        "source": "Dye Mouth?",
+        "locations": [
+          4481
+        ],
+        "target": "입을 염색할까요?"
+      },
+      {
+        "source": "Show Off",
+        "locations": [
+          4495
+        ],
+        "target": "보여주기"
+      },
+      {
+        "source": "Too Full to Eat",
+        "locations": [
+          5670
+        ],
+        "target": "배가 불러 먹을 수 없음"
+      },
+      {
+        "source": "Hgamblingery?",
+        "locations": [
+          8839
+        ],
+        "target": "Homebrewery 도박 상점?"
+      },
+      {
+        "source": "Homebrewery?",
+        "locations": [
+          8839
+        ],
+        "target": "Homebrewery 상점?"
+      },
+      {
+        "source": "All Items",
+        "locations": [
+          8863
+        ],
+        "target": "모든 아이템"
+      },
+      {
+        "source": "Thanks!",
+        "locations": [
+          8909
+        ],
+        "target": "고마워요!"
+      },
+      {
+        "source": "Next Page ->",
+        "locations": [
+          8915
+        ],
+        "target": "다음 페이지 ->"
+      },
+      {
+        "source": "<- Previous Page",
+        "locations": [
+          8921
+        ],
+        "target": "<- 이전 페이지"
+      },
+      {
+        "source": "Next Source ->",
+        "locations": [
+          8927
+        ],
+        "target": "다음 출처 ->"
+      },
+      {
+        "source": "<- Previous Source",
+        "locations": [
+          8933
+        ],
+        "target": "<- 이전 출처"
+      },
+      {
+        "source": "Homebrewery Phone",
+        "locations": [
+          9861
+        ],
+        "target": "Homebrewery 전화"
+      },
+      {
+        "source": "Exit",
+        "locations": [
+          9874,
+          9878,
+          9905,
+          9909
+        ],
+        "target": "나가기"
+      },
+      {
+        "source": "Vanity Mirror",
+        "locations": [
+          9914,
+          9918
+        ],
+        "target": "환영의 거울"
+      },
+      {
+        "source": "Return",
+        "locations": [
+          9934,
+          9938,
+          9963,
+          9967,
+          9992,
+          9996,
+          10021,
+          10025
+        ],
+        "target": "돌아가기"
+      },
+      {
+        "source": "World Portal",
+        "locations": [
+          9943,
+          9947
+        ],
+        "target": "세계 차원문"
+      },
+      {
+        "source": "Storage",
+        "locations": [
+          9972,
+          9976
+        ],
+        "target": "아이템 보관함"
+      },
+      {
+        "source": "Dungeon Portal",
+        "locations": [
+          10001,
+          10005
+        ],
+        "target": "던전 차원문"
+      },
+      {
+        "source": "X: Vanilla",
+        "locations": [
+          21600,
+          22941
+        ],
+        "target": "X: 기본 게임"
+      },
+      {
+        "source": "{0}: Vanilla",
+        "locations": [
+          21642,
+          22961
+        ],
+        "target": "{0}: 기본 게임"
+      },
+      {
+        "source": "Condition Effects list is full",
+        "locations": [
+          22006
+        ],
+        "target": "상태 효과 목록이 가득 찼습니다"
+      },
+      {
+        "source": "Condition is for Safe Zones Only",
+        "locations": [
+          22011
+        ],
+        "target": "안전 구역에서만 적용되는 상태 효과입니다"
+      },
+      {
+        "source": "HB Phone is rescuing you from the void!",
+        "locations": [
+          22726
+        ],
+        "target": "Homebrewery 전화가 공허에서 구출하고 있습니다!"
+      },
+      {
+        "source": "<size=18>Previous: ",
+        "locations": [],
+        "target": "<size=18>이전: "
+      },
+      {
+        "source": ".\r\nCurrent: ",
+        "locations": [],
+        "target": ".\r\n현재: "
+      },
+      {
+        "source": ".\r\nNext: ",
+        "locations": [],
+        "target": ".\r\n다음: "
+      },
+      {
+        "source": "Small Mods",
+        "locations": [],
+        "target": "소규모 모드"
+      },
+      {
+        "source": "Vanilla Items",
+        "locations": [],
+        "target": "기본 게임 아이템"
+      },
+      {
+        "source": "Teaches the user ",
+        "locations": [],
+        "target": "사용하면 다음 기술을 배웁니다: ‘"
+      },
+      {
+        "source": ", applying it to the general skillbook.",
+        "locations": [],
+        "target": "’. 배운 기술은 공용 기술책에 추가됩니다."
+      }
+    ],
+    "phone": [
+      {
+        "source": "The Based Department",
+        "locations": [
+          "name"
+        ],
+        "target": "소신파 상담실"
+      },
+      {
+        "source": "You've reached The Based Department, how may we help you?",
+        "locations": [
+          "DiaIntroText"
+        ],
+        "target": "소신파 상담실입니다. 무엇을 도와드릴까요?"
+      },
+      {
+        "source": "Wrong number...",
+        "locations": [
+          "SelIntroExitText"
+        ],
+        "target": "전화를 잘못 걸었어요…"
+      },
+      {
+        "source": "Have a nice day and stay based!",
+        "locations": [
+          "DiaExitText"
+        ],
+        "target": "좋은 하루 보내시고, 소신 잃지 마세요!"
+      },
+      {
+        "source": "Anything else?",
+        "locations": [
+          "DiaMainText"
+        ],
+        "target": "더 필요한 게 있나요?"
+      },
+      {
+        "source": "Catch you later!",
+        "locations": [
+          "SelExitText"
+        ],
+        "target": "또 봐요!"
+      },
+      {
+        "source": "Business in the front...",
+        "locations": [
+          "SelVanityText"
+        ],
+        "target": "앞쪽은 단정하게…"
+      },
+      {
+        "source": "Abso-lutely!",
+        "locations": [
+          "DiaVanityText"
+        ],
+        "target": "물-론이죠!"
+      },
+      {
+        "source": "Actually, no...",
+        "locations": [
+          "SelVanityReturnText"
+        ],
+        "target": "아니, 됐어요…"
+      },
+      {
+        "source": "I gotta travel...",
+        "locations": [
+          "SelWPortalText"
+        ],
+        "target": "어디 좀 가야겠어요…"
+      },
+      {
+        "source": "Charging teleporter!",
+        "locations": [
+          "DiaWPortalText"
+        ],
+        "target": "순간이동 장치를 충전 중입니다!"
+      },
+      {
+        "source": "I left the stove on...",
+        "locations": [
+          "SelWPortalReturnText"
+        ],
+        "target": "가스 불을 켜 두고 왔어요…"
+      },
+      {
+        "source": "Check my inventory...",
+        "locations": [
+          "SelStorageText"
+        ],
+        "target": "맡겨 둔 물건을 확인할게요…"
+      },
+      {
+        "source": "Here's your things!",
+        "locations": [
+          "DiaStorageText"
+        ],
+        "target": "물건 여기 있어요!"
+      },
+      {
+        "source": "Got what I needed...",
+        "locations": [
+          "SelStorageReturnText"
+        ],
+        "target": "필요한 건 다 챙겼어요…"
+      },
+      {
+        "source": "I'm going in...",
+        "locations": [
+          "SelDPortalText"
+        ],
+        "target": "들어갈게요…"
+      },
+      {
+        "source": "Watch your back!",
+        "locations": [
+          "DiaDPortalText"
+        ],
+        "target": "뒤를 조심하세요!"
+      },
+      {
+        "source": "Wait a moment...",
+        "locations": [
+          "SelDPortalReturnText"
+        ],
+        "target": "잠깐만요…"
+      }
+    ],
+    "config": [
+      {
+        "source": "Stiffness determines how wide of an angle the bone can deviate relative to the parent bone.",
+        "locations": [
+          19104
+        ],
+        "target": "강성은 뼈가 부모 뼈를 기준으로 얼마나 크게 기울어질 수 있는지 결정합니다."
+      },
+      {
+        "source": "Elasticity determines how fast the bone snaps back towards the original position.",
+        "locations": [
+          19105
+        ],
+        "target": "탄성은 뼈가 원래 위치로 되돌아가는 속도를 결정합니다."
+      },
+      {
+        "source": "Damping determines how much velocity is lost when reaching the original position, a very low value will mean jiggling will last a long time.",
+        "locations": [
+          19106
+        ],
+        "target": "감쇠는 뼈가 원래 위치에 도달할 때 속도가 얼마나 줄어드는지 결정합니다. 값이 아주 낮으면 흔들림이 오래 지속됩니다."
+      },
+      {
+        "source": "Inert determines how resistant the bone is to moving away from the original position, the inertia.",
+        "locations": [
+          19107
+        ],
+        "target": "관성은 뼈가 원래 위치에서 벗어나려는 움직임에 저항하는 정도를 결정합니다."
+      },
+      {
+        "source": "Set to true to enable the custom Jiggle settings. The defaults Homebrewery comes with are very silly!",
+        "locations": [
+          19114
+        ],
+        "target": "true로 설정하면 커스텀 흔들림 설정을 사용합니다. Homebrewery의 기본값은 아주 엉뚱하거든요!"
+      },
+      {
+        "source": "Homebrewery's log output level:\r\n-1 cancels all logs.\r\n0 shows everything - the higher levels exclude the previous levels.\r\n1 for Debug level logs (Not printed in console by default BIE settings).\r\n2 for Messages.\r\n3 for Cautions.\r\n4 for Warnings.",
+        "locations": [
+          19184
+        ],
+        "target": "Homebrewery 로그 수준:\r\n-1은 모든 기록을 끕니다.\r\n0은 모든 기록을 표시합니다. 수준이 높아질수록 앞 단계의 항목이 제외됩니다.\r\n1은 디버그, 메시지, 경고, 오류를 기록합니다. BepInEx 기본 설정에서는 디버그가 콘솔에 표시되지 않습니다.\r\n2는 메시지, 경고, 오류를 기록합니다.\r\n3은 경고와 오류를 기록합니다.\r\n4는 오류만 기록합니다."
+      },
+      {
+        "source": "This setting lets you customise where HB will output to when using chat commands, you can have it output to the chatbox, the logic message feed (bottom left corner of the screen) and the Bepin console.",
+        "locations": [
+          19186
+        ],
+        "target": "Homebrewery 채팅 명령어의 결과를 표시할 위치를 고릅니다. 채팅창, 화면 왼쪽 아래의 게임 메시지 영역, BepInEx 콘솔에 동시에 출력할 수 있습니다."
+      },
+      {
+        "source": "This config value caches what the Texture Filtering setting was set to last time it was changed so that HB doesn't need to wait for the settings to load.\r\n0 stands for Point filtering, which the game labels as 'Nearest (Crunchy).'\r\n1 stands for Bilinear, which the game labels as 'Bilnear (Smooth)', but IMO they should call it 'Blurry as fuck'.",
+        "locations": [
+          19188
+        ],
+        "target": "마지막으로 선택한 텍스처 필터 설정을 저장해, Homebrewery가 게임 설정을 불러올 때까지 기다리지 않아도 됩니다.\r\n0은 포인트 필터링이며 게임에는 ‘최근접(픽셀이 또렷하게)’로 표시됩니다.\r\n1은 이중 선형 필터링이며 게임에는 ‘이중 선형(부드럽게)’으로 표시됩니다. 개인적으로는 ‘존나 흐림’이 더 어울리지만요."
+      },
+      {
+        "source": "Set this to false if you for some reason don't want the blinking improvement this mod implements (Using the closed eyes texture when the blink 'squish' animation plays).",
+        "locations": [
+          19190
+        ],
+        "target": "false로 설정하면 모드의 눈 깜빡임 개선을 끕니다. 이 개선 기능은 눈이 눌리는 애니메이션을 재생할 때 감은 눈 텍스처를 사용합니다."
+      },
+      {
+        "source": "This integer lets you customise the point in the eye squish blendshape that the eyes will invoke the closed eyes state.\r\nIt is 30 by default (previously 87) because that seemed alright to me, but it seems to be very FPS dependant and hasn't worked for everyone.\r\nSet it to a lower number to increase the range. Setting it any higher would be redundant if it already works for you.",
+        "locations": [
+          19192
+        ],
+        "target": "눈을 오므리는 변형 애니메이션의 어느 지점에서 감은 눈 상태로 전환할지 정하는 정수입니다.\r\n기본값은 30입니다(이전에는 87). 괜찮아 보이는 값으로 골랐지만 FPS의 영향을 많이 받는 듯하고, 모두에게 잘 작동하는 건 아닙니다.\r\n값을 낮추면 적용 범위가 넓어집니다. 이미 잘 작동한다면 높여도 소용없습니다."
+      },
+      {
+        "source": "Controls whether the mod's hotkeys are on by default.",
+        "locations": [
+          19194
+        ],
+        "target": "모드 단축키를 기본으로 켤지 결정합니다."
+      },
+      {
+        "source": "Set this to false if you want the mod to NOT backfill missing SkinTextureGroup fields using vanilla textures. This means they will be transparent when absent!",
+        "locations": [
+          19196
+        ],
+        "target": "false로 설정하면 누락된 SkinTextureGroup 필드를 기본 게임 텍스처로 채우지 않습니다. 텍스처가 없으면 그 부분이 투명해집니다!"
+      },
+      {
+        "source": "Adjusts the Bumpscosity.",
+        "locations": [
+          19198
+        ],
+        "target": "돌출 부위의 점도(Bumpscosity)를 조절합니다."
+      },
+      {
+        "source": "HB uses this value for the max of Math.Random(minInclusive, maxExclusive) for easter eggs. The default value should represent 1 in 20 odds. Setting it to 1 will effectively mean 100%, 0 or below will make HB consider it as 0%.",
+        "locations": [
+          19200
+        ],
+        "target": "Homebrewery는 이스터 에그를 판정할 때 이 값을 Math.Random(minInclusive, maxExclusive)의 최댓값으로 사용합니다. 기본 확률은 약 20분의 1입니다. 1로 설정하면 100%, 0 이하면 0%입니다."
+      },
+      {
+        "source": "This controls whether the mod copies and distributes every race's vanilla parts (eyes, mouths, skins) to the other races.",
+        "locations": [
+          19202
+        ],
+        "target": "종족별 기본 게임 파츠(눈, 입, 피부)를 복제해 다른 종족에서도 쓸 수 있게 할지 결정합니다."
+      },
+      {
+        "source": "A number the mod checks to simply determine if the mod has updated since the last time it loaded.\r\nLets me put a little update message up to say what has changed in the current version.",
+        "locations": [
+          19204
+        ],
+        "target": "모드를 마지막으로 불러온 뒤 업데이트가 있었는지 확인하는 번호입니다.\r\n이 번호 덕분에 현재 버전에서 바뀐 점을 짧은 메시지로 보여줄 수 있습니다."
+      },
+      {
+        "source": "Set this to true to prevent the UpdateMessage number from changing, so it will always show the message.",
+        "locations": [
+          19206
+        ],
+        "target": "true로 설정하면 UpdateMessage 번호가 바뀌지 않아 업데이트 메시지가 항상 표시됩니다."
+      },
+      {
+        "source": "Set this to true to never be prevented from eating custom food consumables due to the food capacity stat.",
+        "locations": [
+          19208
+        ],
+        "target": "true로 설정하면 포만도가 한도에 도달해도 커스텀 음식을 먹을 수 있습니다."
+      },
+      {
+        "source": "Change this to raise or lower your food capacity, minimum value is 2 (because otherwise you'd barely be able to eat anything at all!).",
+        "locations": [
+          19210
+        ],
+        "target": "포만도 한도를 높이거나 낮춥니다. 최솟값은 2입니다. 더 낮으면 먹을 수 있는 게 거의 없을 테니까요!"
+      },
+      {
+        "source": "Change this to speed up or slow down the rate at which your food level lowers back to 0. Default value represents -1 per 40 seconds, roughly one in-game hour, minimum value is 1.",
+        "locations": [
+          19212
+        ],
+        "target": "포만도가 0까지 떨어지는 속도를 높이거나 낮춥니다. 기본값은 약 게임 내 1시간인 40초당 1 감소입니다. 최솟값은 1입니다."
+      },
+      {
+        "source": "When set to true, all effects that alter the character's proportions, either from using an item or using the chat commands 'fx' and 'scale', will also update the values in the character's save file. This makes them permanent!",
+        "locations": [
+          19216
+        ],
+        "target": "true로 설정하면 아이템이나 채팅 명령어 'fx', 'scale'로 체형이 바뀔 때 캐릭터 저장 파일도 갱신합니다. 변경 사항이 영구적으로 남습니다!"
+      },
+      {
+        "source": "If True, your ZoneType is set to 'Field' rather than 'Safe' in any zone that would normally be 'Safe', meaning you can die there!\n I don't know why I called it '...Sanctuary' instead of '...Sanctum'",
+        "locations": [
+          19218
+        ],
+        "target": "true로 설정하면 원래 안전한 구역에서도 ZoneType이 'Safe'에서 'Field'로 바뀝니다. 안전 구역에서도 죽을 수 있다는 뜻이죠!\n왜 ‘...Sanctum’ 대신 ‘...Sanctuary’라고 이름을 붙였는지는 저도 모르겠습니다."
+      },
+      {
+        "source": "If a content pack has less than or equal item count than the number set here, it will have its ModShop removed and the items will be relocated to a new small mods ModShop.",
+        "locations": [
+          19220
+        ],
+        "target": "콘텐츠 팩의 아이템 수가 이 값 이하면 원래 상점(ModShop)이 사라지고, 아이템은 새로운 소규모 모드 공용 상점으로 옮겨집니다."
+      },
+      {
+        "source": "Holding WASD in the mod shop will cycle through the mods and pages, this value is used as an interval so it can't change every single frame.",
+        "locations": [
+          19222
+        ],
+        "target": "모드 상점에서 WASD를 누른 채 모드와 페이지를 바꿀 수 있습니다. 이 간격은 매 프레임마다 화면이 바뀌지 않게 합니다."
+      },
+      {
+        "source": "If True, HB will not instantiate the custom item shop component, meaning no dialogue option on Skrit.",
+        "locations": [
+          19224
+        ],
+        "target": "true로 설정하면 Homebrewery가 커스텀 아이템 상점 구성 요소를 생성하지 않습니다. 스크릿의 대화에도 관련 선택지가 나타나지 않습니다."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom hitsounds at.",
+        "locations": [
+          19226
+        ],
+        "target": "커스텀 적중 효과음의 볼륨을 조절합니다."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom swing sounds at.",
+        "locations": [
+          19228
+        ],
+        "target": "무기를 휘두를 때 재생되는 커스텀 효과음의 볼륨을 조절합니다."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom draw sounds at.",
+        "locations": [
+          19230
+        ],
+        "target": "무기를 꺼낼 때 재생되는 커스텀 효과음의 볼륨을 조절합니다."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom consumable sounds at. (Min 0.00 / Max 1.00)",
+        "locations": [
+          19232
+        ],
+        "target": "소모품을 사용할 때 재생되는 커스텀 효과음의 볼륨을 조절합니다 (최소 0.00, 최대 1.00)."
+      },
+      {
+        "source": "This is the length in seconds that a custom sound effect can be before the AudioSource gets stopped before a new sound is played, to prevent annoying overlapping.",
+        "locations": [
+          19234
+        ],
+        "target": "커스텀 효과음을 겹쳐 재생하지 않도록 기존 AudioSource를 중단하는 기준 시간(초)입니다. 설정한 시간이 지난 뒤 새 효과음을 재생할 때 기존 소리를 먼저 멈춥니다."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
+        "locations": [
+          19236
+        ],
+        "target": "게임을 시작하기 전에 true로 설정하면 모든 커스텀 장비에 기본 능력치(모두 0)가 적용됩니다."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom weapons the default weapon stats and prevent them from having condition effects attached too.",
+        "locations": [
+          19238
+        ],
+        "target": "게임을 시작하기 전에 true로 설정하면 모든 커스텀 무기에 기본 무기 능력치가 적용되며 상태 효과가 붙지 않습니다."
+      },
+      {
+        "source": "If True when loading the game, Homebrewery will edit the Unarmed weapon type to give it a dive jump (no hitbox).",
+        "locations": [
+          19240
+        ],
+        "target": "게임을 불러올 때 true로 되어 있으면 Homebrewery가 맨손 무기 유형에 급강하 점프를 추가합니다(타격 판정 없음)."
+      },
+      {
+        "source": "Set this to true to enable the other camera related properties.",
+        "locations": [
+          19242
+        ],
+        "target": "true로 설정하면 나머지 카메라 설정을 활성화합니다."
+      },
+      {
+        "source": "Set this to true to make the player never hide when the camera is very close to them.",
+        "locations": [
+          19244
+        ],
+        "target": "true로 설정하면 카메라가 아주 가까이 있어도 캐릭터가 숨겨지지 않습니다."
+      },
+      {
+        "source": "Set this to true to make the camera orbit the head bone instead of the Player object itself.",
+        "locations": [
+          19246
+        ],
+        "target": "true로 설정하면 카메라가 Player 오브젝트 대신 머리 뼈를 중심으로 회전합니다."
+      },
+      {
+        "source": "Use this setting to adjust the minimum distance that the camera can be zoomed in or pushed towards you when hitting terrain.",
+        "locations": [
+          19248
+        ],
+        "target": "줌으로 카메라를 당기거나 지형에 닿아 카메라가 밀려올 때 도달할 수 있는 최소 거리를 설정합니다."
+      },
+      {
+        "source": "Use this setting to adjust the maximum distance that the camera can be zoomed out to.",
+        "locations": [
+          19250
+        ],
+        "target": "줌으로 카메라를 멀리 보낼 수 있는 최대 거리를 설정합니다."
+      },
+      {
+        "source": "Set this to true to make the camera not be pushed towards you when it would normally collide with something.",
+        "locations": [
+          19252
+        ],
+        "target": "true로 설정하면 장애물과 충돌할 상황에서도 카메라가 캐릭터 쪽으로 밀리지 않습니다."
+      },
+      {
+        "source": "Use this setting to adjust the amount the camera zooms per individual input, like per scroll of the scrollwheel.",
+        "locations": [
+          19254
+        ],
+        "target": "마우스 휠 한 칸 등 한 번 입력할 때 카메라가 얼마나 확대 또는 축소되는지 조절합니다."
+      },
+      {
+        "source": "Use this setting to adjust the rate the camera zooms when holding an input, like the Dpad controls.",
+        "locations": [
+          19256
+        ],
+        "target": "컨트롤러 방향 패드처럼 입력을 누르고 있을 때 카메라 줌 속도를 조절합니다."
+      },
+      {
+        "source": "Set this to true to enable extra keybinds for camera zooming, by default PageUp and PageDown.",
+        "locations": [
+          19258
+        ],
+        "target": "true로 설정하면 카메라 줌용 추가 키를 사용할 수 있습니다. 기본 키는 PageUp과 PageDown입니다."
+      },
+      {
+        "source": "Extra keybind for zooming in. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19260
+        ],
+        "target": "카메라를 가까이 당기는 추가 키입니다. Homebrewery는 이 문자열이나 숫자를 UnityEngine KeyCode로 해석하려고 시도합니다. 대소문자를 구분합니다!"
+      },
+      {
+        "source": "Extra keybind for zooming out. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19262
+        ],
+        "target": "카메라를 멀리 미는 추가 키입니다. Homebrewery는 이 문자열이나 숫자를 UnityEngine KeyCode로 해석하려고 시도합니다. 대소문자를 구분합니다!"
+      },
+      {
+        "source": "Set this to true to make the extra keybinds for camera zooming work like the scrollwheel input does rather than how the controller Dpad input does.",
+        "locations": [
+          19264
+        ],
+        "target": "true로 설정하면 추가 줌 키가 컨트롤러 방향 패드처럼 연속으로 움직이지 않고 마우스 휠처럼 한 단계씩 움직입니다."
+      },
+      {
+        "source": "Set this to true to make HB override the Camera Render Distance setting, which configures the distance to the Far Clip Plane on the camera.",
+        "locations": [
+          19266
+        ],
+        "target": "true로 설정하면 Homebrewery가 카메라의 ‘렌더링 거리’ 설정을 재정의합니다. 이 설정은 카메라에서 원거리 클리핑 평면까지의 거리입니다."
+      },
+      {
+        "source": "This setting is used for overriding the Far Clip Plane distance, if OverrideFarClipPlane is on.",
+        "locations": [
+          19268
+        ],
+        "target": "OverrideFarClipPlane이 켜졌을 때 원거리 클리핑 평면 거리를 이 값으로 덮어씁니다."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Vertical camera position slider, which makes the camera move downwards into the ground.",
+        "locations": [
+          19270
+        ],
+        "target": "설정 메뉴의 카메라 수직 위치 슬라이더 왼쪽 끝 값을 덮어씁니다. 이쪽 끝으로 움직이면 카메라가 지면 쪽으로 내려갑니다."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Vertical camera position slider, which makes the camera move upwards into the air.",
+        "locations": [
+          19272
+        ],
+        "target": "설정 메뉴의 카메라 수직 위치 슬라이더 오른쪽 끝 값을 덮어씁니다. 이쪽 끝으로 움직이면 카메라가 위로 올라갑니다."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your left shoulder.",
+        "locations": [
+          19274
+        ],
+        "target": "설정 메뉴의 카메라 수평 위치 슬라이더 왼쪽 끝 값을 덮어씁니다. 이쪽 끝으로 움직이면 카메라가 왼쪽 어깨 위로 이동합니다."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your right shoulder.",
+        "locations": [
+          19276
+        ],
+        "target": "설정 메뉴의 카메라 수평 위치 슬라이더 오른쪽 끝 값을 덮어씁니다. 이쪽 끝으로 움직이면 카메라가 오른쪽 어깨 위로 이동합니다."
+      },
+      {
+        "source": "Use this setting to configure the movement speed of the FreeCam, which by default is the speed players move at.",
+        "locations": [
+          19278
+        ],
+        "target": "자유 카메라 이동 속도를 설정합니다. 기본값은 캐릭터 이동 속도와 같습니다."
+      },
+      {
+        "source": "If true, forward slash will open the chat with a slash already added.",
+        "locations": [
+          19280
+        ],
+        "target": "true로 설정하면 / 키를 눌렀을 때 채팅창이 열리고 빗금이 자동 입력됩니다."
+      },
+      {
+        "source": "If true, HB will override the character customisation proportions sliders with the values from the YourLimits cfg files. You will want to set ClampPlayerProportions to true as well unless you use another mod that deals with proportions uncapping, or else the vanilla limits will still be enforced!",
+        "locations": [
+          19282
+        ],
+        "target": "true로 설정하면 Homebrewery는 이름이 _YourLimits.cfg로 끝나는 파일의 값으로 캐릭터 꾸미기의 체형 슬라이더 범위를 조정합니다. 체형 제한을 푸는 다른 모드를 쓰지 않는다면 ClampPlayerProportions도 true로 설정하세요. 그러지 않으면 기본 게임의 제한이 계속 적용됩니다!"
+      },
+      {
+        "source": "If true, HB will override the vanilla player proportions limits using the values from the OthersLimits cfg files, if false it will leave it to the game itself or other mods. The default values in the YourLimits and OtherLimits Cfg files are quite a bit larger than the vanilla limits and should be reasonably adequately 'uncapped' for most people, if you have another mod that delimits the proportions entirely you will want to set this to false so HB doesn't fight with it!",
+        "locations": [
+          19284
+        ],
+        "target": "true로 설정하면 Homebrewery는 설정 파일의 값으로 기본 게임의 체형 제한을 덮어씁니다. 내 캐릭터에는 이름이 _YourLimits.cfg로 끝나는 파일을, 다른 캐릭터에는 _OthersLimits.cfg로 끝나는 파일을 사용합니다. false로 설정하면 게임이나 다른 모드가 제한을 처리합니다. 두 종류의 파일에 설정된 기본 범위는 기본 게임보다 훨씬 넓어 대부분의 경우 충분합니다. 체형 제한을 완전히 없애는 다른 모드를 사용한다면 충돌을 피하기 위해 false로 설정하세요."
+      },
+      {
+        "source": "If true, RenderSettings.fog will be forcibly turned off.",
+        "locations": [
+          19286
+        ],
+        "target": "true로 설정하면 RenderSettings.fog를 강제로 끕니다."
+      },
+      {
+        "source": "If true, the loading screen particle effects will stay switched off during /hb call usage.",
+        "locations": [
+          19288
+        ],
+        "target": "true로 설정하면 /hb call을 사용하는 동안 로딩 화면의 파티클 효과가 계속 꺼져 있습니다."
+      },
+      {
+        "source": "If you somehow end up falling infinitely (like if the map deloaded), and you fall past a certain threshold, Homebrewery will force teleport you back to Sanctum or Sanctum Courtyard. This setting allows you to turn that off, for whatever reason.",
+        "locations": [
+          19290
+        ],
+        "target": "맵이 메모리에서 해제되는 등 계속 추락하게 된 경우, 일정 높이 아래로 내려가면 Homebrewery가 성소 또는 성소 안뜰로 강제 순간이동시킵니다. 이 설정으로 자동 구조를 끌 수 있습니다."
+      },
+      {
+        "source": "If true, NPC bounceback hitboxes will be disabled, allowing you to stand on top of them.",
+        "locations": [
+          19292
+        ],
+        "target": "true로 설정하면 NPC 위로 뛰었을 때 튕겨 나가게 하는 판정 영역을 꺼서 NPC 위에 올라설 수 있습니다."
+      },
+      {
+        "source": "If true, NPC collision hitboxes will be disabled, allowing you to walk through them. This doesn't turn off the hitbox that bounces you away when you jump at them.",
+        "locations": [
+          19294
+        ],
+        "target": "true로 설정하면 NPC의 충돌 영역이 꺼져서 NPC를 통과할 수 있습니다. NPC 쪽으로 뛰었을 때 튕겨 나가게 하는 판정은 그대로입니다."
+      },
+      {
+        "source": "Use this setting to configure the distance that nametags will display within, if there's line of sight to them.",
+        "locations": [
+          19296
+        ],
+        "target": "시야가 가려지지 않았을 때 이름표가 표시되는 최대 거리를 설정합니다."
+      }
+    ],
+    "chat": [
+      {
+        "source": "Cannot turn off CameraDX while using Freecam!",
+        "locations": [
+          23267
+        ],
+        "target": "자유 카메라를 사용하는 동안에는 CameraDX를 끌 수 없습니다!"
+      },
+      {
+        "source": "CameraDX is now on",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX가 켜졌습니다"
+      },
+      {
+        "source": "CameraDX is now off",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX가 꺼졌습니다"
+      },
+      {
+        "source": "Argument not recognised!",
+        "locations": [
+          23292,
+          24500,
+          24550,
+          25168,
+          25213,
+          25493,
+          25511,
+          25540,
+          25714,
+          25757
+        ],
+        "target": "인수를 인식할 수 없습니다!"
+      },
+      {
+        "source": "No Effect specified!",
+        "locations": [
+          24113
+        ],
+        "target": "효과가 지정되지 않았습니다!"
+      },
+      {
+        "source": "Invalid Effect Name: ",
+        "locations": [
+          24119
+        ],
+        "target": "잘못된 효과 이름: "
+      },
+      {
+        "source": "Applying {0} for {1}s at {2} power!",
+        "locations": [
+          24131
+        ],
+        "target": "효과 {0} 적용 중: 지속 시간 {1}초, 강도 {2}!"
+      },
+      {
+        "source": "No Slider specified!",
+        "locations": [
+          24152,
+          24855
+        ],
+        "target": "체형 슬라이더가 지정되지 않았습니다!"
+      },
+      {
+        "source": "Saved current values to your save file!",
+        "locations": [
+          24175
+        ],
+        "target": "현재 값을 저장 파일에 기록했습니다!"
+      },
+      {
+        "source": "Reloaded values from your save file!",
+        "locations": [
+          24204
+        ],
+        "target": "저장 파일에서 값을 다시 불러왔습니다!"
+      },
+      {
+        "source": "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "locations": [
+          24222
+        ],
+        "target": "가슴 표시가 꺼져 있습니다! 'torso'/'chest'를 입력하려던 건가요?"
+      },
+      {
+        "source": "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "locations": [
+          24235
+        ],
+        "target": "가슴 표시가 켜져 있습니다! 'boobs'/'tits'를 입력하려던 건가요?"
+      },
+      {
+        "source": "Value for {0} is {1:N2}",
+        "locations": [
+          24331
+        ],
+        "target": "{0} 값: {1:N2}"
+      },
+      {
+        "source": "Current value for ",
+        "locations": [
+          24339
+        ],
+        "target": "다음 항목의 현재 값이 이미 조절 범위를 벗어났습니다. “"
+      },
+      {
+        "source": " is already outside of scales limits!",
+        "locations": [
+          24339
+        ],
+        "target": "”"
+      },
+      {
+        "source": "Endpoint value is outside of ",
+        "locations": [
+          24344
+        ],
+        "target": "다음 항목의 목표 값이 조절 범위를 벗어났습니다. “"
+      },
+      {
+        "source": " scales limits!",
+        "locations": [
+          24344
+        ],
+        "target": "”"
+      },
+      {
+        "source": "{0} scaling from {1:N2} to {2} over {3}s",
+        "locations": [
+          24349
+        ],
+        "target": "{0} 조절 중: {1:N2} → {2} ({3}초)"
+      },
+      {
+        "source": "Couldn't parse endpoint value!",
+        "locations": [
+          24367
+        ],
+        "target": "목표 값을 해석할 수 없습니다!"
+      },
+      {
+        "source": "Unrecognised slider name!",
+        "locations": [
+          24372,
+          25063
+        ],
+        "target": "체형 슬라이더 이름을 인식할 수 없습니다!"
+      },
+      {
+        "source": "No State specified!",
+        "locations": [
+          24382
+        ],
+        "target": "상태가 지정되지 않았습니다!"
+      },
+      {
+        "source": "Setting eyes to {0}!",
+        "locations": [
+          24391
+        ],
+        "target": "눈 상태 설정: {0}!"
+      },
+      {
+        "source": "Opening mouth!",
+        "locations": [
+          24401
+        ],
+        "target": "입을 엽니다!"
+      },
+      {
+        "source": "Food level is currently: {0}",
+        "locations": [
+          24420
+        ],
+        "target": "현재 포만도: {0}"
+      },
+      {
+        "source": "BypassFoodCapacity is now {0}",
+        "locations": [
+          24430
+        ],
+        "target": "새 BypassFoodCapacity 값: {0}"
+      },
+      {
+        "source": "FoodDigestRate is now {0}",
+        "locations": [
+          24456
+        ],
+        "target": "새 FoodDigestRate 값: {0}"
+      },
+      {
+        "source": "FoodCapacity is now {0}",
+        "locations": [
+          24482
+        ],
+        "target": "새 FoodCapacity 값: {0}"
+      },
+      {
+        "source": "Food level is now: {0}",
+        "locations": [
+          24489
+        ],
+        "target": "변경된 포만도: {0}"
+      },
+      {
+        "source": "Fatlyss Mode is now ",
+        "locations": [
+          24496
+        ],
+        "target": "Fatlyss 모드: "
+      },
+      {
+        "source": "On",
+        "locations": [
+          24496
+        ],
+        "target": "켜짐"
+      },
+      {
+        "source": "Off",
+        "locations": [
+          24496
+        ],
+        "target": "꺼짐"
+      },
+      {
+        "source": "BlinkPatch is now on",
+        "locations": [
+          24515,
+          24525
+        ],
+        "target": "BlinkPatch가 켜졌습니다"
+      },
+      {
+        "source": "BlinkPatch is now off",
+        "locations": [
+          24515,
+          24532
+        ],
+        "target": "BlinkPatch가 꺼졌습니다"
+      },
+      {
+        "source": "BlinkPercent set to default (30)",
+        "locations": [
+          24539
+        ],
+        "target": "BlinkPercent를 기본값(30)으로 되돌렸습니다"
+      },
+      {
+        "source": "BlinkPercent is now {0}",
+        "locations": [
+          24546
+        ],
+        "target": "새 BlinkPercent 값: {0}"
+      },
+      {
+        "source": "Nudged you slightly.",
+        "locations": [
+          24558
+        ],
+        "target": "캐릭터를 조금 밀었습니다."
+      },
+      {
+        "source": "Called HB Phone",
+        "locations": [
+          24576
+        ],
+        "target": "Homebrewery 전화를 열었습니다"
+      },
+      {
+        "source": "Contact unavailable!",
+        "locations": [
+          24669
+        ],
+        "target": "연락할 수 없는 대상입니다!"
+      },
+      {
+        "source": "Index was out of range, using #0!",
+        "locations": [
+          24680
+        ],
+        "target": "번호가 범위를 벗어났습니다. 0번을 사용합니다!"
+      },
+      {
+        "source": "Called {0} (Skipped to branch #{1})",
+        "locations": [
+          24687
+        ],
+        "target": "연락한 대상: {0} (대화 분기 {1}번으로 건너뜀)"
+      },
+      {
+        "source": "Called ",
+        "locations": [
+          24694
+        ],
+        "target": "연락한 대상: "
+      },
+      {
+        "source": "World Portal unavailable!",
+        "locations": [
+          24710
+        ],
+        "target": "세계 차원문을 사용할 수 없습니다!"
+      },
+      {
+        "source": "Called World Portal",
+        "locations": [
+          24713
+        ],
+        "target": "세계 차원문을 열었습니다"
+      },
+      {
+        "source": "Opening Homebrewery Wiki Homepage!",
+        "locations": [
+          24733
+        ],
+        "target": "Homebrewery 위키 첫 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening Chat Commands page!",
+        "locations": [
+          24745,
+          24753
+        ],
+        "target": "채팅 명령어 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening How to make Anything page!",
+        "locations": [
+          24761
+        ],
+        "target": "모든 종류의 콘텐츠를 만드는 방법을 안내하는 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening All-Items Properties page!",
+        "locations": [
+          24769
+        ],
+        "target": "모든 아이템에 공통으로 적용되는 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening All-Armor Properties page!",
+        "locations": [
+          24777
+        ],
+        "target": "모든 방어구의 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening Only-Capes Properties page!",
+        "locations": [
+          24785
+        ],
+        "target": "망토 전용 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening Only-Consumables Properties page!",
+        "locations": [
+          24793
+        ],
+        "target": "소모품 전용 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening Only-Dyes Properties page!",
+        "locations": [
+          24801
+        ],
+        "target": "염료 전용 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Opening Only-Weapons Properties page!",
+        "locations": [
+          24811
+        ],
+        "target": "무기 전용 속성 페이지를 엽니다!"
+      },
+      {
+        "source": "Searching wiki for your args!",
+        "locations": [
+          24823
+        ],
+        "target": "입력한 인수로 위키를 검색합니다!"
+      },
+      {
+        "source": "Your position is:\nX: {0},\nY: {1},\nZ: {2}",
+        "locations": [
+          24837
+        ],
+        "target": "현재 위치:\nX: {0},\nY: {1},\nZ: {2}"
+      },
+      {
+        "source": "No Race specified!",
+        "locations": [
+          24855
+        ],
+        "target": "종족이 지정되지 않았습니다!"
+      },
+      {
+        "source": "Your {0} range for {1} is {2}",
+        "locations": [
+          25002
+        ],
+        "target": "종족 {0}, {1} 조절 범위: {2}"
+      },
+      {
+        "source": "No value given!",
+        "locations": [
+          25007
+        ],
+        "target": "값을 입력하지 않았습니다!"
+      },
+      {
+        "source": "Couldn't parse value!",
+        "locations": [
+          25018,
+          25030,
+          25044,
+          25650
+        ],
+        "target": "값을 해석할 수 없습니다!"
+      },
+      {
+        "source": "Your {0} range for {1} is now {2}",
+        "locations": [
+          25052
+        ],
+        "target": "종족 {0}, {1}의 새 조절 범위: {2}"
+      },
+      {
+        "source": "Unrecognised race name!",
+        "locations": [
+          25057
+        ],
+        "target": "종족 이름을 인식할 수 없습니다!"
+      },
+      {
+        "source": "Unrecognised subcommand! / Couldn't parse min value!",
+        "locations": [
+          25060
+        ],
+        "target": "하위 명령어를 인식하지 못했거나 최솟값을 해석할 수 없습니다!"
+      },
+      {
+        "source": "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "locations": [
+          25088,
+          25152
+        ],
+        "target": "테스트 염료 현재 값: 색조 {0:N2}, 채도 {1:N2}, 밝기 {2:N2}, 대비 {3:N2}"
+      },
+      {
+        "source": "Spawned a TEST Dye!",
+        "locations": [
+          25108
+        ],
+        "target": "테스트 염료를 생성했습니다!"
+      },
+      {
+        "source": "TEST Dye Hue is now: {0:N2}",
+        "locations": [
+          25115
+        ],
+        "target": "테스트 염료의 새 색조: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Saturation is now: {0:N2}",
+        "locations": [
+          25123
+        ],
+        "target": "테스트 염료의 새 채도: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Brightness is now: {0:N2}",
+        "locations": [
+          25131
+        ],
+        "target": "테스트 염료의 새 밝기: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Contrast is now: {0:N2}",
+        "locations": [
+          25139
+        ],
+        "target": "테스트 염료의 새 대비: {0:N2}"
+      },
+      {
+        "source": "LogCommands in console is now on!",
+        "locations": [
+          25194
+        ],
+        "target": "콘솔의 명령어 기록(LogCommands)을 켰습니다!"
+      },
+      {
+        "source": "LogCommands in console is now off!",
+        "locations": [
+          25200
+        ],
+        "target": "콘솔의 명령어 기록(LogCommands)을 껐습니다!"
+      },
+      {
+        "source": "Freecam requires CameraDX to be on!",
+        "locations": [
+          25248
+        ],
+        "target": "자유 카메라를 사용하려면 CameraDX가 켜져 있어야 합니다!"
+      },
+      {
+        "source": "Couldn't switch on Freecam!",
+        "locations": [
+          25253
+        ],
+        "target": "자유 카메라를 켤 수 없습니다!"
+      },
+      {
+        "source": "Freecam switched ",
+        "locations": [
+          25265
+        ],
+        "target": "자유 카메라: "
+      },
+      {
+        "source": "on",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "켜짐"
+      },
+      {
+        "source": "off",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "꺼짐"
+      },
+      {
+        "source": "Freecam switched on into Locked Mode!",
+        "locations": [
+          25274
+        ],
+        "target": "자유 카메라를 위치 고정 모드로 켰습니다!"
+      },
+      {
+        "source": "Freecam Movement lock switched ",
+        "locations": [
+          25289
+        ],
+        "target": "캐릭터 이동 잠금: "
+      },
+      {
+        "source": "Freecam move axis switched to ",
+        "locations": [
+          25295
+        ],
+        "target": "자유 카메라 이동 기준 좌표계: "
+      },
+      {
+        "source": "world",
+        "locations": [
+          25295
+        ],
+        "target": "월드"
+      },
+      {
+        "source": "camera",
+        "locations": [
+          25295
+        ],
+        "target": "카메라"
+      },
+      {
+        "source": "Freecam move speed is {0:N2}!",
+        "locations": [
+          25304
+        ],
+        "target": "자유 카메라 이동 속도: {0:N2}!"
+      },
+      {
+        "source": "No item to show!",
+        "locations": [
+          25322
+        ],
+        "target": "보여줄 아이템이 없습니다!"
+      },
+      {
+        "source": "No matching item found!",
+        "locations": [
+          25328
+        ],
+        "target": "일치하는 아이템을 찾지 못했습니다!"
+      },
+      {
+        "source": "NoFog is now ",
+        "locations": [
+          25378
+        ],
+        "target": "안개 제거 모드(NoFog): "
+      },
+      {
+        "source": "Cannot use this command as a client!",
+        "locations": [
+          25418,
+          25666
+        ],
+        "target": "이 명령어는 호스트 또는 싱글 플레이에서만 사용할 수 있습니다!"
+      },
+      {
+        "source": "No argument given!",
+        "locations": [
+          25423
+        ],
+        "target": "인수를 입력하지 않았습니다!"
+      },
+      {
+        "source": "ZA WARUDO! Toki yo tomare!",
+        "locations": [
+          25433
+        ],
+        "target": "더 월드! 시간이여, 멈춰라!"
+      },
+      {
+        "source": "Time has stopped!",
+        "locations": [
+          25433
+        ],
+        "target": "시간이 멈췄습니다!"
+      },
+      {
+        "source": "...Soshite toki wa ugokidasu.",
+        "locations": [
+          25440
+        ],
+        "target": "…그리고 시간은 다시 흐른다."
+      },
+      {
+        "source": "Time has resumed!",
+        "locations": [
+          25440
+        ],
+        "target": "시간이 다시 흐르기 시작했습니다!"
+      },
+      {
+        "source": "Time set to Sunrise (6am)!",
+        "locations": [
+          25449
+        ],
+        "target": "시간을 일출(6:00)로 설정했습니다!"
+      },
+      {
+        "source": "Time set to Midday (12pm)!",
+        "locations": [
+          25458
+        ],
+        "target": "시간을 정오(12:00)로 설정했습니다!"
+      },
+      {
+        "source": "Time set to Sunset (8pm)!",
+        "locations": [
+          25467
+        ],
+        "target": "시간을 일몰(20:00)로 설정했습니다!"
+      },
+      {
+        "source": "Time set to Midnight (0am/12am)!",
+        "locations": [
+          25476
+        ],
+        "target": "시간을 자정(0:00)으로 설정했습니다!"
+      },
+      {
+        "source": "Time set to {0}am!",
+        "locations": [
+          25489
+        ],
+        "target": "설정된 시간: {0} am!"
+      },
+      {
+        "source": "Time set to {0}pm!",
+        "locations": [
+          25507
+        ],
+        "target": "설정된 시간: {0} pm!"
+      },
+      {
+        "source": "Time set to {0}{1}!",
+        "locations": [
+          25536
+        ],
+        "target": "설정된 시간: {0} {1}!"
+      },
+      {
+        "source": "Custom Jiggle is now ",
+        "locations": [
+          25560
+        ],
+        "target": "커스텀 흔들림: "
+      },
+      {
+        "source": "Reloaded JiggleSettings.cfg file!",
+        "locations": [
+          25582
+        ],
+        "target": "JiggleSettings.cfg 파일을 다시 불러왔습니다!"
+      },
+      {
+        "source": "Unrecognised body part name!",
+        "locations": [
+          25588
+        ],
+        "target": "신체 부위 이름을 인식할 수 없습니다!"
+      },
+      {
+        "source": "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "locations": [
+          25595
+        ],
+        "target": "{0}: 강성 {1:N2}, 탄성 {2:N2}, 감쇠 {3:N2}, 관성 {4:N2}"
+      },
+      {
+        "source": "Failed to get a ConfigEntry!",
+        "locations": [
+          25606
+        ],
+        "target": "설정 항목(ConfigEntry)을 가져올 수 없습니다!"
+      },
+      {
+        "source": "Unrecognised property name!",
+        "locations": [
+          25613
+        ],
+        "target": "속성 이름을 인식할 수 없습니다!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2}",
+        "locations": [
+          25620
+        ],
+        "target": "{0}: {1}: {2:N2}"
+      },
+      {
+        "source": "Failed to get the ConfigEntry!",
+        "locations": [
+          25624,
+          25645
+        ],
+        "target": "해당 설정 항목(ConfigEntry)을 가져올 수 없습니다!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2} => {3:N2}",
+        "locations": [
+          25634
+        ],
+        "target": "{0}: {1}: {2:N2} => {3:N2}"
+      },
+      {
+        "source": "This map does not have Weather!",
+        "locations": [
+          25672
+        ],
+        "target": "이 맵에는 날씨 효과가 없습니다!"
+      },
+      {
+        "source": "Weather forced on (Cycle stopped)",
+        "locations": [
+          25695
+        ],
+        "target": "날씨 효과를 강제로 켰습니다(주기 정지)"
+      },
+      {
+        "source": "Weather forced off (Cycle stopped)",
+        "locations": [
+          25703
+        ],
+        "target": "날씨 효과를 강제로 껐습니다(주기 정지)"
+      },
+      {
+        "source": "Weather cycle resumed",
+        "locations": [
+          25710
+        ],
+        "target": "날씨 주기를 다시 시작했습니다"
+      },
+      {
+        "source": "TailMode is currently: {0}",
+        "locations": [
+          25725
+        ],
+        "target": "현재 꼬리 모드(TailMode): {0}"
+      },
+      {
+        "source": "TailMode set to: {0}",
+        "locations": [
+          25752
+        ],
+        "target": "새 꼬리 모드(TailMode): {0}"
+      },
+      {
+        "source": "Toggled Weather ",
+        "locations": [],
+        "target": "날씨 효과: "
+      },
+      {
+        "source": " (Cycle ",
+        "locations": [],
+        "target": " (주기: "
+      },
+      {
+        "source": "running",
+        "locations": [],
+        "target": "진행 중"
+      },
+      {
+        "source": "stopped",
+        "locations": [],
+        "target": "정지"
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "target": "CameraDX 머리 중심 회전: "
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "target": "CameraDX 캐릭터 항상 표시: "
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "target": "CameraDX 충돌 무시: "
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "target": "CameraDX 줌 거리 범위를 초기화했습니다(0.6~60)"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "target": "CameraDX 줌 간격과 속도를 초기화했습니다(35.5 및 65.5)"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "target": "CameraDX의 캐릭터 항상 표시, 머리 중심 회전, 충돌 무시를 껐습니다"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 최소 줌 거리: {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 최대 줌 거리: {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "target": "CameraDX 줌 거리: 최소 {0}, 최대 {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 줌 간격: {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 줌 속도: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "target": "CameraDX 추가 줌 키: "
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "target": ": 유효하지 않은 키 코드(KeyCode)입니다!"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 추가 확대 키: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "target": "CameraDX의 새 추가 축소 키: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "target": "CameraDX 추가 키의 단계별 줌 모드: "
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "target": "CameraDX 추가 확대 키 초기값: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "target": "CameraDX 추가 축소 키 초기값: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "target": "카메라 수평 오프셋 범위: {0}~{1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "target": "카메라 수직 오프셋 범위: {0}~{1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "target": "카메라 수직 오프셋 상한(위쪽): {0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "target": "카메라 수직 오프셋 하한(아래쪽): {0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "target": "카메라 수평 오프셋 왼쪽 한계: {0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "target": "카메라 수평 오프셋 오른쪽 한계: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "카메라 수평 오프셋 범위를 초기화했습니다: {0}~{1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "카메라 수직 오프셋 범위를 초기화했습니다: {0}~{1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "target": "원거리 클리핑 평면 덮어쓰기(OverrideFarClipPlane): "
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "target": "원거리 클리핑 평면 거리(FarClipPlane): {0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "target": "새 원거리 클리핑 평면 거리(FarClipPlane): {0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "target": "값을 해석할 수 없습니다!"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "target": "LogLevel: -1 (기록 끄기)"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "target": "LogLevel: 0 (모두)"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 1 (디버그, 메시지, 경고, 오류)"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 2 (메시지, 경고, 오류)"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 3 (경고, 오류)"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "target": "LogLevel: 4 (오류만)"
+      }
+    ],
+    "help": [
+      {
+        "source": "Applies consumable effects",
+        "locations": [
+          23893
+        ],
+        "target": "소모품 효과를 적용합니다"
+      },
+      {
+        "source": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]",
+        "locations": [
+          23893
+        ],
+        "target": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]"
+      },
+      {
+        "source": "Adjust character scales",
+        "locations": [
+          23902
+        ],
+        "target": "캐릭터 체형 비율을 조절합니다"
+      },
+      {
+        "source": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]",
+        "locations": [
+          23902
+        ],
+        "target": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]"
+      },
+      {
+        "source": "Mess with eye state",
+        "locations": [
+          23911
+        ],
+        "target": "눈 상태를 바꿉니다"
+      },
+      {
+        "source": "/hb look [Eye State, string] [duration, float: 2]",
+        "locations": [
+          23911
+        ],
+        "target": "/hb look [Eye State, string] [duration, float: 2]"
+      },
+      {
+        "source": "Mess with mouth state",
+        "locations": [
+          23920
+        ],
+        "target": "입 상태를 바꿉니다"
+      },
+      {
+        "source": "/hb mouth [duration, float: 2]",
+        "locations": [
+          23920
+        ],
+        "target": "/hb mouth [duration, float: 2]"
+      },
+      {
+        "source": "CameraDX controls",
+        "locations": [
+          23928
+        ],
+        "target": "CameraDX 제어 명령어"
+      },
+      {
+        "source": "/hb cam [subcommand, string] [value1, float] [value2, float]\nUse `/hb wiki commands` for subcommands!",
+        "locations": [
+          23928
+        ],
+        "target": "/hb cam [subcommand, string] [value1, float] [value2, float]\n`/hb wiki commands`로 하위 명령어를 확인하세요."
+      },
+      {
+        "source": "Food level controls",
+        "locations": [
+          23937
+        ],
+        "target": "포만도를 조절합니다"
+      },
+      {
+        "source": "/hb food [subcommand, string or value, float]",
+        "locations": [
+          23937
+        ],
+        "target": "/hb food [subcommand, string or value, float]"
+      },
+      {
+        "source": "Controls config values for BlinkPatch",
+        "locations": [
+          23945
+        ],
+        "target": "BlinkPatch 설정값을 조절합니다"
+      },
+      {
+        "source": "/hb blink [subcommand, string or value, float]",
+        "locations": [
+          23945
+        ],
+        "target": "/hb blink [subcommand, string or value, float]"
+      },
+      {
+        "source": "Nudges you slightly to get unstuck",
+        "locations": [
+          23953
+        ],
+        "target": "끼인 곳에서 빠져나오도록 캐릭터를 조금 밀어 줍니다"
+      },
+      {
+        "source": "Interact with NPCs remotely!",
+        "locations": [
+          23962
+        ],
+        "target": "멀리서 NPC와 상호작용할 수 있습니다!"
+      },
+      {
+        "source": "/hb call [contact, string] [index, integer]",
+        "locations": [
+          23962
+        ],
+        "target": "/hb call [contact, string] [index, integer]"
+      },
+      {
+        "source": "Opens Homebrewery Wiki pages",
+        "locations": [
+          23971
+        ],
+        "target": "Homebrewery 위키 페이지를 엽니다"
+      },
+      {
+        "source": "/hb wiki [keyword, string]\r\nValid keywords: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nAnything else will be URLEncoded and searched in the github repo",
+        "locations": [
+          23971
+        ],
+        "target": "/hb wiki [keyword, string]\r\n사용 가능한 키워드: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\n그 밖의 입력은 URL 인코딩을 거쳐 GitHub 저장소의 위키에서 검색합니다."
+      },
+      {
+        "source": "Displays your current XYZ coordinates",
+        "locations": [
+          23979
+        ],
+        "target": "현재 X, Y, Z 좌표를 표시합니다"
+      },
+      {
+        "source": "Edit the values in your proportions limits cfg files in-game.",
+        "locations": [
+          23987
+        ],
+        "target": "게임 내에서 체형 제한 설정 파일의 값을 바꿉니다."
+      },
+      {
+        "source": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]",
+        "locations": [
+          23987
+        ],
+        "target": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]"
+      },
+      {
+        "source": "Use this to alter the values of TEST Dye instead of the hotkeys. Without any subcommands, this will just print the current values.",
+        "locations": [
+          23995
+        ],
+        "target": "단축키 대신 테스트 염료의 값을 바꿉니다. 하위 명령어를 지정하지 않으면 현재 값만 표시합니다."
+      },
+      {
+        "source": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]",
+        "locations": [
+          23995
+        ],
+        "target": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]"
+      },
+      {
+        "source": "Controls logging of Homebrewery commands to the HB log file",
+        "locations": [
+          24003
+        ],
+        "target": "로그 수준을 확인하거나 변경합니다. /hb log cmd 명령어로 콘솔의 명령어 기록을 켜거나 끕니다."
+      },
+      {
+        "source": "/hb log [subcommand, string or value, int]",
+        "locations": [
+          24003
+        ],
+        "target": "/hb log [subcommand, string or value, int]"
+      },
+      {
+        "source": "Toggles Freecam mode on/off",
+        "locations": [
+          24011
+        ],
+        "target": "자유 카메라를 켜거나 끕니다"
+      },
+      {
+        "source": "/hb fc [subcommand, string] [value, float]",
+        "locations": [
+          24011
+        ],
+        "target": "/hb fc [subcommand, string] [value, float]"
+      },
+      {
+        "source": "Lets you use the emote that shows off an item",
+        "locations": [
+          24020
+        ],
+        "target": "아이템을 보여주는 동작을 합니다"
+      },
+      {
+        "source": "Toggles fog on or off.",
+        "locations": [
+          24028
+        ],
+        "target": "안개를 켜거나 끕니다."
+      },
+      {
+        "source": "Lets you customise the DynamicBone properties responsible for the jiggle physics",
+        "locations": [
+          24036
+        ],
+        "target": "흔들림 물리를 제어하는 DynamicBone 속성을 조절합니다"
+      },
+      {
+        "source": "/hb jiggle [part, string] [property, string] [value, float]",
+        "locations": [
+          24036
+        ],
+        "target": "/hb jiggle [part, string] [property, string] [value, float]"
+      },
+      {
+        "source": "Allows you to force the tail to stay up or down independant from whatever a Cape wants to do. States: 'cape', 'up', 'down'.",
+        "locations": [
+          24044
+        ],
+        "target": "'cape'를 사용하면 망토가 꼬리 자세를 결정합니다. 'up'은 꼬리를 올린 채, 'down'은 내린 채 고정하며 망토의 영향을 받지 않습니다."
+      },
+      {
+        "source": "/hb tail [state, string]",
+        "locations": [
+          24044
+        ],
+        "target": "/hb tail [state, string]"
+      },
+      {
+        "source": "Lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24053
+        ],
+        "target": "낮과 밤의 주기를 조절합니다. 호스트 또는 싱글 플레이에서만 사용할 수 있습니다."
+      },
+      {
+        "source": "/hb time [subcommand, string or float]",
+        "locations": [
+          24053
+        ],
+        "target": "/hb time [subcommand, string or float]"
+      },
+      {
+        "source": "Lets you toggle the weather, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24061
+        ],
+        "target": "날씨 효과를 켜거나 끕니다. 호스트 또는 싱글 플레이에서만 사용할 수 있습니다."
+      },
+      {
+        "source": "/hb weather [subcommand, string]",
+        "locations": [
+          24061
+        ],
+        "target": "/hb weather [subcommand, string]"
+      },
+      {
+        "source": "Homebrewery Commands",
+        "locations": [],
+        "target": "Homebrewery 명령어"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "token": 100663387,
+      "type": "Homebrewery.HB",
+      "name": "Nudge",
+      "stock": [
+        "HB - Nudging you out of terrain."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "HB: 지형에서 벗어나도록 조금 밀어 드립니다."
+        }
+      ]
+    },
+    {
+      "token": 100663389,
+      "type": "Homebrewery.HB",
+      "name": "MainMenuLabel",
+      "stock": [
+        "_GameUI_MainMenu/_mainMenu/Canvas_MainMenu/_text_versionDisplay",
+        "HomebreweryMainMenuLabel",
+        "& Homebrewery 4.7.13",
+        "& Knuckles"
+      ],
+      "bindings": [
+        {
+          "index": 2,
+          "target": "& Homebrewery 4.7.13"
+        },
+        {
+          "index": 3,
+          "target": "& 너클즈"
+        }
+      ]
+    },
+    {
+      "token": 100663390,
+      "type": "Homebrewery.HB",
+      "name": "MakeASkill",
+      "stock": [
+        "SKILL_Cool Skill",
+        "Cool Skill",
+        "joker",
+        "Skill Scroll (",
+        ")",
+        "Teaches the user ",
+        ", applying it to the general skillbook.",
+        "joker"
+      ],
+      "bindings": [
+        {
+          "index": 5,
+          "target": "사용하면 다음 기술을 배웁니다: ‘"
+        },
+        {
+          "index": 6,
+          "target": "’. 배운 기술은 공용 기술책에 추가됩니다."
+        }
+      ]
+    },
+    {
+      "token": 100663415,
+      "type": "Homebrewery.Patches.ItemMenuCell_Patches",
+      "name": "Cell_OnAwakePatch",
+      "stock": [
+        "HB_undyeButton",
+        "Un-Dye...",
+        "HB_undyeAllButton",
+        "All Gear",
+        "HB_undyeHelmButton",
+        "Helm",
+        "HB_undyeCapeButton",
+        "Cape",
+        "HB_undyeChestpieceButton",
+        "Chest",
+        "HB_undyeLeggingsButton",
+        "Legs",
+        "HB_undyeEyesButton",
+        "Eyes",
+        "HB_undyeMouthButton",
+        "Mouth",
+        "HB_dyeAllButton",
+        "All Gear",
+        "HB_dyeHelmButton",
+        "Just Helm",
+        "HB_dyeCapeButton",
+        "Just Cape",
+        "HB_dyeChestpieceButton",
+        "Just Chest",
+        "HB_dyeLeggingsButton",
+        "Just Legs",
+        "HB_dyeEyesButton",
+        "Dye Eyes?",
+        "HB_dyeMouthButton",
+        "Dye Mouth?",
+        "HB_showItemButton",
+        "Show Off"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "염색 제거…"
+        },
+        {
+          "index": 3,
+          "target": "모든 장비"
+        },
+        {
+          "index": 5,
+          "target": "투구"
+        },
+        {
+          "index": 7,
+          "target": "망토"
+        },
+        {
+          "index": 9,
+          "target": "상의"
+        },
+        {
+          "index": 11,
+          "target": "하의"
+        },
+        {
+          "index": 13,
+          "target": "눈"
+        },
+        {
+          "index": 15,
+          "target": "입"
+        },
+        {
+          "index": 17,
+          "target": "모든 장비"
+        },
+        {
+          "index": 19,
+          "target": "투구만"
+        },
+        {
+          "index": 21,
+          "target": "망토만"
+        },
+        {
+          "index": 23,
+          "target": "상의만"
+        },
+        {
+          "index": 25,
+          "target": "하의만"
+        },
+        {
+          "index": 27,
+          "target": "눈을 염색할까요?"
+        },
+        {
+          "index": 29,
+          "target": "입을 염색할까요?"
+        },
+        {
+          "index": 31,
+          "target": "보여주기"
+        }
+      ]
+    },
+    {
+      "token": 100663476,
+      "type": "Homebrewery.Patches.ScriptableStatusConsumable_Patches",
+      "name": "FoodStat",
+      "stock": [
+        "Too Full to Eat"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "배가 불러 먹을 수 없음"
+        }
+      ]
+    },
+    {
+      "token": 100663630,
+      "type": "Homebrewery.Code.Shop",
+      "name": "ShopText",
+      "stock": [
+        "<size=18>Previous: ",
+        ".\r\nCurrent: ",
+        ".\r\nNext: ",
+        ".</size>"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "<size=18>이전: "
+        },
+        {
+          "index": 1,
+          "target": ".\r\n현재: "
+        },
+        {
+          "index": 2,
+          "target": ".\r\n다음: "
+        }
+      ]
+    },
+    {
+      "token": 100664082,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: 기본 게임"
+        }
+      ]
+    },
+    {
+      "token": 100664084,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: 기본 게임"
+        }
+      ]
+    },
+    {
+      "token": 100664105,
+      "type": "Homebrewery.Code.Component.CondEffectManager",
+      "name": "AddEffect",
+      "stock": [
+        "Condition Effects list is full",
+        "Condition is for Safe Zones Only"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "상태 효과 목록이 가득 찼습니다"
+        },
+        {
+          "index": 1,
+          "target": "안전 구역에서만 적용되는 상태 효과입니다"
+        }
+      ]
+    },
+    {
+      "token": 100664141,
+      "type": "Homebrewery.Code.Component.Phone",
+      "name": "RescuePlayer",
+      "stock": [
+        "Assets/Scenes/00_zone_forest/_zone00_sanctumArena.unity",
+        "spawnPoint",
+        "Assets/Scenes/00_zone_forest/_zone00_sanctum.unity",
+        "respawnPoint",
+        "HB Phone is rescuing you from the void!",
+        "Idle"
+      ],
+      "bindings": [
+        {
+          "index": 4,
+          "target": "Homebrewery 전화가 공허에서 구출하고 있습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664153,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: 기본 게임"
+        }
+      ]
+    },
+    {
+      "token": 100664155,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: 기본 게임"
+        }
+      ]
+    },
+    {
+      "token": 100664175,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "Cam",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off",
+        "CameraDX is now on",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "자유 카메라를 사용하는 동안에는 CameraDX를 끌 수 없습니다!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX가 꺼졌습니다"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX가 켜졌습니다"
+        },
+        {
+          "index": 3,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664176,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOn",
+      "stock": [
+        "CameraDX is now on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX가 켜졌습니다"
+        }
+      ]
+    },
+    {
+      "token": 100664177,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOff",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "자유 카메라를 사용하는 동안에는 CameraDX를 끌 수 없습니다!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX가 꺼졌습니다"
+        }
+      ]
+    },
+    {
+      "token": 100664187,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXKeys",
+      "stock": [
+        "CameraDX ExtraKeys are now ",
+        "off",
+        "on",
+        "in",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "out",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "step",
+        "CameraDX ExtraKeysStepMode is now ",
+        "off",
+        "on",
+        "reset",
+        "PageDown",
+        "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "PageUp",
+        "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 추가 줌 키: "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        },
+        {
+          "index": 4,
+          "target": ": 유효하지 않은 키 코드(KeyCode)입니다!"
+        },
+        {
+          "index": 5,
+          "target": "CameraDX의 새 추가 확대 키: {0}"
+        },
+        {
+          "index": 7,
+          "target": ": 유효하지 않은 키 코드(KeyCode)입니다!"
+        },
+        {
+          "index": 8,
+          "target": "CameraDX의 새 추가 축소 키: {0}"
+        },
+        {
+          "index": 10,
+          "target": "CameraDX 추가 키의 단계별 줌 모드: "
+        },
+        {
+          "index": 11,
+          "target": "꺼짐"
+        },
+        {
+          "index": 12,
+          "target": "켜짐"
+        },
+        {
+          "index": 15,
+          "target": "CameraDX 추가 확대 키 초기값: {0}"
+        },
+        {
+          "index": 17,
+          "target": "CameraDX 추가 축소 키 초기값: {0}"
+        },
+        {
+          "index": 18,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664188,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraOffset",
+      "stock": [
+        "Camera Horizontal offset range is {0} to {1}",
+        "Camera Vertical offset range is {0} to {1}",
+        "up",
+        "Camera max Vertical offset (Up) is {0}",
+        "down",
+        "Camera min Vertical offset (Down) is {0}",
+        "left",
+        "Camera min Horizontal offset (Left) is {0}",
+        "right",
+        "Camera max Horizontal offset (Right) is {0}",
+        "reset",
+        "Camera Horizontal offset range reset: {0} to {1}",
+        "Camera Vertical offset range reset: {0} to {1}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "카메라 수평 오프셋 범위: {0}~{1}"
+        },
+        {
+          "index": 1,
+          "target": "카메라 수직 오프셋 범위: {0}~{1}"
+        },
+        {
+          "index": 3,
+          "target": "카메라 수직 오프셋 상한(위쪽): {0}"
+        },
+        {
+          "index": 5,
+          "target": "카메라 수직 오프셋 하한(아래쪽): {0}"
+        },
+        {
+          "index": 7,
+          "target": "카메라 수평 오프셋 왼쪽 한계: {0}"
+        },
+        {
+          "index": 9,
+          "target": "카메라 수평 오프셋 오른쪽 한계: {0}"
+        },
+        {
+          "index": 11,
+          "target": "카메라 수평 오프셋 범위를 초기화했습니다: {0}~{1}"
+        },
+        {
+          "index": 12,
+          "target": "카메라 수직 오프셋 범위를 초기화했습니다: {0}~{1}"
+        },
+        {
+          "index": 13,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664197,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Effects",
+      "stock": [
+        "No Effect specified!",
+        "Invalid Effect Name: ",
+        "Applying {0} for {1}s at {2} power!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "효과가 지정되지 않았습니다!"
+        },
+        {
+          "index": 1,
+          "target": "잘못된 효과 이름: "
+        },
+        {
+          "index": 2,
+          "target": "효과 {0} 적용 중: 지속 시간 {1}초, 강도 {2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664198,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Scale",
+      "stock": [
+        "No Slider specified!",
+        "save",
+        "Saved current values to your save file!",
+        "reset",
+        "Reloaded values from your save file!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "torso",
+        "chest",
+        "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "size",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Value for {0} is {1:N2}",
+        "Couldn't parse endpoint value!",
+        "Current value for ",
+        " is already outside of scales limits!",
+        "Endpoint value is outside of ",
+        " scales limits!",
+        "{0} scaling from {1:N2} to {2} over {3}s"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "체형 슬라이더가 지정되지 않았습니다!"
+        },
+        {
+          "index": 2,
+          "target": "현재 값을 저장 파일에 기록했습니다!"
+        },
+        {
+          "index": 4,
+          "target": "저장 파일에서 값을 다시 불러왔습니다!"
+        },
+        {
+          "index": 9,
+          "target": "가슴 표시가 꺼져 있습니다! 'torso'/'chest'를 입력하려던 건가요?"
+        },
+        {
+          "index": 12,
+          "target": "가슴 표시가 켜져 있습니다! 'boobs'/'tits'를 입력하려던 건가요?"
+        },
+        {
+          "index": 25,
+          "target": "체형 슬라이더 이름을 인식할 수 없습니다!"
+        },
+        {
+          "index": 26,
+          "target": "{0} 값: {1:N2}"
+        },
+        {
+          "index": 27,
+          "target": "목표 값을 해석할 수 없습니다!"
+        },
+        {
+          "index": 28,
+          "target": "다음 항목의 현재 값이 이미 조절 범위를 벗어났습니다. “"
+        },
+        {
+          "index": 29,
+          "target": "”"
+        },
+        {
+          "index": 30,
+          "target": "다음 항목의 목표 값이 조절 범위를 벗어났습니다. “"
+        },
+        {
+          "index": 31,
+          "target": "”"
+        },
+        {
+          "index": 32,
+          "target": "{0} 조절 중: {1:N2} → {2} ({3}초)"
+        }
+      ]
+    },
+    {
+      "token": 100664199,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Look",
+      "stock": [
+        "No State specified!",
+        "Setting eyes to {0}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "상태가 지정되지 않았습니다!"
+        },
+        {
+          "index": 1,
+          "target": "눈 상태 설정: {0}!"
+        }
+      ]
+    },
+    {
+      "token": 100664200,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Mouth",
+      "stock": [
+        "Opening mouth!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "입을 엽니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664201,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Food",
+      "stock": [
+        "Food level is currently: {0}",
+        "bypass",
+        "BypassFoodCapacity is now {0}",
+        "rate",
+        "FoodDigestRate is now {0}",
+        "cap",
+        "FoodCapacity is now {0}",
+        "Food level is now: {0}",
+        "fatlyss",
+        "Fatlyss Mode is now ",
+        "Off",
+        "On",
+        "!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "현재 포만도: {0}"
+        },
+        {
+          "index": 2,
+          "target": "새 BypassFoodCapacity 값: {0}"
+        },
+        {
+          "index": 4,
+          "target": "새 FoodDigestRate 값: {0}"
+        },
+        {
+          "index": 6,
+          "target": "새 FoodCapacity 값: {0}"
+        },
+        {
+          "index": 7,
+          "target": "변경된 포만도: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Fatlyss 모드: "
+        },
+        {
+          "index": 10,
+          "target": "꺼짐"
+        },
+        {
+          "index": 11,
+          "target": "켜짐"
+        },
+        {
+          "index": 13,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664202,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Blink",
+      "stock": [
+        "BlinkPatch is now off",
+        "BlinkPatch is now on",
+        "on",
+        "BlinkPatch is now on",
+        "off",
+        "BlinkPatch is now off",
+        "reset",
+        "BlinkPercent set to default (30)",
+        "BlinkPercent is now {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "BlinkPatch가 꺼졌습니다"
+        },
+        {
+          "index": 1,
+          "target": "BlinkPatch가 켜졌습니다"
+        },
+        {
+          "index": 3,
+          "target": "BlinkPatch가 켜졌습니다"
+        },
+        {
+          "index": 5,
+          "target": "BlinkPatch가 꺼졌습니다"
+        },
+        {
+          "index": 7,
+          "target": "BlinkPercent를 기본값(30)으로 되돌렸습니다"
+        },
+        {
+          "index": 8,
+          "target": "새 BlinkPercent 값: {0}"
+        },
+        {
+          "index": 9,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664203,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Unstuck",
+      "stock": [
+        "Nudged you slightly."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "캐릭터를 조금 밀었습니다."
+        }
+      ]
+    },
+    {
+      "token": 100664204,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Call",
+      "stock": [
+        "Called HB Phone",
+        "_npc_",
+        "HB",
+        "HB",
+        "Based",
+        "Based",
+        "Portal",
+        "WorldPortal",
+        "World Portal",
+        "portal",
+        "Torta",
+        "Fisher",
+        "_npc_fisher",
+        "Torta",
+        "Vanity",
+        "Mirror",
+        "VanityMirror",
+        "Vanity Mirror",
+        "_npc_vanityMirror",
+        "Vanity",
+        "Frankie",
+        "_npc_sallyWorker_frankie_01",
+        "Craig",
+        "_npc_sallyWorker_craig",
+        "Trip",
+        "_npc_dyeMerchant",
+        "Mad Statue",
+        "MadStatue",
+        "_npc_madStatue",
+        "Ammagon",
+        "Porky",
+        "_npc_ammagon",
+        "Contact unavailable!",
+        "Index was out of range, using #0!",
+        "{0}",
+        "Called {0} (Skipped to branch #{1})",
+        "Called "
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Homebrewery 전화를 열었습니다"
+        },
+        {
+          "index": 32,
+          "target": "연락할 수 없는 대상입니다!"
+        },
+        {
+          "index": 33,
+          "target": "번호가 범위를 벗어났습니다. 0번을 사용합니다!"
+        },
+        {
+          "index": 35,
+          "target": "연락한 대상: {0} (대화 분기 {1}번으로 건너뜀)"
+        },
+        {
+          "index": 36,
+          "target": "연락한 대상: "
+        }
+      ]
+    },
+    {
+      "token": 100664205,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CallWorldPortal",
+      "stock": [
+        "_entity_worldPortal",
+        "World Portal unavailable!",
+        "Called World Portal"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "세계 차원문을 사용할 수 없습니다!"
+        },
+        {
+          "index": 2,
+          "target": "세계 차원문을 열었습니다"
+        }
+      ]
+    },
+    {
+      "token": 100664206,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Wiki",
+      "stock": [
+        "Opening Homebrewery Wiki Homepage!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
+        "commands",
+        "cmd",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands",
+        "effects",
+        "effect",
+        "fx",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List",
+        "guide",
+        "Opening How to make Anything page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything",
+        "item",
+        "items",
+        "Opening All-Items Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have",
+        "armor",
+        "armour",
+        "gear",
+        "clothes",
+        "clothing",
+        "Opening All-Armor Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have",
+        "cape",
+        "capes",
+        "Opening Only-Capes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have",
+        "consumable",
+        "consumables",
+        "food",
+        "Opening Only-Consumables Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have",
+        "dye",
+        "dyes",
+        "Opening Only-Dyes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have",
+        "weapon",
+        "weapons",
+        "Opening Only-Weapons Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have",
+        "Searching wiki for your args!",
+        "https://github.com/search?q=repo%3ACatman-232%2FHomebrewery+",
+        "&type=wikis"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Homebrewery 위키 첫 페이지를 엽니다!"
+        },
+        {
+          "index": 4,
+          "target": "채팅 명령어 페이지를 엽니다!"
+        },
+        {
+          "index": 9,
+          "target": "소모품 효과 목록을 엽니다!"
+        },
+        {
+          "index": 12,
+          "target": "모든 종류의 콘텐츠를 만드는 방법을 안내하는 페이지를 엽니다!"
+        },
+        {
+          "index": 16,
+          "target": "모든 아이템에 공통으로 적용되는 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 23,
+          "target": "모든 방어구의 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 27,
+          "target": "망토 전용 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 32,
+          "target": "소모품 전용 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 36,
+          "target": "염료 전용 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 40,
+          "target": "무기 전용 속성 페이지를 엽니다!"
+        },
+        {
+          "index": 42,
+          "target": "입력한 인수로 위키를 검색합니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664207,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Xyz",
+      "stock": [
+        "Your position is:\nX: {0},\nY: {1},\nZ: {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "현재 위치:\nX: {0},\nY: {1},\nZ: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664208,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "MyLimits",
+      "stock": [
+        "No Slider specified!",
+        "No Race specified!",
+        "byrdle",
+        "bird",
+        "chang",
+        "rat",
+        "imp",
+        "goblin",
+        "gob",
+        "kubold",
+        "kobold",
+        "poon",
+        "pon",
+        "me",
+        "Unrecognised race name!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "torso",
+        "chest",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Your {0} range for {1} is {2}",
+        "No value given!",
+        "min",
+        "Couldn't parse value!",
+        "max",
+        "Couldn't parse value!",
+        "Couldn't parse value!",
+        "Unrecognised subcommand! / Couldn't parse min value!",
+        "Your {0} range for {1} is now {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "체형 슬라이더가 지정되지 않았습니다!"
+        },
+        {
+          "index": 1,
+          "target": "종족이 지정되지 않았습니다!"
+        },
+        {
+          "index": 14,
+          "target": "종족 이름을 인식할 수 없습니다!"
+        },
+        {
+          "index": 32,
+          "target": "체형 슬라이더 이름을 인식할 수 없습니다!"
+        },
+        {
+          "index": 33,
+          "target": "종족 {0}, {1} 조절 범위: {2}"
+        },
+        {
+          "index": 34,
+          "target": "값을 입력하지 않았습니다!"
+        },
+        {
+          "index": 36,
+          "target": "값을 해석할 수 없습니다!"
+        },
+        {
+          "index": 38,
+          "target": "값을 해석할 수 없습니다!"
+        },
+        {
+          "index": 39,
+          "target": "값을 해석할 수 없습니다!"
+        },
+        {
+          "index": 40,
+          "target": "하위 명령어를 인식하지 못했거나 최솟값을 해석할 수 없습니다!"
+        },
+        {
+          "index": 41,
+          "target": "종족 {0}, {1}의 새 조절 범위: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664209,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "TestDye",
+      "stock": [
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "give",
+        "spawn",
+        "drop",
+        "Spawned a TEST Dye!",
+        "hue",
+        "TEST Dye Hue is now: {0:N2}",
+        "sat",
+        "saturation",
+        "TEST Dye Saturation is now: {0:N2}",
+        "bri",
+        "brightness",
+        "TEST Dye Brightness is now: {0:N2}",
+        "con",
+        "contrast",
+        "TEST Dye Contrast is now: {0:N2}",
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "테스트 염료 현재 값: 색조 {0:N2}, 채도 {1:N2}, 밝기 {2:N2}, 대비 {3:N2}"
+        },
+        {
+          "index": 4,
+          "target": "테스트 염료를 생성했습니다!"
+        },
+        {
+          "index": 6,
+          "target": "테스트 염료의 새 색조: {0:N2}"
+        },
+        {
+          "index": 9,
+          "target": "테스트 염료의 새 채도: {0:N2}"
+        },
+        {
+          "index": 12,
+          "target": "테스트 염료의 새 밝기: {0:N2}"
+        },
+        {
+          "index": 15,
+          "target": "테스트 염료의 새 대비: {0:N2}"
+        },
+        {
+          "index": 16,
+          "target": "테스트 염료 현재 값: 색조 {0:N2}, 채도 {1:N2}, 밝기 {2:N2}, 대비 {3:N2}"
+        },
+        {
+          "index": 17,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664210,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogCFG",
+      "stock": [
+        "cmd",
+        "LogCommands in console is now on!",
+        "LogCommands in console is now off!",
+        "LogCommands in console is now off!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "콘솔의 명령어 기록(LogCommands)을 켰습니다!"
+        },
+        {
+          "index": 2,
+          "target": "콘솔의 명령어 기록(LogCommands)을 껐습니다!"
+        },
+        {
+          "index": 3,
+          "target": "콘솔의 명령어 기록(LogCommands)을 껐습니다!"
+        },
+        {
+          "index": 4,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664212,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Freecam",
+      "stock": [
+        "Freecam requires CameraDX to be on!",
+        "Couldn't switch on Freecam!",
+        "Freecam switched ",
+        "off",
+        "on",
+        "!",
+        "lock",
+        "Freecam switched on into Locked Mode!",
+        "Freecam Movement lock switched ",
+        "off",
+        "on",
+        "!",
+        "axis",
+        "Freecam move axis switched to ",
+        "camera",
+        "world",
+        "!",
+        "speed",
+        "Freecam move speed is {0:N2}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "자유 카메라를 사용하려면 CameraDX가 켜져 있어야 합니다!"
+        },
+        {
+          "index": 1,
+          "target": "자유 카메라를 켤 수 없습니다!"
+        },
+        {
+          "index": 2,
+          "target": "자유 카메라: "
+        },
+        {
+          "index": 3,
+          "target": "꺼짐"
+        },
+        {
+          "index": 4,
+          "target": "켜짐"
+        },
+        {
+          "index": 7,
+          "target": "자유 카메라를 위치 고정 모드로 켰습니다!"
+        },
+        {
+          "index": 8,
+          "target": "캐릭터 이동 잠금: "
+        },
+        {
+          "index": 9,
+          "target": "꺼짐"
+        },
+        {
+          "index": 10,
+          "target": "켜짐"
+        },
+        {
+          "index": 13,
+          "target": "자유 카메라 이동 기준 좌표계: "
+        },
+        {
+          "index": 14,
+          "target": "카메라"
+        },
+        {
+          "index": 15,
+          "target": "월드"
+        },
+        {
+          "index": 18,
+          "target": "자유 카메라 이동 속도: {0:N2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664213,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Show",
+      "stock": [
+        "No item to show!",
+        "No matching item found!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "보여줄 아이템이 없습니다!"
+        },
+        {
+          "index": 1,
+          "target": "일치하는 아이템을 찾지 못했습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664216,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Fog",
+      "stock": [
+        "NoFog is now ",
+        "off",
+        "on",
+        "!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "안개 제거 모드(NoFog): "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        }
+      ]
+    },
+    {
+      "token": 100664217,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Time",
+      "stock": [
+        "Cannot use this command as a client!",
+        "No argument given!",
+        "stop",
+        "freeze",
+        "pause",
+        "Time has stopped!",
+        "ZA WARUDO! Toki yo tomare!",
+        "go",
+        "resume",
+        "start",
+        "Time has resumed!",
+        "...Soshite toki wa ugokidasu.",
+        "morning",
+        "Time set to Sunrise (6am)!",
+        "day",
+        "Time set to Midday (12pm)!",
+        "evening",
+        "Time set to Sunset (8pm)!",
+        "night",
+        "Time set to Midnight (0am/12am)!",
+        "am",
+        "Time set to {0}am!",
+        "Argument not recognised!",
+        "pm",
+        "Time set to {0}pm!",
+        "Argument not recognised!",
+        "am",
+        "pm",
+        "Time set to {0}{1}!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "이 명령어는 호스트 또는 싱글 플레이에서만 사용할 수 있습니다!"
+        },
+        {
+          "index": 1,
+          "target": "인수를 입력하지 않았습니다!"
+        },
+        {
+          "index": 5,
+          "target": "시간이 멈췄습니다!"
+        },
+        {
+          "index": 6,
+          "target": "더 월드! 시간이여, 멈춰라!"
+        },
+        {
+          "index": 10,
+          "target": "시간이 다시 흐르기 시작했습니다!"
+        },
+        {
+          "index": 11,
+          "target": "…그리고 시간은 다시 흐른다."
+        },
+        {
+          "index": 13,
+          "target": "시간을 일출(6:00)로 설정했습니다!"
+        },
+        {
+          "index": 15,
+          "target": "시간을 정오(12:00)로 설정했습니다!"
+        },
+        {
+          "index": 17,
+          "target": "시간을 일몰(20:00)로 설정했습니다!"
+        },
+        {
+          "index": 19,
+          "target": "시간을 자정(0:00)으로 설정했습니다!"
+        },
+        {
+          "index": 21,
+          "target": "설정된 시간: {0} am!"
+        },
+        {
+          "index": 22,
+          "target": "인수를 인식할 수 없습니다!"
+        },
+        {
+          "index": 24,
+          "target": "설정된 시간: {0} pm!"
+        },
+        {
+          "index": 25,
+          "target": "인수를 인식할 수 없습니다!"
+        },
+        {
+          "index": 28,
+          "target": "설정된 시간: {0} {1}!"
+        },
+        {
+          "index": 29,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664218,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "JiggleSettings",
+      "stock": [
+        "Custom Jiggle is now ",
+        "off",
+        "on",
+        "!",
+        "reload",
+        "Reloaded JiggleSettings.cfg file!",
+        "Unrecognised body part name!",
+        "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "Failed to get a ConfigEntry!",
+        "Unrecognised property name!",
+        "{0}: {1}: {2:N2}",
+        "Failed to get the ConfigEntry!",
+        "{0}: {1}: {2:N2} => {3:N2}",
+        "Failed to get the ConfigEntry!",
+        "Couldn't parse value!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "커스텀 흔들림: "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        },
+        {
+          "index": 5,
+          "target": "JiggleSettings.cfg 파일을 다시 불러왔습니다!"
+        },
+        {
+          "index": 6,
+          "target": "신체 부위 이름을 인식할 수 없습니다!"
+        },
+        {
+          "index": 7,
+          "target": "{0}: 강성 {1:N2}, 탄성 {2:N2}, 감쇠 {3:N2}, 관성 {4:N2}"
+        },
+        {
+          "index": 8,
+          "target": "설정 항목(ConfigEntry)을 가져올 수 없습니다!"
+        },
+        {
+          "index": 9,
+          "target": "속성 이름을 인식할 수 없습니다!"
+        },
+        {
+          "index": 11,
+          "target": "해당 설정 항목(ConfigEntry)을 가져올 수 없습니다!"
+        },
+        {
+          "index": 13,
+          "target": "해당 설정 항목(ConfigEntry)을 가져올 수 없습니다!"
+        },
+        {
+          "index": 14,
+          "target": "값을 해석할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664219,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Weather",
+      "stock": [
+        "Cannot use this command as a client!",
+        "This map does not have Weather!",
+        "Toggled Weather ",
+        "Off",
+        "On",
+        " (Cycle ",
+        "running",
+        "stopped",
+        ")",
+        "on",
+        "Weather forced on (Cycle stopped)",
+        "off",
+        "Weather forced off (Cycle stopped)",
+        "reset",
+        "Weather cycle resumed",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "이 명령어는 호스트 또는 싱글 플레이에서만 사용할 수 있습니다!"
+        },
+        {
+          "index": 1,
+          "target": "이 맵에는 날씨 효과가 없습니다!"
+        },
+        {
+          "index": 2,
+          "target": "날씨 효과: "
+        },
+        {
+          "index": 3,
+          "target": "꺼짐"
+        },
+        {
+          "index": 4,
+          "target": "켜짐"
+        },
+        {
+          "index": 5,
+          "target": " (주기: "
+        },
+        {
+          "index": 6,
+          "target": "진행 중"
+        },
+        {
+          "index": 7,
+          "target": "정지"
+        },
+        {
+          "index": 10,
+          "target": "날씨 효과를 강제로 켰습니다(주기 정지)"
+        },
+        {
+          "index": 12,
+          "target": "날씨 효과를 강제로 껐습니다(주기 정지)"
+        },
+        {
+          "index": 14,
+          "target": "날씨 주기를 다시 시작했습니다"
+        },
+        {
+          "index": 15,
+          "target": "인수를 인식할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664220,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CapeTailMode",
+      "stock": [
+        "TailMode is currently: {0}",
+        "Argument not recognised!",
+        "cape",
+        "up",
+        "down",
+        "TailMode set to: {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "현재 꼬리 모드(TailMode): {0}"
+        },
+        {
+          "index": 1,
+          "target": "인수를 인식할 수 없습니다!"
+        },
+        {
+          "index": 5,
+          "target": "새 꼬리 모드(TailMode): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 머리 중심 회전: "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 캐릭터 항상 표시: "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 충돌 무시: "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 줌 거리 범위를 초기화했습니다(0.6~60)"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX 줌 간격과 속도를 초기화했습니다(35.5 및 65.5)"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX의 캐릭터 항상 표시, 머리 중심 회전, 충돌 무시를 껐습니다"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX의 새 최소 줌 거리: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX의 새 최대 줌 거리: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 줌 거리: 최소 {0}, 최대 {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX의 새 줌 간격: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX의 새 줌 속도: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "원거리 클리핑 평면 덮어쓰기(OverrideFarClipPlane): "
+        },
+        {
+          "index": 1,
+          "target": "꺼짐"
+        },
+        {
+          "index": 2,
+          "target": "켜짐"
+        },
+        {
+          "index": 4,
+          "target": "원거리 클리핑 평면 거리(FarClipPlane): {0}"
+        },
+        {
+          "index": 5,
+          "target": "새 원거리 클리핑 평면 거리(FarClipPlane): {0}"
+        },
+        {
+          "index": 6,
+          "target": "값을 해석할 수 없습니다!"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel: -1 (기록 끄기)"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel: 0 (모두)"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel: 1 (디버그, 메시지, 경고, 오류)"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel: 2 (메시지, 경고, 오류)"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel: 3 (경고, 오류)"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel: 4 (오류만)"
+        }
+      ]
+    }
+  ]
+}
