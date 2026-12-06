@@ -1,0 +1,4912 @@
+{
+  "locale": "zh-TW-vnrevival",
+  "version": "4.7.13",
+  "sha256": "bcc311c618c7e86ccd9f8c2b45b3c31303c29dd54e9a4f0292a98a5e0b1108d0",
+  "mvid": "a14e752d-a254-442d-bed1-e6b1ddc07037",
+  "pack": "Catman-Homebrewery",
+  "items": [
+    {
+      "id": "Cape/Catman_OhYeahCapesExist",
+      "sha256": "222c6fa370d08f3800fb07c4d957b40b3ebc1d993dd70cd7be00d550cf2bbc8e",
+      "name": "Just a cape",
+      "description": "Yeah it's just a cape, I don't see what the big deal is...",
+      "targetName": "就一件披風",
+      "targetDescription": "對啊，就一件披風，有什麼好大驚小怪的……"
+    },
+    {
+      "id": "Cape/Catman_WingsCape",
+      "sha256": "fcdca754cb3147ba2c630be85a50656d80e0f259ba8ac570b2977a69a626a288",
+      "name": "Wings (Very Serious)",
+      "description": "Take these broken wings and learn to fly again...\nIcon by Remedy.",
+      "targetName": "翅膀（超認真）",
+      "targetDescription": "帶上這雙折斷的翅膀，重新學會飛翔……\n圖示：Remedy。"
+    },
+    {
+      "id": "Cape/DyableCape",
+      "sha256": "001a1b80ce32de0bb423becd85237a7c4c8de0c55038e8bad526d6c243d46b25",
+      "name": "Cape (Dyable)",
+      "description": "You can Dye this cape.",
+      "targetName": "披風（可染色）",
+      "targetDescription": "這件披風可以染色。"
+    },
+    {
+      "id": "Cape/Kiruex_KeepYourTailDown",
+      "sha256": "bfa5773b9553d5dcff45f836aebd1887bf969e6888c45aca817d181d10be4f41",
+      "name": "Invisible Weight",
+      "description": "Don't lift your tail to strangers.\nContributed by Kiruex.",
+      "targetName": "隱形重物",
+      "targetDescription": "別對陌生人翹尾巴。\n由 Kiruex 提供。"
+    },
+    {
+      "id": "Cape/SaucyGoblin_LeashCape",
+      "sha256": "f9440dbfd5adb1a475756f9eef937c5cf27914306461aafd210e11c24f3b8fe2",
+      "name": "Chain Leash",
+      "description": "For when you need to stop the Tank from running off ahead and pulling most of the dungeon by themselves.\nCreated by SaucyGoblin",
+      "targetName": "鏈條牽引繩",
+      "targetDescription": "專門用來攔住衝在前面的坦克，免得一個人就引來大半座地城的怪。\n製作：SaucyGoblin"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_CollarExample",
+      "sha256": "e61a75eba7d4ed53f9d70c2a3fe4632dfa4f8bc9243b2f37896e68b1ca912774",
+      "name": "Good Puppy Collar",
+      "description": "Just an example really, but I'm sure someone will really enjoy this.\nMesh by SaucyGoblin, Texture by Cowpy, Icon by Remedy.",
+      "targetName": "乖狗狗項圈",
+      "targetDescription": "其實只是拿來示範，不過一定有人超愛。\n模型：SaucyGoblin，貼圖：Cowpy，圖示：Remedy。"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChest",
+      "sha256": "5ce5f8c7885f8c1f8de129bdb69d30e84590406ce13d3dfe7e8887863645dd07",
+      "name": "Meat's 'Chestplate'",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat 的「胸甲」",
+      "targetDescription": "讓你成為敵人的目標，把原本會打在隊友身上的傷害引到自己身上。\n製作：SaucyGoblin。"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChestAlt",
+      "sha256": "ae693aabfd4d800e1654f4591e919a74ab622c46d191810d50127ff8cf8d81f5",
+      "name": "Meat's 'Chestplate' (Alt)",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat 的「胸甲」（變體）",
+      "targetDescription": "讓你成為敵人的目標，把原本會打在隊友身上的傷害引到自己身上。\n製作：SaucyGoblin。"
+    },
+    {
+      "id": "Consumable/500Ciggies",
+      "sha256": "44570066fd93c7ba4dc654f7c84846926c23acce0d1b12a0124b5c3211084c74",
+      "name": "Five Hundred Cigarettes",
+      "description": "Smoking Kills... and this will do it 500 times faster! 'It is not food!'\n(Thanks to Remedy for the icon)",
+      "targetName": "五百根香菸",
+      "targetDescription": "抽菸會死人……這些菸能讓你死得快五百倍！「這不是食物！」\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/99pFlake",
+      "sha256": "c715d143aa8525e6cc0cfc6bf2fbf981dcf7fa0e28ffa1c634a22a361d3feee3",
+      "name": "99p Flake",
+      "description": "The epitome of ice cream van offerings. Doesn't cost 99p though.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "99 便士 Flake 冰淇淋",
+      "targetDescription": "冰淇淋餐車的經典款。不過它並不是賣 99 便士。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/AirCone",
+      "sha256": "999eb6ddc82f8348da81012eef9f6deb7aaf62dca1b1d7b9c38b21dd89dbe1eb",
+      "name": "Air Ice Cream Cone",
+      "description": "Fat free, lactose free, hopefully gluten free too.\n(Thanks to Remedy for the icon)",
+      "targetName": "空氣冰淇淋甜筒",
+      "targetDescription": "零脂肪，零乳糖，希望也不含麩質。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/AirSS",
+      "sha256": "7899ae610c91151ed2af64bc0d52af8145914c5d40b7e8408b728b65ac1da497",
+      "name": "Empty Softserve Cone",
+      "description": "'Sorry, the ice cream machine's broken.'\nMmm, tastes like cardboard!\n(Thanks to Remedy for the icon)",
+      "targetName": "霜淇淋空甜筒",
+      "targetDescription": "「不好意思，冰淇淋機壞了。」\n嗯，紙板味！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/BoiledPearlpeas",
+      "sha256": "0e2c251c68bd7102725e253e1afcbe4ec85aa90f6830d1871ec43b48bf7443e6",
+      "name": "Boiled Pearlpeas",
+      "description": "A bowl of rather bland boiled Pearlpeas.\n(Created by Remedy)",
+      "targetName": "水煮珍珠豌豆",
+      "targetDescription": "一碗淡而無味的水煮珍珠豌豆。\n（Remedy 製作）"
+    },
+    {
+      "id": "Consumable/BoneHurtingJuice",
+      "sha256": "f7779a6015471f2adb9d0aab5848590359c3733be20d88e10c9166adb844332c",
+      "name": "Bone Hurting Juice",
+      "description": "Oof! Owie! Ouch! My bones!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "骨頭痛果汁",
+      "targetDescription": "嗚！哎唷！好痛！我的骨頭！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/CanofWhoopass",
+      "sha256": "9b9d715a4c59ac24205959b44e888b782a7aaa49086290ec37f151085110c612",
+      "name": "Can of Whoop Ass",
+      "description": "You do not want to open it!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "揍人罐頭",
+      "targetDescription": "你絕對不想打開它！\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChilliPepper",
+      "sha256": "1377764b0124eed5823ff6f94fb6ab25daad6adda9204564fa928e9d9b63dae7",
+      "name": "Chilli Pepper",
+      "description": "Hotter than a summer's day in hell!\n(Thanks to Remedy for the icon)",
+      "targetName": "辣椒",
+      "targetDescription": "比地獄的夏天還火辣！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoChipCone",
+      "sha256": "98bc3546aeb265374f3c7cc72929ebdfb92bc286ff0365d0f31dc2b3c79240be",
+      "name": "Choc Chip Ice Cream Cone",
+      "description": "Can't have too much of a good thing, so here's chocolate in your chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力碎片冰淇淋甜筒",
+      "targetDescription": "好東西怎麼會嫌多？你的巧克力裡再加一點巧克力。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoCone",
+      "sha256": "a81a43fb0aba62b85a0bbe841297b0b210e553f5c52c5fb3165c49f05de384b9",
+      "name": "Chocolate Ice Cream Cone",
+      "description": "Made with real chocolate, as opposed to unreal chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力冰淇淋甜筒",
+      "targetDescription": "用真正的巧克力做的，可不是什麼假巧克力。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoFla",
+      "sha256": "cbc7c6449609aff9f22e470881131d876c78f912d6c943e1ca571886fcd42981",
+      "name": "Choc Softserve w/ Flake",
+      "description": "You can't get enough chocolate, can you?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力霜淇淋配 Flake",
+      "targetDescription": "巧克力怎麼吃都不過癮，對吧？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoFlaSpr",
+      "sha256": "625da8d2e24e267e023f58fc8e0855c09148d8406be22c001d2d92d4bb01cf8b",
+      "name": "Choc w/ Flake & Sprinkles",
+      "description": "Not chocolate sprinkles for the clean sweep, but who's complaining?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力霜淇淋配 Flake 和糖粒",
+      "targetDescription": "要是糖粒也是巧克力口味，就全套都是巧克力了。不過誰會抱怨呢？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoSS",
+      "sha256": "8280daf1785e9f537b8f07e4f25adc5d1eef6ad51ebda337757d776bf11c1e80",
+      "name": "Chocolate Softserve",
+      "description": "Artificially flavoured chocolate still tastes great somehow.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力霜淇淋",
+      "targetDescription": "說來也怪，用人工香料調出的巧克力味居然也挺好吃。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoSSSpr",
+      "sha256": "cb9e2db804685dc1a72953cea97620801e726e7aa834daf51ea9b81c7c4c80f8",
+      "name": "Choc Softserve w/ Sprinkles",
+      "description": "Chocolate with sprinkles?!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力霜淇淋配糖粒",
+      "targetDescription": "巧克力還加糖粒？！\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/ChoccyMilk",
+      "sha256": "82624fd887a4764e9e0952c155c59875a832150e755173ad177f9d1f08753d95",
+      "name": "Here, some choccy milk",
+      "description": "because your epic\n(Thanks to Remedy for the icon)",
+      "targetName": "來，喝點巧克力牛奶",
+      "targetDescription": "因為你超讚ㄚ\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/Croissant",
+      "sha256": "05c4feafdbae22143613fd67a0ddf907c9d0d3e2c8b5a716e67084d287b3955e",
+      "name": "Croissant (Food)",
+      "description": "Easier to just eat it than try to explain how to pronounce it.\n(Thanks to Remedy for the icon)",
+      "targetName": "可頌（食物）",
+      "targetDescription": "還是直接吃掉比較簡單，不用費工解釋名字怎麼念。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DanceFever",
+      "sha256": "dd36a5ebe358afd7dc6106192ae6477d8dde15c20c52193b5fb265f5c64228a6",
+      "name": "Dance Fever",
+      "description": "You won't be able to control your feet!\n(Thanks to Remedy for the icon)",
+      "targetName": "舞蹈狂熱",
+      "targetDescription": "你的腳會不聽使喚！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DogBiscuit",
+      "sha256": "49069a0b7908be2ab67dcdc01f1948d1f3d5c26ce6b7c215d12fbd24e21397a1",
+      "name": "Dog Biscuit",
+      "description": "Their actual name is trademarked by some meddlesome kids.\n(Thanks to Remedy for the icon)",
+      "targetName": "狗餅乾",
+      "targetDescription": "它原本的名字被幾個愛管閒事的小鬼註冊成商標了。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/Donut",
+      "sha256": "ded29d5dd5f0b36fda5f171005c70d925a4cf691ea6f4497c77c10925665e7bf",
+      "name": "Ring Donut",
+      "description": "Mysterious sugar bagel.\n(Thanks to Remedy for the icon)",
+      "targetName": "環形甜甜圈",
+      "targetDescription": "一個神秘的糖霜貝果。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutBB",
+      "sha256": "34ae526b22535151d5248c3d74b1cf1b29d7c9bd33a0bb44fe36893806ff29cc",
+      "name": "Blueberry Glazed Donut",
+      "description": "Fortunately, the blueberry flavouring won't turn you into one.\n(Thanks to Remedy for the icon)",
+      "targetName": "藍莓糖霜甜甜圈",
+      "targetDescription": "還好，藍莓香料不會真把你變成藍莓。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutChoc",
+      "sha256": "0b2a418d056f8f002f292908b8f2510641901934696379921fd5e18a2895ecff",
+      "name": "Choc Glazed Ring Donut",
+      "description": "A bit of chocolate improves almost everything.\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力糖霜環形甜甜圈",
+      "targetDescription": "幾乎什麼東西加一點巧克力都能變好吃。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutChocS",
+      "sha256": "531ad0513f2fd51e5b6038b34ac50fa7c45d1b0e4e557d02f65f814efcf49a45",
+      "name": "Choc Glazed Donut w/ Sprinkles",
+      "description": "Decorated haphazardly with colourful sprinkles.\n(Thanks to Remedy for the icon)",
+      "targetName": "巧克力糖霜甜甜圈配糖粒",
+      "targetDescription": "彩色糖粒撒得亂七八糟。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutJamRing",
+      "sha256": "33b97d7af7ac512eef564d77106a652fde167584460f9712a73519a705ebca1d",
+      "name": "Jelly-filled Ring Donut",
+      "description": "Somehow they found the space to fill this ring donut, maybe if you're lucky you'll taste a bit of that filling.\n(Thanks to Remedy for the icon)",
+      "targetName": "果醬夾心環形甜甜圈",
+      "targetDescription": "不知道他們怎麼在這個有洞的甜甜圈裡塞進了餡料。運氣好還吃得到一點果醬。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutJellyFilled",
+      "sha256": "410570b7a642e84ee8bd4eb95d28a23d7ffb1bec58571caf0f31826c7919637f",
+      "name": "Jelly-filled Donut",
+      "description": "These Donuts are great! Jelly-Filled are my favorite! Nothing beats a Jelly-Filled Donut!\n(Thanks to Remedy for the icon)",
+      "targetName": "果醬夾心甜甜圈",
+      "targetDescription": "這些甜甜圈真好吃！我最愛果醬夾心的！沒有什麼比果醬夾心甜甜圈更棒！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/DonutLemon",
+      "sha256": "46bcf7258d9f1b4e0399268c0ad9b8d7451d637c42be4c74926ad5617de9d297",
+      "name": "Lemon Glazed Donut",
+      "description": "Far more convenient than a Lemon Drizzle Cake.\n(Thanks to Remedy for the icon)",
+      "targetName": "檸檬糖霜甜甜圈",
+      "targetDescription": "比澆檸檬糖漿的蛋糕方便多了。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/Enderios",
+      "sha256": "884f027c841410a6232bf118b52f4ee8a48aaf13bfb4150efd16fd1e62921eb0",
+      "name": "Enderios",
+      "description": "253g of sugar, 53g of fat, and 394g of Ender dust. Part of a complete nutritious breakfast!\n(Created by Remedy)",
+      "targetName": "終界圈圈",
+      "targetDescription": "253 克糖、53 克脂肪，還有 394 克終界粉。營養早餐不可或缺的一部分！\n（Remedy 製作）"
+    },
+    {
+      "id": "Consumable/FizzyLiftingDrink",
+      "sha256": "1c1e4cb7a9caebd4989bec0cda6ac79991fa964b4558f72b93e1572ae8b84a8d",
+      "name": "Flutter Fizz Pop",
+      "description": "Acquired from a 'Billy Bonka Inc.' factory. Warning: Don't jump!\n(Thanks to Remedy for the icon)",
+      "targetName": "飄飄汽水",
+      "targetDescription": "來自「比利‧邦卡公司」的工廠。警告：請勿跳躍！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/FizzyStatic",
+      "sha256": "502bb661d5ec7e22c43d89fe45e9509d8acc4861a4a12c5b184e09255d38c402",
+      "name": "Large Fizzy Static",
+      "description": "You can't remember what this tastes like.\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "大杯靜電汽水",
+      "targetDescription": "你想不起它是什麼味道。\n喝完只會覺得心裡空蕩蕩的。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/HairWashDye",
+      "sha256": "32f15b61973a39aec88799d06585b85b7dccf0e303d39b3de6aff540da513094",
+      "name": "Hair Dye Remover",
+      "description": "Only removes the dye, not the hair along with it.\n(Thanks to Remedy for the icon)",
+      "targetName": "染髮去色劑",
+      "targetDescription": "只洗掉染料，不會連頭髮一起洗掉。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/HotDrink",
+      "sha256": "42930d349e6a20a5417180f85883d0007a939b132689a50581b59778cd5c6c5e",
+      "name": "Mug of Drink (Hot)",
+      "description": "I can't tell if it's coffee, hot chocolate, or black tea, but it's definitely Hot!\n(Thanks to Tea for the icon)",
+      "targetName": "一馬克杯熱飲",
+      "targetDescription": "分不出來是咖啡、熱巧克力還是紅茶，反正燙得很！\n（感謝 Tea 提供圖示）"
+    },
+    {
+      "id": "Consumable/LazyTownCone",
+      "sha256": "9c31c578f6cd0c8d9a07291e4a288d166dc79b1dd344bd1e2d2c79f921fbf686",
+      "name": "An Ice Cream about... this high!",
+      "description": "'What do I owe you?' 'Nothing! It's for free!'\n'HEY! ROBBIE ROTTEN?!'\n(Thanks to Remedy for the icon)",
+      "targetName": "冰淇淋大概……這麼高！",
+      "targetDescription": "「多少錢？」「不用錢！免費的！」\n「喂！Robbie Rotten？！」\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/MinChipCone",
+      "sha256": "147957f6982ae482856a12aea310959e00eaa29ae9969f9fb81e206febeb13e9",
+      "name": "Mint Choc Chip Ice Cream Cone",
+      "description": "Whoever thought of putting chocolate chips with mint ice cream was clearly a genius.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "薄荷巧克力碎片冰淇淋甜筒",
+      "targetDescription": "想到在薄荷冰淇淋加巧克力碎片的人一定是天才。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/MinCone",
+      "sha256": "1360ec405cd1094c40de20c4de88dade504660b80f74fcf6240b1d82c43bb85c",
+      "name": "Mint Ice Cream Cone",
+      "description": "Minty Fresh! Not good for sensitive teeth.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "薄荷冰淇淋甜筒",
+      "targetDescription": "清涼薄荷！牙齒敏感可別亂試。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/Mjolk",
+      "sha256": "2afa4b02bed4710bec8aba31b139b075bff79d02d666ec1738676ef54989dae3",
+      "name": "Bottle of Milk",
+      "description": "Fresh whole milk. Locally sourced.\n(Thanks to Tea for the icon)",
+      "targetName": "一瓶牛奶",
+      "targetDescription": "在地出產的全脂鮮奶。\n（感謝 Tea 提供圖示）"
+    },
+    {
+      "id": "Consumable/MjolkMega",
+      "sha256": "08fc267b365f42811e0ef8fbd6b726747a0cf8a9d5c4e4b325286dc55a2c9cc6",
+      "name": "Prize-winning Milk",
+      "description": "Contains all the nutrition you need to grow big.\n(Thanks to Remedy for the icon)",
+      "targetName": "得獎牛奶",
+      "targetDescription": "長高長壯所需的營養，這裡全都有。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/MoonChews",
+      "sha256": "b1b7591dd02aa0364fb6d1d2298a206c848786c4ad3c77844dff2defbf58c961",
+      "name": "Moon Chews",
+      "description": "Fortunately they don't actually taste like the moon, that would be far too cheesy.\n(Thanks to Remedy for the icon)",
+      "targetName": "月亮軟糖",
+      "targetDescription": "還好吃起來不像真的月亮。不然起司味也太重，笑話也太冷了。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/NeoSS",
+      "sha256": "9a1843902f2cdd85f92310a348fc510c9c4b9d40b569144fd426531515de8224",
+      "name": "Neopolitan Softserve",
+      "description": "Indecisive? Greedy? Nah, you just want a piece of ALL of the action!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "拿坡里三色霜淇淋",
+      "targetDescription": "拿不定主意？太貪心？才不是，你只想每樣都來一點！\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/NeoSSFla",
+      "sha256": "60d8dea829421b5d6c69038d58f077417fcf4e65401c43aa42f2e09b9edf06fc",
+      "name": "Neop w/ Flake",
+      "description": "Featuring the most mixed up tasting piece of chocolate you've had for a while.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "拿坡里三色霜淇淋配 Flake",
+      "targetDescription": "再插上一塊巧克力，味道比你最近吃過的任何一塊都更難形容。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/NeoSSSpr",
+      "sha256": "a6868823e726ee0c220033e783fe173174d6abfeafc395aaf357f0b72a0a7b97",
+      "name": "Neop w/ Sprinkles",
+      "description": "This neopolitan softserve is about as colourful as it gets.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "拿坡里三色霜淇淋配糖粒",
+      "targetDescription": "這款拿坡里三色霜淇淋的顏色已經多到不能再多了。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/NeoSSSprFla",
+      "sha256": "3478634e9658710317b865bc45d5992f0d6e7f286af5277c9c9e3be0d9e44b61",
+      "name": "Neopolitan Deluxe",
+      "description": "Absolutely everything? I bet that would cost a pretty penny.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "豪華拿坡里三色霜淇淋",
+      "targetDescription": "什麼配料都加？那肯定得花一大筆錢。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/NitroCoffee",
+      "sha256": "b7db6eeb1d517306dc3f6e0455b71c67da8b51d3663c0b7eef593e518f3f0021",
+      "name": "Mug of Nitro Coffee",
+      "description": "Gives you a short turbo boost!\n(Thanks to Remedy for the icon)",
+      "targetName": "一馬克杯氮氣咖啡",
+      "targetDescription": "短暫給你一股渦輪推力！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/Objection",
+      "sha256": "92ca6e7b2caee53f0b19c4018f453ce230d226c14b8364a92fdc05bbe164b168",
+      "name": "Objection!",
+      "description": "Interject with style!",
+      "targetName": "異議！",
+      "targetDescription": "帥氣地打斷別人！"
+    },
+    {
+      "id": "Consumable/PisChipCone",
+      "sha256": "f29a7ed650318b1c9343b0a4f787c76a884dea17750a664892673a49ee0a8d41",
+      "name": "Pistachio Choc Chip Ice Cream Cone",
+      "description": "A lot of things are better with chocolate chips added to them, and this is no exception.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "開心果巧克力碎片冰淇淋甜筒",
+      "targetDescription": "許多東西加了巧克力碎片都更好吃，這款也不例外。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/PisCone",
+      "sha256": "267664873b71e06991d49caa2bf99207b8a1f9464f4f725ef62b191d1ac98650",
+      "name": "Pistachio Ice Cream Cone",
+      "description": "Apparently a species called 'Americans' love this green, nutty flavour.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "開心果冰淇淋甜筒",
+      "targetDescription": "據說有個叫「美國人」的物種很愛這種綠色的堅果口味。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/PizzaSlice",
+      "sha256": "28bf360760929ed021da83eef9f4442c4d6fd8ed1764fc5eeaee262fd8fc5232",
+      "name": "A slice of takeaway Pizza",
+      "description": "The magical nature of this pizza allows it to have pineapple on it, but only if you want it to.\n(Thanks to Tea for the icon)",
+      "targetName": "一片外帶比薩",
+      "targetDescription": "這片比薩有魔法。只要你想，它上頭就會出現鳳梨。\n（感謝 Tea 提供圖示）"
+    },
+    {
+      "id": "Consumable/RainbowFurDye",
+      "sha256": "edcf851457801a4c87a592d5893873be29dbe9bfc7823eb867185fec0d8f194c",
+      "name": "Kae's Rainbow Fur Dye",
+      "description": "Does this make your fur invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae 的彩虹毛皮染料",
+      "targetDescription": "能讓你的毛皮刀槍不入？我可不想伸手試！\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "Consumable/RainbowHairDye",
+      "sha256": "0990e464e312ecbb086228be6e5e2c234dbcb39bba0412c215376c28531ea27b",
+      "name": "Kae's Rainbow Hair Dye",
+      "description": "Does this make your hair invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae 的彩虹頭髮染料",
+      "targetDescription": "能讓你的頭髮刀槍不入？我可不想伸手試！\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "Consumable/RainbowMiscDye",
+      "sha256": "fa48f065ba62aa75068377c46f57356d274c7ac1732d899650db2552fe070b71",
+      "name": "Kae's Rainbow Misc Dye",
+      "description": "Does this make your misc parts invincible? I'm not touching them to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Kae 的彩虹雜項染料",
+      "targetDescription": "能讓你身上其他部位刀槍不入？我可不想碰它們來驗證！\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "Consumable/RockCake",
+      "sha256": "66cd0d5b87df9c2bd0895884098de634614c44d85fadad740091a854396e41b5",
+      "name": "Dwarven Rock Cake",
+      "description": "Ouch! Only for dwarf consumption.\n(Created by SaucyGoblin)",
+      "targetName": "矮人岩石蛋糕",
+      "targetDescription": "哎唷！只有矮人能吃。\n（SaucyGoblin 製作）"
+    },
+    {
+      "id": "Consumable/ShrbCone",
+      "sha256": "c1c13b6b16c163d43bb524617aad39eb76378a978f5c9449058c6d3588375ff4",
+      "name": "Sherbet Ice Cream Cone",
+      "description": "What's with that sour look on your face?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "水果雪酪甜筒",
+      "targetDescription": "怎麼一副酸溜溜的表情？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/SlipOverBackwards",
+      "sha256": "3a403c7c3360036687cd46098c68466e0d68846bab480792dbcb54b287cf1d89",
+      "name": "Wet Floor Sign (Slip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "小心地滑警示牌（滑倒）",
+      "targetDescription": "你遇過責任不在你身上的意外嗎？\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/SlipOverForwards",
+      "sha256": "2f8bc781b77a411db819fa2323d4c64fbf2ddb172ca57527a70d289ee03868d6",
+      "name": "Wet Floor Sign (Trip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "小心地滑警示牌（絆倒）",
+      "targetDescription": "你遇過責任不在你身上的意外嗎？\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/SmokeBomb",
+      "sha256": "87ddded17f8ba4d346f551610ac7ac0db2e4f75b8e246b5633c308090e305f83",
+      "name": "Smoke Bomb",
+      "description": "The perfect getaway tool!\n(Thanks to Remedy for the icon)",
+      "targetName": "煙霧彈",
+      "targetDescription": "想開溜，這個最好用！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/SpinTheBottle",
+      "sha256": "ed2c90b56e9e59aa091d1431ef6e3422202e4a492a091221b2aa364464d0d6eb",
+      "name": "Bottle of Spin",
+      "description": "Made of daring truths and truthful dares.\n(Thanks to Remedy for the icon)",
+      "targetName": "轉轉瓶",
+      "targetDescription": "用大膽的真心話和貨真價實的大冒險製成。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/SpringLatte",
+      "sha256": "3850a651838fe74f3450fec03d3309aaada52138ec83e83caf26ea66f183bc5e",
+      "name": "Spring Latte",
+      "description": "Very briefly puts a big spring in your step, mind the ceiling!\n(Thanks to Remedy for the icon)",
+      "targetName": "蹦跳拿鐵",
+      "targetDescription": "有那麼一小段時間，你一步就能蹦得很高。小心天花板！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraChipCone",
+      "sha256": "b87022502ad89660f940f1f91c8085cf23108fa2a8052970e61dbf9bfd33e2e7",
+      "name": "Strawberry Choc Chip Ice Cream Cone",
+      "description": "Putting all these ice cream custom items together has made me crave ice cream something fierce, unfortunately it's nearly 3am.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓巧克力碎片冰淇淋甜筒",
+      "targetDescription": "做完這些冰淇淋道具，害我超想吃冰。可惜已經快凌晨三點了。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraCone",
+      "sha256": "1ad0a025239a13af00eb85238080acfccbf01b773f9744636be1ff3b4c7de25a",
+      "name": "Strawberry Ice Cream Cone",
+      "description": "If you're a little lad who loves berries and cream, this one's for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓冰淇淋甜筒",
+      "targetDescription": "如果你也跟那個小男孩一樣愛吃莓果配鮮奶油，這款冰淇淋就是為你做的。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraFla",
+      "sha256": "7a6ebbfea5c7deb0c48c6d0e558df098b7bed960cd7cf73d4c44d636dd08eb40",
+      "name": "Strawb Softserve w/ Flake",
+      "description": "Do you eat the Flake with the ice cream, or save it for last?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓霜淇淋配 Flake",
+      "targetDescription": "Flake 是跟冰淇淋一起吃，還是留到最後？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraFlaSpr",
+      "sha256": "4bed05d3219f5a6a947f9e5c812b1757f29194a3d2be714b5e32ae92fab234ca",
+      "name": "Strawb w/ Flake & Sprinkles",
+      "description": "You'll feel like sweet shop royalty with this one.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓霜淇淋配 Flake 和糖粒",
+      "targetDescription": "有了它，你就能在糖果店享受王室待遇。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraSS",
+      "sha256": "ed0ddf24385e187e23f819506da375b66ae43715b334f51565a267a292867948",
+      "name": "Strawberry Softserve",
+      "description": "Tastes like strawberry laces.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓霜淇淋",
+      "targetDescription": "吃起來像草莓口味的繩狀糖。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StraSSSpr",
+      "sha256": "a3a51ac149021280a662308b95d3b754f7774da4472e99d4606f4d04a72fd2bf",
+      "name": "Strawb Softserve w/ Sprinkles",
+      "description": "Contains natural and artificial sweeteners, because strawberry clearly wasn't sweet enough already.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "草莓霜淇淋配糖粒",
+      "targetDescription": "含天然和人工甜味劑，畢竟草莓本身顯然還不夠甜。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/StuckInPlace",
+      "sha256": "0005c9ec25005738b9d27ae771115e0c13f4545db78a039e254751164cf3e98c",
+      "name": "Immovable Object Gummy",
+      "description": "They really make you have to stop and savour them.\n(Thanks to Remedy for the icon)",
+      "targetName": "無法撼動的軟糖",
+      "targetDescription": "還真會讓你停下來細細品味。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/UntexTonic",
+      "sha256": "f86032160847fe7fb1fcd2310f338ea2e2303ae05678a020af785964c14e6776",
+      "name": "Untextured Tonic",
+      "description": "Why does Sally have all those kegs of this?\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "無貼圖補劑",
+      "targetDescription": "Sally 怎麼會囤了這麼多桶這種東西？\n喝完只會覺得心裡空蕩蕩的。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanChipCone",
+      "sha256": "a15f974dd22fd7934c584eafb9c3aa8564c1cd12152e4a04e5cb3f02a674d475",
+      "name": "Vanilla Choc Chip Ice Cream Cone",
+      "description": "If you're lucky, they might actually be brownie chunks.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草巧克力碎片冰淇淋甜筒",
+      "targetDescription": "運氣好的話，裡面的可能是布朗尼碎塊。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanChoSS",
+      "sha256": "7199e0933cf35a0ee237fff439b6270aeb2151cf9ea3a119fd25c908e0189da5",
+      "name": "Van & Choc Softserve",
+      "description": "The perfect combination.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆巧克力霜淇淋",
+      "targetDescription": "完美組合。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanChoSSFla",
+      "sha256": "b8bcd2e9ca5ef8715f4c7688743a88044d19ae56dfa8429bcb508b573aae72ed",
+      "name": "Van & Choc w/ Flake",
+      "description": "Perfection for your pocket money.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆巧克力霜淇淋配 Flake",
+      "targetDescription": "用零用錢就能買到的完美享受。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanChoSSSpr",
+      "sha256": "5482e29ff9bacc68cc083be7c7ae194284d52a8300bc3bf099ec15ab4389c292",
+      "name": "Van & Choc w/ Sprinkles",
+      "description": "Hard to believe adding sprinkles adds that much to the price, good thing it's free for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆巧克力霜淇淋配糖粒",
+      "targetDescription": "灑點糖粒居然能貴這麼多。還好你吃不用付錢。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanChoSSSprFla",
+      "sha256": "128d7aee4595d9e5af7592beebdab9d35fe48fd5ddae25d1318da68122442826",
+      "name": "Van & Choc Deluxe",
+      "description": "No expense was spared for this chocolate fix.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "豪華香草＆巧克力霜淇淋",
+      "targetDescription": "為了過足巧克力癮，花多少錢都在所不惜。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanCone",
+      "sha256": "9ba9f079a1ca732569464c2806009d46ddd402f86146f4314b4b9641f68f8d81",
+      "name": "Vanilla Ice Cream Cone",
+      "description": "Made with 'cornish' ice cream from a made up sounding place called 'Cornwall'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草冰淇淋甜筒",
+      "targetDescription": "用「康沃爾風味」冰淇淋做的，產自一個聽起來像編出來的地方——「康沃爾」。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanFlaSpr",
+      "sha256": "7d8811bab64b3db586ce437be32c953a69b1c36a4c8a4553dfe8a3d01b094f0b",
+      "name": "99p Flake w/ Sprinkles",
+      "description": "Ooh, with the sprinkles on top?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "99 便士 Flake 冰淇淋配糖粒",
+      "targetDescription": "喔，上面還灑了糖粒？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanSS",
+      "sha256": "f8c288e78099ebc94e436b3d626a2c7a42df4da6decaea4e88a31732bb8c75c2",
+      "name": "Vanilla Softserve",
+      "description": "How much of this stuff gets dispensed every day do you think?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草霜淇淋",
+      "targetDescription": "你猜機器一天能擠出多少這種冰淇淋？\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanSSSpr",
+      "sha256": "10b0fba3fef1b49ddef82f40529558c661e2385056ed0e94df780b2bd8fc46a3",
+      "name": "Vanilla Softserve w/ Sprinkles",
+      "description": "Sometimes they go by the name 'Hundreds and Thousands'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草霜淇淋配糖粒",
+      "targetDescription": "這些糖粒有時也叫「成百上千」。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanStraSS",
+      "sha256": "31a4cb2a23073416e94defce37c5935f72403a07490870ba5c80e0594c8fd32e",
+      "name": "Van & Strawb Softserve",
+      "description": "Like strawberries dipped in cream, but way colder.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆草莓霜淇淋",
+      "targetDescription": "就像草莓沾了鮮奶油，只是冰得多。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanStraSSFla",
+      "sha256": "c018bf43b722939f94880ee63fa16f069d888b3c34e5826776065f40f5f3d8df",
+      "name": "Strawb w/ Flake",
+      "description": "Maybe you've had chocolate dipped strawberries before, now we're turning the tables.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆草莓霜淇淋配 Flake",
+      "targetDescription": "你可能吃過沾巧克力的草莓。這次換我們把順序倒過來。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanStraSSSpr",
+      "sha256": "6b78110fba697b815e3c27b68c079fec87a471102d4ebc12bcd545150f4c7235",
+      "name": "Van & Strawb w/ Sprinkles",
+      "description": "You don't want too many sprinkles or else half of them will be on the floor by the time you take your first bite!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "香草＆草莓霜淇淋配糖粒",
+      "targetDescription": "糖粒可別灑太多，不然還沒咬第一口，就有一半掉在地板上了！\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/VanStraSSSprFla",
+      "sha256": "badc52ee502d9e3430cd00f5969174f23b964de3035d5002e27244515dd6c713",
+      "name": "Van & Strawb Deluxe",
+      "description": "Made using only the finest competitively priced ingredients.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "豪華香草＆草莓霜淇淋",
+      "targetDescription": "只選用最優質、價格最有競爭力的原料。\n吃太快會冰到頭痛！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Consumable/WorcestershireSauce",
+      "sha256": "fd75ac332ae2439f62d96aaf6b231a274e3b2c95acf04029bc45b2c126b2735e",
+      "name": "Worcestershire Sauce",
+      "description": "Warsheshersh... Werchesters Shire... Wurshish- AWW FORGET IT!\n(Created by Remedy)",
+      "targetName": "伍斯特醬",
+      "targetDescription": "嗚嘶嘶……沃切斯特郡……烏什——哎呀算了！\n（Remedy 製作）"
+    },
+    {
+      "id": "Dye/Homebrewery_Dye_Test",
+      "sha256": "5cc305040a12ad1d3fd17ff3172044e84f5b7d482833ad383656084c1cd7a0f8",
+      "name": "TEST Dye",
+      "description": "A vial of homebrewed TEST dye. Use it to make your gear dye color TEST???",
+      "targetName": "測試染料",
+      "targetDescription": "一小瓶自製的測試染料。用它把裝備染成……測試色？？？"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Pink",
+      "sha256": "75cfa3dafa6ac0e1bbbf143078f5a326378341144f1ceeadb296eaabf0323e1d",
+      "name": "Pink Dye",
+      "description": "Jaytwoster's finetuned pink dye. Use it to make your gear dye color pink.",
+      "targetName": "粉色染料",
+      "targetDescription": "Jaytwoster 精心調製的粉色染料。用它把裝備染成粉色。"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Purple",
+      "sha256": "d22c458a520bf312017ed7195ae36d2cba5e633d77b5a5668b4eee8a206224dd",
+      "name": "Purple Dye",
+      "description": "A vial of homebrewed Purple dye. Use it to make your gear dye color Purple. Strangely, you have the urge to stuff children in Animatronic suits...",
+      "targetName": "紫色染料",
+      "targetDescription": "一小瓶自製的紫色染料。用它把裝備染成紫色。不知怎麼，你忽然想把小孩塞進機械人偶裝裡……"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Teal",
+      "sha256": "1085794537ef04f460fce7ebdfb6c16bc930aff00ded29aea1d869dff3c880a0",
+      "name": "Teal Dye",
+      "description": "Jaytwoster's homebrewed Teal dye. Use it to make your gear dye color Teal.",
+      "targetName": "藍綠染料",
+      "targetDescription": "Jaytwoster 自製的藍綠染料。用它把裝備染成藍綠色。"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Violet",
+      "sha256": "89e97423f284e441c187d372e05a508b170cfab1aa7e05716545b33dab4d2116",
+      "name": "Violet Dye",
+      "description": "A vial of homebrewed Violet dye. Use it to make your gear dye color Violet. You suddenly feel like royalty...",
+      "targetName": "紫羅蘭染料",
+      "targetDescription": "一小瓶自製的紫羅蘭染料。用它把裝備染成紫羅蘭色。你突然有了王族的感覺……"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Yellow",
+      "sha256": "9672bbf73c6b6cad100838ea0768f613fc5fbe1c78d6740a8006e4e6ca16cb7a",
+      "name": "Yellow Dye",
+      "description": "A vial of homebrewed Yellow dye. Use it to make your gear dye color Yellow. You feel electrifying!",
+      "targetName": "黃色染料",
+      "targetDescription": "一小瓶自製的黃色染料。用它把裝備染成黃色。你感覺自己渾身帶電！"
+    },
+    {
+      "id": "Dye/Mad_Milk",
+      "sha256": "a1033e860140ff641ee0d618a7e3d4f2ce9bc9f09b46218e7fa6612248c306b9",
+      "name": "Mad Milk",
+      "description": "A jar of what seems to be milk",
+      "targetName": "瘋狂牛奶",
+      "targetDescription": "一罐看起來像牛奶的東西"
+    },
+    {
+      "id": "Dye/Zoé_Jarate_Dye",
+      "sha256": "85e0f3c60a016bc0033285380c1458e023bd520d7b1d0760474a9d38852b8367",
+      "name": "Jarate",
+      "description": "eww is this just a jar of piss?",
+      "targetName": "瓶手道",
+      "targetDescription": "呃，這不就是一罐尿嗎？"
+    },
+    {
+      "id": "Dye/blackdye",
+      "sha256": "d22d6137e0a6691d6db59e277b3ab8c0b53e40283d0c6e937558eca4be690445",
+      "name": "Black Dye",
+      "description": "A vial of homebrewed black dye. Use it to make your gear dye color black.",
+      "targetName": "黑色染料",
+      "targetDescription": "一小瓶自製的黑色染料。用它把裝備染成黑色。"
+    },
+    {
+      "id": "Dye/flashbangdye",
+      "sha256": "77aa4530c28610a451836963e86b9fa2c6f6a25563c49acdfecdf9f8220467d5",
+      "name": "Flashbang Dye",
+      "description": "fucken eyes WHY",
+      "targetName": "閃光彈染料",
+      "targetDescription": "幹 我的眼睛 為什麼"
+    },
+    {
+      "id": "Dye/voiddye",
+      "sha256": "092882b85e221789a251ea8d8eb633cbe20584fe63765d1f83b8538ec197b313",
+      "name": "Void Dye",
+      "description": "goodbye textures",
+      "targetName": "虛空染料",
+      "targetDescription": "貼圖再見"
+    },
+    {
+      "id": "Helm/BunhostEars",
+      "sha256": "8561789a4ae4423691394354fc8746e5ab6d7cc3e5655aa90bfe3cd29ca33b3f",
+      "name": "Bunhost Ears",
+      "description": "What kind of bunny suit doesn't have the ears?\nMesh by SaucyGoblin. Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Bunhost 的兔耳",
+      "targetDescription": "沒有耳朵還算什麼兔子裝？\n模型：SaucyGoblin，貼圖：Cowpy，圖示：Remedy。"
+    },
+    {
+      "id": "Helm/Catman_Cheater'sLament",
+      "sha256": "de8d8c33aa7d8f7129a8ed0ba5c3ccdea749c60843c578f20c2ef857bf8444cc",
+      "name": "Cheater's Lament",
+      "description": "Though some would stop at nothing to achieve hats, you remained resolute and incorruptible in your quest for head decorations. For that, you have been rewarded.",
+      "targetName": "作弊者的悲歌",
+      "targetDescription": "有人為了帽子什麼都做得出來，你卻在找頭飾時始終堅守原則，沒有作弊。這就是給你的獎勵。"
+    },
+    {
+      "id": "Helm/ConeOfShame",
+      "sha256": "e3991e519774f0fc647cb69d607f2f75dd65885be900e92b2ad78ff584f406df",
+      "name": "Cone of Shame",
+      "description": "Proof that we have the technology, now let's work on the aesthetics!",
+      "targetName": "羞恥頭套",
+      "targetDescription": "證明我們已經掌握了技術。接下來該講究一下美觀了！"
+    },
+    {
+      "id": "Helm/Kiruex_DoYourPlumes",
+      "sha256": "81189cb15c4dd3426910941833f278b92f0922c7a492ddc5364ab9649837c4f5",
+      "name": "Hairpin",
+      "description": "A quick and cheap disguise, might not always work.\nContributed by Kiruex.",
+      "targetName": "髮夾",
+      "targetDescription": "簡單便宜的偽裝，不過不一定每次都管用。\n由 Kiruex 提供。"
+    },
+    {
+      "id": "Leggings/SaucyGoblin_MeatOutfitLeggings",
+      "sha256": "2298c3ba64912065afd2830040682f3182b20a6c2e40e0f054df8383d2204674",
+      "name": "Meat's Greaves",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Meat 的護脛",
+      "targetDescription": "讓你成為敵人的目標，把原本會打在隊友身上的傷害引到自己身上。\n製作：SaucyGoblin。"
+    },
+    {
+      "id": "Shield/SaucyGoblin_MeatShield",
+      "sha256": "17e208968837f27370f2636342b1e7f77da142df3bca8964ca8f275b806a2e76",
+      "name": "Meat's (lack of) Shield",
+      "description": "'If I blocked the damage I wouldn't\nbe taking it, would I?' - Meat",
+      "targetName": "Meat 的（不存在的）盾",
+      "targetDescription": "「我要是擋下了傷害，\n還怎麼自己扛呢？」——Meat"
+    },
+    {
+      "id": "TradeItem/AABattery",
+      "sha256": "6af0a2fa98063575dddb9853a1137bcd256f67acc12edc5fd3850257ae4e6b31",
+      "name": "AA Battery",
+      "description": "Pink Poons seem to love these, and never stop going on about how much longer they can last than others.\n(Thanks to Remedy for the icon)",
+      "targetName": "AA 電池",
+      "targetDescription": "粉紅色的 Poon 似乎很愛這些電池，老是炫耀說比別人更持久。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/CanOfWorms",
+      "sha256": "4499953ab8625a797555432069b3976f4776e476fd2f7d0ace97469a9009b280",
+      "name": "Can of Worms",
+      "description": "No point opening it, they're not the fishing kind.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "一罐蟲",
+      "targetDescription": "沒必要打開，它們不是釣魚用的那種。\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "TradeItem/CarBattery",
+      "sha256": "c1a2a5709bd0f692f9a6ed03b2c413ed5fffc4303651ec1092ce64221cbec872",
+      "name": "Car Battery (12V)",
+      "description": "It yearns for the ocean.\n(Thanks to Remedy for the icon)",
+      "targetName": "汽車電瓶（12 V）",
+      "targetDescription": "它渴望大海。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/CardboardBox",
+      "sha256": "5aa5e0b9cf571762fdce1951f39a434d885205c9689cf8b33f5347fdd2e23249",
+      "name": "Cardboard Box (Empty)",
+      "description": "We have it on good authority that cats and snakes love these.\n(Thanks to Tea for the icon)",
+      "targetName": "紙箱（空）",
+      "targetDescription": "據可靠消息，貓和蛇都愛鑽這種箱子。\n（感謝 Tea 提供圖示）"
+    },
+    {
+      "id": "TradeItem/Croissant",
+      "sha256": "3128c7e6235f97b759fc69432bc8251aad83608e4047ae8dafbf32d0de8ee7c4",
+      "name": "Croissant (Reaction)",
+      "description": "We have Chika to thank for this lifetime supply of reactionary all-butter croissants.\n(Icon is literally the emote from Discord)",
+      "targetName": "可頌（表情符號）",
+      "targetDescription": "多虧了 Chika，我們這輩子都有用不完的純奶油可頌，隨時能拿來當表情符號。\n（圖示就是 Discord 上那個表情符號）"
+    },
+    {
+      "id": "TradeItem/EstusFlask",
+      "sha256": "7e554e05603113046fd44be3559b91d0e88a4bffe8ffc55c53bc5667d13e362a",
+      "name": "Estus Flask",
+      "description": "Chosen Undead chug these like it's the nectar of life. Won't do anything for you though, you're very much alive.\n(Thanks to Remedy for the icon)",
+      "targetName": "原素瓶",
+      "targetDescription": "被選中的不死人喝起這個就像在喝生命甘露。不過對你沒用，你還活得好好的。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/ExpensiveVase",
+      "sha256": "1b7061862db6a238e4d1489b96aedfd9e435db89fa00601b9d7fa00395f90660",
+      "name": "Expensive Vase",
+      "description": "You wouldn't believe how valuable this was to the people we got it from, don't drop it!\n(Thanks to Remedy for the icon)",
+      "targetName": "昂貴的花瓶",
+      "targetDescription": "你根本想不到它對原主人有多珍貴。千萬別摔了！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/HDTV",
+      "sha256": "2051c2002e013f6c1d0614a1255cf862c05162b04cb7af47b98fd84ff76597d6",
+      "name": "JG 42\" HDTV",
+      "description": "SRP: $599. Now $489.\nIt's Christmas in July!\n(Thanks to Remedy for the icon)",
+      "targetName": "JG 42 吋高畫質電視",
+      "targetDescription": "建議零售價：599 美元。現價：489 美元。\n七月就過聖誕節啦！\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/JokerCard",
+      "sha256": "8e274b16675c6e8bca238f8d1601cc5f5ac28e6da3ce7ac3bf12c8f85c6fbe23",
+      "name": "Joker (Playing Card)",
+      "description": "It won't help you win that next ante.\n(Thanks to Remedy for the icon)",
+      "targetName": "鬼牌（撲克牌）",
+      "targetDescription": "它可沒辦法幫你贏下一把。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/LuckyHorseshoe",
+      "sha256": "3c12f6427dc6810f02b2de2a5c6e330fdf00949371470706a40a36bbaf1c6161",
+      "name": "Lucky Horseshoe",
+      "description": "'Lucky', the same could not be said about the rest of the horse.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "幸運馬蹄鐵",
+      "targetDescription": "「幸運」。馬的其他部位可就沒這麼幸運了。\n（感謝 SaucyGoblin 提供圖示）"
+    },
+    {
+      "id": "TradeItem/ManaPotion",
+      "sha256": "ebc0f4f39d41427b25d14045e1ef83bce9710b8ee74fa38b3ca76689dadb1153",
+      "name": "Mana Potion",
+      "description": "The label on the neck of the bottle says it recovers 100 Mana, on the other side it says 'PROP'.\n(Thanks to Remedy for the icon)",
+      "targetName": "法力藥水",
+      "targetDescription": "瓶頸上的標籤說能恢復 100 點法力，翻到背面卻寫著「道具」。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "TradeItem/ScrapMetal",
+      "sha256": "4733dde7d3eb541ddafc158ac4c08c83da56adf1e911bce4bb80b125096eb49a",
+      "name": "Scrap Metal",
+      "description": "Stout Shako for two Refined?",
+      "targetName": "廢金屬",
+      "targetDescription": "兩個精煉金屬換一頂結實的軍帽？"
+    },
+    {
+      "id": "Weapon/Catman_InvisKatars",
+      "sha256": "4b163b031bbdd078591ae9d82b2a9224414f1c7d6207e8391c4311cda6437133",
+      "name": "The Emperor's New Fists",
+      "description": "The most beautiful pair of pugilist's arms you will never see.\n(Thanks to Remedy for the icon)",
+      "targetName": "皇帝的新拳頭",
+      "targetDescription": "拳擊手最漂亮的一雙武器，你永遠都看不見。\n（感謝 Remedy 提供圖示）"
+    },
+    {
+      "id": "Weapon/Saxxy",
+      "sha256": "891bbadab5d2ab99fc620ea033947d37ebad5d13408f17399f5079569aefb7b7",
+      "name": "Strange Saxxy",
+      "description": "<color=#756B5E>Strange Award - Kills: 99</color>\n<color=#99CCFF>Imbued with an ancient power</color>\n(From WilsonHough as a thanks for Catman)",
+      "targetName": "奇異薩克斯獎盃",
+      "targetDescription": "<color=#756B5E>奇異獎盃 - 擊殺：99</color>\n<color=#99CCFF>蘊含古老的力量</color>\n（WilsonHough 贈予 Catman，聊表謝意）"
+    },
+    {
+      "id": "Weapon/WolfKann_FryingPanPort",
+      "sha256": "49bf8ee931544e00c76386e1f4411c87d55e5d8e0af498b4dd6ead8a6322e3dd",
+      "name": "Frying Pan",
+      "description": "<color=#756B5E>Level 5 Frying Pan</color>\nCLANG! CLANG! CLANG! CLANG!\n(Thanks to WolfKann for porting the mesh and texture.)",
+      "targetName": "平底鍋",
+      "targetDescription": "<color=#756B5E>5 級平底鍋</color>\n鐺！鐺！鐺！鐺！\n（感謝 WolfKann 移植模型和貼圖。）"
+    }
+  ],
+  "strings": {
+    "ui": [
+      {
+        "source": "Thank you for using Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRemember: don't store custom items!\r\nClose: 'T' | Ctrl+P to open HB Phone!",
+        "locations": [
+          1879
+        ],
+        "target": "感謝使用 Homebrewery 4.7.13！\r\n\r\n\r\n\r\n\r\n\r\n提醒你，不要把自訂物品放進倉庫！\r\n按 'T' 關閉，按 Ctrl+P 開啟 Homebrewery 電話！"
+      },
+      {
+        "source": "HB - Nudging you out of terrain.",
+        "locations": [
+          3501
+        ],
+        "target": "HB 正稍微推開你的角色，讓你脫離地形。"
+      },
+      {
+        "source": "& Knuckles",
+        "locations": [
+          3530
+        ],
+        "target": "與納克魯斯"
+      },
+      {
+        "source": "& Homebrewery 4.7.13",
+        "locations": [
+          3530
+        ],
+        "target": "與 Homebrewery 4.7.13"
+      },
+      {
+        "source": "Un-Dye...",
+        "locations": [
+          4286
+        ],
+        "target": "去除染色……"
+      },
+      {
+        "source": "All Gear",
+        "locations": [
+          4299,
+          4397
+        ],
+        "target": "全部裝備"
+      },
+      {
+        "source": "Helm",
+        "locations": [
+          4313
+        ],
+        "target": "頭盔"
+      },
+      {
+        "source": "Cape",
+        "locations": [
+          4327
+        ],
+        "target": "披風"
+      },
+      {
+        "source": "Chest",
+        "locations": [
+          4341
+        ],
+        "target": "胸甲"
+      },
+      {
+        "source": "Legs",
+        "locations": [
+          4355
+        ],
+        "target": "腿甲"
+      },
+      {
+        "source": "Eyes",
+        "locations": [
+          4369
+        ],
+        "target": "眼睛"
+      },
+      {
+        "source": "Mouth",
+        "locations": [
+          4383
+        ],
+        "target": "嘴巴"
+      },
+      {
+        "source": "Just Helm",
+        "locations": [
+          4411
+        ],
+        "target": "僅頭盔"
+      },
+      {
+        "source": "Just Cape",
+        "locations": [
+          4425
+        ],
+        "target": "僅披風"
+      },
+      {
+        "source": "Just Chest",
+        "locations": [
+          4439
+        ],
+        "target": "僅胸甲"
+      },
+      {
+        "source": "Just Legs",
+        "locations": [
+          4453
+        ],
+        "target": "僅腿甲"
+      },
+      {
+        "source": "Dye Eyes?",
+        "locations": [
+          4467
+        ],
+        "target": "給眼睛染色？"
+      },
+      {
+        "source": "Dye Mouth?",
+        "locations": [
+          4481
+        ],
+        "target": "給嘴巴染色？"
+      },
+      {
+        "source": "Show Off",
+        "locations": [
+          4495
+        ],
+        "target": "展示"
+      },
+      {
+        "source": "Too Full to Eat",
+        "locations": [
+          5670
+        ],
+        "target": "太飽了，吃不下"
+      },
+      {
+        "source": "Hgamblingery?",
+        "locations": [
+          8839
+        ],
+        "target": "Homebrewery 賭博商店？"
+      },
+      {
+        "source": "Homebrewery?",
+        "locations": [
+          8839
+        ],
+        "target": "Homebrewery 商店？"
+      },
+      {
+        "source": "All Items",
+        "locations": [
+          8863
+        ],
+        "target": "全部物品"
+      },
+      {
+        "source": "Thanks!",
+        "locations": [
+          8909
+        ],
+        "target": "謝謝！"
+      },
+      {
+        "source": "Next Page ->",
+        "locations": [
+          8915
+        ],
+        "target": "下一頁 ->"
+      },
+      {
+        "source": "<- Previous Page",
+        "locations": [
+          8921
+        ],
+        "target": "<- 上一頁"
+      },
+      {
+        "source": "Next Source ->",
+        "locations": [
+          8927
+        ],
+        "target": "下一個來源 ->"
+      },
+      {
+        "source": "<- Previous Source",
+        "locations": [
+          8933
+        ],
+        "target": "<- 上一個來源"
+      },
+      {
+        "source": "Homebrewery Phone",
+        "locations": [
+          9861
+        ],
+        "target": "Homebrewery 電話"
+      },
+      {
+        "source": "Exit",
+        "locations": [
+          9874,
+          9878,
+          9905,
+          9909
+        ],
+        "target": "離開"
+      },
+      {
+        "source": "Vanity Mirror",
+        "locations": [
+          9914,
+          9918
+        ],
+        "target": "幻象之鏡"
+      },
+      {
+        "source": "Return",
+        "locations": [
+          9934,
+          9938,
+          9963,
+          9967,
+          9992,
+          9996,
+          10021,
+          10025
+        ],
+        "target": "返回"
+      },
+      {
+        "source": "World Portal",
+        "locations": [
+          9943,
+          9947
+        ],
+        "target": "世界傳送門"
+      },
+      {
+        "source": "Storage",
+        "locations": [
+          9972,
+          9976
+        ],
+        "target": "物品倉庫"
+      },
+      {
+        "source": "Dungeon Portal",
+        "locations": [
+          10001,
+          10005
+        ],
+        "target": "地城傳送門"
+      },
+      {
+        "source": "X: Vanilla",
+        "locations": [
+          21600,
+          22941
+        ],
+        "target": "X：原版"
+      },
+      {
+        "source": "{0}: Vanilla",
+        "locations": [
+          21642,
+          22961
+        ],
+        "target": "{0}：原版"
+      },
+      {
+        "source": "Condition Effects list is full",
+        "locations": [
+          22006
+        ],
+        "target": "狀態效果清單已滿"
+      },
+      {
+        "source": "Condition is for Safe Zones Only",
+        "locations": [
+          22011
+        ],
+        "target": "此狀態效果僅適用於安全區"
+      },
+      {
+        "source": "HB Phone is rescuing you from the void!",
+        "locations": [
+          22726
+        ],
+        "target": "Homebrewery 電話正在把你從虛空中救回來！"
+      },
+      {
+        "source": "<size=18>Previous: ",
+        "locations": [],
+        "target": "<size=18>上一個："
+      },
+      {
+        "source": ".\r\nCurrent: ",
+        "locations": [],
+        "target": ".\r\n目前："
+      },
+      {
+        "source": ".\r\nNext: ",
+        "locations": [],
+        "target": ".\r\n下一個："
+      },
+      {
+        "source": "Small Mods",
+        "locations": [],
+        "target": "小型模組"
+      },
+      {
+        "source": "Vanilla Items",
+        "locations": [],
+        "target": "原版物品"
+      },
+      {
+        "source": "Teaches the user ",
+        "locations": [],
+        "target": "使用後可學會技能「"
+      },
+      {
+        "source": ", applying it to the general skillbook.",
+        "locations": [],
+        "target": "」，並將它加入通用技能書。"
+      }
+    ],
+    "phone": [
+      {
+        "source": "The Based Department",
+        "locations": [
+          "name"
+        ],
+        "target": "夠派事務所"
+      },
+      {
+        "source": "You've reached The Based Department, how may we help you?",
+        "locations": [
+          "DiaIntroText"
+        ],
+        "target": "這裡是夠派事務所，請問需要什麼協助？"
+      },
+      {
+        "source": "Wrong number...",
+        "locations": [
+          "SelIntroExitText"
+        ],
+        "target": "打錯了……"
+      },
+      {
+        "source": "Have a nice day and stay based!",
+        "locations": [
+          "DiaExitText"
+        ],
+        "target": "祝你今天愉快，繼續這麼派！"
+      },
+      {
+        "source": "Anything else?",
+        "locations": [
+          "DiaMainText"
+        ],
+        "target": "還有別的事嗎？"
+      },
+      {
+        "source": "Catch you later!",
+        "locations": [
+          "SelExitText"
+        ],
+        "target": "下次見！"
+      },
+      {
+        "source": "Business in the front...",
+        "locations": [
+          "SelVanityText"
+        ],
+        "target": "前面梳得正經八百……"
+      },
+      {
+        "source": "Abso-lutely!",
+        "locations": [
+          "DiaVanityText"
+        ],
+        "target": "那、那當然！"
+      },
+      {
+        "source": "Actually, no...",
+        "locations": [
+          "SelVanityReturnText"
+        ],
+        "target": "還是算了……"
+      },
+      {
+        "source": "I gotta travel...",
+        "locations": [
+          "SelWPortalText"
+        ],
+        "target": "我得出門一趟……"
+      },
+      {
+        "source": "Charging teleporter!",
+        "locations": [
+          "DiaWPortalText"
+        ],
+        "target": "正在為傳送裝置充能！"
+      },
+      {
+        "source": "I left the stove on...",
+        "locations": [
+          "SelWPortalReturnText"
+        ],
+        "target": "我忘了關瓦斯爐……"
+      },
+      {
+        "source": "Check my inventory...",
+        "locations": [
+          "SelStorageText"
+        ],
+        "target": "我想看看寄放的東西……"
+      },
+      {
+        "source": "Here's your things!",
+        "locations": [
+          "DiaStorageText"
+        ],
+        "target": "你的東西在這裡！"
+      },
+      {
+        "source": "Got what I needed...",
+        "locations": [
+          "SelStorageReturnText"
+        ],
+        "target": "要拿的都拿到了……"
+      },
+      {
+        "source": "I'm going in...",
+        "locations": [
+          "SelDPortalText"
+        ],
+        "target": "我要進去了……"
+      },
+      {
+        "source": "Watch your back!",
+        "locations": [
+          "DiaDPortalText"
+        ],
+        "target": "小心背後！"
+      },
+      {
+        "source": "Wait a moment...",
+        "locations": [
+          "SelDPortalReturnText"
+        ],
+        "target": "等我一下……"
+      }
+    ],
+    "config": [
+      {
+        "source": "Stiffness determines how wide of an angle the bone can deviate relative to the parent bone.",
+        "locations": [
+          19104
+        ],
+        "target": "剛度決定骨骼相對於父骨骼所能偏離的最大角度。"
+      },
+      {
+        "source": "Elasticity determines how fast the bone snaps back towards the original position.",
+        "locations": [
+          19105
+        ],
+        "target": "彈性決定骨骼恢復原位的速度。"
+      },
+      {
+        "source": "Damping determines how much velocity is lost when reaching the original position, a very low value will mean jiggling will last a long time.",
+        "locations": [
+          19106
+        ],
+        "target": "阻尼決定骨骼回到原位時會損失多少速度。數值很低時，晃動會持續很久。"
+      },
+      {
+        "source": "Inert determines how resistant the bone is to moving away from the original position, the inertia.",
+        "locations": [
+          19107
+        ],
+        "target": "慣性決定骨骼抵抗偏離原位的程度。"
+      },
+      {
+        "source": "Set to true to enable the custom Jiggle settings. The defaults Homebrewery comes with are very silly!",
+        "locations": [
+          19114
+        ],
+        "target": "設定為 true 即可啟用自訂晃動設定。Homebrewery 的預設值超鬧的！"
+      },
+      {
+        "source": "Homebrewery's log output level:\r\n-1 cancels all logs.\r\n0 shows everything - the higher levels exclude the previous levels.\r\n1 for Debug level logs (Not printed in console by default BIE settings).\r\n2 for Messages.\r\n3 for Cautions.\r\n4 for Warnings.",
+        "locations": [
+          19184
+        ],
+        "target": "Homebrewery 記錄層級：\r\n-1 停用所有記錄。\r\n0 顯示全部。層級越高，排除的低層級記錄就越多。\r\n1 記錄偵錯資訊、訊息、警告和錯誤。BepInEx 預設不在主控台顯示偵錯資訊。\r\n2 記錄訊息、警告和錯誤。\r\n3 記錄警告和錯誤。\r\n4 只記錄錯誤。"
+      },
+      {
+        "source": "This setting lets you customise where HB will output to when using chat commands, you can have it output to the chatbox, the logic message feed (bottom left corner of the screen) and the Bepin console.",
+        "locations": [
+          19186
+        ],
+        "target": "選擇 Homebrewery 的聊天指令要在哪裡顯示結果。可同時輸出到聊天視窗、畫面左下角的遊戲訊息欄和 BepInEx 主控台。"
+      },
+      {
+        "source": "This config value caches what the Texture Filtering setting was set to last time it was changed so that HB doesn't need to wait for the settings to load.\r\n0 stands for Point filtering, which the game labels as 'Nearest (Crunchy).'\r\n1 stands for Bilinear, which the game labels as 'Bilnear (Smooth)', but IMO they should call it 'Blurry as fuck'.",
+        "locations": [
+          19188
+        ],
+        "target": "暫存上次設定的材質過濾模式，讓 Homebrewery 不用等遊戲設定載入。\r\n0 代表點取樣，遊戲中稱為「最鄰近（銳利）」。\r\n1 代表雙線性過濾，遊戲中稱為「雙線性（平滑）」。我看不如叫「糊得要命」。"
+      },
+      {
+        "source": "Set this to false if you for some reason don't want the blinking improvement this mod implements (Using the closed eyes texture when the blink 'squish' animation plays).",
+        "locations": [
+          19190
+        ],
+        "target": "設定為 false 可停用眨眼改善功能。啟用後，眨眼動畫中眼睛擠壓變形時會使用閉眼貼圖。"
+      },
+      {
+        "source": "This integer lets you customise the point in the eye squish blendshape that the eyes will invoke the closed eyes state.\r\nIt is 30 by default (previously 87) because that seemed alright to me, but it seems to be very FPS dependant and hasn't worked for everyone.\r\nSet it to a lower number to increase the range. Setting it any higher would be redundant if it already works for you.",
+        "locations": [
+          19192
+        ],
+        "target": "這個整數決定眼睛變形到什麼程度時切換成閉眼。\r\n預設為 30（之前是 87）。我覺得這個值還不錯，但效果似乎很受影格率影響，有些人用不了。\r\n調低數值可以擴大觸發範圍。已經能正常眨眼的話，調高也沒用。"
+      },
+      {
+        "source": "Controls whether the mod's hotkeys are on by default.",
+        "locations": [
+          19194
+        ],
+        "target": "決定模組快捷鍵是否預設啟用。"
+      },
+      {
+        "source": "Set this to false if you want the mod to NOT backfill missing SkinTextureGroup fields using vanilla textures. This means they will be transparent when absent!",
+        "locations": [
+          19196
+        ],
+        "target": "設為 false 後，模組不會用原版貼圖補上 SkinTextureGroup 缺失的欄位。缺什麼就會有哪一塊變成透明的！"
+      },
+      {
+        "source": "Adjusts the Bumpscosity.",
+        "locations": [
+          19198
+        ],
+        "target": "調整凸起部位的黏度（Bumpscosity）。"
+      },
+      {
+        "source": "HB uses this value for the max of Math.Random(minInclusive, maxExclusive) for easter eggs. The default value should represent 1 in 20 odds. Setting it to 1 will effectively mean 100%, 0 or below will make HB consider it as 0%.",
+        "locations": [
+          19200
+        ],
+        "target": "Homebrewery 把這個值當成彩蛋判定函式 Math.Random(minInclusive, maxExclusive) 的上限。預設機率約為 1/20。設為 1 時是 100%，設為 0 或更小就是 0%。"
+      },
+      {
+        "source": "This controls whether the mod copies and distributes every race's vanilla parts (eyes, mouths, skins) to the other races.",
+        "locations": [
+          19202
+        ],
+        "target": "決定是否複製每個種族的原版部件（眼睛、嘴巴和皮膚）並開放給其他種族。"
+      },
+      {
+        "source": "A number the mod checks to simply determine if the mod has updated since the last time it loaded.\r\nLets me put a little update message up to say what has changed in the current version.",
+        "locations": [
+          19204
+        ],
+        "target": "模組用這個編號來判斷上次載入後有沒有更新。\r\n這樣我就能跳出簡短的訊息，說明目前版本改了什麼。"
+      },
+      {
+        "source": "Set this to true to prevent the UpdateMessage number from changing, so it will always show the message.",
+        "locations": [
+          19206
+        ],
+        "target": "設為 true 後，UpdateMessage 的編號不會改變，每次都會顯示更新訊息。"
+      },
+      {
+        "source": "Set this to true to never be prevented from eating custom food consumables due to the food capacity stat.",
+        "locations": [
+          19208
+        ],
+        "target": "設為 true 後，即使飽食度達到上限，也能繼續食用自訂食物。"
+      },
+      {
+        "source": "Change this to raise or lower your food capacity, minimum value is 2 (because otherwise you'd barely be able to eat anything at all!).",
+        "locations": [
+          19210
+        ],
+        "target": "提高或降低飽食度上限。最小值是 2，不然你幾乎什麼都吃不下！"
+      },
+      {
+        "source": "Change this to speed up or slow down the rate at which your food level lowers back to 0. Default value represents -1 per 40 seconds, roughly one in-game hour, minimum value is 1.",
+        "locations": [
+          19212
+        ],
+        "target": "加快或減慢飽食度降至 0 的速度。預設每 40 秒扣 1 點，大約等於遊戲內一小時。最小值為 1。"
+      },
+      {
+        "source": "When set to true, all effects that alter the character's proportions, either from using an item or using the chat commands 'fx' and 'scale', will also update the values in the character's save file. This makes them permanent!",
+        "locations": [
+          19216
+        ],
+        "target": "設為 true 後，無論是道具還是聊天指令 'fx' 和 'scale' 導致的體型變化，都會寫入角色存檔。改動會永久保留！"
+      },
+      {
+        "source": "If True, your ZoneType is set to 'Field' rather than 'Safe' in any zone that would normally be 'Safe', meaning you can die there!\n I don't know why I called it '...Sanctuary' instead of '...Sanctum'",
+        "locations": [
+          19218
+        ],
+        "target": "設為 true 後，原本安全的區域會將 ZoneType 從 'Safe' 改為 'Field'。這樣一來，你也可能死在安全區！\n我也不知道當時為什麼取名叫「...Sanctuary」，而不是「...Sanctum」。"
+      },
+      {
+        "source": "If a content pack has less than or equal item count than the number set here, it will have its ModShop removed and the items will be relocated to a new small mods ModShop.",
+        "locations": [
+          19220
+        ],
+        "target": "如果一個內容包的物品不超過這個數量，原本的商店（ModShop）會移除，物品會移到新增的小型模組共用商店。"
+      },
+      {
+        "source": "Holding WASD in the mod shop will cycle through the mods and pages, this value is used as an interval so it can't change every single frame.",
+        "locations": [
+          19222
+        ],
+        "target": "在模組商店按住 WASD 可以切換模組與頁面。這個設定指定切換間隔，避免每一個影格都切換。"
+      },
+      {
+        "source": "If True, HB will not instantiate the custom item shop component, meaning no dialogue option on Skrit.",
+        "locations": [
+          19224
+        ],
+        "target": "設定為 true 後，Homebrewery 不會建立自訂物品商店元件，Skrit 也不會顯示對應的對話選項。"
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom hitsounds at.",
+        "locations": [
+          19226
+        ],
+        "target": "調整自訂命中音效的音量。"
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom swing sounds at.",
+        "locations": [
+          19228
+        ],
+        "target": "調整自訂揮擊音效的音量。"
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom draw sounds at.",
+        "locations": [
+          19230
+        ],
+        "target": "調整拔出武器時播放的自訂音效音量。"
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom consumable sounds at. (Min 0.00 / Max 1.00)",
+        "locations": [
+          19232
+        ],
+        "target": "調整使用消耗品時自訂音效的音量（最小 0.00，最大 1.00）。"
+      },
+      {
+        "source": "This is the length in seconds that a custom sound effect can be before the AudioSource gets stopped before a new sound is played, to prevent annoying overlapping.",
+        "locations": [
+          19234
+        ],
+        "target": "設定自訂音效播放多久後能被下一個音效中斷，單位為秒。達到這個時間後，如果要播放新的音效，會先停止 AudioSource，以免聲音重疊。"
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
+        "locations": [
+          19236
+        ],
+        "target": "啟動遊戲前設為 true，可讓 Homebrewery 將所有自訂裝備的屬性設為預設值（全部為零）。"
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom weapons the default weapon stats and prevent them from having condition effects attached too.",
+        "locations": [
+          19238
+        ],
+        "target": "啟動遊戲前設為 true，可讓 Homebrewery 為所有自訂武器使用預設武器屬性，並阻止它們附加狀態效果。"
+      },
+      {
+        "source": "If True when loading the game, Homebrewery will edit the Unarmed weapon type to give it a dive jump (no hitbox).",
+        "locations": [
+          19240
+        ],
+        "target": "載入遊戲時若設定為 true，Homebrewery 會為「徒手」武器類型加入俯衝跳躍（沒有命中判定範圍）。"
+      },
+      {
+        "source": "Set this to true to enable the other camera related properties.",
+        "locations": [
+          19242
+        ],
+        "target": "設為 true 後啟用其他鏡頭設定。"
+      },
+      {
+        "source": "Set this to true to make the player never hide when the camera is very close to them.",
+        "locations": [
+          19244
+        ],
+        "target": "設為 true 後，即使鏡頭離玩家很近，角色也不會隱藏。"
+      },
+      {
+        "source": "Set this to true to make the camera orbit the head bone instead of the Player object itself.",
+        "locations": [
+          19246
+        ],
+        "target": "設為 true 後，鏡頭會繞頭部骨骼旋轉，而不是繞 Player 物件旋轉。"
+      },
+      {
+        "source": "Use this setting to adjust the minimum distance that the camera can be zoomed in or pushed towards you when hitting terrain.",
+        "locations": [
+          19248
+        ],
+        "target": "設定鏡頭拉近，或碰到地形而被往角色方向推時，可以達到的最短距離。"
+      },
+      {
+        "source": "Use this setting to adjust the maximum distance that the camera can be zoomed out to.",
+        "locations": [
+          19250
+        ],
+        "target": "設定鏡頭拉遠時可達到的最大距離。"
+      },
+      {
+        "source": "Set this to true to make the camera not be pushed towards you when it would normally collide with something.",
+        "locations": [
+          19252
+        ],
+        "target": "設為 true 後，即使鏡頭碰到物體，也不會被推向角色。"
+      },
+      {
+        "source": "Use this setting to adjust the amount the camera zooms per individual input, like per scroll of the scrollwheel.",
+        "locations": [
+          19254
+        ],
+        "target": "調整單次輸入的鏡頭縮放幅度，例如滑鼠滾輪滾動一格時的幅度。"
+      },
+      {
+        "source": "Use this setting to adjust the rate the camera zooms when holding an input, like the Dpad controls.",
+        "locations": [
+          19256
+        ],
+        "target": "調整持續按住按鍵時的鏡頭縮放速度，例如按住控制器方向鍵時的速度。"
+      },
+      {
+        "source": "Set this to true to enable extra keybinds for camera zooming, by default PageUp and PageDown.",
+        "locations": [
+          19258
+        ],
+        "target": "設為 true 可啟用額外鏡頭縮放鍵，預設是 PageUp 和 PageDown。"
+      },
+      {
+        "source": "Extra keybind for zooming in. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19260
+        ],
+        "target": "用於拉近鏡頭的額外按鍵。Homebrewery 會嘗試將此文字或數字剖析為 UnityEngine KeyCode。注意區分大小寫！"
+      },
+      {
+        "source": "Extra keybind for zooming out. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19262
+        ],
+        "target": "用於拉遠鏡頭的額外按鍵。Homebrewery 會嘗試將此文字或數字剖析為 UnityEngine KeyCode。注意區分大小寫！"
+      },
+      {
+        "source": "Set this to true to make the extra keybinds for camera zooming work like the scrollwheel input does rather than how the controller Dpad input does.",
+        "locations": [
+          19264
+        ],
+        "target": "設為 true 後，額外縮放鍵會像滑鼠滾輪一樣逐格縮放，而不是像控制器方向鍵那樣連續縮放。"
+      },
+      {
+        "source": "Set this to true to make HB override the Camera Render Distance setting, which configures the distance to the Far Clip Plane on the camera.",
+        "locations": [
+          19266
+        ],
+        "target": "設為 true 後，Homebrewery 會覆寫「繪製距離」設定，也就是鏡頭到遠裁切平面的距離。"
+      },
+      {
+        "source": "This setting is used for overriding the Far Clip Plane distance, if OverrideFarClipPlane is on.",
+        "locations": [
+          19268
+        ],
+        "target": "啟用 OverrideFarClipPlane 後，使用這個數值覆寫遠裁切平面距離。"
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Vertical camera position slider, which makes the camera move downwards into the ground.",
+        "locations": [
+          19270
+        ],
+        "target": "覆寫設定選單中鏡頭垂直位置滑桿最左端的值。滑到這一端會讓鏡頭向下移向地面。"
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Vertical camera position slider, which makes the camera move upwards into the air.",
+        "locations": [
+          19272
+        ],
+        "target": "覆寫設定選單中鏡頭垂直位置滑桿最右端的值。滑到這一端會讓鏡頭向上移動。"
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your left shoulder.",
+        "locations": [
+          19274
+        ],
+        "target": "覆寫設定選單中鏡頭水平位置滑桿最左端的值。滑到這一端會讓鏡頭移到左肩上方。"
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your right shoulder.",
+        "locations": [
+          19276
+        ],
+        "target": "覆寫設定選單中鏡頭水平位置滑桿最右端的值。滑到這一端會讓鏡頭移到右肩上方。"
+      },
+      {
+        "source": "Use this setting to configure the movement speed of the FreeCam, which by default is the speed players move at.",
+        "locations": [
+          19278
+        ],
+        "target": "設定自由鏡頭的移動速度，預設和角色移動速度相同。"
+      },
+      {
+        "source": "If true, forward slash will open the chat with a slash already added.",
+        "locations": [
+          19280
+        ],
+        "target": "設為 true 後，按下斜線鍵（/）就會開啟聊天視窗，並自動輸入 /。"
+      },
+      {
+        "source": "If true, HB will override the character customisation proportions sliders with the values from the YourLimits cfg files. You will want to set ClampPlayerProportions to true as well unless you use another mod that deals with proportions uncapping, or else the vanilla limits will still be enforced!",
+        "locations": [
+          19282
+        ],
+        "target": "設定為 true 後，Homebrewery 會將檔名以 _YourLimits.cfg 結尾的設定檔數值套用到角色自訂介面的體型滑桿。除非已使用其他模組解除體型限制，否則也要將 ClampPlayerProportions 設為 true，不然原版限制仍會生效！"
+      },
+      {
+        "source": "If true, HB will override the vanilla player proportions limits using the values from the OthersLimits cfg files, if false it will leave it to the game itself or other mods. The default values in the YourLimits and OtherLimits Cfg files are quite a bit larger than the vanilla limits and should be reasonably adequately 'uncapped' for most people, if you have another mod that delimits the proportions entirely you will want to set this to false so HB doesn't fight with it!",
+        "locations": [
+          19284
+        ],
+        "target": "設定為 true 後，Homebrewery 會用設定檔的數值覆寫原版的體型限制。自己的角色使用檔名以 _YourLimits.cfg 結尾的設定檔，其他角色則使用 _OthersLimits.cfg。設定為 false 則交給遊戲或其他模組處理。這兩組設定檔的預設範圍都比原版寬鬆許多，應能滿足大多數人的需求。如果另一個模組已經完全解除體型限制，請設定為 false 以免衝突。"
+      },
+      {
+        "source": "If true, RenderSettings.fog will be forcibly turned off.",
+        "locations": [
+          19286
+        ],
+        "target": "設為 true 後，會強制關閉 RenderSettings.fog。"
+      },
+      {
+        "source": "If true, the loading screen particle effects will stay switched off during /hb call usage.",
+        "locations": [
+          19288
+        ],
+        "target": "設為 true 後，使用 /hb call 時會保持關閉載入畫面的粒子效果。"
+      },
+      {
+        "source": "If you somehow end up falling infinitely (like if the map deloaded), and you fall past a certain threshold, Homebrewery will force teleport you back to Sanctum or Sanctum Courtyard. This setting allows you to turn that off, for whatever reason.",
+        "locations": [
+          19290
+        ],
+        "target": "如果角色一直往下掉（例如地圖已經從記憶體卸載），低於一定高度後，Homebrewery 會強制把你傳送回聖所或聖所庭院。這個設定可停用自動救援。"
+      },
+      {
+        "source": "If true, NPC bounceback hitboxes will be disabled, allowing you to stand on top of them.",
+        "locations": [
+          19292
+        ],
+        "target": "設為 true 後，會關閉 NPC 的反彈碰撞區域，讓你能站在 NPC 身上。"
+      },
+      {
+        "source": "If true, NPC collision hitboxes will be disabled, allowing you to walk through them. This doesn't turn off the hitbox that bounces you away when you jump at them.",
+        "locations": [
+          19294
+        ],
+        "target": "設為 true 後，會關閉 NPC 的阻擋碰撞區域，讓你能穿過他們。跳向 NPC 時將你彈開的區域仍然有效。"
+      },
+      {
+        "source": "Use this setting to configure the distance that nametags will display within, if there's line of sight to them.",
+        "locations": [
+          19296
+        ],
+        "target": "設定名稱標籤的最遠顯示距離，視線無遮蔽時才會顯示。"
+      }
+    ],
+    "chat": [
+      {
+        "source": "Cannot turn off CameraDX while using Freecam!",
+        "locations": [
+          23267
+        ],
+        "target": "使用自由鏡頭時無法關閉 CameraDX！"
+      },
+      {
+        "source": "CameraDX is now on",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX 已啟用"
+      },
+      {
+        "source": "CameraDX is now off",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX 已關閉"
+      },
+      {
+        "source": "Argument not recognised!",
+        "locations": [
+          23292,
+          24500,
+          24550,
+          25168,
+          25213,
+          25493,
+          25511,
+          25540,
+          25714,
+          25757
+        ],
+        "target": "無法識別該參數！"
+      },
+      {
+        "source": "No Effect specified!",
+        "locations": [
+          24113
+        ],
+        "target": "未指定效果！"
+      },
+      {
+        "source": "Invalid Effect Name: ",
+        "locations": [
+          24119
+        ],
+        "target": "無效的效果名稱："
+      },
+      {
+        "source": "Applying {0} for {1}s at {2} power!",
+        "locations": [
+          24131
+        ],
+        "target": "正在以 {2} 的強度施加 {0}，持續 {1} 秒！"
+      },
+      {
+        "source": "No Slider specified!",
+        "locations": [
+          24152,
+          24855
+        ],
+        "target": "未指定體型滑桿！"
+      },
+      {
+        "source": "Saved current values to your save file!",
+        "locations": [
+          24175
+        ],
+        "target": "目前數值已寫入存檔！"
+      },
+      {
+        "source": "Reloaded values from your save file!",
+        "locations": [
+          24204
+        ],
+        "target": "已從存檔重新載入數值！"
+      },
+      {
+        "source": "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "locations": [
+          24222
+        ],
+        "target": "乳房顯示已關閉！你想用的是 'torso'/'chest' 嗎？"
+      },
+      {
+        "source": "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "locations": [
+          24235
+        ],
+        "target": "乳房顯示已啟用！你想用的是 'boobs'/'tits' 嗎？"
+      },
+      {
+        "source": "Value for {0} is {1:N2}",
+        "locations": [
+          24331
+        ],
+        "target": "{0}的數值為 {1:N2}"
+      },
+      {
+        "source": "Current value for ",
+        "locations": [
+          24339
+        ],
+        "target": "「"
+      },
+      {
+        "source": " is already outside of scales limits!",
+        "locations": [
+          24339
+        ],
+        "target": "」的目前數值已超出調整範圍！"
+      },
+      {
+        "source": "Endpoint value is outside of ",
+        "locations": [
+          24344
+        ],
+        "target": "「"
+      },
+      {
+        "source": " scales limits!",
+        "locations": [
+          24344
+        ],
+        "target": "」的目標值超出調整範圍！"
+      },
+      {
+        "source": "{0} scaling from {1:N2} to {2} over {3}s",
+        "locations": [
+          24349
+        ],
+        "target": "{0}將在 {3} 秒內從 {1:N2} 調整為 {2}"
+      },
+      {
+        "source": "Couldn't parse endpoint value!",
+        "locations": [
+          24367
+        ],
+        "target": "無法剖析目標值！"
+      },
+      {
+        "source": "Unrecognised slider name!",
+        "locations": [
+          24372,
+          25063
+        ],
+        "target": "無法識別該體型滑桿名稱！"
+      },
+      {
+        "source": "No State specified!",
+        "locations": [
+          24382
+        ],
+        "target": "未指定狀態！"
+      },
+      {
+        "source": "Setting eyes to {0}!",
+        "locations": [
+          24391
+        ],
+        "target": "眼睛狀態設為 {0}！"
+      },
+      {
+        "source": "Opening mouth!",
+        "locations": [
+          24401
+        ],
+        "target": "正在張開嘴巴！"
+      },
+      {
+        "source": "Food level is currently: {0}",
+        "locations": [
+          24420
+        ],
+        "target": "目前飽食度：{0}"
+      },
+      {
+        "source": "BypassFoodCapacity is now {0}",
+        "locations": [
+          24430
+        ],
+        "target": "BypassFoodCapacity 目前值：{0}"
+      },
+      {
+        "source": "FoodDigestRate is now {0}",
+        "locations": [
+          24456
+        ],
+        "target": "FoodDigestRate 目前值：{0}"
+      },
+      {
+        "source": "FoodCapacity is now {0}",
+        "locations": [
+          24482
+        ],
+        "target": "FoodCapacity 目前值：{0}"
+      },
+      {
+        "source": "Food level is now: {0}",
+        "locations": [
+          24489
+        ],
+        "target": "飽食度已變更為：{0}"
+      },
+      {
+        "source": "Fatlyss Mode is now ",
+        "locations": [
+          24496
+        ],
+        "target": "Fatlyss 模式已"
+      },
+      {
+        "source": "On",
+        "locations": [
+          24496
+        ],
+        "target": "啟用"
+      },
+      {
+        "source": "Off",
+        "locations": [
+          24496
+        ],
+        "target": "停用"
+      },
+      {
+        "source": "BlinkPatch is now on",
+        "locations": [
+          24515,
+          24525
+        ],
+        "target": "BlinkPatch 已啟用"
+      },
+      {
+        "source": "BlinkPatch is now off",
+        "locations": [
+          24515,
+          24532
+        ],
+        "target": "BlinkPatch 已關閉"
+      },
+      {
+        "source": "BlinkPercent set to default (30)",
+        "locations": [
+          24539
+        ],
+        "target": "BlinkPercent 已恢復預設值（30）"
+      },
+      {
+        "source": "BlinkPercent is now {0}",
+        "locations": [
+          24546
+        ],
+        "target": "BlinkPercent 已設為 {0}"
+      },
+      {
+        "source": "Nudged you slightly.",
+        "locations": [
+          24558
+        ],
+        "target": "已稍微推開你的角色。"
+      },
+      {
+        "source": "Called HB Phone",
+        "locations": [
+          24576
+        ],
+        "target": "已打開 Homebrewery 電話"
+      },
+      {
+        "source": "Contact unavailable!",
+        "locations": [
+          24669
+        ],
+        "target": "聯絡人目前無法接通！"
+      },
+      {
+        "source": "Index was out of range, using #0!",
+        "locations": [
+          24680
+        ],
+        "target": "索引超出範圍，改用第 0 項！"
+      },
+      {
+        "source": "Called {0} (Skipped to branch #{1})",
+        "locations": [
+          24687
+        ],
+        "target": "已聯絡 {0}（直接跳到第 {1} 個對話分支）"
+      },
+      {
+        "source": "Called ",
+        "locations": [
+          24694
+        ],
+        "target": "已聯絡："
+      },
+      {
+        "source": "World Portal unavailable!",
+        "locations": [
+          24710
+        ],
+        "target": "世界傳送門不可用！"
+      },
+      {
+        "source": "Called World Portal",
+        "locations": [
+          24713
+        ],
+        "target": "已打開世界傳送門"
+      },
+      {
+        "source": "Opening Homebrewery Wiki Homepage!",
+        "locations": [
+          24733
+        ],
+        "target": "正在打開 Homebrewery 維基首頁！"
+      },
+      {
+        "source": "Opening Chat Commands page!",
+        "locations": [
+          24745,
+          24753
+        ],
+        "target": "正在打開聊天指令頁面！"
+      },
+      {
+        "source": "Opening How to make Anything page!",
+        "locations": [
+          24761
+        ],
+        "target": "正在打開各類內容的製作指南！"
+      },
+      {
+        "source": "Opening All-Items Properties page!",
+        "locations": [
+          24769
+        ],
+        "target": "正在打開所有物品的通用屬性頁面！"
+      },
+      {
+        "source": "Opening All-Armor Properties page!",
+        "locations": [
+          24777
+        ],
+        "target": "正在打開所有護甲的屬性頁面！"
+      },
+      {
+        "source": "Opening Only-Capes Properties page!",
+        "locations": [
+          24785
+        ],
+        "target": "正在打開披風專屬屬性頁面！"
+      },
+      {
+        "source": "Opening Only-Consumables Properties page!",
+        "locations": [
+          24793
+        ],
+        "target": "正在打開消耗品專屬屬性頁面！"
+      },
+      {
+        "source": "Opening Only-Dyes Properties page!",
+        "locations": [
+          24801
+        ],
+        "target": "正在打開染料專屬屬性頁面！"
+      },
+      {
+        "source": "Opening Only-Weapons Properties page!",
+        "locations": [
+          24811
+        ],
+        "target": "正在打開武器專屬屬性頁面！"
+      },
+      {
+        "source": "Searching wiki for your args!",
+        "locations": [
+          24823
+        ],
+        "target": "正在維基上搜尋你輸入的參數！"
+      },
+      {
+        "source": "Your position is:\nX: {0},\nY: {1},\nZ: {2}",
+        "locations": [
+          24837
+        ],
+        "target": "你的座標是：\nX: {0},\nY: {1},\nZ: {2}"
+      },
+      {
+        "source": "No Race specified!",
+        "locations": [
+          24855
+        ],
+        "target": "未指定種族！"
+      },
+      {
+        "source": "Your {0} range for {1} is {2}",
+        "locations": [
+          25002
+        ],
+        "target": "{0}的{1}調整範圍為 {2}"
+      },
+      {
+        "source": "No value given!",
+        "locations": [
+          25007
+        ],
+        "target": "未提供數值！"
+      },
+      {
+        "source": "Couldn't parse value!",
+        "locations": [
+          25018,
+          25030,
+          25044,
+          25650
+        ],
+        "target": "無法剖析該數值！"
+      },
+      {
+        "source": "Your {0} range for {1} is now {2}",
+        "locations": [
+          25052
+        ],
+        "target": "{0}的{1}調整範圍已變更為 {2}"
+      },
+      {
+        "source": "Unrecognised race name!",
+        "locations": [
+          25057
+        ],
+        "target": "無法識別該種族名稱！"
+      },
+      {
+        "source": "Unrecognised subcommand! / Couldn't parse min value!",
+        "locations": [
+          25060
+        ],
+        "target": "無法識別子指令，或無法剖析最小值！"
+      },
+      {
+        "source": "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "locations": [
+          25088,
+          25152
+        ],
+        "target": "測試染料目前數值：色相 {0:N2}，飽和度 {1:N2}，亮度 {2:N2}，對比度 {3:N2}"
+      },
+      {
+        "source": "Spawned a TEST Dye!",
+        "locations": [
+          25108
+        ],
+        "target": "已建立測試染料！"
+      },
+      {
+        "source": "TEST Dye Hue is now: {0:N2}",
+        "locations": [
+          25115
+        ],
+        "target": "測試染料的色相已變更為：{0:N2}"
+      },
+      {
+        "source": "TEST Dye Saturation is now: {0:N2}",
+        "locations": [
+          25123
+        ],
+        "target": "測試染料的飽和度已變更為：{0:N2}"
+      },
+      {
+        "source": "TEST Dye Brightness is now: {0:N2}",
+        "locations": [
+          25131
+        ],
+        "target": "測試染料的亮度已變更為：{0:N2}"
+      },
+      {
+        "source": "TEST Dye Contrast is now: {0:N2}",
+        "locations": [
+          25139
+        ],
+        "target": "測試染料的對比度已變更為：{0:N2}"
+      },
+      {
+        "source": "LogCommands in console is now on!",
+        "locations": [
+          25194
+        ],
+        "target": "已啟用主控台指令記錄（LogCommands）！"
+      },
+      {
+        "source": "LogCommands in console is now off!",
+        "locations": [
+          25200
+        ],
+        "target": "已關閉主控台指令記錄（LogCommands）！"
+      },
+      {
+        "source": "Freecam requires CameraDX to be on!",
+        "locations": [
+          25248
+        ],
+        "target": "需要啟用 CameraDX 才能使用自由鏡頭！"
+      },
+      {
+        "source": "Couldn't switch on Freecam!",
+        "locations": [
+          25253
+        ],
+        "target": "無法啟用自由鏡頭！"
+      },
+      {
+        "source": "Freecam switched ",
+        "locations": [
+          25265
+        ],
+        "target": "自由鏡頭已"
+      },
+      {
+        "source": "on",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "啟用"
+      },
+      {
+        "source": "off",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "停用"
+      },
+      {
+        "source": "Freecam switched on into Locked Mode!",
+        "locations": [
+          25274
+        ],
+        "target": "自由鏡頭已啟用，鏡頭位置已鎖定！"
+      },
+      {
+        "source": "Freecam Movement lock switched ",
+        "locations": [
+          25289
+        ],
+        "target": "角色移動鎖定已"
+      },
+      {
+        "source": "Freecam move axis switched to ",
+        "locations": [
+          25295
+        ],
+        "target": "自由鏡頭的移動座標系統已切換為："
+      },
+      {
+        "source": "world",
+        "locations": [
+          25295
+        ],
+        "target": "世界座標"
+      },
+      {
+        "source": "camera",
+        "locations": [
+          25295
+        ],
+        "target": "鏡頭座標"
+      },
+      {
+        "source": "Freecam move speed is {0:N2}!",
+        "locations": [
+          25304
+        ],
+        "target": "自由鏡頭的移動速度為 {0:N2}！"
+      },
+      {
+        "source": "No item to show!",
+        "locations": [
+          25322
+        ],
+        "target": "沒有可展示的物品！"
+      },
+      {
+        "source": "No matching item found!",
+        "locations": [
+          25328
+        ],
+        "target": "找不到相符的物品！"
+      },
+      {
+        "source": "NoFog is now ",
+        "locations": [
+          25378
+        ],
+        "target": "無霧模式（NoFog）已"
+      },
+      {
+        "source": "Cannot use this command as a client!",
+        "locations": [
+          25418,
+          25666
+        ],
+        "target": "只有主持連線遊戲或遊玩單人模式時才能使用這個指令！"
+      },
+      {
+        "source": "No argument given!",
+        "locations": [
+          25423
+        ],
+        "target": "未提供參數！"
+      },
+      {
+        "source": "ZA WARUDO! Toki yo tomare!",
+        "locations": [
+          25433
+        ],
+        "target": "ZA WARUDO！時間啊，停止吧！"
+      },
+      {
+        "source": "Time has stopped!",
+        "locations": [
+          25433
+        ],
+        "target": "時間停止了！"
+      },
+      {
+        "source": "...Soshite toki wa ugokidasu.",
+        "locations": [
+          25440
+        ],
+        "target": "……時間又開始流動了。"
+      },
+      {
+        "source": "Time has resumed!",
+        "locations": [
+          25440
+        ],
+        "target": "時間恢復流動！"
+      },
+      {
+        "source": "Time set to Sunrise (6am)!",
+        "locations": [
+          25449
+        ],
+        "target": "時間已設為日出（6:00）！"
+      },
+      {
+        "source": "Time set to Midday (12pm)!",
+        "locations": [
+          25458
+        ],
+        "target": "時間已設為正午（12:00）！"
+      },
+      {
+        "source": "Time set to Sunset (8pm)!",
+        "locations": [
+          25467
+        ],
+        "target": "時間已設為日落（20:00）！"
+      },
+      {
+        "source": "Time set to Midnight (0am/12am)!",
+        "locations": [
+          25476
+        ],
+        "target": "時間已設為午夜（0:00）！"
+      },
+      {
+        "source": "Time set to {0}am!",
+        "locations": [
+          25489
+        ],
+        "target": "時間已設定為 {0} am！"
+      },
+      {
+        "source": "Time set to {0}pm!",
+        "locations": [
+          25507
+        ],
+        "target": "時間已設定為 {0} pm！"
+      },
+      {
+        "source": "Time set to {0}{1}!",
+        "locations": [
+          25536
+        ],
+        "target": "時間已設定為 {0} {1}！"
+      },
+      {
+        "source": "Custom Jiggle is now ",
+        "locations": [
+          25560
+        ],
+        "target": "自訂晃動已"
+      },
+      {
+        "source": "Reloaded JiggleSettings.cfg file!",
+        "locations": [
+          25582
+        ],
+        "target": "已重新載入 JiggleSettings.cfg 檔案！"
+      },
+      {
+        "source": "Unrecognised body part name!",
+        "locations": [
+          25588
+        ],
+        "target": "無法識別該身體部位！"
+      },
+      {
+        "source": "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "locations": [
+          25595
+        ],
+        "target": "{0}：剛度 {1:N2}，彈性 {2:N2}，阻尼 {3:N2}，慣性 {4:N2}"
+      },
+      {
+        "source": "Failed to get a ConfigEntry!",
+        "locations": [
+          25606
+        ],
+        "target": "無法取得設定項目（ConfigEntry）！"
+      },
+      {
+        "source": "Unrecognised property name!",
+        "locations": [
+          25613
+        ],
+        "target": "無法識別該屬性名稱！"
+      },
+      {
+        "source": "{0}: {1}: {2:N2}",
+        "locations": [
+          25620
+        ],
+        "target": "{0}：{1}：{2:N2}"
+      },
+      {
+        "source": "Failed to get the ConfigEntry!",
+        "locations": [
+          25624,
+          25645
+        ],
+        "target": "無法取得該設定項目（ConfigEntry）！"
+      },
+      {
+        "source": "{0}: {1}: {2:N2} => {3:N2}",
+        "locations": [
+          25634
+        ],
+        "target": "{0}：{1}：{2:N2} => {3:N2}"
+      },
+      {
+        "source": "This map does not have Weather!",
+        "locations": [
+          25672
+        ],
+        "target": "此地圖沒有天氣效果！"
+      },
+      {
+        "source": "Weather forced on (Cycle stopped)",
+        "locations": [
+          25695
+        ],
+        "target": "天氣效果已強制啟用（循環已停止）"
+      },
+      {
+        "source": "Weather forced off (Cycle stopped)",
+        "locations": [
+          25703
+        ],
+        "target": "天氣效果已強制關閉（循環已停止）"
+      },
+      {
+        "source": "Weather cycle resumed",
+        "locations": [
+          25710
+        ],
+        "target": "天氣循環已恢復"
+      },
+      {
+        "source": "TailMode is currently: {0}",
+        "locations": [
+          25725
+        ],
+        "target": "目前尾巴模式（TailMode）：{0}"
+      },
+      {
+        "source": "TailMode set to: {0}",
+        "locations": [
+          25752
+        ],
+        "target": "尾巴模式（TailMode）已設為：{0}"
+      },
+      {
+        "source": "Toggled Weather ",
+        "locations": [],
+        "target": "天氣效果已"
+      },
+      {
+        "source": " (Cycle ",
+        "locations": [],
+        "target": " (循環："
+      },
+      {
+        "source": "running",
+        "locations": [],
+        "target": "進行中"
+      },
+      {
+        "source": "stopped",
+        "locations": [],
+        "target": "已停止"
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "target": "CameraDX 的環繞頭部模式已"
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "target": "CameraDX 的角色始終可見模式已"
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "target": "CameraDX 的忽略碰撞模式已"
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "target": "CameraDX 的縮放距離範圍已重置（0.6–60）"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "target": "CameraDX 的縮放步長和速度已重置（35.5、65.5）"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "target": "CameraDX 的角色始終可見、環繞頭部和忽略碰撞均已關閉"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "target": "CameraDX 的最小縮放距離已設為 {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "target": "CameraDX 的最大縮放距離已設為 {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "target": "CameraDX 縮放距離：最小 {0}，最大 {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "target": "CameraDX 的縮放步長已設為 {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "target": "CameraDX 的縮放速度已設為 {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "target": "CameraDX 的額外縮放鍵已"
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "target": " 不是有效的按鍵代碼（KeyCode）！"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "target": "CameraDX 的額外拉近鍵已設為 {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "target": "CameraDX 的額外拉遠鍵已設為 {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "target": "CameraDX 的額外縮放鍵逐格縮放模式已"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "target": "CameraDX 的額外拉近鍵已重置為 {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "target": "CameraDX 的額外拉遠鍵已重置為 {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "target": "鏡頭水平偏移範圍：{0} 至 {1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "target": "鏡頭垂直偏移範圍：{0} 至 {1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "target": "鏡頭向上偏移的上限：{0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "target": "鏡頭向下偏移的下限：{0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "target": "鏡頭水平偏移的左側限值：{0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "target": "鏡頭水平偏移的右側限值：{0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "鏡頭水平偏移範圍已重置：{0} 至 {1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "鏡頭垂直偏移範圍已重置：{0} 至 {1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "target": "遠裁切平面覆寫模式（OverrideFarClipPlane）已"
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "target": "遠裁切平面距離（FarClipPlane）：{0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "target": "遠裁切平面距離（FarClipPlane）已設為：{0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "target": "無法剖析該數值！"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "target": "LogLevel：-1（關閉記錄）"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "target": "LogLevel：0（全部）"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel：1（偵錯資訊、訊息、警告和錯誤）"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel：2（訊息、警告和錯誤）"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel：3（警告和錯誤）"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "target": "LogLevel：4（僅錯誤）"
+      }
+    ],
+    "help": [
+      {
+        "source": "Applies consumable effects",
+        "locations": [
+          23893
+        ],
+        "target": "施加消耗品效果"
+      },
+      {
+        "source": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]",
+        "locations": [
+          23893
+        ],
+        "target": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]"
+      },
+      {
+        "source": "Adjust character scales",
+        "locations": [
+          23902
+        ],
+        "target": "調整角色體型比例"
+      },
+      {
+        "source": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]",
+        "locations": [
+          23902
+        ],
+        "target": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]"
+      },
+      {
+        "source": "Mess with eye state",
+        "locations": [
+          23911
+        ],
+        "target": "調整眼睛狀態"
+      },
+      {
+        "source": "/hb look [Eye State, string] [duration, float: 2]",
+        "locations": [
+          23911
+        ],
+        "target": "/hb look [Eye State, string] [duration, float: 2]"
+      },
+      {
+        "source": "Mess with mouth state",
+        "locations": [
+          23920
+        ],
+        "target": "調整嘴巴狀態"
+      },
+      {
+        "source": "/hb mouth [duration, float: 2]",
+        "locations": [
+          23920
+        ],
+        "target": "/hb mouth [duration, float: 2]"
+      },
+      {
+        "source": "CameraDX controls",
+        "locations": [
+          23928
+        ],
+        "target": "CameraDX 控制指令"
+      },
+      {
+        "source": "/hb cam [subcommand, string] [value1, float] [value2, float]\nUse `/hb wiki commands` for subcommands!",
+        "locations": [
+          23928
+        ],
+        "target": "/hb cam [subcommand, string] [value1, float] [value2, float]\n輸入 `/hb wiki commands` 查看子指令。"
+      },
+      {
+        "source": "Food level controls",
+        "locations": [
+          23937
+        ],
+        "target": "控制飽食度"
+      },
+      {
+        "source": "/hb food [subcommand, string or value, float]",
+        "locations": [
+          23937
+        ],
+        "target": "/hb food [subcommand, string or value, float]"
+      },
+      {
+        "source": "Controls config values for BlinkPatch",
+        "locations": [
+          23945
+        ],
+        "target": "調整 BlinkPatch 的設定值"
+      },
+      {
+        "source": "/hb blink [subcommand, string or value, float]",
+        "locations": [
+          23945
+        ],
+        "target": "/hb blink [subcommand, string or value, float]"
+      },
+      {
+        "source": "Nudges you slightly to get unstuck",
+        "locations": [
+          23953
+        ],
+        "target": "稍微推動角色，讓你從卡住的地方脫身"
+      },
+      {
+        "source": "Interact with NPCs remotely!",
+        "locations": [
+          23962
+        ],
+        "target": "遠端和 NPC 互動！"
+      },
+      {
+        "source": "/hb call [contact, string] [index, integer]",
+        "locations": [
+          23962
+        ],
+        "target": "/hb call [contact, string] [index, integer]"
+      },
+      {
+        "source": "Opens Homebrewery Wiki pages",
+        "locations": [
+          23971
+        ],
+        "target": "打開 Homebrewery 維基頁面"
+      },
+      {
+        "source": "/hb wiki [keyword, string]\r\nValid keywords: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nAnything else will be URLEncoded and searched in the github repo",
+        "locations": [
+          23971
+        ],
+        "target": "/hb wiki [keyword, string]\r\n有效關鍵字：commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\n其他關鍵字會先經過 URL 編碼，再到 GitHub 儲存庫的 Wiki 搜尋。"
+      },
+      {
+        "source": "Displays your current XYZ coordinates",
+        "locations": [
+          23979
+        ],
+        "target": "顯示你目前的 X、Y、Z 座標"
+      },
+      {
+        "source": "Edit the values in your proportions limits cfg files in-game.",
+        "locations": [
+          23987
+        ],
+        "target": "在遊戲內修改體型限制設定檔中的數值。"
+      },
+      {
+        "source": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]",
+        "locations": [
+          23987
+        ],
+        "target": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]"
+      },
+      {
+        "source": "Use this to alter the values of TEST Dye instead of the hotkeys. Without any subcommands, this will just print the current values.",
+        "locations": [
+          23995
+        ],
+        "target": "無需快捷鍵即可更改測試染料的數值。不帶子指令時，只顯示目前數值。"
+      },
+      {
+        "source": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]",
+        "locations": [
+          23995
+        ],
+        "target": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]"
+      },
+      {
+        "source": "Controls logging of Homebrewery commands to the HB log file",
+        "locations": [
+          24003
+        ],
+        "target": "查看或變更記錄層級。使用 /hb log cmd 啟用或停用主控台中的指令記錄。"
+      },
+      {
+        "source": "/hb log [subcommand, string or value, int]",
+        "locations": [
+          24003
+        ],
+        "target": "/hb log [subcommand, string or value, int]"
+      },
+      {
+        "source": "Toggles Freecam mode on/off",
+        "locations": [
+          24011
+        ],
+        "target": "啟用或關閉自由鏡頭"
+      },
+      {
+        "source": "/hb fc [subcommand, string] [value, float]",
+        "locations": [
+          24011
+        ],
+        "target": "/hb fc [subcommand, string] [value, float]"
+      },
+      {
+        "source": "Lets you use the emote that shows off an item",
+        "locations": [
+          24020
+        ],
+        "target": "執行展示物品的動作"
+      },
+      {
+        "source": "Toggles fog on or off.",
+        "locations": [
+          24028
+        ],
+        "target": "啟用或關閉霧效。"
+      },
+      {
+        "source": "Lets you customise the DynamicBone properties responsible for the jiggle physics",
+        "locations": [
+          24036
+        ],
+        "target": "允許調整控制晃動物理效果的 DynamicBone 屬性"
+      },
+      {
+        "source": "/hb jiggle [part, string] [property, string] [value, float]",
+        "locations": [
+          24036
+        ],
+        "target": "/hb jiggle [part, string] [property, string] [value, float]"
+      },
+      {
+        "source": "Allows you to force the tail to stay up or down independant from whatever a Cape wants to do. States: 'cape', 'up', 'down'.",
+        "locations": [
+          24044
+        ],
+        "target": "'cape' 讓披風決定尾巴的姿勢。'up' 和 'down' 分別讓尾巴保持抬起或放下，不受披風影響。"
+      },
+      {
+        "source": "/hb tail [state, string]",
+        "locations": [
+          24044
+        ],
+        "target": "/hb tail [state, string]"
+      },
+      {
+        "source": "Lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24053
+        ],
+        "target": "調整晝夜循環。僅限連線主機或單人模式。"
+      },
+      {
+        "source": "/hb time [subcommand, string or float]",
+        "locations": [
+          24053
+        ],
+        "target": "/hb time [subcommand, string or float]"
+      },
+      {
+        "source": "Lets you toggle the weather, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24061
+        ],
+        "target": "啟用或停用天氣效果。僅限連線主機或單人模式。"
+      },
+      {
+        "source": "/hb weather [subcommand, string]",
+        "locations": [
+          24061
+        ],
+        "target": "/hb weather [subcommand, string]"
+      },
+      {
+        "source": "Homebrewery Commands",
+        "locations": [],
+        "target": "Homebrewery 指令"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "token": 100663387,
+      "type": "Homebrewery.HB",
+      "name": "Nudge",
+      "stock": [
+        "HB - Nudging you out of terrain."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "HB 正稍微推開你的角色，讓你脫離地形。"
+        }
+      ]
+    },
+    {
+      "token": 100663389,
+      "type": "Homebrewery.HB",
+      "name": "MainMenuLabel",
+      "stock": [
+        "_GameUI_MainMenu/_mainMenu/Canvas_MainMenu/_text_versionDisplay",
+        "HomebreweryMainMenuLabel",
+        "& Homebrewery 4.7.13",
+        "& Knuckles"
+      ],
+      "bindings": [
+        {
+          "index": 2,
+          "target": "與 Homebrewery 4.7.13"
+        },
+        {
+          "index": 3,
+          "target": "與納克魯斯"
+        }
+      ]
+    },
+    {
+      "token": 100663390,
+      "type": "Homebrewery.HB",
+      "name": "MakeASkill",
+      "stock": [
+        "SKILL_Cool Skill",
+        "Cool Skill",
+        "joker",
+        "Skill Scroll (",
+        ")",
+        "Teaches the user ",
+        ", applying it to the general skillbook.",
+        "joker"
+      ],
+      "bindings": [
+        {
+          "index": 5,
+          "target": "使用後可學會技能「"
+        },
+        {
+          "index": 6,
+          "target": "」，並將它加入通用技能書。"
+        }
+      ]
+    },
+    {
+      "token": 100663415,
+      "type": "Homebrewery.Patches.ItemMenuCell_Patches",
+      "name": "Cell_OnAwakePatch",
+      "stock": [
+        "HB_undyeButton",
+        "Un-Dye...",
+        "HB_undyeAllButton",
+        "All Gear",
+        "HB_undyeHelmButton",
+        "Helm",
+        "HB_undyeCapeButton",
+        "Cape",
+        "HB_undyeChestpieceButton",
+        "Chest",
+        "HB_undyeLeggingsButton",
+        "Legs",
+        "HB_undyeEyesButton",
+        "Eyes",
+        "HB_undyeMouthButton",
+        "Mouth",
+        "HB_dyeAllButton",
+        "All Gear",
+        "HB_dyeHelmButton",
+        "Just Helm",
+        "HB_dyeCapeButton",
+        "Just Cape",
+        "HB_dyeChestpieceButton",
+        "Just Chest",
+        "HB_dyeLeggingsButton",
+        "Just Legs",
+        "HB_dyeEyesButton",
+        "Dye Eyes?",
+        "HB_dyeMouthButton",
+        "Dye Mouth?",
+        "HB_showItemButton",
+        "Show Off"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "去除染色……"
+        },
+        {
+          "index": 3,
+          "target": "全部裝備"
+        },
+        {
+          "index": 5,
+          "target": "頭盔"
+        },
+        {
+          "index": 7,
+          "target": "披風"
+        },
+        {
+          "index": 9,
+          "target": "胸甲"
+        },
+        {
+          "index": 11,
+          "target": "腿甲"
+        },
+        {
+          "index": 13,
+          "target": "眼睛"
+        },
+        {
+          "index": 15,
+          "target": "嘴巴"
+        },
+        {
+          "index": 17,
+          "target": "全部裝備"
+        },
+        {
+          "index": 19,
+          "target": "僅頭盔"
+        },
+        {
+          "index": 21,
+          "target": "僅披風"
+        },
+        {
+          "index": 23,
+          "target": "僅胸甲"
+        },
+        {
+          "index": 25,
+          "target": "僅腿甲"
+        },
+        {
+          "index": 27,
+          "target": "給眼睛染色？"
+        },
+        {
+          "index": 29,
+          "target": "給嘴巴染色？"
+        },
+        {
+          "index": 31,
+          "target": "展示"
+        }
+      ]
+    },
+    {
+      "token": 100663476,
+      "type": "Homebrewery.Patches.ScriptableStatusConsumable_Patches",
+      "name": "FoodStat",
+      "stock": [
+        "Too Full to Eat"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "太飽了，吃不下"
+        }
+      ]
+    },
+    {
+      "token": 100663630,
+      "type": "Homebrewery.Code.Shop",
+      "name": "ShopText",
+      "stock": [
+        "<size=18>Previous: ",
+        ".\r\nCurrent: ",
+        ".\r\nNext: ",
+        ".</size>"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "<size=18>上一個："
+        },
+        {
+          "index": 1,
+          "target": ".\r\n目前："
+        },
+        {
+          "index": 2,
+          "target": ".\r\n下一個："
+        }
+      ]
+    },
+    {
+      "token": 100664082,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X：原版"
+        }
+      ]
+    },
+    {
+      "token": 100664084,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}：原版"
+        }
+      ]
+    },
+    {
+      "token": 100664105,
+      "type": "Homebrewery.Code.Component.CondEffectManager",
+      "name": "AddEffect",
+      "stock": [
+        "Condition Effects list is full",
+        "Condition is for Safe Zones Only"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "狀態效果清單已滿"
+        },
+        {
+          "index": 1,
+          "target": "此狀態效果僅適用於安全區"
+        }
+      ]
+    },
+    {
+      "token": 100664141,
+      "type": "Homebrewery.Code.Component.Phone",
+      "name": "RescuePlayer",
+      "stock": [
+        "Assets/Scenes/00_zone_forest/_zone00_sanctumArena.unity",
+        "spawnPoint",
+        "Assets/Scenes/00_zone_forest/_zone00_sanctum.unity",
+        "respawnPoint",
+        "HB Phone is rescuing you from the void!",
+        "Idle"
+      ],
+      "bindings": [
+        {
+          "index": 4,
+          "target": "Homebrewery 電話正在把你從虛空中救回來！"
+        }
+      ]
+    },
+    {
+      "token": 100664153,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X：原版"
+        }
+      ]
+    },
+    {
+      "token": 100664155,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}：原版"
+        }
+      ]
+    },
+    {
+      "token": 100664175,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "Cam",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off",
+        "CameraDX is now on",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "使用自由鏡頭時無法關閉 CameraDX！"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX 已關閉"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX 已啟用"
+        },
+        {
+          "index": 3,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664176,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOn",
+      "stock": [
+        "CameraDX is now on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 已啟用"
+        }
+      ]
+    },
+    {
+      "token": 100664177,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOff",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "使用自由鏡頭時無法關閉 CameraDX！"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX 已關閉"
+        }
+      ]
+    },
+    {
+      "token": 100664187,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXKeys",
+      "stock": [
+        "CameraDX ExtraKeys are now ",
+        "off",
+        "on",
+        "in",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "out",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "step",
+        "CameraDX ExtraKeysStepMode is now ",
+        "off",
+        "on",
+        "reset",
+        "PageDown",
+        "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "PageUp",
+        "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的額外縮放鍵已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        },
+        {
+          "index": 4,
+          "target": " 不是有效的按鍵代碼（KeyCode）！"
+        },
+        {
+          "index": 5,
+          "target": "CameraDX 的額外拉近鍵已設為 {0}"
+        },
+        {
+          "index": 7,
+          "target": " 不是有效的按鍵代碼（KeyCode）！"
+        },
+        {
+          "index": 8,
+          "target": "CameraDX 的額外拉遠鍵已設為 {0}"
+        },
+        {
+          "index": 10,
+          "target": "CameraDX 的額外縮放鍵逐格縮放模式已"
+        },
+        {
+          "index": 11,
+          "target": "停用"
+        },
+        {
+          "index": 12,
+          "target": "啟用"
+        },
+        {
+          "index": 15,
+          "target": "CameraDX 的額外拉近鍵已重置為 {0}"
+        },
+        {
+          "index": 17,
+          "target": "CameraDX 的額外拉遠鍵已重置為 {0}"
+        },
+        {
+          "index": 18,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664188,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraOffset",
+      "stock": [
+        "Camera Horizontal offset range is {0} to {1}",
+        "Camera Vertical offset range is {0} to {1}",
+        "up",
+        "Camera max Vertical offset (Up) is {0}",
+        "down",
+        "Camera min Vertical offset (Down) is {0}",
+        "left",
+        "Camera min Horizontal offset (Left) is {0}",
+        "right",
+        "Camera max Horizontal offset (Right) is {0}",
+        "reset",
+        "Camera Horizontal offset range reset: {0} to {1}",
+        "Camera Vertical offset range reset: {0} to {1}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "鏡頭水平偏移範圍：{0} 至 {1}"
+        },
+        {
+          "index": 1,
+          "target": "鏡頭垂直偏移範圍：{0} 至 {1}"
+        },
+        {
+          "index": 3,
+          "target": "鏡頭向上偏移的上限：{0}"
+        },
+        {
+          "index": 5,
+          "target": "鏡頭向下偏移的下限：{0}"
+        },
+        {
+          "index": 7,
+          "target": "鏡頭水平偏移的左側限值：{0}"
+        },
+        {
+          "index": 9,
+          "target": "鏡頭水平偏移的右側限值：{0}"
+        },
+        {
+          "index": 11,
+          "target": "鏡頭水平偏移範圍已重置：{0} 至 {1}"
+        },
+        {
+          "index": 12,
+          "target": "鏡頭垂直偏移範圍已重置：{0} 至 {1}"
+        },
+        {
+          "index": 13,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664197,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Effects",
+      "stock": [
+        "No Effect specified!",
+        "Invalid Effect Name: ",
+        "Applying {0} for {1}s at {2} power!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "未指定效果！"
+        },
+        {
+          "index": 1,
+          "target": "無效的效果名稱："
+        },
+        {
+          "index": 2,
+          "target": "正在以 {2} 的強度施加 {0}，持續 {1} 秒！"
+        }
+      ]
+    },
+    {
+      "token": 100664198,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Scale",
+      "stock": [
+        "No Slider specified!",
+        "save",
+        "Saved current values to your save file!",
+        "reset",
+        "Reloaded values from your save file!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "torso",
+        "chest",
+        "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "size",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Value for {0} is {1:N2}",
+        "Couldn't parse endpoint value!",
+        "Current value for ",
+        " is already outside of scales limits!",
+        "Endpoint value is outside of ",
+        " scales limits!",
+        "{0} scaling from {1:N2} to {2} over {3}s"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "未指定體型滑桿！"
+        },
+        {
+          "index": 2,
+          "target": "目前數值已寫入存檔！"
+        },
+        {
+          "index": 4,
+          "target": "已從存檔重新載入數值！"
+        },
+        {
+          "index": 9,
+          "target": "乳房顯示已關閉！你想用的是 'torso'/'chest' 嗎？"
+        },
+        {
+          "index": 12,
+          "target": "乳房顯示已啟用！你想用的是 'boobs'/'tits' 嗎？"
+        },
+        {
+          "index": 25,
+          "target": "無法識別該體型滑桿名稱！"
+        },
+        {
+          "index": 26,
+          "target": "{0}的數值為 {1:N2}"
+        },
+        {
+          "index": 27,
+          "target": "無法剖析目標值！"
+        },
+        {
+          "index": 28,
+          "target": "「"
+        },
+        {
+          "index": 29,
+          "target": "」的目前數值已超出調整範圍！"
+        },
+        {
+          "index": 30,
+          "target": "「"
+        },
+        {
+          "index": 31,
+          "target": "」的目標值超出調整範圍！"
+        },
+        {
+          "index": 32,
+          "target": "{0}將在 {3} 秒內從 {1:N2} 調整為 {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664199,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Look",
+      "stock": [
+        "No State specified!",
+        "Setting eyes to {0}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "未指定狀態！"
+        },
+        {
+          "index": 1,
+          "target": "眼睛狀態設為 {0}！"
+        }
+      ]
+    },
+    {
+      "token": 100664200,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Mouth",
+      "stock": [
+        "Opening mouth!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "正在張開嘴巴！"
+        }
+      ]
+    },
+    {
+      "token": 100664201,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Food",
+      "stock": [
+        "Food level is currently: {0}",
+        "bypass",
+        "BypassFoodCapacity is now {0}",
+        "rate",
+        "FoodDigestRate is now {0}",
+        "cap",
+        "FoodCapacity is now {0}",
+        "Food level is now: {0}",
+        "fatlyss",
+        "Fatlyss Mode is now ",
+        "Off",
+        "On",
+        "!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "目前飽食度：{0}"
+        },
+        {
+          "index": 2,
+          "target": "BypassFoodCapacity 目前值：{0}"
+        },
+        {
+          "index": 4,
+          "target": "FoodDigestRate 目前值：{0}"
+        },
+        {
+          "index": 6,
+          "target": "FoodCapacity 目前值：{0}"
+        },
+        {
+          "index": 7,
+          "target": "飽食度已變更為：{0}"
+        },
+        {
+          "index": 9,
+          "target": "Fatlyss 模式已"
+        },
+        {
+          "index": 10,
+          "target": "停用"
+        },
+        {
+          "index": 11,
+          "target": "啟用"
+        },
+        {
+          "index": 13,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664202,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Blink",
+      "stock": [
+        "BlinkPatch is now off",
+        "BlinkPatch is now on",
+        "on",
+        "BlinkPatch is now on",
+        "off",
+        "BlinkPatch is now off",
+        "reset",
+        "BlinkPercent set to default (30)",
+        "BlinkPercent is now {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "BlinkPatch 已關閉"
+        },
+        {
+          "index": 1,
+          "target": "BlinkPatch 已啟用"
+        },
+        {
+          "index": 3,
+          "target": "BlinkPatch 已啟用"
+        },
+        {
+          "index": 5,
+          "target": "BlinkPatch 已關閉"
+        },
+        {
+          "index": 7,
+          "target": "BlinkPercent 已恢復預設值（30）"
+        },
+        {
+          "index": 8,
+          "target": "BlinkPercent 已設為 {0}"
+        },
+        {
+          "index": 9,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664203,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Unstuck",
+      "stock": [
+        "Nudged you slightly."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "已稍微推開你的角色。"
+        }
+      ]
+    },
+    {
+      "token": 100664204,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Call",
+      "stock": [
+        "Called HB Phone",
+        "_npc_",
+        "HB",
+        "HB",
+        "Based",
+        "Based",
+        "Portal",
+        "WorldPortal",
+        "World Portal",
+        "portal",
+        "Torta",
+        "Fisher",
+        "_npc_fisher",
+        "Torta",
+        "Vanity",
+        "Mirror",
+        "VanityMirror",
+        "Vanity Mirror",
+        "_npc_vanityMirror",
+        "Vanity",
+        "Frankie",
+        "_npc_sallyWorker_frankie_01",
+        "Craig",
+        "_npc_sallyWorker_craig",
+        "Trip",
+        "_npc_dyeMerchant",
+        "Mad Statue",
+        "MadStatue",
+        "_npc_madStatue",
+        "Ammagon",
+        "Porky",
+        "_npc_ammagon",
+        "Contact unavailable!",
+        "Index was out of range, using #0!",
+        "{0}",
+        "Called {0} (Skipped to branch #{1})",
+        "Called "
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "已打開 Homebrewery 電話"
+        },
+        {
+          "index": 32,
+          "target": "聯絡人目前無法接通！"
+        },
+        {
+          "index": 33,
+          "target": "索引超出範圍，改用第 0 項！"
+        },
+        {
+          "index": 35,
+          "target": "已聯絡 {0}（直接跳到第 {1} 個對話分支）"
+        },
+        {
+          "index": 36,
+          "target": "已聯絡："
+        }
+      ]
+    },
+    {
+      "token": 100664205,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CallWorldPortal",
+      "stock": [
+        "_entity_worldPortal",
+        "World Portal unavailable!",
+        "Called World Portal"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "世界傳送門不可用！"
+        },
+        {
+          "index": 2,
+          "target": "已打開世界傳送門"
+        }
+      ]
+    },
+    {
+      "token": 100664206,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Wiki",
+      "stock": [
+        "Opening Homebrewery Wiki Homepage!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
+        "commands",
+        "cmd",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands",
+        "effects",
+        "effect",
+        "fx",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List",
+        "guide",
+        "Opening How to make Anything page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything",
+        "item",
+        "items",
+        "Opening All-Items Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have",
+        "armor",
+        "armour",
+        "gear",
+        "clothes",
+        "clothing",
+        "Opening All-Armor Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have",
+        "cape",
+        "capes",
+        "Opening Only-Capes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have",
+        "consumable",
+        "consumables",
+        "food",
+        "Opening Only-Consumables Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have",
+        "dye",
+        "dyes",
+        "Opening Only-Dyes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have",
+        "weapon",
+        "weapons",
+        "Opening Only-Weapons Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have",
+        "Searching wiki for your args!",
+        "https://github.com/search?q=repo%3ACatman-232%2FHomebrewery+",
+        "&type=wikis"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "正在打開 Homebrewery 維基首頁！"
+        },
+        {
+          "index": 4,
+          "target": "正在打開聊天指令頁面！"
+        },
+        {
+          "index": 9,
+          "target": "正在開啟消耗品效果清單！"
+        },
+        {
+          "index": 12,
+          "target": "正在打開各類內容的製作指南！"
+        },
+        {
+          "index": 16,
+          "target": "正在打開所有物品的通用屬性頁面！"
+        },
+        {
+          "index": 23,
+          "target": "正在打開所有護甲的屬性頁面！"
+        },
+        {
+          "index": 27,
+          "target": "正在打開披風專屬屬性頁面！"
+        },
+        {
+          "index": 32,
+          "target": "正在打開消耗品專屬屬性頁面！"
+        },
+        {
+          "index": 36,
+          "target": "正在打開染料專屬屬性頁面！"
+        },
+        {
+          "index": 40,
+          "target": "正在打開武器專屬屬性頁面！"
+        },
+        {
+          "index": 42,
+          "target": "正在維基上搜尋你輸入的參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664207,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Xyz",
+      "stock": [
+        "Your position is:\nX: {0},\nY: {1},\nZ: {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "你的座標是：\nX: {0},\nY: {1},\nZ: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664208,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "MyLimits",
+      "stock": [
+        "No Slider specified!",
+        "No Race specified!",
+        "byrdle",
+        "bird",
+        "chang",
+        "rat",
+        "imp",
+        "goblin",
+        "gob",
+        "kubold",
+        "kobold",
+        "poon",
+        "pon",
+        "me",
+        "Unrecognised race name!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "torso",
+        "chest",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Your {0} range for {1} is {2}",
+        "No value given!",
+        "min",
+        "Couldn't parse value!",
+        "max",
+        "Couldn't parse value!",
+        "Couldn't parse value!",
+        "Unrecognised subcommand! / Couldn't parse min value!",
+        "Your {0} range for {1} is now {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "未指定體型滑桿！"
+        },
+        {
+          "index": 1,
+          "target": "未指定種族！"
+        },
+        {
+          "index": 14,
+          "target": "無法識別該種族名稱！"
+        },
+        {
+          "index": 32,
+          "target": "無法識別該體型滑桿名稱！"
+        },
+        {
+          "index": 33,
+          "target": "{0}的{1}調整範圍為 {2}"
+        },
+        {
+          "index": 34,
+          "target": "未提供數值！"
+        },
+        {
+          "index": 36,
+          "target": "無法剖析該數值！"
+        },
+        {
+          "index": 38,
+          "target": "無法剖析該數值！"
+        },
+        {
+          "index": 39,
+          "target": "無法剖析該數值！"
+        },
+        {
+          "index": 40,
+          "target": "無法識別子指令，或無法剖析最小值！"
+        },
+        {
+          "index": 41,
+          "target": "{0}的{1}調整範圍已變更為 {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664209,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "TestDye",
+      "stock": [
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "give",
+        "spawn",
+        "drop",
+        "Spawned a TEST Dye!",
+        "hue",
+        "TEST Dye Hue is now: {0:N2}",
+        "sat",
+        "saturation",
+        "TEST Dye Saturation is now: {0:N2}",
+        "bri",
+        "brightness",
+        "TEST Dye Brightness is now: {0:N2}",
+        "con",
+        "contrast",
+        "TEST Dye Contrast is now: {0:N2}",
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "測試染料目前數值：色相 {0:N2}，飽和度 {1:N2}，亮度 {2:N2}，對比度 {3:N2}"
+        },
+        {
+          "index": 4,
+          "target": "已建立測試染料！"
+        },
+        {
+          "index": 6,
+          "target": "測試染料的色相已變更為：{0:N2}"
+        },
+        {
+          "index": 9,
+          "target": "測試染料的飽和度已變更為：{0:N2}"
+        },
+        {
+          "index": 12,
+          "target": "測試染料的亮度已變更為：{0:N2}"
+        },
+        {
+          "index": 15,
+          "target": "測試染料的對比度已變更為：{0:N2}"
+        },
+        {
+          "index": 16,
+          "target": "測試染料目前數值：色相 {0:N2}，飽和度 {1:N2}，亮度 {2:N2}，對比度 {3:N2}"
+        },
+        {
+          "index": 17,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664210,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogCFG",
+      "stock": [
+        "cmd",
+        "LogCommands in console is now on!",
+        "LogCommands in console is now off!",
+        "LogCommands in console is now off!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "已啟用主控台指令記錄（LogCommands）！"
+        },
+        {
+          "index": 2,
+          "target": "已關閉主控台指令記錄（LogCommands）！"
+        },
+        {
+          "index": 3,
+          "target": "已關閉主控台指令記錄（LogCommands）！"
+        },
+        {
+          "index": 4,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664212,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Freecam",
+      "stock": [
+        "Freecam requires CameraDX to be on!",
+        "Couldn't switch on Freecam!",
+        "Freecam switched ",
+        "off",
+        "on",
+        "!",
+        "lock",
+        "Freecam switched on into Locked Mode!",
+        "Freecam Movement lock switched ",
+        "off",
+        "on",
+        "!",
+        "axis",
+        "Freecam move axis switched to ",
+        "camera",
+        "world",
+        "!",
+        "speed",
+        "Freecam move speed is {0:N2}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "需要啟用 CameraDX 才能使用自由鏡頭！"
+        },
+        {
+          "index": 1,
+          "target": "無法啟用自由鏡頭！"
+        },
+        {
+          "index": 2,
+          "target": "自由鏡頭已"
+        },
+        {
+          "index": 3,
+          "target": "停用"
+        },
+        {
+          "index": 4,
+          "target": "啟用"
+        },
+        {
+          "index": 7,
+          "target": "自由鏡頭已啟用，鏡頭位置已鎖定！"
+        },
+        {
+          "index": 8,
+          "target": "角色移動鎖定已"
+        },
+        {
+          "index": 9,
+          "target": "停用"
+        },
+        {
+          "index": 10,
+          "target": "啟用"
+        },
+        {
+          "index": 13,
+          "target": "自由鏡頭的移動座標系統已切換為："
+        },
+        {
+          "index": 14,
+          "target": "鏡頭座標"
+        },
+        {
+          "index": 15,
+          "target": "世界座標"
+        },
+        {
+          "index": 18,
+          "target": "自由鏡頭的移動速度為 {0:N2}！"
+        }
+      ]
+    },
+    {
+      "token": 100664213,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Show",
+      "stock": [
+        "No item to show!",
+        "No matching item found!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "沒有可展示的物品！"
+        },
+        {
+          "index": 1,
+          "target": "找不到相符的物品！"
+        }
+      ]
+    },
+    {
+      "token": 100664216,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Fog",
+      "stock": [
+        "NoFog is now ",
+        "off",
+        "on",
+        "!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "無霧模式（NoFog）已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        }
+      ]
+    },
+    {
+      "token": 100664217,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Time",
+      "stock": [
+        "Cannot use this command as a client!",
+        "No argument given!",
+        "stop",
+        "freeze",
+        "pause",
+        "Time has stopped!",
+        "ZA WARUDO! Toki yo tomare!",
+        "go",
+        "resume",
+        "start",
+        "Time has resumed!",
+        "...Soshite toki wa ugokidasu.",
+        "morning",
+        "Time set to Sunrise (6am)!",
+        "day",
+        "Time set to Midday (12pm)!",
+        "evening",
+        "Time set to Sunset (8pm)!",
+        "night",
+        "Time set to Midnight (0am/12am)!",
+        "am",
+        "Time set to {0}am!",
+        "Argument not recognised!",
+        "pm",
+        "Time set to {0}pm!",
+        "Argument not recognised!",
+        "am",
+        "pm",
+        "Time set to {0}{1}!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "只有主持連線遊戲或遊玩單人模式時才能使用這個指令！"
+        },
+        {
+          "index": 1,
+          "target": "未提供參數！"
+        },
+        {
+          "index": 5,
+          "target": "時間停止了！"
+        },
+        {
+          "index": 6,
+          "target": "ZA WARUDO！時間啊，停止吧！"
+        },
+        {
+          "index": 10,
+          "target": "時間恢復流動！"
+        },
+        {
+          "index": 11,
+          "target": "……時間又開始流動了。"
+        },
+        {
+          "index": 13,
+          "target": "時間已設為日出（6:00）！"
+        },
+        {
+          "index": 15,
+          "target": "時間已設為正午（12:00）！"
+        },
+        {
+          "index": 17,
+          "target": "時間已設為日落（20:00）！"
+        },
+        {
+          "index": 19,
+          "target": "時間已設為午夜（0:00）！"
+        },
+        {
+          "index": 21,
+          "target": "時間已設定為 {0} am！"
+        },
+        {
+          "index": 22,
+          "target": "無法識別該參數！"
+        },
+        {
+          "index": 24,
+          "target": "時間已設定為 {0} pm！"
+        },
+        {
+          "index": 25,
+          "target": "無法識別該參數！"
+        },
+        {
+          "index": 28,
+          "target": "時間已設定為 {0} {1}！"
+        },
+        {
+          "index": 29,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664218,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "JiggleSettings",
+      "stock": [
+        "Custom Jiggle is now ",
+        "off",
+        "on",
+        "!",
+        "reload",
+        "Reloaded JiggleSettings.cfg file!",
+        "Unrecognised body part name!",
+        "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "Failed to get a ConfigEntry!",
+        "Unrecognised property name!",
+        "{0}: {1}: {2:N2}",
+        "Failed to get the ConfigEntry!",
+        "{0}: {1}: {2:N2} => {3:N2}",
+        "Failed to get the ConfigEntry!",
+        "Couldn't parse value!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "自訂晃動已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        },
+        {
+          "index": 5,
+          "target": "已重新載入 JiggleSettings.cfg 檔案！"
+        },
+        {
+          "index": 6,
+          "target": "無法識別該身體部位！"
+        },
+        {
+          "index": 7,
+          "target": "{0}：剛度 {1:N2}，彈性 {2:N2}，阻尼 {3:N2}，慣性 {4:N2}"
+        },
+        {
+          "index": 8,
+          "target": "無法取得設定項目（ConfigEntry）！"
+        },
+        {
+          "index": 9,
+          "target": "無法識別該屬性名稱！"
+        },
+        {
+          "index": 11,
+          "target": "無法取得該設定項目（ConfigEntry）！"
+        },
+        {
+          "index": 13,
+          "target": "無法取得該設定項目（ConfigEntry）！"
+        },
+        {
+          "index": 14,
+          "target": "無法剖析該數值！"
+        }
+      ]
+    },
+    {
+      "token": 100664219,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Weather",
+      "stock": [
+        "Cannot use this command as a client!",
+        "This map does not have Weather!",
+        "Toggled Weather ",
+        "Off",
+        "On",
+        " (Cycle ",
+        "running",
+        "stopped",
+        ")",
+        "on",
+        "Weather forced on (Cycle stopped)",
+        "off",
+        "Weather forced off (Cycle stopped)",
+        "reset",
+        "Weather cycle resumed",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "只有主持連線遊戲或遊玩單人模式時才能使用這個指令！"
+        },
+        {
+          "index": 1,
+          "target": "此地圖沒有天氣效果！"
+        },
+        {
+          "index": 2,
+          "target": "天氣效果已"
+        },
+        {
+          "index": 3,
+          "target": "停用"
+        },
+        {
+          "index": 4,
+          "target": "啟用"
+        },
+        {
+          "index": 5,
+          "target": " (循環："
+        },
+        {
+          "index": 6,
+          "target": "進行中"
+        },
+        {
+          "index": 7,
+          "target": "已停止"
+        },
+        {
+          "index": 10,
+          "target": "天氣效果已強制啟用（循環已停止）"
+        },
+        {
+          "index": 12,
+          "target": "天氣效果已強制關閉（循環已停止）"
+        },
+        {
+          "index": 14,
+          "target": "天氣循環已恢復"
+        },
+        {
+          "index": 15,
+          "target": "無法識別該參數！"
+        }
+      ]
+    },
+    {
+      "token": 100664220,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CapeTailMode",
+      "stock": [
+        "TailMode is currently: {0}",
+        "Argument not recognised!",
+        "cape",
+        "up",
+        "down",
+        "TailMode set to: {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "目前尾巴模式（TailMode）：{0}"
+        },
+        {
+          "index": 1,
+          "target": "無法識別該參數！"
+        },
+        {
+          "index": 5,
+          "target": "尾巴模式（TailMode）已設為：{0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的環繞頭部模式已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的角色始終可見模式已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的忽略碰撞模式已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的縮放距離範圍已重置（0.6–60）"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX 的縮放步長和速度已重置（35.5、65.5）"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX 的角色始終可見、環繞頭部和忽略碰撞均已關閉"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的最小縮放距離已設為 {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的最大縮放距離已設為 {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 縮放距離：最小 {0}，最大 {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的縮放步長已設為 {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX 的縮放速度已設為 {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "遠裁切平面覆寫模式（OverrideFarClipPlane）已"
+        },
+        {
+          "index": 1,
+          "target": "停用"
+        },
+        {
+          "index": 2,
+          "target": "啟用"
+        },
+        {
+          "index": 4,
+          "target": "遠裁切平面距離（FarClipPlane）：{0}"
+        },
+        {
+          "index": 5,
+          "target": "遠裁切平面距離（FarClipPlane）已設為：{0}"
+        },
+        {
+          "index": 6,
+          "target": "無法剖析該數值！"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel：-1（關閉記錄）"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel：0（全部）"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel：1（偵錯資訊、訊息、警告和錯誤）"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel：2（訊息、警告和錯誤）"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel：3（警告和錯誤）"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel：4（僅錯誤）"
+        }
+      ]
+    }
+  ]
+}
