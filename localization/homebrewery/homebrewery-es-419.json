@@ -1,0 +1,4912 @@
+{
+  "locale": "es-419-vnrevival",
+  "version": "4.7.13",
+  "sha256": "bcc311c618c7e86ccd9f8c2b45b3c31303c29dd54e9a4f0292a98a5e0b1108d0",
+  "mvid": "a14e752d-a254-442d-bed1-e6b1ddc07037",
+  "pack": "Catman-Homebrewery",
+  "items": [
+    {
+      "id": "Cape/Catman_OhYeahCapesExist",
+      "sha256": "222c6fa370d08f3800fb07c4d957b40b3ebc1d993dd70cd7be00d550cf2bbc8e",
+      "name": "Just a cape",
+      "description": "Yeah it's just a cape, I don't see what the big deal is...",
+      "targetName": "Solo una capa",
+      "targetDescription": "Sí, es solo una capa. No sé por qué tanto alboroto…"
+    },
+    {
+      "id": "Cape/Catman_WingsCape",
+      "sha256": "fcdca754cb3147ba2c630be85a50656d80e0f259ba8ac570b2977a69a626a288",
+      "name": "Wings (Very Serious)",
+      "description": "Take these broken wings and learn to fly again...\nIcon by Remedy.",
+      "targetName": "Alas (muy serias)",
+      "targetDescription": "Toma estas alas rotas y aprende a volar de nuevo…\nÍcono de Remedy."
+    },
+    {
+      "id": "Cape/DyableCape",
+      "sha256": "001a1b80ce32de0bb423becd85237a7c4c8de0c55038e8bad526d6c243d46b25",
+      "name": "Cape (Dyable)",
+      "description": "You can Dye this cape.",
+      "targetName": "Capa (teñible)",
+      "targetDescription": "Puedes teñir esta capa."
+    },
+    {
+      "id": "Cape/Kiruex_KeepYourTailDown",
+      "sha256": "bfa5773b9553d5dcff45f836aebd1887bf969e6888c45aca817d181d10be4f41",
+      "name": "Invisible Weight",
+      "description": "Don't lift your tail to strangers.\nContributed by Kiruex.",
+      "targetName": "Peso invisible",
+      "targetDescription": "No le levantes la cola a cualquiera.\nAportación de Kiruex."
+    },
+    {
+      "id": "Cape/SaucyGoblin_LeashCape",
+      "sha256": "f9440dbfd5adb1a475756f9eef937c5cf27914306461aafd210e11c24f3b8fe2",
+      "name": "Chain Leash",
+      "description": "For when you need to stop the Tank from running off ahead and pulling most of the dungeon by themselves.\nCreated by SaucyGoblin",
+      "targetName": "Correa de cadena",
+      "targetDescription": "Para cuando tienes que impedir que el tanque se adelante y atraiga por su cuenta a media mazmorra.\nCreación de SaucyGoblin"
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_CollarExample",
+      "sha256": "e61a75eba7d4ed53f9d70c2a3fe4632dfa4f8bc9243b2f37896e68b1ca912774",
+      "name": "Good Puppy Collar",
+      "description": "Just an example really, but I'm sure someone will really enjoy this.\nMesh by SaucyGoblin, Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Collar de perrito bueno",
+      "targetDescription": "En realidad es solo un ejemplo, pero seguro que alguien lo va a disfrutar mucho.\nModelo de SaucyGoblin, textura de Cowpy e ícono de Remedy."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChest",
+      "sha256": "5ce5f8c7885f8c1f8de129bdb69d30e84590406ce13d3dfe7e8887863645dd07",
+      "name": "Meat's 'Chestplate'",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "«Pechera» de Meat",
+      "targetDescription": "Atrae los golpes para que tú recibas el daño en vez de tus aliados.\nCreación de SaucyGoblin."
+    },
+    {
+      "id": "Chestpiece/SaucyGoblin_MeatOutfitChestAlt",
+      "sha256": "ae693aabfd4d800e1654f4591e919a74ab622c46d191810d50127ff8cf8d81f5",
+      "name": "Meat's 'Chestplate' (Alt)",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "«Pechera» de Meat (alternativa)",
+      "targetDescription": "Atrae los golpes para que tú recibas el daño en vez de tus aliados.\nCreación de SaucyGoblin."
+    },
+    {
+      "id": "Consumable/500Ciggies",
+      "sha256": "44570066fd93c7ba4dc654f7c84846926c23acce0d1b12a0124b5c3211084c74",
+      "name": "Five Hundred Cigarettes",
+      "description": "Smoking Kills... and this will do it 500 times faster! 'It is not food!'\n(Thanks to Remedy for the icon)",
+      "targetName": "Quinientos cigarrillos",
+      "targetDescription": "Fumar mata… ¡y esto lo hace 500 veces más rápido! «¡Que no se come!»\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/99pFlake",
+      "sha256": "c715d143aa8525e6cc0cfc6bf2fbf981dcf7fa0e28ffa1c634a22a361d3feee3",
+      "name": "99p Flake",
+      "description": "The epitome of ice cream van offerings. Doesn't cost 99p though.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado con Flake de 99 p",
+      "targetDescription": "La estrella del camión de helados. Eso sí, no cuesta 99 peniques.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/AirCone",
+      "sha256": "999eb6ddc82f8348da81012eef9f6deb7aaf62dca1b1d7b9c38b21dd89dbe1eb",
+      "name": "Air Ice Cream Cone",
+      "description": "Fat free, lactose free, hopefully gluten free too.\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de aire",
+      "targetDescription": "Sin grasa, sin lactosa y, con suerte, sin gluten.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/AirSS",
+      "sha256": "7899ae610c91151ed2af64bc0d52af8145914c5d40b7e8408b728b65ac1da497",
+      "name": "Empty Softserve Cone",
+      "description": "'Sorry, the ice cream machine's broken.'\nMmm, tastes like cardboard!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono vacío de helado suave",
+      "targetDescription": "«Lo siento, la máquina de helados no funciona».\n¡Mmm, sabe a cartón!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/BoiledPearlpeas",
+      "sha256": "0e2c251c68bd7102725e253e1afcbe4ec85aa90f6830d1871ec43b48bf7443e6",
+      "name": "Boiled Pearlpeas",
+      "description": "A bowl of rather bland boiled Pearlpeas.\n(Created by Remedy)",
+      "targetName": "Chícharos perla cocidos",
+      "targetDescription": "Un tazón de chícharos perla cocidos, bastante insípidos.\n(Creación de Remedy)"
+    },
+    {
+      "id": "Consumable/BoneHurtingJuice",
+      "sha256": "f7779a6015471f2adb9d0aab5848590359c3733be20d88e10c9166adb844332c",
+      "name": "Bone Hurting Juice",
+      "description": "Oof! Owie! Ouch! My bones!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Jugo que te hace doler los huesos",
+      "targetDescription": "¡Uf! ¡Ay! ¡Au! ¡Mis huesos!\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "Consumable/CanofWhoopass",
+      "sha256": "9b9d715a4c59ac24205959b44e888b782a7aaa49086290ec37f151085110c612",
+      "name": "Can of Whoop Ass",
+      "description": "You do not want to open it!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Lata de golpiza",
+      "targetDescription": "¡Mejor no abrirla!\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "Consumable/ChilliPepper",
+      "sha256": "1377764b0124eed5823ff6f94fb6ab25daad6adda9204564fa928e9d9b63dae7",
+      "name": "Chilli Pepper",
+      "description": "Hotter than a summer's day in hell!\n(Thanks to Remedy for the icon)",
+      "targetName": "Ají picante",
+      "targetDescription": "¡Pica más que un día de verano en el infierno!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoChipCone",
+      "sha256": "98bc3546aeb265374f3c7cc72929ebdfb92bc286ff0365d0f31dc2b3c79240be",
+      "name": "Choc Chip Ice Cream Cone",
+      "description": "Can't have too much of a good thing, so here's chocolate in your chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de chocolate con chispas de chocolate",
+      "targetDescription": "Cuando algo está tan bueno, nunca sobra. Así que toma chocolate con más chocolate.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoCone",
+      "sha256": "a81a43fb0aba62b85a0bbe841297b0b210e553f5c52c5fb3165c49f05de384b9",
+      "name": "Chocolate Ice Cream Cone",
+      "description": "Made with real chocolate, as opposed to unreal chocolate.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de chocolate",
+      "targetDescription": "Hecho con chocolate de verdad, a diferencia del chocolate de mentira.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoFla",
+      "sha256": "cbc7c6449609aff9f22e470881131d876c78f912d6c943e1ca571886fcd42981",
+      "name": "Choc Softserve w/ Flake",
+      "description": "You can't get enough chocolate, can you?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de chocolate con Flake",
+      "targetDescription": "Nunca tienes suficiente chocolate, ¿verdad?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoFlaSpr",
+      "sha256": "625da8d2e24e267e023f58fc8e0855c09148d8406be22c001d2d92d4bb01cf8b",
+      "name": "Choc w/ Flake & Sprinkles",
+      "description": "Not chocolate sprinkles for the clean sweep, but who's complaining?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de chocolate con Flake y chispas de colores",
+      "targetDescription": "Para completar, faltó que las chispas fueran de chocolate. Pero ¿quién se queja?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoSS",
+      "sha256": "8280daf1785e9f537b8f07e4f25adc5d1eef6ad51ebda337757d776bf11c1e80",
+      "name": "Chocolate Softserve",
+      "description": "Artificially flavoured chocolate still tastes great somehow.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de chocolate",
+      "targetDescription": "Por increíble que parezca, hasta el helado con sabor artificial a chocolate sabe rico.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoSSSpr",
+      "sha256": "cb9e2db804685dc1a72953cea97620801e726e7aa834daf51ea9b81c7c4c80f8",
+      "name": "Choc Softserve w/ Sprinkles",
+      "description": "Chocolate with sprinkles?!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de chocolate con chispas de colores",
+      "targetDescription": "¡¿Chocolate con chispas de colores?!\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/ChoccyMilk",
+      "sha256": "82624fd887a4764e9e0952c155c59875a832150e755173ad177f9d1f08753d95",
+      "name": "Here, some choccy milk",
+      "description": "because your epic\n(Thanks to Remedy for the icon)",
+      "targetName": "Toma, un poquito de leche con chocolate",
+      "targetDescription": "porque heres genial\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/Croissant",
+      "sha256": "05c4feafdbae22143613fd67a0ddf907c9d0d3e2c8b5a716e67084d287b3955e",
+      "name": "Croissant (Food)",
+      "description": "Easier to just eat it than try to explain how to pronounce it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Croissant (comida)",
+      "targetDescription": "Es más fácil comérselo que explicar cómo se pronuncia.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DanceFever",
+      "sha256": "dd36a5ebe358afd7dc6106192ae6477d8dde15c20c52193b5fb265f5c64228a6",
+      "name": "Dance Fever",
+      "description": "You won't be able to control your feet!\n(Thanks to Remedy for the icon)",
+      "targetName": "Fiebre del baile",
+      "targetDescription": "¡No vas a poder controlar los pies!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DogBiscuit",
+      "sha256": "49069a0b7908be2ab67dcdc01f1948d1f3d5c26ce6b7c215d12fbd24e21397a1",
+      "name": "Dog Biscuit",
+      "description": "Their actual name is trademarked by some meddlesome kids.\n(Thanks to Remedy for the icon)",
+      "targetName": "Galleta para perros",
+      "targetDescription": "Unos niños entrometidos registraron su verdadero nombre.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/Donut",
+      "sha256": "ded29d5dd5f0b36fda5f171005c70d925a4cf691ea6f4497c77c10925665e7bf",
+      "name": "Ring Donut",
+      "description": "Mysterious sugar bagel.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona de aro",
+      "targetDescription": "Un misterioso bagel de azúcar.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutBB",
+      "sha256": "34ae526b22535151d5248c3d74b1cf1b29d7c9bd33a0bb44fe36893806ff29cc",
+      "name": "Blueberry Glazed Donut",
+      "description": "Fortunately, the blueberry flavouring won't turn you into one.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona con glaseado de arándano",
+      "targetDescription": "Por suerte, el saborizante de arándano no va a convertirte en uno.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutChoc",
+      "sha256": "0b2a418d056f8f002f292908b8f2510641901934696379921fd5e18a2895ecff",
+      "name": "Choc Glazed Ring Donut",
+      "description": "A bit of chocolate improves almost everything.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona de aro con glaseado de chocolate",
+      "targetDescription": "Un poco de chocolate mejora casi cualquier cosa.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutChocS",
+      "sha256": "531ad0513f2fd51e5b6038b34ac50fa7c45d1b0e4e557d02f65f814efcf49a45",
+      "name": "Choc Glazed Donut w/ Sprinkles",
+      "description": "Decorated haphazardly with colourful sprinkles.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona con glaseado de chocolate y chispas de colores",
+      "targetDescription": "Decorada al azar con chispas de colores.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutJamRing",
+      "sha256": "33b97d7af7ac512eef564d77106a652fde167584460f9712a73519a705ebca1d",
+      "name": "Jelly-filled Ring Donut",
+      "description": "Somehow they found the space to fill this ring donut, maybe if you're lucky you'll taste a bit of that filling.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona de aro rellena de mermelada",
+      "targetDescription": "De algún modo hicieron espacio para el relleno en esta dona de aro. Con suerte hasta podrás probar un poquito de la mermelada.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutJellyFilled",
+      "sha256": "410570b7a642e84ee8bd4eb95d28a23d7ffb1bec58571caf0f31826c7919637f",
+      "name": "Jelly-filled Donut",
+      "description": "These Donuts are great! Jelly-Filled are my favorite! Nothing beats a Jelly-Filled Donut!\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona rellena de mermelada",
+      "targetDescription": "¡Estas donas están buenísimas! ¡Las de mermelada son mis favoritas! ¡Nada supera a una dona de mermelada!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/DonutLemon",
+      "sha256": "46bcf7258d9f1b4e0399268c0ad9b8d7451d637c42be4c74926ad5617de9d297",
+      "name": "Lemon Glazed Donut",
+      "description": "Far more convenient than a Lemon Drizzle Cake.\n(Thanks to Remedy for the icon)",
+      "targetName": "Dona con glaseado de limón",
+      "targetDescription": "Mucho más práctica que un pastel bañado en limón.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/Enderios",
+      "sha256": "884f027c841410a6232bf118b52f4ee8a48aaf13bfb4150efd16fd1e62921eb0",
+      "name": "Enderios",
+      "description": "253g of sugar, 53g of fat, and 394g of Ender dust. Part of a complete nutritious breakfast!\n(Created by Remedy)",
+      "targetName": "Enderios",
+      "targetDescription": "253 g de azúcar, 53 g de grasa y 394 g de polvo de Ender. ¡Parte de un desayuno completo y nutritivo!\n(Creación de Remedy)"
+    },
+    {
+      "id": "Consumable/FizzyLiftingDrink",
+      "sha256": "1c1e4cb7a9caebd4989bec0cda6ac79991fa964b4558f72b93e1572ae8b84a8d",
+      "name": "Flutter Fizz Pop",
+      "description": "Acquired from a 'Billy Bonka Inc.' factory. Warning: Don't jump!\n(Thanks to Remedy for the icon)",
+      "targetName": "Refresco burbujeante de aleteo",
+      "targetDescription": "Lo consiguieron en una fábrica de «Billy Bonka Inc.». Advertencia: ¡no saltes!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/FizzyStatic",
+      "sha256": "502bb661d5ec7e22c43d89fe45e9509d8acc4861a4a12c5b184e09255d38c402",
+      "name": "Large Fizzy Static",
+      "description": "You can't remember what this tastes like.\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Refresco grande de estática",
+      "targetDescription": "No te acuerdas de a qué sabe.\nTe dejará una sensación de vacío por dentro.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/HairWashDye",
+      "sha256": "32f15b61973a39aec88799d06585b85b7dccf0e303d39b3de6aff540da513094",
+      "name": "Hair Dye Remover",
+      "description": "Only removes the dye, not the hair along with it.\n(Thanks to Remedy for the icon)",
+      "targetName": "Removedor de tinte para el cabello",
+      "targetDescription": "Quita solo el tinte. El cabello se queda en su lugar.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/HotDrink",
+      "sha256": "42930d349e6a20a5417180f85883d0007a939b132689a50581b59778cd5c6c5e",
+      "name": "Mug of Drink (Hot)",
+      "description": "I can't tell if it's coffee, hot chocolate, or black tea, but it's definitely Hot!\n(Thanks to Tea for the icon)",
+      "targetName": "Taza de bebida (caliente)",
+      "targetDescription": "No sé si es café, chocolate o té negro. ¡Lo que está claro es que quema!\n(Gracias a Tea por el ícono)"
+    },
+    {
+      "id": "Consumable/LazyTownCone",
+      "sha256": "9c31c578f6cd0c8d9a07291e4a288d166dc79b1dd344bd1e2d2c79f921fbf686",
+      "name": "An Ice Cream about... this high!",
+      "description": "'What do I owe you?' 'Nothing! It's for free!'\n'HEY! ROBBIE ROTTEN?!'\n(Thanks to Remedy for the icon)",
+      "targetName": "¡Un helado así de… grande!",
+      "targetDescription": "«¿Cuánto te debo?» «¡Nada! ¡Es gratis!»\n«¡EH! ¡¿ROBBIE ROTTEN?!»\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/MinChipCone",
+      "sha256": "147957f6982ae482856a12aea310959e00eaa29ae9969f9fb81e206febeb13e9",
+      "name": "Mint Choc Chip Ice Cream Cone",
+      "description": "Whoever thought of putting chocolate chips with mint ice cream was clearly a genius.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de menta con chispas de chocolate",
+      "targetDescription": "Hay que darle un premio a quien pensó en ponerle chispas de chocolate al helado de menta.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/MinCone",
+      "sha256": "1360ec405cd1094c40de20c4de88dade504660b80f74fcf6240b1d82c43bb85c",
+      "name": "Mint Ice Cream Cone",
+      "description": "Minty Fresh! Not good for sensitive teeth.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de menta",
+      "targetDescription": "¡Menta refrescante! Mala idea si tienes los dientes sensibles.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/Mjolk",
+      "sha256": "2afa4b02bed4710bec8aba31b139b075bff79d02d666ec1738676ef54989dae3",
+      "name": "Bottle of Milk",
+      "description": "Fresh whole milk. Locally sourced.\n(Thanks to Tea for the icon)",
+      "targetName": "Botella de leche",
+      "targetDescription": "Leche entera fresca, de producción local.\n(Gracias a Tea por el ícono)"
+    },
+    {
+      "id": "Consumable/MjolkMega",
+      "sha256": "08fc267b365f42811e0ef8fbd6b726747a0cf8a9d5c4e4b325286dc55a2c9cc6",
+      "name": "Prize-winning Milk",
+      "description": "Contains all the nutrition you need to grow big.\n(Thanks to Remedy for the icon)",
+      "targetName": "Leche premiada",
+      "targetDescription": "Contiene todos los nutrientes que necesitas para crecer.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/MoonChews",
+      "sha256": "b1b7591dd02aa0364fb6d1d2298a206c848786c4ad3c77844dff2defbf58c961",
+      "name": "Moon Chews",
+      "description": "Fortunately they don't actually taste like the moon, that would be far too cheesy.\n(Thanks to Remedy for the icon)",
+      "targetName": "Caramelos masticables de luna",
+      "targetDescription": "Por suerte no saben de verdad a luna. Tendrían demasiado sabor a queso.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/NeoSS",
+      "sha256": "9a1843902f2cdd85f92310a348fc510c9c4b9d40b569144fd426531515de8224",
+      "name": "Neopolitan Softserve",
+      "description": "Indecisive? Greedy? Nah, you just want a piece of ALL of the action!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave napolitano",
+      "targetDescription": "¿No te decides? ¿Te gana el antojo? Qué va, ¡solo quieres un poco de TODO!\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/NeoSSFla",
+      "sha256": "60d8dea829421b5d6c69038d58f077417fcf4e65401c43aa42f2e09b9edf06fc",
+      "name": "Neop w/ Flake",
+      "description": "Featuring the most mixed up tasting piece of chocolate you've had for a while.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado napolitano con Flake",
+      "targetDescription": "Trae el pedazo de chocolate con la mezcla de sabores más extraña que has probado en mucho tiempo.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/NeoSSSpr",
+      "sha256": "a6868823e726ee0c220033e783fe173174d6abfeafc395aaf357f0b72a0a7b97",
+      "name": "Neop w/ Sprinkles",
+      "description": "This neopolitan softserve is about as colourful as it gets.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado napolitano con chispas de colores",
+      "targetDescription": "Este helado suave napolitano no podría ser más colorido.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/NeoSSSprFla",
+      "sha256": "3478634e9658710317b865bc45d5992f0d6e7f286af5277c9c9e3be0d9e44b61",
+      "name": "Neopolitan Deluxe",
+      "description": "Absolutely everything? I bet that would cost a pretty penny.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado napolitano de lujo",
+      "targetDescription": "¿Con absolutamente todo? Seguro que cuesta un dineral.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/NitroCoffee",
+      "sha256": "b7db6eeb1d517306dc3f6e0455b71c67da8b51d3663c0b7eef593e518f3f0021",
+      "name": "Mug of Nitro Coffee",
+      "description": "Gives you a short turbo boost!\n(Thanks to Remedy for the icon)",
+      "targetName": "Taza de café nitro",
+      "targetDescription": "¡Te da un impulso turbo por un momento!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/Objection",
+      "sha256": "92ca6e7b2caee53f0b19c4018f453ce230d226c14b8364a92fdc05bbe164b168",
+      "name": "Objection!",
+      "description": "Interject with style!",
+      "targetName": "¡Protesto!",
+      "targetDescription": "¡Interrumpe con estilo!"
+    },
+    {
+      "id": "Consumable/PisChipCone",
+      "sha256": "f29a7ed650318b1c9343b0a4f787c76a884dea17750a664892673a49ee0a8d41",
+      "name": "Pistachio Choc Chip Ice Cream Cone",
+      "description": "A lot of things are better with chocolate chips added to them, and this is no exception.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de pistacho con chispas de chocolate",
+      "targetDescription": "Muchas cosas saben mejor con chispas de chocolate. Este helado no es la excepción.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/PisCone",
+      "sha256": "267664873b71e06991d49caa2bf99207b8a1f9464f4f725ef62b191d1ac98650",
+      "name": "Pistachio Ice Cream Cone",
+      "description": "Apparently a species called 'Americans' love this green, nutty flavour.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de pistacho",
+      "targetDescription": "Al parecer, a una especie llamada «estadounidenses» le encanta este sabor verde a fruto seco.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/PizzaSlice",
+      "sha256": "28bf360760929ed021da83eef9f4442c4d6fd8ed1764fc5eeaee262fd8fc5232",
+      "name": "A slice of takeaway Pizza",
+      "description": "The magical nature of this pizza allows it to have pineapple on it, but only if you want it to.\n(Thanks to Tea for the icon)",
+      "targetName": "Rebanada de pizza para llevar",
+      "targetDescription": "Gracias a su magia, esta pizza puede llevar piña, pero solo si tú quieres.\n(Gracias a Tea por el ícono)"
+    },
+    {
+      "id": "Consumable/RainbowFurDye",
+      "sha256": "edcf851457801a4c87a592d5893873be29dbe9bfc7823eb867185fec0d8f194c",
+      "name": "Kae's Rainbow Fur Dye",
+      "description": "Does this make your fur invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Tinte arcoíris de Kae para el pelaje",
+      "targetDescription": "¿Vuelve invencible tu pelaje? ¡No pienso tocarlo para averiguarlo!\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "Consumable/RainbowHairDye",
+      "sha256": "0990e464e312ecbb086228be6e5e2c234dbcb39bba0412c215376c28531ea27b",
+      "name": "Kae's Rainbow Hair Dye",
+      "description": "Does this make your hair invincible? I'm not touching it to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Tinte arcoíris de Kae para el cabello",
+      "targetDescription": "¿Hace que tu cabello sea invencible? ¡No pienso tocarlo para averiguarlo!\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "Consumable/RainbowMiscDye",
+      "sha256": "fa48f065ba62aa75068377c46f57356d274c7ac1732d899650db2552fe070b71",
+      "name": "Kae's Rainbow Misc Dye",
+      "description": "Does this make your misc parts invincible? I'm not touching them to find out!\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Tinte arcoíris de Kae para otras partes",
+      "targetDescription": "¿Vuelve invencibles tus demás partes? ¡No pienso tocarlas para averiguarlo!\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "Consumable/RockCake",
+      "sha256": "66cd0d5b87df9c2bd0895884098de634614c44d85fadad740091a854396e41b5",
+      "name": "Dwarven Rock Cake",
+      "description": "Ouch! Only for dwarf consumption.\n(Created by SaucyGoblin)",
+      "targetName": "Pastel de roca enano",
+      "targetDescription": "¡Ay! Solo apto para el consumo de enanos.\n(Creación de SaucyGoblin)"
+    },
+    {
+      "id": "Consumable/ShrbCone",
+      "sha256": "c1c13b6b16c163d43bb524617aad39eb76378a978f5c9449058c6d3588375ff4",
+      "name": "Sherbet Ice Cream Cone",
+      "description": "What's with that sour look on your face?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de sorbete",
+      "targetDescription": "¿A qué viene esa cara de limón?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/SlipOverBackwards",
+      "sha256": "3a403c7c3360036687cd46098c68466e0d68846bab480792dbcb54b287cf1d89",
+      "name": "Wet Floor Sign (Slip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Letrero de piso mojado (resbalón)",
+      "targetDescription": "¿Alguna vez tuviste un accidente que no fue tu culpa?\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/SlipOverForwards",
+      "sha256": "2f8bc781b77a411db819fa2323d4c64fbf2ddb172ca57527a70d289ee03868d6",
+      "name": "Wet Floor Sign (Trip)",
+      "description": "Have you ever been involved in an accident that wasn't your fault?\n(Thanks to Remedy for the icon)",
+      "targetName": "Letrero de piso mojado (tropiezo)",
+      "targetDescription": "¿Alguna vez tuviste un accidente que no fue tu culpa?\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/SmokeBomb",
+      "sha256": "87ddded17f8ba4d346f551610ac7ac0db2e4f75b8e246b5633c308090e305f83",
+      "name": "Smoke Bomb",
+      "description": "The perfect getaway tool!\n(Thanks to Remedy for the icon)",
+      "targetName": "Bomba de humo",
+      "targetDescription": "¡La herramienta perfecta para escapar!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/SpinTheBottle",
+      "sha256": "ed2c90b56e9e59aa091d1431ef6e3422202e4a492a091221b2aa364464d0d6eb",
+      "name": "Bottle of Spin",
+      "description": "Made of daring truths and truthful dares.\n(Thanks to Remedy for the icon)",
+      "targetName": "Botella giratoria",
+      "targetDescription": "Hecha de verdades atrevidas y atrevimientos de verdad.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/SpringLatte",
+      "sha256": "3850a651838fe74f3450fec03d3309aaada52138ec83e83caf26ea66f183bc5e",
+      "name": "Spring Latte",
+      "description": "Very briefly puts a big spring in your step, mind the ceiling!\n(Thanks to Remedy for the icon)",
+      "targetName": "Café con leche saltarín",
+      "targetDescription": "Por un momento darás unos saltos enormes. ¡Cuidado con el techo!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraChipCone",
+      "sha256": "b87022502ad89660f940f1f91c8085cf23108fa2a8052970e61dbf9bfd33e2e7",
+      "name": "Strawberry Choc Chip Ice Cream Cone",
+      "description": "Putting all these ice cream custom items together has made me crave ice cream something fierce, unfortunately it's nearly 3am.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de fresa con chispas de chocolate",
+      "targetDescription": "Después de hacer tantos helados personalizados, se me antojó muchísimo uno. Lástima que ya casi sean las tres de la mañana.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraCone",
+      "sha256": "1ad0a025239a13af00eb85238080acfccbf01b773f9744636be1ff3b4c7de25a",
+      "name": "Strawberry Ice Cream Cone",
+      "description": "If you're a little lad who loves berries and cream, this one's for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de fresa",
+      "targetDescription": "Si te encantan las bayas con crema, igual que a aquel muchachito, este helado es para ti.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraFla",
+      "sha256": "7a6ebbfea5c7deb0c48c6d0e558df098b7bed960cd7cf73d4c44d636dd08eb40",
+      "name": "Strawb Softserve w/ Flake",
+      "description": "Do you eat the Flake with the ice cream, or save it for last?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de fresa con Flake",
+      "targetDescription": "¿Te comes el Flake con el helado o lo guardas para el final?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraFlaSpr",
+      "sha256": "4bed05d3219f5a6a947f9e5c812b1757f29194a3d2be714b5e32ae92fab234ca",
+      "name": "Strawb w/ Flake & Sprinkles",
+      "description": "You'll feel like sweet shop royalty with this one.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de fresa con Flake y chispas de colores",
+      "targetDescription": "Con este helado te sentirás como parte de la realeza de la dulcería.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraSS",
+      "sha256": "ed0ddf24385e187e23f819506da375b66ae43715b334f51565a267a292867948",
+      "name": "Strawberry Softserve",
+      "description": "Tastes like strawberry laces.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de fresa",
+      "targetDescription": "Sabe a tiras de regaliz de fresa.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StraSSSpr",
+      "sha256": "a3a51ac149021280a662308b95d3b754f7774da4472e99d4606f4d04a72fd2bf",
+      "name": "Strawb Softserve w/ Sprinkles",
+      "description": "Contains natural and artificial sweeteners, because strawberry clearly wasn't sweet enough already.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de fresa con chispas de colores",
+      "targetDescription": "Contiene edulcorantes naturales y artificiales. Está claro que la fresa sola no era lo bastante dulce.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/StuckInPlace",
+      "sha256": "0005c9ec25005738b9d27ae771115e0c13f4545db78a039e254751164cf3e98c",
+      "name": "Immovable Object Gummy",
+      "description": "They really make you have to stop and savour them.\n(Thanks to Remedy for the icon)",
+      "targetName": "Gomita del objeto inamovible",
+      "targetDescription": "De verdad te obliga a detenerte para saborearla.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/UntexTonic",
+      "sha256": "f86032160847fe7fb1fcd2310f338ea2e2303ae05678a020af785964c14e6776",
+      "name": "Untextured Tonic",
+      "description": "Why does Sally have all those kegs of this?\nThis will leave you feeling empty inside.\n(Thanks to Remedy for the icon)",
+      "targetName": "Tónico sin textura",
+      "targetDescription": "¿Por qué tiene Sally tantos barriles de esto?\nTe dejará una sensación de vacío por dentro.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanChipCone",
+      "sha256": "a15f974dd22fd7934c584eafb9c3aa8564c1cd12152e4a04e5cb3f02a674d475",
+      "name": "Vanilla Choc Chip Ice Cream Cone",
+      "description": "If you're lucky, they might actually be brownie chunks.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de vainilla con chispas de chocolate",
+      "targetDescription": "Con suerte, puede que hasta sean pedacitos de brownie.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanChoSS",
+      "sha256": "7199e0933cf35a0ee237fff439b6270aeb2151cf9ea3a119fd25c908e0189da5",
+      "name": "Van & Choc Softserve",
+      "description": "The perfect combination.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de vainilla y chocolate",
+      "targetDescription": "La combinación perfecta.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanChoSSFla",
+      "sha256": "b8bcd2e9ca5ef8715f4c7688743a88044d19ae56dfa8429bcb508b573aae72ed",
+      "name": "Van & Choc w/ Flake",
+      "description": "Perfection for your pocket money.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y chocolate con Flake",
+      "targetDescription": "La perfección al alcance de tu bolsillo.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanChoSSSpr",
+      "sha256": "5482e29ff9bacc68cc083be7c7ae194284d52a8300bc3bf099ec15ab4389c292",
+      "name": "Van & Choc w/ Sprinkles",
+      "description": "Hard to believe adding sprinkles adds that much to the price, good thing it's free for you.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y chocolate con chispas de colores",
+      "targetDescription": "Cuesta creer que unas chispas de colores suban tanto el precio. Menos mal que a ti te sale gratis.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanChoSSSprFla",
+      "sha256": "128d7aee4595d9e5af7592beebdab9d35fe48fd5ddae25d1318da68122442826",
+      "name": "Van & Choc Deluxe",
+      "description": "No expense was spared for this chocolate fix.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y chocolate de lujo",
+      "targetDescription": "No se ahorraron nada para darte este gusto de chocolate.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanCone",
+      "sha256": "9ba9f079a1ca732569464c2806009d46ddd402f86146f4314b4b9641f68f8d81",
+      "name": "Vanilla Ice Cream Cone",
+      "description": "Made with 'cornish' ice cream from a made up sounding place called 'Cornwall'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Cono de helado de vainilla",
+      "targetDescription": "Hecho con helado «córnico» de un lugar llamado «Cornualles», que parece inventado.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanFlaSpr",
+      "sha256": "7d8811bab64b3db586ce437be32c953a69b1c36a4c8a4553dfe8a3d01b094f0b",
+      "name": "99p Flake w/ Sprinkles",
+      "description": "Ooh, with the sprinkles on top?\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado con Flake de 99 p y chispas de colores",
+      "targetDescription": "¡Uy! ¿Con chispas de colores por encima?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanSS",
+      "sha256": "f8c288e78099ebc94e436b3d626a2c7a42df4da6decaea4e88a31732bb8c75c2",
+      "name": "Vanilla Softserve",
+      "description": "How much of this stuff gets dispensed every day do you think?.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de vainilla",
+      "targetDescription": "¿Cuánto crees que se sirve de esto cada día?\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanSSSpr",
+      "sha256": "10b0fba3fef1b49ddef82f40529558c661e2385056ed0e94df780b2bd8fc46a3",
+      "name": "Vanilla Softserve w/ Sprinkles",
+      "description": "Sometimes they go by the name 'Hundreds and Thousands'.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de vainilla con chispas de colores",
+      "targetDescription": "A veces les dicen «cientos y miles» a estas chispas.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanStraSS",
+      "sha256": "31a4cb2a23073416e94defce37c5935f72403a07490870ba5c80e0594c8fd32e",
+      "name": "Van & Strawb Softserve",
+      "description": "Like strawberries dipped in cream, but way colder.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado suave de vainilla y fresa",
+      "targetDescription": "Como fresas con crema, pero mucho más frías.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanStraSSFla",
+      "sha256": "c018bf43b722939f94880ee63fa16f069d888b3c34e5826776065f40f5f3d8df",
+      "name": "Strawb w/ Flake",
+      "description": "Maybe you've had chocolate dipped strawberries before, now we're turning the tables.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y fresa con Flake",
+      "targetDescription": "Tal vez probaste las fresas cubiertas de chocolate. Ahora le vamos a dar la vuelta a la receta.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanStraSSSpr",
+      "sha256": "6b78110fba697b815e3c27b68c079fec87a471102d4ebc12bcd545150f4c7235",
+      "name": "Van & Strawb w/ Sprinkles",
+      "description": "You don't want too many sprinkles or else half of them will be on the floor by the time you take your first bite!\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y fresa con chispas de colores",
+      "targetDescription": "No le pongas demasiadas chispas o la mitad se habrá caído al piso cuando des el primer mordisco.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/VanStraSSSprFla",
+      "sha256": "badc52ee502d9e3430cd00f5969174f23b964de3035d5002e27244515dd6c713",
+      "name": "Van & Strawb Deluxe",
+      "description": "Made using only the finest competitively priced ingredients.\nYou'll get brainfreeze if you eat it too quickly!\n(Thanks to Remedy for the icon)",
+      "targetName": "Helado de vainilla y fresa de lujo",
+      "targetDescription": "Elaborado exclusivamente con los mejores ingredientes a precios competitivos.\n¡Si te lo comes muy rápido, se te va a congelar el cerebro!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Consumable/WorcestershireSauce",
+      "sha256": "fd75ac332ae2439f62d96aaf6b231a274e3b2c95acf04029bc45b2c126b2735e",
+      "name": "Worcestershire Sauce",
+      "description": "Warsheshersh... Werchesters Shire... Wurshish- AWW FORGET IT!\n(Created by Remedy)",
+      "targetName": "Salsa Worcestershire",
+      "targetDescription": "Guorshesher… Uorchesters Chire… Gurshish… ¡AH, YA OLVIDA ESO!\n(Creación de Remedy)"
+    },
+    {
+      "id": "Dye/Homebrewery_Dye_Test",
+      "sha256": "5cc305040a12ad1d3fd17ff3172044e84f5b7d482833ad383656084c1cd7a0f8",
+      "name": "TEST Dye",
+      "description": "A vial of homebrewed TEST dye. Use it to make your gear dye color TEST???",
+      "targetName": "Tinte de PRUEBA",
+      "targetDescription": "Un frasco de tinte casero de PRUEBA. Úsalo para teñir tu equipo de color ¿PRUEBA?"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Pink",
+      "sha256": "75cfa3dafa6ac0e1bbbf143078f5a326378341144f1ceeadb296eaabf0323e1d",
+      "name": "Pink Dye",
+      "description": "Jaytwoster's finetuned pink dye. Use it to make your gear dye color pink.",
+      "targetName": "Tinte rosa",
+      "targetDescription": "Tinte rosa ajustado al detalle por Jaytwoster. Úsalo para teñir tu equipo de rosa."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Purple",
+      "sha256": "d22c458a520bf312017ed7195ae36d2cba5e633d77b5a5668b4eee8a206224dd",
+      "name": "Purple Dye",
+      "description": "A vial of homebrewed Purple dye. Use it to make your gear dye color Purple. Strangely, you have the urge to stuff children in Animatronic suits...",
+      "targetName": "Tinte púrpura",
+      "targetDescription": "Un frasco de tinte púrpura casero. Úsalo para teñir tu equipo de púrpura. Por alguna razón te entran ganas de meter a unos niños en trajes animatrónicos…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Teal",
+      "sha256": "1085794537ef04f460fce7ebdfb6c16bc930aff00ded29aea1d869dff3c880a0",
+      "name": "Teal Dye",
+      "description": "Jaytwoster's homebrewed Teal dye. Use it to make your gear dye color Teal.",
+      "targetName": "Tinte verde azulado",
+      "targetDescription": "Tinte verde azulado casero de Jaytwoster. Úsalo para teñir tu equipo de verde azulado."
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Violet",
+      "sha256": "89e97423f284e441c187d372e05a508b170cfab1aa7e05716545b33dab4d2116",
+      "name": "Violet Dye",
+      "description": "A vial of homebrewed Violet dye. Use it to make your gear dye color Violet. You suddenly feel like royalty...",
+      "targetName": "Tinte violeta",
+      "targetDescription": "Un frasco de tinte violeta casero. Úsalo para teñir tu equipo de violeta. De pronto te sientes de la realeza…"
+    },
+    {
+      "id": "Dye/Jaytwoster_Dye_Yellow",
+      "sha256": "9672bbf73c6b6cad100838ea0768f613fc5fbe1c78d6740a8006e4e6ca16cb7a",
+      "name": "Yellow Dye",
+      "description": "A vial of homebrewed Yellow dye. Use it to make your gear dye color Yellow. You feel electrifying!",
+      "targetName": "Tinte amarillo",
+      "targetDescription": "Un frasco de tinte amarillo casero. Úsalo para teñir tu equipo de amarillo. ¡Sientes que echas chispas!"
+    },
+    {
+      "id": "Dye/Mad_Milk",
+      "sha256": "a1033e860140ff641ee0d618a7e3d4f2ce9bc9f09b46218e7fa6612248c306b9",
+      "name": "Mad Milk",
+      "description": "A jar of what seems to be milk",
+      "targetName": "Leche loca",
+      "targetDescription": "Un frasco de algo que parece leche"
+    },
+    {
+      "id": "Dye/Zoé_Jarate_Dye",
+      "sha256": "85e0f3c60a016bc0033285380c1458e023bd520d7b1d0760474a9d38852b8367",
+      "name": "Jarate",
+      "description": "eww is this just a jar of piss?",
+      "targetName": "Jarate",
+      "targetDescription": "puaj, ¿esto es un frasco de meados?"
+    },
+    {
+      "id": "Dye/blackdye",
+      "sha256": "d22d6137e0a6691d6db59e277b3ab8c0b53e40283d0c6e937558eca4be690445",
+      "name": "Black Dye",
+      "description": "A vial of homebrewed black dye. Use it to make your gear dye color black.",
+      "targetName": "Tinte negro",
+      "targetDescription": "Un frasco de tinte negro casero. Úsalo para teñir tu equipo de negro."
+    },
+    {
+      "id": "Dye/flashbangdye",
+      "sha256": "77aa4530c28610a451836963e86b9fa2c6f6a25563c49acdfecdf9f8220467d5",
+      "name": "Flashbang Dye",
+      "description": "fucken eyes WHY",
+      "targetName": "Tinte cegador",
+      "targetDescription": "mierda mis ojos POR QUÉ"
+    },
+    {
+      "id": "Dye/voiddye",
+      "sha256": "092882b85e221789a251ea8d8eb633cbe20584fe63765d1f83b8538ec197b313",
+      "name": "Void Dye",
+      "description": "goodbye textures",
+      "targetName": "Tinte del vacío",
+      "targetDescription": "adiós texturas"
+    },
+    {
+      "id": "Helm/BunhostEars",
+      "sha256": "8561789a4ae4423691394354fc8746e5ab6d7cc3e5655aa90bfe3cd29ca33b3f",
+      "name": "Bunhost Ears",
+      "description": "What kind of bunny suit doesn't have the ears?\nMesh by SaucyGoblin. Texture by Cowpy, Icon by Remedy.",
+      "targetName": "Orejas de Bunhost",
+      "targetDescription": "¿Qué clase de disfraz de conejo no lleva orejas?\nModelo de SaucyGoblin, textura de Cowpy e ícono de Remedy."
+    },
+    {
+      "id": "Helm/Catman_Cheater'sLament",
+      "sha256": "de8d8c33aa7d8f7129a8ed0ba5c3ccdea749c60843c578f20c2ef857bf8444cc",
+      "name": "Cheater's Lament",
+      "description": "Though some would stop at nothing to achieve hats, you remained resolute and incorruptible in your quest for head decorations. For that, you have been rewarded.",
+      "targetName": "Lamento del tramposo",
+      "targetDescription": "Hay quien haría lo que fuera por conseguir sombreros. Tú mantuviste tu integridad mientras buscabas adornos para la cabeza. Por eso recibiste una recompensa."
+    },
+    {
+      "id": "Helm/ConeOfShame",
+      "sha256": "e3991e519774f0fc647cb69d607f2f75dd65885be900e92b2ad78ff584f406df",
+      "name": "Cone of Shame",
+      "description": "Proof that we have the technology, now let's work on the aesthetics!",
+      "targetName": "Cono de la vergüenza",
+      "targetDescription": "¡Ya tenemos la tecnología! Ahora toca mejorar la estética."
+    },
+    {
+      "id": "Helm/Kiruex_DoYourPlumes",
+      "sha256": "81189cb15c4dd3426910941833f278b92f0922c7a492ddc5364ab9649837c4f5",
+      "name": "Hairpin",
+      "description": "A quick and cheap disguise, might not always work.\nContributed by Kiruex.",
+      "targetName": "Pasador para el cabello",
+      "targetDescription": "Un disfraz rápido y barato. Puede que no siempre funcione.\n(Aportación de Kiruex.)"
+    },
+    {
+      "id": "Leggings/SaucyGoblin_MeatOutfitLeggings",
+      "sha256": "2298c3ba64912065afd2830040682f3182b20a6c2e40e0f054df8383d2204674",
+      "name": "Meat's Greaves",
+      "description": "Creates a focal point so damage is diverted your way instead of towards your allies.\nCreated by SaucyGoblin.",
+      "targetName": "Grebas de Meat",
+      "targetDescription": "Atrae los golpes para que tú recibas el daño en vez de tus aliados.\nCreación de SaucyGoblin."
+    },
+    {
+      "id": "Shield/SaucyGoblin_MeatShield",
+      "sha256": "17e208968837f27370f2636342b1e7f77da142df3bca8964ca8f275b806a2e76",
+      "name": "Meat's (lack of) Shield",
+      "description": "'If I blocked the damage I wouldn't\nbe taking it, would I?' - Meat",
+      "targetName": "Escudo (inexistente) de Meat",
+      "targetDescription": "«Si bloqueara el daño,\nno lo recibiría yo, ¿cierto?» —Meat"
+    },
+    {
+      "id": "TradeItem/AABattery",
+      "sha256": "6af0a2fa98063575dddb9853a1137bcd256f67acc12edc5fd3850257ae4e6b31",
+      "name": "AA Battery",
+      "description": "Pink Poons seem to love these, and never stop going on about how much longer they can last than others.\n(Thanks to Remedy for the icon)",
+      "targetName": "Pila AA",
+      "targetDescription": "A los Poon rosados les encantan estas pilas y no dejan de presumir que duran mucho más que los demás.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/CanOfWorms",
+      "sha256": "4499953ab8625a797555432069b3976f4776e476fd2f7d0ace97469a9009b280",
+      "name": "Can of Worms",
+      "description": "No point opening it, they're not the fishing kind.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Lata de gusanos",
+      "targetDescription": "No vale la pena abrirla. No son de los que sirven para pescar.\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "TradeItem/CarBattery",
+      "sha256": "c1a2a5709bd0f692f9a6ed03b2c413ed5fffc4303651ec1092ce64221cbec872",
+      "name": "Car Battery (12V)",
+      "description": "It yearns for the ocean.\n(Thanks to Remedy for the icon)",
+      "targetName": "Batería de auto (12 V)",
+      "targetDescription": "Añora el océano.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/CardboardBox",
+      "sha256": "5aa5e0b9cf571762fdce1951f39a434d885205c9689cf8b33f5347fdd2e23249",
+      "name": "Cardboard Box (Empty)",
+      "description": "We have it on good authority that cats and snakes love these.\n(Thanks to Tea for the icon)",
+      "targetName": "Caja de cartón (vacía)",
+      "targetDescription": "Fuentes de toda confianza dicen que a los gatos y a las serpientes les encantan.\n(Gracias a Tea por el ícono)"
+    },
+    {
+      "id": "TradeItem/Croissant",
+      "sha256": "3128c7e6235f97b759fc69432bc8251aad83608e4047ae8dafbf32d0de8ee7c4",
+      "name": "Croissant (Reaction)",
+      "description": "We have Chika to thank for this lifetime supply of reactionary all-butter croissants.\n(Icon is literally the emote from Discord)",
+      "targetName": "Croissant (reacción)",
+      "targetDescription": "Gracias a Chika tenemos croissants de pura mantequilla de por vida para reaccionar a todo.\n(El ícono es literalmente el emoticón de Discord)"
+    },
+    {
+      "id": "TradeItem/EstusFlask",
+      "sha256": "7e554e05603113046fd44be3559b91d0e88a4bffe8ffc55c53bc5667d13e362a",
+      "name": "Estus Flask",
+      "description": "Chosen Undead chug these like it's the nectar of life. Won't do anything for you though, you're very much alive.\n(Thanks to Remedy for the icon)",
+      "targetName": "Frasco de estus",
+      "targetDescription": "Los no muertos elegidos se lo beben como si fuera el néctar de la vida. A ti no te hará nada. Tienes vida de sobra.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/ExpensiveVase",
+      "sha256": "1b7061862db6a238e4d1489b96aedfd9e435db89fa00601b9d7fa00395f90660",
+      "name": "Expensive Vase",
+      "description": "You wouldn't believe how valuable this was to the people we got it from, don't drop it!\n(Thanks to Remedy for the icon)",
+      "targetName": "Jarrón caro",
+      "targetDescription": "No te imaginas el valor que tenía para sus antiguos dueños. ¡Que no se te caiga!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/HDTV",
+      "sha256": "2051c2002e013f6c1d0614a1255cf862c05162b04cb7af47b98fd84ff76597d6",
+      "name": "JG 42\" HDTV",
+      "description": "SRP: $599. Now $489.\nIt's Christmas in July!\n(Thanks to Remedy for the icon)",
+      "targetName": "Televisor JG HD de 42 pulgadas",
+      "targetDescription": "Precio sugerido: $599. Ahora: $489.\n¡La Navidad llegó en julio!\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/JokerCard",
+      "sha256": "8e274b16675c6e8bca238f8d1601cc5f5ac28e6da3ce7ac3bf12c8f85c6fbe23",
+      "name": "Joker (Playing Card)",
+      "description": "It won't help you win that next ante.\n(Thanks to Remedy for the icon)",
+      "targetName": "Comodín (carta)",
+      "targetDescription": "No te ayudará a ganar el próximo pozo.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/LuckyHorseshoe",
+      "sha256": "3c12f6427dc6810f02b2de2a5c6e330fdf00949371470706a40a36bbaf1c6161",
+      "name": "Lucky Horseshoe",
+      "description": "'Lucky', the same could not be said about the rest of the horse.\n(Thanks to SaucyGoblin for the icon)",
+      "targetName": "Herradura de la suerte",
+      "targetDescription": "«De la suerte». No se puede decir lo mismo del resto del caballo.\n(Gracias a SaucyGoblin por el ícono)"
+    },
+    {
+      "id": "TradeItem/ManaPotion",
+      "sha256": "ebc0f4f39d41427b25d14045e1ef83bce9710b8ee74fa38b3ca76689dadb1153",
+      "name": "Mana Potion",
+      "description": "The label on the neck of the bottle says it recovers 100 Mana, on the other side it says 'PROP'.\n(Thanks to Remedy for the icon)",
+      "targetName": "Poción de maná",
+      "targetDescription": "La etiqueta del cuello de la botella dice que recupera 100 de maná. Al reverso dice «UTILERÍA».\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "TradeItem/ScrapMetal",
+      "sha256": "4733dde7d3eb541ddafc158ac4c08c83da56adf1e911bce4bb80b125096eb49a",
+      "name": "Scrap Metal",
+      "description": "Stout Shako for two Refined?",
+      "targetName": "Chatarra",
+      "targetDescription": "¿Un chacó robusto por dos metales refinados?"
+    },
+    {
+      "id": "Weapon/Catman_InvisKatars",
+      "sha256": "4b163b031bbdd078591ae9d82b2a9224414f1c7d6207e8391c4311cda6437133",
+      "name": "The Emperor's New Fists",
+      "description": "The most beautiful pair of pugilist's arms you will never see.\n(Thanks to Remedy for the icon)",
+      "targetName": "Los puños nuevos del emperador",
+      "targetDescription": "El par de armas de púgil más bonito que jamás podrás ver.\n(Gracias a Remedy por el ícono)"
+    },
+    {
+      "id": "Weapon/Saxxy",
+      "sha256": "891bbadab5d2ab99fc620ea033947d37ebad5d13408f17399f5079569aefb7b7",
+      "name": "Strange Saxxy",
+      "description": "<color=#756B5E>Strange Award - Kills: 99</color>\n<color=#99CCFF>Imbued with an ancient power</color>\n(From WilsonHough as a thanks for Catman)",
+      "targetName": "Saxxy extraño",
+      "targetDescription": "<color=#756B5E>Premio extraño - Bajas: 99</color>\n<color=#99CCFF>Imbuido de un poder ancestral</color>\n(Regalo de WilsonHough como agradecimiento a Catman)"
+    },
+    {
+      "id": "Weapon/WolfKann_FryingPanPort",
+      "sha256": "49bf8ee931544e00c76386e1f4411c87d55e5d8e0af498b4dd6ead8a6322e3dd",
+      "name": "Frying Pan",
+      "description": "<color=#756B5E>Level 5 Frying Pan</color>\nCLANG! CLANG! CLANG! CLANG!\n(Thanks to WolfKann for porting the mesh and texture.)",
+      "targetName": "Sartén",
+      "targetDescription": "<color=#756B5E>Sartén de nivel 5</color>\n¡CLANG! ¡CLANG! ¡CLANG! ¡CLANG!\n(Gracias a WolfKann por portar el modelo y la textura.)"
+    }
+  ],
+  "strings": {
+    "ui": [
+      {
+        "source": "Thank you for using Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRemember: don't store custom items!\r\nClose: 'T' | Ctrl+P to open HB Phone!",
+        "locations": [
+          1879
+        ],
+        "target": "¡Gracias por usar Homebrewery 4.7.13!\r\n\r\n\r\n\r\n\r\n\r\nRecuerda: ¡no guardes objetos personalizados en el depósito!\r\nCerrar: 'T' | ¡Ctrl+P para abrir el teléfono de Homebrewery!"
+      },
+      {
+        "source": "HB - Nudging you out of terrain.",
+        "locations": [
+          3501
+        ],
+        "target": "HB: sacando a tu personaje del terreno."
+      },
+      {
+        "source": "& Knuckles",
+        "locations": [
+          3530
+        ],
+        "target": "y Knuckles"
+      },
+      {
+        "source": "& Homebrewery 4.7.13",
+        "locations": [
+          3530
+        ],
+        "target": "y Homebrewery 4.7.13"
+      },
+      {
+        "source": "Un-Dye...",
+        "locations": [
+          4286
+        ],
+        "target": "Quitar tinte…"
+      },
+      {
+        "source": "All Gear",
+        "locations": [
+          4299,
+          4397
+        ],
+        "target": "Todo el equipo"
+      },
+      {
+        "source": "Helm",
+        "locations": [
+          4313
+        ],
+        "target": "Casco"
+      },
+      {
+        "source": "Cape",
+        "locations": [
+          4327
+        ],
+        "target": "Capa"
+      },
+      {
+        "source": "Chest",
+        "locations": [
+          4341
+        ],
+        "target": "Pechera"
+      },
+      {
+        "source": "Legs",
+        "locations": [
+          4355
+        ],
+        "target": "Piernas"
+      },
+      {
+        "source": "Eyes",
+        "locations": [
+          4369
+        ],
+        "target": "Ojos"
+      },
+      {
+        "source": "Mouth",
+        "locations": [
+          4383
+        ],
+        "target": "Boca"
+      },
+      {
+        "source": "Just Helm",
+        "locations": [
+          4411
+        ],
+        "target": "Solo el casco"
+      },
+      {
+        "source": "Just Cape",
+        "locations": [
+          4425
+        ],
+        "target": "Solo la capa"
+      },
+      {
+        "source": "Just Chest",
+        "locations": [
+          4439
+        ],
+        "target": "Solo la pechera"
+      },
+      {
+        "source": "Just Legs",
+        "locations": [
+          4453
+        ],
+        "target": "Solo las piernas"
+      },
+      {
+        "source": "Dye Eyes?",
+        "locations": [
+          4467
+        ],
+        "target": "¿Teñir los ojos?"
+      },
+      {
+        "source": "Dye Mouth?",
+        "locations": [
+          4481
+        ],
+        "target": "¿Teñir la boca?"
+      },
+      {
+        "source": "Show Off",
+        "locations": [
+          4495
+        ],
+        "target": "Mostrar"
+      },
+      {
+        "source": "Too Full to Eat",
+        "locations": [
+          5670
+        ],
+        "target": "No puedes comer más"
+      },
+      {
+        "source": "Hgamblingery?",
+        "locations": [
+          8839
+        ],
+        "target": "¿Apuestas de Homebrewery?"
+      },
+      {
+        "source": "Homebrewery?",
+        "locations": [
+          8839
+        ],
+        "target": "¿Tienda de Homebrewery?"
+      },
+      {
+        "source": "All Items",
+        "locations": [
+          8863
+        ],
+        "target": "Todos los objetos"
+      },
+      {
+        "source": "Thanks!",
+        "locations": [
+          8909
+        ],
+        "target": "¡Gracias!"
+      },
+      {
+        "source": "Next Page ->",
+        "locations": [
+          8915
+        ],
+        "target": "Página siguiente ->"
+      },
+      {
+        "source": "<- Previous Page",
+        "locations": [
+          8921
+        ],
+        "target": "<- Página anterior"
+      },
+      {
+        "source": "Next Source ->",
+        "locations": [
+          8927
+        ],
+        "target": "Fuente siguiente ->"
+      },
+      {
+        "source": "<- Previous Source",
+        "locations": [
+          8933
+        ],
+        "target": "<- Fuente anterior"
+      },
+      {
+        "source": "Homebrewery Phone",
+        "locations": [
+          9861
+        ],
+        "target": "Teléfono de Homebrewery"
+      },
+      {
+        "source": "Exit",
+        "locations": [
+          9874,
+          9878,
+          9905,
+          9909
+        ],
+        "target": "Salir"
+      },
+      {
+        "source": "Vanity Mirror",
+        "locations": [
+          9914,
+          9918
+        ],
+        "target": "Espejo de la Ilusión"
+      },
+      {
+        "source": "Return",
+        "locations": [
+          9934,
+          9938,
+          9963,
+          9967,
+          9992,
+          9996,
+          10021,
+          10025
+        ],
+        "target": "Volver"
+      },
+      {
+        "source": "World Portal",
+        "locations": [
+          9943,
+          9947
+        ],
+        "target": "Portal del Mundo"
+      },
+      {
+        "source": "Storage",
+        "locations": [
+          9972,
+          9976
+        ],
+        "target": "Depósito"
+      },
+      {
+        "source": "Dungeon Portal",
+        "locations": [
+          10001,
+          10005
+        ],
+        "target": "Portal de la mazmorra"
+      },
+      {
+        "source": "X: Vanilla",
+        "locations": [
+          21600,
+          22941
+        ],
+        "target": "X: juego base"
+      },
+      {
+        "source": "{0}: Vanilla",
+        "locations": [
+          21642,
+          22961
+        ],
+        "target": "{0}: juego base"
+      },
+      {
+        "source": "Condition Effects list is full",
+        "locations": [
+          22006
+        ],
+        "target": "La lista de efectos de estado está llena"
+      },
+      {
+        "source": "Condition is for Safe Zones Only",
+        "locations": [
+          22011
+        ],
+        "target": "Este efecto solo se puede aplicar en zonas seguras"
+      },
+      {
+        "source": "HB Phone is rescuing you from the void!",
+        "locations": [
+          22726
+        ],
+        "target": "¡El teléfono de Homebrewery te está sacando del vacío!"
+      },
+      {
+        "source": "<size=18>Previous: ",
+        "locations": [],
+        "target": "<size=18>Anterior: "
+      },
+      {
+        "source": ".\r\nCurrent: ",
+        "locations": [],
+        "target": ".\r\nActual: "
+      },
+      {
+        "source": ".\r\nNext: ",
+        "locations": [],
+        "target": ".\r\nSiguiente: "
+      },
+      {
+        "source": "Small Mods",
+        "locations": [],
+        "target": "Mods pequeños"
+      },
+      {
+        "source": "Vanilla Items",
+        "locations": [],
+        "target": "Objetos del juego base"
+      },
+      {
+        "source": "Teaches the user ",
+        "locations": [],
+        "target": "Aprendes «"
+      },
+      {
+        "source": ", applying it to the general skillbook.",
+        "locations": [],
+        "target": "» y se agrega a tu libro general de habilidades."
+      }
+    ],
+    "phone": [
+      {
+        "source": "The Based Department",
+        "locations": [
+          "name"
+        ],
+        "target": "Departamento de los Basados"
+      },
+      {
+        "source": "You've reached The Based Department, how may we help you?",
+        "locations": [
+          "DiaIntroText"
+        ],
+        "target": "Llamaste al Departamento de los Basados. ¿En qué podemos ayudarte?"
+      },
+      {
+        "source": "Wrong number...",
+        "locations": [
+          "SelIntroExitText"
+        ],
+        "target": "Me equivoqué de número…"
+      },
+      {
+        "source": "Have a nice day and stay based!",
+        "locations": [
+          "DiaExitText"
+        ],
+        "target": "¡Que tengas un buen día y sigas en modo basado!"
+      },
+      {
+        "source": "Anything else?",
+        "locations": [
+          "DiaMainText"
+        ],
+        "target": "¿Algo más?"
+      },
+      {
+        "source": "Catch you later!",
+        "locations": [
+          "SelExitText"
+        ],
+        "target": "¡Nos vemos!"
+      },
+      {
+        "source": "Business in the front...",
+        "locations": [
+          "SelVanityText"
+        ],
+        "target": "De frente, un peinado serio…"
+      },
+      {
+        "source": "Abso-lutely!",
+        "locations": [
+          "DiaVanityText"
+        ],
+        "target": "¡Por su-puesto!"
+      },
+      {
+        "source": "Actually, no...",
+        "locations": [
+          "SelVanityReturnText"
+        ],
+        "target": "Mejor no…"
+      },
+      {
+        "source": "I gotta travel...",
+        "locations": [
+          "SelWPortalText"
+        ],
+        "target": "Tengo que viajar…"
+      },
+      {
+        "source": "Charging teleporter!",
+        "locations": [
+          "DiaWPortalText"
+        ],
+        "target": "¡Cargando el teletransportador!"
+      },
+      {
+        "source": "I left the stove on...",
+        "locations": [
+          "SelWPortalReturnText"
+        ],
+        "target": "Dejé la estufa encendida…"
+      },
+      {
+        "source": "Check my inventory...",
+        "locations": [
+          "SelStorageText"
+        ],
+        "target": "Quiero revisar lo que guardé…"
+      },
+      {
+        "source": "Here's your things!",
+        "locations": [
+          "DiaStorageText"
+        ],
+        "target": "¡Aquí tienes tus cosas!"
+      },
+      {
+        "source": "Got what I needed...",
+        "locations": [
+          "SelStorageReturnText"
+        ],
+        "target": "Ya tengo lo que necesitaba…"
+      },
+      {
+        "source": "I'm going in...",
+        "locations": [
+          "SelDPortalText"
+        ],
+        "target": "Ahí voy…"
+      },
+      {
+        "source": "Watch your back!",
+        "locations": [
+          "DiaDPortalText"
+        ],
+        "target": "¡Cuida tus espaldas!"
+      },
+      {
+        "source": "Wait a moment...",
+        "locations": [
+          "SelDPortalReturnText"
+        ],
+        "target": "Espera un momento…"
+      }
+    ],
+    "config": [
+      {
+        "source": "Stiffness determines how wide of an angle the bone can deviate relative to the parent bone.",
+        "locations": [
+          19104
+        ],
+        "target": "La rigidez determina el ángulo máximo de desviación del hueso respecto al hueso padre."
+      },
+      {
+        "source": "Elasticity determines how fast the bone snaps back towards the original position.",
+        "locations": [
+          19105
+        ],
+        "target": "La elasticidad determina con qué rapidez vuelve el hueso a su posición original."
+      },
+      {
+        "source": "Damping determines how much velocity is lost when reaching the original position, a very low value will mean jiggling will last a long time.",
+        "locations": [
+          19106
+        ],
+        "target": "La amortiguación determina cuánta velocidad pierde el hueso al llegar a su posición original. Con un valor muy bajo, el bamboleo durará mucho."
+      },
+      {
+        "source": "Inert determines how resistant the bone is to moving away from the original position, the inertia.",
+        "locations": [
+          19107
+        ],
+        "target": "La inercia determina cuánto se resiste el hueso a abandonar su posición original."
+      },
+      {
+        "source": "Set to true to enable the custom Jiggle settings. The defaults Homebrewery comes with are very silly!",
+        "locations": [
+          19114
+        ],
+        "target": "Usa true para activar los ajustes personalizados de bamboleo. ¡Los valores predeterminados de Homebrewery son ridículos!"
+      },
+      {
+        "source": "Homebrewery's log output level:\r\n-1 cancels all logs.\r\n0 shows everything - the higher levels exclude the previous levels.\r\n1 for Debug level logs (Not printed in console by default BIE settings).\r\n2 for Messages.\r\n3 for Cautions.\r\n4 for Warnings.",
+        "locations": [
+          19184
+        ],
+        "target": "Nivel de registro de Homebrewery:\r\n-1 desactiva todos los registros.\r\n0 muestra todo. Los niveles superiores excluyen las categorías anteriores.\r\n1 incluye los mensajes de depuración. La configuración predeterminada de BepInEx no los imprime en la consola.\r\n2 incluye mensajes, advertencias y errores.\r\n3 incluye advertencias y errores.\r\n4 muestra solo los errores."
+      },
+      {
+        "source": "This setting lets you customise where HB will output to when using chat commands, you can have it output to the chatbox, the logic message feed (bottom left corner of the screen) and the Bepin console.",
+        "locations": [
+          19186
+        ],
+        "target": "Elige dónde se muestran las respuestas de los comandos de chat de Homebrewery: en el chat, en el registro de mensajes del juego (esquina inferior izquierda) o en la consola de BepInEx."
+      },
+      {
+        "source": "This config value caches what the Texture Filtering setting was set to last time it was changed so that HB doesn't need to wait for the settings to load.\r\n0 stands for Point filtering, which the game labels as 'Nearest (Crunchy).'\r\n1 stands for Bilinear, which the game labels as 'Bilnear (Smooth)', but IMO they should call it 'Blurry as fuck'.",
+        "locations": [
+          19188
+        ],
+        "target": "Guarda el último ajuste de filtrado de texturas para que Homebrewery lo pueda usar antes de que cargue la configuración del juego.\r\n0 corresponde al filtrado por punto, llamado «Más cercano (pixelado)» en el juego.\r\n1 corresponde al filtrado bilineal, llamado «Bilineal (suave)» en el juego. Yo lo llamaría «borroso de mierda»."
+      },
+      {
+        "source": "Set this to false if you for some reason don't want the blinking improvement this mod implements (Using the closed eyes texture when the blink 'squish' animation plays).",
+        "locations": [
+          19190
+        ],
+        "target": "Usa false si quieres desactivar la mejora del parpadeo. La mejora usa la textura de ojos cerrados cuando se reproduce la animación que achica los ojos."
+      },
+      {
+        "source": "This integer lets you customise the point in the eye squish blendshape that the eyes will invoke the closed eyes state.\r\nIt is 30 by default (previously 87) because that seemed alright to me, but it seems to be very FPS dependant and hasn't worked for everyone.\r\nSet it to a lower number to increase the range. Setting it any higher would be redundant if it already works for you.",
+        "locations": [
+          19192
+        ],
+        "target": "Este número entero fija el punto de la deformación de los ojos en el que se activa el estado de ojos cerrados.\r\nEl valor predeterminado es 30 (antes era 87). A mí me pareció que funcionaba bien, pero depende mucho de los FPS y no le funciona a todo el mundo.\r\nBaja el número para ampliar el intervalo. Si ya te funciona, no sirve de nada subirlo."
+      },
+      {
+        "source": "Controls whether the mod's hotkeys are on by default.",
+        "locations": [
+          19194
+        ],
+        "target": "Determina si los atajos de teclado del mod están activados de forma predeterminada."
+      },
+      {
+        "source": "Set this to false if you want the mod to NOT backfill missing SkinTextureGroup fields using vanilla textures. This means they will be transparent when absent!",
+        "locations": [
+          19196
+        ],
+        "target": "Usa false para que el mod no rellene los campos ausentes de SkinTextureGroup con las texturas del juego base. ¡Si faltan, serán transparentes!"
+      },
+      {
+        "source": "Adjusts the Bumpscosity.",
+        "locations": [
+          19198
+        ],
+        "target": "Ajusta la viscosidad de los bultos (Bumpscosity)."
+      },
+      {
+        "source": "HB uses this value for the max of Math.Random(minInclusive, maxExclusive) for easter eggs. The default value should represent 1 in 20 odds. Setting it to 1 will effectively mean 100%, 0 or below will make HB consider it as 0%.",
+        "locations": [
+          19200
+        ],
+        "target": "Homebrewery usa este valor como máximo de Math.Random(minInclusive, maxExclusive) para las sorpresas ocultas. El valor predeterminado da una probabilidad de 1 entre 20. Con 1 es del 100 %. Con 0 o menos, del 0 %."
+      },
+      {
+        "source": "This controls whether the mod copies and distributes every race's vanilla parts (eyes, mouths, skins) to the other races.",
+        "locations": [
+          19202
+        ],
+        "target": "Determina si el mod copia las partes del juego base de cada raza (ojos, bocas y pieles) y las pone a disposición de las demás razas."
+      },
+      {
+        "source": "A number the mod checks to simply determine if the mod has updated since the last time it loaded.\r\nLets me put a little update message up to say what has changed in the current version.",
+        "locations": [
+          19204
+        ],
+        "target": "El mod comprueba este número para saber si se ha actualizado desde la última vez que se cargó.\r\nAsí puedo mostrar un mensaje breve con los cambios de la versión actual."
+      },
+      {
+        "source": "Set this to true to prevent the UpdateMessage number from changing, so it will always show the message.",
+        "locations": [
+          19206
+        ],
+        "target": "Usa true para impedir que cambie el número de UpdateMessage y mostrar siempre el mensaje."
+      },
+      {
+        "source": "Set this to true to never be prevented from eating custom food consumables due to the food capacity stat.",
+        "locations": [
+          19208
+        ],
+        "target": "Usa true para poder comer alimentos personalizados aunque hayas alcanzado el límite de saciedad."
+      },
+      {
+        "source": "Change this to raise or lower your food capacity, minimum value is 2 (because otherwise you'd barely be able to eat anything at all!).",
+        "locations": [
+          19210
+        ],
+        "target": "Sube o baja el límite de saciedad. El mínimo es 2. ¡Si fuera menor, casi no podrías comer nada!"
+      },
+      {
+        "source": "Change this to speed up or slow down the rate at which your food level lowers back to 0. Default value represents -1 per 40 seconds, roughly one in-game hour, minimum value is 1.",
+        "locations": [
+          19212
+        ],
+        "target": "Aumenta o reduce la velocidad con la que la saciedad baja a 0. El valor predeterminado equivale a -1 cada 40 segundos, aproximadamente una hora del juego. El mínimo es 1."
+      },
+      {
+        "source": "When set to true, all effects that alter the character's proportions, either from using an item or using the chat commands 'fx' and 'scale', will also update the values in the character's save file. This makes them permanent!",
+        "locations": [
+          19216
+        ],
+        "target": "Con true, los efectos que alteren las proporciones del personaje también actualizarán los valores de su archivo de guardado, ya sea que uses un objeto o los comandos de chat 'fx' y 'scale'. ¡Los cambios serán permanentes!"
+      },
+      {
+        "source": "If True, your ZoneType is set to 'Field' rather than 'Safe' in any zone that would normally be 'Safe', meaning you can die there!\n I don't know why I called it '...Sanctuary' instead of '...Sanctum'",
+        "locations": [
+          19218
+        ],
+        "target": "Con true, ZoneType pasa de 'Safe' a 'Field' en las zonas que normalmente son seguras. ¡Eso significa que puedes morir ahí!\nNo sé por qué lo llamé «...Sanctuary» en vez de «...Sanctum»."
+      },
+      {
+        "source": "If a content pack has less than or equal item count than the number set here, it will have its ModShop removed and the items will be relocated to a new small mods ModShop.",
+        "locations": [
+          19220
+        ],
+        "target": "Si un paquete de contenido tiene un número de objetos igual o inferior a este valor, su tienda (ModShop) se elimina y los objetos pasan a una tienda común para mods pequeños."
+      },
+      {
+        "source": "Holding WASD in the mod shop will cycle through the mods and pages, this value is used as an interval so it can't change every single frame.",
+        "locations": [
+          19222
+        ],
+        "target": "Mantén presionadas las teclas WASD en la tienda de mods para cambiar de mod o página. Este intervalo evita que el cambio se produzca en cada cuadro."
+      },
+      {
+        "source": "If True, HB will not instantiate the custom item shop component, meaning no dialogue option on Skrit.",
+        "locations": [
+          19224
+        ],
+        "target": "Con true, Homebrewery no crea el componente de la tienda de objetos personalizados y no aparece la opción de diálogo correspondiente con Skrit."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom hitsounds at.",
+        "locations": [
+          19226
+        ],
+        "target": "Ajusta el volumen de los sonidos de impacto personalizados."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom swing sounds at.",
+        "locations": [
+          19228
+        ],
+        "target": "Ajusta el volumen de los sonidos personalizados al blandir un arma."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom draw sounds at.",
+        "locations": [
+          19230
+        ],
+        "target": "Ajusta el volumen de los sonidos personalizados al desenvainar un arma."
+      },
+      {
+        "source": "Use this setting to adjust the volume the game plays custom consumable sounds at. (Min 0.00 / Max 1.00)",
+        "locations": [
+          19232
+        ],
+        "target": "Ajusta el volumen de los sonidos personalizados al usar consumibles (mínimo 0.00, máximo 1.00)."
+      },
+      {
+        "source": "This is the length in seconds that a custom sound effect can be before the AudioSource gets stopped before a new sound is played, to prevent annoying overlapping.",
+        "locations": [
+          19234
+        ],
+        "target": "Tiempo, en segundos, que puede sonar un efecto personalizado antes de que Homebrewery detenga el AudioSource para reproducir otro sonido. Así se evita que se superpongan."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
+        "locations": [
+          19236
+        ],
+        "target": "Usa true antes de iniciar el juego para que Homebrewery aplique las estadísticas predeterminadas a todo el equipo personalizado (todos los valores a cero)."
+      },
+      {
+        "source": "Set this to true before launching the game to have HB give all custom weapons the default weapon stats and prevent them from having condition effects attached too.",
+        "locations": [
+          19238
+        ],
+        "target": "Usa true antes de iniciar el juego para aplicar las estadísticas predeterminadas a todas las armas personalizadas e impedir que tengan efectos de estado asociados."
+      },
+      {
+        "source": "If True when loading the game, Homebrewery will edit the Unarmed weapon type to give it a dive jump (no hitbox).",
+        "locations": [
+          19240
+        ],
+        "target": "Con true al cargar el juego, Homebrewery añade un salto en picado sin área de impacto al tipo de arma «Sin armas»."
+      },
+      {
+        "source": "Set this to true to enable the other camera related properties.",
+        "locations": [
+          19242
+        ],
+        "target": "Usa true para activar los demás ajustes de cámara."
+      },
+      {
+        "source": "Set this to true to make the player never hide when the camera is very close to them.",
+        "locations": [
+          19244
+        ],
+        "target": "Usa true para que el personaje se siga viendo incluso cuando la cámara esté muy cerca."
+      },
+      {
+        "source": "Set this to true to make the camera orbit the head bone instead of the Player object itself.",
+        "locations": [
+          19246
+        ],
+        "target": "Usa true para que la cámara gire en torno al hueso de la cabeza en lugar de hacerlo en torno al objeto Player."
+      },
+      {
+        "source": "Use this setting to adjust the minimum distance that the camera can be zoomed in or pushed towards you when hitting terrain.",
+        "locations": [
+          19248
+        ],
+        "target": "Ajusta la distancia mínima a la que se puede acercar la cámara al hacer zoom o al chocar contra el terreno."
+      },
+      {
+        "source": "Use this setting to adjust the maximum distance that the camera can be zoomed out to.",
+        "locations": [
+          19250
+        ],
+        "target": "Ajusta la distancia máxima a la que se puede alejar la cámara al hacer zoom."
+      },
+      {
+        "source": "Set this to true to make the camera not be pushed towards you when it would normally collide with something.",
+        "locations": [
+          19252
+        ],
+        "target": "Usa true para evitar que la cámara se acerque al personaje cuando normalmente chocaría con algo."
+      },
+      {
+        "source": "Use this setting to adjust the amount the camera zooms per individual input, like per scroll of the scrollwheel.",
+        "locations": [
+          19254
+        ],
+        "target": "Ajusta cuánto se acerca o se aleja la cámara con cada acción, por ejemplo, con cada paso de la rueda del mouse."
+      },
+      {
+        "source": "Use this setting to adjust the rate the camera zooms when holding an input, like the Dpad controls.",
+        "locations": [
+          19256
+        ],
+        "target": "Ajusta la velocidad del zoom al mantener presionado un botón, como los de la cruceta del control."
+      },
+      {
+        "source": "Set this to true to enable extra keybinds for camera zooming, by default PageUp and PageDown.",
+        "locations": [
+          19258
+        ],
+        "target": "Usa true para activar las teclas de zoom adicionales. De forma predeterminada son Re Pág y Av Pág (PageUp y PageDown)."
+      },
+      {
+        "source": "Extra keybind for zooming in. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19260
+        ],
+        "target": "Tecla adicional para acercar la cámara. Homebrewery intenta interpretar el texto o número como un UnityEngine KeyCode. ¡Distingue mayúsculas y minúsculas!"
+      },
+      {
+        "source": "Extra keybind for zooming out. HB will try to parse this string (or number) into a UnityEngine KeyCode, it is case sensitive!",
+        "locations": [
+          19262
+        ],
+        "target": "Tecla adicional para alejar la cámara. Homebrewery intenta interpretar el texto o número como un UnityEngine KeyCode. ¡Distingue mayúsculas y minúsculas!"
+      },
+      {
+        "source": "Set this to true to make the extra keybinds for camera zooming work like the scrollwheel input does rather than how the controller Dpad input does.",
+        "locations": [
+          19264
+        ],
+        "target": "Usa true para que las teclas de zoom adicionales funcionen por pasos, como la rueda del mouse, en vez de hacerlo de forma continua, como la cruceta."
+      },
+      {
+        "source": "Set this to true to make HB override the Camera Render Distance setting, which configures the distance to the Far Clip Plane on the camera.",
+        "locations": [
+          19266
+        ],
+        "target": "Usa true para que Homebrewery sustituya el ajuste de distancia de renderizado de la cámara, que configura la distancia a su plano de recorte lejano."
+      },
+      {
+        "source": "This setting is used for overriding the Far Clip Plane distance, if OverrideFarClipPlane is on.",
+        "locations": [
+          19268
+        ],
+        "target": "Distancia al plano de recorte lejano que se aplica si OverrideFarClipPlane está activado."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Vertical camera position slider, which makes the camera move downwards into the ground.",
+        "locations": [
+          19270
+        ],
+        "target": "Sustituye el valor del extremo izquierdo del control de posición vertical de la cámara. Este extremo desplaza la cámara hacia abajo, hacia el piso."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Vertical camera position slider, which makes the camera move upwards into the air.",
+        "locations": [
+          19272
+        ],
+        "target": "Sustituye el valor del extremo derecho del control de posición vertical. Este extremo desplaza la cámara hacia arriba."
+      },
+      {
+        "source": "Use this setting to override the left end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your left shoulder.",
+        "locations": [
+          19274
+        ],
+        "target": "Sustituye el valor del extremo izquierdo del control de posición horizontal. Este extremo desplaza la cámara por encima de tu hombro izquierdo."
+      },
+      {
+        "source": "Use this setting to override the right end of the Settings Menu's Horizontal camera position slider, which makes the camera move over your right shoulder.",
+        "locations": [
+          19276
+        ],
+        "target": "Sustituye el valor del extremo derecho del control de posición horizontal. Este extremo desplaza la cámara por encima de tu hombro derecho."
+      },
+      {
+        "source": "Use this setting to configure the movement speed of the FreeCam, which by default is the speed players move at.",
+        "locations": [
+          19278
+        ],
+        "target": "Ajusta la velocidad de movimiento de la cámara libre. De forma predeterminada es la misma a la que se mueven los personajes."
+      },
+      {
+        "source": "If true, forward slash will open the chat with a slash already added.",
+        "locations": [
+          19280
+        ],
+        "target": "Con true, la tecla / abre el chat con una barra ya escrita."
+      },
+      {
+        "source": "If true, HB will override the character customisation proportions sliders with the values from the YourLimits cfg files. You will want to set ClampPlayerProportions to true as well unless you use another mod that deals with proportions uncapping, or else the vanilla limits will still be enforced!",
+        "locations": [
+          19282
+        ],
+        "target": "Con true, Homebrewery aplica los valores de los archivos de configuración YourLimits a los controles de proporciones del personaje. Configura también ClampPlayerProportions en true, a menos que uses otro mod que elimine los límites. De lo contrario, se seguirán aplicando los límites del juego base."
+      },
+      {
+        "source": "If true, HB will override the vanilla player proportions limits using the values from the OthersLimits cfg files, if false it will leave it to the game itself or other mods. The default values in the YourLimits and OtherLimits Cfg files are quite a bit larger than the vanilla limits and should be reasonably adequately 'uncapped' for most people, if you have another mod that delimits the proportions entirely you will want to set this to false so HB doesn't fight with it!",
+        "locations": [
+          19284
+        ],
+        "target": "Con true, Homebrewery aplica los límites de proporciones de los demás personajes definidos en los archivos de configuración OthersLimits. Con false, los deja en manos del juego u otros mods. Los límites predeterminados de YourLimits y OtherLimits son bastante más amplios que los del juego base y deberían bastar para la mayoría. Si otro mod elimina los límites por completo, usa false para evitar conflictos."
+      },
+      {
+        "source": "If true, RenderSettings.fog will be forcibly turned off.",
+        "locations": [
+          19286
+        ],
+        "target": "Con true, se desactiva RenderSettings.fog por la fuerza."
+      },
+      {
+        "source": "If true, the loading screen particle effects will stay switched off during /hb call usage.",
+        "locations": [
+          19288
+        ],
+        "target": "Con true, los efectos de partículas de la pantalla de carga permanecen desactivados al usar /hb call."
+      },
+      {
+        "source": "If you somehow end up falling infinitely (like if the map deloaded), and you fall past a certain threshold, Homebrewery will force teleport you back to Sanctum or Sanctum Courtyard. This setting allows you to turn that off, for whatever reason.",
+        "locations": [
+          19290
+        ],
+        "target": "Si caes sin parar, por ejemplo, porque el mapa se descargó de la memoria, Homebrewery te teletransporta de vuelta al Santuario o al Patio del Santuario cuando bajas de cierto límite. Este ajuste te permite desactivar ese rescate si quieres."
+      },
+      {
+        "source": "If true, NPC bounceback hitboxes will be disabled, allowing you to stand on top of them.",
+        "locations": [
+          19292
+        ],
+        "target": "Con true, se desactivan las áreas que te hacen rebotar al saltar sobre los PNJ. Así puedes quedarte encima de ellos."
+      },
+      {
+        "source": "If true, NPC collision hitboxes will be disabled, allowing you to walk through them. This doesn't turn off the hitbox that bounces you away when you jump at them.",
+        "locations": [
+          19294
+        ],
+        "target": "Con true, se desactivan las áreas que impiden atravesar a los PNJ. El área que te hace rebotar al saltar sobre ellos sigue activa."
+      },
+      {
+        "source": "Use this setting to configure the distance that nametags will display within, if there's line of sight to them.",
+        "locations": [
+          19296
+        ],
+        "target": "Distancia máxima a la que se muestran los nombres, siempre que estén en tu línea de visión."
+      }
+    ],
+    "chat": [
+      {
+        "source": "Cannot turn off CameraDX while using Freecam!",
+        "locations": [
+          23267
+        ],
+        "target": "¡No puedes desactivar CameraDX mientras usas la cámara libre!"
+      },
+      {
+        "source": "CameraDX is now on",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX activado"
+      },
+      {
+        "source": "CameraDX is now off",
+        "locations": [
+          23272
+        ],
+        "target": "CameraDX desactivado"
+      },
+      {
+        "source": "Argument not recognised!",
+        "locations": [
+          23292,
+          24500,
+          24550,
+          25168,
+          25213,
+          25493,
+          25511,
+          25540,
+          25714,
+          25757
+        ],
+        "target": "¡Argumento desconocido!"
+      },
+      {
+        "source": "No Effect specified!",
+        "locations": [
+          24113
+        ],
+        "target": "¡No especificaste ningún efecto!"
+      },
+      {
+        "source": "Invalid Effect Name: ",
+        "locations": [
+          24119
+        ],
+        "target": "Nombre de efecto no válido: "
+      },
+      {
+        "source": "Applying {0} for {1}s at {2} power!",
+        "locations": [
+          24131
+        ],
+        "target": "¡Se aplica {0} durante {1} s con una potencia de {2}!"
+      },
+      {
+        "source": "No Slider specified!",
+        "locations": [
+          24152,
+          24855
+        ],
+        "target": "¡No especificaste ningún control de proporciones!"
+      },
+      {
+        "source": "Saved current values to your save file!",
+        "locations": [
+          24175
+        ],
+        "target": "¡Se guardaron los valores actuales en tu archivo de guardado!"
+      },
+      {
+        "source": "Reloaded values from your save file!",
+        "locations": [
+          24204
+        ],
+        "target": "¡Se volvieron a cargar los valores de tu archivo de guardado!"
+      },
+      {
+        "source": "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "locations": [
+          24222
+        ],
+        "target": "¡Los pechos están desactivados! ¿Te referías a 'torso'/'chest'?"
+      },
+      {
+        "source": "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "locations": [
+          24235
+        ],
+        "target": "¡Los pechos están activados! ¿Te referías a 'boobs'/'tits'?"
+      },
+      {
+        "source": "Value for {0} is {1:N2}",
+        "locations": [
+          24331
+        ],
+        "target": "El valor de {0} es {1:N2}"
+      },
+      {
+        "source": "Current value for ",
+        "locations": [
+          24339
+        ],
+        "target": "El valor actual de «"
+      },
+      {
+        "source": " is already outside of scales limits!",
+        "locations": [
+          24339
+        ],
+        "target": "» ya está fuera de los límites de ajuste."
+      },
+      {
+        "source": "Endpoint value is outside of ",
+        "locations": [
+          24344
+        ],
+        "target": "El valor final de «"
+      },
+      {
+        "source": " scales limits!",
+        "locations": [
+          24344
+        ],
+        "target": "» queda fuera de los límites de ajuste."
+      },
+      {
+        "source": "{0} scaling from {1:N2} to {2} over {3}s",
+        "locations": [
+          24349
+        ],
+        "target": "Ajustando {0} de {1:N2} a {2} en {3} s"
+      },
+      {
+        "source": "Couldn't parse endpoint value!",
+        "locations": [
+          24367
+        ],
+        "target": "¡No se pudo interpretar el valor final!"
+      },
+      {
+        "source": "Unrecognised slider name!",
+        "locations": [
+          24372,
+          25063
+        ],
+        "target": "¡Nombre de control de proporciones desconocido!"
+      },
+      {
+        "source": "No State specified!",
+        "locations": [
+          24382
+        ],
+        "target": "¡No especificaste ningún estado!"
+      },
+      {
+        "source": "Setting eyes to {0}!",
+        "locations": [
+          24391
+        ],
+        "target": "¡El estado de los ojos cambia a {0}!"
+      },
+      {
+        "source": "Opening mouth!",
+        "locations": [
+          24401
+        ],
+        "target": "¡Abriendo la boca!"
+      },
+      {
+        "source": "Food level is currently: {0}",
+        "locations": [
+          24420
+        ],
+        "target": "Nivel de saciedad actual: {0}"
+      },
+      {
+        "source": "BypassFoodCapacity is now {0}",
+        "locations": [
+          24430
+        ],
+        "target": "BypassFoodCapacity ahora vale {0}"
+      },
+      {
+        "source": "FoodDigestRate is now {0}",
+        "locations": [
+          24456
+        ],
+        "target": "FoodDigestRate ahora vale {0}"
+      },
+      {
+        "source": "FoodCapacity is now {0}",
+        "locations": [
+          24482
+        ],
+        "target": "FoodCapacity ahora vale {0}"
+      },
+      {
+        "source": "Food level is now: {0}",
+        "locations": [
+          24489
+        ],
+        "target": "Nuevo nivel de saciedad: {0}"
+      },
+      {
+        "source": "Fatlyss Mode is now ",
+        "locations": [
+          24496
+        ],
+        "target": "¡Modo Fatlyss: "
+      },
+      {
+        "source": "On",
+        "locations": [
+          24496
+        ],
+        "target": "activado"
+      },
+      {
+        "source": "Off",
+        "locations": [
+          24496
+        ],
+        "target": "desactivado"
+      },
+      {
+        "source": "BlinkPatch is now on",
+        "locations": [
+          24515,
+          24525
+        ],
+        "target": "BlinkPatch activado"
+      },
+      {
+        "source": "BlinkPatch is now off",
+        "locations": [
+          24515,
+          24532
+        ],
+        "target": "BlinkPatch desactivado"
+      },
+      {
+        "source": "BlinkPercent set to default (30)",
+        "locations": [
+          24539
+        ],
+        "target": "BlinkPercent vuelve al valor predeterminado (30)"
+      },
+      {
+        "source": "BlinkPercent is now {0}",
+        "locations": [
+          24546
+        ],
+        "target": "BlinkPercent ahora vale {0}"
+      },
+      {
+        "source": "Nudged you slightly.",
+        "locations": [
+          24558
+        ],
+        "target": "Tu personaje se movió un poco."
+      },
+      {
+        "source": "Called HB Phone",
+        "locations": [
+          24576
+        ],
+        "target": "Abriste el teléfono de Homebrewery"
+      },
+      {
+        "source": "Contact unavailable!",
+        "locations": [
+          24669
+        ],
+        "target": "¡El contacto no está disponible!"
+      },
+      {
+        "source": "Index was out of range, using #0!",
+        "locations": [
+          24680
+        ],
+        "target": "¡El índice está fuera de rango! Se usará el n.º 0."
+      },
+      {
+        "source": "Called {0} (Skipped to branch #{1})",
+        "locations": [
+          24687
+        ],
+        "target": "Llamaste a {0} (salto a la rama n.º {1})"
+      },
+      {
+        "source": "Called ",
+        "locations": [
+          24694
+        ],
+        "target": "Llamaste a "
+      },
+      {
+        "source": "World Portal unavailable!",
+        "locations": [
+          24710
+        ],
+        "target": "¡El Portal del Mundo no está disponible!"
+      },
+      {
+        "source": "Called World Portal",
+        "locations": [
+          24713
+        ],
+        "target": "Abriste el Portal del Mundo"
+      },
+      {
+        "source": "Opening Homebrewery Wiki Homepage!",
+        "locations": [
+          24733
+        ],
+        "target": "¡Abriendo la página de inicio de la wiki de Homebrewery!"
+      },
+      {
+        "source": "Opening Chat Commands page!",
+        "locations": [
+          24745,
+          24753
+        ],
+        "target": "¡Abriendo la página de comandos de chat!"
+      },
+      {
+        "source": "Opening How to make Anything page!",
+        "locations": [
+          24761
+        ],
+        "target": "¡Abriendo la guía para crear cualquier tipo de contenido!"
+      },
+      {
+        "source": "Opening All-Items Properties page!",
+        "locations": [
+          24769
+        ],
+        "target": "¡Abriendo la página de propiedades comunes a todos los objetos!"
+      },
+      {
+        "source": "Opening All-Armor Properties page!",
+        "locations": [
+          24777
+        ],
+        "target": "¡Abriendo la página de propiedades de todas las armaduras!"
+      },
+      {
+        "source": "Opening Only-Capes Properties page!",
+        "locations": [
+          24785
+        ],
+        "target": "¡Abriendo la página de propiedades exclusivas de las capas!"
+      },
+      {
+        "source": "Opening Only-Consumables Properties page!",
+        "locations": [
+          24793
+        ],
+        "target": "¡Abriendo la página de propiedades exclusivas de los consumibles!"
+      },
+      {
+        "source": "Opening Only-Dyes Properties page!",
+        "locations": [
+          24801
+        ],
+        "target": "¡Abriendo la página de propiedades exclusivas de los tintes!"
+      },
+      {
+        "source": "Opening Only-Weapons Properties page!",
+        "locations": [
+          24811
+        ],
+        "target": "¡Abriendo la página de propiedades exclusivas de las armas!"
+      },
+      {
+        "source": "Searching wiki for your args!",
+        "locations": [
+          24823
+        ],
+        "target": "¡Buscando tus argumentos en la wiki!"
+      },
+      {
+        "source": "Your position is:\nX: {0},\nY: {1},\nZ: {2}",
+        "locations": [
+          24837
+        ],
+        "target": "Tu posición es:\nX: {0},\nY: {1},\nZ: {2}"
+      },
+      {
+        "source": "No Race specified!",
+        "locations": [
+          24855
+        ],
+        "target": "¡No especificaste ninguna raza!"
+      },
+      {
+        "source": "Your {0} range for {1} is {2}",
+        "locations": [
+          25002
+        ],
+        "target": "Tu intervalo de {1} para la raza {0} es {2}"
+      },
+      {
+        "source": "No value given!",
+        "locations": [
+          25007
+        ],
+        "target": "¡No ingresaste ningún valor!"
+      },
+      {
+        "source": "Couldn't parse value!",
+        "locations": [
+          25018,
+          25030,
+          25044,
+          25650
+        ],
+        "target": "¡No se pudo interpretar el valor!"
+      },
+      {
+        "source": "Your {0} range for {1} is now {2}",
+        "locations": [
+          25052
+        ],
+        "target": "Tu nuevo intervalo de {1} para la raza {0} es {2}"
+      },
+      {
+        "source": "Unrecognised race name!",
+        "locations": [
+          25057
+        ],
+        "target": "¡Nombre de raza desconocido!"
+      },
+      {
+        "source": "Unrecognised subcommand! / Couldn't parse min value!",
+        "locations": [
+          25060
+        ],
+        "target": "¡Subcomando desconocido o valor mínimo ilegible!"
+      },
+      {
+        "source": "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "locations": [
+          25088,
+          25152
+        ],
+        "target": "Tinte de PRUEBA: tono {0:N2}, saturación {1:N2}, brillo {2:N2}, contraste {3:N2}"
+      },
+      {
+        "source": "Spawned a TEST Dye!",
+        "locations": [
+          25108
+        ],
+        "target": "¡Se creó un Tinte de PRUEBA!"
+      },
+      {
+        "source": "TEST Dye Hue is now: {0:N2}",
+        "locations": [
+          25115
+        ],
+        "target": "Nuevo tono del Tinte de PRUEBA: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Saturation is now: {0:N2}",
+        "locations": [
+          25123
+        ],
+        "target": "Nueva saturación del Tinte de PRUEBA: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Brightness is now: {0:N2}",
+        "locations": [
+          25131
+        ],
+        "target": "Nuevo brillo del Tinte de PRUEBA: {0:N2}"
+      },
+      {
+        "source": "TEST Dye Contrast is now: {0:N2}",
+        "locations": [
+          25139
+        ],
+        "target": "Nuevo contraste del Tinte de PRUEBA: {0:N2}"
+      },
+      {
+        "source": "LogCommands in console is now on!",
+        "locations": [
+          25194
+        ],
+        "target": "¡Registro de comandos en la consola (LogCommands) activado!"
+      },
+      {
+        "source": "LogCommands in console is now off!",
+        "locations": [
+          25200
+        ],
+        "target": "¡Registro de comandos en la consola (LogCommands) desactivado!"
+      },
+      {
+        "source": "Freecam requires CameraDX to be on!",
+        "locations": [
+          25248
+        ],
+        "target": "¡Para usar la cámara libre, activa CameraDX!"
+      },
+      {
+        "source": "Couldn't switch on Freecam!",
+        "locations": [
+          25253
+        ],
+        "target": "¡No se pudo activar la cámara libre!"
+      },
+      {
+        "source": "Freecam switched ",
+        "locations": [
+          25265
+        ],
+        "target": "¡Modo de cámara libre: "
+      },
+      {
+        "source": "on",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "activado"
+      },
+      {
+        "source": "off",
+        "locations": [
+          25265,
+          25289,
+          25378,
+          25560
+        ],
+        "target": "desactivado"
+      },
+      {
+        "source": "Freecam switched on into Locked Mode!",
+        "locations": [
+          25274
+        ],
+        "target": "¡Cámara libre activada en posición fija!"
+      },
+      {
+        "source": "Freecam Movement lock switched ",
+        "locations": [
+          25289
+        ],
+        "target": "¡Bloqueo del movimiento del personaje: "
+      },
+      {
+        "source": "Freecam move axis switched to ",
+        "locations": [
+          25295
+        ],
+        "target": "¡Sistema de referencia del movimiento de la cámara libre: "
+      },
+      {
+        "source": "world",
+        "locations": [
+          25295
+        ],
+        "target": "mundo"
+      },
+      {
+        "source": "camera",
+        "locations": [
+          25295
+        ],
+        "target": "cámara"
+      },
+      {
+        "source": "Freecam move speed is {0:N2}!",
+        "locations": [
+          25304
+        ],
+        "target": "¡Velocidad de movimiento de la cámara libre: {0:N2}!"
+      },
+      {
+        "source": "No item to show!",
+        "locations": [
+          25322
+        ],
+        "target": "¡No hay ningún objeto que mostrar!"
+      },
+      {
+        "source": "No matching item found!",
+        "locations": [
+          25328
+        ],
+        "target": "¡No se encontró ningún objeto que coincida!"
+      },
+      {
+        "source": "NoFog is now ",
+        "locations": [
+          25378
+        ],
+        "target": "¡Modo sin niebla (NoFog): "
+      },
+      {
+        "source": "Cannot use this command as a client!",
+        "locations": [
+          25418,
+          25666
+        ],
+        "target": "¡Solo puedes usar este comando si alojas la partida o juegas en solitario!"
+      },
+      {
+        "source": "No argument given!",
+        "locations": [
+          25423
+        ],
+        "target": "¡No ingresaste ningún argumento!"
+      },
+      {
+        "source": "ZA WARUDO! Toki yo tomare!",
+        "locations": [
+          25433
+        ],
+        "target": "¡ZA WARUDO! ¡Que se detenga el tiempo!"
+      },
+      {
+        "source": "Time has stopped!",
+        "locations": [
+          25433
+        ],
+        "target": "¡El tiempo se detuvo!"
+      },
+      {
+        "source": "...Soshite toki wa ugokidasu.",
+        "locations": [
+          25440
+        ],
+        "target": "…Y el tiempo vuelve a avanzar."
+      },
+      {
+        "source": "Time has resumed!",
+        "locations": [
+          25440
+        ],
+        "target": "¡El tiempo vuelve a correr!"
+      },
+      {
+        "source": "Time set to Sunrise (6am)!",
+        "locations": [
+          25449
+        ],
+        "target": "¡Hora fijada al amanecer (6:00)!"
+      },
+      {
+        "source": "Time set to Midday (12pm)!",
+        "locations": [
+          25458
+        ],
+        "target": "¡Hora fijada al mediodía (12:00)!"
+      },
+      {
+        "source": "Time set to Sunset (8pm)!",
+        "locations": [
+          25467
+        ],
+        "target": "¡Hora fijada al anochecer (20:00)!"
+      },
+      {
+        "source": "Time set to Midnight (0am/12am)!",
+        "locations": [
+          25476
+        ],
+        "target": "¡Hora fijada a medianoche (0:00 / 12am)!"
+      },
+      {
+        "source": "Time set to {0}am!",
+        "locations": [
+          25489
+        ],
+        "target": "¡Hora fijada a las {0}am!"
+      },
+      {
+        "source": "Time set to {0}pm!",
+        "locations": [
+          25507
+        ],
+        "target": "¡Hora fijada a las {0}pm!"
+      },
+      {
+        "source": "Time set to {0}{1}!",
+        "locations": [
+          25536
+        ],
+        "target": "¡Hora fijada a las {0}{1}!"
+      },
+      {
+        "source": "Custom Jiggle is now ",
+        "locations": [
+          25560
+        ],
+        "target": "¡Bamboleo personalizado: "
+      },
+      {
+        "source": "Reloaded JiggleSettings.cfg file!",
+        "locations": [
+          25582
+        ],
+        "target": "¡Se volvió a cargar el archivo JiggleSettings.cfg!"
+      },
+      {
+        "source": "Unrecognised body part name!",
+        "locations": [
+          25588
+        ],
+        "target": "¡Parte del cuerpo desconocida!"
+      },
+      {
+        "source": "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "locations": [
+          25595
+        ],
+        "target": "{0}: rigidez {1:N2}, elasticidad {2:N2}, amortiguación {3:N2}, inercia {4:N2}"
+      },
+      {
+        "source": "Failed to get a ConfigEntry!",
+        "locations": [
+          25606
+        ],
+        "target": "¡No se pudo obtener una entrada de configuración (ConfigEntry)!"
+      },
+      {
+        "source": "Unrecognised property name!",
+        "locations": [
+          25613
+        ],
+        "target": "¡Nombre de propiedad desconocido!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2}",
+        "locations": [
+          25620
+        ],
+        "target": "{0}: {1}: {2:N2}"
+      },
+      {
+        "source": "Failed to get the ConfigEntry!",
+        "locations": [
+          25624,
+          25645
+        ],
+        "target": "¡No se pudo obtener la entrada de configuración (ConfigEntry)!"
+      },
+      {
+        "source": "{0}: {1}: {2:N2} => {3:N2}",
+        "locations": [
+          25634
+        ],
+        "target": "{0}: {1}: {2:N2} => {3:N2}"
+      },
+      {
+        "source": "This map does not have Weather!",
+        "locations": [
+          25672
+        ],
+        "target": "¡Este mapa no tiene efectos meteorológicos!"
+      },
+      {
+        "source": "Weather forced on (Cycle stopped)",
+        "locations": [
+          25695
+        ],
+        "target": "Efectos meteorológicos activados manualmente (ciclo detenido)"
+      },
+      {
+        "source": "Weather forced off (Cycle stopped)",
+        "locations": [
+          25703
+        ],
+        "target": "Efectos meteorológicos desactivados manualmente (ciclo detenido)"
+      },
+      {
+        "source": "Weather cycle resumed",
+        "locations": [
+          25710
+        ],
+        "target": "Ciclo meteorológico reanudado"
+      },
+      {
+        "source": "TailMode is currently: {0}",
+        "locations": [
+          25725
+        ],
+        "target": "Modo actual de la cola (TailMode): {0}"
+      },
+      {
+        "source": "TailMode set to: {0}",
+        "locations": [
+          25752
+        ],
+        "target": "Nuevo modo de la cola (TailMode): {0}"
+      },
+      {
+        "source": "Toggled Weather ",
+        "locations": [],
+        "target": "Modo de efectos meteorológicos: "
+      },
+      {
+        "source": " (Cycle ",
+        "locations": [],
+        "target": " (ciclo: "
+      },
+      {
+        "source": "running",
+        "locations": [],
+        "target": "en marcha"
+      },
+      {
+        "source": "stopped",
+        "locations": [],
+        "target": "detenido"
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "target": "Giro de cámara alrededor de la cabeza en CameraDX: "
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "target": "Modo de visibilidad constante del personaje en CameraDX: "
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "target": "Modo sin colisiones de CameraDX: "
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "target": "Intervalo de zoom de CameraDX restablecido (0.6–60)"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "target": "Paso y velocidad de zoom de CameraDX restablecidos (35.5 y 65.5)"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "target": "Se desactivaron la visibilidad constante del personaje, el giro alrededor de la cabeza y el modo sin colisiones de CameraDX"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "target": "Nueva distancia mínima de zoom de CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "target": "Nueva distancia máxima de zoom de CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "target": "Zoom de CameraDX: mínimo {0}, máximo {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "target": "Nuevo paso de zoom de CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "target": "Nueva velocidad de zoom de CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "target": "Modo de teclas adicionales de CameraDX: "
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "target": " no es un código de tecla válido (KeyCode)."
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "target": "Nueva tecla adicional para acercar la cámara en CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "target": "Nueva tecla adicional para alejar la cámara en CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "target": "Modo de zoom por pasos de las teclas adicionales de CameraDX: "
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "target": "Se restableció la tecla adicional para acercar la cámara en CameraDX a {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "target": "Se restableció la tecla adicional para alejar la cámara en CameraDX a {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "target": "Intervalo de desplazamiento horizontal de la cámara: de {0} a {1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "target": "Intervalo de desplazamiento vertical de la cámara: de {0} a {1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "target": "Límite superior del desplazamiento vertical de la cámara: {0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "target": "Límite inferior del desplazamiento vertical de la cámara: {0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "target": "Límite izquierdo del desplazamiento horizontal de la cámara: {0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "target": "Límite derecho del desplazamiento horizontal de la cámara: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Intervalo de desplazamiento horizontal de la cámara restablecido: de {0} a {1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "target": "Intervalo de desplazamiento vertical de la cámara restablecido: de {0} a {1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "target": "¡Modo de ajuste personalizado del plano de recorte lejano (OverrideFarClipPlane): "
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "target": "Distancia al plano de recorte lejano (FarClipPlane): {0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "target": "Nueva distancia al plano de recorte lejano (FarClipPlane): {0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "target": "¡No se pudo interpretar el valor!"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "target": "LogLevel: -1 (registro desactivado)"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "target": "LogLevel: 0 (todo)"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 1 (depuración, mensajes, advertencias y errores)"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 2 (mensajes, advertencias y errores)"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "target": "LogLevel: 3 (advertencias y errores)"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "target": "LogLevel: 4 (solo errores)"
+      }
+    ],
+    "help": [
+      {
+        "source": "Applies consumable effects",
+        "locations": [
+          23893
+        ],
+        "target": "Aplica efectos de consumibles"
+      },
+      {
+        "source": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]",
+        "locations": [
+          23893
+        ],
+        "target": "/hb fx {effect, string} [duration, float : 1] [power, float: 1] [interval, float: (1/60)] [delayed, true/false: false]"
+      },
+      {
+        "source": "Adjust character scales",
+        "locations": [
+          23902
+        ],
+        "target": "Ajusta las proporciones del personaje"
+      },
+      {
+        "source": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]",
+        "locations": [
+          23902
+        ],
+        "target": "/hb scale {slider, string} [endpoint, float] [duration, float: 1]"
+      },
+      {
+        "source": "Mess with eye state",
+        "locations": [
+          23911
+        ],
+        "target": "Cambia el estado de los ojos"
+      },
+      {
+        "source": "/hb look [Eye State, string] [duration, float: 2]",
+        "locations": [
+          23911
+        ],
+        "target": "/hb look [Eye State, string] [duration, float: 2]"
+      },
+      {
+        "source": "Mess with mouth state",
+        "locations": [
+          23920
+        ],
+        "target": "Cambia el estado de la boca"
+      },
+      {
+        "source": "/hb mouth [duration, float: 2]",
+        "locations": [
+          23920
+        ],
+        "target": "/hb mouth [duration, float: 2]"
+      },
+      {
+        "source": "CameraDX controls",
+        "locations": [
+          23928
+        ],
+        "target": "Controles de CameraDX"
+      },
+      {
+        "source": "/hb cam [subcommand, string] [value1, float] [value2, float]\nUse `/hb wiki commands` for subcommands!",
+        "locations": [
+          23928
+        ],
+        "target": "/hb cam [subcommand, string] [value1, float] [value2, float]\nConsulta los subcomandos con `/hb wiki commands`."
+      },
+      {
+        "source": "Food level controls",
+        "locations": [
+          23937
+        ],
+        "target": "Controla el nivel de saciedad"
+      },
+      {
+        "source": "/hb food [subcommand, string or value, float]",
+        "locations": [
+          23937
+        ],
+        "target": "/hb food [subcommand, string or value, float]"
+      },
+      {
+        "source": "Controls config values for BlinkPatch",
+        "locations": [
+          23945
+        ],
+        "target": "Ajusta los valores de configuración de BlinkPatch"
+      },
+      {
+        "source": "/hb blink [subcommand, string or value, float]",
+        "locations": [
+          23945
+        ],
+        "target": "/hb blink [subcommand, string or value, float]"
+      },
+      {
+        "source": "Nudges you slightly to get unstuck",
+        "locations": [
+          23953
+        ],
+        "target": "Mueve un poco al personaje para liberarlo si se queda atorado"
+      },
+      {
+        "source": "Interact with NPCs remotely!",
+        "locations": [
+          23962
+        ],
+        "target": "¡Interactúa con los PNJ a distancia!"
+      },
+      {
+        "source": "/hb call [contact, string] [index, integer]",
+        "locations": [
+          23962
+        ],
+        "target": "/hb call [contact, string] [index, integer]"
+      },
+      {
+        "source": "Opens Homebrewery Wiki pages",
+        "locations": [
+          23971
+        ],
+        "target": "Abre páginas de la wiki de Homebrewery"
+      },
+      {
+        "source": "/hb wiki [keyword, string]\r\nValid keywords: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nAnything else will be URLEncoded and searched in the github repo",
+        "locations": [
+          23971
+        ],
+        "target": "/hb wiki [keyword, string]\r\nPalabras clave válidas: commands, cmd\r\neffects, effect, fx\r\nguide\r\nitem, items\r\narmor, armour, gear, clothes, clothing\r\ncape, capes\r\nconsumables, consumable, food\r\ndye, dyes\r\nweapon, weapons\r\nCualquier otro término se codifica para usarlo en una URL y se busca en el repositorio de GitHub."
+      },
+      {
+        "source": "Displays your current XYZ coordinates",
+        "locations": [
+          23979
+        ],
+        "target": "Muestra tus coordenadas actuales X, Y y Z"
+      },
+      {
+        "source": "Edit the values in your proportions limits cfg files in-game.",
+        "locations": [
+          23987
+        ],
+        "target": "Edita desde el juego los valores de tus archivos de límites de proporciones."
+      },
+      {
+        "source": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]",
+        "locations": [
+          23987
+        ],
+        "target": "/hb mylimits {race, string} {slider, string} [subcommand, string or min, float] [min or max, float] [max, float]"
+      },
+      {
+        "source": "Use this to alter the values of TEST Dye instead of the hotkeys. Without any subcommands, this will just print the current values.",
+        "locations": [
+          23995
+        ],
+        "target": "Cambia los valores del Tinte de PRUEBA sin usar los atajos de teclado. Sin subcomandos, solo muestra los valores actuales."
+      },
+      {
+        "source": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]",
+        "locations": [
+          23995
+        ],
+        "target": "/hb testdye [subcommand, string or value1, float] [value2, float] [value3, float] [value4, float]"
+      },
+      {
+        "source": "Controls logging of Homebrewery commands to the HB log file",
+        "locations": [
+          24003
+        ],
+        "target": "Consulta o cambia el nivel de registro. Usa /hb log cmd para activar o desactivar el registro de comandos en la consola."
+      },
+      {
+        "source": "/hb log [subcommand, string or value, int]",
+        "locations": [
+          24003
+        ],
+        "target": "/hb log [subcommand, string or value, int]"
+      },
+      {
+        "source": "Toggles Freecam mode on/off",
+        "locations": [
+          24011
+        ],
+        "target": "Activa o desactiva la cámara libre"
+      },
+      {
+        "source": "/hb fc [subcommand, string] [value, float]",
+        "locations": [
+          24011
+        ],
+        "target": "/hb fc [subcommand, string] [value, float]"
+      },
+      {
+        "source": "Lets you use the emote that shows off an item",
+        "locations": [
+          24020
+        ],
+        "target": "Hace el gesto para mostrar un objeto"
+      },
+      {
+        "source": "Toggles fog on or off.",
+        "locations": [
+          24028
+        ],
+        "target": "Activa o desactiva la niebla."
+      },
+      {
+        "source": "Lets you customise the DynamicBone properties responsible for the jiggle physics",
+        "locations": [
+          24036
+        ],
+        "target": "Permite ajustar las propiedades de DynamicBone que controlan el bamboleo"
+      },
+      {
+        "source": "/hb jiggle [part, string] [property, string] [value, float]",
+        "locations": [
+          24036
+        ],
+        "target": "/hb jiggle [part, string] [property, string] [value, float]"
+      },
+      {
+        "source": "Allows you to force the tail to stay up or down independant from whatever a Cape wants to do. States: 'cape', 'up', 'down'.",
+        "locations": [
+          24044
+        ],
+        "target": "Con 'cape', la capa determina la posición de la cola. Con 'up' se queda levantada y con 'down' se queda bajada, independientemente de la capa."
+      },
+      {
+        "source": "/hb tail [state, string]",
+        "locations": [
+          24044
+        ],
+        "target": "/hb tail [state, string]"
+      },
+      {
+        "source": "Lets you mess with the day/night cycle, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24053
+        ],
+        "target": "Permite ajustar el ciclo de día y noche. Solo disponible si alojas la partida o juegas en solitario."
+      },
+      {
+        "source": "/hb time [subcommand, string or float]",
+        "locations": [
+          24053
+        ],
+        "target": "/hb time [subcommand, string or float]"
+      },
+      {
+        "source": "Lets you toggle the weather, it can only be used as a server host or in singleplayer",
+        "locations": [
+          24061
+        ],
+        "target": "Permite activar o desactivar los efectos meteorológicos. Solo disponible si alojas la partida o juegas en solitario."
+      },
+      {
+        "source": "/hb weather [subcommand, string]",
+        "locations": [
+          24061
+        ],
+        "target": "/hb weather [subcommand, string]"
+      },
+      {
+        "source": "Homebrewery Commands",
+        "locations": [],
+        "target": "Comandos de Homebrewery"
+      }
+    ]
+  },
+  "methods": [
+    {
+      "token": 100663387,
+      "type": "Homebrewery.HB",
+      "name": "Nudge",
+      "stock": [
+        "HB - Nudging you out of terrain."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "HB: sacando a tu personaje del terreno."
+        }
+      ]
+    },
+    {
+      "token": 100663389,
+      "type": "Homebrewery.HB",
+      "name": "MainMenuLabel",
+      "stock": [
+        "_GameUI_MainMenu/_mainMenu/Canvas_MainMenu/_text_versionDisplay",
+        "HomebreweryMainMenuLabel",
+        "& Homebrewery 4.7.13",
+        "& Knuckles"
+      ],
+      "bindings": [
+        {
+          "index": 2,
+          "target": "y Homebrewery 4.7.13"
+        },
+        {
+          "index": 3,
+          "target": "y Knuckles"
+        }
+      ]
+    },
+    {
+      "token": 100663390,
+      "type": "Homebrewery.HB",
+      "name": "MakeASkill",
+      "stock": [
+        "SKILL_Cool Skill",
+        "Cool Skill",
+        "joker",
+        "Skill Scroll (",
+        ")",
+        "Teaches the user ",
+        ", applying it to the general skillbook.",
+        "joker"
+      ],
+      "bindings": [
+        {
+          "index": 5,
+          "target": "Aprendes «"
+        },
+        {
+          "index": 6,
+          "target": "» y se agrega a tu libro general de habilidades."
+        }
+      ]
+    },
+    {
+      "token": 100663415,
+      "type": "Homebrewery.Patches.ItemMenuCell_Patches",
+      "name": "Cell_OnAwakePatch",
+      "stock": [
+        "HB_undyeButton",
+        "Un-Dye...",
+        "HB_undyeAllButton",
+        "All Gear",
+        "HB_undyeHelmButton",
+        "Helm",
+        "HB_undyeCapeButton",
+        "Cape",
+        "HB_undyeChestpieceButton",
+        "Chest",
+        "HB_undyeLeggingsButton",
+        "Legs",
+        "HB_undyeEyesButton",
+        "Eyes",
+        "HB_undyeMouthButton",
+        "Mouth",
+        "HB_dyeAllButton",
+        "All Gear",
+        "HB_dyeHelmButton",
+        "Just Helm",
+        "HB_dyeCapeButton",
+        "Just Cape",
+        "HB_dyeChestpieceButton",
+        "Just Chest",
+        "HB_dyeLeggingsButton",
+        "Just Legs",
+        "HB_dyeEyesButton",
+        "Dye Eyes?",
+        "HB_dyeMouthButton",
+        "Dye Mouth?",
+        "HB_showItemButton",
+        "Show Off"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "Quitar tinte…"
+        },
+        {
+          "index": 3,
+          "target": "Todo el equipo"
+        },
+        {
+          "index": 5,
+          "target": "Casco"
+        },
+        {
+          "index": 7,
+          "target": "Capa"
+        },
+        {
+          "index": 9,
+          "target": "Pechera"
+        },
+        {
+          "index": 11,
+          "target": "Piernas"
+        },
+        {
+          "index": 13,
+          "target": "Ojos"
+        },
+        {
+          "index": 15,
+          "target": "Boca"
+        },
+        {
+          "index": 17,
+          "target": "Todo el equipo"
+        },
+        {
+          "index": 19,
+          "target": "Solo el casco"
+        },
+        {
+          "index": 21,
+          "target": "Solo la capa"
+        },
+        {
+          "index": 23,
+          "target": "Solo la pechera"
+        },
+        {
+          "index": 25,
+          "target": "Solo las piernas"
+        },
+        {
+          "index": 27,
+          "target": "¿Teñir los ojos?"
+        },
+        {
+          "index": 29,
+          "target": "¿Teñir la boca?"
+        },
+        {
+          "index": 31,
+          "target": "Mostrar"
+        }
+      ]
+    },
+    {
+      "token": 100663476,
+      "type": "Homebrewery.Patches.ScriptableStatusConsumable_Patches",
+      "name": "FoodStat",
+      "stock": [
+        "Too Full to Eat"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "No puedes comer más"
+        }
+      ]
+    },
+    {
+      "token": 100663630,
+      "type": "Homebrewery.Code.Shop",
+      "name": "ShopText",
+      "stock": [
+        "<size=18>Previous: ",
+        ".\r\nCurrent: ",
+        ".\r\nNext: ",
+        ".</size>"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "<size=18>Anterior: "
+        },
+        {
+          "index": 1,
+          "target": ".\r\nActual: "
+        },
+        {
+          "index": 2,
+          "target": ".\r\nSiguiente: "
+        }
+      ]
+    },
+    {
+      "token": 100664082,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: juego base"
+        }
+      ]
+    },
+    {
+      "token": 100664084,
+      "type": "Homebrewery.Code.Component.CharGenDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: juego base"
+        }
+      ]
+    },
+    {
+      "token": 100664105,
+      "type": "Homebrewery.Code.Component.CondEffectManager",
+      "name": "AddEffect",
+      "stock": [
+        "Condition Effects list is full",
+        "Condition is for Safe Zones Only"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "La lista de efectos de estado está llena"
+        },
+        {
+          "index": 1,
+          "target": "Este efecto solo se puede aplicar en zonas seguras"
+        }
+      ]
+    },
+    {
+      "token": 100664141,
+      "type": "Homebrewery.Code.Component.Phone",
+      "name": "RescuePlayer",
+      "stock": [
+        "Assets/Scenes/00_zone_forest/_zone00_sanctumArena.unity",
+        "spawnPoint",
+        "Assets/Scenes/00_zone_forest/_zone00_sanctum.unity",
+        "respawnPoint",
+        "HB Phone is rescuing you from the void!",
+        "Idle"
+      ],
+      "bindings": [
+        {
+          "index": 4,
+          "target": "¡El teléfono de Homebrewery te está sacando del vacío!"
+        }
+      ]
+    },
+    {
+      "token": 100664153,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "AddLabel",
+      "stock": [
+        "X: Vanilla"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "X: juego base"
+        }
+      ]
+    },
+    {
+      "token": 100664155,
+      "type": "Homebrewery.Code.Component.VanityMirrorDX",
+      "name": "UpdateLabel",
+      "stock": [
+        "{0}: Vanilla",
+        "{0}: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "{0}: juego base"
+        }
+      ]
+    },
+    {
+      "token": 100664175,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "Cam",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off",
+        "CameraDX is now on",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No puedes desactivar CameraDX mientras usas la cámara libre!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX desactivado"
+        },
+        {
+          "index": 2,
+          "target": "CameraDX activado"
+        },
+        {
+          "index": 3,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664176,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOn",
+      "stock": [
+        "CameraDX is now on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "CameraDX activado"
+        }
+      ]
+    },
+    {
+      "token": 100664177,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXOff",
+      "stock": [
+        "Cannot turn off CameraDX while using Freecam!",
+        "CameraDX is now off"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No puedes desactivar CameraDX mientras usas la cámara libre!"
+        },
+        {
+          "index": 1,
+          "target": "CameraDX desactivado"
+        }
+      ]
+    },
+    {
+      "token": 100664187,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXKeys",
+      "stock": [
+        "CameraDX ExtraKeys are now ",
+        "off",
+        "on",
+        "in",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "out",
+        " is not a KeyCode!",
+        "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "step",
+        "CameraDX ExtraKeysStepMode is now ",
+        "off",
+        "on",
+        "reset",
+        "PageDown",
+        "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "PageUp",
+        "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Modo de teclas adicionales de CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        },
+        {
+          "index": 4,
+          "target": " no es un código de tecla válido (KeyCode)."
+        },
+        {
+          "index": 5,
+          "target": "Nueva tecla adicional para acercar la cámara en CameraDX: {0}"
+        },
+        {
+          "index": 7,
+          "target": " no es un código de tecla válido (KeyCode)."
+        },
+        {
+          "index": 8,
+          "target": "Nueva tecla adicional para alejar la cámara en CameraDX: {0}"
+        },
+        {
+          "index": 10,
+          "target": "Modo de zoom por pasos de las teclas adicionales de CameraDX: "
+        },
+        {
+          "index": 11,
+          "target": "desactivado"
+        },
+        {
+          "index": 12,
+          "target": "activado"
+        },
+        {
+          "index": 15,
+          "target": "Se restableció la tecla adicional para acercar la cámara en CameraDX a {0}"
+        },
+        {
+          "index": 17,
+          "target": "Se restableció la tecla adicional para alejar la cámara en CameraDX a {0}"
+        },
+        {
+          "index": 18,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664188,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraOffset",
+      "stock": [
+        "Camera Horizontal offset range is {0} to {1}",
+        "Camera Vertical offset range is {0} to {1}",
+        "up",
+        "Camera max Vertical offset (Up) is {0}",
+        "down",
+        "Camera min Vertical offset (Down) is {0}",
+        "left",
+        "Camera min Horizontal offset (Left) is {0}",
+        "right",
+        "Camera max Horizontal offset (Right) is {0}",
+        "reset",
+        "Camera Horizontal offset range reset: {0} to {1}",
+        "Camera Vertical offset range reset: {0} to {1}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Intervalo de desplazamiento horizontal de la cámara: de {0} a {1}"
+        },
+        {
+          "index": 1,
+          "target": "Intervalo de desplazamiento vertical de la cámara: de {0} a {1}"
+        },
+        {
+          "index": 3,
+          "target": "Límite superior del desplazamiento vertical de la cámara: {0}"
+        },
+        {
+          "index": 5,
+          "target": "Límite inferior del desplazamiento vertical de la cámara: {0}"
+        },
+        {
+          "index": 7,
+          "target": "Límite izquierdo del desplazamiento horizontal de la cámara: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Límite derecho del desplazamiento horizontal de la cámara: {0}"
+        },
+        {
+          "index": 11,
+          "target": "Intervalo de desplazamiento horizontal de la cámara restablecido: de {0} a {1}"
+        },
+        {
+          "index": 12,
+          "target": "Intervalo de desplazamiento vertical de la cámara restablecido: de {0} a {1}"
+        },
+        {
+          "index": 13,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664197,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Effects",
+      "stock": [
+        "No Effect specified!",
+        "Invalid Effect Name: ",
+        "Applying {0} for {1}s at {2} power!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No especificaste ningún efecto!"
+        },
+        {
+          "index": 1,
+          "target": "Nombre de efecto no válido: "
+        },
+        {
+          "index": 2,
+          "target": "¡Se aplica {0} durante {1} s con una potencia de {2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664198,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Scale",
+      "stock": [
+        "No Slider specified!",
+        "save",
+        "Saved current values to your save file!",
+        "reset",
+        "Reloaded values from your save file!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "The boobs aren't toggled on! Did you mean: 'torso'/'chest'?",
+        "torso",
+        "chest",
+        "The boobs are toggled on! Did you mean: 'boobs'/'tits'?",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "size",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Value for {0} is {1:N2}",
+        "Couldn't parse endpoint value!",
+        "Current value for ",
+        " is already outside of scales limits!",
+        "Endpoint value is outside of ",
+        " scales limits!",
+        "{0} scaling from {1:N2} to {2} over {3}s"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No especificaste ningún control de proporciones!"
+        },
+        {
+          "index": 2,
+          "target": "¡Se guardaron los valores actuales en tu archivo de guardado!"
+        },
+        {
+          "index": 4,
+          "target": "¡Se volvieron a cargar los valores de tu archivo de guardado!"
+        },
+        {
+          "index": 9,
+          "target": "¡Los pechos están desactivados! ¿Te referías a 'torso'/'chest'?"
+        },
+        {
+          "index": 12,
+          "target": "¡Los pechos están activados! ¿Te referías a 'boobs'/'tits'?"
+        },
+        {
+          "index": 25,
+          "target": "¡Nombre de control de proporciones desconocido!"
+        },
+        {
+          "index": 26,
+          "target": "El valor de {0} es {1:N2}"
+        },
+        {
+          "index": 27,
+          "target": "¡No se pudo interpretar el valor final!"
+        },
+        {
+          "index": 28,
+          "target": "El valor actual de «"
+        },
+        {
+          "index": 29,
+          "target": "» ya está fuera de los límites de ajuste."
+        },
+        {
+          "index": 30,
+          "target": "El valor final de «"
+        },
+        {
+          "index": 31,
+          "target": "» queda fuera de los límites de ajuste."
+        },
+        {
+          "index": 32,
+          "target": "Ajustando {0} de {1:N2} a {2} en {3} s"
+        }
+      ]
+    },
+    {
+      "token": 100664199,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Look",
+      "stock": [
+        "No State specified!",
+        "Setting eyes to {0}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No especificaste ningún estado!"
+        },
+        {
+          "index": 1,
+          "target": "¡El estado de los ojos cambia a {0}!"
+        }
+      ]
+    },
+    {
+      "token": 100664200,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Mouth",
+      "stock": [
+        "Opening mouth!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Abriendo la boca!"
+        }
+      ]
+    },
+    {
+      "token": 100664201,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Food",
+      "stock": [
+        "Food level is currently: {0}",
+        "bypass",
+        "BypassFoodCapacity is now {0}",
+        "rate",
+        "FoodDigestRate is now {0}",
+        "cap",
+        "FoodCapacity is now {0}",
+        "Food level is now: {0}",
+        "fatlyss",
+        "Fatlyss Mode is now ",
+        "Off",
+        "On",
+        "!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nivel de saciedad actual: {0}"
+        },
+        {
+          "index": 2,
+          "target": "BypassFoodCapacity ahora vale {0}"
+        },
+        {
+          "index": 4,
+          "target": "FoodDigestRate ahora vale {0}"
+        },
+        {
+          "index": 6,
+          "target": "FoodCapacity ahora vale {0}"
+        },
+        {
+          "index": 7,
+          "target": "Nuevo nivel de saciedad: {0}"
+        },
+        {
+          "index": 9,
+          "target": "¡Modo Fatlyss: "
+        },
+        {
+          "index": 10,
+          "target": "desactivado"
+        },
+        {
+          "index": 11,
+          "target": "activado"
+        },
+        {
+          "index": 13,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664202,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Blink",
+      "stock": [
+        "BlinkPatch is now off",
+        "BlinkPatch is now on",
+        "on",
+        "BlinkPatch is now on",
+        "off",
+        "BlinkPatch is now off",
+        "reset",
+        "BlinkPercent set to default (30)",
+        "BlinkPercent is now {0}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "BlinkPatch desactivado"
+        },
+        {
+          "index": 1,
+          "target": "BlinkPatch activado"
+        },
+        {
+          "index": 3,
+          "target": "BlinkPatch activado"
+        },
+        {
+          "index": 5,
+          "target": "BlinkPatch desactivado"
+        },
+        {
+          "index": 7,
+          "target": "BlinkPercent vuelve al valor predeterminado (30)"
+        },
+        {
+          "index": 8,
+          "target": "BlinkPercent ahora vale {0}"
+        },
+        {
+          "index": 9,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664203,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Unstuck",
+      "stock": [
+        "Nudged you slightly."
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tu personaje se movió un poco."
+        }
+      ]
+    },
+    {
+      "token": 100664204,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Call",
+      "stock": [
+        "Called HB Phone",
+        "_npc_",
+        "HB",
+        "HB",
+        "Based",
+        "Based",
+        "Portal",
+        "WorldPortal",
+        "World Portal",
+        "portal",
+        "Torta",
+        "Fisher",
+        "_npc_fisher",
+        "Torta",
+        "Vanity",
+        "Mirror",
+        "VanityMirror",
+        "Vanity Mirror",
+        "_npc_vanityMirror",
+        "Vanity",
+        "Frankie",
+        "_npc_sallyWorker_frankie_01",
+        "Craig",
+        "_npc_sallyWorker_craig",
+        "Trip",
+        "_npc_dyeMerchant",
+        "Mad Statue",
+        "MadStatue",
+        "_npc_madStatue",
+        "Ammagon",
+        "Porky",
+        "_npc_ammagon",
+        "Contact unavailable!",
+        "Index was out of range, using #0!",
+        "{0}",
+        "Called {0} (Skipped to branch #{1})",
+        "Called "
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Abriste el teléfono de Homebrewery"
+        },
+        {
+          "index": 32,
+          "target": "¡El contacto no está disponible!"
+        },
+        {
+          "index": 33,
+          "target": "¡El índice está fuera de rango! Se usará el n.º 0."
+        },
+        {
+          "index": 35,
+          "target": "Llamaste a {0} (salto a la rama n.º {1})"
+        },
+        {
+          "index": 36,
+          "target": "Llamaste a "
+        }
+      ]
+    },
+    {
+      "token": 100664205,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CallWorldPortal",
+      "stock": [
+        "_entity_worldPortal",
+        "World Portal unavailable!",
+        "Called World Portal"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "¡El Portal del Mundo no está disponible!"
+        },
+        {
+          "index": 2,
+          "target": "Abriste el Portal del Mundo"
+        }
+      ]
+    },
+    {
+      "token": 100664206,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Wiki",
+      "stock": [
+        "Opening Homebrewery Wiki Homepage!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Homebrewery-User-Manual",
+        "commands",
+        "cmd",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Chat-Commands",
+        "effects",
+        "effect",
+        "fx",
+        "Opening Chat Commands page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Consumable-Effects-List",
+        "guide",
+        "Opening How to make Anything page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/How-to-make-Anything",
+        "item",
+        "items",
+        "Opening All-Items Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-items-can-have",
+        "armor",
+        "armour",
+        "gear",
+        "clothes",
+        "clothing",
+        "Opening All-Armor Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-all-armor-can-have",
+        "cape",
+        "capes",
+        "Opening Only-Capes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Capes-have",
+        "consumable",
+        "consumables",
+        "food",
+        "Opening Only-Consumables Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Consumables-have",
+        "dye",
+        "dyes",
+        "Opening Only-Dyes Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Dyes-have",
+        "weapon",
+        "weapons",
+        "Opening Only-Weapons Properties page!",
+        "https://github.com/Catman-232/Homebrewery/wiki/Properties-that-only-Weapons-have",
+        "Searching wiki for your args!",
+        "https://github.com/search?q=repo%3ACatman-232%2FHomebrewery+",
+        "&type=wikis"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Abriendo la página de inicio de la wiki de Homebrewery!"
+        },
+        {
+          "index": 4,
+          "target": "¡Abriendo la página de comandos de chat!"
+        },
+        {
+          "index": 9,
+          "target": "¡Abriendo la lista de efectos de consumibles!"
+        },
+        {
+          "index": 12,
+          "target": "¡Abriendo la guía para crear cualquier tipo de contenido!"
+        },
+        {
+          "index": 16,
+          "target": "¡Abriendo la página de propiedades comunes a todos los objetos!"
+        },
+        {
+          "index": 23,
+          "target": "¡Abriendo la página de propiedades de todas las armaduras!"
+        },
+        {
+          "index": 27,
+          "target": "¡Abriendo la página de propiedades exclusivas de las capas!"
+        },
+        {
+          "index": 32,
+          "target": "¡Abriendo la página de propiedades exclusivas de los consumibles!"
+        },
+        {
+          "index": 36,
+          "target": "¡Abriendo la página de propiedades exclusivas de los tintes!"
+        },
+        {
+          "index": 40,
+          "target": "¡Abriendo la página de propiedades exclusivas de las armas!"
+        },
+        {
+          "index": 42,
+          "target": "¡Buscando tus argumentos en la wiki!"
+        }
+      ]
+    },
+    {
+      "token": 100664207,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Xyz",
+      "stock": [
+        "Your position is:\nX: {0},\nY: {1},\nZ: {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tu posición es:\nX: {0},\nY: {1},\nZ: {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664208,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "MyLimits",
+      "stock": [
+        "No Slider specified!",
+        "No Race specified!",
+        "byrdle",
+        "bird",
+        "chang",
+        "rat",
+        "imp",
+        "goblin",
+        "gob",
+        "kubold",
+        "kobold",
+        "poon",
+        "pon",
+        "me",
+        "Unrecognised race name!",
+        "butt",
+        "ass",
+        "boobs",
+        "tits",
+        "torso",
+        "chest",
+        "belly",
+        "tummy",
+        "arms",
+        "biceps",
+        "muzzle",
+        "face",
+        "voice",
+        "head",
+        "height",
+        "width",
+        "depth",
+        "Unrecognised slider name!",
+        "Your {0} range for {1} is {2}",
+        "No value given!",
+        "min",
+        "Couldn't parse value!",
+        "max",
+        "Couldn't parse value!",
+        "Couldn't parse value!",
+        "Unrecognised subcommand! / Couldn't parse min value!",
+        "Your {0} range for {1} is now {2}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No especificaste ningún control de proporciones!"
+        },
+        {
+          "index": 1,
+          "target": "¡No especificaste ninguna raza!"
+        },
+        {
+          "index": 14,
+          "target": "¡Nombre de raza desconocido!"
+        },
+        {
+          "index": 32,
+          "target": "¡Nombre de control de proporciones desconocido!"
+        },
+        {
+          "index": 33,
+          "target": "Tu intervalo de {1} para la raza {0} es {2}"
+        },
+        {
+          "index": 34,
+          "target": "¡No ingresaste ningún valor!"
+        },
+        {
+          "index": 36,
+          "target": "¡No se pudo interpretar el valor!"
+        },
+        {
+          "index": 38,
+          "target": "¡No se pudo interpretar el valor!"
+        },
+        {
+          "index": 39,
+          "target": "¡No se pudo interpretar el valor!"
+        },
+        {
+          "index": 40,
+          "target": "¡Subcomando desconocido o valor mínimo ilegible!"
+        },
+        {
+          "index": 41,
+          "target": "Tu nuevo intervalo de {1} para la raza {0} es {2}"
+        }
+      ]
+    },
+    {
+      "token": 100664209,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "TestDye",
+      "stock": [
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "give",
+        "spawn",
+        "drop",
+        "Spawned a TEST Dye!",
+        "hue",
+        "TEST Dye Hue is now: {0:N2}",
+        "sat",
+        "saturation",
+        "TEST Dye Saturation is now: {0:N2}",
+        "bri",
+        "brightness",
+        "TEST Dye Brightness is now: {0:N2}",
+        "con",
+        "contrast",
+        "TEST Dye Contrast is now: {0:N2}",
+        "TEST Dye is currently Hue:{0:N2}, Sat:{1:N2}, Bri:{2:N2}, Con:{3:N2}",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Tinte de PRUEBA: tono {0:N2}, saturación {1:N2}, brillo {2:N2}, contraste {3:N2}"
+        },
+        {
+          "index": 4,
+          "target": "¡Se creó un Tinte de PRUEBA!"
+        },
+        {
+          "index": 6,
+          "target": "Nuevo tono del Tinte de PRUEBA: {0:N2}"
+        },
+        {
+          "index": 9,
+          "target": "Nueva saturación del Tinte de PRUEBA: {0:N2}"
+        },
+        {
+          "index": 12,
+          "target": "Nuevo brillo del Tinte de PRUEBA: {0:N2}"
+        },
+        {
+          "index": 15,
+          "target": "Nuevo contraste del Tinte de PRUEBA: {0:N2}"
+        },
+        {
+          "index": 16,
+          "target": "Tinte de PRUEBA: tono {0:N2}, saturación {1:N2}, brillo {2:N2}, contraste {3:N2}"
+        },
+        {
+          "index": 17,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664210,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogCFG",
+      "stock": [
+        "cmd",
+        "LogCommands in console is now on!",
+        "LogCommands in console is now off!",
+        "LogCommands in console is now off!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 1,
+          "target": "¡Registro de comandos en la consola (LogCommands) activado!"
+        },
+        {
+          "index": 2,
+          "target": "¡Registro de comandos en la consola (LogCommands) desactivado!"
+        },
+        {
+          "index": 3,
+          "target": "¡Registro de comandos en la consola (LogCommands) desactivado!"
+        },
+        {
+          "index": 4,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664212,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Freecam",
+      "stock": [
+        "Freecam requires CameraDX to be on!",
+        "Couldn't switch on Freecam!",
+        "Freecam switched ",
+        "off",
+        "on",
+        "!",
+        "lock",
+        "Freecam switched on into Locked Mode!",
+        "Freecam Movement lock switched ",
+        "off",
+        "on",
+        "!",
+        "axis",
+        "Freecam move axis switched to ",
+        "camera",
+        "world",
+        "!",
+        "speed",
+        "Freecam move speed is {0:N2}!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Para usar la cámara libre, activa CameraDX!"
+        },
+        {
+          "index": 1,
+          "target": "¡No se pudo activar la cámara libre!"
+        },
+        {
+          "index": 2,
+          "target": "¡Modo de cámara libre: "
+        },
+        {
+          "index": 3,
+          "target": "desactivado"
+        },
+        {
+          "index": 4,
+          "target": "activado"
+        },
+        {
+          "index": 7,
+          "target": "¡Cámara libre activada en posición fija!"
+        },
+        {
+          "index": 8,
+          "target": "¡Bloqueo del movimiento del personaje: "
+        },
+        {
+          "index": 9,
+          "target": "desactivado"
+        },
+        {
+          "index": 10,
+          "target": "activado"
+        },
+        {
+          "index": 13,
+          "target": "¡Sistema de referencia del movimiento de la cámara libre: "
+        },
+        {
+          "index": 14,
+          "target": "cámara"
+        },
+        {
+          "index": 15,
+          "target": "mundo"
+        },
+        {
+          "index": 18,
+          "target": "¡Velocidad de movimiento de la cámara libre: {0:N2}!"
+        }
+      ]
+    },
+    {
+      "token": 100664213,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Show",
+      "stock": [
+        "No item to show!",
+        "No matching item found!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡No hay ningún objeto que mostrar!"
+        },
+        {
+          "index": 1,
+          "target": "¡No se encontró ningún objeto que coincida!"
+        }
+      ]
+    },
+    {
+      "token": 100664216,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Fog",
+      "stock": [
+        "NoFog is now ",
+        "off",
+        "on",
+        "!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Modo sin niebla (NoFog): "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        }
+      ]
+    },
+    {
+      "token": 100664217,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Time",
+      "stock": [
+        "Cannot use this command as a client!",
+        "No argument given!",
+        "stop",
+        "freeze",
+        "pause",
+        "Time has stopped!",
+        "ZA WARUDO! Toki yo tomare!",
+        "go",
+        "resume",
+        "start",
+        "Time has resumed!",
+        "...Soshite toki wa ugokidasu.",
+        "morning",
+        "Time set to Sunrise (6am)!",
+        "day",
+        "Time set to Midday (12pm)!",
+        "evening",
+        "Time set to Sunset (8pm)!",
+        "night",
+        "Time set to Midnight (0am/12am)!",
+        "am",
+        "Time set to {0}am!",
+        "Argument not recognised!",
+        "pm",
+        "Time set to {0}pm!",
+        "Argument not recognised!",
+        "am",
+        "pm",
+        "Time set to {0}{1}!",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Solo puedes usar este comando si alojas la partida o juegas en solitario!"
+        },
+        {
+          "index": 1,
+          "target": "¡No ingresaste ningún argumento!"
+        },
+        {
+          "index": 5,
+          "target": "¡El tiempo se detuvo!"
+        },
+        {
+          "index": 6,
+          "target": "¡ZA WARUDO! ¡Que se detenga el tiempo!"
+        },
+        {
+          "index": 10,
+          "target": "¡El tiempo vuelve a correr!"
+        },
+        {
+          "index": 11,
+          "target": "…Y el tiempo vuelve a avanzar."
+        },
+        {
+          "index": 13,
+          "target": "¡Hora fijada al amanecer (6:00)!"
+        },
+        {
+          "index": 15,
+          "target": "¡Hora fijada al mediodía (12:00)!"
+        },
+        {
+          "index": 17,
+          "target": "¡Hora fijada al anochecer (20:00)!"
+        },
+        {
+          "index": 19,
+          "target": "¡Hora fijada a medianoche (0:00 / 12am)!"
+        },
+        {
+          "index": 21,
+          "target": "¡Hora fijada a las {0}am!"
+        },
+        {
+          "index": 22,
+          "target": "¡Argumento desconocido!"
+        },
+        {
+          "index": 24,
+          "target": "¡Hora fijada a las {0}pm!"
+        },
+        {
+          "index": 25,
+          "target": "¡Argumento desconocido!"
+        },
+        {
+          "index": 28,
+          "target": "¡Hora fijada a las {0}{1}!"
+        },
+        {
+          "index": 29,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664218,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "JiggleSettings",
+      "stock": [
+        "Custom Jiggle is now ",
+        "off",
+        "on",
+        "!",
+        "reload",
+        "Reloaded JiggleSettings.cfg file!",
+        "Unrecognised body part name!",
+        "{0}: Stiff: {1:N2}, Elast: {2:N2}, Dampe: {3:N2}, Inert: {4:N2}",
+        "Failed to get a ConfigEntry!",
+        "Unrecognised property name!",
+        "{0}: {1}: {2:N2}",
+        "Failed to get the ConfigEntry!",
+        "{0}: {1}: {2:N2} => {3:N2}",
+        "Failed to get the ConfigEntry!",
+        "Couldn't parse value!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Bamboleo personalizado: "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        },
+        {
+          "index": 5,
+          "target": "¡Se volvió a cargar el archivo JiggleSettings.cfg!"
+        },
+        {
+          "index": 6,
+          "target": "¡Parte del cuerpo desconocida!"
+        },
+        {
+          "index": 7,
+          "target": "{0}: rigidez {1:N2}, elasticidad {2:N2}, amortiguación {3:N2}, inercia {4:N2}"
+        },
+        {
+          "index": 8,
+          "target": "¡No se pudo obtener una entrada de configuración (ConfigEntry)!"
+        },
+        {
+          "index": 9,
+          "target": "¡Nombre de propiedad desconocido!"
+        },
+        {
+          "index": 11,
+          "target": "¡No se pudo obtener la entrada de configuración (ConfigEntry)!"
+        },
+        {
+          "index": 13,
+          "target": "¡No se pudo obtener la entrada de configuración (ConfigEntry)!"
+        },
+        {
+          "index": 14,
+          "target": "¡No se pudo interpretar el valor!"
+        }
+      ]
+    },
+    {
+      "token": 100664219,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "Weather",
+      "stock": [
+        "Cannot use this command as a client!",
+        "This map does not have Weather!",
+        "Toggled Weather ",
+        "Off",
+        "On",
+        " (Cycle ",
+        "running",
+        "stopped",
+        ")",
+        "on",
+        "Weather forced on (Cycle stopped)",
+        "off",
+        "Weather forced off (Cycle stopped)",
+        "reset",
+        "Weather cycle resumed",
+        "Argument not recognised!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Solo puedes usar este comando si alojas la partida o juegas en solitario!"
+        },
+        {
+          "index": 1,
+          "target": "¡Este mapa no tiene efectos meteorológicos!"
+        },
+        {
+          "index": 2,
+          "target": "Modo de efectos meteorológicos: "
+        },
+        {
+          "index": 3,
+          "target": "desactivado"
+        },
+        {
+          "index": 4,
+          "target": "activado"
+        },
+        {
+          "index": 5,
+          "target": " (ciclo: "
+        },
+        {
+          "index": 6,
+          "target": "en marcha"
+        },
+        {
+          "index": 7,
+          "target": "detenido"
+        },
+        {
+          "index": 10,
+          "target": "Efectos meteorológicos activados manualmente (ciclo detenido)"
+        },
+        {
+          "index": 12,
+          "target": "Efectos meteorológicos desactivados manualmente (ciclo detenido)"
+        },
+        {
+          "index": 14,
+          "target": "Ciclo meteorológico reanudado"
+        },
+        {
+          "index": 15,
+          "target": "¡Argumento desconocido!"
+        }
+      ]
+    },
+    {
+      "token": 100664220,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "CapeTailMode",
+      "stock": [
+        "TailMode is currently: {0}",
+        "Argument not recognised!",
+        "cape",
+        "up",
+        "down",
+        "TailMode set to: {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Modo actual de la cola (TailMode): {0}"
+        },
+        {
+          "index": 1,
+          "target": "¡Argumento desconocido!"
+        },
+        {
+          "index": 5,
+          "target": "Nuevo modo de la cola (TailMode): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Giro de cámara alrededor de la cabeza en CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Modo de visibilidad constante del personaje en CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Modo sin colisiones de CameraDX: "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Intervalo de zoom de CameraDX restablecido (0.6–60)"
+        },
+        {
+          "index": 1,
+          "target": "Paso y velocidad de zoom de CameraDX restablecidos (35.5 y 65.5)"
+        },
+        {
+          "index": 2,
+          "target": "Se desactivaron la visibilidad constante del personaje, el giro alrededor de la cabeza y el modo sin colisiones de CameraDX"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nueva distancia mínima de zoom de CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nueva distancia máxima de zoom de CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Zoom de CameraDX: mínimo {0}, máximo {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nuevo paso de zoom de CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Nueva velocidad de zoom de CameraDX: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "¡Modo de ajuste personalizado del plano de recorte lejano (OverrideFarClipPlane): "
+        },
+        {
+          "index": 1,
+          "target": "desactivado"
+        },
+        {
+          "index": 2,
+          "target": "activado"
+        },
+        {
+          "index": 4,
+          "target": "Distancia al plano de recorte lejano (FarClipPlane): {0}"
+        },
+        {
+          "index": 5,
+          "target": "Nueva distancia al plano de recorte lejano (FarClipPlane): {0}"
+        },
+        {
+          "index": 6,
+          "target": "¡No se pudo interpretar el valor!"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel: -1 (registro desactivado)"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel: 0 (todo)"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel: 1 (depuración, mensajes, advertencias y errores)"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel: 2 (mensajes, advertencias y errores)"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel: 3 (advertencias y errores)"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel: 4 (solo errores)"
+        }
+      ]
+    }
+  ]
+}
