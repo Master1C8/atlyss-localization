@@ -21,6 +21,11 @@ LANGUAGES = "BepInEx/plugins/VNRevival.ATLYSS.Languages/"
 LOADER = "BepInEx/plugins/VNRevival.ATLYSS.Localyssation/"
 ENGINE = LOADER + "Localyssation.dll"
 LOCALES = "ar bg cs de el es es-419 fa fil fr he hi hu id it ja ko nl pl pt-BR ro ru sr sw th tr uk vi zh zh-TW".split()
+HOMEBREWERY_CONTROL_KEYS = {
+    "Show Off": "VNREVIVAL_HOMEBREWERY_SHOW_ITEM",
+    "Homebrewery?": "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP",
+    "Hgamblingery?": "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE",
+}
 
 # Route the existing reviewed translations through the repaired engine hooks.
 ALIASES = {
@@ -106,6 +111,13 @@ def release_provenance(version):
     }
 
 
+def homebrewery_control_overrides(catalog):
+    return {
+        HOMEBREWERY_CONTROL_KEYS[row["source"]]: row["target"] for row in catalog["strings"]["ui"]
+        if row["source"] in HOMEBREWERY_CONTROL_KEYS
+    }
+
+
 def build(base, engine, adapter, output, site_release=False, update_worker=None, release_version=VERSION):
     if not re.fullmatch(r"(0|[1-9][0-9]{0,5})(\.(0|[1-9][0-9]{0,5})){2}", release_version):
         raise ValueError("Expected a three-component numeric release version.")
@@ -131,14 +143,17 @@ def build(base, engine, adapter, output, site_release=False, update_worker=None,
     files[LANGUAGES + "homebrewery-ru.json"] = homebrewery.read_bytes()
     catalogs = ROOT / "localization/homebrewery"
     localized_catalogs = [(locale, catalogs / f"homebrewery-{locale}.json") for locale in LOCALES if locale != "ru"]
+    homebrewery_controls = {}
     if any(path.is_file() for _, path in localized_catalogs):
         stock = json.loads(files[LANGUAGES + "homebrewery-ru.json"])
         validate_locale = runpy.run_path(str(ROOT / "tools/verify_homebrewery_ru.py"))["validate_locale"]
         for locale, path in localized_catalogs:
             if path.is_file():
                 content = path.read_bytes()
-                validate_locale(stock, json.loads(content), locale)
+                catalog = json.loads(content)
+                validate_locale(stock, catalog, locale)
                 files[LANGUAGES + path.name] = content
+                homebrewery_controls[locale] = homebrewery_control_overrides(catalog)
     bindings_file = LANGUAGES + "static-ui.json"
     bindings = json.loads(files[bindings_file])
     if not REPLACED_METHODS <= {entry["token"] for entry in bindings["managed"]}:
@@ -162,17 +177,13 @@ def build(base, engine, adapter, output, site_release=False, update_worker=None,
         "VNREVIVAL_QUEST_ABANDON_NOTICE": "Отказ от задания: {0}.",
     }
     region_labels = read_locale_labels("map-region-labels.json", REGION_KEYS)
-    homebrewery_labels = read_locale_labels("homebrewery-menu-labels.json", {
-        "VNREVIVAL_HOMEBREWERY_SHOW_ITEM",
-        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP",
-        "VNREVIVAL_HOMEBREWERY_SKRIT_SHOP_RARE",
-    })
+    homebrewery_labels = read_locale_labels("homebrewery-menu-labels.json", set(HOMEBREWERY_CONTROL_KEYS.values()))
     for locale in LOCALES:
         prefix = f"{LANGUAGES}{locale}/"
         if json.loads(files[prefix + "localyssationLanguage.json"])["code"] != f"{locale}-vnrevival":
             raise ValueError(f"Unexpected locale descriptor for {locale}.")
         name = prefix + f"strings.{locale}-vnrevival.yml"
-        overrides = {**region_labels[locale], **homebrewery_labels[locale]}
+        overrides = {**region_labels[locale], **homebrewery_labels[locale], **homebrewery_controls.get(locale, {})}
         if locale == "ru":
             overrides = {**overrides, **russian_overrides}
         files[name] = add_aliases(files[name], locale, overrides)
