@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "設定自訂音效播放多久後能被下一個音效中斷，單位為秒。達到這個時間後，如果要播放新的音效，會先停止 AudioSource，以免聲音重疊。"
+        "target": "自訂音效的長度門檻，單位為秒。如果新音效長於這個門檻，會先停止 AudioSource 再播放新音效，以免聲音重疊。"
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

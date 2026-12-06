@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "משך הזמן המרבי בשניות לאפקט קול מותאם. לאחר מכן ה-AudioSource ייעצר לפני השמעת צליל חדש, כדי למנוע חפיפה מעצבנת."
+        "target": "ערך סף למשך של אפקטי קול מותאמים, בשניות. אם הצליל החדש ארוך מהסף, רכיב ה-AudioSource נעצר לפני השמעתו כדי למנוע חפיפה בין הצלילים."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

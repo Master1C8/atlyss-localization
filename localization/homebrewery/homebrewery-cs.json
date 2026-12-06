@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "Určuje, po kolika sekundách může nový zvuk přerušit přehrávaný vlastní zvukový efekt. Při přehrání nového zvuku se potom nejprve zastaví AudioSource, aby se zvuky nepřekrývaly."
+        "target": "Prahová délka vlastních zvukových efektů v sekundách. Pokud je nový efekt delší, AudioSource se před jeho přehráním zastaví, aby se zvuky nepřekrývaly."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

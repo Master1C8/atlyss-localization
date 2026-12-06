@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "커스텀 효과음을 겹쳐 재생하지 않도록 기존 AudioSource를 중단하는 기준 시간(초)입니다. 설정한 시간이 지난 뒤 새 효과음을 재생할 때 기존 소리를 먼저 멈춥니다."
+        "target": "커스텀 효과음의 길이 기준값(초)입니다. 새 효과음이 이 값보다 길면 소리가 겹치지 않도록 재생 전에 AudioSource를 중지합니다."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "Tempo in secondi in cui un effetto sonoro personalizzato può suonare prima che un nuovo suono interrompa l’AudioSource. Questo evita sovrapposizioni."
+        "target": "Soglia di durata degli effetti sonori personalizzati, in secondi. Se il nuovo effetto dura più di questa soglia, si arresta AudioSource prima di riprodurlo, così da evitare sovrapposizioni."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

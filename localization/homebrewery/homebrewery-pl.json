@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "Określa, po ilu sekundach nowy dźwięk może przerwać odtwarzany efekt niestandardowy. Przy odtwarzaniu nowego dźwięku komponent AudioSource zostanie wtedy zatrzymany, żeby dźwięki na siebie nie nachodziły."
+        "target": "Próg długości niestandardowego efektu dźwiękowego w sekundach. Jeśli nowy dźwięk jest dłuższy od tego progu, przed jego odtworzeniem komponent AudioSource zostanie zatrzymany, żeby dźwięki na siebie nie nachodziły."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

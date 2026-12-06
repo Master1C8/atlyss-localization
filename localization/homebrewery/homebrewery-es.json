@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "Tiempo, en segundos, que puede sonar un efecto personalizado antes de que Homebrewery detenga el AudioSource para reproducir otro sonido. Así se evita que se superpongan."
+        "target": "Umbral de duración de los efectos de sonido personalizados, en segundos. Si el nuevo sonido dura más que ese umbral, se detiene el AudioSource antes de reproducirlo para evitar que los sonidos se superpongan."
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

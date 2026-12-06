@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "カスタム効果音の最長時間（秒）です。この時間を超える効果音は、次の音の再生前にAudioSourceを止めて、音の重なりを防ぎます。"
+        "target": "カスタム効果音の長さを判定するしきい値（秒）です。新しい効果音がこの値より長い場合は、再生前にAudioSourceを停止して音の重なりを防ぎます。"
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",

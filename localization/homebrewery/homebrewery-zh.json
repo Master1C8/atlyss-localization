@@ -1614,7 +1614,7 @@
         "locations": [
           19234
         ],
-        "target": "自定义音效可播放的时间阈值，以秒为单位。超过此时长后，如果要播放新音效，就会先停止 AudioSource，以免音效重叠。"
+        "target": "自定义音效的时长阈值，单位为秒。如果新音效长于此阈值，将先停止 AudioSource，再播放新音效，以免声音重叠。"
       },
       {
         "source": "Set this to true before launching the game to have HB give all custom equipment the default stats (All zeroes).",
