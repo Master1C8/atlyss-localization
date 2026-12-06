@@ -2657,6 +2657,186 @@
         "source": "stopped",
         "ru": "остановлен",
         "locations": []
+      },
+      {
+        "source": "CameraDX CameraOrbitsHead is now ",
+        "locations": [],
+        "ru": "Вращение камеры вокруг головы (CameraOrbitsHead): "
+      },
+      {
+        "source": "CameraDX AlwaysShowPlayer is now ",
+        "locations": [],
+        "ru": "Всегда показывать персонажа (AlwaysShowPlayer): "
+      },
+      {
+        "source": "CameraDX IgnoreCollision is now ",
+        "locations": [],
+        "ru": "Игнорировать столкновения камеры (IgnoreCollision): "
+      },
+      {
+        "source": "CameraDX zoom min-max reset (0.6 - 60)",
+        "locations": [],
+        "ru": "Пределы приближения CameraDX сброшены (от 0,6 до 60)"
+      },
+      {
+        "source": "CameraDX step & speed reset (35.5 & 65.5)",
+        "locations": [],
+        "ru": "Шаг и скорость приближения CameraDX сброшены (35,5 и 65,5)"
+      },
+      {
+        "source": "CameraDX options set to false",
+        "locations": [],
+        "ru": "Параметры CameraDX установлены в false"
+      },
+      {
+        "source": "CameraDX MinZoom is now {0}",
+        "locations": [],
+        "ru": "Минимальное приближение CameraDX (MinZoom): {0}"
+      },
+      {
+        "source": "CameraDX MaxZoom is now {0}",
+        "locations": [],
+        "ru": "Максимальное приближение CameraDX (MaxZoom): {0}"
+      },
+      {
+        "source": "CameraDX Min: {0}, Max: {1}",
+        "locations": [],
+        "ru": "Приближение CameraDX: мин. {0}, макс. {1}"
+      },
+      {
+        "source": "CameraDX ZoomStep is now {0}",
+        "locations": [],
+        "ru": "Шаг приближения CameraDX (ZoomStep): {0}"
+      },
+      {
+        "source": "CameraDX ZoomSpeed is now {0}",
+        "locations": [],
+        "ru": "Скорость приближения CameraDX (ZoomSpeed): {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys are now ",
+        "locations": [],
+        "ru": "Дополнительные клавиши CameraDX (ExtraKeys): "
+      },
+      {
+        "source": " is not a KeyCode!",
+        "locations": [],
+        "ru": " — недопустимый KeyCode!"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind is now {0}",
+        "locations": [],
+        "ru": "Клавиша приближения CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind is now {0}",
+        "locations": [],
+        "ru": "Клавиша отдаления CameraDX: {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeysStepMode is now ",
+        "locations": [],
+        "ru": "Пошаговое приближение клавишами (ExtraKeysStepMode): "
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom In bind reset to {0}",
+        "locations": [],
+        "ru": "Клавиша приближения CameraDX сброшена на {0}"
+      },
+      {
+        "source": "CameraDX ExtraKeys Zoom Out bind reset to {0}",
+        "locations": [],
+        "ru": "Клавиша отдаления CameraDX сброшена на {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range is {0} to {1}",
+        "locations": [],
+        "ru": "Диапазон смещения камеры по горизонтали: от {0} до {1}"
+      },
+      {
+        "source": "Camera Vertical offset range is {0} to {1}",
+        "locations": [],
+        "ru": "Диапазон смещения камеры по вертикали: от {0} до {1}"
+      },
+      {
+        "source": "Camera max Vertical offset (Up) is {0}",
+        "locations": [],
+        "ru": "Верхний предел смещения камеры: {0}"
+      },
+      {
+        "source": "Camera min Vertical offset (Down) is {0}",
+        "locations": [],
+        "ru": "Нижний предел смещения камеры: {0}"
+      },
+      {
+        "source": "Camera min Horizontal offset (Left) is {0}",
+        "locations": [],
+        "ru": "Левый предел смещения камеры: {0}"
+      },
+      {
+        "source": "Camera max Horizontal offset (Right) is {0}",
+        "locations": [],
+        "ru": "Правый предел смещения камеры: {0}"
+      },
+      {
+        "source": "Camera Horizontal offset range reset: {0} to {1}",
+        "locations": [],
+        "ru": "Пределы смещения камеры по горизонтали сброшены: от {0} до {1}"
+      },
+      {
+        "source": "Camera Vertical offset range reset: {0} to {1}",
+        "locations": [],
+        "ru": "Пределы смещения камеры по вертикали сброшены: от {0} до {1}"
+      },
+      {
+        "source": "OverrideFarClipPlane is now ",
+        "locations": [],
+        "ru": "Замена дальней плоскости отсечения (OverrideFarClipPlane): "
+      },
+      {
+        "source": "FarClipPlane distance is {0}",
+        "locations": [],
+        "ru": "Расстояние до дальней плоскости отсечения (FarClipPlane): {0}"
+      },
+      {
+        "source": "FarClipPlane distance is now {0}",
+        "locations": [],
+        "ru": "Новое расстояние до дальней плоскости отсечения (FarClipPlane): {0}"
+      },
+      {
+        "source": "Value could not be parsed!",
+        "locations": [],
+        "ru": "Не удалось прочитать значение!"
+      },
+      {
+        "source": "LogLevel: -1 (No logging)",
+        "locations": [],
+        "ru": "LogLevel: -1 (журнал отключён)"
+      },
+      {
+        "source": "LogLevel: 0 (Everything)",
+        "locations": [],
+        "ru": "LogLevel: 0 (все записи)"
+      },
+      {
+        "source": "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "locations": [],
+        "ru": "LogLevel: 1 (отладка, сообщения, предупреждения и ошибки)"
+      },
+      {
+        "source": "LogLevel: 2 (Messages, Cautions, Errors)",
+        "locations": [],
+        "ru": "LogLevel: 2 (сообщения, предупреждения и ошибки)"
+      },
+      {
+        "source": "LogLevel: 3 (Cautions, Errors)",
+        "locations": [],
+        "ru": "LogLevel: 3 (предупреждения и ошибки)"
+      },
+      {
+        "source": "LogLevel: 4 (Only Errors)",
+        "locations": [],
+        "ru": "LogLevel: 4 (ошибки)"
       }
     ],
     "help": [
@@ -3323,6 +3503,54 @@
       ],
       "bindings": [
         {
+          "index": 0,
+          "target": "Дополнительные клавиши CameraDX (ExtraKeys): "
+        },
+        {
+          "index": 1,
+          "target": "выключены"
+        },
+        {
+          "index": 2,
+          "target": "включены"
+        },
+        {
+          "index": 4,
+          "target": " — недопустимый KeyCode!"
+        },
+        {
+          "index": 5,
+          "target": "Клавиша приближения CameraDX: {0}"
+        },
+        {
+          "index": 7,
+          "target": " — недопустимый KeyCode!"
+        },
+        {
+          "index": 8,
+          "target": "Клавиша отдаления CameraDX: {0}"
+        },
+        {
+          "index": 10,
+          "target": "Пошаговое приближение клавишами (ExtraKeysStepMode): "
+        },
+        {
+          "index": 11,
+          "target": "выключено"
+        },
+        {
+          "index": 12,
+          "target": "включено"
+        },
+        {
+          "index": 15,
+          "target": "Клавиша приближения CameraDX сброшена на {0}"
+        },
+        {
+          "index": 17,
+          "target": "Клавиша отдаления CameraDX сброшена на {0}"
+        },
+        {
           "index": 18,
           "target": "Неизвестный аргумент!"
         }
@@ -3349,6 +3577,38 @@
         "Argument not recognised!"
       ],
       "bindings": [
+        {
+          "index": 0,
+          "target": "Диапазон смещения камеры по горизонтали: от {0} до {1}"
+        },
+        {
+          "index": 1,
+          "target": "Диапазон смещения камеры по вертикали: от {0} до {1}"
+        },
+        {
+          "index": 3,
+          "target": "Верхний предел смещения камеры: {0}"
+        },
+        {
+          "index": 5,
+          "target": "Нижний предел смещения камеры: {0}"
+        },
+        {
+          "index": 7,
+          "target": "Левый предел смещения камеры: {0}"
+        },
+        {
+          "index": 9,
+          "target": "Правый предел смещения камеры: {0}"
+        },
+        {
+          "index": 11,
+          "target": "Пределы смещения камеры по горизонтали сброшены: от {0} до {1}"
+        },
+        {
+          "index": 12,
+          "target": "Пределы смещения камеры по вертикали сброшены: от {0} до {1}"
+        },
         {
           "index": 13,
           "target": "Неизвестный аргумент!"
@@ -4400,6 +4660,251 @@
         {
           "index": 5,
           "target": "Задано положение хвоста: {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664178,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXFps",
+      "stock": [
+        "CameraDX CameraOrbitsHead is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Вращение камеры вокруг головы (CameraOrbitsHead): "
+        },
+        {
+          "index": 1,
+          "target": "выключено"
+        },
+        {
+          "index": 2,
+          "target": "включено"
+        }
+      ]
+    },
+    {
+      "token": 100664179,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXCull",
+      "stock": [
+        "CameraDX AlwaysShowPlayer is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Всегда показывать персонажа (AlwaysShowPlayer): "
+        },
+        {
+          "index": 1,
+          "target": "выключено"
+        },
+        {
+          "index": 2,
+          "target": "включено"
+        }
+      ]
+    },
+    {
+      "token": 100664180,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXClip",
+      "stock": [
+        "CameraDX IgnoreCollision is now ",
+        "off",
+        "on"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Игнорировать столкновения камеры (IgnoreCollision): "
+        },
+        {
+          "index": 1,
+          "target": "выключено"
+        },
+        {
+          "index": 2,
+          "target": "включено"
+        }
+      ]
+    },
+    {
+      "token": 100664181,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXReset",
+      "stock": [
+        "CameraDX zoom min-max reset (0.6 - 60)",
+        "CameraDX step & speed reset (35.5 & 65.5)",
+        "CameraDX options set to false"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Пределы приближения CameraDX сброшены (от 0,6 до 60)"
+        },
+        {
+          "index": 1,
+          "target": "Шаг и скорость приближения CameraDX сброшены (35,5 и 65,5)"
+        },
+        {
+          "index": 2,
+          "target": "Параметры CameraDX установлены в false"
+        }
+      ]
+    },
+    {
+      "token": 100664182,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMin",
+      "stock": [
+        "CameraDX MinZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Минимальное приближение CameraDX (MinZoom): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664183,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMax",
+      "stock": [
+        "CameraDX MaxZoom is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Максимальное приближение CameraDX (MaxZoom): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664184,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXMinmax",
+      "stock": [
+        "CameraDX Min: {0}, Max: {1}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Приближение CameraDX: мин. {0}, макс. {1}"
+        }
+      ]
+    },
+    {
+      "token": 100664185,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXStep",
+      "stock": [
+        "CameraDX ZoomStep is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Шаг приближения CameraDX (ZoomStep): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664186,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraDXSpeed",
+      "stock": [
+        "CameraDX ZoomSpeed is now {0}"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Скорость приближения CameraDX (ZoomSpeed): {0}"
+        }
+      ]
+    },
+    {
+      "token": 100664189,
+      "type": "Homebrewery.Code.Commands.CameraDX_Cmd",
+      "name": "CameraFarClipPlane",
+      "stock": [
+        "OverrideFarClipPlane is now ",
+        "off",
+        "on",
+        "!",
+        "FarClipPlane distance is {0}",
+        "FarClipPlane distance is now {0}",
+        "Value could not be parsed!"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "Замена дальней плоскости отсечения (OverrideFarClipPlane): "
+        },
+        {
+          "index": 1,
+          "target": "выключена"
+        },
+        {
+          "index": 2,
+          "target": "включена"
+        },
+        {
+          "index": 4,
+          "target": "Расстояние до дальней плоскости отсечения (FarClipPlane): {0}"
+        },
+        {
+          "index": 5,
+          "target": "Новое расстояние до дальней плоскости отсечения (FarClipPlane): {0}"
+        },
+        {
+          "index": 6,
+          "target": "Не удалось прочитать значение!"
+        }
+      ]
+    },
+    {
+      "token": 100664211,
+      "type": "Homebrewery.Code.Commands.Cmd",
+      "name": "LogLevel",
+      "stock": [
+        "LogLevel: -1 (No logging)",
+        "LogLevel: 0 (Everything)",
+        "LogLevel: 1 (Debug, Messages, Cautions, Errors)",
+        "LogLevel: 2 (Messages, Cautions, Errors)",
+        "LogLevel: 3 (Cautions, Errors)",
+        "LogLevel: 4 (Only Errors)"
+      ],
+      "bindings": [
+        {
+          "index": 0,
+          "target": "LogLevel: -1 (журнал отключён)"
+        },
+        {
+          "index": 1,
+          "target": "LogLevel: 0 (все записи)"
+        },
+        {
+          "index": 2,
+          "target": "LogLevel: 1 (отладка, сообщения, предупреждения и ошибки)"
+        },
+        {
+          "index": 3,
+          "target": "LogLevel: 2 (сообщения, предупреждения и ошибки)"
+        },
+        {
+          "index": 4,
+          "target": "LogLevel: 3 (предупреждения и ошибки)"
+        },
+        {
+          "index": 5,
+          "target": "LogLevel: 4 (ошибки)"
         }
       ]
     }

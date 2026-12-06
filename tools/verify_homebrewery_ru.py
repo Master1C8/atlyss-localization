@@ -18,6 +18,18 @@ RICH_TEXT = re.compile(r"</?[A-Za-z][^<>]*>")
 LINE_BREAK = re.compile(r"\r\n|\r|\n")
 INLINE_COMMAND = re.compile(r"`/hb(?: [^`]+)?`")
 TAIL_STATES = re.compile(r"'(?:cape|up|down)'")
+# These sites emit a boolean state label. Other occurrences of on/off in
+# the same assembly may be command syntax or comparison operands.
+STATE_LABEL_SITES = {
+    100664178: {1, 2},          # CameraDXFps
+    100664179: {1, 2},          # CameraDXCull
+    100664180: {1, 2},          # CameraDXClip
+    100664187: {1, 2, 11, 12},  # CameraDXKeys
+    100664189: {1, 2},          # CameraFarClipPlane
+    100664212: {3, 4, 9, 10},    # Freecam
+    100664216: {1, 2},          # Fog
+    100664218: {1, 2},          # JiggleSettings
+}
 
 
 def require(condition, reason):
@@ -88,8 +100,7 @@ def validate_managed(document, managed):
         for translated in binding["bindings"]:
             site = source["sites"][translated["index"]]
             if site["value"] in ("on", "off"):
-                require(source["type"] == "Homebrewery.Code.Commands.Cmd"
-                        and source["name"] in ("Freecam", "Fog", "JiggleSettings")
+                require(translated["index"] in STATE_LABEL_SITES.get(binding["token"], ())
                         and not any("System.String::Equals" in instruction for instruction in site["following"][:2]),
                         f"Command parsing operand was selected: {source['name']}/{site['at']}")
     return len(document["methods"])
