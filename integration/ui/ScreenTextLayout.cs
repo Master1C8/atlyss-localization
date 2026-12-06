@@ -1170,7 +1170,7 @@ namespace VNRevival.Atlyss
             IsRightToLeft(locale)
             || locale == "hi-vnrevival" || locale == "th-vnrevival" || locale == "ro-vnrevival";
 
-        private static Font PreferBundledFont(Font fallback)
+        internal static Font PreferBundledFont(Font fallback)
         {
             return FontManager.Fonts.TryGetValue("unifont", out var font) && font ? font : fallback;
         }

@@ -349,7 +349,7 @@ namespace VNRevival.Atlyss
             for (int i = 0; i < output.Length; i++)
             {
                 uint code = output[i];
-                if (code == 0xFEFF || code == 0x200C || code == 0x200D || code == 0x200E || code == 0x200F
+                if (code == 0xFEFF || code == 0x200D || code == 0x200E || code == 0x200F
                     || code >= 0x202A && code <= 0x202E || code >= 0x2066 && code <= 0x2069)
                     continue;
                 if (positions[i] < 0 || positions[i] >= line.Count)
@@ -361,7 +361,9 @@ namespace VNRevival.Atlyss
                     start = style.open;
                     end = style.close;
                 }
-                text.Append(char.ConvertFromUtf32((int)code));
+                // FriBidi has already separated the letter forms. Give the boundary
+                // a small nonbreaking gap so the font does not paint them together.
+                text.Append(char.ConvertFromUtf32(code == 0x200C ? 0x202F : (int)code));
             }
             return text.Append(end).ToString();
         }

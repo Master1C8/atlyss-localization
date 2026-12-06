@@ -109,6 +109,8 @@ namespace VNRevival.Atlyss
         }
         private static readonly ConditionalWeakTable<Text, BoundCaption> ShopCaptions =
             new ConditionalWeakTable<Text, BoundCaption>();
+        private static readonly ConditionalWeakTable<Text, Font> PhoneChoiceFonts =
+            new ConditionalWeakTable<Text, Font>();
 
         internal static void Register(string directory, Action<string> warn)
         {
@@ -387,20 +389,39 @@ namespace VNRevival.Atlyss
             if (data == null)
                 return;
             bool basedContact = ReferenceEquals(data, PhoneData("_basedDep"));
-            if ((basedContact || ReferenceEquals(data, PhoneData("_hbPhone")))
-                && Field(data, "_nameTag") is string stock && Equals(Field(__instance, "_isDialogEnabled"), true)
+            bool phone = basedContact || ReferenceEquals(data, PhoneData("_hbPhone"));
+            bool open = Equals(Field(__instance, "_isDialogEnabled"), true);
+            if (phone && open && Field(data, "_nameTag") is string stock
                 && Field(__instance, "_characterNameText") is Text name && name)
             {
                 // The bundled JSON uses "name", but the phone's serialized field is "Name".
                 var source = basedContact ? "The Based Department" : stock;
                 Assign(name, Translate(Current?.Phone, source, stock));
             }
-            if (!Equals(Field(Field(__instance, "_currentDialog"), "_dialogKey"), "#HB")
-                || !(Field(__instance, "_selectionButtons") is IEnumerable buttons))
+            if (!(Field(__instance, "_selectionButtons") is IEnumerable buttons))
                 return;
+            bool shop = Equals(Field(Field(__instance, "_currentDialog"), "_dialogKey"), "#HB");
+            var phoneFont = phone && open && LanguageManager.CurrentLanguage?.info.code == "fa-vnrevival"
+                ? ScreenTextLayout.PreferBundledFont(null) : null;
             foreach (var entry in buttons)
-                if (entry is Button button)
-                    TranslateBoundText(button.GetComponentInChildren<Text>(), Current?.Ui);
+            {
+                if (!(entry is Button button) || !(button.GetComponentInChildren<Text>() is Text label) || !label)
+                    continue;
+                if (phoneFont && label.font && label.font != phoneFont)
+                {
+                    PhoneChoiceFonts.GetValue(label, item => item.font);
+                    label.font = phoneFont;
+                    ScreenTextLayout.FitControl(label);
+                }
+                else if (!phoneFont && PhoneChoiceFonts.TryGetValue(label, out var original))
+                {
+                    label.font = original;
+                    PhoneChoiceFonts.Remove(label);
+                    ScreenTextLayout.FitControl(label);
+                }
+                if (shop)
+                    TranslateBoundText(label, Current?.Ui);
+            }
         }
 
         private static void ShopHeader(object __instance)
