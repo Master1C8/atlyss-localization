@@ -11,7 +11,7 @@ its 30 locale layers are in `data/games/atlyss/` in the SiteForMods repository a
 ## Restore the retained files
 
 Authenticate to GitHub as the owner or a repository maintainer to download the
-draft recovery release `archive-windows-0.1.3`. [GitHub draft release](https://github.com/Master1C8/atlyss-localization/releases/tag/untagged-ac151b7a5cfc0dbd22f5)
+draft recovery release `archive-windows-0.1.3`. [Repository releases](https://github.com/Master1C8/atlyss-localization/releases)
 
 ```sh
 archive="$PWD/dist/recovered"
