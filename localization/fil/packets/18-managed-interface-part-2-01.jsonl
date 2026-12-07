@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Naghahanap..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Walang nakitang kalaro."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Bakanteng Slot"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Antas-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Antas-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Antas-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}m","retention":"Stock abbreviated minutes in effect timers."}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}s","retention":"Stock abbreviated seconds in effect timers."}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Puwedeng Palitan ang Hitsura)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Hindi Puwedeng Palitan ang Hitsura)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Di-wastong Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Puno na ang Imbentaryo"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Hindi Mailalagay sa Imbakan"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Puno na ang Imbakan"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"LIBRE"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Kasanayang Pasibo"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Kasanayang Aktibo"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Kasanayang Pantulong"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Puntos ng Kasanayan na Kailangan: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Hindi Pa Natutuhang Kasanayan"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Kasanayang Nakabigkis sa Kaluluwa"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Kasanayang Pasibo"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Hindi Makapagtatalaga ng Kasanayan Dito"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(antas-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(antas-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Ellipsis indicates a peer loading state."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Host","retention":"Established lobby host label."}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Standard multiplayer latency display in milliseconds."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Pahina ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Solong Paglalaro"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Sumali sa Laro"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Mag-host ng Laro (Pampubliko)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Mag-host ng Laro (Mga Kaibigan)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Mag-host ng Laro (Pribado)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Kumonekta sa Lobby"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"File {0}","retention":"File label with slot placeholder unchanged in Filipino UI usage."}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Gumawa ng Tauhan"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Pumili ng Tauhan"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Ilagay ang tamang pangalan ng tauhan para burahin ito."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Kinansela ang paghahanap ng lobby."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Na-save ang profile ng mga setting..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Pindutin ang isang key"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Walang Nakatalagang Key"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Standard refresh-rate unit with its leading join space."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Only the two stock position parameters and space appear in this gear tooltip fragment."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Ihambing ang Kagamitan ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Ihambing ang Kagamitan "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Antas-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Klase: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Tumatagal nang <color=yellow>{0} seg.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>Kapag Isinuot: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>Kapag Isinuot: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>Kapag Isinuot: Lumalakas nang {1}% ang bisa ng {0}.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>Kapag Isinuot: Humahaba nang {1} seg. ang tagal ng {0}.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>Kapag Isinuot: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Helmet (Baluti)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Baluti sa Dibdib (Baluti)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Pang-ibaba (Baluti)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Kapa (Baluti)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Palamuti (Baluti)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Mahiwagang Kagamitan"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Di-kilala]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Stock unknown stat marker in mystery gear."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Malalaman mo lang kung ano ito kapag binili mo na."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} (Sandata: {1})"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Pagbabago sa Batayan ng Pinsala: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}Pinsala"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Batayang Pinsala</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}Pinsala"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Kalasag (Kabilang Kamay)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Only the stock pair of item tooltip parameters appear."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} bawat isa)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Mahiwagang Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Di-kilala]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Malalaman mo lang kung ano ito kapag binili mo na."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Stock opening color tag for the following effect line."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"Nagbabalik ng {0} Buhay."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"Nagbabalik ng {0} Mana."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"Nagbabalik ng {0} Tibay."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Makakakuha ng {0} Karanasan kapag ginamit."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Stock brackets around dynamic item data without source words."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Nauubos na Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Bagay na Pampalit"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Kasanayang Pasibo"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Kasanayang Aktibo"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Kasanayang Pantulong"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Kasanayang {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} Mana","retention":"Approved Mana label with stock value order."}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} Buhay"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} Tibay"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Stock pair of skill tooltip parameters with no source wording."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Agad Gumagana"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"{0} seg. Bago Gumana"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"{0} seg. Bago Magamit Muli"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>Nakakansela kapag natamaan.</color>"}

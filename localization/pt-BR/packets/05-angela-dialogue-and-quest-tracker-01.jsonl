@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Tomo do Místico"}
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Domínio da Mente"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Curis"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Bosque da Lua Crescente"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Limpo (nv15-20)"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Selo do Bosque da Lua Crescente"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Sintonizado"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Bosque da Lua Crescente"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Limpo (nv20-25)"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Crya"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Selo da Ala Oeste"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"sintonizado"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Selo da Ala Leste"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"sintonizado"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Domínio da Força"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Tomo do Guerreiro"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Provocação"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"retention":"Confirmed proper name of the soldier referenced by this objective.","target":"Ammagon"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Encontrado"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Golpes Múltiplos"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Tomo do Bandido"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Domínio da Destreza"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Adrenalina"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pergaminho de Tiro Concentrado"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"lido"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Catacumbas"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Limpas (nv12-18)"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Catacumbas"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"Limpas (nv6-12)"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Portal do Mundo"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"descoberto"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Loja"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"descoberta"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_prefix"]],"target":"Entrada"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_suffix"]],"target":"descoberta"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_prefix"]],"target":"Quartel"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_suffix"]],"target":"descoberto"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Selo"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"sintonizado"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Minha nossa!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"retention":"Natural Brazilian Portuguese interjection for this surprise alternative.","target":"Ah!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ora!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Que alívio ver que meu chamado funcionou... Eu quase tinha certeza de que sua alma se perderia."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Sou Angela Flux, Guardiã Mística do Santuário."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Imagino que você tenha algumas perguntas..."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Mas antes, vamos ajudar você a se situar, sim?"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Até logo!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"retention":"Natural brief inquisitive interjection in the first repeat slot.","target":"Hm?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"retention":"Natural brief inquisitive interjection in the second repeat slot.","target":"Hm?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Sim?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ora?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Deixa pra lá..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Eu gostaria de saber..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Tem alguma missão?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Bem... vamos ver o que você pode fazer, sim?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Bem... vamos ver o que você pode fazer, sim?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Hm, bem... vejamos..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Um pouco de pureza faria bem a este mundo, sim?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Até logo!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Mais uma coisa..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Meu conhecimento está à sua disposição. Em que posso ajudar?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Bem, na verdade..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"O que é a classe Místico?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Onde estamos?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Quem é você?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"O Chamado?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Estamos no Santuário, o último bastião de paz neste mundo corrompido..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Nenhuma criatura maligna pode entrar enquanto eu estiver aqui. Por obra do destino, cabe a mim ficar aqui para proteger o Santuário."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Entendi. Bem..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",0,"_dialogInput"]],"target":"Você tem muita curiosidade, criaturinha..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",1,"_dialogInput"]],"target":"Faço parte dos três Guardiões que acompanham esta terra desde o começo."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",2,"_dialogInput"]],"target":"Antes, eu conseguia ver tudo, mas minha magia foi sufocada por... circunstâncias infelizes."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",3,"_dialogInput"]],"target":"Agora só tenho forças para manter unido este mundo partido e proteger o Santuário da escuridão."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogInput"]],"target":"Sem minha magia, sua alma ficaria presa e perdida para sempre... sem poder sair de onde estiver."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Entendi, bem..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Isso é... preocupante."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Você está em boas mãos, criaturinha..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Tenha fé. Há muitas almas ao lado da sua que podem preservar a pureza desta terra."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Não perca a determinação e mantenha a cabeça erguida... Eu acredito em você."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Ora? V-você se interessa pelos meus estudos?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Cof, cof... "}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Perdoe-me, quase nunca me perguntam sobre isso."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Escolher a classe Místico desperta o potencial da mente e permite conjurar feitiços poderosos."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Quem segue esse caminho pode criar barreiras para se proteger do dano, lançar projéteis explosivos e perfurar ameaças próximas..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Em poucas palavras, as magias arcanas que a classe Místico usa vêm do meu próprio poder..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"É muita coisa para assimilar, não acha?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",0,"_dialogInput"]],"target":"Ah, sim..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",1,"_dialogInput"]],"target":"Você não é deste mundo, criaturinha. Um dia, você teve vida em algum lugar muito longe daqui."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",2,"_dialogInput"]],"target":"Pode ter acontecido qualquer coisa. Não tenho como saber..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",3,"_dialogInput"]],"target":"Chamei sua alma, entre tantas outras, para voltar à vida e proteger este mundo da escuridão."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogInput"]],"target":"Sempre vou cuidar para que sua alma permaneça pura e protegida do que ronda fora do Santuário."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Entendi, bem..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Por que me escolher?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",0,"_dialogInput"]],"target":"É mais uma chance para você viver, não é?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",1,"_dialogInput"]],"target":"Entendo que isso cause preocupação..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",2,"_dialogInput"]],"target":"Mas o purgatório após a morte é um ciclo de sofrimento que não vale a pena. Sua alma tem mais repouso neste mundo."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",3,"_dialogInput"]],"target":"Disso eu tenho muita certeza, criaturinha..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",0]],"target":"Cuide-se, criaturinha..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",1]],"target":"Estarei de olho, ao seu lado."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",2]],"target":"Até logo, criaturinha."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",3]],"target":"Cuide-se..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",0]],"target":"Ah, sim... Essa tarefa exige concentração."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",1]],"target":"Tome cuidado, por favor... O mundo lá fora é imprevisível."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",2]],"target":"Rezo para que tenha êxito na sua aventura..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",3]],"target":"Volte em segurança..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",0]],"target":"Bom trabalho... Temos muito pela frente."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",1]],"target":"Ah, que maravilha! Vou lhe conceder uma recompensa..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",2]],"target":"Você provou que é um presente para nós..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",3]],"target":"É uma preocupação a menos..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",4]],"target":"Seus esforços certamente merecem uma recompensa..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",5]],"target":"Muito bem, mas descanse quando puder..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",6]],"target":"Sim, isso tem minha aprovação..."}

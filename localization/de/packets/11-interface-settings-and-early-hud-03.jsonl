@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Umgebungslautstärke\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Anzeige"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Vertikale Synchronisierung"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Zerstückelung von Gegnern deaktivieren"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Abbrechen / Sprintstoß\nFertigkeitsplatz"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Unterwäsche deaktivieren"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Waffe wegstecken / ziehen"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Abklingzeiten auf Aktionsplätzen anzeigen"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Als Host) Unicode zulassen"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Rückkehr"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Fertigkeitsplatz 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Fertigkeitsplatz 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Steuerung"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Cursor-Einstellungen"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Bewegung"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Hardware-Cursormodus"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Fertigkeitsplatz 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Hoch"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Mittel"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Niedrig"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Sehr niedrig"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Option A","retention":"This generic texture dropdown option keeps its German-compatible label."}
+{"id":["asset","level0",3141,["m_Text"]],"target":"FPS-Anzeige ausblenden <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Seitwärtsbewegung bei Angriff + Bewegung"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Sprachlautstärke\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilinear (weich)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Schnellplatz 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Teilgebietsname"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Spielmeldungen"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Seelengebundene Fertigkeit"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Chatfenster"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Ereignismeldung"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Fertigkeitsname"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Helligkeit der Extras"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Numeric range initializer."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Rohstoffvorkommen (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Zurück"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Warte auf die Gruppenleitung..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"The profession level initializer keeps the stock level marker and value."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Krit. Magietreffer"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Ändern"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Schwanz"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Experience meter initializer retains both numbers and the delimiter."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Peer-count preview stays numeric."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Questziel:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"The player level preview remains numeric."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Helligkeit"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"The action marker is the Roman numeral II."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Gesäß"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"This value divider remains a slash."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"The party quest count initializer retains its parenthesized zero."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Schaden / Grundwert"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Nature resistance counter uses the stock numerical sample."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Gegenstand verzaubern"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Sättigung der Extras"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"The stock default lobby name is retained for the lobby input."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Haarfarbton"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"The action-slot life counter retains its sample amount."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Klassenname"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"The current-level preview remains the stock number."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Öffentliche Lobbys werden angezeigt, damit alle beitreten können."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"The action-slot ammunition count retains its sample amount."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 Währung"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Host herunterfahren (20 Sek.)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Anwenden"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Erforderliche Stufe"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"The icon’s Roman numeral marks slot V."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"This separate life counter retains the numeric display value."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"This separate ammunition counter retains the numeric display value."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Klassenname"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Vitality counter initializer."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Magic critical counter initializer."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Fertigkeitsname"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Abbrechen"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Maximum mana value stays numeric."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Anwenden"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"This party quest counter preserves its stock numeric sample."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Abbrechen"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Zurück"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Helligkeit"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Holy resistance counter uses the stock numerical sample."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"The action-slot mana preview remains numeric."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Host-Konsole"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Ändern"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Item counter initializer remains numeric."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"The paired numeric field keeps its separator."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Player level label retains the displayed sample progression value."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stamina counter preview is a numeral."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"This quest panel counter retains the original formatting of zero."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Maximum health preview is a number."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Haarfarbton"}

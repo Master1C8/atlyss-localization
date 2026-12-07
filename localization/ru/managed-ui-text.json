@@ -1,0 +1,5706 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceInventorySha256": "714aa059e233fd0b1ea6967cdbe8af2f7101b647a8c5d6c4462bfffc5fb3b1d0",
+  "entries": [
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663693,
+        175
+      ],
+      "sourceText": "Lv-{0}",
+      "targetText": "Ур. {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663695,
+        189
+      ],
+      "sourceText": "MAX",
+      "targetText": "МАКС."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2388
+      ],
+      "sourceText": "Unbound",
+      "targetText": "Не назначено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2509
+      ],
+      "sourceText": "LSh",
+      "targetText": "Левый Shift"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2520
+      ],
+      "sourceText": "RSh",
+      "targetText": "Правый Shift"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2531
+      ],
+      "sourceText": "LCtrl",
+      "targetText": "Левый Ctrl"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2542
+      ],
+      "sourceText": "RCtrl",
+      "targetText": "Правый Ctrl"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2553
+      ],
+      "sourceText": "Up",
+      "targetText": "Вверх"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2564
+      ],
+      "sourceText": "Down",
+      "targetText": "Вниз"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2575
+      ],
+      "sourceText": "Left",
+      "targetText": "Влево"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2586
+      ],
+      "sourceText": "Right",
+      "targetText": "Вправо"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2784
+      ],
+      "sourceText": "Tilde",
+      "targetText": "Тильда"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2934
+      ],
+      "sourceText": "KPEn",
+      "targetText": "Enter (цифр.)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2990
+      ],
+      "sourceText": "Select",
+      "targetText": "Select",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        2998
+      ],
+      "sourceText": "Start",
+      "targetText": "Start",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        3006
+      ],
+      "sourceText": "LPress",
+      "targetText": "Нажатие левого стика"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100663927,
+        3014
+      ],
+      "sourceText": "RPress",
+      "targetText": "Нажатие правого стика"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664498,
+        96
+      ],
+      "sourceText": "Connection Timed Out.",
+      "targetText": "Время ожидания подключения истекло."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664504,
+        165
+      ],
+      "sourceText": "Your time is not over yet, little one...",
+      "targetText": "Твоё время ещё не вышло, дитя…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664504,
+        423
+      ],
+      "sourceText": "This world is broken, in need of your help.",
+      "targetText": "Этот мир расколот. Ему нужна твоя помощь."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664504,
+        665
+      ],
+      "sourceText": "I plea for your soul, and your strength...",
+      "targetText": "Взываю к твоей душе и твоей силе…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664515,
+        37
+      ],
+      "sourceText": "Instance ",
+      "targetText": "Экземпляр локации «"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664515,
+        48
+      ],
+      "sourceText": " loaded.",
+      "targetText": "» загружен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664528,
+        252
+      ],
+      "sourceText": " is empty. Unloading instance.",
+      "targetText": " — пустой экземпляр. Выгрузка."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664657,
+        126
+      ],
+      "sourceText": "You received a dungeon key.",
+      "targetText": "Получен ключ от подземелья."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664657,
+        141
+      ],
+      "sourceText": "A dungeon key dissipates...",
+      "targetText": "Ключ от подземелья рассеивается…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664741,
+        715
+      ],
+      "sourceText": "Character file deleted...",
+      "targetText": "Файл персонажа удалён…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664753,
+        324
+      ],
+      "sourceText": "Profile error (",
+      "targetText": "Ошибка профиля ("
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664753,
+        335
+      ],
+      "sourceText": "), using backup save file.",
+      "targetText": "), загружается резервная копия."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664753,
+        382
+      ],
+      "sourceText": "Profile error (",
+      "targetText": "Ошибка профиля ("
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664753,
+        393
+      ],
+      "sourceText": "), no backup save file found. File deleted.",
+      "targetText": "), резервная копия не найдена. Файл удалён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664899,
+        66
+      ],
+      "sourceText": "This is a Profession Resource Node. You will need a tool consumable item to use this node, which can be purchased from vendors.",
+      "targetText": "Здесь можно добывать ресурсы для профессии. Понадобится расходуемый инструмент. Его можно купить у торговцев."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664987,
+        450
+      ],
+      "sourceText": "Recieved Condition: ",
+      "targetText": "Получен эффект: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664989,
+        432
+      ],
+      "sourceText": "Condition Re-applied: ",
+      "targetText": "Эффект наложен повторно: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100664992,
+        184
+      ],
+      "sourceText": "Condition Removed: ",
+      "targetText": "Эффект снят: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665153,
+        116
+      ],
+      "sourceText": "Attuned World Portal Waypoint.",
+      "targetText": "Путевой маяк Портала миров настроен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665153,
+        136
+      ],
+      "sourceText": "<color=yellow>Attuned the ",
+      "targetText": "<color=yellow>Маяк "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665153,
+        152
+      ],
+      "sourceText": " Waypoint!</color>",
+      "targetText": " настроен!</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665211,
+        92
+      ],
+      "sourceText": "No Skill Assigned",
+      "targetText": "Умение не назначено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665212,
+        18
+      ],
+      "sourceText": "Cannot Clear Skill Here",
+      "targetText": "Здесь нельзя убрать умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665220,
+        1545
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665220,
+        1561
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665220,
+        1577
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665220,
+        2385
+      ],
+      "sourceText": "*",
+      "targetText": "*",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665239,
+        239
+      ],
+      "sourceText": "\n<color=#a7fc00>Welcome to ATLYSS (version: ",
+      "targetText": "\n<color=#a7fc00>Добро пожаловать в ATLYSS (версия: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665243,
+        161
+      ],
+      "sourceText": "Use Tear (x{0})",
+      "targetText": "Использовать слезу (x{0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        535
+      ],
+      "sourceText": "Miss",
+      "targetText": "Промах"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        562
+      ],
+      "sourceText": "     Shattered",
+      "targetText": "     Блок разбит"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        618
+      ],
+      "sourceText": "   Block",
+      "targetText": "   Блок"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        674
+      ],
+      "sourceText": "Critical!",
+      "targetText": "Критический удар!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        711
+      ],
+      "sourceText": "Miss",
+      "targetText": "Промах"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        755
+      ],
+      "sourceText": "Absorb",
+      "targetText": "Поглощение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        782
+      ],
+      "sourceText": "Parry",
+      "targetText": "Парирование"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        835
+      ],
+      "sourceText": "Immune",
+      "targetText": "Иммунитет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        859
+      ],
+      "sourceText": "   Block",
+      "targetText": "   Блок"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665262,
+        965
+      ],
+      "sourceText": "               +{0} EXP",
+      "targetText": "               +{0} опыта"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665270,
+        82
+      ],
+      "sourceText": "FPS {0}\n",
+      "targetText": "FPS {0}\n",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665270,
+        104
+      ],
+      "sourceText": "PING {0}ms",
+      "targetText": "ЗАДЕРЖКА {0} мс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665277,
+        24
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665281,
+        83
+      ],
+      "sourceText": "SET",
+      "targetText": "ВКЛ."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665282,
+        218
+      ],
+      "sourceText": "{0} {1}(lv-{2})</color>",
+      "targetText": "{0} {1}(ур. {2})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665292,
+        70
+      ],
+      "sourceText": "EXP {0} / {1} ({2}%)",
+      "targetText": "Опыт {0} / {1} ({2}%)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665292,
+        233
+      ],
+      "sourceText": "MAX",
+      "targetText": "МАКС."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665297,
+        207
+      ],
+      "sourceText": "- {0} Zone -",
+      "targetText": "- Зона: {0} -"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665310,
+        280
+      ],
+      "sourceText": "...",
+      "targetText": "...",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665349,
+        106
+      ],
+      "sourceText": "No Item Assigned",
+      "targetText": "Предмет не назначен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665349,
+        131
+      ],
+      "sourceText": "Out of Item",
+      "targetText": "Предметов больше нет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665397,
+        244
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665464,
+        708
+      ],
+      "sourceText": "Enter Dungeon (LV {0}-{1})",
+      "targetText": "Войти в подземелье (ур. {0}-{1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665464,
+        799
+      ],
+      "sourceText": "Enter Dungeon (LV {0}-{1})",
+      "targetText": "Войти в подземелье (ур. {0}-{1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665464,
+        890
+      ],
+      "sourceText": "Enter Dungeon (LV {0}-{1})",
+      "targetText": "Войти в подземелье (ур. {0}-{1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        899
+      ],
+      "sourceText": "Transmute Strength (Free)",
+      "targetText": "Перевести на Силу (бесплатно)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        917
+      ],
+      "sourceText": "Transmute Strength (x{0})",
+      "targetText": "Перевести на Силу (x{0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        948
+      ],
+      "sourceText": "Transmute Dexterity (Free)",
+      "targetText": "Перевести на Ловкость (бесплатно)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        966
+      ],
+      "sourceText": "Transmute Dexterity (x{0})",
+      "targetText": "Перевести на Ловкость (x{0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        997
+      ],
+      "sourceText": "Apply Flux Stone (Free)",
+      "targetText": "Использовать камень потока (бесплатно)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1015
+      ],
+      "sourceText": "Transmute Mind (x{0})",
+      "targetText": "Перевести на Разум (x{0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1313
+      ],
+      "sourceText": "Re-roll Enchant",
+      "targetText": "Перебросить зачарование"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1359
+      ],
+      "sourceText": "Enchant Item",
+      "targetText": "Зачаровать предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1375
+      ],
+      "sourceText": "No enchantment applied on this item",
+      "targetText": "Предмет ещё не зачарован"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1426
+      ],
+      "sourceText": "Cannot enchant",
+      "targetText": "Нельзя зачаровать"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1442
+      ],
+      "sourceText": "Item cannot be enchanted",
+      "targetText": "Этот предмет нельзя зачаровать"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        1822
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Keep the stock numeric and currency slots. The crownCountNoun binding supplies the Russian form for the actual amount.",
+      "targetArguments": [
+        null,
+        "crownCountNoun"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        2060
+      ],
+      "sourceText": "{0}/{1} {2}",
+      "targetText": "{0}/{1} {2}",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        2234
+      ],
+      "sourceText": "Cannot enchant",
+      "targetText": "Нельзя зачаровать"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665477,
+        2441
+      ],
+      "sourceText": "Insert item to enchant",
+      "targetText": "Положи предмет для зачарования"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        155
+      ],
+      "sourceText": "Cannot Transmute Weapon",
+      "targetText": "Нельзя изменить расчёт урона этого оружия"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        278
+      ],
+      "sourceText": "Not enough Might Stones",
+      "targetText": "Не хватает камней мощи"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        294
+      ],
+      "sourceText": "Not enough Agility Stones",
+      "targetText": "Не хватает камней ловкости"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        310
+      ],
+      "sourceText": "Not enough Flux Stones",
+      "targetText": "Не хватает камней потока"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        351
+      ],
+      "sourceText": "Your ",
+      "targetText": "Урон оружия «"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        367
+      ],
+      "sourceText": " now scale off Strength!",
+      "targetText": "» теперь зависит от Силы!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        394
+      ],
+      "sourceText": "Your ",
+      "targetText": "Урон оружия «"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        410
+      ],
+      "sourceText": " now scale off Dexterity!",
+      "targetText": "» теперь зависит от Ловкости!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        437
+      ],
+      "sourceText": "Your ",
+      "targetText": "Урон оружия «"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665479,
+        453
+      ],
+      "sourceText": " now scale off Mind!",
+      "targetText": "» теперь зависит от Разума!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665509,
+        216
+      ],
+      "sourceText": "Equipment (Tab {0})",
+      "targetText": "Снаряжение (вкладка {0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665509,
+        322
+      ],
+      "sourceText": "Consumables (Tab {0})",
+      "targetText": "Расходники (вкладка {0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665509,
+        428
+      ],
+      "sourceText": "Trade Items (Tab {0})",
+      "targetText": "Предметы для обмена (вкладка {0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665515,
+        63
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665515,
+        80
+      ],
+      "sourceText": "Consumables",
+      "targetText": "Расходники"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665515,
+        97
+      ],
+      "sourceText": "Trade Items",
+      "targetText": "Предметы для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        93
+      ],
+      "sourceText": "<color=cyan>{0}</color> <color=red>(lv-{1})</color>",
+      "targetText": "<color=cyan>{0}</color> <color=red>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        307
+      ],
+      "sourceText": "<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>",
+      "targetText": "<color=#e8f48c>{0}</color> <color=#e3dac9>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        360
+      ],
+      "sourceText": "<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>",
+      "targetText": "<color=#e8f48c>{0}</color> <color=#dcdcdc>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        413
+      ],
+      "sourceText": "<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>",
+      "targetText": "<color=#e8f48c>{0}</color> <color=yellow>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        465
+      ],
+      "sourceText": "<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>",
+      "targetText": "<color=#e8f48c>{0}</color> <color=orange>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        520
+      ],
+      "sourceText": "<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>",
+      "targetText": "<color=#e8f48c>{0}</color> <color=red>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        607
+      ],
+      "sourceText": "<color=cyan>{0} (lv-{1})</color>",
+      "targetText": "<color=cyan>{0} (ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        673
+      ],
+      "sourceText": " (Class Tome)</color>",
+      "targetText": " (Том класса)</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        712
+      ],
+      "sourceText": " (Skill Scroll)</color>",
+      "targetText": " (Свиток умения)</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        866
+      ],
+      "sourceText": " (Completed)",
+      "targetText": " (Выполнено)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665522,
+        921
+      ],
+      "sourceText": "</color> (In Progress)",
+      "targetText": "</color> (В процессе)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665530,
+        201
+      ],
+      "sourceText": "Quest Incomplete",
+      "targetText": "Задание не выполнено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665530,
+        247
+      ],
+      "sourceText": "Complete Quest",
+      "targetText": "Сдать задание"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665530,
+        314
+      ],
+      "sourceText": "Select a Quest",
+      "targetText": "Выбери задание"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665534,
+        46
+      ],
+      "sourceText": "Quest Locked",
+      "targetText": "Задание недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665534,
+        211
+      ],
+      "sourceText": "Quest Incomplete",
+      "targetText": "Задание не выполнено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665534,
+        267
+      ],
+      "sourceText": "Quest Log Full",
+      "targetText": "Журнал заданий заполнен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665535,
+        186
+      ],
+      "sourceText": "Accept Quest",
+      "targetText": "Принять задание"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665535,
+        215
+      ],
+      "sourceText": "Quest Locked",
+      "targetText": "Задание недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665537,
+        119
+      ],
+      "sourceText": "EXP {0} / {1} ({2}%)",
+      "targetText": "Опыт {0} / {1} ({2}%)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665537,
+        262
+      ],
+      "sourceText": "MAX",
+      "targetText": "МАКС."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665555,
+        111
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665555,
+        219
+      ],
+      "sourceText": "Consumables",
+      "targetText": "Расходники"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665555,
+        327
+      ],
+      "sourceText": "Trade Items",
+      "targetText": "Предметы для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665555,
+        435
+      ],
+      "sourceText": "Sold Items",
+      "targetText": "Проданные предметы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665568,
+        601
+      ],
+      "sourceText": "Buy Item",
+      "targetText": "Купить предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665568,
+        662
+      ],
+      "sourceText": "Buy Quantity Item",
+      "targetText": "Купить несколько"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665571,
+        96
+      ],
+      "sourceText": "This vendor doesn't buy items.",
+      "targetText": "Этот торговец не покупает предметы."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665571,
+        107
+      ],
+      "sourceText": "This vendor doesn't buy items.",
+      "targetText": "Этот торговец не покупает предметы."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665571,
+        150
+      ],
+      "sourceText": "No Value",
+      "targetText": "Нет цены"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665571,
+        161
+      ],
+      "sourceText": "This vendor doesn't want this item.",
+      "targetText": "Этот предмет торговцу не нужен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665575,
+        156
+      ],
+      "sourceText": "Not enough ",
+      "targetText": "Не хватает ",
+      "followingDisplayArgument": "missingPurchaseCost"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665578,
+        594
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665583,
+        64
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665583,
+        81
+      ],
+      "sourceText": "Consumables",
+      "targetText": "Расходники"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665583,
+        98
+      ],
+      "sourceText": "Trade Items",
+      "targetText": "Предметы для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665583,
+        115
+      ],
+      "sourceText": "Sold Items",
+      "targetText": "Проданные предметы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665671,
+        445
+      ],
+      "sourceText": "Illusion: ",
+      "targetText": "Иллюзия: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665695,
+        23
+      ],
+      "sourceText": "Cannot Transmogrify",
+      "targetText": "Нельзя трансмогрифицировать"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665699,
+        178
+      ],
+      "sourceText": "1",
+      "targetText": "1",
+      "retentionReason": "Physical controller button name, numeric input, separator, or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665708,
+        180
+      ],
+      "sourceText": "Abandoned Quest: ",
+      "targetText": "Отказ от задания: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665712,
+        1703
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665712,
+        1731
+      ],
+      "sourceText": "Vanity",
+      "targetText": "Облик"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        1821
+      ],
+      "sourceText": "Drop Item",
+      "targetText": "Выбросить предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        1925
+      ],
+      "sourceText": "Split Item",
+      "targetText": "Разделить стопку"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        1999
+      ],
+      "sourceText": "Sell Quantity",
+      "targetText": "Продать несколько"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        2339
+      ],
+      "sourceText": "Sell Item",
+      "targetText": "Продать предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        2357
+      ],
+      "sourceText": "Enchant Slot Item",
+      "targetText": "Зачаровать предмет из ячейки"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        2375
+      ],
+      "sourceText": "Put in Storage",
+      "targetText": "Положить в хранилище"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        3448
+      ],
+      "sourceText": "Drop Item",
+      "targetText": "Выбросить предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        4008
+      ],
+      "sourceText": "Weapon Lock",
+      "targetText": "Закрепить оружие"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        4051
+      ],
+      "sourceText": "Show / Hide",
+      "targetText": "Показать / Скрыть"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        4261
+      ],
+      "sourceText": "Remove Vanity",
+      "targetText": "Убрать облик"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665715,
+        4365
+      ],
+      "sourceText": "Remove Equip",
+      "targetText": "Снять снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665733,
+        44
+      ],
+      "sourceText": "Sort Items",
+      "targetText": "Сортировать предметы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665733,
+        98
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665733,
+        115
+      ],
+      "sourceText": "Consumables",
+      "targetText": "Расходники"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665733,
+        132
+      ],
+      "sourceText": "Trade Items",
+      "targetText": "Предметы для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665734,
+        28
+      ],
+      "sourceText": "Equipment",
+      "targetText": "Снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665734,
+        45
+      ],
+      "sourceText": "Vanity",
+      "targetText": "Облик"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665734,
+        62
+      ],
+      "sourceText": "Stats",
+      "targetText": "Характеристики"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665743,
+        300
+      ],
+      "sourceText": "Too expensive",
+      "targetText": "Слишком дорого"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665768,
+        194
+      ],
+      "sourceText": "Save & Quit",
+      "targetText": "Сохранить и выйти"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665768,
+        210
+      ],
+      "sourceText": "ATLYSS - ver. ",
+      "targetText": "ATLYSS — версия "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665781,
+        73
+      ],
+      "sourceText": "Character file saved...",
+      "targetText": "Файл персонажа сохранён…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665787,
+        82
+      ],
+      "sourceText": "Character file saved...",
+      "targetText": "Файл персонажа сохранён…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665796,
+        415
+      ],
+      "sourceText": "Quest Log ({0} / {1})",
+      "targetText": "Журнал заданий ({0} / {1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665797,
+        51
+      ],
+      "sourceText": "Completed Quests: {0}",
+      "targetText": "Выполнено заданий: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665797,
+        80
+      ],
+      "sourceText": "Completed Quests: 0",
+      "targetText": "Выполнено заданий: 0"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665800,
+        38
+      ],
+      "sourceText": "{0} (lv-{1})",
+      "targetText": "{0} (ур. {1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665800,
+        106
+      ],
+      "sourceText": "Quest Locked.",
+      "targetText": "Задание недоступно."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665800,
+        521
+      ],
+      "sourceText": "{0} exp",
+      "targetText": "{0} опыта"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665800,
+        575
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Keep the stock numeric and currency slots. The crownCountNoun binding supplies the Russian form for the actual amount.",
+      "targetArguments": [
+        null,
+        "crownCountNoun"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665803,
+        6
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665809,
+        289
+      ],
+      "sourceText": "{0}\n(lv-{1})",
+      "targetText": "{0}\n(ур. {1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665809,
+        371
+      ],
+      "sourceText": "<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>",
+      "targetText": "<color=cyan>{0}</color>\n<color=cyan>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665809,
+        437
+      ],
+      "sourceText": "</color>\n<color=#f7e98e>(Class Tome)</color>",
+      "targetText": "</color>\n<color=#f7e98e>(Том класса)</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665809,
+        476
+      ],
+      "sourceText": "</color>\n<color=#f7e98e>(Skill Scroll)</color>",
+      "targetText": "</color>\n<color=#f7e98e>(Свиток умения)</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665809,
+        655
+      ],
+      "sourceText": "Empty Slot",
+      "targetText": "Пустая ячейка"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665821,
+        152
+      ],
+      "sourceText": "Page ( {0} / {1} )",
+      "targetText": "Страница ( {0} / {1} )"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665821,
+        201
+      ],
+      "sourceText": "Page ( 1 / 1 )",
+      "targetText": "Страница ( 1 / 1 )"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665823,
+        99
+      ],
+      "sourceText": "General Skillbook",
+      "targetText": "Общая книга умений"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665823,
+        254
+      ],
+      "sourceText": " Skillbook",
+      "targetText": " — книга умений"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665823,
+        367
+      ],
+      "sourceText": " Skillbook",
+      "targetText": " — книга умений"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665830,
+        42
+      ],
+      "sourceText": "General Skills",
+      "targetText": "Общие умения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665830,
+        84
+      ],
+      "sourceText": " Skills",
+      "targetText": " — умения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665830,
+        155
+      ],
+      "sourceText": " Skills",
+      "targetText": " — умения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        27
+      ],
+      "sourceText": "<b>Base Stat:</b> <i>",
+      "targetText": "<b>Базовое значение:</b> <i>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        422
+      ],
+      "sourceText": "{0}</i> (Max Health)",
+      "targetText": "{0}</i> (максимум здоровья)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        460
+      ],
+      "sourceText": "{0}</i> (Max Mana)",
+      "targetText": "{0}</i> (максимум маны)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        498
+      ],
+      "sourceText": "{0}</i> (Max Stamina)",
+      "targetText": "{0}</i> (максимум выносливости)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        536
+      ],
+      "sourceText": "{0}</i> (Attack Power)",
+      "targetText": "{0}</i> (мощь атаки)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        574
+      ],
+      "sourceText": "{0}</i> (Dex Power)",
+      "targetText": "{0}</i> (мощь ловкости)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        612
+      ],
+      "sourceText": "{0}</i> (Magic Power)",
+      "targetText": "{0}</i> (мощь магии)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        650
+      ],
+      "sourceText": "{0}</i> (Defense)",
+      "targetText": "{0}</i> (защита)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        688
+      ],
+      "sourceText": "{0}</i> (Magic Defense)",
+      "targetText": "{0}</i> (защита от магии)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        756
+      ],
+      "sourceText": "%</i> (Critical %)",
+      "targetText": "%</i> (шанс крит. удара)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        800
+      ],
+      "sourceText": "%</i> (Magic Critical %)",
+      "targetText": "%</i> (шанс крит. удара магией)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665849,
+        844
+      ],
+      "sourceText": "%</i> (Evasion %)",
+      "targetText": "%</i> (уклонение)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665855,
+        153
+      ],
+      "sourceText": "MAX",
+      "targetText": "МАКС."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665886,
+        485
+      ],
+      "sourceText": "Network not Initialized",
+      "targetText": "Сетевой режим ещё не запущен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665886,
+        501
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665886,
+        517
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665886,
+        533
+      ],
+      "sourceText": "-",
+      "targetText": "-",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665886,
+        616
+      ],
+      "sourceText": "{0} / {1} Players",
+      "targetText": "{0} / {1} игроков"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665888,
+        74
+      ],
+      "sourceText": "Unmuted ",
+      "targetText": "Звук включён: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665888,
+        233
+      ],
+      "sourceText": "Muted ",
+      "targetText": "Звук отключён: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665889,
+        63
+      ],
+      "sourceText": "Not the Party Leader",
+      "targetText": "Ты не лидер группы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665889,
+        98
+      ],
+      "sourceText": "Player not found",
+      "targetText": "Игрок не найден"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665889,
+        137
+      ],
+      "sourceText": "Player already in a Party",
+      "targetText": "Игрок уже в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665890,
+        22
+      ],
+      "sourceText": "Not in a Party",
+      "targetText": "Ты не в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665891,
+        22
+      ],
+      "sourceText": "Not in a Party",
+      "targetText": "Ты не в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665891,
+        65
+      ],
+      "sourceText": "Not the party leader",
+      "targetText": "Ты не лидер группы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665891,
+        94
+      ],
+      "sourceText": "No player selected",
+      "targetText": "Не выбран игрок"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665891,
+        131
+      ],
+      "sourceText": "Player not found",
+      "targetText": "Игрок не найден"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665891,
+        170
+      ],
+      "sourceText": "Player is not in your party",
+      "targetText": "Этот игрок не в твоей группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665892,
+        31
+      ],
+      "sourceText": "Not in a Party",
+      "targetText": "Ты не в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665892,
+        59
+      ],
+      "sourceText": "On cooldown",
+      "targetText": "На перезарядке"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        120
+      ],
+      "sourceText": "Refresh List",
+      "targetText": "Обновить список"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        158
+      ],
+      "sourceText": "Mute / Unmute Player",
+      "targetText": "Заглушить / Включить звук"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        196
+      ],
+      "sourceText": "Party Invite",
+      "targetText": "Пригласить в группу"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        234
+      ],
+      "sourceText": "Give Leadership",
+      "targetText": "Передать лидерство"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        272
+      ],
+      "sourceText": "Teleport to Leader",
+      "targetText": "Переместиться к лидеру"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665898,
+        310
+      ],
+      "sourceText": "Leave Party",
+      "targetText": "Покинуть группу"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665902,
+        18
+      ],
+      "sourceText": "Lobby Host",
+      "targetText": "Хост лобби"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665902,
+        46
+      ],
+      "sourceText": "Ping: {0}ms",
+      "targetText": "Задержка: {0} мс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665903,
+        57
+      ],
+      "sourceText": "{0} (PvE)",
+      "targetText": "{0} (PvE)",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665903,
+        95
+      ],
+      "sourceText": "{0} (PvP)",
+      "targetText": "{0} (PvP)",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665903,
+        133
+      ],
+      "sourceText": "{0} (Social)",
+      "targetText": "{0} (Общение)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665903,
+        171
+      ],
+      "sourceText": "{0} (RP)",
+      "targetText": "{0} (RP)",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        60
+      ],
+      "sourceText": "Not in a party",
+      "targetText": "Ты не в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        89
+      ],
+      "sourceText": "On cooldown",
+      "targetText": "На перезарядке"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        119
+      ],
+      "sourceText": "Currently in a Dungeon",
+      "targetText": "Сейчас в подземелье"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        160
+      ],
+      "sourceText": "No party leader found",
+      "targetText": "Лидер группы не найден"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        195
+      ],
+      "sourceText": "You're the party leader",
+      "targetText": "Ты лидер группы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        240
+      ],
+      "sourceText": "In same map instance",
+      "targetText": "Вы уже в одном экземпляре локации"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        270
+      ],
+      "sourceText": "Leader is loading",
+      "targetText": "Лидер ещё загружается"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665904,
+        356
+      ],
+      "sourceText": "Requires introduction quest",
+      "targetText": "Сначала нужно выполнить вступительное задание"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665907,
+        53
+      ],
+      "sourceText": "Searching...",
+      "targetText": "Поиск…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665907,
+        316
+      ],
+      "sourceText": "No players found.",
+      "targetText": "Игроки не найдены."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665924,
+        6
+      ],
+      "sourceText": "Empty Slot",
+      "targetText": "Пустая ячейка"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665925,
+        140
+      ],
+      "sourceText": "Lv-{0} {1} {2}",
+      "targetText": "Ур. {0} · {1} · {2}",
+      "targetArguments": [
+        null,
+        "race",
+        "unassignedClass"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665925,
+        267
+      ],
+      "sourceText": "Lv-{0} {1} {2}",
+      "targetText": "Ур. {0} · {1} · {2}",
+      "targetArguments": [
+        null,
+        "race",
+        "classTier"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665925,
+        398
+      ],
+      "sourceText": "Lv-{0} {1} {2}",
+      "targetText": "Ур. {0} · {1} · {2}",
+      "targetArguments": [
+        null,
+        "race",
+        "baseClass"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665927,
+        227
+      ],
+      "sourceText": "{0}m",
+      "targetText": "{0} мин"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665927,
+        244
+      ],
+      "sourceText": "{0}s",
+      "targetText": "{0} с"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665937,
+        29
+      ],
+      "sourceText": "\n(Can Transmog)",
+      "targetText": "\n(Можно трансмогрифицировать)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665937,
+        62
+      ],
+      "sourceText": "\n(Cannot Transmog)",
+      "targetText": "\n(Нельзя трансмогрифицировать)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665944,
+        90
+      ],
+      "sourceText": "Invalid Item",
+      "targetText": "Неподходящий предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665945,
+        153
+      ],
+      "sourceText": "Inventory Full",
+      "targetText": "Инвентарь заполнен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665946,
+        34
+      ],
+      "sourceText": "Cannot put in Storage",
+      "targetText": "Нельзя положить в хранилище"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665946,
+        626
+      ],
+      "sourceText": "Storage Full",
+      "targetText": "Хранилище заполнено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665985,
+        461
+      ],
+      "sourceText": "FREE",
+      "targetText": "БЕСПЛАТНО"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665991,
+        431
+      ],
+      "sourceText": "Passive Skill",
+      "targetText": "Пассивное умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665991,
+        470
+      ],
+      "sourceText": "Action Skill",
+      "targetText": "Активное умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665991,
+        488
+      ],
+      "sourceText": "Support Skill",
+      "targetText": "Умение поддержки"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665991,
+        506
+      ],
+      "sourceText": "Point Cost: {0}",
+      "targetText": "Требуется очков: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665995,
+        38
+      ],
+      "sourceText": "Unlearned Skill",
+      "targetText": "Умение не изучено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665995,
+        62
+      ],
+      "sourceText": "Soulbound Skill",
+      "targetText": "Умение души"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665995,
+        92
+      ],
+      "sourceText": "Passive Skill",
+      "targetText": "Пассивное умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100665995,
+        120
+      ],
+      "sourceText": "Cannot Attune Here",
+      "targetText": "Здесь нельзя назначить умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666001,
+        119
+      ],
+      "sourceText": "{0} <color=yellow>(lv-{1})</color>",
+      "targetText": "{0} <color=yellow>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666001,
+        217
+      ],
+      "sourceText": "{0} <color=yellow>(lv-{1})</color>",
+      "targetText": "{0} <color=yellow>(ур. {1})</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666001,
+        374
+      ],
+      "sourceText": "...",
+      "targetText": "...",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666001,
+        437
+      ],
+      "sourceText": "Host",
+      "targetText": "Хост"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666001,
+        455
+      ],
+      "sourceText": "{0}ms",
+      "targetText": "{0} мс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666096,
+        159
+      ],
+      "sourceText": "Page ( {0} / 15 )",
+      "targetText": "Страница ( {0} / 15 )"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        71
+      ],
+      "sourceText": "Singleplayer",
+      "targetText": "Одиночная игра"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        89
+      ],
+      "sourceText": "Join Game",
+      "targetText": "Присоединиться к игре"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        124
+      ],
+      "sourceText": "Host Game (Public)",
+      "targetText": "Создать открытое лобби"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        160
+      ],
+      "sourceText": "Host Game (Friends)",
+      "targetText": "Создать лобби для друзей"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        196
+      ],
+      "sourceText": "Host Game (Private)",
+      "targetText": "Создать закрытое лобби"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666097,
+        220
+      ],
+      "sourceText": "Lobby Connect",
+      "targetText": "Подключение к лобби"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666108,
+        30
+      ],
+      "sourceText": "File {0}",
+      "targetText": "Файл {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666115,
+        23
+      ],
+      "sourceText": "Create Character",
+      "targetText": "Создать персонажа"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666115,
+        41
+      ],
+      "sourceText": "Select Character",
+      "targetText": "Выбрать персонажа"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666115,
+        685
+      ],
+      "sourceText": "Enter the correct character name to delete.",
+      "targetText": "Для удаления введи точное имя персонажа."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666148,
+        425
+      ],
+      "sourceText": "Cancelled Lobby Query.",
+      "targetText": "Поиск лобби отменён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666188,
+        1319
+      ],
+      "sourceText": "Settings Profile Saved...",
+      "targetText": "Настройки сохранены…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666207,
+        223
+      ],
+      "sourceText": "Press a key",
+      "targetText": "Нажми клавишу"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666207,
+        325
+      ],
+      "sourceText": "Unbound",
+      "targetText": "Не назначено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666219,
+        261
+      ],
+      "sourceText": " Hz",
+      "targetText": " Гц"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666230,
+        253
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Keep the stock numeric and currency slots. The crownCountNoun binding supplies the Russian form for the actual amount.",
+      "targetArguments": [
+        null,
+        "crownCountNoun"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666230,
+        659
+      ],
+      "sourceText": "Compare Gear [",
+      "targetText": "Сравнить снаряжение ["
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666230,
+        722
+      ],
+      "sourceText": "Compare Gear ",
+      "targetText": "Сравнить снаряжение "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        452
+      ],
+      "sourceText": "Lv-{0}",
+      "targetText": "Ур. {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        586
+      ],
+      "sourceText": "Class: ",
+      "targetText": "Класс: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        935
+      ],
+      "sourceText": "<color=yellow> Lasts for <color=yellow>{0} sec.</color></color>",
+      "targetText": "<color=yellow> Действует <color=yellow>{0} с.</color></color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        1000
+      ],
+      "sourceText": "<color=lime>Equip: ",
+      "targetText": "<color=lime>При экипировке: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        1190
+      ],
+      "sourceText": "<color=lime>Equip: ",
+      "targetText": "<color=lime>При экипировке: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        1283
+      ],
+      "sourceText": "<color=lime>Equip: Increased condition power of {0} by {1}%.</color>",
+      "targetText": "<color=lime>При экипировке: сила эффекта умения «{0}» повышается на {1}%.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        1405
+      ],
+      "sourceText": "<color=lime>Equip: Increased condition duration of {0} by {1}sec.</color>",
+      "targetText": "<color=lime>При экипировке: длительность эффекта умения «{0}» увеличивается на {1} с.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        1604
+      ],
+      "sourceText": "<color=lime>Equip: ",
+      "targetText": "<color=lime>При экипировке: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        2039
+      ],
+      "sourceText": "Helm (Armor)",
+      "targetText": "Шлем (броня)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        2222
+      ],
+      "sourceText": "Chestpiece (Armor)",
+      "targetText": "Нагрудник (броня)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        2405
+      ],
+      "sourceText": "Leggings (Armor)",
+      "targetText": "Поножи (броня)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        2588
+      ],
+      "sourceText": "Cape (Armor)",
+      "targetText": "Плащ (броня)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666231,
+        2766
+      ],
+      "sourceText": "Trinket (Armor)",
+      "targetText": "Аксессуар (броня)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666233,
+        6
+      ],
+      "sourceText": "Mystery Gear",
+      "targetText": "Неизвестное снаряжение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666233,
+        22
+      ],
+      "sourceText": "[Unknown]",
+      "targetText": "[Неизвестно]"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666233,
+        178
+      ],
+      "sourceText": "???",
+      "targetText": "???",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666233,
+        194
+      ],
+      "sourceText": "You can't really see what this is until you buy it.",
+      "targetText": "Узнаешь, что это, после покупки."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666235,
+        110
+      ],
+      "sourceText": "{0} ({1} Weapon)",
+      "targetText": "{0} (параметр урона: {1})",
+      "targetArguments": [
+        "weaponType",
+        "damageType"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666235,
+        314
+      ],
+      "sourceText": "Damage Transmute: {0}",
+      "targetText": "Новая характеристика урона: {0}",
+      "targetArguments": [
+        "damageType"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666235,
+        846
+      ],
+      "sourceText": "<color=#c5e384>({0} - {1})</color> {2}Damage",
+      "targetText": "Урон <color=#c5e384>({0} - {1})</color>{2}",
+      "targetArguments": [
+        null,
+        null,
+        "optionalDamageElement"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666235,
+        893
+      ],
+      "sourceText": "\n<color=grey>({0} - {1}) Base Damage</color>",
+      "targetText": "\n<color=grey>({0} - {1}) базового урона</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666235,
+        949
+      ],
+      "sourceText": "<color=#c5e384>({0} - {1})</color> {2}Damage",
+      "targetText": "Урон <color=#c5e384>({0} - {1})</color>{2}",
+      "targetArguments": [
+        null,
+        null,
+        "optionalDamageElement"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666237,
+        12
+      ],
+      "sourceText": "Shield (Off Hand)",
+      "targetText": "Щит (вторая рука)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        225
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Keep the stock numeric and currency slots. The crownCountNoun binding supplies the Russian form for the actual amount.",
+      "targetArguments": [
+        null,
+        "crownCountNoun"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        274
+      ],
+      "sourceText": "{0} {1} <color=grey>({2} each)</color>",
+      "targetText": "{0} {1} <color=grey>({2} за штуку)</color>",
+      "targetArguments": [
+        null,
+        "crownCountNoun",
+        null
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        376
+      ],
+      "sourceText": "Mystery Item",
+      "targetText": "Неизвестный предмет"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        392
+      ],
+      "sourceText": "[Unknown]",
+      "targetText": "[Неизвестно]"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        558
+      ],
+      "sourceText": "You can't really see what this is until you buy it.",
+      "targetText": "Узнаешь, что это, после покупки."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        767
+      ],
+      "sourceText": "<color=lime>",
+      "targetText": "<color=lime>",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        795
+      ],
+      "sourceText": "Recovers {0} Health.",
+      "targetText": "Восстанавливает {0} здоровья."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        877
+      ],
+      "sourceText": "Recovers {0} Mana.",
+      "targetText": "Восстанавливает {0} маны."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        959
+      ],
+      "sourceText": "Recovers {0} Stamina.",
+      "targetText": "Восстанавливает {0} выносливости."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        1041
+      ],
+      "sourceText": "Gain {0} Experience on use.",
+      "targetText": "Даёт {0} опыта при использовании."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        1409
+      ],
+      "sourceText": "[{0}]",
+      "targetText": "[{0}]",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        1489
+      ],
+      "sourceText": "Consumable",
+      "targetText": "Расходник"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666240,
+        1506
+      ],
+      "sourceText": "Trade Item",
+      "targetText": "Предмет для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        136
+      ],
+      "sourceText": "Passive Skill",
+      "targetText": "Пассивное умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        175
+      ],
+      "sourceText": "Action Skill",
+      "targetText": "Активное умение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        193
+      ],
+      "sourceText": "Support Skill",
+      "targetText": "Умение поддержки"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        254
+      ],
+      "sourceText": "{0} Skill",
+      "targetText": "Параметр умения: {0}",
+      "targetArguments": [
+        "damageType"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        701
+      ],
+      "sourceText": "{0} Mana",
+      "targetText": "Мана: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        743
+      ],
+      "sourceText": "{0} Health",
+      "targetText": "Здоровье: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        785
+      ],
+      "sourceText": "{0} Stamina",
+      "targetText": "Выносливость: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        850
+      ],
+      "sourceText": "{0} {1}",
+      "targetText": "{0} {1}",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        992
+      ],
+      "sourceText": "Instant Cast",
+      "targetText": "Мгновенное применение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        1010
+      ],
+      "sourceText": "{0} sec Cast",
+      "targetText": "Время применения: {0} с"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666244,
+        1052
+      ],
+      "sourceText": "{0} sec Cooldown",
+      "targetText": "Перезарядка: {0} с"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666246,
+        382
+      ],
+      "sourceText": " <color=yellow>Cancels on hit.</color>",
+      "targetText": " <color=yellow>Полученный удар снимает эффект.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666379,
+        64
+      ],
+      "sourceText": "Already Using This Dye",
+      "targetText": "Этот краситель уже используется"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666391,
+        18
+      ],
+      "sourceText": "Can only use in Safe Zone",
+      "targetText": "Можно использовать только в безопасной зоне"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666391,
+        113
+      ],
+      "sourceText": "Class Required - ",
+      "targetText": "Требуется класс: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666391,
+        163
+      ],
+      "sourceText": "Already assigned to a Subclass",
+      "targetText": "Подкласс уже выбран"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666402,
+        32
+      ],
+      "sourceText": "Cannot Equip - Low Level",
+      "targetText": "Нельзя надеть: недостаточный уровень"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666402,
+        123
+      ],
+      "sourceText": "Cannot Equip - Invalid Class",
+      "targetText": "Нельзя надеть: неподходящий класс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        93
+      ],
+      "sourceText": "Busy",
+      "targetText": "Сейчас нельзя"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        168
+      ],
+      "sourceText": "Requires ",
+      "targetText": "Нужен ресурс профессии «",
+      "followingDisplayArgument": "profession"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        184
+      ],
+      "sourceText": " Node",
+      "targetText": "»"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        222
+      ],
+      "sourceText": "Submerged",
+      "targetText": "Под водой недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        371
+      ],
+      "sourceText": "Requires Lv-{0} {1}",
+      "targetText": "Требуется ур. {0} профессии «{1}»",
+      "targetArguments": [
+        null,
+        "profession"
+      ]
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666415,
+        441
+      ],
+      "sourceText": "Empty Node",
+      "targetText": "Ресурс исчерпан"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666419,
+        14
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666424,
+        59
+      ],
+      "sourceText": "Already Learned Skill",
+      "targetText": "Умение уже изучено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666424,
+        147
+      ],
+      "sourceText": "Already Learned Skill",
+      "targetText": "Умение уже изучено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        73
+      ],
+      "sourceText": "At Max health",
+      "targetText": "Здоровье уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        139
+      ],
+      "sourceText": "At Max mana",
+      "targetText": "Мана уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        205
+      ],
+      "sourceText": "At Max stamina",
+      "targetText": "Выносливость уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        281
+      ],
+      "sourceText": "At max health and mana",
+      "targetText": "Здоровье и мана уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        333
+      ],
+      "sourceText": "At max level",
+      "targetText": "Достигнут максимальный уровень"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        448
+      ],
+      "sourceText": "Has stronger condition",
+      "targetText": "Уже действует более сильный эффект"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        557
+      ],
+      "sourceText": "No Skill Points Spent",
+      "targetText": "Очки умений не потрачены"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666430,
+        642
+      ],
+      "sourceText": "No Attribute Points Spent",
+      "targetText": "Очки характеристик не потрачены"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666452,
+        19
+      ],
+      "sourceText": "Stopped hosting ",
+      "targetText": "Хостинг остановлен: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666454,
+        19
+      ],
+      "sourceText": "Disconnected.",
+      "targetText": "Соединение прервано."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666459,
+        20
+      ],
+      "sourceText": " successfully hosted!",
+      "targetText": " — лобби успешно открыто!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666467,
+        9
+      ],
+      "sourceText": "<color=yellow>Disabled #Global Chat Channel.</color>",
+      "targetText": "<color=yellow>Канал #Общий отключён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666467,
+        22
+      ],
+      "sourceText": "<color=yellow>Enabled #Global Chat Channel.</color>",
+      "targetText": "<color=yellow>Канал #Общий включён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666468,
+        9
+      ],
+      "sourceText": "<color=#B2EC5D>Disabled #Party Chat Channel.</color>",
+      "targetText": "<color=#B2EC5D>Канал #Группа отключён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666468,
+        22
+      ],
+      "sourceText": "<color=#B2EC5D>Enabled #Party Chat Channel.</color>",
+      "targetText": "<color=#B2EC5D>Канал #Группа включён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666469,
+        9
+      ],
+      "sourceText": "<color=#FF8A90>Disabled #Zone Chat Channel.</color>",
+      "targetText": "<color=#FF8A90>Канал #Зона отключён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666469,
+        22
+      ],
+      "sourceText": "<color=#FF8A90>Enabled #Zone Chat Channel.</color>",
+      "targetText": "<color=#FF8A90>Канал #Зона включён.</color>"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666481,
+        115
+      ],
+      "sourceText": "\n<color=#a7fc00>Welcome to ATLYSS (version: ",
+      "targetText": "\n<color=#a7fc00>Добро пожаловать в ATLYSS (версия: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666483,
+        455
+      ],
+      "sourceText": "Global chat is disabled.",
+      "targetText": "Общий чат отключён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666483,
+        475
+      ],
+      "sourceText": "Party chat is disabled.",
+      "targetText": "Чат группы отключён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666483,
+        495
+      ],
+      "sourceText": "Zone chat is disabled.",
+      "targetText": "Чат зоны отключён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666491,
+        390
+      ],
+      "sourceText": "Enter text... (/g, /p, /z)",
+      "targetText": "Введи текст… (/g, /p, /z)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666491,
+        713
+      ],
+      "sourceText": "#Global Chat... (>/g, /p, /z)",
+      "targetText": "#Общий чат… (>/g, /p, /z)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666491,
+        807
+      ],
+      "sourceText": "#Party Chat... (/g, >/p, /z)",
+      "targetText": "#Чат группы… (/g, >/p, /z)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666491,
+        919
+      ],
+      "sourceText": "#Zone Chat... (/g, /p, >/z)",
+      "targetText": "#Чат зоны… (/g, /p, >/z)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666563,
+        42
+      ],
+      "sourceText": "kicked connection ID {0} - no version key sent.",
+      "targetText": "Подключение с ID {0} отклонено: ключ версии не передан."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666563,
+        139
+      ],
+      "sourceText": "kicked connection ID {0} - banned.",
+      "targetText": "Подключение с ID {0} отклонено: игрок заблокирован."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666563,
+        326
+      ],
+      "sourceText": "kicked connection ID {0} - incorrect password.",
+      "targetText": "Подключение с ID {0} отклонено: неверный пароль."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        27
+      ],
+      "sourceText": "' is invalid command.",
+      "targetText": "' — неизвестная команда."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        38
+      ],
+      "sourceText": "Invalid output.",
+      "targetText": "Недопустимое значение."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        57
+      ],
+      "sourceText": "Commands: \n/shutdown - shuts down the server. Add a number output to apply a countdown. (ex: /shutdown 5)\n/cancelsd - cancels an ongoing server shutdown counter. Must have a countdown going.\n/starthost - initalizes the server. Server instance must be shut down to initalize.\n/kick - kicks a _gamepadIsDetected client. Must have a output of the connection ID number. (ex: /kick 2)\n/ban - same as kick, but also bans the client's address from connecting to the server. (ex: /ban 2)\n/clearbanlist - clears the list of bans saved in your host settings profile.\n/clients - displays all clients that are _gamepadIsDetected to the server with Connnection IDs.\n/maplist - displays all loaded map instances on the server.\n/clear - clears console log.",
+      "targetText": "Команды: \n/shutdown — выключает сервер. Укажи число, чтобы запустить обратный отсчёт (например, /shutdown 5).\n/cancelsd — отменяет запущенный отсчёт до выключения сервера.\n/starthost — запускает сервер. Перед этим сервер должен быть выключен.\n/kick — отключает игрока. Укажи ID подключения (например, /kick 2).\n/ban — отключает игрока и блокирует его адрес (например, /ban 2).\n/clearbanlist — очищает список блокировок в настройках хоста.\n/clients — показывает подключённых игроков и их ID.\n/maplist — показывает все загруженные экземпляры локаций.\n/clear — очищает журнал консоли."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        122
+      ],
+      "sourceText": "Server already undergoing shutdown phase.",
+      "targetText": "Сервер уже выключается."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        172
+      ],
+      "sourceText": "Server is not undergoing a shutdown.",
+      "targetText": "Выключение сервера ещё не началось."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        233
+      ],
+      "sourceText": "Server is already running.",
+      "targetText": "Сервер уже запущен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        333
+      ],
+      "sourceText": "There are no _gamepadIsDetected clients.",
+      "targetText": "Нет подключённых игроков."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        414
+      ],
+      "sourceText": "Cannot kick the host!",
+      "targetText": "Нельзя отключить хоста!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        457
+      ],
+      "sourceText": "connectionID {0} does not exist.",
+      "targetText": "Подключение с ID {0} не существует."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        586
+      ],
+      "sourceText": "There are no _gamepadIsDetected clients.",
+      "targetText": "Нет подключённых игроков."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        667
+      ],
+      "sourceText": "Cannot ban the host!",
+      "targetText": "Нельзя заблокировать хоста!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        710
+      ],
+      "sourceText": "connectionID {0} does not exist.",
+      "targetText": "Подключение с ID {0} не существует."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        798
+      ],
+      "sourceText": "There are no banned clients on the list.",
+      "targetText": "В списке блокировок никого нет."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        851
+      ],
+      "sourceText": "There are no _gamepadIsDetected clients.",
+      "targetText": "Нет подключённых игроков."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        868
+      ],
+      "sourceText": "{0} _gamepadIsDetected clients found.",
+      "targetText": "Подключённых игроков: {0}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        1029
+      ],
+      "sourceText": "There are no loaded map instances.",
+      "targetText": "Нет загруженных экземпляров локаций."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666593,
+        1046
+      ],
+      "sourceText": "{0} map instances found.",
+      "targetText": "Найдено экземпляров локаций: {0}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666594,
+        31
+      ],
+      "sourceText": "Cleared banlist.",
+      "targetText": "Список блокировок очищен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666595,
+        130
+      ],
+      "sourceText": "Banned connectionID {0}.",
+      "targetText": "Заблокировано подключение с ID {0}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666596,
+        52
+      ],
+      "sourceText": "Kicked connectionID {0}.",
+      "targetText": "Отключено подключение с ID {0}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666606,
+        102
+      ],
+      "sourceText": "{0} [Pattern: {1}]",
+      "targetText": "{0} [Схема: {1}]"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666611,
+        0
+      ],
+      "sourceText": "Connecting",
+      "targetText": "Подключение"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666611,
+        69
+      ],
+      "sourceText": "[connID: {0}] {1} {2}",
+      "targetText": "[connID: {0}] {1} {2}",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666618,
+        41
+      ],
+      "sourceText": "Cannot kick the host!",
+      "targetText": "Нельзя отключить хоста!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666619,
+        41
+      ],
+      "sourceText": "Cannot ban the host!",
+      "targetText": "Нельзя заблокировать хоста!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        55
+      ],
+      "sourceText": "Password: ",
+      "targetText": "Пароль: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        89
+      ],
+      "sourceText": "No password",
+      "targetText": "Без пароля"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        123
+      ],
+      "sourceText": "Friend Lobby (Invite Only)",
+      "targetText": "Лобби для друзей (по приглашению)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        151
+      ],
+      "sourceText": "Steamworks Lobby",
+      "targetText": "Лобби Steamworks"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        169
+      ],
+      "sourceText": "Port: {0} (TCP)",
+      "targetText": "Порт: {0} (TCP)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666621,
+        211
+      ],
+      "sourceText": "Connections: {0} / {1}",
+      "targetText": "Подключения: {0} / {1}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666625,
+        13
+      ],
+      "sourceText": "Steam Lobby (",
+      "targetText": "Лобби Steam ("
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666625,
+        29
+      ],
+      "sourceText": ") Initialized...",
+      "targetText": ") запущено…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666625,
+        45
+      ],
+      "sourceText": "Type '/help' for listing of console commands.",
+      "targetText": "Введи '/help', чтобы увидеть список команд консоли."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666628,
+        51
+      ],
+      "sourceText": "'<' and '>' are not allowed in server messages.",
+      "targetText": "В сообщениях сервера запрещены символы '<' и '>'."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666638,
+        24
+      ],
+      "sourceText": "Untitled Lobby",
+      "targetText": "Лобби без названия"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666638,
+        59
+      ],
+      "sourceText": "Players: ",
+      "targetText": "Игроки: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666638,
+        116
+      ],
+      "sourceText": "Ping: {0}ms",
+      "targetText": "Задержка: {0} мс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666640,
+        5
+      ],
+      "sourceText": "Lobby hidden. Refreshing query...",
+      "targetText": "Лобби скрыто. Обновляю поиск…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666651,
+        26
+      ],
+      "sourceText": "Cleared hidden lobby cache...",
+      "targetText": "Список скрытых лобби очищен…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666652,
+        108
+      ],
+      "sourceText": "Hidden Lobbies: {0}",
+      "targetText": "Скрытые лобби: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666654,
+        27
+      ],
+      "sourceText": "Steam is not Initialized.",
+      "targetText": "Steam не инициализирован."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666654,
+        45
+      ],
+      "sourceText": "Host Lobby",
+      "targetText": "Создать лобби"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666654,
+        93
+      ],
+      "sourceText": "Public lobbies will be advertised for anyone to join.",
+      "targetText": "Открытое лобби видно всем. К нему может подключиться любой игрок."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666654,
+        111
+      ],
+      "sourceText": "Friend lobbies are joinable by invite or from the Steam friends list.",
+      "targetText": "В лобби для друзей можно войти по приглашению или из списка друзей Steam."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666654,
+        129
+      ],
+      "sourceText": "Private lobbies are by invitation from Host only.",
+      "targetText": "В закрытое лобби можно войти только по приглашению хоста."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666656,
+        30
+      ],
+      "sourceText": "Steam is not initialized.",
+      "targetText": "Steam не инициализирован."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666656,
+        285
+      ],
+      "sourceText": "Searching...",
+      "targetText": "Поиск…"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666665,
+        35
+      ],
+      "sourceText": "Input password",
+      "targetText": "Введи пароль"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666677,
+        475
+      ],
+      "sourceText": "Lobby Full",
+      "targetText": "Лобби заполнено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666677,
+        585
+      ],
+      "sourceText": "Passworded",
+      "targetText": "С паролем"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666677,
+        620
+      ],
+      "sourceText": "Join (Friend)",
+      "targetText": "Войти к другу"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666677,
+        664
+      ],
+      "sourceText": "Different Version",
+      "targetText": "Другая версия"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666677,
+        693
+      ],
+      "sourceText": "Invalid",
+      "targetText": "Недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666681,
+        175
+      ],
+      "sourceText": "No lobbies found.",
+      "targetText": "Лобби не найдены."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666700,
+        14
+      ],
+      "sourceText": "Lobby creation failed - {0}",
+      "targetText": "Не удалось создать лобби: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666706,
+        18
+      ],
+      "sourceText": "Currently in-game. Restart to the Main Menu to join a lobby.",
+      "targetText": "Ты уже в игре. Чтобы войти в лобби, вернись в главное меню."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666706,
+        34
+      ],
+      "sourceText": "Lobby queued... Select a character to join!",
+      "targetText": "Вход в лобби поставлен в очередь… Выбери персонажа, чтобы войти!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        99
+      ],
+      "sourceText": "Connection Successful! (CTRL + F12 Cancels)",
+      "targetText": "Подключение установлено! (CTRL + F12 — отмена)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        119
+      ],
+      "sourceText": "Connection Successful! (Back Button Cancels)",
+      "targetText": "Подключение установлено! (Back — отмена)"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        135
+      ],
+      "sourceText": "Cannot join - Lobby no longer exists.",
+      "targetText": "Не удалось войти: лобби больше не существует."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        147
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        159
+      ],
+      "sourceText": "Cannot join - Lobby is full.",
+      "targetText": "Не удалось войти: лобби заполнено."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        171
+      ],
+      "sourceText": "Cannot join - Unexpected error.",
+      "targetText": "Не удалось войти: непредвиденная ошибка."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        183
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        195
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        207
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        219
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        231
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        243
+      ],
+      "sourceText": "Cannot join - Denied.",
+      "targetText": "Не удалось войти: доступ запрещён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666708,
+        255
+      ],
+      "sourceText": "Cannot join - too many join attempts.",
+      "targetText": "Не удалось войти: слишком много попыток подключения."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666710,
+        5
+      ],
+      "sourceText": "Disconnected.",
+      "targetText": "Соединение прервано."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666734,
+        29
+      ],
+      "sourceText": "You are now AFK.",
+      "targetText": "Установлен статус AFK."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666734,
+        47
+      ],
+      "sourceText": "You are no longer AFK.",
+      "targetText": "Статус AFK снят."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666768,
+        117
+      ],
+      "sourceText": " invited you to a party.",
+      "targetText": " приглашает тебя в группу."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666776,
+        81
+      ],
+      "sourceText": "[HOST] ",
+      "targetText": "[HOST] ",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666776,
+        174
+      ],
+      "sourceText": " (AFK)",
+      "targetText": " (AFK)",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666776,
+        672
+      ],
+      "sourceText": "{0}{1} <color=yellow>(Lv-{2})</color>{3}",
+      "targetText": "{0}{1} <color=yellow>(ур. {2})</color>{3}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666776,
+        737
+      ],
+      "sourceText": "{0}{1} <color=yellow>(Lv-{2})</color>{3}",
+      "targetText": "{0}{1} <color=yellow>(ур. {2})</color>{3}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        82
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        108
+      ],
+      "sourceText": "You're Dead",
+      "targetText": "Персонаж погиб"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        128
+      ],
+      "sourceText": "On Cooldown",
+      "targetText": "На перезарядке"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        153
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        178
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        218
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        243
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666885,
+        273
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        83
+      ],
+      "sourceText": "No Skill",
+      "targetText": "Умение не назначено"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        123
+      ],
+      "sourceText": "On Cooldown",
+      "targetText": "На перезарядке"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        239
+      ],
+      "sourceText": "Not Enough Mana",
+      "targetText": "Недостаточно маны"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        277
+      ],
+      "sourceText": "Not Enough Stamina",
+      "targetText": "Недостаточно выносливости"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        315
+      ],
+      "sourceText": "Fizzled",
+      "targetText": "Применение не удалось"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        363
+      ],
+      "sourceText": "Full Health",
+      "targetText": "Здоровье уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        411
+      ],
+      "sourceText": "Full Mana",
+      "targetText": "Мана уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        459
+      ],
+      "sourceText": "Full Stamina",
+      "targetText": "Выносливость уже на максимуме"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        575
+      ],
+      "sourceText": "Not Enough Of Item",
+      "targetText": "Недостаточно предметов"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        608
+      ],
+      "sourceText": "Not Enough Of Item",
+      "targetText": "Недостаточно предметов"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        1054
+      ],
+      "sourceText": "No Shield Equipped",
+      "targetText": "Щит не экипирован"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        1174
+      ],
+      "sourceText": "Shield Unusable",
+      "targetText": "Щит недоступен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        1284
+      ],
+      "sourceText": "Shield Unusable",
+      "targetText": "Щит недоступен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666887,
+        1397
+      ],
+      "sourceText": "Condition Already Active",
+      "targetText": "Эффект уже действует"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666888,
+        53
+      ],
+      "sourceText": "Cannot Recall Here",
+      "targetText": "Здесь нельзя применить Возврат"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100666943,
+        13
+      ],
+      "sourceText": "Interrupted",
+      "targetText": "Прервано"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667001,
+        170
+      ],
+      "sourceText": "You're Dead",
+      "targetText": "Персонаж погиб"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667001,
+        203
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667001,
+        268
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667001,
+        301
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667001,
+        334
+      ],
+      "sourceText": "Not Ready",
+      "targetText": "Пока недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667041,
+        122
+      ],
+      "sourceText": "Fatigued",
+      "targetText": "Усталость"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667115,
+        95
+      ],
+      "sourceText": "Busy",
+      "targetText": "Сейчас нельзя"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667115,
+        428
+      ],
+      "sourceText": "Disarmed",
+      "targetText": "Оружие выбито"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667117,
+        83
+      ],
+      "sourceText": "Equipment Inventory Full",
+      "targetText": "Нет места для снаряжения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667117,
+        149
+      ],
+      "sourceText": "Busy",
+      "targetText": "Сейчас нельзя"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667117,
+        432
+      ],
+      "sourceText": "Disarmed",
+      "targetText": "Оружие выбито"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667117,
+        570
+      ],
+      "sourceText": "Un-equipped ",
+      "targetText": "Снято: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667122,
+        79
+      ],
+      "sourceText": "Not Enough Illusion Stones",
+      "targetText": "Недостаточно камней иллюзий"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667154,
+        203
+      ],
+      "sourceText": "Un-equipped ",
+      "targetText": "Снято: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667154,
+        394
+      ],
+      "sourceText": "Equipped ",
+      "targetText": "Надето: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667166,
+        134
+      ],
+      "sourceText": "REEL",
+      "targetText": "ПОДСЕЧЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667166,
+        151
+      ],
+      "sourceText": "CANCEL",
+      "targetText": "ОТМЕНА"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667167,
+        29
+      ],
+      "sourceText": "REVIVE",
+      "targetText": "ВОСКРЕСИТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667169,
+        29
+      ],
+      "sourceText": "INTERACT",
+      "targetText": "ВЗАИМОДЕЙСТВОВАТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667170,
+        29
+      ],
+      "sourceText": "INTERACT",
+      "targetText": "ВЗАИМОДЕЙСТВОВАТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667171,
+        29
+      ],
+      "sourceText": "HOLD",
+      "targetText": "УДЕРЖИВАТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667175,
+        29
+      ],
+      "sourceText": "INTERACT",
+      "targetText": "ВЗАИМОДЕЙСТВОВАТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667178,
+        47
+      ],
+      "sourceText": "TELEPORT",
+      "targetText": "ПЕРЕМЕСТИТЬСЯ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667179,
+        47
+      ],
+      "sourceText": "TELEPORT",
+      "targetText": "ПЕРЕМЕСТИТЬСЯ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667181,
+        29
+      ],
+      "sourceText": "OPEN",
+      "targetText": "ОТКРЫТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667185,
+        126
+      ],
+      "sourceText": "PICK UP",
+      "targetText": "ПОДОБРАТЬ"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667185,
+        258
+      ],
+      "sourceText": "Not on Quest",
+      "targetText": "Нужное задание не принято"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667235,
+        54
+      ],
+      "sourceText": "Equipment Inventory Full",
+      "targetText": "Нет места для снаряжения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667235,
+        95
+      ],
+      "sourceText": "Equipment Inventory Full",
+      "targetText": "Нет места для снаряжения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667235,
+        226
+      ],
+      "sourceText": "Consumable Inventory Full",
+      "targetText": "Нет места для расходников"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667235,
+        354
+      ],
+      "sourceText": "Trade Item Inventory Full",
+      "targetText": "Нет места для предметов для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667240,
+        225
+      ],
+      "sourceText": "Not enough ",
+      "targetText": "Не хватает ",
+      "followingDisplayArgument": "missingPurchaseCost"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667240,
+        597
+      ],
+      "sourceText": "You got: ",
+      "targetText": "Получено: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667248,
+        157
+      ],
+      "sourceText": "Picked up {0}. (+{1})",
+      "targetText": "Подобрано: {0}. (+{1})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        59
+      ],
+      "sourceText": "Consumable On Cooldown",
+      "targetText": "Расходник на перезарядке"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        107
+      ],
+      "sourceText": "You're Dead",
+      "targetText": "Персонаж погиб"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        144
+      ],
+      "sourceText": "Safe Zone Only",
+      "targetText": "Только в безопасной зоне"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        174
+      ],
+      "sourceText": "Cannot use here",
+      "targetText": "Здесь нельзя использовать"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        209
+      ],
+      "sourceText": "Low Level (Req: Lv-{0})",
+      "targetText": "Недостаточный уровень (нужен ур. {0})"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667249,
+        278
+      ],
+      "sourceText": "Invalid Class",
+      "targetText": "Неподходящий класс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667441,
+        223
+      ],
+      "sourceText": "Got ",
+      "targetText": "Получено: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667449,
+        550
+      ],
+      "sourceText": "Got Away",
+      "targetText": "Рыба сорвалась"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667453,
+        14
+      ],
+      "sourceText": "Unflagged for PvP.",
+      "targetText": "Статус PvP выключен."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667453,
+        87
+      ],
+      "sourceText": "Flagged for PvP.",
+      "targetText": "Статус PvP включён."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667458,
+        150
+      ],
+      "sourceText": "Cannot PvP in Singleplayer Mode",
+      "targetText": "В одиночной игре PvP недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667458,
+        179
+      ],
+      "sourceText": "Cannot PvP Here",
+      "targetText": "Здесь PvP недоступно"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667458,
+        209
+      ],
+      "sourceText": "Cannot toggle PvP in Arena",
+      "targetText": "На арене статус PvP сменить нельзя"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667485,
+        35
+      ],
+      "sourceText": "Quest log full",
+      "targetText": "Журнал заданий заполнен"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667485,
+        60
+      ],
+      "sourceText": "Already on this quest",
+      "targetText": "Это задание уже принято"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667485,
+        129
+      ],
+      "sourceText": "Inventory full to accept quest",
+      "targetText": "Освободи место в инвентаре, чтобы принять задание"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667485,
+        418
+      ],
+      "sourceText": "Retrieved Quest Objective Item: ",
+      "targetText": "Получен предмет задания: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667485,
+        492
+      ],
+      "sourceText": "Accepted Quest: ",
+      "targetText": "Принято задание: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667493,
+        482
+      ],
+      "sourceText": "Equipment Inventory Full",
+      "targetText": "Нет места для снаряжения"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667493,
+        529
+      ],
+      "sourceText": "Consumable Inventory Full",
+      "targetText": "Нет места для расходников"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667493,
+        576
+      ],
+      "sourceText": "Trade Item Inventory Full",
+      "targetText": "Нет места для предметов для обмена"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667495,
+        32
+      ],
+      "sourceText": "Abandoned Quest: ",
+      "targetText": "Отказ от задания: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667497,
+        48
+      ],
+      "sourceText": "Not in a party",
+      "targetText": "Ты не в группе"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667497,
+        93
+      ],
+      "sourceText": "Not the party leader",
+      "targetText": "Ты не лидер группы"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667502,
+        264
+      ],
+      "sourceText": "{0}: ({1} / {2})",
+      "targetText": "{0}: ({1} / {2})",
+      "retentionReason": "Preserve the original status code, number or dynamic placeholder layout."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667506,
+        274
+      ],
+      "sourceText": "Turned in x{0} {1}.",
+      "targetText": "Сдано: x{0} {1}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667508,
+        277
+      ],
+      "sourceText": " Completed!",
+      "targetText": " — выполнено!"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667543,
+        144
+      ],
+      "sourceText": "Sharing ",
+      "targetText": "Передача задания "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667543,
+        166
+      ],
+      "sourceText": " to ",
+      "targetText": " игроку "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667607,
+        80
+      ],
+      "sourceText": "Reset Skill Points.",
+      "targetText": "Очки умений сброшены."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667621,
+        49
+      ],
+      "sourceText": "Already have a Class Assigned",
+      "targetText": "Класс уже выбран"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667621,
+        92
+      ],
+      "sourceText": "Unable to upgrade to {0}. Level Req: {1}",
+      "targetText": "Нельзя выбрать класс {0}. Требуемый уровень: {1}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667621,
+        151
+      ],
+      "sourceText": "Cannot assign Class here",
+      "targetText": "Здесь нельзя выбрать класс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667623,
+        68
+      ],
+      "sourceText": "Already assigned Subclass",
+      "targetText": "Подкласс уже выбран"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667623,
+        106
+      ],
+      "sourceText": "Class Required: ",
+      "targetText": "Требуется класс: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667623,
+        146
+      ],
+      "sourceText": "Class Required - ",
+      "targetText": "Требуется класс: "
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667623,
+        195
+      ],
+      "sourceText": "Level Required - {0}",
+      "targetText": "Требуемый уровень: {0}"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667623,
+        253
+      ],
+      "sourceText": "Cannot assign Class here",
+      "targetText": "Здесь нельзя выбрать класс"
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667679,
+        128
+      ],
+      "sourceText": "Obtained Skill Points. (+{0})",
+      "targetText": "Получено очков умений: +{0}."
+    },
+    {
+      "id": [
+        "managed",
+        "Assembly-CSharp.dll",
+        100667940,
+        479
+      ],
+      "sourceText": "Casted Skill: ",
+      "targetText": "Применено умение: "
+    }
+  ],
+  "displayArguments": {
+    "weaponType": {
+      "binding": "Use the localized _weaponTypeClassTag for the referenced ScriptableWeaponType."
+    },
+    "damageType": {
+      "binding": "Map the DamageType enum only while formatting the tooltip. Expand none of the hidden skill-scale rows. Leave the stat calculation, icon selection and enum values intact.",
+      "targets": {
+        "Strength": "Сила",
+        "Dexterity": "Ловкость",
+        "Mind": "Разум",
+        "Pure": "Чистый урон",
+        "Vitality": "Живучесть"
+      }
+    },
+    "optionalDamageElement": {
+      "binding": "Use the localized element-name overlay for the referenced _combatElement. Omit the entire suffix when the element is absent or is the original _defaultCombatElement.",
+      "targetTemplate": " · {element}"
+    },
+    "profession": {
+      "binding": "Use the profession-name overlay for the referenced ScriptableProfession. Preserve the stock _professionName for Fishing checks, object identity and gameplay conditions."
+    },
+    "race": {
+      "binding": "Use the race-name label for the current saved race key at presentation. The character selection row loads its current slot after the stock emblem lookup, so the display binding must resolve the key from the current record and must not reuse a previous slot reference. Keep the same raw value in the save and network appearance. StatsMenuCell resolves the corresponding overlay from the live appearance key."
+    },
+    "unassignedClass": {
+      "binding": "Use the unassigned-class-name overlay in the exact empty class ID branch. The stock class key and Steam presence remain unchanged."
+    },
+    "classTier": {
+      "binding": "Use the class-tier-name overlay for the selected _playerClassTiers entry. Keep the existing tier index and branch."
+    },
+    "baseClass": {
+      "binding": "Use the class-name overlay for the class resolved by the stock saved _classID. Keep the saved class ID and class lookup unchanged."
+    },
+    "crownCountNoun": {
+      "binding": "Derive the Russian noun from numeric argument 0 in the same display. For the quantity price use the total, not the price per unit. Apply the same case rule in sale and reward UI without changing the stock value, cost or quantity.",
+      "targets": {
+        "one": "крона",
+        "few": "кроны",
+        "many": "крон"
+      },
+      "selection": {
+        "argumentIndex": 0,
+        "rule": "one for remainder 1 modulo 10 except 11 modulo 100, few for 2–4 modulo 10 except 12–14 modulo 100, many otherwise"
+      }
+    },
+    "missingPurchaseCost": {
+      "binding": "Use the branch selected by the original stock purchase routine. For Crowns display the genitive plural. For a special item use its Russian item-name overlay inside the complete genitive phrase. Resolve known items by their protected stock value or object identity.",
+      "targets": {
+        "crowns": "крон",
+        "item": "предмета «{item}»"
+      }
+    }
+  }
+}

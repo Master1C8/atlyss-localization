@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Encantadora)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Portal do Mundo"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Largura"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Nome da raça"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Renovação"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Quantidade"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Comprar item"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"TECLA"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Latência"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Selecionar jogador"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Textura  do corpo"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Quem"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Página ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"0 pessoas na sala"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"retention":"Numeric cooldown on this action slot.","target":"2.5"}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Seleção de missão"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Mente"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Arquivo salvo"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 Coroas"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Raridade]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Nome na Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Recompensas:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Matiz de outros elementos"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 XP"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Largura da cabeça"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Peito"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"retention":"Numeric currency counter sample.","target":"9999"}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Poder de Ataque"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Quantidade"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Saturação"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Crít. mág. %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Corpo"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Braços"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Dividir"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Aguardando o grupo"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Aplicar Pedra do Poder (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Matiz de outros elementos"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Largura"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Digite a mensagem do servidor..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"retention":"Numeric cooldown on this other action slot.","target":"2.5"}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Esquiva"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Você morreu."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"retention":"Proper name of the deep forest.","target":"Everlost"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 jogadores"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Reino da sala"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Encantamento atual: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"retention":"Approved realm name in the selector.","target":"Dualos"}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Página ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Resist. a Natureza"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Depósito de itens"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Usar Lágrima (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Pontos disponíveis"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"retention":"Numeric example for the third cooldown in this packet.","target":"2.5"}
+{"id":["asset","resources.assets",101943,["m_Text"]],"retention":"Numeric unspent points sample.","target":"1"}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"A experiência no multijogador público pode variar de uma sala para outra.\n\nQuem hospeda a sala pode expulsar ou banir jogadores conectados, se necessário. Para isso, abra o Console do anfitrião no menu de pausa e selecione alguém na lista. Os botões de expulsar e banir ficam abaixo da lista. Os IDs de conexão aparecem ao lado dos nomes dos personagens no Console do anfitrião.\n\nVocê também pode silenciar outras pessoas. Abra a aba Quem com [O] (tecla padrão) durante o jogo, selecione alguém na lista e pressione o botão «Silenciar».\n\nDivirta-se!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Portal do Mundo"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Matiz de outros elementos"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"retention":"Count of Illusion Stones with its multiplier.","target":"x999"}
+{"id":["asset","resources.assets",102059,["m_Text"]],"retention":"Numeric example on this action slot.","target":"30"}
+{"id":["asset","resources.assets",102065,["m_Text"]],"retention":"Approved realm name in this option.","target":"Noth"}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Aplicar Pedra da Agilidade (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Nome da loja"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(O Solitário)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Comércio de tinturas)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Excluir personagem"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Informações"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Apelido"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Quantidade"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Equipamento inicial"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Arquivo salvo"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Controle por teclado e mouse"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 Coroas"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Contraste de outros elementos"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Recompensas:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Habilidade de ação"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Condição de uso do consumível"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Digite a senha..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Texto da caixa de diálogo"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Latência"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Página ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Saturação"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Força"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"0 pessoas na sala"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Liberar alma"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Crít. mág. %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Opções"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Entrar"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Nome da raça"}

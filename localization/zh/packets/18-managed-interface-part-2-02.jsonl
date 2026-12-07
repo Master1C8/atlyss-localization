@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"已使用该染料"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"只能在安全区使用"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"所需职业 - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"已选择进阶职业"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"等级不足，无法装备"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"职业不符，无法装备"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"忙碌中"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"需要 "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" 资源点"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"处于水下"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"所需{1}等级：{0} 级"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"资源点已枯竭"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"尚未准备好"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"已学会该技能"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"已学会该技能"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"生命值已满"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"法力已满"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"耐力已满"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"生命值和法力均已满"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"已达最高等级"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"已有更强的同类状态"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"尚未消耗技能点"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"尚未消耗属性点"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"已停止主持 "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"已断开连接。"}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" 已成功开启！"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>已关闭 #全局 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>已开启 #全局 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>已关闭 #队伍 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>已开启 #队伍 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>已关闭 #区域 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>已开启 #区域 聊天频道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>欢迎来到 ATLYSS (版本： "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"全局聊天已关闭。"}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"队伍聊天已关闭。"}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"区域聊天已关闭。"}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"输入文字……（/g, /p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#全局 聊天……（>/g, /p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#队伍 聊天……（/g, >/p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#区域 聊天……（/g, /p, >/z）"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"已踢出连接 ID {0}，原因：未发送版本密钥。"}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"已踢出连接 ID {0}，原因：已被封禁。"}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"已踢出连接 ID {0}，原因：密码错误。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' 是无效命令。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"参数无效。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"命令列表： \n/shutdown - 关闭服务器。可加数字参数设置倒计时。（例如：/shutdown 5）\n/cancelsd - 取消正在进行的服务器关闭倒计时。必须已有倒计时。\n/starthost - 启动服务器。服务器实例必须处于关闭状态。\n/kick - 踢出一个 _gamepadIsDetected 客户端。必须提供连接 ID 数字作为参数。（例如：/kick 2）\n/ban - 与踢出相同，并禁止该客户端地址连接服务器。（例如：/ban 2）\n/clearbanlist - 清除房主配置中保存的封禁名单。\n/clients - 列出与服务器相连的所有 _gamepadIsDetected 客户端及其连接 ID。\n/maplist - 列出服务器中已加载的所有地图实例。\n/clear - 清空控制台日志。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"服务器已进入关闭流程。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"服务器当前没有在关闭。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"服务器已在运行。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"没有 _gamepadIsDetected 客户端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"无法踢出房主！"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"连接 ID {0} 不存在。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"没有 _gamepadIsDetected 客户端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"无法封禁房主！"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"连接 ID {0} 不存在。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"封禁名单中没有客户端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"没有 _gamepadIsDetected 客户端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"找到 {0} 个 _gamepadIsDetected 客户端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"没有已加载的地图实例。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"找到 {0} 个地图实例。"}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"已清除封禁名单。"}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"已封禁连接 ID {0}。"}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"已踢出连接 ID {0}。"}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [布局：{1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"正在连接"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Keep the exact connection identifier label and three display fields."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"无法踢出房主！"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"无法封禁房主！"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"密码： "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"无密码"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"好友大厅（仅限邀请）"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Steamworks 大厅"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"端口：{0}（TCP）"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"连接数：{0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Steam 大厅（"}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":"）已初始化……"}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"输入 '/help' 查看控制台命令列表。"}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"服务器消息中不得使用 '<' 和 '>'。"}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"未命名大厅"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"玩家： "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"延迟：{0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"大厅已隐藏，正在重新查询……"}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"已清除隐藏大厅缓存……"}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"已隐藏的大厅：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam 尚未初始化。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"创建大厅"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"公开大厅会在大厅列表中显示，任何人都能加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"好友大厅可通过邀请或 Steam 好友列表加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"私密大厅仅限房主邀请加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam 尚未初始化。"}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"正在搜索……"}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"输入密码"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"大厅已满"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"需要密码"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"加入（好友）"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"版本不同"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"无效"}

@@ -1,0 +1,39 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100665855, 153], "target": "最大"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 485], "target": "ネットワークが初期化されていません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 501], "target": "-", "retention": "Empty field in the player list."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 517], "target": "-", "retention": "Empty field in the player details."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 533], "target": "-", "retention": "Empty field in the lobby details."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 616], "target": "プレイヤー {0} / {1}人"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 74], "target": "ミュート解除： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 233], "target": "ミュート： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 63], "target": "パーティーリーダーのみ実行できます"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 98], "target": "プレイヤーが見つかりません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 137], "target": "相手はすでにパーティーに参加しています"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665890, 22], "target": "パーティーに参加していません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 22], "target": "パーティーに参加していません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 65], "target": "パーティーリーダーのみ実行できます"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 94], "target": "プレイヤーが選択されていません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 131], "target": "プレイヤーが見つかりません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 170], "target": "相手は同じパーティーに参加していません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 31], "target": "パーティーに参加していません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 59], "target": "クールダウン中"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 120], "target": "一覧を更新"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 158], "target": "プレイヤーをミュート／解除"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 196], "target": "パーティーに招待"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 234], "target": "リーダーを交代"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 272], "target": "リーダーのもとへ転移"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 310], "target": "パーティーから離脱"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 18], "target": "ロビーのホスト"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 46], "target": "通信遅延：{0}ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 57], "target": "{0} (PvE)", "retention": "PvE mode uses its established abbreviation in the player list."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 95], "target": "{0} (PvP)", "retention": "PvP mode uses its established abbreviation in the player list."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 133], "target": "{0} (交流)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 171], "target": "{0} (RP)", "retention": "Roleplay mode uses its stock RP abbreviation."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 60], "target": "パーティーに参加していません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 89], "target": "クールダウン中"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 119], "target": "ダンジョンにいる間は転移できません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 160], "target": "パーティーリーダーが見つかりません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 195], "target": "現在のパーティーリーダーです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 240], "target": "同じマップインスタンスにいます"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 270], "target": "リーダーは読み込み中です"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 356], "target": "導入クエストを完了してください"}

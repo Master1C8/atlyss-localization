@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv.{0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"最大"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"未割り当て"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Displayed abbreviation for the left Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Displayed abbreviation for the right Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Displayed abbreviation for the left Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Displayed abbreviation for the right Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"上"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"下"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"左"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"右"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Stock key label for the BackQuote binding."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Stock display abbreviation for the keypad Enter binding."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Printed name of the controller button."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Printed name of the controller button."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Stock display abbreviation for pressing the left stick."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Stock display abbreviation for pressing the right stick."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"接続がタイムアウトしました。"}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"小さき者よ、まだ終わりではありません…"}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"砕けたこの世界には、あなたの助けが必要なのです。"}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"どうか、その魂と力を貸してください…"}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"インスタンス "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" を読み込みました。"}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" に誰もいないため、インスタンスを解除します。"}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"ダンジョンの鍵を手に入れました。"}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"ダンジョンの鍵が消えていく…"}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"キャラクターファイルを削除しました…"}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"プロフィールエラー ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":")。バックアップのセーブファイルを使用します。"}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"プロフィールエラー ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":")。バックアップのセーブファイルが見つからず、ファイルを削除しました。"}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"ここは採集地点です。採集には消費アイテムの道具が必要です。道具は商人から購入できます。"}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"状態効果を受けました： "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"状態効果を受け直しました： "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"状態効果が解除されました： "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"ワールドポータルの転移の標に同調しました。"}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>転移の標： "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" に同調しました！</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"スキル未割り当て"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"ここではスキルの割り当てを解除できません"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Empty action-bar key indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Empty alternate action-bar key indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Empty action-slot label."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Action-bar special marker composed by the caller."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>ATLYSSへようこそ (バージョン： "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"アンジェラの涙を使う (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"ミス"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     ガード崩壊"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   ガード"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"クリティカル！"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"ミス"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"吸収"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"パリィ"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"無効"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   ガード"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} 経験値"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Common frame rate abbreviation with a required trailing line break."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0}ms","retention":"Latency display keeps the stock PING label and unit."}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Display joins the two existing values with a space."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"構成"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(Lv.{2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"経験値 {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"最大"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- {0}エリア -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"…"}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"アイテム未割り当て"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"アイテム切れ"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Empty world portal list label."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"ダンジョンに入る (Lv.{0}～{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"ダンジョンに入る (Lv.{0}～{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"ダンジョンに入る (Lv.{0}～{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"筋力に変成 (無料)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"筋力に変成 (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"器用さに変成 (無料)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"器用さに変成 (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"流転の石を使う (無料)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"精神に変成 (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"付呪をやり直す"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"アイテムを付呪"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"このアイテムには付呪されていません"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"付呪できません"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"このアイテムは付呪できません"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Assembles the formatted quantity and display label at the call site."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Displays available and required counts followed by the item label."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"付呪できません"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"付呪するアイテムを入れてください"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"武器を変成できません"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"剛力の石が足りません"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"敏捷の石が足りません"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"流転の石が足りません"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"変成完了： "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" の参照能力値が筋力になりました！"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"変成完了： "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" の参照能力値が器用さになりました！"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"変成完了： "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" の参照能力値が精神になりました！"}

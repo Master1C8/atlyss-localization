@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Ito na ang Ginagamit na Pangkulay"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Sa Ligtas na Lugar Lang Magagamit"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Kinakailangang Klase - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"May Nakatalagang Pangalawang Klase Na"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Hindi Maisuot - Masyadong Mababa ang Antas"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Hindi Maisuot - Maling Klase"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"May Ginagawa Pa"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Kailangan ng "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" na Mapagkukunan"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Nakalubog"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Kailangan ng Antas-{0} sa {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Ubos na ang Mapagkukunan"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Natutuhan Na ang Kasanayan"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Natutuhan Na ang Kasanayan"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Sagad na ang Buhay"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Sagad na ang Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Sagad na ang Tibay"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Sagad na ang Buhay at Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Sagad na ang Antas"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"May mas malakas nang epekto"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Wala pang Nagagamit na Punto ng Kasanayan"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Wala pang Nagagamit na Punto ng Katangian"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Tinigil ang pag-host sa "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Naputol ang koneksiyon."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" ay naka-host na!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Pinatay ang chat na #Pangkalahatan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Binuksan ang chat na #Pangkalahatan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Pinatay ang chat na #Pangkat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Binuksan ang chat na #Pangkat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Pinatay ang chat na #Lugar.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Binuksan ang chat na #Lugar.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Maligayang pagdating sa ATLYSS (bersiyon: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Naka-off ang pangkalahatang chat."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Naka-off ang chat ng pangkat."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Naka-off ang chat ng lugar."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Mag-type rito... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Chat na #Pangkalahatan... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Chat na #Pangkat... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Chat na #Lugar... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"pinaalis ang connection ID {0} - walang ipinadalang key ng bersiyon."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"pinaalis ang connection ID {0} - naka-ban."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"pinaalis ang connection ID {0} - mali ang password."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' ay di-wastong command."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Di-wastong argumento."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Mga Command: \n/shutdown - pinatitigil ang server. Maglagay ng numero para magbilang pababa. (hal. /shutdown 5)\n/cancelsd - kinakansela ang kasalukuyang bilang pababa bago itigil ang server. Kailangang may nagaganap na bilang pababa.\n/starthost - pinapagana ang server. Kailangang nakatigil ang instance ng server bago ito paganahin.\n/kick - pinapaalis ang isang _gamepadIsDetected client. Kailangang ilagay ang numero ng connection ID. (hal. /kick 2)\n/ban - gaya ng kick, pero hinaharang din ang address ng client para hindi ito makakonekta sa server. (hal. /ban 2)\n/clearbanlist - binubura ang listahan ng mga ban na naka-save sa profile ng host settings.\n/clients - ipinapakita ang lahat ng client na _gamepadIsDetected sa server, kasama ang mga connection ID.\n/maplist - ipinapakita ang lahat ng instance ng mapa na naka-load sa server.\n/clear - binubura ang log ng console."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Pinatitigil na ang server."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Walang nagaganap na pagpapatigil sa server."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Tumatakbo na ang server."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Walang _gamepadIsDetected na client."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Hindi puwedeng paalisin ang host!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"Walang connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Walang _gamepadIsDetected na client."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Hindi puwedeng i-ban ang host!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"Walang connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Walang naka-ban na client sa listahan."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Walang _gamepadIsDetected na client."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"May {0} na natagpuang _gamepadIsDetected client."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Walang naka-load na instance ng mapa."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"May {0} na natagpuang instance ng mapa."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Nabura na ang listahan ng mga ban."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Na-ban ang connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Pinaalis ang connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Padron: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Kumokonekta"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Raw connection label and layout around the three values remain readable for console operators."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Hindi puwedeng paalisin ang host!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Hindi puwedeng i-ban ang host!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Password: ","retention":"Standard host console field label and its join space."}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Walang password"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Lobby ng Kaibigan (Sa Imbitasyon Lang)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Lobby ng Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Port: {0} (TCP)","retention":"Standard port and TCP labels with the stock value placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Mga Koneksiyon: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Lobby ng Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") ay handa na..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"I-type ang '/help' para makita ang listahan ng mga command sa console."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Bawal ang '<' at '>' sa mga mensahe ng server."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Lobby na Walang Pangalan"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Mga Kalaro: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Ping: {0}ms","retention":"Standard latency label and exact millisecond format."}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Itinago ang lobby. Nire-refresh ang paghahanap..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Nabura ang cache ng mga nakatagong lobby..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Mga Nakatagong Lobby: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Hindi pa handa ang Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Mag-host ng Lobby"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Ipapakita ang mga pampublikong lobby para makasali ang sinuman."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Makakasali sa mga lobby ng kaibigan sa pamamagitan ng imbitasyon o sa listahan ng mga kaibigan sa Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Makakasali lang sa mga pribadong lobby kung inimbitahan ng host."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Hindi pa handa ang Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Naghahanap..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Ilagay ang password"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Puno ang Lobby"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"May Password"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Sumali (Kaibigan)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Ibang Bersiyon"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Di-wasto"}

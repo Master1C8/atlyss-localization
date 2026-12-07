@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"هیچ لابی‌ای پیدا نشد."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"ساخت لابی ناموفق بود - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"الان در بازی هستید. برای پیوستن به لابی، دوباره از منوی اصلی وارد شوید."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"لابی در صف است... برای پیوستن شخصیتی را انتخاب کنید!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"اتصال برقرار شد! (CTRL + F12 برای لغو)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"اتصال برقرار شد! (دکمهٔ Back برای لغو)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"پیوستن ممکن نیست - لابی دیگر وجود ندارد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"پیوستن ممکن نیست - لابی پر است."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"پیوستن ممکن نیست - خطای پیش‌بینی‌نشده."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"پیوستن ممکن نیست - درخواست رد شد."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"پیوستن ممکن نیست - دفعات تلاش بیش از حد مجاز است."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"اتصال قطع شد."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"حالا در وضعیت AFK هستید."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"دیگر در وضعیت AFK نیستید."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" شما را به گروه دعوت کرد."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Stock host nameplate marker with separating space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Stock away status marker and leading separator."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Stock format for tag, player name, colored level, and away status."}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Stock format for tag, player name, colored level, and away status."}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"مرده‌اید"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"هنوز در حال بازیابی است"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"بدون مهارت"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"هنوز در حال بازیابی است"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"مانا کافی نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"بنیه کافی نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"اجرا ناکام ماند"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"سلامتی پر است"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"مانا پر است"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"بنیه پر است"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"تعداد این قلم کافی نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"تعداد این قلم کافی نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"سپری مجهز نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"سپر قابل استفاده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"سپر قابل استفاده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"این وضعیت از قبل فعال است"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"اینجا نمی‌توان از بازگشت استفاده کرد"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"اجرا قطع شد"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"مرده‌اید"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"آماده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"خسته"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"مشغول"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"خلع سلاح شده"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"کیف تجهیزات پر است"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"مشغول"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"خلع سلاح شده"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"از تجهیزات خارج کردید: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"سنگ توهم کافی نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"از تجهیزات خارج کردید: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"مجهز کردید: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"جمع کردن نخ"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"لغو"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"احیا"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"تعامل"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"تعامل"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"نگه دارید"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"تعامل"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"انتقال"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"انتقال"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"باز کردن"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"برداشتن"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"این مأموریت فعال نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"کیف تجهیزات پر است"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"کیف تجهیزات پر است"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"کیف مصرفی‌ها پر است"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"کیف اقلام مبادله‌ای پر است"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"موجودی ناکافی: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"دریافت کردید: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"{0} را برداشتید. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"مصرفی هنوز در حال بازیابی است"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"مرده‌اید"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"فقط در منطقهٔ امن"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"اینجا قابل استفاده نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"سطح پایین (لازم: Lv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"رده مناسب نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"به دست آوردید: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"گریخت"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"وضعیت PvP غیرفعال شد."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"وضعیت PvP فعال شد."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"PvP در حالت تک‌نفره ممکن نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"اینجا PvP ممکن نیست"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"در میدان نبرد نمی‌توان وضعیت PvP را عوض کرد"}

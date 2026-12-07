@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 103974, ["m_text"]], "target": "Enok", "retention": "Character name kept by the glossary."}
+{"id": ["asset", "resources.assets", 103979, ["m_Text"]], "target": "Toni ya Rangi"}
+{"id": ["asset", "resources.assets", 104015, ["m_Text"]], "target": "999", "retention": "Stock current health value."}
+{"id": ["asset", "resources.assets", 104022, ["m_Text"]], "target": "Ondoa"}
+{"id": ["asset", "resources.assets", 104034, ["m_Text"]], "target": "Nenosiri la Chumba cha Umma"}
+{"id": ["asset", "resources.assets", 104035, ["m_Text"]], "target": "Uteuzi wa Mhusika"}
+{"id": ["asset", "resources.assets", 104036, ["m_Text"]], "target": "Alama Ambazo Hujatumia"}
+{"id": ["asset", "resources.assets", 104049, ["m_Text"]], "target": "KITUFE"}
+{"id": ["asset", "resources.assets", 104124, ["m_Text"]], "target": "Rangi"}
+{"id": ["asset", "resources.assets", 104128, ["m_Text"]], "target": "Ukinzani dhidi ya Moto"}
+{"id": ["asset", "resources.assets", 104130, ["m_Text"]], "target": "Sifa"}
+{"id": ["asset", "resources.assets", 104153, ["m_Text"]], "target": "Nafasi Tupu"}
+{"id": ["asset", "resources.assets", 104183, ["m_Text"]], "target": "*Ukithibitisha, dirisha hili halitatokea tena."}
+{"id": ["asset", "resources.assets", 104191, ["m_Text"]], "target": "Noth", "retention": "Official lobby realm name kept by the glossary."}
+{"id": ["asset", "resources.assets", 104195, ["m_Text"]], "target": "Maelezo ya Stadi"}
+{"id": ["asset", "resources.assets", 104203, ["m_text"]], "target": "(Mfanyabiashara)"}
+{"id": ["asset", "resources.assets", 104208, ["m_Text"]], "target": "Mwangaza wa Mwili"}
+{"id": ["asset", "resources.assets", 104211, ["m_Text"]], "target": "Sifa"}
+{"id": ["asset", "resources.assets", 104216, ["m_Text"]], "target": "Mipangilio"}
+{"id": ["asset", "resources.assets", 104258, ["m_Text"]], "target": "Chagua Jukumu."}
+{"id": ["asset", "resources.assets", 104267, ["m_Text"]], "target": "Jina la Ramani"}
+{"id": ["asset", "resources.assets", 104275, ["m_Text"]], "target": "Vifaa"}
+{"id": ["asset", "resources.assets", 104288, ["m_Text"]], "target": "Jina la Mahali kwenye Ramani"}
+{"id": ["asset", "resources.assets", 104299, ["m_Text"]], "target": "Kumbuka kuwa mawasiliano katika mchezo wa umma wa mtandaoni yanaweza kutofautiana kati ya vyumba.\n\nUkiwa mwenyeji, unaweza kuwaondoa au kuwapiga marufuku wachezaji waliounganishwa ikihitajika. Fungua Kiweko cha Mwenyeji kwenye menyu ya Escape, kisha chagua mchezaji katika orodha. Chini ya orodha kuna vitufe vya kuwaondoa au kuwapiga marufuku wachezaji. Vitambulisho vya miunganisho huonekana kando ya majina ya wahusika wao katika Kiweko cha Mwenyeji.\n\nUnaweza pia kuwanyamazisha wachezaji wengine. Ukiwa mchezoni, fungua kichupo cha Wachezaji kwa [O] (kitufe chaguomsingi), angazia mchezaji katika orodha kisha ubonyeze kitufe cha \"Nyamazisha\".\n\nFurahia mchezo!"}
+{"id": ["asset", "resources.assets", 104300, ["m_Text"]], "target": "Uteuzi wa Jukumu"}
+{"id": ["asset", "resources.assets", 104315, ["m_Text"]], "target": "Maelezo ya Stadi"}
+{"id": ["asset", "resources.assets", 104344, ["m_Text"]], "target": "Ukolezi wa Rangi ya Mwili"}
+{"id": ["asset", "resources.assets", 104365, ["m_Text"]], "target": "Unathibitisha kuchagua kila kitu kwa nasibu?"}
+{"id": ["asset", "resources.assets", 104381, ["m_Text"]], "target": "Wachezaji"}
+{"id": ["asset", "resources.assets", 104386, ["m_Text"]], "target": "Mahali kwenye Ramani"}
+{"id": ["asset", "resources.assets", 104417, ["m_Text"]], "target": "Vingine"}
+{"id": ["asset", "resources.assets", 104431, ["m_Text"]], "target": "00", "retention": "Stock quick item quantity and zero padding."}
+{"id": ["asset", "resources.assets", 104468, ["m_Text"]], "target": "Everlost", "retention": "Proper place name as used in the stock scene."}
+{"id": ["asset", "resources.assets", 104471, ["m_Text"]], "target": "Andika jina la mhusika ili kuthibitisha."}
+{"id": ["asset", "resources.assets", 104474, ["m_Text"]], "target": "Chagua Mchezaji"}
+{"id": ["asset", "resources.assets", 104475, ["m_Text"]], "target": "Maelezo ya Kitu"}
+{"id": ["asset", "resources.assets", 104476, ["m_Text"]], "target": "Loodia", "retention": "Official lobby realm name kept by the glossary."}
+{"id": ["asset", "resources.assets", 104486, ["m_Text"]], "target": "Mwangaza wa Mwili"}
+{"id": ["asset", "resources.assets", 104493, ["m_Text"]], "target": "Thamani"}
+{"id": ["asset", "resources.assets", 104498, ["m_Text"]], "target": "Kubali"}
+{"id": ["asset", "resources.assets", 104501, ["m_Text"]], "target": "Ukolezi wa Rangi"}
+{"id": ["asset", "resources.assets", 104526, ["m_Text"]], "target": "P", "retention": "Stock stat window input key."}
+{"id": ["asset", "resources.assets", 104538, ["m_Text"]], "target": "Dualos", "retention": "Official lobby realm name kept by the glossary."}
+{"id": ["asset", "resources.assets", 104545, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Ya Umma"}
+{"id": ["asset", "resources.assets", 104545, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Marafiki"}
+{"id": ["asset", "resources.assets", 104545, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Ya Faragha"}
+{"id": ["asset", "resources.assets", 104557, ["m_Text"]], "target": "+0000", "retention": "Stock signed critical display and format."}
+{"id": ["asset", "resources.assets", 104572, ["m_Text"]], "target": "Jiunge na Kikundi"}
+{"id": ["asset", "resources.assets", 104603, ["m_Text"]], "target": "Alama Zilizopo"}
+{"id": ["asset", "resources.assets", 104607, ["m_Text"]], "target": "Idadi"}
+{"id": ["asset", "resources.assets", 104626, ["m_Text"]], "target": "Lebo ya Kitufe"}
+{"id": ["asset", "resources.assets", 104646, ["m_Text"]], "target": "Vingine"}
+{"id": ["asset", "resources.assets", 104654, ["m_Text"]], "target": "30", "retention": "Stock action slot cooldown value."}
+{"id": ["asset", "resources.assets", 104691, ["m_Text"]], "target": "Uteuzi wa Mhusika"}
+{"id": ["asset", "resources.assets", 104696, ["m_Text"]], "target": "Akisi Mwili"}
+{"id": ["asset", "resources.assets", 104704, ["m_Text"]], "target": "Jina"}
+{"id": ["asset", "resources.assets", 104713, ["m_Text"]], "target": "[Uadimu wa Kitu]"}
+{"id": ["asset", "resources.assets", 104716, ["m_Text"]], "target": "Jina la Mahali kwenye Ramani"}
+{"id": ["asset", "resources.assets", 104724, ["m_Text"]], "target": "Uhai wa Juu"}
+{"id": ["asset", "resources.assets", 104728, ["m_text"]], "target": "@LeboYaJinaLaMchezaji"}
+{"id": ["asset", "resources.assets", 104743, ["m_Text"]], "target": "2", "retention": "Stock item quantity display value."}
+{"id": ["asset", "resources.assets", 104744, ["m_Text"]], "target": "Ukolezi wa Rangi ya Mwili"}
+{"id": ["asset", "resources.assets", 104768, ["m_Text"]], "target": "Stadi ya Awali"}
+{"id": ["asset", "resources.assets", 104799, ["m_Text"]], "target": "Rangi"}
+{"id": ["asset", "resources.assets", 104811, ["m_Text"]], "target": "Andika jina la mhusika ili kuthibitisha."}
+{"id": ["asset", "resources.assets", 104815, ["m_Text"]], "target": "Vaa au Shika"}
+{"id": ["asset", "resources.assets", 104819, ["m_Text"]], "target": "Usafishaji"}
+{"id": ["asset", "resources.assets", 104827, ["m_Text"]], "target": "Nunua Kitu"}
+{"id": ["asset", "resources.assets", 104860, ["m_Text"]], "target": "Kazi"}
+{"id": ["asset", "resources.assets", 104871, ["m_Text"]], "target": "Vifaa vya Kuanzia"}
+{"id": ["asset", "resources.assets", 104941, ["m_Text"]], "target": "I", "retention": "Stock Roman numeral for the main loadout."}
+{"id": ["asset", "resources.assets", 104946, ["m_Text"]], "target": "Nguvu"}
+{"id": ["asset", "resources.assets", 104971, ["m_Text"]], "target": "00", "retention": "Stock quick item quantity and zero padding."}
+{"id": ["asset", "resources.assets", 104977, ["m_Text"]], "target": "Jina la Jukumu"}
+{"id": ["asset", "resources.assets", 104996, ["m_Text"]], "target": "Chagua Jukumu."}
+{"id": ["asset", "resources.assets", 104997, ["m_Text"]], "target": "Kitu cha Jukumu 0/5"}
+{"id": ["asset", "resources.assets", 105020, ["m_Text"]], "target": "Vingine"}
+{"id": ["asset", "resources.assets", 105027, ["m_Text"]], "target": "Alama Zilizopo"}
+{"id": ["asset", "resources.assets", 105029, ["m_Text"]], "target": "Daraja Linalohitajika"}
+{"id": ["asset", "resources.assets", 105066, ["m_text"]], "target": "Ruka", "retention": "Character name kept by the glossary."}
+{"id": ["asset", "resources.assets", 105102, ["m_Text"]], "target": "Thamani"}
+{"id": ["asset", "resources.assets", 105103, ["m_Text"]], "target": "Mwangaza wa Nywele"}
+{"id": ["asset", "resources.assets", 105109, ["m_Text"]], "target": "Uhai wa Juu"}
+{"id": ["asset", "resources.assets", 105119, ["m_Text"]], "target": "Vingine"}
+{"id": ["asset", "resources.assets", 105134, ["m_Text"]], "target": "+0000", "retention": "Stock signed magic critical display and format."}
+{"id": ["asset", "resources.assets", 105139, ["m_Text"]], "target": "KITUFE"}
+{"id": ["asset", "resources.assets", 105149, ["m_Text"]], "target": "Kifua"}
+{"id": ["asset", "resources.assets", 105158, ["m_Text"]], "target": "Hifadhi na Uondoke kwenye Mchezo?"}
+{"id": ["asset", "resources.assets", 105163, ["m_Text"]], "target": "Chagua Chaguo"}
+{"id": ["asset", "resources.assets", 105213, ["m_Text"]], "target": "Kinga"}
+{"id": ["asset", "resources.assets", 105220, ["m_Text"]], "target": "12 AM", "retention": "Stock in-game clock value and notation."}
+{"id": ["asset", "resources.assets", 105226, ["m_Text"]], "target": "Mwili"}
+{"id": ["asset", "resources.assets", 105264, ["m_Text"]], "target": "Tumbo"}
+{"id": ["asset", "resources.assets", 105269, ["m_Text"]], "target": "Toni ya Rangi ya Mwili"}
+{"id": ["asset", "resources.assets", 105276, ["m_Text"]], "target": "Kubadili Mwonekano"}

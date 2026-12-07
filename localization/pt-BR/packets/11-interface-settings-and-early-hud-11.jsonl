@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"retention":"Health action slot sample.","target":"12"}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"retention":"Initial magic critical number.","target":"0"}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Esquerda"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Esquerda"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"retention":"Maximum mana sample value.","target":"99"}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Bate-papo"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Filtragem de texturas"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"retention":"Initial Mind number.","target":"0"}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Posição X da câmera"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Posição X da câmera"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"retention":"Party quest count with parentheses.","target":"(0)"}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Volume da voz\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"retention":"Health sample on this separate slot.","target":"12"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Controle"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Controle"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Ocultar interface do jogo"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Ocultar interface do jogo"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Exibir etiqueta [HOST] no personagem anfitrião"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"retention":"Current mana numeric example.","target":"99"}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Registro do jogo"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"retention":"Numeric ammunition count for this slot.","target":"12"}
+{"id":["asset","resources.assets",100508,["m_Text"]],"retention":"Initial Dexterity value.","target":"0"}
+{"id":["asset","resources.assets",100509,["m_Text"]],"retention":"Numeric range sample.","target":"0"}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Pós-processamento"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Voltar"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"retention":"Initial critical rate value.","target":"0"}
+{"id":["asset","resources.assets",100739,["m_Text"]],"retention":"Initial generic numerical UI display.","target":"0"}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"retention":"Initial defense count.","target":"0"}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Sensibilidade da câmera"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Selecionar opção"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Selecionar opção"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"retention":"Initial magic defense count.","target":"0"}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Esquema do controle"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Esquema do controle"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"retention":"Attribute point notification sample.","target":"99"}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Voltar"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"retention":"Numeric ammunition count example.","target":"12"}
+{"id":["asset","resources.assets",100931,["m_Text"]],"retention":"Initial maximum mana value.","target":"0"}
+{"id":["asset","resources.assets",100992,["m_Text"]],"retention":"Nature resistance example.","target":"99"}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Fixar alvo"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"Em janela"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Tela cheia (sem bordas)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Tela cheia"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"Em janela"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Tela cheia (sem bordas)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Tela cheia"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Campo de visão"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Campo de visão"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"Aba Atributos"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"retention":"Initial maximum stamina number.","target":"0"}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Exibir nome do seu personagem"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Abrir menu de abas"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Abrir menu de abas"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"Ocultar ícones acima dos NPCs"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"Ocultar ícones acima dos NPCs"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"retention":"Fire resistance sample.","target":"99"}
+{"id":["asset","resources.assets",101219,["m_Text"]],"retention":"Ammunition sample on this action slot.","target":"12"}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"Ativar tremor de tela"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"Ativar tremor de tela"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Jogo"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Jogo"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"retention":"Vertical camera setting example.","target":"5"}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Retorno\nAtalho de item"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"retention":"Numeric stamina amount in this action slot.","target":"12"}
+{"id":["asset","resources.assets",101366,["m_Text"]],"retention":"Numeric mana amount in this action slot.","target":"12"}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Ocultar acompanhamento de missões"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Ocultar acompanhamento de missões"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Redefinir atalhos"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Redefinir atalhos"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Nome da classe"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"retention":"Earth resistance numeric example.","target":"99"}
+{"id":["asset","resources.assets",101499,["m_Text"]],"retention":"Initial movement speed value.","target":"0"}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Atalhos de consumíveis"}

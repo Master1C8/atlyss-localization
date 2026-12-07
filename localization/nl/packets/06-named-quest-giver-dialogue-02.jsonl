@@ -1,0 +1,56 @@
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Gegroet, reiziger..."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Ik ben Zuula, voormalig priesteres van het Heiligdom, van lang voor de Versplintering."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Hoor mijn smeekbede aan..."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Ik ben nauwelijks nog in leven. De gewijde grond van deze kapel voorkomt dat de waanzin me verteert."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "Als je mijn zaak wilt steunen, mijn zorgen wilt verlichten en de ondoden uit hun gevangenschap wilt verlossen, heb ik een paar taken voor je om het kwaad daarbinnen te bedwingen."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "Wil je me helpen?"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "Een andere keer."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 1, "_selectionCaption"]], "target": "Heb je opdrachten?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Ben je gekomen om de vrede in deze kapel te bewaren?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Er is zo veel te doen en zo weinig tijd..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "De catacomben moeten gezuiverd worden..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Nog niet."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Heb je opdrachten?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "Zo moe..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "Ik heb een paar taken voor je..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "Ooit zullen we allemaal rust vinden..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "Er komt gauw een einde aan de tirannie..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 0]], "target": "Ik weet dat je deze taak aankunt, reiziger."}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 1]], "target": "We zullen de doden voorgoed hun rust teruggeven."}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 2]], "target": "Voor jou is de tijd... gekomen om een einde te maken aan zijn vloek..."}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 3]], "target": "Je kunt dit..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 0]], "target": "Weer een dag vrede, voor ons allemaal..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 1]], "target": "De kapel is veilig, al is het maar voor even..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 2]], "target": "Ik zal nooit vergeten wat je voor ons hebt gedaan..."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Wie ben je en wat kom je doen?"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "...Ik begrijp het. Je komt uit een andere wereld."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Luister, ik heb weinig tijd voor beleefdheden. Zoals je misschien weet, wemelt het hier van de monsters."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Die ‘mechazwijnen’ waren ooit mijn broeders. Nu zijn het moordmachines, gedreven door bloeddorst."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "Je hebt Enok vast ontmoet, toch? Hij weet wat er van deze plek is geworden. Ik heb veel van hem geleerd."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "Als je me wilt helpen, kunnen we dit verdoemde oord samen bedwingen. Ik kan het niet aanzien dat dit kwaad mijn koninkrijk in zijn greep heeft."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Ben je klaar om een eind te maken aan de kwelling van mijn vrienden?"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Mijn vrienden roepen om je hulp, reiziger. Maak een eind aan hun lijden."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Wat er ook voor nodig is, we heroveren dit fort."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Wat is dit voor plek?"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Ik zal je helpen."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "Ik heb misschien iets in gedachten."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "Achter de poort daar ligt Fort Bularr."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 1, "_dialogInput"]], "target": "Het was een bloeiend koninkrijk van ons volk. Kort voor de Versplintering verscheen er een boosaardige heks."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 2, "_dialogInput"]], "target": "Met duistere magie verrichtte de heks gruweldaden zoals we nog nooit hadden meegemaakt."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 3, "_dialogInput"]], "target": "Voor ik het wist, stonden mijn kameraden om me heen, veranderd in woeste, beestachtige monsters met enorme wapens op hun kop."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 4, "_dialogInput"]], "target": "Gelukkig ben ik aan haar klauwen ontkomen. Ik hield me schuil terwijl ze mijn broeders onder handen nam."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 5, "_dialogInput"]], "target": "Waarschijnlijk ben ik de enige die gespaard is gebleven. Maar heel misschien is er nog een Boarus ergens daarbuiten."}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 6, "_dialogInput"]], "target": "Ik wil vooral deze plek zuiveren en zorgen dat er niet te veel van die wezens rondlopen. Zodat zij rust kunnen vinden."}
+{"id": ["asset", "resources.assets", 89339, ["_shopkeepResponses", 0]], "target": "Bedankt!"}
+{"id": ["asset", "resources.assets", 89339, ["_shopkeepRejections", 0]], "target": "Ik koop niets in."}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 0]], "target": "Pas goed op jezelf."}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 1]], "target": "Het wordt zwaar, dus bereid je voor."}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 2]], "target": "Moge de kracht van Enok je de overwinning brengen."}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 0]], "target": "Doe Enok de groeten en bedank hem dat hij iemand met jouw talent heeft gestuurd om me in deze strijd bij te staan."}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 1]], "target": "Dank je, reiziger. Vannacht kan ik wat geruster slapen."}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 2]], "target": "De Boarus danken je voor je diensten."}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 3]], "target": "Je hebt mijn diepste dank."}

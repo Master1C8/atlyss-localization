@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Od portalu bije zła moc! Żaden z dotychczas napotkanych portali tak nie wyglądał."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jakie jest twoje przeznaczenie?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Jakie jest twoje przeznaczenie?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Witaj, zagubiona duszo."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"W tym świecie wiele jeszcze czeka na odkrycie, lecz na razie nie można się do tego zbliżyć."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Dopóki nie odnajdziesz strażników, przynieś mi bon doświadczenia, a cię wynagrodzę."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Masz bon doświadczenia? Jeśli tak, mogę otworzyć przed tobą nową drogę..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Niech Niebiański wieloryb obdarzy cię szczęściem..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Nie mogę przyjąć tej oferty."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Nooo...! A kogo my tu mamy...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ktoś nowy z odległego świata?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...A to ci dopiero! No, w to mi graj!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Mam na imię Ruka, a w górnictwie nie mam sobie równych!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Mój dom też był w innej krainie, DAALEKO stąd. Ale! Udało mi się tu odnaleźć i teraz pokażę, co potrafię!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Pokażesz rudzie, kto tu rządzi, złotko?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Zadania rzemieślnicze?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Masz coś na sprzedaż?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Jak wydobywać rudę?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hejka! Potrzebujesz moich usług?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Miło cię widzieć! Pomóc ci w czymś?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Na kopanie każdy dzień jest dobry!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hej, hej! Czas coś wytworzyć?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jak wydobywać rudę?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Zadania rzemieślnicze?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Pohandlujmy!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Dobra, oto lista, listeczka!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Pohandlujmy!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Nooo, u mnie kupisz kilofy w takiej cenie, jakiej nie znajdziesz nigdzie indziej!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Jak masz sztabki, możemy zrobić wyposażenie!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Och! Chętnie pohandluję!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Zadania rzemieślnicze?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Ach! To właściwie bułka z masłem!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Najpierw potrzebujesz kilofa. Kupisz go u mnie. U mnie dostaniesz większy rabat na kilofy!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Gdy masz kilof, znajdź złoże rudy! Powinno błyskać i migotać."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Podejdź do tego złoża i użyj kilofa! Zaczniesz w nie stukać. Pamiętaj, że kilof zużywa się przy użyciu!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Zwróć też uwagę na poziom złoża! Im wyższy poziom twojego górnictwa w porównaniu z poziomem złoża, tym mniej dostaniesz doświadczenia."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Będziesz kopać, aż w złożu nie zostanie ani trochę rudy. Bez obaw, po jakimś czasie te uparciuchy się odnawiają!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...I o to chodzi! Ciekawe? Nudne? Mnie się podoba!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Coś jeszcze, złotko?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Zadania rzemieślnicze?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Pohandlujmy!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Ekstra! Dzięki, złotko!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Niezły interes, biorę!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Dzięki, dzięki!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Niiie, nie wezmę."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Zrobimy to!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Dasz radę!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Możesz uznać to za załatwione!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"No dobra! Fajnie, fajniutko!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Witaj, dobra duszo..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Chcesz pohandlować? (Oby było coś do jedzenia, przymieram głodem...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Innym razem."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Pewnie, pohandlujmy."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Witaj, dobra duszo. Chcesz pohandlować?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Pohandlujmy!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Dobra, co tu mamy w menu?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Właściwie chyba mam dla ciebie zadanie."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Pohandlujmy."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Hm, wielkie dzięki!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Dobry interes."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Mmm, mhm.","retention":"Craig's humming and brief assent are the same natural written interjections in Polish."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Nie mogę tego przyjąć."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Tego nie szukam, wybacz."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"No dobrze, powodzenia."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Życzę ci dużo szczęścia."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Świetnie..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Fajnie, dzięki."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hej, dobra duszo, masz ochotę połowić ryby?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Mam na imię Torta. Mam wszystko, czego trzeba do łowienia."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Cokolwiek złowisz, przynieś do mnie, a się wymienimy! No i co ty na to, dobra duszo?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Pohandluję."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Piękny dzień na ryby, co?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Masz wędkę, dobra duszo?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Weź coś do picia i chodźmy na ryby!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Każdy dzień jest dobry. Złych nie ma."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Chce się łowić?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Pohandluję."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Oto mój towar!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"U mnie dostaniesz niezły rabat na wędki!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Miło słyszeć! Mam towar."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Masz coś ciekawego z połowu?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Dzięki za interes, dobra duszo!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Dziękuję!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Umowa to umowa!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Miło było, dobra duszo."}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Wybacz, tego nie przyjmę."}

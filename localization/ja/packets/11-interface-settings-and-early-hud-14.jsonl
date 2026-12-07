@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 104531, ["m_Text"]], "target": "22", "retention": "Default numeric player level in this display."}
+{"id": ["asset", "resources.assets", 104534, ["m_Text"]], "target": "カメラをズームアウト\nアイテムクイックスロット"}
+{"id": ["asset", "resources.assets", 104558, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 104561, ["m_Text"]], "target": "99", "retention": "Default maximum health number."}
+{"id": ["asset", "resources.assets", 104585, ["m_Text"]], "target": "II", "retention": "Roman numeral displayed on this slot label."}
+{"id": ["asset", "resources.assets", 104653, ["m_Text"]], "target": "アナログスティックを検出"}
+{"id": ["asset", "resources.assets", 104708, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 104764, ["m_Text"]], "target": "明るさ"}
+{"id": ["asset", "resources.assets", 104784, ["m_Text"]], "target": "ウィンドウ"}
+{"id": ["asset", "resources.assets", 104785, ["m_Text"]], "target": "ウィンドウ"}
+{"id": ["asset", "resources.assets", 104805, ["m_Text"]], "target": "0", "retention": "Default numeric strength."}
+{"id": ["asset", "resources.assets", 104867, ["m_Text"]], "target": "右"}
+{"id": ["asset", "resources.assets", 104868, ["m_Text"]], "target": "右"}
+{"id": ["asset", "resources.assets", 104870, ["m_Text"]], "target": "12", "retention": "Default mana quantity in this action slot."}
+{"id": ["asset", "resources.assets", 104956, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 104957, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 104972, ["m_Text"]], "target": "ゲーム音量"}
+{"id": ["asset", "resources.assets", 105085, ["m_Text"]], "target": "スキル構成切替\nスキルスロット"}
+{"id": ["asset", "resources.assets", 105086, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105087, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105107, ["m_Text"]], "target": "12", "retention": "Default stamina quantity in this action slot."}
+{"id": ["asset", "resources.assets", 105164, ["m_Text"]], "target": "カメラをリセット"}
+{"id": ["asset", "resources.assets", 105223, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 105236, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105237, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105274, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 105275, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 105291, ["m_Text"]], "target": "環境音の音量\n"}
+{"id": ["asset", "resources.assets", 105292, ["m_Text"]], "target": "環境音の音量\n"}
+{"id": ["asset", "resources.assets", 105318, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105361, ["m_Text"]], "target": "攻撃（長押し）\nUI選択 +"}
+{"id": ["asset", "resources.assets", 105393, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 105402, ["m_Text"]], "target": "タブメニュー"}
+{"id": ["asset", "resources.assets", 105403, ["m_Text"]], "target": "画面"}
+{"id": ["asset", "resources.assets", 105404, ["m_Text"]], "target": "画面"}
+{"id": ["asset", "resources.assets", 105456, ["m_Text"]], "target": "決定 / ジャンプ"}
+{"id": ["asset", "resources.assets", 105461, ["m_Text"]], "target": "ジャンプ"}
+{"id": ["asset", "resources.assets", 105484, ["m_Text"]], "target": "12", "retention": "Default stamina quantity in this action slot."}
+{"id": ["asset", "resources.assets", 105499, ["m_Text"]], "target": "99", "retention": "Default current-level number in the player display."}
+{"id": ["asset", "resources.assets", 105593, ["m_Options", "m_Options", 1, "m_Text"]], "target": "遠い"}
+{"id": ["asset", "resources.assets", 105594, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 105595, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 105611, ["m_Text"]], "target": "明るさ"}
+{"id": ["asset", "resources.assets", 105621, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 105628, ["m_Text"]], "target": "フレームレート表示を非表示 <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "resources.assets", 105661, ["m_Text"]], "target": "99", "retention": "Default current health number."}
+{"id": ["asset", "resources.assets", 105670, ["m_Text"]], "target": "垂直同期"}
+{"id": ["asset", "resources.assets", 105671, ["m_Text"]], "target": "垂直同期"}
+{"id": ["asset", "resources.assets", 105673, ["m_Text"]], "target": "敵が四散する演出を無効にする"}
+{"id": ["asset", "resources.assets", 105674, ["m_Text"]], "target": "敵が四散する演出を無効にする"}
+{"id": ["asset", "resources.assets", 105698, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105699, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 105767, ["m_Text"]], "target": "キャンセル / ダッシュ\nスキルスロット"}
+{"id": ["asset", "resources.assets", 105768, ["m_Text"]], "target": "キャンセル / ダッシュ\nスキルスロット"}
+{"id": ["asset", "resources.assets", 105773, ["m_Text"]], "target": "12", "retention": "Default health quantity in this action slot."}
+{"id": ["asset", "resources.assets", 105774, ["m_Text"]], "target": "ホストコンソール"}
+{"id": ["asset", "resources.assets", 105876, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "resources.assets", 105932, ["m_Text"]], "target": "カメラ操作"}
+{"id": ["asset", "resources.assets", 105939, ["m_Text"]], "target": "0", "retention": "Default numeric health counter."}
+{"id": ["asset", "resources.assets", 105949, ["m_Text"]], "target": "尻尾"}
+{"id": ["asset", "resources.assets", 105999, ["m_Text"]], "target": "UIの音量"}
+{"id": ["asset", "resources.assets", 106012, ["m_Text"]], "target": "12", "retention": "Default stamina quantity in this action slot."}
+{"id": ["asset", "resources.assets", 106029, ["m_Text"]], "target": "描画距離"}
+{"id": ["asset", "resources.assets", 106078, ["m_Text"]], "target": "クエストタブ"}
+{"id": ["asset", "resources.assets", 106086, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 106089, ["m_Text"]], "target": "下着を非表示"}
+{"id": ["asset", "resources.assets", 106090, ["m_Text"]], "target": "下着を非表示"}
+{"id": ["asset", "resources.assets", 106091, ["m_Text"]], "target": "全体の音量"}
+{"id": ["asset", "resources.assets", 106124, ["m_Text"]], "target": "0", "retention": "Default numeric health counter."}
+{"id": ["asset", "resources.assets", 106132, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 106138, ["m_Text"]], "target": "武器をしまう / 構える"}
+{"id": ["asset", "resources.assets", 106139, ["m_Text"]], "target": "武器をしまう / 構える"}
+{"id": ["asset", "resources.assets", 106170, ["m_Text"]], "target": "アクションスロットに再使用までの時間を表示"}
+{"id": ["asset", "resources.assets", 106171, ["m_Text"]], "target": "アクションスロットに再使用までの時間を表示"}
+{"id": ["asset", "resources.assets", 106277, ["m_Text"]], "target": "0", "retention": "Default numeric maximum health."}
+{"id": ["asset", "resources.assets", 106281, ["m_Text"]], "target": "クイックスロット1"}
+{"id": ["asset", "resources.assets", 106346, ["m_Text"]], "target": "（ホスト時）Unicodeを許可"}
+{"id": ["asset", "resources.assets", 106347, ["m_Text"]], "target": "（ホスト時）Unicodeを許可"}
+{"id": ["asset", "resources.assets", 106378, ["m_Text"]], "target": "リセット"}
+{"id": ["asset", "resources.assets", 106415, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 106435, ["m_Text"]], "target": "帰還"}
+{"id": ["asset", "resources.assets", 106436, ["m_Text"]], "target": "帰還"}
+{"id": ["asset", "resources.assets", 106465, ["m_Text"]], "target": "スキルスロット1"}
+{"id": ["asset", "resources.assets", 106466, ["m_Text"]], "target": "スキルスロット1"}
+{"id": ["asset", "resources.assets", 106585, ["m_Text"]], "target": "入力方式"}
+{"id": ["asset", "resources.assets", 106590, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 106606, ["m_Text"]], "target": "99", "retention": "Default numeric target level."}
+{"id": ["asset", "resources.assets", 106609, ["m_Text"]], "target": "※公開ロビーは一覧に表示され、誰でも参加できます。"}
+{"id": ["asset", "resources.assets", 106622, ["m_Text"]], "target": "22", "retention": "Default numeric player level in this display."}
+{"id": ["asset", "resources.assets", 106655, ["m_Text"]], "target": "ATLYSSのロビー"}
+{"id": ["asset", "resources.assets", 106660, ["m_Text"]], "target": "グローバルネームタグを表示 <color=cyan>(@XX)</color>"}
+{"id": ["asset", "resources.assets", 106864, ["m_Text"]], "target": "変更"}
+{"id": ["asset", "resources.assets", 106886, ["m_Text"]], "target": "カメラの滑らかさ"}
+{"id": ["asset", "resources.assets", 106900, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 106901, ["m_Text"]], "target": "キー割り当て"}

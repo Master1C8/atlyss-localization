@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"इस द्वार से कोई दुष्ट शक्ति उमड़ रही है! आज तक ऐसा कोई द्वार देखने में नहीं आया होगा।"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"भाग्य कहाँ ले जाएगा?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"रद्द करें"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"भाग्य कहाँ ले जाएगा?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"रद्द करें"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"नमस्कार, भटकी आत्मा।"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"इस दुनिया में अभी बहुत कुछ देखना बाक़ी है, लेकिन फ़िलहाल वहाँ पहुँचना मुमकिन नहीं।"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"जब तक संरक्षकों का पता नहीं चलता, मुझे एक अनुभव-पत्र दें और मुझसे इनाम पाएँ।"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"विदा।"}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"क्या आपके पास अनुभव-पत्र है? हो तो मैं आपको एक नई राह दिखा सकती हूँ..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"विदा।"}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"आकाशी व्हेल आपकी क़िस्मत सँवारे..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"मुझे यह भेंट स्वीकार नहीं।"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"अरे वाह...! यहाँ कौन है...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"क्या दूर किसी और दुनिया से यहाँ पहली बार आना हुआ है?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...अच्छा, ऐसी बात है! वाह, ये तो ख़ूब रही!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"मैं रुका! खनन में मेरा जवाब नहीं!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"तुम्हारी तरह मेरा घर भी कहीं और था, यहाँ से बहुत दूर। पर! अब यहाँ मेरे पैर जम गए हैं और अपना हुनर दिखाने का वक़्त आ गया है!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"अयस्क पर अपनी धाक जमाने का दम है, दोस्त?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"कारीगरी के अभियान?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"कुछ बेचने को है?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"खनन कैसे करें?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"अरे, नमस्ते! मेरे लायक़ कोई काम?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"मिलकर अच्छा लगा! कुछ मदद चाहिए?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"खनन के लिए हर दिन बढ़िया है!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"अरे अरे! कुछ बनाने का वक़्त आ गया?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"खनन कैसे करें?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"कारीगरी के अभियान?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"चलो, सौदा करें!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"ठीक है, ये रही तुम्हारी लिस्ट-विस्ट!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"चलो, सौदा करें!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"देखो भई, मेरी गैंतियों का दाम और कहीं नहीं मिलेगा!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"अयस्क की सिल्लियाँ हों तो हम कुछ साज-सामान बना सकते हैं!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"ओह! सौदा करने का मन है!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"कारीगरी के अभियान?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"अरे! ये तो बड़ा ही आसान है!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"पहले एक गैंती चाहिए। मुझसे ख़रीद लो-- मेरे यहाँ ज़्यादा छूट है!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"गैंती हाथ आ जाए तो अयस्क का भंडार ढूँढ़ो! वहाँ झिलमिलाती चमक दिखेगी।"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"बस उस भंडार के पास जाओ और गैंती चलाओ! फिर धड़ाधड़ चोट पड़ने लगेगी। याद रहे, गैंती इस्तेमाल से ख़र्च होती है!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"भंडार का स्तर भी देखना! तुम्हारे खनन का स्तर भंडार से जितना ज़्यादा होगा, अनुभव उतना कम मिलेगा।"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"खनन तब तक चलेगा जब तक भंडार का सारा अयस्क निकल न जाए। फ़िक्र छोड़ो, थोड़ी देर में फिर अयस्क भर जाएगा!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...और बस इतना ही! मज़ेदार? बोरिंग? मुझे तो बढ़िया लगता है!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"और कुछ, दोस्त?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"कारीगरी के अभियान?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"चलो, सौदा करें!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"बढ़िया! शुक्रिया, दोस्त!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"बुरा सौदा नहीं, मंज़ूर है!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"बहुत-बहुत शुक्रिया!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"नाऽ, ये मंज़ूर नहीं।"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"हम कर लेंगे!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"ये तुम्हारे बस की बात है!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"समझ लो काम हो गया!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"वाह! बढ़िया, बढ़िया!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"नमस्ते, मेरे दोस्त..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"सौदे में दिलचस्पी है? (काश कुछ खाने को हो, भूख से जान निकल रही है...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर कभी।"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"कोई अभियान है?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"ज़रूर, सौदा करें।"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"नमस्ते, मेरे दोस्त। सौदा करें?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"कोई अभियान है?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"चलो, सौदा करें!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"अच्छा, आज खाने को क्या है?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"कोई अभियान है?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"वैसे एक काम है मेरे मन में।"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"चलो, सौदा करें।"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"हूँ, बहुत शुक्रिया!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"अच्छा सौदा।"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"म्म्म, हम्म।"}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"ये सौदा नहीं हो पाएगा।"}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"दिलचस्पी नहीं है, माफ़ करना।"}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"ठीक है, क़िस्मत साथ दे।"}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"तुम्हें ढेरों शुभकामनाएँ।"}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"लाजवाब..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"बढ़िया, शुक्रिया।"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"अरे दोस्त, मछली पकड़ने का मन है?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"नाम है टॉर्टा। मछली पकड़ने का सारा सामान मेरे पास है।"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"जो भी मछलियाँ हाथ आएँ, मेरे पास ले आना, हम सौदा करेंगे! तो क्या ख़याल है, दोस्त?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"सौदा मंज़ूर है।"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"मछली पकड़ने के लिए बढ़िया दिन है, है ना?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"मछली पकड़ने की छड़ी है तुम्हारे पास, दोस्त?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"कुछ पीने को ले लो और चलो मछली पकड़ें!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"हर दिन अच्छा है, कोई दिन बुरा नहीं।"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"मछली पकड़ने की तलब लगी है?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"सौदा मंज़ूर है।"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"ये देखो, मेरे पास क्या-क्या है!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"मछली पकड़ने की छड़ियों पर बढ़िया छूट है!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"सुनकर अच्छा लगा! माल मेरे पास है।"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"कुछ बढ़िया हाथ आया?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"फिर मिलेंगे।"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"सौदे के लिए शुक्रिया, दोस्त!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"शुक्रिया!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"सौदा पक्का!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"मज़ा आया, दोस्त।"}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"माफ़ करना, ये मैं नहीं लेता।"}

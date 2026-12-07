@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep}討伐：({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep}討伐：({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep}討伐：({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender}が「{quest}」を共有しようとしましたが、このクエストはすでに完了しています。</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender}が「{quest}」を共有しようとしましたが、このクエストはすでに進行中です。</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender}が「{quest}」を共有しようとしましたが、受注条件を満たしていません。</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender}からクエスト「{quest}」が共有されました。</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] タブメニューの開閉\n[{stats}] 能力値メニューを開く\n[{skills}] スキルメニューを開く"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] タブメニューの開閉\n[Left Shoulder Button] 前のタブ\n[Right Shoulder Button] 次のタブ"}
+{"id":"level-up-menu-tutorials/3","target":"聖域のアンジェラ、サリー、エノクからクラスの書を受け取れるようになりました。"}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] 所持品メニューを開く\n調べるキーを長押しすると、近くのアイテムを自動で拾えます。"}
+{"id":"auto-pickup-tutorials/2","target":"[X]を長押しすると、近くのアイテムを自動で拾えます。"}
+{"id":"crown-count/1","target":"{amount:n0}クラウン"}
+{"id":"crown-count/2","target":"{amount:n0}クラウン"}
+{"id":"crown-count/3","target":"{amount:n0}クラウン"}
+{"id":"lobby-result-count/1","target":"ロビーが{count}件見つかりました。"}
+{"id":"lobby-result-count/2","target":"ロビーが{count}件見つかりました。"}
+{"id":"colossus-branch-pools/1","target":"コロッサスに楽しみを独り占めさせるわけにはいかないだろ！"}
+{"id":"colossus-branch-pools/2","target":"どうやら手を貸してやる必要がありそうだな、兄弟。"}
+{"id":"colossus-branch-pools/3","target":"強いだろう？ そいつは俺たちが造ったんだ！"}
+{"id":"colossus-branch-pools/4","target":"パーティーに乱入しに来たぞ！"}
+{"id":"colossus-branch-pools/5","target":"俺たちの人造体に手を貸してやろうぜ、兄弟…"}
+{"id":"colossus-branch-pools/6","target":"いいねえ、俺たちが造ったやつと冒険者がやり合ってるぞ！"}
+{"id":"colossus-branch-pools/7","target":"また痛い目に遭いに来たのか？"}
+{"id":"colossus-branch-pools/8","target":"また来たぞ、兄弟。"}
+{"id":"colossus-branch-pools/9","target":"今度こそ勝てるとでも思ったか？"}
+{"id":"colossus-branch-pools/10","target":"またたっぷり苦しませてやるよ！"}
+{"id":"colossus-branch-pools/11","target":"みじめなもんだな！"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>クールダウン：{seconds}秒。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>マナを{mana}消費。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>体力を{health}消費。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>スタミナを{stamina}消費。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>発動時間：{seconds}秒。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>即時発動。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>[Left Shoulder Button + Right Trigger]を長押し</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>[{binding}]を長押し</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>盾が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>近接武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>重量級の近接武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>遠距離武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>重量級の遠距離武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>魔法武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>重量級の魔法武器が必要。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (確率{chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>{rate}秒ごと</color>。"}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>{duration}秒間持続</color>。"}
+{"id":"steam-lobby-join-status/1","target":"接続中…"}
+{"id":"steam-lobby-join-status/2","target":"交信を試みています…"}
+{"id":"steam-lobby-join-status/3","target":"信号を待っています…"}
+{"id":"steam-lobby-join-status/4","target":"説教中…いや、キャッシュを準備中？"}
+{"id":"steam-lobby-join-status/5","target":"入口を探しています…"}
+{"id":"steam-lobby-join-status/6","target":"うまくいきますように…"}
+{"id":"steam-lobby-join-status/7","target":"接続を待ちわびています…"}
+{"id":"steam-lobby-join-status/8","target":"じっとこらえています…"}
+{"id":"steam-lobby-join-status/9","target":"祈っています…"}
+{"id":"steam-lobby-join-status/10","target":"応答待ち…"}
+{"id":"steam-lobby-join-status/11","target":"望みをかけています…"}
+{"id":"steam-lobby-join-status/12","target":"対処中…"}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12でキャンセル)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Buttonでキャンセル)"}
+{"id":"generated-network-notices/1","target":"扉には鍵がかかっています。ダンジョンの鍵が必要です。"}
+{"id":"generated-network-notices/2","target":"すっかり元気を取り戻しました。"}
+{"id":"generated-network-notices/3","target":"{player}を撃破しました。"}
+{"id":"generated-network-notices/4","target":"パーティーチャットで発言するには、パーティーに参加してください。"}
+{"id":"generated-network-notices/5","target":"このロビーでは配信モードが有効です。"}
+{"id":"generated-network-notices/6","target":"{player}が接続しました。"}
+{"id":"generated-network-notices/7","target":"サーバーのシャットダウンを取り消しました。"}
+{"id":"generated-network-notices/8","target":"{player}はサーバーの利用を禁止されました。"}
+{"id":"generated-network-notices/9","target":"{player}はサーバーから退出させられました。"}
+{"id":"generated-network-notices/10","target":"まもなくサーバーをシャットダウンします (タイマー設定：{count})。"}
+{"id":"generated-network-notices/11","target":"あと{seconds}秒でサーバーをシャットダウンします…"}
+{"id":"generated-network-notices/12","target":"あと{seconds}秒でサーバーをシャットダウンします…"}
+{"id":"generated-network-notices/13","target":"{player}がサーバーから切断されました。"}
+{"id":"generated-network-notices/14","target":"招待したプレイヤーとの接続が切れました。"}
+{"id":"generated-network-notices/15","target":"{player}が招待を辞退しました。"}
+{"id":"generated-network-notices/16","target":"休息が取れました…"}
+{"id":"generated-network-notices/17","target":"休息の効果が切れました。"}
+{"id":"generated-network-notices/18","target":"プレイヤーが見つかりません。"}
+{"id":"generated-network-notices/19","target":"{player}はすでにパーティーに参加しています。"}
+{"id":"generated-network-notices/20","target":"{player}は現在取り込み中です。"}
+{"id":"generated-network-notices/21","target":"{player}は現在取り込み中です。"}
+{"id":"generated-network-notices/22","target":"{player}を招待しています…"}
+{"id":"generated-network-notices/23","target":"「{player}」にパーティーのリーダー権限を譲りました。"}
+{"id":"generated-network-notices/24","target":"パーティーリーダーになりました。"}
+{"id":"generated-network-notices/25","target":"{player}が蘇生を試みています。"}
+{"id":"generated-network-notices/26","target":"兜枠の装備外見が解除されました。"}
+{"id":"generated-network-notices/27","target":"胴装備枠の装備外見が解除されました。"}
+{"id":"generated-network-notices/28","target":"脚装備枠の装備外見が解除されました。"}
+{"id":"generated-network-notices/29","target":"マント枠の装備外見が解除されました。"}
+{"id":"generated-network-notices/30","target":"盾枠の装備外見が解除されました。"}
+{"id":"generated-network-notices/31","target":"扉には鍵がかかっています。ダンジョンの鍵が必要です。"}
+{"id":"generated-network-notices/32","target":"{currency}を拾いました。 (+{amount})"}
+{"id":"generated-network-notices/33","target":"{cost}が足りません。"}
+{"id":"generated-network-notices/34","target":"{item}を購入しました (x{quantity})。"}
+{"id":"generated-network-notices/35","target":"{item}は消滅しました。"}
+{"id":"generated-network-notices/36","target":"{amount}{currency}を落としました。"}
+{"id":"generated-network-notices/37","target":"{item}を売却しました (x{quantity})。"}
+{"id":"generated-network-notices/38","target":"{item}を落としました。 (-{quantity})"}
+{"id":"generated-network-notices/39","target":"能力値ポイントを獲得しました。 (+{count})"}
+{"id":"generated-network-notices/40","target":"経験値を獲得しました。 (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player}がレベル{level}に上がりました。"}
+{"id":"generated-network-notices/42","target":"<color=yellow>レベル{level}になりました！</color>"}
+{"id":"generated-network-notices/43","target":"能力値ポイントを獲得しました。 (+{count})"}
+{"id":"generated-network-notices/44","target":"{player}の{profession}がレベル{level}に上がりました。"}
+{"id":"generated-network-notices/45","target":"<color=yellow>{profession}がレベル{level}に上がりました！</color>"}
+{"id":"generated-network-notices/46","target":"{profession}の経験値を獲得しました。 (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player}が{class}になりました！"}
+{"id":"generated-network-notices/48","target":"{player}が{subclass}に昇格しました！"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>{class}になりました！</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>{subclass}に昇格しました！</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"現在の付呪：{modifier}"}
+{"id":"gear-modifier-display/4","target":"「{modifier}」の付呪がつきました！"}
+{"id":"skill-scroll-learning/1","target":"スキル習得：{skill}"}
+{"id":"vanity-cost/1","target":"{item}が足りません。"}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

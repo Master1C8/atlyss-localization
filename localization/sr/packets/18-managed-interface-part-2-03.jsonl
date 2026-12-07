@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Није пронађена ниједна соба."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Прављење собе није успело – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Тренутно си у игри. Врати се у главни мени да се придружиш соби."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Соба те чека... Изабери лик да се придружиш!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Повезивање је успело! (CTRL + F12 за отказивање)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Повезивање је успело! (Back Button за отказивање)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Придруживање није могуће: соба више не постоји."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Придруживање није могуће: соба је пуна."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Придруживање није могуће: неочекивана грешка."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Придруживање је одбијено."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Превише покушаја придруживања."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Веза је прекинута."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Статус је сада AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Статус више није AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" ти шаље позив у дружину."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Established literal prefix for lobby host in the player nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Established literal AFK marker in the player nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(нив. {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(нив. {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Пад у борби"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Сачекај да се вештина опорави"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Нема вештине"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Сачекај да се вештина опорави"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Нема довољно мане"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Нема довољно издржљивости"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Вештина није успела"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Здравље је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Мана је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Издржљивост је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Нема довољно предмета"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Нема довољно предмета"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Немаш штит на себи"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Штит није употребљив"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Штит није употребљив"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Ово стање је већ активно"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Повратак одавде није могућ"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Прекинуто"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Пад у борби"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Исцрпљеност"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Радња је у току"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Оружје ти је избачено из руке"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Инвентар опреме је пун"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Радња је у току"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Оружје ти је избачено из руке"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Скинута опрема: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Нема довољно Каменова илузије"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Скинута опрема: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Стављена опрема: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"НАМОТАЈ"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ОДУСТАНИ"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"ОЖИВИ"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"СТУПИ У КОНТАКТ"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"СТУПИ У КОНТАКТ"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"ДРЖИ"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"СТУПИ У КОНТАКТ"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"ТЕЛЕПОРТУЈ СЕ"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"ТЕЛЕПОРТУЈ СЕ"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"ОТВОРИ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"ПОКУПИ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Задатак није прихваћен"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Инвентар опреме је пун"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Инвентар опреме је пун"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Инвентар потрошних предмета је пун"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Инвентар предмета за размену је пун"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Недовољна количина: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Добијаш: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Покупљено: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Сачекај пре поновне употребе предмета"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Пад у борби"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Само у безбедној зони"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Овде није могуће употребити"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Низак ниво (потребан нив. {0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Класа не одговара"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Прикупљено: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Побегло је"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP је искључен."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP је укључен."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"PvP није доступан у игри за једног"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"PvP овде није доступан"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Подешавање PvP-а не може се мењати у арени"}

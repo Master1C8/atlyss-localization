@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"Enok","retention":"Glossary name of the Fighter Guardian."}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"Teinte"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Current health value sample."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"Retirer"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"Mot de passe du salon public"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"Choix du personnage"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"Points à dépenser"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"Couleur"}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"Résist. feu"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"Stats","retention":"French abbreviation for statistiques."}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"Emplacement vide"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*Après confirmation, cette fenêtre ne s’affichera plus."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"Noth","retention":"Glossary realm name on this selection button."}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"Description de la compétence"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(Commerce)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"Luminosité du corps"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"Attributs"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"Paramètres"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"Choisis une quête."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"Nom de la carte"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"Équipement"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"Nom du lieu"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"Les interactions en ligne peuvent varier d’un salon public à l’autre.\n\nSi tu héberges un salon, tu peux expulser ou bannir des personnes au besoin. Ouvre la Console de l’hôte dans le menu Échap, puis sélectionne un client dans la liste. Les boutons d’expulsion et de bannissement se trouvent sous la liste. Les ID de connexion apparaissent à côté des noms de personnage dans cette console.\n\nTu peux aussi mettre d’autres personnes en sourdine. En jeu, ouvre l’onglet Participants avec [O] (touche par défaut), sélectionne la personne souhaitée dans la liste, puis appuie sur le bouton de mise en sourdine.\n\nAmuse-toi bien !"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"Choix de quête"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"Description de la compétence"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"Saturation du corps"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"Tout tirer au hasard ?"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"Participants"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"Lieu"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"Divers"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Stock quick-slot quantity sample."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"Everlost","retention":"Proper name of the deep forest area."}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"Saisis le nom du personnage pour confirmer."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"Sélectionner une personne"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"Description de l’objet"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"Loodia","retention":"Glossary realm name in this label."}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"Luminosité du corps"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"Valeur"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"Accepter"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"Saturation","retention":"French term on this color slider."}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Stock stats window key."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"Dualos","retention":"Glossary realm name in this other label."}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"Public","retention":"French visibility label in this dropdown."}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"Amis"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"Privé"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Critical bonus sample."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"Rejoindre le groupe"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"Points disponibles"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"Quantité"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"Indication du raccourci"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"Divers"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Stock cooldown counter sample."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"Choix du personnage"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"Symétrie du corps"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"Nom"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[Rareté de l’objet]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"Nom du lieu"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"PV max."}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@NomGlobal"}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Stock item quantity sample."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"Saturation du corps"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"Compétence initiale"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"Couleur"}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"Saisis le nom du personnage pour confirmer."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"Équiper"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"Nettoyage"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"Acheter l’objet"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"Métiers"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"Équipement de départ"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Roman numeral for the first configuration."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"Force"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Stock quantity sample in this other quick slot."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"Nom de la quête"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"Choisis une quête."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"Objet de quête 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"Divers"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"Points disponibles"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"Classe requise"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"Ruka","retention":"Glossary-approved name of the ore artisan."}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"Valeur"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"Luminosité des cheveux"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"PV max."}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"Divers"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Magic critical bonus sample."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"Torse"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"Sauvegarder et quitter ?"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"Choisir une option"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"Défense"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"12 AM","retention":"Stock in-game clock sample and format."}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"Corps"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"Ventre"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"Teinte du corps"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"Transmogrifier"}

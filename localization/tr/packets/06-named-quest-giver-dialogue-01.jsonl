@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Bakıyorum aramıza taze kan katılmış."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Güçlenmek ve yiğitliğin yolunu öğrenmek istiyorsan benimle konuş."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Söyleyeceğin bir şey varsa şimdi söyle."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Boş ver."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Bir şey öğrenmek istiyorum..."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ne istiyorsun? Çabuk söyle."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Yapılacak çok iş var."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Konuş."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Boş ver."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Bir şey öğrenmek istiyorum..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Evet?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Bir cevabım var."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hiçbir soru cevapsız kalmaz."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Duyalım."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Aslında..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Sen kimsin?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Savaşçı nedir?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Savuşturma mı?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Dirençler mi?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Ben Savaşçı Muhafız Enok. Işığın hiddetiyim, karanlığa cehennemi yaşatan benim."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Bu dünyada yenisin anlaşılan. Geç kaldın. Geldiğinde dünya yozlaşmıştı."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Güçlerim, layık olduklarını kanıtlamaya kararlı ruhlara Kuvvet ve Dirilik verir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"İçinde bir kararlılık kıvılcımı seziyorum. Korkuya boyun eğersen kaybedersin."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Bir şey daha..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Bir kayıp ruh, yeterince güçlü olduğunu kanıtlayınca bir Savaşçının hiddetine erişebilir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Bir Savaşçı düşmanının etini yarıp kan kaybıyla onu zayıflatabilir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Bir Savaşçı etrafını saran düşmanları yakından sert bir ayak darbesiyle, uzaktan da ölümcül bir vuruşla ezip geçebilir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Dövüş sanatında ustalaşmak sarsılmaz bir dikkat ister."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Sende o yetenek varsa bana dön. Sana öğretebilirim."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Anladım. Neyse..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Halledilecek işler var."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Bakalım görevin üstesinden gelebilecek misin."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Bugün kan dökmek için iyi bir gün."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Kuvvetini toplama vakti."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Görüşürüz!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Başka bir şey..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Rakibinin saldırısını savuşturmak yakın dövüşte şarttır."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Savuşturmak için rakibin saldırıya başlamadan hemen önce blok yap."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Başarıyla savuşturursan hiç Dayanıklılık harcamazsın."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Ama bunun işe yaraması için rakibin güç bakımından sana yakın olmalı."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Dövüştüğün rakip senden çok daha güçlüyse"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"sendeleyip hızla Dayanıklılık kaybedersin."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Düşmanlarını iyi izle. Doğru taktiği uygularsan sana hiçbir şey yapamazlar."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Görüşürüz!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Başka bir şey..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Dövüşürken element dirençlerini ve zayıflıklarını bilmelisin."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Bu dünyada dolaşan canavarların çoğu farklı elementlere bağlıdır."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Bazı durumlarda bu canavarlar bağlı oldukları elementi değiştirebilir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Hangi elementin gücünü taşırlarsa taşısınlar, bir diğerine karşı zayıf kalırlar."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Ateş suya karşı, su ise doğaya ve toprağa karşı zayıftır."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Toprak doğaya karşı, doğa da ateşe karşı zayıftır."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Kutsal ve Gölge elementleri birbirlerine karşı hem güçlü hem zayıftır."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Aklında tutman biraz zaman alabilir. Buna alışabileceğini biliyorum."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Kabul."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Kan dökme vakti."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"Vakit geldi."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Bu işlerin üstesinden daha iyi geliyorsun, kayıp ruh."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"İyi iş, kayıp ruh."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"Av bitti."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"İyi hamle."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vay vay! Buralarda yeni bir yüz görmek ne güzel!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Selam! Seni buralarda daha önce görmedim galiba."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Selam, tatlım! Gel içeri!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"Yeni birinin uğraması ne güzel!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ben Sally! Dükkânıma hoş geldin!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Satacak birkaç malım var, alırım da! Parlak bir şey bulursan getir!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Bu toprakların dört bir yanında meslektaşlarım var! Karşılaşırsan seni benim gönderdiğimi söyle."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Senin için yapabileceğim bir şey varsa söyle yeter!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Aklımda, sağ ol!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Mallarına bir bakayım."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Olur tabii, tatlım!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Aman da aman! Seni görmek ne güzel!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Aman da aman! Seni görmek ne güzel!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Selam! Nasıl yardımcı olayım?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Senin için ne yapabilirim?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Boş ver..."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Bu yaratık nedir?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Alışveriş yapmak istiyorum!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Ah, tabii ki! Yolculuk için ne lazım? Alacak mısın, satacak mısın?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ah, tabii ki! Yolculuk için ne lazım? Alacak mısın, satacak mısın?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Ne ararsan bende var!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Bizim işte sıkıcı gün olmaz!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Aa? Bana parlak bir şey mi getirdin?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Alıp satacak bir şeyin olursa yine uğra!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Alıp satacak bir şeyin olursa yine uğra!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Her zaman beklerim! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Kendine iyi bak, tatlım!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Gün batımından şafağa kadar buradayım!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Dikkatli ol, tamam mı?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"O benim evcil mimiğim Spike! Isırmaz."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Boynuma dert olduğu kadar cana yakındır! O olmasa hiçbir şey eskisi gibi olmazdı."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Biliyor musun, yükün ağır gelirse Spike eşyalarını saklayabilir. Ne güzel, değil mi?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Aslında olabilir!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Sanırım sana göre bir işim var!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Halledilecek birkaç şey var!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Alışveriş yapalım!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Çok sağ ol!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"Seninle iş yapmak her zaman keyifli!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Başka bir şey, tatlım?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"Vay, şuna bak!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"Pırıl pırıl!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"İşte buna alışveriş derim!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Anlaştık!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Kusura bakma, tatlım. Burada pek para etmez."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Bunu alamam. Belki alacak başka birini bulursun."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"Bunun buralarda pek değeri yok."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Hmm, korkarım bu alışverişte sana yardım edemem."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"Sonunu getireceğini görmek isterim!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Hadi göster onlara!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Anlaştık!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"Vay canına, amma iyisin!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Çaktırmadan halletmişsin!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Bir iş daha bitti, listeden sildik!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"Sağ salim dönmüşsün, tatlım. İşte bu!"}

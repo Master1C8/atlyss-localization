@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Default quick-slot health item count."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"İptal"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Initial magic critical value."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"A Seçeneği"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Sol"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Sol"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Default maximum mana readout."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Sohbet Kutusu"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Doku Filtreleme"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Initial Mind readout."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"İptal"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Kamera X Konumu"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Kamera X Konumu"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Initial party quest count with its parentheses."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Karakter Sesi Düzeyi\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Default action-slot health counter in this prefab."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Fare ve Klavye"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Oyun Kumandası"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Fare ve Klavye"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Oyun Kumandası"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Oyun Arayüzünü Gizle"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Oyun Arayüzünü Gizle"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Oturum Sahibinin Karakterinde [HOST] Etiketini Göster"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Parlaklık"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Default current mana readout."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Oyun Olayları Akışı"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"İptal"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Initial ammo count for this action slot."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Initial Dexterity readout."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Initial attack range readout."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Son İşleme"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Geri Dön"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Initial critical hit readout."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Initial numeric text placeholder."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"İptal"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Initial defense readout."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Kamera Hassasiyeti"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Seçenek Belirle"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Seçenek Belirle"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Initial magic defense readout."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Oyun Kumandası Düzeni"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Oyun Kumandası Düzeni"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Beceri Adı"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Default stat point notice counter."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Geri Dön"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Default ammunition readout in this slot prefab."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Initial maximum mana stat."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Default nature resistance readout."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Hedefe Kilitlen"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"Pencereli"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Tam Ekran (Kenarlıksız)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Tam Ekran"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"Pencereli"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Tam Ekran (Kenarlıksız)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Tam Ekran"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Görüş Açısı"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Görüş Açısı"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"İstatistikler Sekmesi"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Initial maximum stamina stat."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Kendi Karakterinin Ad Etiketini Göster"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Fare ve Klavye"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Sekmeli Menüyü Aç"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Sekmeli Menüyü Aç"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"NPC’lerin Başındaki Simgeleri Gizle"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"NPC’lerin Başındaki Simgeleri Gizle"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Default fire resistance readout."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Initial counter in this ammo action slot."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"Ekran Sarsıntısını Aç"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"Ekran Sarsıntısını Aç"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Oyun"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Oyun"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Default vertical camera setting readout."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Sığınağa Dönüş\nHızlı Eşya Yuvası"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Sıfırla"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Default stamina item count for this action slot."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Default mana item count for this action slot."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Tuş Ataması"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Görev Takibini Gizle"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Görev Takibini Gizle"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Tuş Atamalarını Sıfırla"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Tuş Atamalarını Sıfırla"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Beceri Adı"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Sınıf Adı"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Default earth resistance readout."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Initial movement speed readout."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Hızlı Tüketim Yuvaları"}

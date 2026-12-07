@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"بعيد"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"قائمة التبويبات"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"إعدادات لافتات الأسماء"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"تأكيد / قفز"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"قفز"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"هجوم (ضغط مطوّل)\nاختيار في الواجهة +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"تبديل التجهيز\nخانة مهارة"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"قريب جدا"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"قريب"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"بعيد"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"بعيد جدا"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"إعادة ضبط الكاميرا"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"تشغيل / إيقاف"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"الخانة السريعة 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"تبويب المهام"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"إعدادات العرض"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"إعدادات واجهة اللعب"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"موضع الكاميرا على محور Y"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"إبقاء اختصار قطع الاتصال (Ctrl + F12) مفعّلا أثناء اللعب"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"إخفاء الخريطة المصغّرة"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"إعدادات الصوت"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"وضع الشاشة"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"صدّ"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"دقّة الشاشة"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Stock initial horizontal camera counter, keeping the exact numeric control value."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Stock initial field-of-view counter, keeping the exact numeric control value."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"رصد عصا التحكّم التناظرية"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"إبعاد الكاميرا\nخانة أغراض سريعة"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"الصوت"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"إخفاء لوحة إشعار نقاط المهارة"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"ترشيح الخامات"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"خانة المهارة 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"اندفاع"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Stock initial camera smoothing counter, keeping the exact numeric control value."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"إعدادات التحكّم"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"إعدادات نافذة الدردشة"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"خانة المهارة 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"صدّ (ضغط مطوّل)\nاختيار في الواجهة -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"معطّل"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"أخذ عينات متعدّدة 2x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"أخذ عينات متعدّدة 4x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"أخذ عينات متعدّدة 8x"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"خانة المهارة 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"الضغط المطوّل على مفتاح التحرك جانبيا"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"إخفاء عدّاد زمن الاستجابة <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"نوع وحدة التحكّم"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Stock initial vertical camera counter, keeping the exact numeric control value."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"تفاعل\nخانة مهارة"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"حركة\nإغماد السلاح (ضغطة)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"المعالجة اللاحقة"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"حساسية الكاميرا"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"تفعيل مؤثّر Bitcrush"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"تعطيل توهّج التسحير"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"إعادة ضبط"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"إعادة ضبط"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"عودة\nخانة أغراض سريعة"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"الفأرة ولوحة المفاتيح"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"تثبيت التصويب"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"تنعيم حركة الكاميرا"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"تبويب الإحصاءات"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"إخفاء لوحة التنبيه إلى نقاط السمات"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"الخانة السريعة 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"التحكّم بالكاميرا"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"الخانة السريعة 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"تطبيق"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"مستوى صوت الموسيقى"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"كتم الموسيقى"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"إعادة ضبط"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"شكل المؤشّر"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"الترشيح متباين الخواص"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"تلاشي نص الدردشة"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"أسفل"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"اختيار خانة مهارة / غرض (ضغط مطوّل)\nالتنقّل في الواجهة"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"وحدة تحكّم المضيف"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"تلاشي نصّ سجلّ أحداث اللعبة"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"جودة الخامات"}

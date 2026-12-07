@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(마법 부여사)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"세계 차원문"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"너비"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"종족 이름"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"정리"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"수량"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"아이템 구매"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"KEY","retention":"Preserve the stock generic action-slot key sentinel in this field."}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"핑"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"색조"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"플레이어 선택"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"몸  텍스처"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"플레이어 목록"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"페이지 ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"로비 인원 0명"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Preserve the stock decimal action cooldown sample in this field."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"퀘스트 선택"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"정신"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"저장 파일"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 크라운"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[등급]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Steam 이름"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"보상:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"기타 요소 색조"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"색조"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"경험치 250"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"머리 너비"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"가슴"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Preserve the stock currency counter sample in this field."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"공격력"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"수량"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"채도"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"마법 치명타 확률 %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"몸"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"대비"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"팔"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"나누기"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"파티 대기 중"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"완력의 돌 사용 (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"기타 요소 색조"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"너비"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"서버 메시지 입력..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Preserve the stock decimal action cooldown sample in this field."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"색조"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"회피율"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"사망했습니다."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"에버로스트"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"인원 0 / 12명"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"로비 서버군"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"현재 마법 부여: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"듀알로스"}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"페이지 ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"자연 저항"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"아이템 보관함"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"눈물 사용 (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"남은 포인트"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Preserve the stock decimal action cooldown sample in this field."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Preserve the stock attribute counter sample in this field."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"공개 멀티플레이에서는 로비마다 다른 사람들과의 플레이 경험이 다를 수 있습니다.\n\n호스트는 필요할 때 접속한 플레이어를 내보내거나 차단할 수 있습니다. Esc 메뉴에서 호스트 콘솔을 열고 목록에서 접속한 플레이어를 선택하세요. 목록 아래에 내보내기와 차단 버튼이 있습니다. 호스트 콘솔에서 각 캐릭터 이름 옆에 접속 ID가 표시됩니다.\n\n다른 플레이어를 음소거할 수도 있습니다. 게임에서 [O] 키(기본 설정)로 플레이어 목록 탭을 열고 목록에서 플레이어를 선택한 뒤 \"음소거\" 버튼을 누르세요.\n\n즐겁게 플레이하세요!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"세계 차원문"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"기타 요소 색조"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"능력치"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Preserve the stock vanity stone quantity sample in this field."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Preserve the stock action cooldown sample in this field."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"노스"}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"민첩의 돌 사용 (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"상점 이름"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(홀로 남은 자)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(염료 상인)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"캐릭터 삭제"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"정보"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"닉네임"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"수량"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"시작 장비"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"저장 파일"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"키보드 및 마우스 조작"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 크라운"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"기타 요소 대비"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"보상:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"액션 스킬"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"색조"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"소비 아이템 사용 조건"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"대비"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"비밀번호 입력..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"대화창 텍스트"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"핑"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"페이지 ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"채도"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"힘"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"로비 인원 0명"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"영혼 놓아주기"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"마법 치명타 확률 %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"옵션"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"참가"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"종족 이름"}

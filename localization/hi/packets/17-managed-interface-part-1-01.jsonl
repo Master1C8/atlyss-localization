@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv-{0}","retention":"Retain the compact stock level format and its field."}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"अधिकतम"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"कुंजी तय नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Stock abbreviated name of the left Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Stock abbreviated name of the right Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Stock abbreviated name of the left Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Stock abbreviated name of the right Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Up","retention":"Stock name of the Up arrow key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Down","retention":"Stock name of the Down arrow key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Left","retention":"Stock name of the Left arrow key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Right","retention":"Stock name of the Right arrow key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Stock key name for the tilde key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Stock abbreviated name of keypad Enter."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Stock controller Select button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Stock controller Start button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Stock left-stick press abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Stock right-stick press abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"कनेक्शन की समय-सीमा पूरी हो गई।"}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"तुम्हारा समय अभी पूरा नहीं हुआ, नन्ही जान..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"यह दुनिया बिखर चुकी है। इसे तुम्हारी मदद चाहिए।"}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"मैं तुम्हारी आत्मा और तुम्हारे बल की विनती करती हूँ..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"क्षेत्र की प्रति "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" लोड हो गई।"}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" खाली है। क्षेत्र की प्रति हट रही है।"}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"कालकोठरी की चाबी मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"कालकोठरी की एक चाबी विलीन हो गई..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"पात्र की फ़ाइल मिट गई..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"प्रोफ़ाइल में गड़बड़ी ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), बैकअप सेव फ़ाइल इस्तेमाल हो रही है।"}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"प्रोफ़ाइल में गड़बड़ी ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), बैकअप सेव फ़ाइल नहीं मिली। फ़ाइल मिट गई।"}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"यह पेशे का संसाधन स्थल है। इसका इस्तेमाल करने के लिए ख़र्च होने वाला औज़ार चाहिए, जो व्यापारियों से ख़रीदा जा सकता है।"}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"असर लगा: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"असर फिर लगा: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"असर हटा: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"विश्वद्वार का यात्रा संकेतक सक्रिय हुआ।"}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>सक्रिय किया: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" यात्रा संकेतक!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"कोई कौशल तय नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"यहाँ से कौशल नहीं हटा सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Primary action-slot empty indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Alternate action-slot empty indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Additional action-key empty indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Action key marker retained for the HUD."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>ATLYSS में स्वागत है (संस्करण: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"आँसू इस्तेमाल करें (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"निशाना चूका"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     टूट गया"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   रोक"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"क्रिटिकल!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"निशाना चूका"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"सोखा"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"सधी रोक"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"असर नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   रोक"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} अनुभव"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Stock FPS counter label with final line break."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0}ms","retention":"Stock latency label and unit."}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Adjacent day and night display fields are already rendered by the caller."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"तय"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(lv-{2})</color>","retention":"Profession fields and stock level fragment use the caller's formatting and closing tag."}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"अनुभव {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"अधिकतम"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- {0} क्षेत्र -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Zone update ellipsis retained as a progress marker."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"कोई वस्तु तय नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"वस्तु ख़त्म"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Stock marker for the empty readout in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"कालकोठरी में जाएँ (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"कालकोठरी में जाएँ (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"कालकोठरी में जाएँ (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"बल पर आधारित करें (मुफ़्त)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"बल पर आधारित करें (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"दक्षता पर आधारित करें (मुफ़्त)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"दक्षता पर आधारित करें (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"प्रवाह का पत्थर लगाएँ (मुफ़्त)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"मन पर आधारित करें (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"नया मंत्र आज़माएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"वस्तु पर मंत्र चढ़ाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"इस वस्तु पर कोई मंत्र नहीं चढ़ा है"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"मंत्र नहीं चढ़ा सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"इस वस्तु पर मंत्र नहीं चढ़ सकता"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Enchanter cost fields already contain their display text."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Enchanter quantity and resource fields keep the stock assembly."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"मंत्र नहीं चढ़ा सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"मंत्र चढ़ाने के लिए वस्तु रखें"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"हथियार का आधार नहीं बदल सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"सामर्थ्य के पत्थर कम हैं"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"फुर्ती के पत्थर कम हैं"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"प्रवाह के पत्थर कम हैं"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"आपके हथियार "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" की क्षति अब बल पर आधारित है!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"आपके हथियार "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" की क्षति अब दक्षता पर आधारित है!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"आपके हथियार "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" की क्षति अब मन पर आधारित है!"}

@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Selam olsun, yolcu..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ben Zuula. Dünyanın parçalanmasından çok önce Sığınak’ta rahibeydim."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Yakarışımı dinle..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Yaşadığım söylenemez ama bu şapelin kutsal toprağı, deliliğimin beni ele geçirmesine engel oluyor."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Davamda bana yardım edip kaygılarımı dindirmeye ve başkasının buyruğundaki dirilmiş ölüleri huzura kavuşturmaya razıysan, içerideki kötülüğü bastırmak için senden isteyeceğim birkaç şey var."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Bana yardım eder misin?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Başka zaman."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Bu şapelin huzurunu korumaya mı geldin?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Yapılacak çok iş var, zamanımızsa çok az..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Yeraltı Mezarları arındırılmalı..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Henüz değil."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Görevin var mı?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Çok yorgunum..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Senden isteyeceğim birkaç şey var..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Bir gün hepimiz huzura kavuşacağız..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Bu zulüm çok yakında son bulacak..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Bu görevin üstesinden gelebileceğini biliyorum, yolcu."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Ölüleri bir daha uyanmamak üzere huzura kavuşturacağız."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Vakit geldi... Artık onun lanetine son vermelisin..."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Bunu yapabilirsin..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Hepimiz bir günü daha huzur içinde geçireceğiz..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"Şapel bir süre güvende..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Bizim için yaptıklarını hiç unutmayacağım..."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Kimsin, ne istiyorsun?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"...Anlıyorum. Bu dünyadan değilsin."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Bak, nezaket için pek vaktim yok. Gördüğün gibi burası ucubelerle dolu."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Şu \"Mekadomuzlar\" bir zamanlar benim kardeşlerimdi ama şimdi kan dökme hırsıyla çalışan ölüm makinelerine dönüştüler."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Enok’la tanıştın, değil mi? Buranın ne hâle geldiğini biliyor. Ondan çok şey öğrendim."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Bana yardım etmek istersen bu lanet yeri birlikte dize getirebiliriz. Krallığımı bu kötülük içinde görmeye dayanamıyorum."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Dostlarımın çektiği eziyete son vermeye hazır mısın?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Dostlarım acılarına son vermen için yardımını bekliyor, yolcu."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ne pahasına olursa olsun bu kaleyi geri alacağız."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Burası neresi?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Yardım edeceğim."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Aklımda bir şey olabilir."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hoşça kal."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Önündeki kapının ardında Bularr Kalesi var."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Burası halkımızın serpilip büyüdüğü bir krallıktı ama dünya parçalanmadan kısa süre önce kötü bir cadı ortaya çıktı."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Cadı ömrümüzde görmediğimiz türden iğrenç kara büyüler yaptı."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Daha ne olduğunu anlamadan yoldaşlarım etrafımı sardı. Kafalarında koca silahlar taşıyan vahşi canavarlara dönüşmüşlerdi."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Neyse ki pençesinden kurtuldum. O kardeşlerim üzerinde çalışmayı sürdürürken saklandım."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Kurtulan tek kişi büyük ihtimalle benim. Yine de bir yerlerde başka bir Boarus kalmış olabilir, kim bilir."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"Önceliğim burayı arındırıp bu yaratıkların sayısını az tutmak. Biraz olsun huzur bulsunlar diye."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"Sağ ol!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"Mal almıyorum."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Kendine dikkat et."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Çetin bir iş olacak, hazırlıklı ol."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Enok’un kuvveti sana zafer getirsin."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Mücadeleme destek olsun diye böyle yetenekli bir savaşçı gönderdiği için Enok’a selamlarımı ilet."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Teşekkür ederim, yolcu. Bu gece içim biraz daha rahat olacak."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"Boarus halkı yardımların için sana teşekkür eder."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"Sana bütün kalbimle minnettarım."}

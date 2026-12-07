@@ -1,0 +1,105 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100665509, 216], "target": "Uitrusting (tabblad {0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665509, 322], "target": "Verbruiksvoorwerpen (tabblad {0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665509, 428], "target": "Ruilvoorwerpen (tabblad {0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665515, 63], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665515, 80], "target": "Verbruiksvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665515, 97], "target": "Ruilvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 93], "target": "<color=cyan>{0}</color> <color=red>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 307], "target": "<color=#e8f48c>{0}</color> <color=#e3dac9>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 360], "target": "<color=#e8f48c>{0}</color> <color=#dcdcdc>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 413], "target": "<color=#e8f48c>{0}</color> <color=yellow>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 465], "target": "<color=#e8f48c>{0}</color> <color=orange>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 520], "target": "<color=#e8f48c>{0}</color> <color=red>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 607], "target": "<color=cyan>{0} (niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 673], "target": " (klasseboek)</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 712], "target": " (vaardigheidsrol)</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 866], "target": " (voltooid)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665522, 921], "target": "</color> (in uitvoering)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665530, 201], "target": "Opdracht onvoltooid"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665530, 247], "target": "Opdracht voltooien"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665530, 314], "target": "Kies een opdracht"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665534, 46], "target": "Opdracht vergrendeld"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665534, 211], "target": "Opdracht onvoltooid"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665534, 267], "target": "Opdrachtenlogboek vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665535, 186], "target": "Opdracht aannemen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665535, 215], "target": "Opdracht vergrendeld"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665537, 119], "target": "XP {0} / {1} ({2}%)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665537, 262], "target": "MAX", "retention": "Keeps the compact maximum readout, also used in Dutch."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665555, 111], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665555, 219], "target": "Verbruiksvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665555, 327], "target": "Ruilvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665555, 435], "target": "Verkochte voorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665568, 601], "target": "Voorwerp kopen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665568, 662], "target": "Meerdere exemplaren kopen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665571, 96], "target": "Deze handelaar koopt geen voorwerpen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665571, 107], "target": "Deze handelaar koopt geen voorwerpen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665571, 150], "target": "Geen waarde"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665571, 161], "target": "Deze handelaar wil dit voorwerp niet hebben."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665575, 156], "target": "Te weinig "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665578, 594], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665583, 64], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665583, 81], "target": "Verbruiksvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665583, 98], "target": "Ruilvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665583, 115], "target": "Verkochte voorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665671, 445], "target": "Illusie: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665695, 23], "target": "Uiterlijk overnemen niet mogelijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665699, 178], "target": "1", "retention": "Default quantity remains one."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665708, 180], "target": "Opdracht opgegeven: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665712, 1703], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665712, 1731], "target": "Uiterlijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 1821], "target": "Voorwerp laten vallen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 1925], "target": "Stapel splitsen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 1999], "target": "Meerdere exemplaren verkopen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 2339], "target": "Voorwerp verkopen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 2357], "target": "Voorwerp in dit vak betoveren"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 2375], "target": "Opbergen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 3448], "target": "Voorwerp laten vallen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 4008], "target": "Wapen vastzetten"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 4051], "target": "Tonen / verbergen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 4261], "target": "Aangepast uiterlijk verwijderen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665715, 4365], "target": "Uitrustingsstuk afdoen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665733, 44], "target": "Voorwerpen sorteren"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665733, 98], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665733, 115], "target": "Verbruiksvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665733, 132], "target": "Ruilvoorwerpen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665734, 28], "target": "Uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665734, 45], "target": "Uiterlijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665734, 62], "target": "Statistieken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665743, 300], "target": "Te duur"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665768, 194], "target": "Opslaan en afsluiten"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665768, 210], "target": "ATLYSS - ver. ", "retention": "The game title and Dutch version abbreviation match the version prefix."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665781, 73], "target": "Personagebestand opgeslagen..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665787, 82], "target": "Personagebestand opgeslagen..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665796, 415], "target": "Opdrachtenlogboek ({0} / {1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665797, 51], "target": "Voltooide opdrachten: {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665797, 80], "target": "Voltooide opdrachten: 0"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665800, 38], "target": "{0} (niv. {1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665800, 106], "target": "Opdracht vergrendeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665800, 521], "target": "{0} XP"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665800, 575], "target": "{0} {1}", "retention": "Preserves both supplied values and their separator."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665803, 6], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665809, 289], "target": "{0}\n(niv. {1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665809, 371], "target": "<color=cyan>{0}</color>\n<color=cyan>(niv. {1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665809, 437], "target": "</color>\n<color=#f7e98e>(klasseboek)</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665809, 476], "target": "</color>\n<color=#f7e98e>(vaardigheidsrol)</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665809, 655], "target": "Leeg vak"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665821, 152], "target": "Pagina ( {0} / {1} )"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665821, 201], "target": "Pagina ( 1 / 1 )"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665823, 99], "target": "Algemeen vaardighedenboek"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665823, 254], "target": " – vaardighedenboek"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665823, 367], "target": " – vaardighedenboek"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665830, 42], "target": "Algemene vaardigheden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665830, 84], "target": " – vaardigheden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665830, 155], "target": " – vaardigheden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 27], "target": "<b>Basiswaarde:</b> <i>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 422], "target": "{0}</i> (max. gezondheid)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 460], "target": "{0}</i> (max. mana)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 498], "target": "{0}</i> (max. uithoudingsvermogen)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 536], "target": "{0}</i> (aanvalskracht)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 574], "target": "{0}</i> (behendigheidskracht)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 612], "target": "{0}</i> (magische kracht)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 650], "target": "{0}</i> (verdediging)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 688], "target": "{0}</i> (magische verdediging)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 756], "target": "%</i> (kans op kritieke treffer)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 800], "target": "%</i> (kans op magische kritieke treffer)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665849, 844], "target": "%</i> (kans op ontwijken)"}

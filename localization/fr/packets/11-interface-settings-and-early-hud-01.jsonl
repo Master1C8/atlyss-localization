@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Loin"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Menu à onglets"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Annuler"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Paramètres des noms affichés"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Confirmer / Sauter"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Sauter"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Attaquer (maintenir)\nSélection UI +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Changer de configuration\nEmplacement de compétence"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Très près"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Près"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Loin"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Très loin"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Réinitialiser la caméra"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Activer / Désactiver"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Raccourci 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Onglet Quêtes"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Paramètres d’affichage"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Interface en jeu"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Position Y de la caméra"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Garder le raccourci de déconnexion (Ctrl + F12) actif en jeu"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Masquer la minicarte"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Paramètres audio"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Mode d’affichage"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Bloquer"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Résolution de l’écran"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Numeric sample for the horizontal camera setting."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Numeric sample for the field-of-view counter."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Détecter le stick analogique"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Reculer la caméra\nRaccourci d’objet"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Option A","retention":"Preserves the stock generic first choice in French."}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Audio","retention":"French audio settings tab label."}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Option A","retention":"Preserves this dropdown’s generic first option."}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Masquer le panneau des points de compétence"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Filtrage des textures"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Emplacement de compétence 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Foncer"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Numeric sample for camera smoothing."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Paramètres des commandes"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Paramètres du chat"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Emplacement de compétence 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Bloquer (maintenir)\nSélection UI -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Désactivé"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"Multi-échantillonnage 2x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"Multi-échantillonnage 4x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"Multi-échantillonnage 8x"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Emplacement de compétence 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Maintenir la touche de déplacement latéral"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Masquer le compteur de latence <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Type de commande"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Numeric sample for the vertical camera setting."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interagir\nEmplacement de compétence"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Se déplacer\nRengainer l’arme (appui)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Post-traitement"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Sensibilité de la caméra"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Activer le filtre de réduction des couleurs"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Désactiver la lueur des enchantements"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Réinitialiser"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Option A","retention":"French wording matches the generic option sample."}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Réinitialiser"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Rappel\nRaccourci d’objet"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Souris et clavier"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Verrouiller la cible"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Lissage de la caméra"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Onglet Stats"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Masquer le panneau des points d’attribut"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Raccourci 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Contrôles de la caméra"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Raccourci 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Appliquer"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Volume de la musique"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Couper la musique"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Réinitialiser"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Apparence du curseur"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Filtrage anisotrope"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Estomper le texte du chat"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Bas"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Sélection de compétence ou d’objet (maintenir)\nNavigation dans l’interface"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Console de l’hôte"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Option A","retention":"Generic first-choice label has identical French wording."}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Estomper le texte du journal de jeu"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Qualité des textures"}

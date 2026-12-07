@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Журнал завдань заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Це завдання вже активне"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Інвентар заповнено. Завдання не прийнято"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Отримано предмет для завдання: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Прийнято завдання: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Інвентар спорядження заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Інвентар витратних предметів заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Інвентар товарів заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Покинуто завдання: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Поза групою"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Потрібні права лідера групи"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"The caller supplies the objective title and both numeric progress values."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Здано x{0} «{1}»."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" — виконано!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Надсилаємо завдання "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" · Кому: "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Очки вмінь скинуто."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Клас уже призначено"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Не вдалося перейти до «{0}». Потрібен рівень: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Тут не можна вибрати клас"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Підклас уже призначено"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Потрібний клас: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Потрібний клас — "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Потрібний рівень — {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Тут не можна вибрати клас"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Отримано очки вмінь. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Застосовано вміння: "}

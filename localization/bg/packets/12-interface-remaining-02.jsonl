@@ -1,0 +1,95 @@
+{"id":["asset","level1",17310,["m_Text"]],"target":"Тяло"}
+{"id":["asset","level1",17330,["m_Text"]],"target":"Наситеност на косата"}
+{"id":["asset","level1",17339,["m_Text"]],"target":"Въведи парола..."}
+{"id":["asset","level1",17369,["m_Text"]],"target":"24/24","retention":"Prepopulated current and maximum count."}
+{"id":["asset","level1",17380,["m_Text"]],"target":"Огледално обръщане на тялото"}
+{"id":["asset","level1",17388,["m_Text"]],"target":"Самостоятелна игра"}
+{"id":["asset","level1",17391,["m_Text"]],"target":"Хвърляне"}
+{"id":["asset","level1",17392,["m_Text"]],"target":"Опит до следв. ниво"}
+{"id":["asset","level1",17399,["m_Text"]],"target":"ГОТОВО"}
+{"id":["asset","level1",17428,["m_Text"]],"target":"0/48","retention":"Prepopulated lobby occupancy and capacity."}
+{"id":["asset","level1",17434,["m_Text"]],"target":"Преминаване между панели"}
+{"id":["asset","level1",17437,["m_Text"]],"target":"Коса"}
+{"id":["asset","level1",17440,["m_Text"]],"target":"Парола"}
+{"id":["asset","level1",17441,["m_Text"]],"target":"Екипировка"}
+{"id":["asset","level1",17455,["m_Text"]],"target":"Изоставяне"}
+{"id":["asset","level1",17468,["m_Text"]],"target":"Сфера на лобито"}
+{"id":["asset","level1",17469,["m_Text"]],"target":"Забрана за достъп на играч"}
+{"id":["asset","level1",17475,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Stock numerical experience preview with slash and percentage."}
+{"id":["asset","level1",17487,["m_Text"]],"target":"Име на сървъра"}
+{"id":["asset","level1",17523,["m_Text"]],"target":"2","retention":"Initial numerical display value at this field."}
+{"id":["asset","level1",17534,["m_Text"]],"target":"Вид предмет"}
+{"id":["asset","level1",17539,["m_Text"]],"target":"Макс. издръжливост"}
+{"id":["asset","level1",17551,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","level1",17573,["m_Text"]],"target":"Име на целта"}
+{"id":["asset","level1",17581,["m_Text"]],"target":"Нот"}
+{"id":["asset","level1",17584,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",17594,["m_Text"]],"target":"Покана в лобито"}
+{"id":["asset","level1",17649,["m_Text"]],"target":"Показване / скриване"}
+{"id":["asset","level1",17657,["m_Text"]],"target":"x00 стока за размяна"}
+{"id":["asset","level1",17659,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",17666,["m_Text"]],"target":"Прилагане на камък на потока (x00)"}
+{"id":["asset","level1",17668,["m_Text"]],"target":"2","retention":"Stock numeral in this separate display field."}
+{"id":["asset","level1",17698,["m_Text"]],"target":"+0000","retention":"Stock signed four-digit readout."}
+{"id":["asset","level1",17731,["m_Text"]],"target":"Глава"}
+{"id":["asset","level1",17736,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",17742,["m_Text"]],"target":"Мощ от сръчност"}
+{"id":["asset","level1",17751,["m_Text"]],"target":"Име"}
+{"id":["asset","level1",17752,["m_Text"]],"target":"Уши"}
+{"id":["asset","level1",17769,["m_Text"]],"target":"Нова случайна стока"}
+{"id":["asset","level1",17771,["m_Text"]],"target":"Q","retention":"Keyboard key printed on its shortcut label."}
+{"id":["asset","level1",17778,["m_Text"]],"target":"Клиенти"}
+{"id":["asset","level1",17790,["m_Text"]],"target":"Избягване"}
+{"id":["asset","level1",17796,["m_Text"]],"target":"Създаване на герой"}
+{"id":["asset","level1",17802,["m_Text"]],"target":"Вид лоби"}
+{"id":["asset","level1",17812,["m_Text"]],"target":"Уст. на природа"}
+{"id":["asset","level1",17828,["m_Text"]],"target":"Прякор"}
+{"id":["asset","level1",17831,["m_Text"]],"target":"Продажба"}
+{"id":["asset","level1",17900,["m_Text"]],"target":"999","retention":"Prepopulated three-digit numeric value."}
+{"id":["asset","level1",17926,["m_Text"]],"target":"Споделяне на задача"}
+{"id":["asset","level1",17927,["m_Text"]],"target":"Първоначално описание на умението"}
+{"id":["asset","level1",17930,["m_Text"]],"target":"Контраст"}
+{"id":["asset","level1",17946,["m_Text"]],"target":"2","retention":"Source display seed consists of a numeral."}
+{"id":["asset","level1",17954,["m_Text"]],"target":"Уста"}
+{"id":["asset","level1",17970,["m_Text"]],"target":"VI","retention":"Roman numeral used as a standalone display label."}
+{"id":["asset","level1",17973,["m_Text"]],"target":"Цвят"}
+{"id":["asset","level1",17984,["m_Text"]],"target":"Очи"}
+{"id":["asset","level1",17985,["m_Text"]],"target":"Точки"}
+{"id":["asset","level1",17992,["m_Text"]],"target":"Наблизо"}
+{"id":["asset","level1",17999,["m_Text"]],"target":"Търсене на лоби"}
+{"id":["asset","level1",18023,["m_Options","m_Options",0,"m_Text"]],"target":"Наблизо"}
+{"id":["asset","level1",18023,["m_Options","m_Options",2,"m_Text"]],"target":"По целия свят"}
+{"id":["asset","level1",18035,["m_Text"]],"target":"x999","retention":"Stock quantity display seed with its multiplier prefix."}
+{"id":["asset","level1",18055,["m_Text"]],"target":"Текстура на тялото"}
+{"id":["asset","level1",18057,["m_Text"]],"target":"Създаване на лоби"}
+{"id":["asset","level1",18058,["m_Text"]],"target":"Брояч до готовност"}
+{"id":["asset","level1",18061,["m_Text"]],"target":"Изгонване на играч"}
+{"id":["asset","level1",18102,["m_Text"]],"target":"Вземане на предмет"}
+{"id":["asset","level1",18108,["m_Text"]],"target":"Уст. на сенки"}
+{"id":["asset","level1",18114,["m_Text"]],"target":"P","retention":"Default key shown on the character-stat shortcut."}
+{"id":["asset","level1",18144,["m_Text"]],"target":"Име на мястото на картата"}
+{"id":["asset","level1",18147,["m_Text"]],"target":"Наситеност на тялото"}
+{"id":["asset","level1",18149,["m_Text"]],"target":"Въведи прякор..."}
+{"id":["asset","level1",18159,["m_Text"]],"target":"Използване"}
+{"id":["asset","level1",18163,["m_Text"]],"target":"- Име на подземието -"}
+{"id":["asset","level1",18172,["m_Text"]],"target":"Запазване и изход от играта?"}
+{"id":["asset","level1",18180,["m_Text"]],"target":"Ръце"}
+{"id":["asset","level1",18206,["m_Text"]],"target":"0/48","retention":"Initial occupancy and capacity on this separate display."}
+{"id":["asset","level1",18214,["m_Text"]],"target":"Ширина на главата"}
+{"id":["asset","level1",18230,["m_Text"]],"target":"I","retention":"Stock keyboard shortcut shown as a Latin key."}
+{"id":["asset","level1",18248,["m_Text"]],"target":"Име на сървъра"}
+{"id":["asset","level1",18258,["m_Text"]],"target":"Избор на вариант"}
+{"id":["asset","level1",18271,["m_Text"]],"target":"Контраст на тялото"}
+{"id":["asset","level1",18286,["m_Text"]],"target":"Нот"}
+{"id":["asset","level1",18289,["m_Text"]],"target":"Без повторно показване"}
+{"id":["asset","level1",18299,["m_Text"]],"target":"Използване на сълза (x00)"}
+{"id":["asset","level1",18310,["m_Text"]],"target":"<< Предишна"}
+{"id":["asset","level1",18314,["m_Text"]],"target":"Задачи"}
+{"id":["asset","level1",18317,["m_Text"]],"target":"2","retention":"Numeric initial value on this separate widget."}
+{"id":["asset","level1",18319,["m_Text"]],"target":"Гея (PvE)"}
+{"id":["asset","level1",18322,["m_Text"]],"target":"Избягване %"}
+{"id":["asset","level1",18324,["m_Text"]],"target":"Корем"}
+{"id":["asset","level1",18350,["m_Text"]],"target":"Физ. крит. удар"}
+{"id":["asset","level1",18355,["m_Text"]],"target":"Контраст"}
+{"id":["asset","level1",18360,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","level1",18367,["m_Text"]],"target":"+0000","retention":"Separate signed numerical readout with leading zeros."}

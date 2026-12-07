@@ -1,0 +1,96 @@
+{
+  "status": "static-editorial-accepted",
+  "locale": "ru",
+  "sourceBuild": 21474249,
+  "scope": "Player-facing text and wording for text-bearing images",
+  "sourceInventory": {
+    "path": ".asset-work/atlyss-source-inventory-v6.json",
+    "sha256": "714aa059e233fd0b1ea6967cdbe8af2f7101b647a8c5d6c4462bfffc5fb3b1d0",
+    "sourceIds": 6380,
+    "protectedTextValues": 25909,
+    "protectedRawTextAssets": 3,
+    "protectedArtworkTextures": 4
+  },
+  "coverage": {
+    "sourceOccurrences": 6380,
+    "directWording": 6267,
+    "composedWording": 113,
+    "needsWording": 0,
+    "remainingByKind": {}
+  },
+  "approvedRussianGlossarySha256": "b119315c2f30e80533c08938764489f286b7b5f815d90802f33dc5913d82f3d0",
+  "authored": {
+    "localization/ru/colossus-dialogue.psv": "a68bb0bb4600eedf8de5c86de73cf5174c89f644bd3bfe886835f4b1ed06afe5",
+    "localization/ru/dialog-ammagon.psv": "44464a7e42ae2baff5a98fd0840af41cc55ec03cce6a622472f5ec6c91f06d8a",
+    "localization/ru/dialog-angela.psv": "738d50afe17c6f1ff8610f39ee846252d5a5c345d0b692dcbe6bdee224a940cd",
+    "localization/ru/dialog-enok.psv": "ea3c71f28799d3f389983485cc94ac0abf53c4ab6d28604d5648f7f9c8411933",
+    "localization/ru/dialog-sally.psv": "23bb4e04af61b6732111c3d16027682aa8448ad0ba1778137f5d203321a46277",
+    "localization/ru/dialog-zuula.psv": "7bf2701070b8aab39b9bce59d06574b5b2978b87098beed89bc0203547d948be",
+    "localization/ru/display-names.psv": "6108b03284c4074d4e21bce676c4d6857aa1edb0bdba22ae6f0332cc33988465",
+    "localization/ru/effect-labels.psv": "abce073c13a24030beae2aa0da2d20fcfc76581a96608d15b949c34dacd8bf61",
+    "localization/ru/interface-text.json": "9df5b56e327b9f83145621b69c6016eb5bdd52f612edc1e9a8d1015b4c28cf33",
+    "localization/ru/item-and-effect-descriptions.psv": "5bea64c0c85cc840bfd1deabbeeafd5520bc995594a4e765c4430d2fdb4da9ea",
+    "localization/ru/managed-ui-text.json": "0b57f18846947cbc33a3a4f8888e972e22cdcd38354285ab61a54c1fa11ba292",
+    "localization/ru/quest-descriptions.psv": "02e8f4ae3f22f7935934a6e9ffea01fd1629cf8525fab8a35369828afb051ac5",
+    "localization/ru/quest-labels.psv": "4cbfe28ead5248ab7c0bed37bc418506e970baaa15983c42f2e3bd5c3ca3ac65",
+    "localization/ru/quest-progress.psv": "5722386825ebb36077ba5f408ca584866c6e0ca3702b485b0bcbb0c3040de9b0",
+    "localization/ru/remaining-asset-text.json": "d42a7bee335ee44af97a9fc62fb6e7585c3973cdb37730974df6a229ab4682a2",
+    "localization/ru/skill-descriptions.psv": "dfac0a9d12544a28ff10a55e9f385f1c34a36e8d46b69b691a2d65fb4eb04f76",
+    "localization/ru/special-composed.json": "d865310e6cdeec43a911dfc2af85333323efc67a88e7d1ad7f652f86debd0586",
+    "localization/ru/special-dialogue.json": "9c8ec79743bddd672213621e5649bebae0dd0940e53313dd6e0c2432fb88d327",
+    "localization/ru/special-local-dialogue.json": "86e0f35e6af8e4dc5b16929bde67179616f48c44caadc41678422fff3d636a16",
+    "localization/ru/special-objective-aliases.json": "7bfc23b71ed5f5b0e6760f582505091a29939ea4dbcdc0f747bc8a9532e5959e",
+    "localization/ru/special-quest-descriptions.json": "4c7ea6ee315279fde26db79ee3548d9edda48dbf245db9323aa811b3b38a9849",
+    "localization/ru/special-quest-labels.json": "d3c467ba1195b2fe0db2fc9ba7e3e0acb8a31b9855c084eff7551d44995a5609",
+    "localization/ru/special-textures.json": "72c3aa2d69e5af584d9dba1152326274d01d78fc6cdfc457818ccd60f8e91055",
+    "localization/ru/special-trigger-wording.json": "1699e0af2dcd4ab42136d2b5c47661bbf60b965ebb22831d923e85b68fc727c3"
+  },
+  "derived": {
+    ".asset-work/ru-editorial-cycle03/derived/coverage.json": "d2222a8bea1e352238114cf332463f5152a2a070e30913783174099170360aa1",
+    ".asset-work/ru-editorial-cycle03/derived/draft.json": "8d51c0358773f375a6fd5bc40018b50bae53cfa1a78e1bf265552d3274875599",
+    ".asset-work/ru-editorial-cycle03/derived/interface.json": "258d50fe6f820159a5079c909d3e02f2c9622a520c3a1feb478b3f69c7fd3b8f",
+    ".asset-work/ru-editorial-cycle03/derived/items.json": "3dafddb2502ad3cffdc2f059a9e46c477a3f05b6a520a57b92bfa1a65869023d",
+    ".asset-work/ru-editorial-cycle03/derived/names.json": "79e7782740abbfdbdc2f23dea0ae897837a0e075542877de3fe5e7622cfc8b5b"
+  },
+  "registry": {
+    "path": "assets/build-21474249/special-cases.json",
+    "sha256": "07005329c04437850ffb455d3a31c2be19f0e9624cea5616267f9be68ac70f7c"
+  },
+  "verifiedCandidateRevisionSha256": "a9d6b53cf61c1d77bec0a8905e42f5bc1023e09e0b95fcf6d326227d1cee96a2",
+  "completeSemanticAudit": {
+    "localization/audit/ru/01-composed-and-image-wording.json": "49ffc2d543a7c3bb1b570c3e7b060d9b5edd49e5e72a670a57298ebf97f5428d",
+    "localization/audit/ru/02-map-and-quest-labels.json": "633cd43f4a227eb155d5154fdc10d8c1817037856ac9e811761d8a8666ffb8e5",
+    "localization/audit/ru/03-angela-quest-descriptions.json": "827be84475f06ff0339bf0f98144a18dbb4de7438cb26aa4c522f64e7a4c0aa8",
+    "localization/audit/ru/04-remaining-quest-descriptions.json": "c361c649cd5c7c3b0ca189f8e37f34022d9a4dd662ba01aee6587469d1aeeaf5",
+    "localization/audit/ru/05-angela-dialogue-and-quest-tracker.json": "12a766403fead9097ce58cbfc3ad013cafaeb981da6d9f4bf59c3666f7e9e19b",
+    "localization/audit/ru/06-named-quest-giver-dialogue.json": "fe6647b3c803ea54a22eb7205a15c311f11f257264b5603cdf7999816d12e3f0",
+    "localization/audit/ru/07-merchants-and-other-scripted-dialogue.json": "a7bbd0dd0872a43e4b8143da7accb3981cea6e1d62ce9644d09a0ca25f8fa0ee",
+    "localization/audit/ru/08-scene-local-dialogue.json": "fa8a7521bb1d84b7bd708d4c4ec3213f896740e14d20daef5cf0cc9b5cfeb215",
+    "localization/audit/ru/09-tutorials-and-trigger-prompts.json": "a4ae0ad83772da263147d210d9366a679c73c80ba3196b637c84990a7966e83a",
+    "localization/audit/ru/10-equipment-shop-resource-and-race-labels.json": "c9b6dde5715c6edc0a378809c2e0b7260e0fe654b442243a2366c2175953a3bc",
+    "localization/audit/ru/11-interface-settings-and-early-hud.json": "8f37233584345466494b830a054e71481476d26363a961b206ae076d309301ff",
+    "localization/audit/ru/12-interface-remaining.json": "cb893700f8e45ee2badf652c5e628bd757ec5565531edbf7053b13e949ed1020",
+    "localization/audit/ru/13-display-labels-excluding-items-and-maps.json": "9c25b3c9998c51f42a2e9ca987d02165e1e06d84260fc941af7e899cb3644fbf",
+    "localization/audit/ru/14-equipment-names-and-descriptions-part-1.json": "01ddd8394e49667d6985463143ad55e9ba25e6aaf0deebb5a12ac89762bc1403",
+    "localization/audit/ru/15-weapons-consumables-trade-and-scroll-items.json": "a5c67089c4702b55c7b8ee686dace8ebd186b2037da7e61f56bc137e4de11b23",
+    "localization/audit/ru/16-effects-equipment-bonuses-and-skills.json": "5e1bebea6c575b346af371420b61a42964ef06e6429c403a007cf337b6c010c6",
+    "localization/audit/ru/17-managed-interface-part-1.json": "54cb8f7b564b907caa928f4a31799a04106fc26ff8c32a1e2bcb4f54451a13af",
+    "localization/audit/ru/18-managed-interface-part-2.json": "4aa9199d44e4086484ced919e6d887921d17b0e2e826e5278ef8764dca6f23f5"
+  },
+  "independentReviews": {
+    "localization/audit/ru/cycle-01/independent-review.json": "78698c3c9a50d06821cb1ab57601555fa1493f14a889c270aaa504b81a9eba90",
+    "localization/audit/ru/cycle-02/independent-delta/independent-review.json": "8191230c1f08f481840f1e982bf48a91bdc4288a21283c5cdd9db712dd9d3b99",
+    "localization/audit/ru/cycle-03/independent-delta/independent-review.json": "380fa5b76a40d319cbe6972e18e4ddc83e73f1624841e337c90e6c9e69a877ca"
+  },
+  "unresolvedEditorialFindings": [],
+  "preservedSourceDiscrepancies": {
+    "89404": "10 Deathgel Cores stated in prose; 5 required by stock objective",
+    "89406": "10 Deathgel Cores stated in prose; 5 required by stock objective"
+  },
+  "staticVerification": "Canonical authored inputs match the clean candidate. Source inventory and all five derived artifacts reproduced byte-for-byte. Special-case validator, placeholder identities, and all four joined quest-share outcomes passed.",
+  "gameExecution": "not-run",
+  "visual": "not-run",
+  "packaging": "outside this text stage",
+  "publication": "outside this text stage",
+  "workingTree": "Canonical local project folder. No local game Git checkout is configured."
+}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Sumu"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Msalaba</color> kwa <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Pigo la Ngao</color> kwa <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Bapa</color> kwa <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Chomo la Kufisha</color> kwa <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Katari</color> kwa <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Kucha ya Mtiririko</color> kwa <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Fimbo za Enzi</color> kwa <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Kukanyaga</color> kwa <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Bapa Kubwa</color> kwa <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Siku ya Malipo</color> kwa <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Pinde</color> kwa <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Restora</color> kwa <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Unapata baraka ya kurejesha Uhai ukifanikiwa kupiga shabaha kwa Pigo la Kumaliza."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Pigo la Kumaliza</color> kwa <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Bapa Kubwa</color> kwa <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Mshale wa Sumu</color> kwa <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Pinde</color> kwa <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Kombora la Mtiririko</color> kwa <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Huongeza nyongeza ya madhara ya <color=yellow>Kengele</color> kwa <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Pigo la Kumaliza</color> kwa <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Huongeza nguvu ya stadi <color=yellow>Mshale wa Sumu</color> kwa <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Unga wa Kizimwi"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Hukufanya usionekane. Athari inaisha ukishambulia."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Uchokozi"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Huongeza Tishio na kupunguza Kinga kwa $STAT_DEFENSE, pamoja na Uwezo wa Mashambulizi kwa $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalini"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Ustahimilivu wote umerejeshwa."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Mbubujiko wa Damu"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Madhara $APPLY_HEALTH ya kuvuja damu $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Ghadhabu"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Huongeza Sifa zote za Nguvu kwa $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Pigo la Ngao"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Butwaa."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Wimbi la Mshtuko"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Butwaa."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Kukanyaga"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Hupunguza kasi ya mwendo kwa $MOVSPEED. Hupunguza Kinga kwa $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Mweko wa Msalaba"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Hupunguza Kinga dhidi ya Uchawi kwa $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Mkuki wa Mtiririko"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Butwaa."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Kutia Baraka"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Huongeza Uwezo wa Uchawi kwa $STAT_MAGICPOWER na Kinga dhidi ya Uchawi kwa $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Mlipuko wa Nyota"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Butwaa."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Hufyonza hadi madhara $ABSORB."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Wingu Jeusi"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Upofu. Usahihi wa kupiga umepungua kwa $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Hofu"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Hofu. Huwezi kujidhibiti."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Kasi"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Huongeza kasi ya kutumia stadi na hupunguza muda wa kusubiri kabla ya kuzitumia tena."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Jina maalumu la uchawi wa Moto katika faharasa."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Moto unaowaka. Madhara $APPLY_HEALTH ya Moto $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Maangamizi"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Hufanya madhara $APPLY_HEALTH ya Kivuli $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Mwanzo"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Hupunguza Ukinzani dhidi ya Utakatifu kwa $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Jina maalumu la uchawi wa uponyaji katika faharasa."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Hurejesha Uhai $BASEPOWER $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Kinga ya Kivuli"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Huongeza Ukinzani dhidi ya Kivuli kwa $STAT_RESISTSHADOW na Kinga dhidi ya Uchawi kwa $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Mtego wa Miiba"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Hufanya madhara $BASEPOWER ya Asili $RATE Hupunguza kasi ya mwendo kwa $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Pete ya Muhuri wa Hila"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Ukwepaji unaongezeka kwa $STAT_EVASION. Nafasi ya Pigo Kuu inaongezeka kwa $STAT_CRITRATE. Huongeza Uwezo wa Ustadi kwa $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Chomo la Kufisha"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Hupunguza Kinga kwa $STAT_DEFENSE. Hupunguza kasi ya mwendo kwa $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Pazia la Ukungu"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Hukufanya usionekane na hurejesha Uhai $BASEPOWER $RATE Ukishambulia, athari inaisha."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Siku ya Malipo"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Ulipigwa na butwaa na kuibiwa na Jambazi. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Mshale wa Sumu"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Madhara $APPLY_HEALTH ya Asili $RATE Hupunguza Kinga kwa $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Bunduki ya Chembe"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Kengele"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Kitabu cha Uchawi"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Bila Silaha"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Bapa Kubwa"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Rungu"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Silaha ya Mpini Mrefu"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Baraka"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Laana"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Utayari"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Stadi inayofuata inayoruhusu athari hii hutendeka papo hapo bila gharama ya Mana, Uhai au Ustahimilivu. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Utulivu wa Ndani"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Shambulizi linalofuata linaloruhusu athari hii litakuwa Pigo Kuu."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Faida ya Mwendo"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Huongeza kasi ya mwendo kwa $MOVSPEED na Ukwepaji kwa $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Kupona"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Hurejesha Uhai $BASEPOWER $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Ruba Mnyonyaji"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Madhara $APPLY_HEALTH ya kufyonza $RATE"}

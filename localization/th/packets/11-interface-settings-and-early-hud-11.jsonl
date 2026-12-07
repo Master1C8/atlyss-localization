@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 99952, ["m_Text"]], "target": "12", "retention": "Initial health count for this action slot."}
+{"id": ["asset", "resources.assets", 99976, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 99980, ["m_Text"]], "target": "0", "retention": "Initial magic critical stat value."}
+{"id": ["asset", "resources.assets", 100002, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "resources.assets", 100018, ["m_Text"]], "target": "ซ้าย"}
+{"id": ["asset", "resources.assets", 100019, ["m_Text"]], "target": "ซ้าย"}
+{"id": ["asset", "resources.assets", 100037, ["m_Text"]], "target": "99", "retention": "Initial maximum mana display."}
+{"id": ["asset", "resources.assets", 100049, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100050, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100059, ["m_text"]], "target": "กล่องแชต"}
+{"id": ["asset", "resources.assets", 100065, ["m_Text"]], "target": "การกรองพื้นผิว"}
+{"id": ["asset", "resources.assets", 100148, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100205, ["m_Text"]], "target": "0", "retention": "Initial mind stat value."}
+{"id": ["asset", "resources.assets", 100208, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 100210, ["m_Text"]], "target": "ตำแหน่งกล้องแกน X"}
+{"id": ["asset", "resources.assets", 100211, ["m_Text"]], "target": "ตำแหน่งกล้องแกน X"}
+{"id": ["asset", "resources.assets", 100220, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count with stock parentheses."}
+{"id": ["asset", "resources.assets", 100263, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100272, ["m_Text"]], "target": "ระดับเสียงพูด\n"}
+{"id": ["asset", "resources.assets", 100277, ["m_Text"]], "target": "12", "retention": "Initial health count for this action slot copy."}
+{"id": ["asset", "resources.assets", 100316, ["m_Options", "m_Options", 0, "m_Text"]], "target": "เมาส์และคีย์บอร์ด"}
+{"id": ["asset", "resources.assets", 100316, ["m_Options", "m_Options", 1, "m_Text"]], "target": "จอยเกม"}
+{"id": ["asset", "resources.assets", 100317, ["m_Options", "m_Options", 0, "m_Text"]], "target": "เมาส์และคีย์บอร์ด"}
+{"id": ["asset", "resources.assets", 100317, ["m_Options", "m_Options", 1, "m_Text"]], "target": "จอยเกม"}
+{"id": ["asset", "resources.assets", 100331, ["m_Text"]], "target": "ซ่อน UI ในเกม"}
+{"id": ["asset", "resources.assets", 100332, ["m_Text"]], "target": "ซ่อน UI ในเกม"}
+{"id": ["asset", "resources.assets", 100356, ["m_Text"]], "target": "แสดงป้าย [HOST] บนตัวละครของโฮสต์"}
+{"id": ["asset", "resources.assets", 100376, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100377, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100398, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "resources.assets", 100447, ["m_Text"]], "target": "99", "retention": "Initial current mana display."}
+{"id": ["asset", "resources.assets", 100451, ["m_text"]], "target": "ข้อความแจ้งเหตุการณ์ในเกม"}
+{"id": ["asset", "resources.assets", 100478, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 100486, ["m_Text"]], "target": "12", "retention": "Initial ammunition count for this action slot."}
+{"id": ["asset", "resources.assets", 100508, ["m_Text"]], "target": "0", "retention": "Initial dexterity stat value."}
+{"id": ["asset", "resources.assets", 100509, ["m_Text"]], "target": "0", "retention": "Initial range stat value."}
+{"id": ["asset", "resources.assets", 100550, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100551, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 100658, ["m_Text"]], "target": "การประมวลผลภาพภายหลัง"}
+{"id": ["asset", "resources.assets", 100699, ["m_Text"]], "target": "กลับ"}
+{"id": ["asset", "resources.assets", 100712, ["m_Text"]], "target": "0", "retention": "Initial critical stat value."}
+{"id": ["asset", "resources.assets", 100739, ["m_Text"]], "target": "0", "retention": "Initial numeric field value."}
+{"id": ["asset", "resources.assets", 100768, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 100789, ["m_Text"]], "target": "0", "retention": "Initial defense stat value."}
+{"id": ["asset", "resources.assets", 100794, ["m_Text"]], "target": "ความไวกล้อง"}
+{"id": ["asset", "resources.assets", 100805, ["m_Text"]], "target": "เลือกตัวเลือก"}
+{"id": ["asset", "resources.assets", 100806, ["m_Text"]], "target": "เลือกตัวเลือก"}
+{"id": ["asset", "resources.assets", 100807, ["m_Text"]], "target": "0", "retention": "Initial magic defense stat value."}
+{"id": ["asset", "resources.assets", 100810, ["m_Text"]], "target": "ผังปุ่มจอยเกม"}
+{"id": ["asset", "resources.assets", 100811, ["m_Text"]], "target": "ผังปุ่มจอยเกม"}
+{"id": ["asset", "resources.assets", 100849, ["m_text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 100869, ["m_Text"]], "target": "99", "retention": "Initial stat point notification count."}
+{"id": ["asset", "resources.assets", 100882, ["m_Text"]], "target": "กลับ"}
+{"id": ["asset", "resources.assets", 100908, ["m_Text"]], "target": "12", "retention": "Initial ammunition count for this action slot copy."}
+{"id": ["asset", "resources.assets", 100931, ["m_Text"]], "target": "0", "retention": "Initial maximum mana stat value."}
+{"id": ["asset", "resources.assets", 100992, ["m_Text"]], "target": "99", "retention": "Initial numeric nature resistance value."}
+{"id": ["asset", "resources.assets", 101029, ["m_Text"]], "target": "ล็อกเป้าหมาย"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 0, "m_Text"]], "target": "แบบหน้าต่าง"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 1, "m_Text"]], "target": "เต็มจอ (ไร้ขอบ)"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 2, "m_Text"]], "target": "เต็มจอ"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 0, "m_Text"]], "target": "แบบหน้าต่าง"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 1, "m_Text"]], "target": "เต็มจอ (ไร้ขอบ)"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 2, "m_Text"]], "target": "เต็มจอ"}
+{"id": ["asset", "resources.assets", 101042, ["m_Text"]], "target": "มุมมองภาพ"}
+{"id": ["asset", "resources.assets", 101043, ["m_Text"]], "target": "มุมมองภาพ"}
+{"id": ["asset", "resources.assets", 101044, ["m_Text"]], "target": "แท็บค่าสถานะ"}
+{"id": ["asset", "resources.assets", 101080, ["m_Text"]], "target": "0", "retention": "Initial maximum stamina stat value."}
+{"id": ["asset", "resources.assets", 101133, ["m_Text"]], "target": "แสดงป้ายชื่อตัวละครของคุณ"}
+{"id": ["asset", "resources.assets", 101144, ["m_Text"]], "target": "เมาส์และคีย์บอร์ด"}
+{"id": ["asset", "resources.assets", 101150, ["m_Text"]], "target": "เปิดเมนูแท็บ"}
+{"id": ["asset", "resources.assets", 101151, ["m_Text"]], "target": "เปิดเมนูแท็บ"}
+{"id": ["asset", "resources.assets", 101169, ["m_Text"]], "target": "ซ่อนไอคอนเหนือหัว NPC"}
+{"id": ["asset", "resources.assets", 101170, ["m_Text"]], "target": "ซ่อนไอคอนเหนือหัว NPC"}
+{"id": ["asset", "resources.assets", 101191, ["m_Text"]], "target": "99", "retention": "Initial numeric fire resistance value."}
+{"id": ["asset", "resources.assets", 101219, ["m_Text"]], "target": "12", "retention": "Initial ammunition count for this separate action slot."}
+{"id": ["asset", "resources.assets", 101274, ["m_Text"]], "target": "เปิดใช้เอฟเฟกต์หน้าจอสั่น"}
+{"id": ["asset", "resources.assets", 101275, ["m_Text"]], "target": "เปิดใช้เอฟเฟกต์หน้าจอสั่น"}
+{"id": ["asset", "resources.assets", 101288, ["m_Text"]], "target": "เกม"}
+{"id": ["asset", "resources.assets", 101289, ["m_Text"]], "target": "เกม"}
+{"id": ["asset", "resources.assets", 101297, ["m_Text"]], "target": "5", "retention": "Initial vertical camera setting value."}
+{"id": ["asset", "resources.assets", 101300, ["m_Text"]], "target": "หวนคืน\nช่องลัดไอเทม"}
+{"id": ["asset", "resources.assets", 101312, ["m_Text"]], "target": "คืนค่า"}
+{"id": ["asset", "resources.assets", 101325, ["m_Text"]], "target": "12", "retention": "Initial stamina count for this action slot."}
+{"id": ["asset", "resources.assets", 101366, ["m_Text"]], "target": "12", "retention": "Initial mana count for this action slot."}
+{"id": ["asset", "resources.assets", 101378, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 101379, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 101403, ["m_Text"]], "target": "ซ่อนตัวติดตามเควสต์"}
+{"id": ["asset", "resources.assets", 101404, ["m_Text"]], "target": "ซ่อนตัวติดตามเควสต์"}
+{"id": ["asset", "resources.assets", 101448, ["m_Text"]], "target": "คืนค่าปุ่มควบคุม"}
+{"id": ["asset", "resources.assets", 101449, ["m_Text"]], "target": "คืนค่าปุ่มควบคุม"}
+{"id": ["asset", "resources.assets", 101457, ["m_text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 101458, ["m_Text"]], "target": "ชื่อสายอาชีพ"}
+{"id": ["asset", "resources.assets", 101468, ["m_Text"]], "target": "99", "retention": "Initial numeric earth resistance value."}
+{"id": ["asset", "resources.assets", 101499, ["m_Text"]], "target": "0", "retention": "Initial movement speed stat value."}
+{"id": ["asset", "resources.assets", 101502, ["m_Text"]], "target": "ช่องลัดไอเทมใช้แล้วหมด"}

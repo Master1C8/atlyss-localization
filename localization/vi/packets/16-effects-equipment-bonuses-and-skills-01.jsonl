@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Mở khóa và cường hóa đòn tích lực và đòn đánh khi nhảy bằng vũ khí hệ Khéo léo.</color>\n\nĐể đánh tích lực, $CHARGEATKINPUT.\n\nNgoài ra, tăng sát thương của vũ khí hệ Khéo léo thêm <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Mở khóa đòn tích lực bằng vũ khí hệ Tâm trí.</color>\n\nĐể đánh tích lực, $CHARGEATKINPUT.\n\nNgoài ra, tăng sát thương của vũ khí hệ Tâm trí thêm <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Mở khóa và cường hóa đòn tích lực và đòn đánh khi nhảy bằng vũ khí hệ Sức mạnh.</color>\n\nĐể đánh tích lực, $CHARGEATKINPUT.\n\nNgoài ra, tăng sát thương của vũ khí hệ Sức mạnh thêm <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Đánh liên tiếp các mục tiêu ở ngay phía trước, gây $DMG sát thương mỗi đòn, tối đa bốn đòn. Không thể né."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Khiêu khích các mục tiêu xung quanh, đẩy độ uy hiếp lên tối đa và giảm Phòng thủ của chúng."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Bắn chùm đạn tỏa rộng, gây \n$DMG sát thương hai lần."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Bắn một phát tập trung xuyên qua các mục tiêu, gây $DMG sát thương. Không thể né."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Phóng cùng lúc ba tia lửa gây $DMG sát thương Lửa. Hai tia đầu bay thẳng về phía trước, tia cuối bay vòng quanh người thi triển."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Phóng nhiều kim băng, mỗi kim gây $DMG sát thương Nước. Gây hiệu ứng phép làm chậm mục tiêu."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Uốn mặt đất thành một hàng chín mũi đá, mỗi mũi gây $DMG sát thương Đất. Đòn trúng có thể gây chảy máu."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Gọi ba cột nước lạnh buốt trồi lên trước mặt, mỗi cột gây $DMG sát thương Nước."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Phóng một ấn phép gió ra phía trước, đẩy mạnh mục tiêu trúng đòn ra xa. Gây $DMG sát thương Tự nhiên."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Gọi một tảng đá khổng lồ nện xuống đất, đẩy lùi mục tiêu. Gây $DMG sát thương Đất."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Hồi ngay $DMG Máu cho người thi triển và đồng minh gần đó."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Hồi <color=yellow>50</color> Mana cho người thi triển bằng cách tiêu hao Máu."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Tiêu hao Mana để hồi ngay toàn bộ Thể lực của người thi triển."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Triệt tiêu lực đẩy lùi mạnh từ các đòn đánh có cấp thấp hơn, bằng, hoặc cao hơn Chiến binh tối đa hai cấp. <color=yellow>Không áp dụng với bẫy và hiểm họa.</color>\n\nGiảm <color=yellow>50%</color> Thể lực tiêu hao khi chặn đòn.\n\nNgoài ra, mỗi lần chặn thành công có <color=yellow>45%</color> khả năng không tốn Thể lực."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Chiến binh lướt tới, tung đòn nặng gây $DMG sát thương lên mỗi mục tiêu sát bên. \n\nGiữ $DASHINPUT để tích lực, rồi thả khi đã tích đủ. <color=yellow>Không thể tích lực khi đang chặn, tấn công hoặc thi triển kỹ năng khác.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Khi đỡ đúng nhịp một đòn cận chiến, Chiến binh phản lại sát thương lên kẻ ra đòn.\n\nNgoài ra, tăng <color=yellow>40%</color> cả khoảng thời gian có thể đỡ đúng nhịp lẫn thời gian mục tiêu bị loạng choạng sau khi bị đỡ."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Gây $DMG sát thương lên mục tiêu gần đó, sau đó khiến chúng chảy máu."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Chiến binh ném vũ khí như boomerang, liên tục gây $DMG sát thương khi vũ khí va vào mục tiêu."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Tung đòn kết liễu lên các mục tiêu sát bên, gây $DMG sát thương. Mục tiêu không thuộc loại tinh nhuệ còn <color=yellow>30% Máu trở xuống</color> sẽ chết ngay. \n\nNgoài ra, Chiến binh hồi Máu bằng <color=yellow>15%</color> sát thương gây ra."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Kích động Chiến binh và đồng minh gần đó nổi cơn cuồng nộ, <color=lime>tạm thời tăng mọi chỉ số Uy lực.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Gây $DMG sát thương lên các mục tiêu sát bên và làm choáng chúng."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Nện xuống đất, phát ra sóng chấn động gây $DMG sát thương lên các mục tiêu."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Giậm mạnh xuống đất, gây $DMG sát thương lên các mục tiêu gần đó."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Giúp Thánh kỵ sĩ giữ tâm trí thanh thoát, nhịp nhàng, tăng Uy lực phép và Phòng thủ phép thêm <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Tạo một suối thiêng dưới chân Thánh kỵ sĩ. Theo thời gian, suối vừa gây $DMG sát thương lên mục tiêu gần đó, vừa hồi một lượng Máu tương ứng cho người thi triển cùng đồng minh trong vùng. Tạo độ uy hiếp cao."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Đặt một ấn thiêng lên Thánh kỵ sĩ, khiến đòn cận chiến tiếp theo gây thêm $DMG sát thương lên các mục tiêu sát bên."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Mở khóa khả năng dịch chuyển nhanh từ điểm này sang điểm khác. Nhấn nhanh $DASHINPUT hai lần để dịch chuyển."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Tăng tốc độ hồi Mana thêm <color=yellow>36%</color> và Mana tối đa thêm <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Tạo một điểm bùng nổ năng lượng bí thuật, gây $DMG sát thương lên mục tiêu trúng phép."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Phóng đạn phép phát nổ khi va chạm, đánh tối đa bốn lần, mỗi lần gây $DMG sát thương nặng."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Gọi ra một vuốt bí thuật tầm ngắn, chém mục tiêu hai lần, mỗi nhát gây $DMG sát thương."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Phóng một ngọn giáo bí thuật xuyên thấu tầm ngắn, gây $DMG sát thương. Trói chân các mục tiêu sát bên."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Ban một ân huệ huyền bí cho người thi triển và đồng minh gần đó."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Phóng một vòng năng lượng phép quanh người thi triển, gây $DMG sát thương và đẩy lùi mục tiêu trúng đòn."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Tạo một lá chắn phép quanh người thi triển để hấp thụ sát thương."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Hồi $DMG Máu cho người thi triển và các mục tiêu phe mình ở gần."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Gọi ra một đám mây phép Bóng tối bùng nổ, gây $DMG sát thương Bóng tối. Làm mù mục tiêu trúng đòn, giảm độ chính xác khi tấn công."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Gieo sợ hãi cho các mục tiêu không thuộc loại tinh nhuệ trong vùng, khiến chúng chạy tán loạn trong chốc lát."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Tăng tốc độ thi triển và hồi chiêu kỹ năng cho người thi triển và các đồng minh gần đó."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Duy trì một cơn bão mảnh băng giáng từ trên trời xuống trong một khoảng thời gian, đóng băng và gây $DMG sát thương Nước lên các mục tiêu trong vùng."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Gọi lửa phủ một vùng hình nón rộng, gây $DMG sát thương Lửa rồi thiêu đốt mọi mục tiêu trúng phép trong vùng."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Gọi một ấn phép tạo lốc Bóng tối, gây $DMG sát thương Bóng tối tối đa ba lần lên các mục tiêu trong vùng."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Triệu hồi linh thú thiên về tấn công. Linh thú đi theo Pháp sư và tấn công những mục tiêu Pháp sư đánh, gây sát thương phép trong khoảng $DMG. <color=yellow>\n\nKhi linh thú có mặt trên sân, Mana tối đa của người thi triển giảm một lượng bằng Mana tiêu hao để triệu hồi.</color> Dùng lại kỹ năng để thu hồi linh thú."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Chúc phúc cho người thi triển và đồng minh gần đó, tăng mức thưởng kinh nghiệm thêm 5%, đồng thời tăng Kháng Thánh và hiệu quả hồi Máu."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Bọc người thi triển và đồng minh xung quanh trong màn chắn ánh sáng, giáng đòn trừng phạt lên những kẻ đánh trúng họ."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Phóng một tia sáng thiêng, hồi Máu cho đồng minh trên đường đi và liên tục gây $DMG sát thương Thánh lên mục tiêu bị tia chiếu trúng."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Xóa hiệu ứng bất lợi trên người thi triển và đồng minh xung quanh."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Gắn một quả bom thánh hẹn giờ lên các mục tiêu xung quanh, gây $DMG sát thương Thánh và giảm Kháng Thánh của chúng."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Tạo một ấn thiêng hồi $DMG Máu cho người thi triển và đồng minh xung quanh, đồng thời cho họ hiệu ứng hồi Máu theo thời gian."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Hồi sinh tất cả đồng minh đã ngã xuống trong một vùng rộng quanh người thi triển và hồi đầy Máu cho họ."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Dựng kết giới cho người thi triển và đồng minh gần đó, tăng Kháng Bóng tối và Phòng thủ phép."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Mở khóa khả năng <color=yellow>nhảy ba lần, nhảy lướt và bật nảy.</color>\n\nNhấn nhanh $DASHINPUT hai lần để nhảy lướt, hoặc nhấn giữ để bật nảy."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Tăng né tránh thêm <color=yellow>15%</color>, đồng thời tăng tốc độ lúc bắt đầu di chuyển và tốc độ lướt."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Đặt một bẫy nổ khi mục tiêu đến gần, gây $DMG sát thương."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Rải bẫy quanh người thi triển, liên tục gây $DMG sát thương cho các mục tiêu trong vùng."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Ban ân huệ giúp người thi triển và đồng minh gần đó thêm sung sức và khéo léo."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Đâm các mục tiêu gần đó, gây $DMG sát thương và khiến chúng trúng độc."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Gọi sương mù để người thi triển ẩn mình và được hồi Máu trong chốc lát khi tàng hình."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Cướp tiền các mục tiêu sát bên, gây $DMG sát thương. Quái trúng đòn bị cướp, choáng và đánh rơi tiền. Quái đã bị cướp sẽ không rơi tiền lần nữa."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Bắn đạn tẩm nọc, gây $DMG sát thương và khiến mục tiêu trúng độc."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Bắn đạn lên trời, rải mưa mảnh đạn xuống một vùng bên dưới. \n\nLiên tục gây $DMG sát thương lên các mục tiêu trong vùng."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Ban Thi triển tự do. Kỹ năng kế tiếp đủ điều kiện thi triển tức thì, không tốn Mana, Máu hay Thể lực. Vật phẩm bắt buộc vẫn bị tiêu hao. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Cho hiệu ứng bảo đảm đòn đánh tiếp theo có 100% khả năng chí mạng."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Tăng tốc độ di chuyển và khả năng né tránh."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Đưa bạn về Thánh Điện và mở một cổng trở lại nơi vừa rời đi. <color=lime>Chỉ dùng được bên ngoài Thánh Điện.</color>\n\nĐể hồi quy, nhấn $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Cho hiệu ứng hồi Máu theo thời gian."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Hồi sinh một đồng minh đã ngã xuống."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Ném một hòn đá, gây $DMG sát thương và tạo độ uy hiếp cao."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Phóng một viên đạn hút sinh lực, gọi lũ đỉa kỳ dị bám lên mục tiêu trúng đạn. Chúng gây sát thương và hồi Máu cho người thi triển."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Ban ân huệ giúp miễn nhiễm đẩy lùi và tự động đỡ đúng nhịp những đòn đủ điều kiện."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Nhanh nhẹn"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Tăng Né tránh thêm $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Cường hóa"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Tăng Phòng thủ thêm $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Tái tạo"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Hồi $BASEPOWER Máu $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Thông tuệ"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Tăng Phòng thủ phép thêm $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Yểm bùa"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Giảm mọi chỉ số Uy lực đi $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Thiêu đốt"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương Lửa $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Lạnh buốt"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Giảm tốc độ di chuyển đi $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Giòn yếu"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Giảm Phòng thủ đi $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Vết rách"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"Gây $BASEPOWER sát thương chảy máu $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Trúng độc"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương Tự nhiên $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Vật lý"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Phép thuật"}

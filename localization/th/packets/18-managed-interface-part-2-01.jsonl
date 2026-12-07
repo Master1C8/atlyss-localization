@@ -1,0 +1,95 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100665907, 53], "target": "กำลังค้นหา..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665907, 316], "target": "ไม่พบผู้เล่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665924, 6], "target": "ช่องว่าง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665925, 140], "target": "เลเวล-{0} {1} {2}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665925, 267], "target": "เลเวล-{0} {1} {2}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665925, 398], "target": "เลเวล-{0} {1} {2}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665927, 227], "target": "{0} นาที"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665927, 244], "target": "{0} วินาที"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665937, 29], "target": "\n(แปลงรูปลักษณ์ได้)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665937, 62], "target": "\n(แปลงรูปลักษณ์ไม่ได้)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665944, 90], "target": "ไอเทมใช้ไม่ได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665945, 153], "target": "กระเป๋าเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665946, 34], "target": "เก็บเข้าคลังไม่ได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665946, 626], "target": "คลังเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665985, 461], "target": "ฟรี"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665991, 431], "target": "สกิลติดตัว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665991, 470], "target": "สกิลกดใช้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665991, 488], "target": "สกิลสนับสนุน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665991, 506], "target": "ใช้แต้มสกิล: {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665995, 38], "target": "ยังไม่ได้เรียนสกิล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665995, 62], "target": "สกิลผูกวิญญาณ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665995, 92], "target": "สกิลติดตัว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665995, 120], "target": "กำหนดสกิลตรงนี้ไม่ได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666001, 119], "target": "{0} <color=yellow>(เลเวล-{1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666001, 217], "target": "{0} <color=yellow>(เลเวล-{1})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666001, 374], "target": "...", "retention": "จุดไข่ปลาแสดงสถานะรอในรายการห้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666001, 437], "target": "โฮสต์"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666001, 455], "target": "{0}ms", "retention": "หน่วยวัดเวลาแฝงเป็นมิลลิวินาที ใช้ตัวย่อในรายการห้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666096, 159], "target": "หน้า ( {0} / 15 )"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 71], "target": "เล่นคนเดียว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 89], "target": "เข้าร่วมเกม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 124], "target": "เปิดห้อง (สาธารณะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 160], "target": "เปิดห้อง (เพื่อน)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 196], "target": "เปิดห้อง (ส่วนตัว)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666097, 220], "target": "เชื่อมต่อห้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666108, 30], "target": "ไฟล์ {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666115, 23], "target": "สร้างตัวละคร"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666115, 41], "target": "เลือกตัวละคร"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666115, 685], "target": "กรอกชื่อตัวละครให้ตรงเพื่อลบ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666148, 425], "target": "ยกเลิกการค้นหาห้องแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666188, 1319], "target": "บันทึกโปรไฟล์การตั้งค่าแล้ว..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666207, 223], "target": "กดปุ่ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666207, 325], "target": "ยังไม่กำหนด"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666219, 261], "target": " Hz", "retention": "หน่วยความถี่ตามมาตรฐาน เว้นวรรคต่อจากตัวเลข"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666230, 253], "target": "{0} {1}", "retention": "ตัวยึดตำแหน่งสำหรับคำประกอบสองส่วน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666230, 659], "target": "เทียบอุปกรณ์ ["}
+{"id": ["managed", "Assembly-CSharp.dll", 100666230, 722], "target": "เทียบอุปกรณ์ "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 452], "target": "เลเวล-{0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 586], "target": "สายอาชีพ: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 935], "target": "<color=yellow> มีผล <color=yellow>{0} วินาที</color></color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 1000], "target": "<color=lime>เมื่อสวมใส่: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 1190], "target": "<color=lime>เมื่อสวมใส่: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 1283], "target": "<color=lime>เมื่อสวมใส่: เพิ่มพลังของสถานะ {0} ขึ้น {1}%</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 1405], "target": "<color=lime>เมื่อสวมใส่: เพิ่มระยะเวลาของสถานะ {0} ขึ้น {1} วินาที</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 1604], "target": "<color=lime>เมื่อสวมใส่: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 2039], "target": "เครื่องสวมศีรษะ (เกราะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 2222], "target": "เสื้อ (เกราะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 2405], "target": "กางเกง (เกราะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 2588], "target": "ผ้าคลุม (เกราะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666231, 2766], "target": "เครื่องประดับ (เกราะ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666233, 6], "target": "อุปกรณ์ปริศนา"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666233, 22], "target": "[ไม่ทราบ]"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666233, 178], "target": "???", "retention": "เครื่องหมายปริศนาในหัวข้อไอเทมที่ยังไม่เปิดเผย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666233, 194], "target": "ยังดูไม่ออกว่าคืออะไรจนกว่าจะซื้อ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666235, 110], "target": "{0} (อาวุธ{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666235, 314], "target": "แปรคุณสมบัติ: {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666235, 846], "target": "<color=#c5e384>({0} - {1})</color> ความเสียหาย{2}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666235, 893], "target": "\n<color=grey>({0} - {1}) ความเสียหายพื้นฐาน</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666235, 949], "target": "<color=#c5e384>({0} - {1})</color> ความเสียหาย{2}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666237, 12], "target": "โล่ (มือรอง)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 225], "target": "{0} {1}", "retention": "ตัวยึดตำแหน่งสำหรับป้ายราคาสองส่วน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 274], "target": "{0} {1} <color=grey>(ชิ้นละ {2})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 376], "target": "ไอเทมปริศนา"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 392], "target": "[ไม่ทราบ]"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 558], "target": "ยังดูไม่ออกว่าคืออะไรจนกว่าจะซื้อ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 767], "target": "<color=lime>", "retention": "ส่วนเปิดแท็กสีที่ต่อกับข้อมูลไอเทม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 795], "target": "ฟื้นพลังชีวิต {0} หน่วย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 877], "target": "ฟื้นมานา {0} หน่วย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 959], "target": "ฟื้นกำลังกาย {0} หน่วย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 1041], "target": "เมื่อใช้จะได้รับ EXP {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 1409], "target": "[{0}]", "retention": "วงเล็บเหลี่ยมครอบค่าที่ผู้เรียกส่งมา"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 1489], "target": "ไอเทมสิ้นเปลือง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666240, 1506], "target": "ไอเทมแลกเปลี่ยน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 136], "target": "สกิลติดตัว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 175], "target": "สกิลกดใช้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 193], "target": "สกิลสนับสนุน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 254], "target": "สกิล {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 701], "target": "มานา {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 743], "target": "พลังชีวิต {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 785], "target": "กำลังกาย {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 850], "target": "{0} {1}", "retention": "ตัวยึดตำแหน่งสองส่วนในคำอธิบายสกิล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 992], "target": "ร่ายทันที"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 1010], "target": "ใช้เวลาร่าย {0} วินาที"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666244, 1052], "target": "คูลดาวน์ {0} วินาที"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666246, 382], "target": " <color=yellow>ยกเลิกเมื่อถูกโจมตี</color>"}

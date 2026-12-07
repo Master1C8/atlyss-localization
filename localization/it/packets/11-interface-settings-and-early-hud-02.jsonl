@@ -1,0 +1,95 @@
+{"id":["asset","level0",2651,["m_Text"]],"target":"Su "}
+{"id":["asset","level0",2666,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2669,["m_Text"]],"target":"Movimento laterale / Mira"}
+{"id":["asset","level0",2679,["m_Text"]],"target":"Distanza di rendering"}
+{"id":["asset","level0",2681,["m_Text"]],"target":"2.8","retention":"Stock numeric default in this settings value display, with its original decimal separator."}
+{"id":["asset","level0",2684,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2686,["m_Text"]],"target":"Movimento laterale con arma in mano"}
+{"id":["asset","level0",2687,["m_Text"]],"target":"Nascondi icone dei valori numerici"}
+{"id":["asset","level0",2693,["m_Text"]],"target":"Siediti"}
+{"id":["asset","level0",2696,["m_Text"]],"target":"Attiva il PvP dove consentito"}
+{"id":["asset","level0",2700,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2702,["m_Text"]],"target":"Attiva / Disattiva PvP"}
+{"id":["asset","level0",2703,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2709,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2726,["m_Text"]],"target":"Disattiva audio dell’applicazione"}
+{"id":["asset","level0",2738,["m_Text"]],"target":"Nascondi contatore dei presenti nell’istanza"}
+{"id":["asset","level0",2739,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2752,["m_Text"]],"target":"Azione"}
+{"id":["asset","level0",2753,["m_Text"]],"target":"Movimento laterale quando lanci abilità offensive"}
+{"id":["asset","level0",2761,["m_Text"]],"target":"Impostazioni multigiocatore"}
+{"id":["asset","level0",2769,["m_Text"]],"target":"Ripristina assegnazioni"}
+{"id":["asset","level0",2773,["m_Text"]],"target":"Canali audio"}
+{"id":["asset","level0",2775,["m_Options","m_Options",0,"m_Text"]],"target":"Bilineare (uniforme)"}
+{"id":["asset","level0",2775,["m_Options","m_Options",1,"m_Text"]],"target":"Più vicino (pixelato)"}
+{"id":["asset","level0",2780,["m_Text"]],"target":"Sinistra"}
+{"id":["asset","level0",2782,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2788,["m_Text"]],"target":"Posizione orizzontale della visuale"}
+{"id":["asset","level0",2793,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse e tastiera"}
+{"id":["asset","level0",2793,["m_Options","m_Options",1,"m_Text"]],"target":"Gamepad","retention":"Gamepad is the accepted Italian UI term for this input device."}
+{"id":["asset","level0",2795,["m_Text"]],"target":"Nascondi interfaccia di gioco"}
+{"id":["asset","level0",2798,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2802,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2815,["m_Text"]],"target":"Seleziona un’opzione"}
+{"id":["asset","level0",2816,["m_Text"]],"target":"Configurazione gamepad"}
+{"id":["asset","level0",2829,["m_Options","m_Options",0,"m_Text"]],"target":"In finestra"}
+{"id":["asset","level0",2829,["m_Options","m_Options",1,"m_Text"]],"target":"Schermo intero (senza bordi)"}
+{"id":["asset","level0",2829,["m_Options","m_Options",2,"m_Text"]],"target":"Schermo intero"}
+{"id":["asset","level0",2831,["m_Text"]],"target":"Campo visivo"}
+{"id":["asset","level0",2835,["m_Text"]],"target":"Apri il menu a schede"}
+{"id":["asset","level0",2837,["m_Text"]],"target":"Nascondi icone sopra i PNG"}
+{"id":["asset","level0",2841,["m_Text"]],"target":"Attiva vibrazione dello schermo"}
+{"id":["asset","level0",2842,["m_Text"]],"target":"Gioco"}
+{"id":["asset","level0",2846,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2849,["m_Text"]],"target":"Nascondi riepilogo missioni"}
+{"id":["asset","level0",2851,["m_Text"]],"target":"Ripristina assegnazioni"}
+{"id":["asset","level0",2853,["m_Text"]],"target":"Slot rapidi dei consumabili"}
+{"id":["asset","level0",2855,["m_Text"]],"target":"Cambia set"}
+{"id":["asset","level0",2856,["m_Text"]],"target":"Movimento laterale"}
+{"id":["asset","level0",2858,["m_Text"]],"target":"Impostazioni di accessibilità"}
+{"id":["asset","level0",2862,["m_Text"]],"target":"Scheda Abilità"}
+{"id":["asset","level0",2864,["m_Text"]],"target":"Riposiziona visuale\nAggancia bersaglio (premi)"}
+{"id":["asset","level0",2875,["m_Text"]],"target":"Attiva shader di distorsione sott’acqua"}
+{"id":["asset","level0",2876,["m_Text"]],"target":"Disattiva le oscillazioni allusive"}
+{"id":["asset","level0",2883,["m_Text"]],"target":"Volume interfaccia"}
+{"id":["asset","level0",2889,["m_Text"]],"target":"Volume generale"}
+{"id":["asset","level0",2898,["m_Text"]],"target":"Scheda Oggetti"}
+{"id":["asset","level0",2902,["m_Text"]],"target":"Inverti asse Y della visuale"}
+{"id":["asset","level0",2904,["m_Text"]],"target":"Apri la chat"}
+{"id":["asset","level0",2908,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2920,["m_Text"]],"target":"Impostazioni della visuale"}
+{"id":["asset","level0",2923,["m_Text"]],"target":"Apri il lessico"}
+{"id":["asset","level0",2924,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2927,["m_Text"]],"target":"Siediti\nSlot rapido oggetto"}
+{"id":["asset","level0",2929,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2930,["m_Text"]],"target":"Mostra l’etichetta [HOST] sul personaggio dell’host"}
+{"id":["asset","level0",2931,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2932,["m_Text"]],"target":"Avvicina visuale\nSlot rapido oggetto"}
+{"id":["asset","level0",2933,["m_Text"]],"target":"Interfaccia"}
+{"id":["asset","level0",2940,["m_Text"]],"target":"Disattivato"}
+{"id":["asset","level0",2942,["m_Text"]],"target":"Attacco caricato"}
+{"id":["asset","level0",2947,["m_Text"]],"target":"Antialiasing"}
+{"id":["asset","level0",2948,["m_Text"]],"target":"Mostra l’etichetta con il nome del personaggio locale"}
+{"id":["asset","level0",2953,["m_Text"]],"target":"Volume gioco"}
+{"id":["asset","level0",2958,["m_Text"]],"target":"Attacco"}
+{"id":["asset","level0",2963,["m_Text"]],"target":"Caricamento..."}
+{"id":["asset","level0",2969,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2970,["m_Options","m_Options",0,"m_Text"]],"target":"Tieni premuto il tasto di movimento laterale"}
+{"id":["asset","level0",2970,["m_Options","m_Options",1,"m_Text"]],"target":"Attiva / Disattiva con il tasto di movimento laterale"}
+{"id":["asset","level0",2974,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","level0",2977,["m_Text"]],"target":"Scheda Presenti"}
+{"id":["asset","level0",2982,["m_Text"]],"target":"Interagisci"}
+{"id":["asset","level0",2984,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2987,["m_Text"]],"target":"Movimento laterale"}
+{"id":["asset","level0",2993,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2995,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2997,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","level0",2998,["m_Text"]],"target":"Inverti asse X della visuale"}
+{"id":["asset","level0",3000,["m_Text"]],"target":"Mostra i nomi globali nelle etichette <color=cyan>(@XX)</color>"}
+{"id":["asset","level0",3002,["m_Text"]],"target":"Alta"}
+{"id":["asset","level0",3015,["m_Text"]],"target":"In finestra"}
+{"id":["asset","level0",3020,["m_Text"]],"target":"Destra"}
+{"id":["asset","level0",3024,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3029,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3034,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3038,["m_Text"]],"target":"Opzione A"}

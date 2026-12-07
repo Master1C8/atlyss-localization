@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Numeric attack value."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"कौशल का नाम"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"अन्य भागों के रंग की संतृप्ति"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Numeric stamina action-slot value."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"ATLYSS लॉबी"}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Numeric skill point notice value."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"अन्य भागों की चमक"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Numeric mana value on the action slot."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"विकल्प A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"दूर"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Numeric player level sample."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Numeric mana value on this action slot."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Numeric magic power value."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Numeric skill points value."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Numeric mana display on this HUD instance."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"विकल्प A"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Numeric current player level value."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"निचला भाग"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"पूँछ"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Numeric attribute point value."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"कैमरा नियंत्रण"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"कौशल का नाम"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Numeric stamina value on this action slot."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Numeric party quest count in parentheses."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Numeric health value on the action slot."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Numeric water resistance value."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Numeric dexterity value."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Numeric health value on this HUD instance."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Numeric health display on this action slot."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Numeric current mana sample."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Numeric ammunition value in this slot."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Numeric critical stat."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Numeric defense stat."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Numeric stat point notice value."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this action slot."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Numeric fire resistance value."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this HUD instance."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Numeric movement speed value."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Numeric mana counter."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Numeric magic defense value."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Numeric maximum mana value."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Numeric maximum stamina value."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Numeric earth resistance value."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Numeric strength value."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Numeric stamina counter."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Numeric quest count on this party panel."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"कौशल का नाम"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Numeric mind value."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Numeric experience value."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Numeric ammunition display on this slot."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Numeric maximum health sample."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral on this interface marker."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Numeric stamina display on this action slot."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Numeric stamina display on this HUD instance."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Numeric current health sample."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Numeric health count on this action slot."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Numeric stamina sample on this action slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Numeric health counter."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Numeric target level value."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Numeric level shown for the player on this panel."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Numeric mana sample on the action slot."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"होस्ट कंसोल"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Numeric dungeon key count."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Numeric level counter."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Numeric player level shown in this instance."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Numeric evasion value."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Numeric shadow resistance value."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Numeric mana count on this action slot."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Roman numeral for alternate equipment."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"कौशल-अंक की सूचना छिपाएँ"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Numeric player level on this HUD instance."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"दूर"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"दूर"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Numeric quest count on this copy of the panel."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Numeric range display."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"अन्य भागों के रंग की संतृप्ति"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Tab मेनू"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Tab मेनू"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"रद्द करें"}

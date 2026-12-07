@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 95412, ["m_Text"]], "target": "購入"}
+{"id": ["asset", "resources.assets", 95433, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 95515, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "resources.assets", 95520, ["m_Text"]], "target": "染色"}
+{"id": ["asset", "resources.assets", 95527, ["m_Text"]], "target": "すべて消去"}
+{"id": ["asset", "resources.assets", 95530, ["m_Text"]], "target": "対象名"}
+{"id": ["asset", "resources.assets", 95540, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 95541, ["m_Text"]], "target": "ロビー名で検索…"}
+{"id": ["asset", "resources.assets", 95553, ["m_Text"]], "target": "ノス"}
+{"id": ["asset", "resources.assets", 95560, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 95579, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in in this action slot."}
+{"id": ["asset", "resources.assets", 95632, ["m_Text"]], "target": "ロビーに招待"}
+{"id": ["asset", "resources.assets", 95662, ["m_Text"]], "target": "2", "retention": "Numeric default in the item quantity display."}
+{"id": ["asset", "resources.assets", 95697, ["m_Text"]], "target": "初期スキルの説明"}
+{"id": ["asset", "resources.assets", 95732, ["m_Text"]], "target": "体の明るさ"}
+{"id": ["asset", "resources.assets", 95747, ["m_Text"]], "target": "ホスト"}
+{"id": ["asset", "resources.assets", 95797, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this action-slot cooldown."}
+{"id": ["asset", "resources.assets", 95810, ["m_Text"]], "target": "表示／非表示"}
+{"id": ["asset", "resources.assets", 95817, ["m_Text"]], "target": "色"}
+{"id": ["asset", "resources.assets", 95822, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 95830, ["m_Text"]], "target": "パネル間を移動"}
+{"id": ["asset", "resources.assets", 95833, ["m_Text"]], "target": "クエストを共有"}
+{"id": ["asset", "resources.assets", 95839, ["m_Text"]], "target": "x00 交換アイテム"}
+{"id": ["asset", "resources.assets", 95847, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in in this separate action slot."}
+{"id": ["asset", "resources.assets", 95864, ["m_Text"]], "target": "流転の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 95876, ["m_Text"]], "target": "2", "retention": "Numeric default for target defense."}
+{"id": ["asset", "resources.assets", 95919, ["m_Text"]], "target": "クエスト進捗：0/5"}
+{"id": ["asset", "resources.assets", 95941, ["m_Text"]], "target": "シングルプレイ"}
+{"id": ["asset", "resources.assets", 95956, ["m_Text"]], "target": "体を左右反転"}
+{"id": ["asset", "resources.assets", 95967, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for water resistance."}
+{"id": ["asset", "resources.assets", 95969, ["m_Text"]], "target": "クエスト選択項目"}
+{"id": ["asset", "resources.assets", 95999, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 96004, ["m_Text"]], "target": "?ms", "retention": "Unknown latency sample with its unit."}
+{"id": ["asset", "resources.assets", 96023, ["m_Text"]], "target": "2", "retention": "Numeric default in this separate item quantity display."}
+{"id": ["asset", "resources.assets", 96024, ["m_Text"]], "target": "2", "retention": "Numeric default in this additional item quantity display."}
+{"id": ["asset", "resources.assets", 96058, ["m_Text"]], "target": "ポイント"}
+{"id": ["asset", "resources.assets", 96067, ["m_Text"]], "target": "器用さ"}
+{"id": ["asset", "resources.assets", 96090, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 96097, ["m_Text"]], "target": "色"}
+{"id": ["asset", "resources.assets", 96108, ["m_Text"]], "target": "0/48", "retention": "Numeric capacity sample for consumable inventory."}
+{"id": ["asset", "resources.assets", 96113, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the Recall action."}
+{"id": ["asset", "resources.assets", 96127, ["m_Text"]], "target": "器用威力"}
+{"id": ["asset", "resources.assets", 96156, ["m_Text"]], "target": "名前"}
+{"id": ["asset", "resources.assets", 96171, ["m_Text"]], "target": "最大体力"}
+{"id": ["asset", "resources.assets", 96215, ["m_Text"]], "target": "品ぞろえを更新"}
+{"id": ["asset", "resources.assets", 96234, ["m_Text"]], "target": "Q", "retention": "Default key for quick weapon swapping."}
+{"id": ["asset", "resources.assets", 96247, ["m_Text"]], "target": "- アイテム売却 -"}
+{"id": ["asset", "resources.assets", 96248, ["m_Text"]], "target": "使う"}
+{"id": ["asset", "resources.assets", 96262, ["m_Text"]], "target": "接続中のプレイヤー"}
+{"id": ["asset", "resources.assets", 96264, ["m_Text"]], "target": "セーブしてゲームを終了しますか？"}
+{"id": ["asset", "resources.assets", 96283, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 96294, ["m_Text"]], "target": "体の彩度"}
+{"id": ["asset", "resources.assets", 96299, ["m_Text"]], "target": "ニックネームを入力…"}
+{"id": ["asset", "resources.assets", 96314, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "resources.assets", 96332, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 96359, ["m_Text"]], "target": "ロビーの種類"}
+{"id": ["asset", "resources.assets", 96388, ["m_Text"]], "target": "おなか"}
+{"id": ["asset", "resources.assets", 96390, ["m_Text"]], "target": "自然耐性"}
+{"id": ["asset", "resources.assets", 96431, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 96433, ["m_Text"]], "target": "体の明るさ"}
+{"id": ["asset", "resources.assets", 96441, ["m_Text"]], "target": "生命力"}
+{"id": ["asset", "resources.assets", 96480, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 96492, ["m_Text"]], "target": "売却"}
+{"id": ["asset", "resources.assets", 96561, ["m_Text"]], "target": "サーバー名"}
+{"id": ["asset", "resources.assets", 96573, ["m_Text"]], "target": "体の彩度"}
+{"id": ["asset", "resources.assets", 96601, ["m_Text"]], "target": "シングルプレイ"}
+{"id": ["asset", "resources.assets", 96608, ["m_Text"]], "target": "体を左右反転"}
+{"id": ["asset", "resources.assets", 96655, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 96717, ["m_Text"]], "target": "テキストを入力…"}
+{"id": ["asset", "resources.assets", 96723, ["m_Text"]], "target": "キャラクターの種族"}
+{"id": ["asset", "resources.assets", 96731, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 96752, ["m_Text"]], "target": "999", "retention": "Numeric sample for the current health display."}
+{"id": ["asset", "resources.assets", 96770, ["m_Text"]], "target": "クールダウン表示"}
+{"id": ["asset", "resources.assets", 96776, ["m_Text"]], "target": "確定"}
+{"id": ["asset", "resources.assets", 96793, ["m_Text"]], "target": "表示／非表示"}
+{"id": ["asset", "resources.assets", 96846, ["m_Text"]], "target": "クエストを共有"}
+{"id": ["asset", "resources.assets", 96875, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 96902, ["m_Text"]], "target": "ロビーに招待"}
+{"id": ["asset", "resources.assets", 96933, ["m_Text"]], "target": "2", "retention": "Numeric default in this further item quantity display."}
+{"id": ["asset", "resources.assets", 96951, ["m_Text"]], "target": "体の彩度"}
+{"id": ["asset", "resources.assets", 96955, ["m_Text"]], "target": "[レア度]"}
+{"id": ["asset", "resources.assets", 96957, ["m_Text"]], "target": "口"}
+{"id": ["asset", "resources.assets", 96987, ["m_Text"]], "target": "おなか"}
+{"id": ["asset", "resources.assets", 96989, ["m_Text"]], "target": "VI", "retention": "Roman numeral in the sixth rank marker image."}
+{"id": ["asset", "resources.assets", 97013, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 97036, ["m_Text"]], "target": "目"}
+{"id": ["asset", "resources.assets", 97038, ["m_Text"]], "target": "ポイント"}
+{"id": ["asset", "resources.assets", 97042, ["m_Options", "m_Options", 0, "m_Text"]], "target": "近く"}
+{"id": ["asset", "resources.assets", 97042, ["m_Options", "m_Options", 2, "m_Text"]], "target": "全世界"}
+{"id": ["asset", "resources.assets", 97065, ["m_Text"]], "target": "ロビー検索"}
+{"id": ["asset", "resources.assets", 97069, ["m_Text"]], "target": "近く"}
+{"id":["asset","resources.assets",97089,["m_Text"]],"target":"#Zone","retention":"Keeps the chat panel's Zone tab marker identical to the Zone toggle notices."}
+{"id": ["asset", "resources.assets", 97094, ["m_text"]], "target": "(商人)"}
+{"id": ["asset", "resources.assets", 97108, ["m_Text"]], "target": "x999", "retention": "Numeric sample for the Vanity Stone counter."}
+{"id": ["asset", "resources.assets", 97117, ["m_Text"]], "target": "現在地の名前"}

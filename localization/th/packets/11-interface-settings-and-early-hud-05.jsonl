@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 89886, ["m_Text"]], "target": "ตั้งค่าป้ายชื่อ"}
+{"id": ["asset", "resources.assets", 89887, ["m_Text"]], "target": "ตั้งค่าป้ายชื่อ"}
+{"id": ["asset", "resources.assets", 89893, ["m_Text"]], "target": "จุดเก็บทรัพยากร (lv-0)"}
+{"id": ["asset", "resources.assets", 89900, ["m_Text"]], "target": "ยืนยัน / กระโดด"}
+{"id": ["asset", "resources.assets", 89901, ["m_Text"]], "target": "ยืนยัน / กระโดด"}
+{"id": ["asset", "resources.assets", 89906, ["m_Text"]], "target": "กระโดด"}
+{"id": ["asset", "resources.assets", 89907, ["m_Text"]], "target": "กระโดด"}
+{"id": ["asset", "resources.assets", 89949, ["m_Text"]], "target": "กำลังรอหัวหน้าปาร์ตี้..."}
+{"id": ["asset", "resources.assets", 89954, ["m_Text"]], "target": "lv-1", "retention": "Stock profession level notation."}
+{"id": ["asset", "resources.assets", 89958, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "resources.assets", 89977, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90001, ["m_Text"]], "target": "คริติคอลเวท"}
+{"id": ["asset", "resources.assets", 90016, ["m_Text"]], "target": "0", "retention": "Initial defense value in this panel."}
+{"id": ["asset", "resources.assets", 90019, ["m_Text"]], "target": "โจมตี (กดค้าง)\nเลื่อนตัวเลือกใน UI +"}
+{"id": ["asset", "resources.assets", 90020, ["m_Text"]], "target": "โจมตี (กดค้าง)\nเลื่อนตัวเลือกใน UI +"}
+{"id": ["asset", "resources.assets", 90045, ["m_Text"]], "target": "ปรับแต่ง"}
+{"id": ["asset", "resources.assets", 90051, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90052, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90082, ["m_Text"]], "target": "0", "retention": "Initial critical hit value in this panel."}
+{"id": ["asset", "resources.assets", 90093, ["m_text"]], "target": "ชื่อพื้นที่ย่อย"}
+{"id": ["asset", "resources.assets", 90137, ["m_Text"]], "target": "หาง"}
+{"id": ["asset", "resources.assets", 90144, ["m_Text"]], "target": "0 / 99", "retention": "Initial experience values and divider."}
+{"id": ["asset", "resources.assets", 90145, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 90148, ["m_Text"]], "target": "สลับชุดอาวุธ\nช่องสกิล"}
+{"id": ["asset", "resources.assets", 90149, ["m_Text"]], "target": "สลับชุดอาวุธ\nช่องสกิล"}
+{"id": ["asset", "resources.assets", 90152, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90157, ["m_Text"]], "target": "5", "retention": "Initial peer count in this prefab."}
+{"id": ["asset", "resources.assets", 90158, ["m_Text"]], "target": "เป้าหมายเควสต์:"}
+{"id": ["asset", "resources.assets", 90174, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ใกล้มาก"}
+{"id": ["asset", "resources.assets", 90174, ["m_Options", "m_Options", 1, "m_Text"]], "target": "ใกล้"}
+{"id": ["asset", "resources.assets", 90174, ["m_Options", "m_Options", 2, "m_Text"]], "target": "ไกล"}
+{"id": ["asset", "resources.assets", 90174, ["m_Options", "m_Options", 3, "m_Text"]], "target": "ไกลมาก"}
+{"id": ["asset", "resources.assets", 90175, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ใกล้มาก"}
+{"id": ["asset", "resources.assets", 90175, ["m_Options", "m_Options", 1, "m_Text"]], "target": "ใกล้"}
+{"id": ["asset", "resources.assets", 90175, ["m_Options", "m_Options", 2, "m_Text"]], "target": "ไกล"}
+{"id": ["asset", "resources.assets", 90175, ["m_Options", "m_Options", 3, "m_Text"]], "target": "ไกลมาก"}
+{"id": ["asset", "resources.assets", 90180, ["m_Text"]], "target": "22", "retention": "Initial player level in this prefab."}
+{"id": ["asset", "resources.assets", 90196, ["m_Text"]], "target": "ตั้งค่าการแสดงผลของกล้อง"}
+{"id": ["asset", "resources.assets", 90202, ["m_Text"]], "target": "99", "retention": "Initial current level in this prefab."}
+{"id": ["asset", "resources.assets", 90207, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "resources.assets", 90232, ["m_Text"]], "target": "คืนตำแหน่งกล้อง"}
+{"id": ["asset", "resources.assets", 90233, ["m_Text"]], "target": "คืนตำแหน่งกล้อง"}
+{"id": ["asset", "resources.assets", 90235, ["m_Text"]], "target": "II", "retention": "Stock Roman numeral in the slot interface."}
+{"id": ["asset", "resources.assets", 90273, ["m_Text"]], "target": "ความสว่างของส่วนอื่น ๆ"}
+{"id": ["asset", "resources.assets", 90279, ["m_Text"]], "target": "สลับเปิด / ปิด"}
+{"id": ["asset", "resources.assets", 90280, ["m_Text"]], "target": "สลับเปิด / ปิด"}
+{"id": ["asset", "resources.assets", 90294, ["m_Text"]], "target": "99", "retention": "Initial fire resistance in this prefab."}
+{"id": ["asset", "resources.assets", 90301, ["m_Text"]], "target": "เก็บ / ชักอาวุธ"}
+{"id": ["asset", "resources.assets", 90327, ["m_Text"]], "target": "ช่องลัด 1"}
+{"id": ["asset", "resources.assets", 90328, ["m_Text"]], "target": "ช่องลัด 1"}
+{"id": ["asset", "resources.assets", 90361, ["m_Text"]], "target": "ตั้งค่าการช่วยการเข้าถึง"}
+{"id": ["asset", "resources.assets", 90363, ["m_Text"]], "target": "/", "retention": "Stock separator between values."}
+{"id": ["asset", "resources.assets", 90370, ["m_Text"]], "target": "กำลังรอหัวหน้าปาร์ตี้..."}
+{"id": ["asset", "resources.assets", 90392, ["m_Text"]], "target": "ตั้งค่ากล่องแชต"}
+{"id": ["asset", "resources.assets", 90410, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count in stock parentheses."}
+{"id": ["asset", "resources.assets", 90436, ["m_Text"]], "target": "ปิดเสียงแอป"}
+{"id": ["asset", "resources.assets", 90437, ["m_text"]], "target": "ข้อความแจ้งเหตุการณ์ในเกม"}
+{"id": ["asset", "resources.assets", 90464, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90465, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90473, ["m_Text"]], "target": "ป้ายข้อมูลความเสียหาย / ค่าสถานะพื้นฐาน"}
+{"id": ["asset", "resources.assets", 90526, ["m_Text"]], "target": "99", "retention": "Initial nature resistance in this prefab."}
+{"id": ["asset", "resources.assets", 90528, ["m_Text"]], "target": "ลงมนตร์ไอเทม"}
+{"id": ["asset", "resources.assets", 90546, ["m_Text"]], "target": "แท็บเควสต์"}
+{"id": ["asset", "resources.assets", 90547, ["m_Text"]], "target": "แท็บเควสต์"}
+{"id": ["asset", "resources.assets", 90562, ["m_Text"]], "target": "ห้อง ATLYSS"}
+{"id": ["asset", "resources.assets", 90563, ["m_Text"]], "target": "เฉดสีผม"}
+{"id": ["asset", "resources.assets", 90569, ["m_Text"]], "target": "12", "retention": "Initial health count in this action slot."}
+{"id": ["asset", "resources.assets", 90591, ["m_Text"]], "target": "ชื่อสายอาชีพ"}
+{"id": ["asset", "resources.assets", 90595, ["m_Text"]], "target": "เป้าหมายเควสต์:"}
+{"id": ["asset", "resources.assets", 90602, ["m_Text"]], "target": "99", "retention": "Initial current level in this panel."}
+{"id": ["asset", "resources.assets", 90618, ["m_Text"]], "target": "0", "retention": "Initial movement speed in this prefab."}
+{"id": ["asset", "resources.assets", 90621, ["m_Text"]], "target": "ตั้งค่าการแสดงผล"}
+{"id": ["asset", "resources.assets", 90622, ["m_Text"]], "target": "ตั้งค่าการแสดงผล"}
+{"id": ["asset", "resources.assets", 90640, ["m_Text"]], "target": "*ห้องสาธารณะจะปรากฏในรายการให้ทุกคนเข้าร่วมได้"}
+{"id": ["asset", "resources.assets", 90652, ["m_Text"]], "target": "ตั้งค่า UI ในเกม"}
+{"id": ["asset", "resources.assets", 90653, ["m_Text"]], "target": "ตั้งค่า UI ในเกม"}
+{"id": ["asset", "resources.assets", 90660, ["m_Text"]], "target": "12", "retention": "Initial ammunition count for this slot."}
+{"id": ["asset", "resources.assets", 90674, ["m_Text"]], "target": "เปิดใช้เชดเดอร์ภาพบิดเบือนใต้น้ำ"}
+{"id": ["asset", "resources.assets", 90696, ["m_Text"]], "target": "0 หน่วยเงิน"}
+{"id": ["asset", "resources.assets", 90698, ["m_Text"]], "target": "ปิดการกระเพื่อมของส่วนร่างกายที่ส่อทางเพศ"}
+{"id": ["asset", "resources.assets", 90703, ["m_Text"]], "target": "99", "retention": "Initial holy resistance in this prefab."}
+{"id": ["asset", "resources.assets", 90715, ["m_Text"]], "target": "0", "retention": "Initial vitality in this prefab."}
+{"id": ["asset", "resources.assets", 90723, ["m_Text"]], "target": "ตำแหน่งกล้องแกน Y"}
+{"id": ["asset", "resources.assets", 90724, ["m_Text"]], "target": "ตำแหน่งกล้องแกน Y"}
+{"id": ["asset", "resources.assets", 90732, ["m_Text"]], "target": "ปิดโฮสต์ (20 วินาที)"}
+{"id": ["asset", "resources.assets", 90737, ["m_Text"]], "target": "กลับ"}
+{"id": ["asset", "resources.assets", 90766, ["m_Text"]], "target": "นำไปใช้"}
+{"id": ["asset", "resources.assets", 90775, ["m_Text"]], "target": "เลเวลที่ต้องการ"}
+{"id": ["asset", "resources.assets", 90777, ["m_Text"]], "target": "V", "retention": "Stock fifth Roman numeral for this entry."}
+{"id": ["asset", "resources.assets", 90786, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 90836, ["m_Text"]], "target": "เปิดใช้ปุ่มลัดตัดการเชื่อมต่อ (Ctrl + F12) ระหว่างเล่น"}
+{"id": ["asset", "resources.assets", 90837, ["m_Text"]], "target": "เปิดใช้ปุ่มลัดตัดการเชื่อมต่อ (Ctrl + F12) ระหว่างเล่น"}
+{"id": ["asset", "resources.assets", 90843, ["m_Text"]], "target": "ยกเลิก / พุ่งตัว\nช่องสกิล"}
+{"id": ["asset", "resources.assets", 90870, ["m_Text"]], "target": "12", "retention": "Initial health count for this slot variant."}
+{"id": ["asset", "resources.assets", 90894, ["m_Text"]], "target": "ความอิ่มสีของส่วนอื่น ๆ"}

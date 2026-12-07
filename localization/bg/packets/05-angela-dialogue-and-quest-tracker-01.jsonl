@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Том на мистика"}
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за овладяване на ума"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Курис"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Полумесечна горичка"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочистена (lv15-20)"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Печат на Полумесечната горичка"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"настроен"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Полумесечна горичка"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочистена (lv20-25)"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Криа"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Печат на западното крило"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"настроен"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Печат на източното крило"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"настроен"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за овладяване на силата"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Том на воина"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Провокация"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Амагон"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"намерен"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Поредица от удари"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Том на разбойника"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за овладяване на сръчността"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Адреналин"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Свитък за Прицелен изстрел"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочетен"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Катакомби"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочистени (lv12-18)"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Катакомби"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"прочистени (lv6-12)"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Световен портал"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"открит"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Магазин"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"открит"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_prefix"]],"target":"Порта"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_suffix"]],"target":"открита"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_prefix"]],"target":"Казармата"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_suffix"]],"target":"открита"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Печат"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"настроен"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Боже мой!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ах!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"О, небеса!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Какво облекчение, призоваването ми подейства... Почти бях сигурна, че душата ти ще се изгуби."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Аз съм Анджела Флукс, Пазителката на мистиците в Светилището."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Предполагам, че имаш няколко въпроса..."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Но първо нека ти помогна да се ориентираш, а?"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Хм?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Хм?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Да?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"О?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Няма значение..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Искам да знам..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Е... Да видим с какво можеш да помогнеш, а?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Е... Да видим с какво можеш да помогнеш, а?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Хм, добре... Да видим..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Има какво да се пречисти на този свят, нали?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Още нещо..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Ще споделя с теб всичко, което знам. С какво мога да ти помогна?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Всъщност..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Какво представляват Мистиците?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Къде сме?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Коя си ти?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Призоваването?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Намираме се в Светилището, последната крепост на мира в този покварен свят..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Нито едно зло създание не може да влезе, докато съм тук. Съдбата ми е да пазя Светилището."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Ясно. И още нещо..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",0,"_dialogInput"]],"target":"Колко въпроса имаш, душичке..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",1,"_dialogInput"]],"target":"Аз съм една от тримата пазители на тези земи още от самото начало."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",2,"_dialogInput"]],"target":"Някога виждах всичко, но магията ми отслабна поради... злощастни обстоятелства."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",3,"_dialogInput"]],"target":"Сега всичките ми сили стигат само да държа заедно късовете на разбития свят и да пазя Светилището от мрака."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogInput"]],"target":"Без магията ми душата ти щеше да остане в плен, изгубена завинаги там, където и да се намираше."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Ясно. И още нещо..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Това е... тревожно."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"В добри ръце си, душичке..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Имай вяра. Редом с твоята душа има много други, които могат да опазят тези земи от покварата."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Не губи решимост и не свеждай глава... Вярвам в теб."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"О? И-интересуваш се от проучванията ми?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Кхъм... "}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Прости ми, рядко ме питат за това."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Ако избереш класа Мистик, ще отключиш силата на ума си и ще можеш да правиш могъщи заклинания."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Мистиците могат да се пазят с магически прегради, да хвърлят взривяващи се снаряди и да пронизват близки врагове..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Накратко, тайнствената магия на Мистиците произлиза от собствената ми сила..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Много неща наведнъж, нали?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",0,"_dialogInput"]],"target":"Ах, да..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",1,"_dialogInput"]],"target":"Ти идваш от друг свят, душичке. Някога животът ти е бил някъде далеч оттук."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",2,"_dialogInput"]],"target":"Какво ти се е случило ли? Може да е било всичко... Не знам със сигурност."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",3,"_dialogInput"]],"target":"Призовах душата ти заедно с много други, за да живееш отново и да пазиш този свят от мрака."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogInput"]],"target":"Винаги ще се грижа душата ти да остане чиста и защитена от онова, което броди извън Светилището."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Ясно. И още нещо..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Защо избра мен?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",0,"_dialogInput"]],"target":"Това е още една възможност да живееш, нали?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",1,"_dialogInput"]],"target":"Разбирам защо това те тревожи..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",2,"_dialogInput"]],"target":"Но няма смисъл душата ти да се мъчи безкрайно в чистилището след смъртта. В този свят ще намери повече покой."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",3,"_dialogInput"]],"target":"В това съм напълно сигурна, душичке..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",0]],"target":"Пази се, душичке..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",1]],"target":"Ще бдя над теб."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",2]],"target":"Сбогом, душичке."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",3]],"target":"Пази се..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",0]],"target":"Ах, да... Тази задача наистина иска съсредоточаване."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",1]],"target":"Внимавай... Светът отвън е непредсказуем."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",2]],"target":"Моля се да успееш в това начинание..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",3]],"target":"Върни се благополучно..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",0]],"target":"Добра работа... Още много ни предстои."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",1]],"target":"Ах, прекрасно! Ще те възнаградя..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",2]],"target":"Показа ни какъв дар е присъствието ти тук..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",3]],"target":"Една тревога по-малко..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",4]],"target":"Разбира се, ще те възнаградя за усилията ти..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",5]],"target":"Браво, но моля те, почини си, когато можеш..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",6]],"target":"Да, доволна съм от това..."}

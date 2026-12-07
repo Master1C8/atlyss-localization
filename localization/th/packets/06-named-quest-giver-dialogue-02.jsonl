@@ -1,0 +1,56 @@
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "สวัสดี นักเดินทาง..."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "ข้าคือ Zuula อดีตนักบวชหญิงแห่งเขตศักดิ์สิทธิ์ตั้งแต่ก่อนมหาวิบัติแตกสลายนานนัก"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "โปรดฟังคำวิงวอนของข้า..."}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "ข้าแทบจะเรียกว่ามีชีวิตไม่ได้แล้ว แต่พื้นศักดิ์สิทธิ์ของวิหารนี้ยังปกป้องข้าจากความคลุ้มคลั่งที่กำลังกลืนกินข้า"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "หากเจ้ายินดีช่วยคลายความกังวลของข้าและปลดปล่อยอันเดดที่ถูกบงการให้ได้พัก ข้ามีงานไม่กี่อย่างที่จะช่วยขจัดความชั่วร้ายข้างใน"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "เจ้าจะช่วยข้าหรือไม่?"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไว้คราวหน้า"}
+{"id": ["asset", "resources.assets", 89431, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 1, "_selectionCaption"]], "target": "มีเควสต์ไหม?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "เจ้ามาช่วยรักษาความสงบของวิหารแห่งนี้หรือ?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "มีสิ่งที่ต้องทำอีกมาก แต่เวลาเหลือน้อยเหลือเกิน..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "สุสานใต้ดินต้องได้รับการชำระล้าง..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ยังไม่ใช่ตอนนี้"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "มีเควสต์ไหม?"}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "เหนื่อยเหลือเกิน..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "ข้ามีงานให้เจ้าทำเพียงไม่กี่อย่าง..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "สักวันพวกเราทุกคนจะได้พัก..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "การกดขี่จะสิ้นสุดลงในไม่ช้า..."}
+{"id": ["asset", "resources.assets", 89431, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 0]], "target": "ข้ารู้ว่าเจ้ารับภารกิจนี้ได้ นักเดินทาง"}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 1]], "target": "เราจะทำให้ผู้ตายได้พักสงบเสียที"}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 2]], "target": "ถึงเวลาแล้ว... ที่เจ้าจะยุติคำสาปของเขา..."}
+{"id": ["asset", "resources.assets", 89431, ["_questAcceptResponses", 3]], "target": "เจ้าทำได้..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 0]], "target": "พวกเราทุกคนได้อยู่อย่างสงบอีกหนึ่งวัน..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 1]], "target": "วิหารปลอดภัยแล้ว อย่างน้อยก็ชั่วระยะหนึ่ง..."}
+{"id": ["asset", "resources.assets", 89431, ["_questCompleteResponses", 2]], "target": "ข้าจะไม่มีวันลืมสิ่งที่เจ้าทำเพื่อเรา..."}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "เจ้าเป็นใคร มาทำอะไรที่นี่?"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "...เข้าใจแล้ว เจ้ามิได้มาจากโลกนี้"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "ฟังนะ ข้าไม่มีเวลามาทักทายตามมารยาท เจ้าคงรู้แล้วว่าที่นี่มีสัตว์ประหลาดเต็มไปหมด"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "«หมูป่าจักรกล» พวกนี้เคยเป็นพี่น้องร่วมเผ่าของข้า แต่ตอนนี้พวกมันกลายเป็นจักรกลสังหารที่ขับเคลื่อนด้วยความกระหายเลือด"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "เจ้าพบ Enok แล้วสินะ? เขารู้ว่าที่นี่กลายเป็นอย่างไร ข้าเรียนรู้จากเขามามาก"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "หากอยากช่วยข้า เราปราบความชั่วช้าในที่แห่งนี้ด้วยกันได้ ข้าทนเห็นอาณาจักรของข้าถูกความชั่วร้ายยึดครองไม่ได้"}
+{"id": ["asset", "resources.assets", 89339, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "พร้อมจะยุติความทรมานของสหายข้าแล้วหรือยัง?"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "สหายของข้ากำลังร้องขอให้เจ้าช่วยยุติความทุกข์ทรมานของพวกเขา นักเดินทาง"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "ไม่ว่าจะต้องทำอย่างไร เราจะยึดป้อมนี้คืนให้ได้"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "ที่นี่คือที่ไหน?"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "ข้าจะช่วย"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "ข้าน่าจะคิดอะไรออกแล้ว"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "เลยประตูข้างหน้าไปคือป้อม Bularr"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 1, "_dialogInput"]], "target": "ที่นั่นเคยเป็นอาณาจักรรุ่งเรืองของเผ่าเรา จนแม่มดชั่วร้ายตนหนึ่งปรากฏตัวขึ้นไม่นานก่อนมหาวิบัติแตกสลาย"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 2, "_dialogInput"]], "target": "นางทำสิ่งโสมมด้วยมนตร์ดำอย่างที่เราไม่เคยเห็นมาก่อนในชีวิต"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 3, "_dialogInput"]], "target": "พอรู้ตัวอีกที สหายที่ห้อมล้อมข้าก็กลายเป็นสัตว์ประหลาดป่าเถื่อน มีอาวุธมหึมาติดอยู่บนหัว"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 4, "_dialogInput"]], "target": "โชคดีที่ข้ารอดเงื้อมมือนางมาได้ ข้าหลบซ่อนอยู่ขณะที่นางดัดแปลงพี่น้องร่วมเผ่าของข้าต่อไป"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 5, "_dialogInput"]], "target": "ข้าอาจเป็นคนเดียวที่รอด แต่อาจจะยังมีชาว Boarus อีกสักคนอยู่ที่ไหนสักแห่งก็ได้"}
+{"id": ["asset", "resources.assets", 89339, ["_dialogBranches", 2, "dialogs", 6, "_dialogInput"]], "target": "สิ่งที่ข้าห่วงกว่าคือการชำระล้างที่นี่และคุมจำนวนสัตว์พวกนี้ไว้ เพื่อให้พวกเขาได้พักสงบเสียที"}
+{"id": ["asset", "resources.assets", 89339, ["_shopkeepResponses", 0]], "target": "ขอบใจ!"}
+{"id": ["asset", "resources.assets", 89339, ["_shopkeepRejections", 0]], "target": "ข้าไม่รับซื้อ"}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 0]], "target": "ดูแลตัวเองให้ดี"}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 1]], "target": "งานนี้ท้าทาย เตรียมตัวไว้ให้พร้อม"}
+{"id": ["asset", "resources.assets", 89339, ["_questAcceptResponses", 2]], "target": "ขอให้พละกำลังของ Enok นำชัยชนะมาสู่เจ้า"}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 0]], "target": "ฝากคำขอบคุณถึง Enok ด้วย ที่ส่งนักรบฝีมือดีมาช่วยข้าสู้"}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 1]], "target": "ขอบใจนะ นักเดินทาง คืนนี้ข้าคงนอนหลับได้สบายใจขึ้นบ้าง"}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 2]], "target": "เผ่า Boarus ขอขอบใจสำหรับสิ่งที่เจ้าทำให้เรา"}
+{"id": ["asset", "resources.assets", 89339, ["_questCompleteResponses", 3]], "target": "ข้าซาบซึ้งในความช่วยเหลือของเจ้าเหลือเกิน"}

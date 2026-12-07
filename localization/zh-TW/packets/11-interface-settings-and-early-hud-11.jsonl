@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Numeric health count on this action slot."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Magic-critical numeric default."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"選項 A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"左"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"左"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Maximum mana numeric preview."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"聊天視窗"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"材質過濾"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Mind stat numeric default."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"鏡頭 X 軸位置"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"鏡頭 X 軸位置"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count preview."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"語音音量\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Health count on this quick slot."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"滑鼠與鍵盤"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"遊戲控制器"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"滑鼠與鍵盤"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"遊戲控制器"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"隱藏遊戲介面"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"隱藏遊戲介面"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"顯示房主角色的 [HOST] 標記"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"亮度"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Numeric current mana preview."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"遊戲訊息"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Numeric ammunition count in this action slot."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Dexterity numeric default."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Range numeric default."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"後製處理"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"返回"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Critical chance numeric default."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Numeric UI text default zero."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Defense numeric default."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"鏡頭靈敏度"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"選擇選項"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"選擇選項"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Magic defense numeric default."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"控制器按鍵配置"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"控制器按鍵配置"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Stat point notice numeric preview."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"返回"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Ammunition count in this quick slot."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Maximum mana numeric default."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Numeric nature-resistance counter."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"鎖定目標"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"視窗模式"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"全螢幕（無邊框）"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"全螢幕"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"視窗模式"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"全螢幕（無邊框）"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"全螢幕"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"視野範圍"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"視野範圍"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"屬性分頁"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Maximum stamina numeric default."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"顯示自己的角色名牌"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"滑鼠與鍵盤"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"開啟分頁選單"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"開啟分頁選單"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"隱藏 NPC 頭頂圖示"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"隱藏 NPC 頭頂圖示"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Numeric fire-resistance counter."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Ammunition count on this action slot."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"啟用畫面震動"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"啟用畫面震動"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"遊戲"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"遊戲"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Numeric vertical camera setting."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"回返\n物品快捷欄"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"重設"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Numeric stamina counter on this action slot."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Numeric mana count in this action slot."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"隱藏任務追蹤"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"隱藏任務追蹤"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"重設按鍵設定"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"重設按鍵設定"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"職業名稱"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Numeric earth-resistance counter."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Movement speed numeric default."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"消耗品快捷欄"}

@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Volumen de ambiente\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Pantalla"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Sincronización vertical"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Desactivar el efecto de desmembramiento de criaturas"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Cancelar / Impulso\nRanura de habilidad"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Desactivar ropa interior"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Envainar / Desenvainar arma"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Mostrar contador de recarga en las ranuras de acción"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Anfitrión) Permitir Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Regreso"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Ranura de habilidad 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Ranura de habilidad 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Controles"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Ajustes del cursor"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Movimiento"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Modo de cursor por hardware"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Ranura de habilidad 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Media"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Baja"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Muy baja"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Ocultar contador de FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Desplazamiento lateral al atacar y moverse"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Volumen de voces\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilineal (suave)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Acceso rápido 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Nombre de la zona secundaria"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Avisos del juego"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Habilidad ligada al alma"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Cuadro de chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Mensaje de activación"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Nombre de habilidad"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Brillo de rasgos"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Range display's initial value."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Punto de recursos (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Esperando a quien lidera el grupo..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock profession-level format sample."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Crítico mág."}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Modificar"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Cola"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Numeric experience progress sample."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Initial participant counter value."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Objetivo de misión:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Initial local player-level display value."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral on its action slot."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Parte inferior"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Stock separator between values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Numeric party-quest count with its parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Información de daño / atributo base"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric nature-resistance display."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Encantar objeto"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Saturación de rasgos"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Sala de ATLYSS"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Tono del pelo"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Numeric health-cost value in the action slot."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Nombre de clase"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Initial number in the current level field."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Las salas públicas se mostrarán para que cualquiera pueda entrar."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Numeric ammo value in the action slot."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 de moneda"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Cerrar servidor (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Nivel requerido"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral on its action slot."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Health-counter sample on the alternate action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Action-slot ammunition counter sample."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Nombre de clase"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Initial value of the vitality counter."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Initial magical critical value."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Nombre de habilidad"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric maximum-mana display."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Party-quest indicator's initial parenthesized count."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric holy-resistance display."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Action-slot mana counter sample."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Consola de anfitrión"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Modificar"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Initial inventory item count."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Stock UI separator between values in this cell."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric sample in the player-level display."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Action-slot stamina counter sample."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Party-quest count in this UI instance."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric sample in the maximum-health field."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Tono del pelo"}

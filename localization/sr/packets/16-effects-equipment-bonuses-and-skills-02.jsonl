@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Отров"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Крст</color> за <color=yellow>5,8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Ударац штитом</color> за <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Сечива</color> за <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Убилачки убод</color> за <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Катари</color> за <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Канџа тока</color> за <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Скиптри</color> за <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Топот</color> за <color=yellow>3,5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Велика сечива</color> за <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Дан исплате</color> за <color=yellow>5,4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Лукови</color> за <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Рестора</color> за <color=yellow>3,8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Успешан погодак вештином Погубљење даје благослов за обнављање здравља."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Погубљење</color> за <color=yellow>8,5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Велика сечива</color> за <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Отровни хитац</color> за <color=yellow>6,2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Лукови</color> за <color=yellow>2,4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Хитац тока</color> за <color=yellow>4,9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Повећава бонус на штету за оружје типа <color=yellow>Звона</color> за <color=yellow>8,2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Погубљење</color> за <color=yellow>4,3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Повећава моћ вештине <color=yellow>Отровни хитац</color> за <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Утварни прах"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Сакрива те. Ефекат нестаје при нападу."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Провокација"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Повећава претњу, смањује одбрану за $STAT_DEFENSE и моћ напада за $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Адреналин"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Сва издржљивост је обновљена."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Млаз крви"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Наноси $APPLY_HEALTH штете од крварења $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Бес"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Повећава све видове моћи за $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Ударац штитом"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Ошамућеност."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Ударни талас"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Ошамућеност."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Топот"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Смањује брзину кретања за $MOVSPEED. Смањује одбрану за $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Бљесак крста"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Смањује магијску одбрану за $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Копље тока"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Ошамућеност."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Прожимање"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Повећава магијску моћ за $STAT_MAGICPOWER и магијску одбрану за $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Нова"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Ошамућеност."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Призма"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Упија до $ABSORB штете."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Мрачни облак"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Слепило. Прецизност је умањена за $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Страх"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Страх. Кретањем не можеш да управљаш."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Убрзање"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Убрзава извођење и опоравак вештина."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Молта"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Горење. $APPLY_HEALTH штете од Ватре $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Пропаст"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Наноси $APPLY_HEALTH штете од Сенке $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Постанак"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Смањује отпорност на Светост за $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Хилос"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Обнавља $BASEPOWER здравља $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Заштита од сенке"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Повећава отпорност на Сенку за $STAT_RESISTSHADOW и магијску одбрану за $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Замка с бодљама"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Наноси $BASEPOWER штете од Природе $RATE Смањује брзину кретања за $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Подмукли прстен-печат"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Повећава избегавање за $STAT_EVASION. Повећава шансу за критичан ударац за $STAT_CRITRATE. Повећава моћ спретности за $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Убилачки убод"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Смањује одбрану за $STAT_DEFENSE. Смањује брзину кретања за $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Вео магле"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Сакрива те и обнавља $BASEPOWER здравља $RATE Напад прекида ефекат."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Дан исплате"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Разбојник те је ошамутио и опљачкао. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Отровни хитац"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH штете од Природе $RATE Смањује одбрану за $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Сачмарица"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Звоно"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Борбена књига"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Голоруко"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Велико сечиво"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Буздован"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Моткасто оружје"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Благослов"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Клетва"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Приправност"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Следећу вештину на коју се ово стање примењује изводиш тренутно и без трошка. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Унутрашња усредсређеност"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Обезбеђује критичан ударац при следећем нападу на који се стање примењује."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Предност"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Повећава брзину кретања за $MOVSPEED и избегавање за $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Опоравак"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Обнавља $BASEPOWER здравља $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Пијавица сисаљка"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH штете од исисавања $RATE"}

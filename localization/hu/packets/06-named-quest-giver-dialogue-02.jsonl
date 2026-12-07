@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Üdvözöllek, vándor…"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Zuula vagyok. A Menedék papnője voltam, jóval a világ Széttörése előtt."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Hallgasd meg a könyörgésemet…"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Már csak hálni jár belém a lélek. A kápolna megszentelt földje óv meg attól, hogy felemésszen az őrület."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ha kész vagy segíteni az ügyemben, eloszlatni az aggodalmaimat és nyugalomra helyezni az irányítás alatt álló élőholtakat, volna pár feladatom, amellyel visszaszoríthatod az odabent lakozó gonoszt."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Segítesz nekem?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Majd máskor."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Azért jöttél, hogy megóvd a kápolna békéjét?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Sok a tennivaló, és oly kevés az idő…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"A katakombákat meg kell tisztítani…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Még nem."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Oly fáradt vagyok…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Van néhány feladatom számodra…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Egy nap mind megnyugszunk…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"A zsarnokság hamarosan véget ér…"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Tudom, hogy el tudod végezni ezt a feladatot, vándor."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Örök nyugalomra helyezzük a holtakat, egyszer s mindenkorra."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Eljött az idő… hogy véget vess az átkának…"}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Képes vagy rá…"}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Újabb békés nap jutott mindnyájunknak…"}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"A kápolna egy időre biztonságban van…"}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Soha nem felejtem el, amit értünk tettél…"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ki vagy te, és mi járatban vagy?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"…Értem. Nem ebből a világból jöttél."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Nézd, nincs sok időm udvariaskodni. Mint bizonyára tudod, hemzsegnek itt a szörnyetegek."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ezek a „gépvadkanok” egykor a testvéreim voltak. Most ölőgépek, a vérszomj hajtja őket."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Gondolom, találkoztál Enokkal, ugye? Tudja, mivé lett ez a hely. Sokat tanultam tőle."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Ha segítesz, együtt térdre kényszeríthetjük ezt az elátkozott helyet. Nem bírom nézni, ahogy ez a gonoszság elárasztja a királyságomat."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Készen állsz, hogy véget vess a barátaim gyötrelmeinek?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"A barátaim a segítségedért kiáltanak, vándor. Vess véget a szenvedésüknek."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Bármi áron visszafoglaljuk ezt az erődöt."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Mi ez a hely?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Segítek."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Lehet, hogy van egy ötletem."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Az előtted álló kapun túl a Bularr-erőd van."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Virágzott itt a népünk királysága, de nem sokkal a világ Széttörése előtt megjelent egy gonosz boszorkány."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Aljas fekete mágiát művelt, olyat, amilyet még életünkben nem láttunk."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Mire észbe kaptam, a társaim ősi ösztönöktől hajtott, állatszerű szörnyekként vettek körül, hatalmas fegyverekkel a fejükön."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Szerencsére elkerültem a karmait. Elrejtőztem, amíg folytatta művét a testvéreimen."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Valószínűleg csak én menekültem meg. De talán, ha nagy szerencsénk van, él még egy boarus valahol."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"Engem jobban érdekel, hogy megtisztítsam ezt a helyet, és ne hagyjam, hogy elszaporodjanak ezek a lények. A saját nyugalmuk érdekében."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"Köszönöm!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"Ezt nem veszem be."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Vigyázz magadra."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Nehéz dolgod lesz, jól készülj fel."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Hozzon neked győzelmet Enok ereje."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Add át üdvözletemet Enoknak, amiért ilyen ügyes harcost küldött mellém a küzdelemben."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Köszönöm, vándor. Ma éjjel valamivel nyugodtabban alszom."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"A boarusok köszönik, amit értük tettél."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"A legmélyebb hálám a tiéd."}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Zaklinaczka)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Portal świata"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Szerokość"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Nazwa rasy"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Sprzątanie"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Ilość"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Kup przedmiot"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"KLAWISZ"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Ping","retention":"Uses the conventional Polish networking column name."}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Odcień"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Wybierz gracza"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Tekstura  ciała"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Gracze"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Strona ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"Gracze w poczekalni: 0"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"This cooldown preview retains exact stock decimal notation."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Wybór zadania"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Umysł"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Plik zapisu"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 koron"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Rzadkość]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Nazwa na Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Nagrody:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Odcień detali"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Odcień"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 PD"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Szerokość głowy"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Klatka piersiowa"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Keeps the numerical currency preview in this field."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Moc ataku"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Ilość"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Nasycenie"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Traf. kryt. mag. %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Ciało"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Ramiona"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Podziel"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Oczekiwanie na drużynę"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Użyj kamienia potęgi (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Odcień detali"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Szerokość"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Wpisz komunikat serwera..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"The fixed cooldown sample at this binding stays exact."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Odcień"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Zwinność"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Nie żyjesz."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Everlost","retention":"Forest area keeps the stock proper name."}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"Gracze: 0 / 12"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Region poczekalni"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Aktualne zaklęcie: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"The Dualos button keeps the approved region name."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Strona ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Odporność na naturę"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Schowek na przedmioty"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Użyj łzy (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Niewykorzystane punkty"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Keeps the original numerical preview in this cooldown field."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Preserves the original preview of the attribute counter."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Rozgrywka i kontakt z innymi w publicznej grze sieciowej mogą wyglądać różnie w każdej poczekalni.\n\nJako gospodarz możesz w razie potrzeby wyrzucić lub zablokować połączone osoby. Otwórz konsolę gospodarza w menu pod klawiszem Esc i wybierz osobę z listy. Pod listą są przyciski wyrzucenia i blokady. Konsola gospodarza pokazuje identyfikatory połączeń obok nazw postaci.\n\nMożesz też wyciszać inne osoby. Otwórz w grze zakładkę „Gracze” klawiszem [O] (ustawienie domyślne), zaznacz osobę na liście i naciśnij przycisk „Wycisz”.\n\nDobrej zabawy!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Portal świata"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Odcień detali"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Atrybuty"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Stone count preview retains the prefix and exact number."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Keeps the stock cooldown readout's numeric preview."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Preserves the approved name on the lobby region option."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Użyj kamienia zwinności (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Nazwa sklepu"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Samotnik)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Sprzedaż barwników)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Usuń postać"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Informacje"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Pseudonim"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Ilość"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Wyposażenie początkowe"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Plik zapisu"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Sterowanie klawiaturą i myszą"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 koron"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Kontrast detali"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Nagrody:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Umiejętność aktywna"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Odcień"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Warunek użycia przedmiotu"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Wpisz hasło..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Tekst dialogu"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Ping","retention":"Standard Polish networking label for latency in this player list."}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Strona ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Nasycenie"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Siła"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"Gracze w poczekalni: 0"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Uwolnij duszę"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Traf. kryt. mag. %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Opcje"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Dołącz"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Nazwa rasy"}

@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Z portálu sálá zlá moc! Takový portál se jen tak nevidí."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Kam tě vede osud?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Zrušit"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Kam tě vede osud?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Zrušit"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Zdravím tě, zbloudilá duše."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Mnohé v tomto světě teprve čeká na objevení, avšak zatím k tomu není přístup."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Dokud nelze nalézt strážce, přines mi poukázku zkušeností a já tě odměním."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Máš u sebe poukázku zkušeností? Pokud ano, mohu ti otevřít novou cestu..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Kéž ti Nebeská velryba přinese štěstí..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Tuto nabídku nemohu přijmout."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Tááák...! Copak to tu máme...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Že by další duše z nějakého vzdáleného světa?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Jo, vážně? Tak to beru!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Říkají mi Ruka a v hornictví se mi nikdo nevyrovná!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Taky pocházím odjinud, z HODNĚ velké dálky. Ale už se tu vyznám a teď ti ukážu, co umím!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Myslíš, že dokážeš té rudě ukázat, kdo tu velí, co?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Úkoly na výrobu?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Máš něco na prodej?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Jak se těží?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Nazdárek! Potřebuješ něco ode mě?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"To je fajn, že tě vidím! Potřebuješ pomoct?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Na dolování je dobrej každej den!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hej hej! Jdeme něco vyrobit?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jak se těží?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Úkoly na výrobu?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Jdeme směňovat!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Tak jo, tady je můj seznameček!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jdeme směňovat!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Nooo, krumpáče ti prodám tak výhodně, že jinde takovou nabídku nedostaneš!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Jestli máš ingoty, zvládneme vyrobit nějakou výbavu!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Jé! Klidně něco směním!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Úkoly na výrobu?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"No! Je to vlastně zatraceně jednoduchý!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Nejdřív budeš potřebovat krumpáč. Kup si ho u mě – na krumpáče dávám lepší slevu!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Jakmile ho máš, najdi ložisko rudy! Mělo by zářit a pěkně se třpytit."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Přijdi až k tomu zatracenýmu ložisku a použij krumpáč! Pak do něj začneš bušit. Krumpáč je spotřební předmět, pamatuj!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Hlídej si taky úroveň ložiska! Čím vyšší je tvoje úroveň hornictví oproti ložisku, tím míň zkušeností získáš."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Budeš těžit, dokud v ložisku nezbude žádná ruda. Neboj, ty potvory se časem obnoví!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...A to je v kostce všechno! Zajímavý? Nuda? Mně to připadá prima!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Ještě něco, co?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Úkoly na výrobu?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Jdeme směňovat!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Bezva! Tak díky!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Dobrej obchod, beru!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Moc moc díky!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Néé, to nevezmu."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"To vyrobíme!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"To zvládneš!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Ber to jako hotovou věc!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"Tak jo! Parádička!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Zdravím tě, přátelská duše..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Chceš směňovat? (Snad máš něco k jídlu, umírám hlady...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Někdy jindy."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš nějaké úkoly?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Jasně, jdeme směňovat."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Zdravím tě, přátelská duše. Chceš směňovat?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš nějaké úkoly?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Jdeme směňovat!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Tak jo, co je na jídelníčku?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš nějaké úkoly?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Vlastně mě možná něco napadá."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jdeme směňovat."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Hm, mockrát díky!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Dobrý obchod."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Mmm, mhm.","retention":"The unchanged Czech-readable sounds convey Craig’s murmured assent."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"To nemůžu vzít."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Tohle mě nezajímá, promiň."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"Dobře, hodně štěstí."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Přeju ti hodně štěstí."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Paráda..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Fajn, díky."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Nazdar, chceš si zarybařit?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jsem Torta. Mám všechno, co k rybaření potřebuješ."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Přines mi ryby, které nachytáš, a můžeme směňovat! Tak co ty na to?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Jdu směňovat."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Pěknej den na ryby, co?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Už máš rybářskej prut?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Vezmi si něco k pití a jdem na ryby!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Pěknej den je vždycky, špatnej nikdy."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Nemáš chuť vytáhnout pár ryb?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jdu směňovat."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Koukni, co mám!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Na rybářský pruty mám pořádnou slevu!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"To rád slyším! Mám tu zboží."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Máš nějakej pěknej úlovek?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Dík za obchod!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Děkuju!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Dohoda je dohoda!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"To jsme si užili, co?"}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Promiň, tohle neberu."}

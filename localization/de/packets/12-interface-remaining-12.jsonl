@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",98345,["m_text"]],"target":"Sally","retention":"'Sally' is also the German UI label or stock identifier for _text_npcName at resources.assets:98345."}
+{"id":["asset","resources.assets",98363,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:98363."}
+{"id":["asset","resources.assets",98372,["m_Text"]],"target":"Ausrüstung"}
+{"id":["asset","resources.assets",98399,["m_Text"]],"target":"Startfertigkeit"}
+{"id":["asset","resources.assets",98409,["m_Text"]],"target":"Haarsättigung"}
+{"id":["asset","resources.assets",98440,["m_Text"]],"target":"Startausrüstung"}
+{"id":["asset","resources.assets",98490,["m_Text"]],"target":"EP bis zur nächsten Stufe"}
+{"id":["asset","resources.assets",98496,["m_Text"]],"target":"Fallen lassen"}
+{"id":["asset","resources.assets",98504,["m_Text"]],"target":"Gegenstand nehmen"}
+{"id":["asset","resources.assets",98520,["m_Text"]],"target":"Wird aktualisiert..."}
+{"id":["asset","resources.assets",98523,["m_Text"]],"target":"Farbe"}
+{"id":["asset","resources.assets",98530,["m_Text"]],"target":"Aufteilen"}
+{"id":["asset","resources.assets",98531,["m_Text"]],"target":"Magieverteidigung"}
+{"id":["asset","resources.assets",98532,["m_Text"]],"target":"Quests","retention":"'Quests' is also the German UI label or stock identifier for _text_questsHeader at resources.assets:98532."}
+{"id":["asset","resources.assets",98563,["m_Text"]],"target":"Zwischen Bereichen wechseln"}
+{"id":["asset","resources.assets",98567,["m_Text"]],"target":"TASTE"}
+{"id":["asset","resources.assets",98594,["m_Text"]],"target":"Attribute"}
+{"id":["asset","resources.assets",98598,["m_Text"]],"target":"Heiligresistenz"}
+{"id":["asset","resources.assets",98625,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:98625."}
+{"id":["asset","resources.assets",98628,["m_Text"]],"target":"Zauberzeitanzeige"}
+{"id":["asset","resources.assets",98633,["m_Text"]],"target":"*Nach der Bestätigung erscheint dieses Fenster nicht mehr."}
+{"id":["asset","resources.assets",98649,["m_text"]],"target":"Gegenstandsname"}
+{"id":["asset","resources.assets",98678,["m_Text"]],"target":"Körperfarbton"}
+{"id":["asset","resources.assets",98680,["m_Text"]],"target":"1","retention":"Preserve the numeric or symbol display value '1' for _text_atbCounter at resources.assets:98680."}
+{"id":["asset","resources.assets",98681,["m_Text"]],"target":"Haarfarbe sperren"}
+{"id":["asset","resources.assets",98684,["m_Text"]],"target":"Spitznamen eingeben..."}
+{"id":["asset","resources.assets",98690,["m_Text"]],"target":"Beschreibung der Startfertigkeit"}
+{"id":["asset","resources.assets",98691,["m_Text"]],"target":"XXXX hat dich in eine Gruppe eingeladen."}
+{"id":["asset","resources.assets",98721,["m_Text"]],"target":"Gamepad-Steuerung"}
+{"id":["asset","resources.assets",98722,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_resistShadowCounter at resources.assets:98722."}
+{"id":["asset","resources.assets",98731,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_attackPowerCounter at resources.assets:98731."}
+{"id":["asset","resources.assets",98740,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_maxManaCounter at resources.assets:98740."}
+{"id":["asset","resources.assets",98742,["m_Text"]],"target":"Aufgeben"}
+{"id":["asset","resources.assets",98789,["m_Text"]],"target":"Name der Karteninstanz"}
+{"id":["asset","resources.assets",98816,["m_Text"]],"target":"Farbton"}
+{"id":["asset","resources.assets",98830,["m_text"]],"target":"Gegenstandsname"}
+{"id":["asset","resources.assets",98858,["m_Text"]],"target":"Sättigung"}
+{"id":["asset","resources.assets",98864,["m_Text"]],"target":"Alles zufällig auswählen?"}
+{"id":["asset","resources.assets",98871,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:98871."}
+{"id":["asset","resources.assets",98884,["m_Text"]],"target":"0/48","retention":"Preserve the numeric or symbol display value '0/48' for _counter_gearItems at resources.assets:98884."}
+{"id":["asset","resources.assets",98886,["m_Text"]],"target":"Aufenthaltsort"}
+{"id":["asset","resources.assets",98896,["m_Text"]],"target":"Seite ( 1 / 1 )"}
+{"id":["asset","resources.assets",98936,["m_Text"]],"target":"#Global","retention":"'#Global' is also the German UI label or stock identifier for _text_globalButton at resources.assets:98936."}
+{"id":["asset","resources.assets",98945,["m_Text"]],"target":"Seele freigeben"}
+{"id":["asset","resources.assets",98955,["m_Text"]],"target":"Nehmen"}
+{"id":["asset","resources.assets",98970,["m_Text"]],"target":"Magiekraft"}
+{"id":["asset","resources.assets",98972,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_resistNatureCounter at resources.assets:98972."}
+{"id":["asset","resources.assets",98999,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:98999."}
+{"id":["asset","resources.assets",99016,["m_Text"]],"target":"Leerer Platz"}
+{"id":["asset","resources.assets",99065,["m_Text"]],"target":"K","retention":"'K' is also the German UI label or stock identifier for _skillPointHotkey at resources.assets:99065."}
+{"id":["asset","resources.assets",99081,["m_Text"]],"target":"Zauberzeitanzeige"}
+{"id":["asset","resources.assets",99083,["m_Text"]],"target":"Deine Zeit ist noch nicht vorbei, kleine Seele..."}
+{"id":["asset","resources.assets",99089,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_resistHolyCounter at resources.assets:99089."}
+{"id":["asset","resources.assets",99109,["m_Text"]],"target":"Ausrüstungsart"}
+{"id":["asset","resources.assets",99121,["m_Text"]],"target":"Leerer Platz"}
+{"id":["asset","resources.assets",99126,["m_Text"]],"target":"Protokoll leeren"}
+{"id":["asset","resources.assets",99127,["m_Text"]],"target":"Ausrüstung"}
+{"id":["asset","resources.assets",99132,["m_Text"]],"target":"Magieverteidigung"}
+{"id":["asset","resources.assets",99163,["m_text"]],"target":"Punkte: 2"}
+{"id":["asset","resources.assets",99164,["m_Text"]],"target":"#Gruppe"}
+{"id":["asset","resources.assets",99179,["m_Text"]],"target":"9999 Kronen"}
+{"id":["asset","resources.assets",99202,["m_Text"]],"target":"Belohnungen:"}
+{"id":["asset","resources.assets",99203,["m_Text"]],"target":"Zielgegenstand:"}
+{"id":["asset","resources.assets",99208,["m_Text"]],"target":"Werte"}
+{"id":["asset","resources.assets",99212,["m_Text"]],"target":"Fallen lassen"}
+{"id":["asset","resources.assets",99224,["m_Text"]],"target":"Heiligresistenz"}
+{"id":["asset","resources.assets",99232,["m_Text"]],"target":"Mund"}
+{"id":["asset","resources.assets",99246,["m_Text"]],"target":"Phys. Krit. %"}
+{"id":["asset","resources.assets",99281,["m_Text"]],"target":"Hinweis zum Mehrspielermodus"}
+{"id":["asset","resources.assets",99287,["m_Text"]],"target":"Fehlermeldung"}
+{"id":["asset","resources.assets",99297,["m_Text"]],"target":"Körperkontrast"}
+{"id":["asset","resources.assets",99299,["m_Text"]],"target":"Leerer Platz"}
+{"id":["asset","resources.assets",99302,["m_text"]],"target":"Frankie","retention":"'Frankie' is also the German UI label or stock identifier for _text_npcName at resources.assets:99302."}
+{"id":["asset","resources.assets",99306,["m_Text"]],"target":"ATLYSS - Version 0.0.0a","retention":"'ATLYSS - Version 0.0.0a' is also the German UI label or stock identifier for _gameVersionText at resources.assets:99306."}
+{"id":["asset","resources.assets",99324,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_resistShadowCounter at resources.assets:99324."}
+{"id":["asset","resources.assets",99325,["m_Text"]],"target":"Verteidigung"}
+{"id":["asset","resources.assets",99330,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_attackPowerCounter at resources.assets:99330."}
+{"id":["asset","resources.assets",99334,["m_Text"]],"target":"In Gruppe"}
+{"id":["asset","resources.assets",99386,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_maxManaCounter at resources.assets:99386."}
+{"id":["asset","resources.assets",99398,["m_Text"]],"target":"Seite ( 0 / 0 )"}
+{"id":["asset","resources.assets",99399,["m_Text"]],"target":"Aussehen ändern"}
+{"id":["asset","resources.assets",99415,["m_Text"]],"target":"Leerer Platz"}
+{"id":["asset","resources.assets",99444,["m_Text"]],"target":"Vitalität"}
+{"id":["asset","resources.assets",99453,["m_Text"]],"target":"Haarhelligkeit"}
+{"id":["asset","resources.assets",99456,["m_Text"]],"target":"Figur löschen"}
+{"id":["asset","resources.assets",99462,["m_text"]],"target":"9999","retention":"Preserve the numeric or symbol display value '9999' for _text_itemPrice at resources.assets:99462."}
+{"id":["asset","resources.assets",99464,["m_Text"]],"target":"Beruf"}
+{"id":["asset","resources.assets",99472,["m_Text"]],"target":"I","retention":"Keep the Roman numeral marking Text (Legacy) at resources.assets:99472."}
+{"id":["asset","resources.assets",99489,["m_Text"]],"target":"Abgeschlossene Quests: 0"}
+{"id":["asset","resources.assets",99491,["m_Text"]],"target":"Nachricht eingeben..."}
+{"id":["asset","resources.assets",99511,["m_Text"]],"target":"Passwort eingeben..."}
+{"id":["asset","resources.assets",99545,["m_Text"]],"target":"Namensschild der Spielfigur"}
+{"id":["asset","resources.assets",99560,["m_Text"]],"target":"Brust"}
+{"id":["asset","resources.assets",99596,["m_Text"]],"target":"Kontrast der Extras"}
+{"id":["asset","resources.assets",99610,["m_Text"]],"target":"120000x","retention":"'120000x' is also the German UI label or stock identifier for _text_currencyCounter at resources.assets:99610."}

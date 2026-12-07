@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Versión 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Entrar a la mazmorra (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Entrar a la mazmorra (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Depósito de objetos"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Nombre aprobado de la región en el selector."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Tecla de la ranura rápida."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Misiones completadas: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Salir del juego"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Raza"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de poder de destreza."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Texto del resumen"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Contraste del cabello"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Cantidad"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Encantamiento de objetos"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Se detectó un control.\nSelecciona un tipo de control."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Dividir"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Valor de muestra del contador de coronas."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Puntos sin gastar"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Aceptar misión"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Registro de misiones: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Apodo"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Contraste de rasgos adicionales"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Cantidad de muestra en la ranura."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Tono"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Quitar"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Contraseña de la sala pública"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Descripción de la habilidad"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Nombre del mapa"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Nombre de ubicación en el mapa"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Ten en cuenta que la experiencia al jugar en línea con otras personas puede variar de una sala pública a otra.\n\nSi creas una sala, puedes expulsar o vetar conexiones cuando haga falta. Abre la Consola de anfitrión en el menú de pausa y selecciona una conexión de la lista. Debajo encontrarás los botones para expulsar o vetar. En la consola, cada ID de conexión aparece junto al nombre del personaje correspondiente.\n\nTambién puedes silenciar a otras personas. Abre la pestaña Quién [O] (tecla predeterminada) dentro del juego, resalta a la persona en la lista y presiona \"Silenciar\".\n\n¡Diviértete!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Quién"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Cantidad de muestra de objetos en ranura rápida."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Seleccionar a alguien"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Nombre aprobado de la región multijugador."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Pública"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Amistades"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privada"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de crítico físico."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Unirte al grupo"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Salud máxima"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Limpieza"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Restablecer puntos"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Cantidad de muestra en la otra ranura rápida."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Elige una misión."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Puntos disponibles"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Valor"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Brillo del cabello"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Salud máxima"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Pecho"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Selección de personaje"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Rasgos adicionales"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Defensa"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 a. m."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Cuerpo"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Formato de muestra del contador de equipo."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturación"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Indicación contextual"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*También puedes cambiar esto en el menú de ajustes.\n*Al confirmar, dejarás de ver este aviso."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Equipo"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Descripción del equipo"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Fuerza"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Poder de ataque"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de defensa mágica."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Equipo inicial"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Cambiar apariencia"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Habilidad inicial"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Silenciar"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- No hay misiones disponibles -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Atributos"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Objeto de objetivo:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Al confirmar, esta ventana dejará de aparecer."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Aplicar piedra de poder (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Nombre de instancia del mapa"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Transmutación de daño: fuerza"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Altura"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Valor de muestra del contador de atributos."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Tono del cuerpo"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX te invitó a un grupo."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturación"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia máxima."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Escribe el nombre del personaje para confirmar."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Siguiente >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Habilidades"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Nombre del objeto"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"En grupo"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Jugar con control"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"¿Quieres dejar todo al azar?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Unirte"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Comparar equipo [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Tecla del panel de habilidades."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Entendido"}

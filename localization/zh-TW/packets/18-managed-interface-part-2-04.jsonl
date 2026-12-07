@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"任務日誌已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"已接受這項任務"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"背包已滿，無法接受任務"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"已取回任務目標物品： "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"已接受任務： "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"裝備欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"消耗品欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"交易物品欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"已放棄任務： "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"尚未加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"你不是隊長"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}：（{1} / {2}）"}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"已交付 ×{0} {1}。"}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" 已完成！"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"正在分享 "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" 給 "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"已重置技能點。"}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"已選定職業"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"無法進階為{0}。需要等級：{1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"無法在此選定職業"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"已選定副職業"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"所需職業： "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"所需職業 - "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"所需等級 - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"無法在此選定職業"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"獲得技能點。（+{0}）"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"已施放技能： "}

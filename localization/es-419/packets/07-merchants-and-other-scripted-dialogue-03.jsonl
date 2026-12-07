@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"¿Mmm? Ah, hola. ¿Qué pasa?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Soy Vivian, la aprendiz de Angela."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Mi especialidad es encantar armas y armaduras."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Si traes dinero, seguramente te puedo ayudar. Solo pídelo con amabilidad."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Bueeeno... ¿qué va a ser? ¿Te interesan mis servicios?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Tal vez más tarde."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"¡Claro que sí!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Mmm, ¿sí?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"¿Sí? ¿Qué pasa?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Eh, ¿necesitas algún encantamiento?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"¡Oye! No me asustes así. Caray."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Olvídalo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Quería preguntar algo..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"¡Encanta mis cosas!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Bueno, espero que traigas dinero."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mis servicios no son baratos, así que piénsalo bien."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"¿Mmm? Ah, claro. Eso se puede hacer."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Más vale que sea algo nuevo para encantar..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Bueeeno, hagámoslo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"¡Nos vemos!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Emm, ¿sí?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Nada de preguntas tontas, por favor..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"¿Es sobre encantamientos?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Bueno, te escucho."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Olvídalo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"¡Qué linda eres!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"¿Aprendiz?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"¿Encantamientos?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"¿Atributo de daño del arma?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Bueno, así funcionan los encantamientos."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Me das una pieza de equipo. Puede ser un arma o una armadura."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Según el equipo, te costará una cantidad de coronas. Si es un objeto raro, también tendrás que traer objetos de intercambio para encantarlo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Asegúrate de que el equipo no sea exótico de por sí. Ese no lo puedo encantar."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Encantar es un proceso delicado y resulta casi imposible elegir el encantamiento que quieres."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Por eso te tocará un encantamiento al azar cada vez."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Espero que hayas entendido todo. Preferiría no tener que explicártelo de nuevo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"¡Gracias, nos vemos!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Voy a encantar algo."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Uf, cállate..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Sí, eso no es una pregunta."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"¿En serio? A ver si dices lo mismo después de que te patee la cara."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Sabes, hay cosas que es mejor guardarse."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Guárdatelo, ¿sí?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Sí, soy aprendiz de Angela. Soy mística y formo parte de sus estudios."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Yo me fui por mi lado a estudiar encantamientos en vez de magia ofensiva."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Me parece más tranquilo. Y deja buen dinero, al menos cuando las cosas salen bien."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Respeto a Angela. Si no fuera por ella, yo no estaría aquí. Tú también deberías respetarla."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Bien. Si pones un arma que puedas equipar en la ranura de encantamiento, puedes cambiar el atributo que determina su daño."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Según lo que quieras hacer, vas a necesitar algunas piedras."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Para fuerza, necesitas piedras de poder."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Para destreza, hacen falta piedras de agilidad."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Y para mente, piedras de flujo. ¿Entendido? En fin..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Si el arma ya tiene de base el atributo que quieres, no te costará ninguna piedra. Está bien, ¿no?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Puedes encontrar estas piedras por el mundo o comprárselas a comerciantes."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Las piedras son caras, así que no me voy a aprovechar cobrándote de más. En fin... De nada."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"¿Cuántas veces vamos a hacer esto?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Te toca lo que te toca."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Supongo que no se ve tan mal."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Lo que salga en los dados, como dicen."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Mmm, no pensé que saldría así."}

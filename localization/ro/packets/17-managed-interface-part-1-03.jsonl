@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"Keeps the short marker for the stat cap."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Rețeaua nu a fost inițializată"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Keeps the unavailable network count marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Keeps the second unavailable network field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Keeps the third unavailable network field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"Participanți: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Mesaje din nou vizibile de la "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Ai ascuns mesajele de la "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Doar liderul grupului poate face asta"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Nu s-a găsit persoana căutată"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Persoana este deja într-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Nu faci parte dintr-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Nu faci parte dintr-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Doar liderul grupului poate face asta"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Nicio persoană selectată"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Nu s-a găsit persoana căutată"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Persoana nu face parte din grupul tău"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Nu faci parte dintr-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Încă în reîncărcare"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Actualizează lista"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Amuțește / Arată mesajele"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Invită în grup"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Cedează conducerea"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Teleportează-te la lider"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Părăsește grupul"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Gazda sesiunii"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Latență: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Preserves the displayed realm name placeholder and the standard PvE mode code."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Preserves the displayed realm name placeholder and the standard PvP mode code."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Social)","retention":"“Social” is also the Romanian masculine adjective for this mode."}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Preserves the displayed realm name placeholder and the standard roleplay code."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Nu faci parte dintr-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Încă în reîncărcare"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Te afli într-o temniță"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Nu s-a găsit liderul grupului"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Tu conduci grupul"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Ești deja în aceeași instanță a hărții"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Liderul încă se încarcă"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Trebuie să închei misiunea introductivă"}

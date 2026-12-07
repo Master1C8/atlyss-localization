@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Efsun Ustası)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Dünya Geçidi"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Genişlik"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Tür Adı"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Stok Yenileme"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Adet"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Eşya Satın Al"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"TUŞ"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Gecikme"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Renk Tonu"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Oyuncu Seç"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Vücut  Dokusu"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Kimler Var?"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Sayfa ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"Lobide 0 Oyuncu"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Default cooldown in this action slot."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Görev Seçimi"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Zihin"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Kayıt Dosyası"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 Taç"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Nadirlik]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Steam Adı"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Ödüller:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Diğer Renk Tonları"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Renk Tonu"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 XP"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Baş Genişliği"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Göğüs"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Default currency count."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Saldırı Gücü"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Adet"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Doygunluk"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Büyü Kritiği %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Vücut"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Kollar"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Böl"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Grup Bekleniyor"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Kudret Taşı Uygula (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Diğer Renk Tonları"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Genişlik"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Sunucu Mesajını Gir..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Default cooldown in the alternate action slot."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Renk Tonu"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Kaçınma"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Öldün."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Everlost","retention":"Stock coined world name retained as a proper name in this prefab."}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 Oyuncu"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Lobi Bölgesi"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Mevcut Efsun: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"Approved lobby region name on this region button."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Sayfa ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Doğa Direnci"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Eşya Deposu"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Gözyaşını Kullan (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Harcanmamış Puanlar"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Default cooldown in the duplicated action slot."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Default attribute point counter."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Herkese açık çevrimiçi oyunlarda diğer oyuncularla etkileşimlerin lobiden lobiye değişebileceğini unutma.\n\nOturum sahibiysen gerektiğinde bağlı oyuncuları atabilir veya yasaklayabilirsin. Bunun için Esc menüsünden Oturum Sahibi Konsolu’nu aç ve listeden bağlı bir oyuncu seç. Listenin altındaki düğmelerle oyuncuyu atabilir veya yasaklayabilirsin. Bağlantı kimlikleri, Oturum Sahibi Konsolu’nda oyuncuların karakter adlarının yanında görünür.\n\nDiğer oyuncuları susturabilirsin. Oyun içinden Kimler Var? sekmesini aç [O] (varsayılan tuş), listeden bir oyuncu seç ve “Sustur” düğmesine bas.\n\nİyi eğlenceler!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Dünya Geçidi"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Diğer Renk Tonları"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Nitelikler"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Initial Illusion Stone count preserves the multiplier prefix."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Default cooldown count in this action slot."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Approved lobby region name."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Atiklik Taşı Uygula (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Dükkân Adı"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Yalnız)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Boya Tüccarı)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Karakteri Sil"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Bilgi"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Takma Ad"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Adet"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Başlangıç Teçhizatı"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Kayıt Dosyası"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Klavye ve Fare Kontrolü"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 Taç"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Diğer Kontrast Ayarları"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Ödüller:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Eylem Becerisi"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Renk Tonu"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Tüketim Eşyası Kullanım Koşulu"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Şifre Gir..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Diyalog Kutusu Metni"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Gecikme"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Sayfa ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Doygunluk"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Kuvvet"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"Lobide 0 Oyuncu"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Ruhunu Serbest Bırak"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Büyü Kritiği %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Seçenekler"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Katıl"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Tür Adı"}

@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - 0.0.0a verzió"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Belépés a kazamatába (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Belépés a kazamatába (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Tárgyraktár"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Approved region name on its selection button."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock quick item hotkey."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Teljesített küldetések: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Kilépés a játékból"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Faj"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Sample dexterity power bonus with stock sign and digits."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Összefoglaló szövege"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Haj kontrasztja"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Mennyiség"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Tárgy bűvölése"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Kontrollert észleltünk.\nVálaszd ki az irányítás módját."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Szétosztás"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Sample currency count."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Elkölthető pontok"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Küldetés elfogadása"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Küldetésnapló: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Becenév"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Egyéb elemek kontrasztja"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Sample item quantity."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Eltávolítás"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Nyilvános előszoba jelszava"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Képesség leírása"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Térkép neve"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Helyszín neve"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"A nyilvános többjátékos előszobákban eltérő élmények érhetnek.\n\nHázigazdaként szükség esetén eltávolíthatod vagy kitilthatod a csatlakozott játékosokat. Ehhez nyisd meg a Házigazda konzolját az Escape menüben, és válassz ki egy csatlakozott játékost. A lista alatti gombokkal távolíthatod el vagy tilthatod ki. A kapcsolatazonosítókat a karakternevek mellett találod a Házigazda konzolján.\n\nMás játékosokat el is némíthatsz. A játékban nyisd meg a Játékosok fület az [O] billentyűvel (alapbeállítás), jelölj ki egy játékost a listán, majd nyomd meg a „Némítás” gombot.\n\nJó szórakozást!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Játékosok"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Initial quick item count including leading zero."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Játékos kiválasztása"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Region name in the lobby selector."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Nyilvános"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Barátok"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privát"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Sample critical bonus with stock sign and digits."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Csatlakozás a csapathoz"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Max. életerőpont"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Árukészlet rendezése"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Pontok visszaállítása"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Initial count in the alternate quick item slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Válassz küldetést."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Elérhető pontok"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Érték"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Haj fényereje"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Max. életerőpont"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Mellkas"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Karakter kiválasztása"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Egyéb"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Védelem"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"Éjfél"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Test"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Sample gear count and capacity."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Telítettség"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Műveleti súgó"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Ezt a beállítások menüjében is módosíthatod.\n*Megerősítés után ez az ablak többé nem jelenik meg."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Felszerelés"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Felszerelés leírása"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Erő"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Támadóerő"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Sample magic defense bonus with stock sign and digits."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Kezdőfelszerelés"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Üres hely"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Külső módosítása"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Kezdőképesség"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Némítás"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Nincs elérhető küldetés -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Tulajdonságok"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Küldetéstárgy:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Megerősítés után ez az ablak többé nem jelenik meg."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"A hatalom kövének használata (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Térképpéldány neve"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Sebzést meghatározó tulajdonság: Erő"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Magasság"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Sample attribute counter."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Test árnyalata"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX meghívott egy csapatba."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Telítettség"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Sample stamina bonus with stock sign and digits."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"A megerősítéshez írd be a karakter nevét."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Következő >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Képességek"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Tárgy neve"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"Csapatban"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Irányítás kontrollerrel"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Minden beállítást véletlenszerűre állítasz?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Csatlakozás"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Felszerelés összehasonlítása [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Stock skill-points hotkey."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Értem"}

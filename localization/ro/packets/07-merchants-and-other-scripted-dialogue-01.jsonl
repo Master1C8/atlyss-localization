@@ -1,0 +1,119 @@
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Vrei să cumperi vopsea?"}
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vrei să cumperi vopsea?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ne-am mai întâlnit?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Salut din nou! Vrei să cumperi vopsea?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Câte culori ai de ales! Le am pe toate!"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89355,["_shopkeepResponses",0]],"target":"Mulțumesc!"}
+{"id":["asset","resources.assets",89355,["_shopkeepRejections",0]],"target":"Nu cumpăr."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Îți dau comorile acestea dacă ai ce-mi doresc..."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Adu-mi ce tânjesc să am, și toate astea vor fi ale tale..."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Daaaaaa....."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Dadada! Ai ce-mi trebuie? Îți dau în schimb ce-ți trebuie ție."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Salut! Eu sunt Frankie."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Am marfă care s-ar putea să te intereseze. Vrei să arunci o privire?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Altă dată..."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Nu e primejdios?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Sigur, cumpăr."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vrei să cumperi ceva?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hei, nu-ți face griji pentru mine! Cu sau fără fantome, eu am venit să vând!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ce cauți?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Salut! Am câteva lucruri de vânzare."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Nu acum."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Nu e primejdios?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Bine, cumpăr."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Am de vânzare suluri de abilități!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Fă-ți stoc de borcănașe cu alifie, da?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe curând!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Heh, ce nostim că mă întrebi..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"N-ai de ce să-ți faci griji. Morții ăștia vii nu prea mă sperie."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Da’... cei din catacombele de mai încolo îmi cam dau fiori. Sunt și comori de luat acolo, știi..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"De-aș găsi o cale să intru și să scap cu viață, aș face negoț pe cinste."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Ai grijă dacă te bate gândul să intri."}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",0]],"target":"Îți mulțumesc frumos!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",1]],"target":"Ce monedă lucioasă și frumoasă!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",2]],"target":"N-ai ales rău, nu?"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",3]],"target":"Văd că nu-i chiar așa rău pe-aici."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",0]],"target":"Nu pot, îmi pare rău!"}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",1]],"target":"De negoțul ăsta nu mă apuc."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",2]],"target":"Nu caut așa ceva."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Heh, ce-avem noi aici?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Vede Skrit pe cineva care-ar putea cumpăra?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Aa... Da, da, da, Skrit te întâmpină..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Crezi că ai noroc? Nu merg lucrurile cum ai vrea?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Skrit primește bucuros niște monede în schimbul unei șanse să-ți meargă mai bine la drum..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Skrit știe ce-i ghinionul, da’ banii vorbesc mereu. Ce lucește înclină balanța."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Dacă ai niște bani de pus la bătaie, vorbește cu Skrit, heheh..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Nu, pe curând."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Mă bag."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Skrit are niște lucruri tare lucioase la prăvălie..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Skrit zice că simți cum îți surâde norocul..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Hai să înclinăm balanța..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Heh, te bagi la joc?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Poate mai târziu."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jocuri de noroc?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Bine, hai să jucăm."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Heheh... Skrit are marfă."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Lui Skrit îi place ce-ai ales! Chk'Chk'Chk..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Să vedem unde cade bila..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Multe lucruri bune și lucioase pe-aici..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Gata pentru mine..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Ee? Poate că Skrit a uitat să-ți spună."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Dă-i lui Skrit câțiva bănuți și s-ar putea să primești ceva bun în schimb..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Da’ nu-i treaba ta de unde are Skrit marfa! Să rămână între noi!"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Poți trage la sorți din nou marfa lui Skrit, pe gratis! Doar că n-o poți vedea până n-o cumperi."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Skrit îți oferă marfă mai bună pe măsură ce capeți putere în călătoria ta. Ține minte."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Bine, pe curând."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Joc și eu."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",0]],"target":"Hmm..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",1]],"target":"Ți-ai încercat norocul, ă?"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",2]],"target":"A, ce-avem noi aici? Eheheh..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",3]],"target":"Skrit zice că ne-am înțeles."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",0]],"target":"Lui Skrit nu-i trebuie lucrurile tale."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",1]],"target":"Eee, nu!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",2]],"target":"Asta nu-i monedă lucioasă!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",3]],"target":"Tu cumperi de la Skrit, Skrit nu cumpără de la tine!"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ham ham! (Obiecte, obiecte!!)"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă..."}
+{"id":["asset","resources.assets",89420,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (Atât?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ham ham! (Obiecte, obiecte!!)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Roo, Roo, Roo! (Era și timpul! Unde-i marfa?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Rooh, ham!! (Mi-ai adus ceva?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe curând!"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (Atât?)"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Te salut. Înțeleg că te interesează ce pot face?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Sunt Oglinda iluziilor, creația Angelei. Glasul meu rămâne între mine și oricine alege să-mi vorbească."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Adu-mi pietre ale iluziilor și îți pot schimba înfățișarea pentru totdeauna. Ține însă minte că nu poți lua chipul altei rase."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Pietre ale iluziilor?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Aspectul echipamentului?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",3,"_selectionCaption"]],"target":"Privește în oglindă."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"A, da. Ți-a venit vreo idee pentru o nouă înfățișare?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Parcă ai o idee..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Vrei să-ți schimbi înfățișarea?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Pietre ale iluziilor?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Aspectul echipamentului?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Privește în oglindă."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Să începem?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Ce-ai în minte?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Cum ai vrea să arăți?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Să trecem la treabă."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Pietrele iluziilor sunt principala sursă a puterii mele sau, mai bine zis, a serviciului pe care ți-l ofer."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Nu sunt chiar o monedă, dar intră la Obiecte de schimb."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Pietrele iluziilor se vând scump, dar le găsești și în lumea de afară."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Fiecare schimbare a înfățișării te costă câte o piatră a iluziilor."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Înțeleg. Ei bine..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Îți poți schimba aspectul echipamentului și fără serviciile mele."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Pentru asta îți trebuie totuși pietre ale iluziilor."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Deschide inventarul și apasă butonul de aspect din colțul din dreapta sus al meniului Tab ca să vezi sloturile de aspect."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Poți schimba aspectul oricărei piese, cu excepția armelor și a inelelor."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Ca să schimbi aspectul într-un slot, trebuie să ai deja ceva echipat în acel slot."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Ține minte că nu poți prelua aspectul unei piese de nivel mai mare decât al tău."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Acum că știi toate astea, bănuiesc că ți-au venit multe idei, nu-i așa?"}

@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Vida, čerstvá krev."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jestli chceš zesílit a naučit se odvaze, promluv se mnou."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Jestli máš něco na srdci, teď je na to čas."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"To nic."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Mám otázku..."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vyklop, co potřebuješ. Rychle."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Práce je dost."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Mluv."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"To nic."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Mám otázku..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ano?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mám odpověď."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Žádnou otázku nenechám bez odpovědi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Tak spusť."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Vlastně..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Kdo jsi?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Co je válečník?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Vykrytí?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Odolnosti?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Jsem Enok, strážce-válečník. Jsem zuřivost světla a proti temnotě rozpoutávám peklo."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Hádám, že to tu ještě neznáš. Přicházíš pozdě. Svět je už zkažený."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Svou mocí dávám sílu a životní energii duším odhodlaným prokázat vlastní hodnotu."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Cítím v tobě jiskru odhodlání. Podlehneš-li strachu, selžeš."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Ještě jedna věc..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"I zbloudilá duše se může chopit zuřivosti válečníka, pokud prokáže dost síly."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Válečník dokáže nepřátelům rozervat maso a oslabit je krvácením."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Válečník dovede zničit nepřátele kolem sebe dupnutím zblízka nebo zasadit smrtící úder na dálku."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Ovládnout umění boje vyžaduje naprosté soustředění."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Jestli na to máš, vrať se za mnou. Naučím tě to."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Aha, tak tedy..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Máme práci, která nepočká."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Uvidíme, jestli na to stačíš."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Dnes je dobrý den na krveprolití."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Je čas nabrat sílu."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ještě něco..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"V boji zblízka se bez vykrytí neobejdeš."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Chceš-li vykrýt úder, zablokuj ho těsně předtím, než ho protivník spustí."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Úspěšné vykrytí tě nestojí žádnou výdrž."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Ale funguje to jen proti protivníkům zhruba stejně silným jako ty."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Pokud se pustíš do boje s mnohem silnějším nepřítelem,"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"zavrávoráš a rychle přijdeš o výdrž."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Bedlivě sleduj nepřátele. S dobrou taktikou proti tobě nic nezmůžou."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Ještě něco..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"V boji musíš brát v úvahu odolnosti a slabiny vůči živlům."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Mnoho stvůr, které se toulají tímhle světem, je spjato s různými živly."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Některé za jistých podmínek dokážou svůj živel změnit."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Jakýkoli živel jim dává sílu, proti jinému budou slabší."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Oheň je slabší vůči vodě. Voda je slabší vůči přírodě a zemi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Země je slabší vůči přírodě a příroda vůči ohni."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Posvátno i stín jsou vůči sobě navzájem silné i slabé."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Chvíli potrvá, než si to zapamatuješ. Vím, že se dokážeš přizpůsobit."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Povoleno."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Ať začne krveprolití."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"Nastal čas."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Tyhle úkoly ti jdou čím dál líp, zbloudilá duše."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"Dobrá práce, zbloudilá duše."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"Lov je u konce."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"Dobře zahráno."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"No vida! To je radost vidět tady novou tvář!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Zdravíčko! Tebe tu asi vidím poprvý."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Čau, zlato! Jen pojď dál!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"To je fajn, že se tu zastaví někdo novej!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Já jsem Sally! Vítej v mým obchodě!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Mám tu něco málo na prodej, ale taky vykupuju! Jestli někde najdeš něco blyštivýho, dones mi to!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Po kraji mám roztroušenou spoustu kolegů! Když na někoho narazíš, vyřiď, že tě posílám."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Řekni, jestli pro tebe můžu něco udělat!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Beru na vědomí, díky!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Kouknu, co máš."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Jasná věc, zlato!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"No tohle! To tě ale ráda vidím!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"No tohle! To tě ale ráda vidím!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Zdravíčko! S čím ti píchnu?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Co pro tebe můžu udělat?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"To nic..."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Co je to za tvora?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Chci obchodovat!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Ale jo, samozřejmě! Copak to bude na cestu? Kupuješ, nebo prodáváš?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ale jo, samozřejmě! Copak to bude na cestu? Kupuješ, nebo prodáváš?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mám přesně to, co potřebuješ!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"V kšeftě se člověk nenudí!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"No? Máš pro mě něco blyštivýho?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Na shledanou!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Jestli budeš mít něco na výměnu, stav se zas!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Jestli budeš mít něco na výměnu, stav se zas!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Vždycky je radost tě vidět! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Opatruj se, zlato!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Budu tu od soumraku do svítání!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Dávej na sebe pozor, jo?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"No jo, to je můj ochočenej mimik Spike! Nekouše."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Je docela přátelskej, i když z něj někdy může jednoho trefit! Bez něj by to tu nebylo ono."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Když už toho s sebou moc neuneseš, Spike ti věci klidně pohlídá. To je něco, viď?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"No jo, vlastně bych něco měla!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Myslím, že tu pro tebe něco mám!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Je tu pár věcí k vyřízení!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Na shledanou."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Tak jdeme kšeftovat!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Pěkně děkuju!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"Vždycky je radost s tebou obchodovat!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Ještě něco, zlato?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"No není to něco!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"To se blyští!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"Tak to je kšeft!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Platí!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Promiň, zlato, tady to moc cenu nemá."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Tohle nevemu. Asi budeš muset najít někoho jinýho."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"Tohle tady nemá valnou cenu."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Hm, s tímhle kšeftem ti asi nepomůžu."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"Tak ať to dotáhneš do konce!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Dej jim co proto!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Dobrej kšeft!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"No vida, ty to teda válíš!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Pěkně potichoučku!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Další úkol hotovej. Můžem škrtnout!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"Návrat v jednom kuse, zlato, to se mi líbí!"}

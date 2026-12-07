@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Lehetővé teszi és erősíti a feltöltött és ugrásból indított támadást az Ügyességre épülő fegyverekkel.</color>\n\nA feltöltött támadáshoz $CHARGEATKINPUT.\n\nAz Ügyességre épülő fegyverek sebzését is növeli <color=yellow>40%</color>-kal."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Lehetővé teszi a feltöltött támadást az Elmére épülő fegyverekkel.</color>\n\nA feltöltött támadáshoz $CHARGEATKINPUT.\n\nAz Elmére épülő fegyverek sebzését is növeli <color=yellow>40%</color>-kal."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Lehetővé teszi és erősíti a feltöltött és ugrásból indított támadást az Erőre épülő fegyverekkel.</color>\n\nA feltöltött támadáshoz $CHARGEATKINPUT.\n\nAz Erőre épülő fegyverek sebzését is növeli <color=yellow>40%</color>-kal."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Az előtted lévő közeli célpontokra csap le, és akár négyszer is $DMG sebzést okoz. Nem térhetnek ki előle."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Provokálja a környező célpontokat, velük szemben a maximumra növeli a fenyegetésedet, és csökkenti a védelmüket."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Legyező alakban szórja a lövedékeket, és \nkétszer $DMG sebzést okoz."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Célzott, átütő lövés, amely áthatol a célpontokon, és $DMG sebzést okoz. Nem lehet kitérni előle."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Egyszerre három tűzlövedéket idéz, amelyek $DMG tűzsebzést okoznak. Az első kettő előrefelé repül, a harmadik körülötted kering."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Több jégtűt idéz, amelyek egyenként $DMG vízsebzést okoznak. Mágikus hatással lassítja a célpontokat."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Kilenc tüskét emel ki sorban a talajból. Mindegyik $DMG földsebzést okoz, és találatkor vérzést válthat ki."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Három fagyos vízoszlopot idéz eléd. Mindegyik $DMG vízsebzést okoz."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Szélmágiával írt jelet küld előre, amely messzire löki az eltalált célpontokat. $DMG természetsebzést okoz."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Hatalmas sziklát idéz, amely a földbe csapódva hátralöki a célpontokat. $DMG földsebzést okoz."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Azonnal $DMG életerőpontot állít helyre neked és a közeli szövetségeseidnek."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Életerőpontokért cserébe <color=yellow>50</color> manát tölt vissza."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Mana árán azonnal visszatölti az összes állóképességedet."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Kivédi az erős hátralökést, ha a támadás szintje legfeljebb két szinttel magasabb a Harcosénál. <color=yellow>Csapdákra és környezeti veszélyekre nem vonatkozik.</color>\n\n<color=yellow>50%</color>-kal csökkenti a blokkolás állóképességigényét.\n\nEmellett <color=yellow>45%</color> eséllyel a sikeres blokkolás egyáltalán nem kerül állóképességbe."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"A Harcos kitör előre, és súlyos csapással a közelben lévő célpontoknak egyenként $DMG sebzést okoz. \n\nA feltöltéshez tartsd lenyomva: $DASHINPUT, majd teljes töltésnél engedd fel. <color=yellow>Blokkolás, támadás vagy más képesség aktiválása közben nem tölthető.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Sikeres hárításkor a Harcos visszaverheti a közelharci sebzést a támadóra.\n\nEmellett <color=yellow>40%</color>-kal meghosszabbítja a hárítás időablakát és azt az időt, amíg a hárítás megtántorítja a célpontot."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"$DMG sebzést okoz a közeli célpontoknak, majd vérzést okoz náluk."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"A Harcos bumerángként hajítja el a fegyverét, amely folyamatosan $DMG sebzést okoz az útjába kerülő célpontoknak."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Végzetes csapást mér a közeli célpontokra, és $DMG sebzést okoz. A nem elit célpontok azonnal elpusztulnak, ha az életerőpontjaik aránya <color=yellow>30% vagy kevesebb</color>. \n\nA Harcos a sebzés <color=yellow>15%</color>-át életerőpontként visszakapja."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Dührohamot vált ki a Harcosból és a közeli szövetségeseiből, <color=lime>átmenetileg növelve az erőmutatóikat.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"$DMG sebzést okoz a közeli célpontoknak, és elkábítja őket."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"A földre sújt, és lökéshullámot indít, amely $DMG sebzést okoz a célpontoknak."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"A földre dobbant, és $DMG sebzést okoz a közeli célpontoknak."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Az elme kecsességével és ritmusával ruházza fel a Paladint. A mágikus ereje és mágikus védelme ennyivel nő: <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Szent forrást fakaszt a Paladin alatt. Idővel $DMG értékben sebzi a közeli célpontokat, illetve gyógyítja a Paladint és közeli szövetségeseit. Nagy fenyegetést kelt."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Szent pecsétet helyez a Paladinra. A következő közelharci támadása további $DMG sebzést okoz a közeli célpontoknak."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Lehetővé teszi a gyors teleportálást egyik pontról a másikra. A villanáshoz nyomd meg kétszer: $DASHINPUT."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"A mana visszatöltési sebességét <color=yellow>36%</color>-kal növeli, a maximális manát pedig <color=yellow>100</color> ponttal."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Robbanékony arkán mágiát hoz létre, amely $DMG sebzést okoz az elért célpontoknak."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Mágikus lövedéket lő ki, amely becsapódáskor felrobban és akár négyszer is találhat. Minden találat súlyos, $DMG értékű sebzést okoz."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Rövid hatótávú arkán karmot idéz, amely kétszer sújt le. Mindkét csapás $DMG sebzést okoz."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Rövid, átütő arkán lándzsát idéz, amely $DMG sebzést okoz. Megköti a közeli célpontokat."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Misztikus áldással ruház fel téged és a közeli szövetségeseidet."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Varázsenergiából álló gyűrűt bocsát ki körülötted, amely $DMG sebzést okoz, és hátralöki az eltalált célpontokat."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Mágikus pajzsot von köréd, amely elnyeli a sebzést."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Neked és a közeli baráti célpontoknak $DMG életerőpontot állít helyre."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Kitörő árnyékfelhőt idéz, amely $DMG árnyéksebzést okoz. Megvakítja az eltalált célpontokat, és rontja a találati pontosságukat."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Rémületbe ejti a hatósugáron belüli nem elit célpontokat, amelyek rövid időre céltalanul szétszaladnak."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Felgyorsítja a képességek aktiválását és újratöltését nálad és a közeli szövetségeseidnél."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Egy ideig jégszilánkvihart zúdít alá az égből, megfagyasztva a hatósugáron belüli célpontokat és $DMG vízsebzést okozva nekik."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Széles kúpban tűzmágiát bocsát ki, amely $DMG tűzsebzést okoz, majd lángra lobbantja a hatósugáron belül eltalált célpontokat."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Varázsjelet idéz, amelyből árnyékörvény tör elő. A hatósugarában lévő célpontokat akár háromszor éri $DMG árnyéksebzés."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Támadó familiárist idéz, amely követi a Mágust, és ugyanazokat a célpontokat támadja, mint ő. Mágikus sebzéstartománya: $DMG. <color=yellow>\n\nAmíg a familiáris jelen van, a Mágus maximális manája a megidézés manaigényével csökken.</color> A képesség újbóli használatával a familiáris eltűnik."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Megáld téged és a közeli szövetségeseidet. 5%-kal növeli a tapasztalatszerzési bónuszt, és erősíti a szent ellenállást és a gyógyítási bónuszt."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Fénypajzzsal véd téged és a közeli szövetségeseidet, lesújtva azokra, akik eltalálnak benneteket."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Szent sugarat bocsát ki, amely gyógyítja az útjába eső szövetségeseket, és találatonként folyamatosan $DMG szent sebzést okoz az ellenfeleknek."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Eltávolítja a káros hatásokat rólad és a közeli szövetségeseidről."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Időzített szent bombát helyez a környező célpontokra. $DMG szent sebzést okoz, és csökkenti a szent ellenállásukat."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Szent varázsjelet idéz, amely $DMG életerőpontot állít helyre neked és a környező szövetségeseidnek, majd egy ideig tovább gyógyít benneteket."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Nagy hatósugárban feltámasztja az összes elesett szövetségest, és teljesen helyreállítja az életerőpontjaikat."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Oltalommal vesz körül téged és közeli szövetségeseidet, növelve az árnyékellenállásotokat és a mágikus védelmeteket."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Lehetővé teszi <color=yellow>a hármas ugrást, a kitörésből ugrást és az elrugaszkodást.</color>\n\nA kitörésből ugráshoz nyomd meg kétszer: $DASHINPUT. Az elrugaszkodáshoz tartsd lenyomva."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"<color=yellow>15%</color> kitérési bónuszt ad, és növeli a mozgás kezdősebességét és a kitörés sebességét."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Robbanócsapdát helyez le, amelyet közeledő célpontok hoznak működésbe. $DMG sebzést okoz."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Csapdával vesz körül, amely folyamatosan $DMG sebzést okoz a hatósugáron belüli célpontoknak."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Energizáló, ügyességet növelő áldással ruház fel téged és közeli szövetségeseidet."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"$DMG sebzést okoz a közeli célpontoknak, és megmérgezi őket."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Ködbe burkol, amelyben láthatatlanná válsz, és rövid ideig gyógyulsz."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Kirabolja a közeli célpontokat, és $DMG sebzést okoz nekik. Az eltalált lények elkábulnak, és pénz hullik ki belőlük. A már kirabolt lényekből nem hullik több pénz."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Méreggel bevont lövedéket lő ki, amely $DMG sebzést okoz, és megmérgezi a célpontot."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Lövedéket lő a levegőbe, amely repeszeket szór az alatta lévő területre. \n\nFolyamatosan $DMG sebzést okoz a területen lévő célpontoknak."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Szabad használatot ad. A következő alkalmas képesség azonnal aktiválódik, és nem kerül manába, életerőpontba vagy állóképességbe. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"A következő támadásnál 100% esélyt ad a kritikus találatra."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Növeli a mozgási sebességet és a kitérés esélyét."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Visszavisz a Menedékbe, és kaput nyit, amelyen át visszatérhetsz ugyanoda, ahonnan elindultál. <color=lime>Csak a Menedéken kívül használható.</color>\n\nA visszatéréshez nyomd meg: $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Gyógyító hatást ad, amely idővel helyreállítja az életerőpontokat."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Feltámaszt egy elesett szövetségest."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Követ hajít, amely $DMG sebzést okoz és nagy fenyegetést kelt."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Életerőt szívó lövedéket lő ki, amely túlvilági piócákat idéz az eltalált célpontra. Ahogy sebzik a célpontot, téged gyógyítanak."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Olyan áldást ad, amely megakadályozza a hátralökést, és automatikusan hárítja a hárítható beérkező támadásokat."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Fürgeség"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Ennyivel növeli a kitérést: $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Megerősítés"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Ennyivel növeli a védelmet: $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regenerálódás"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"$BASEPOWER életerőpontot állít helyre $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Bölcsesség"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Ennyivel növeli a mágikus védelmet: $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Rontás"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Ennyivel csökkenti az összes erőmutatót: $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Égés"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH tűzsebzést okoz $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Hideg"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Ennyivel csökkenti a mozgási sebességet: $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Törékenység"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Ennyivel csökkenti a védelmet: $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Metszett seb"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER vérzéssebzést okoz $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Méreg"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH természetsebzést okoz $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fizikai"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Mágikus"}

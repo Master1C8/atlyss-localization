@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"ציוד (לשונית {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"מתכלים (לשונית {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"פריטי מסחר (לשונית {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"מתכלים"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"פריטי מסחר"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(lv-{1})</color>","retention":"Stock numeric display '<color=cyan>{0}</color> <color=red>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>","retention":"Stock numeric display '<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>","retention":"Stock numeric display '<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>","retention":"Stock numeric display '<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>","retention":"Stock numeric display '<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>","retention":"Stock numeric display '<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (lv-{1})</color>","retention":"Stock numeric display '<color=cyan>{0} (lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (ספר מקצוע)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (מגילת יכולת)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (הושלמה)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (בביצוע)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"המשימה טרם הושלמה"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"השלמת משימה"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"בחירת משימה"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"המשימה נעולה"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"המשימה טרם הושלמה"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"יומן המשימות מלא"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"קבלת משימה"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"המשימה נעולה"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"ניסיון {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"מרבי"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"מתכלים"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"פריטי מסחר"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"פריטים שנמכרו"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"קניית פריט"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"קניית כמה יחידות"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"בחנות הזאת אי אפשר למכור פריטים."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"בחנות הזאת אי אפשר למכור פריטים."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"ללא ערך"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"אי אפשר למכור את הפריט הזה בחנות הזאת."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"אין מספיק "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Stock numeric display '-' in Handle_ShopkeepUIBehavior."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"מתכלים"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"פריטי מסחר"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"פריטים שנמכרו"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"אשליה: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"אי אפשר לשנות מראה"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Stock numeric display '1' in PromptEnable_QuantityPrompt."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"משימה שננטשה: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"מראה"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"השלכת פריט"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"פיצול ערימה"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"מכירת כמה יחידות"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"מכירת פריט"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"כישוף הפריט במשבצת"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"העברה לאחסון"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"השלכת פריט"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"נעילת נשק"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"הצגה / הסתרה"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"הסרת פריט מראה"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"הסרת ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"מיון פריטים"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"מתכלים"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"פריטי מסחר"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"ציוד"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"מראה"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"מאפיינים"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"יקר מדי"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"שמירה ויציאה"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - גרסה "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"קובץ הדמות נשמר..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"קובץ הדמות נשמר..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"יומן משימות ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"משימות שהושלמו: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"משימות שהושלמו: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (lv-{1})","retention":"Stock numeric display '{0} (lv-{1})' in Apply_QuestInfo."}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"המשימה נעולה."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} ניסיון"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Stock numeric display '{0} {1}' in Apply_QuestInfo."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Stock numeric display '-' in Clear_DisplayQuestData."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(lv-{1})","retention":"Stock numeric display '{0}\\n(lv-{1})' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>","retention":"Stock numeric display '<color=cyan>{0}</color>\\n<color=cyan>(lv-{1})</color>' in Update."}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(ספר מקצוע)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(מגילת יכולת)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"משבצת ריקה"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"עמוד ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"עמוד ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"ספר היכולות הכללי"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" – ספר יכולות"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" – ספר יכולות"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"יכולות כלליות"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" – יכולות"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" – יכולות"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>מדד בסיס:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (חיים מרביים)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (מאנה מרבית)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (סיבולת מרבית)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (עוצמת תקיפה)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (עוצמת מיומנות)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (עוצמת קסם)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (הגנה)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (הגנה מקסם)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (סיכוי לפגיעה קריטית)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (סיכוי לפגיעה קסומה קריטית)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (סיכוי להתחמקות)"}

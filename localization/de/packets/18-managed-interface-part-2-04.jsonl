@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Questlog voll"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Diese Quest ist bereits aktiv"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Inventar zu voll, um die Quest anzunehmen"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Questgegenstand erhalten: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Quest angenommen: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Ausrüstungsinventar voll"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Inventar für Verbrauchsgegenstände voll"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Inventar für Tauschgegenstände voll"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Quest aufgegeben: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Du bist in keiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Du hast die Gruppenleitung nicht"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"'{0}: ({1} / {2})' is also the German UI label or stock identifier for <Apply_QuestItemProgress>g__Iterate_ScriptableQuests|25_0 at Assembly-CSharp.dll:100667502."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"x{0} {1} abgegeben."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" abgeschlossen!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Teile "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" mit "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Fertigkeitspunkte zurückgesetzt."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Du hast bereits eine Klasse"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Wechsel zu {0} nicht möglich. Erfordert Stufe {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Klassenwechsel hier nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Du hast bereits eine Unterklasse"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Erforderliche Klasse: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Erforderliche Klasse: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Erforderliche Stufe: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Klassenwechsel hier nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Fertigkeitspunkte erhalten. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Fertigkeit gewirkt: "}

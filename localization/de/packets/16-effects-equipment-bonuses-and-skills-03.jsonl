@@ -1,0 +1,11 @@
+{"id":["asset","sharedassets0.assets",5002,["_conditionName"]],"target":"Standfestigkeit"}
+{"id":["asset","sharedassets0.assets",5002,["_conditionDescription"]],"target":"<color=yellow>Macht dich immun gegen Rückstoß.</color> Pariert eingehende Angriffe automatisch, sofern sie sich parieren lassen."}
+{"id":["asset","sharedassets0.assets",5004,["_attributeDescriptor"]],"target":"Erhöht den Schaden von Waffen mit Stärkeskalierung, die Fertigkeitsstärke bei Stärkeskalierung und die maximale Ausdauer."}
+{"id":["asset","sharedassets0.assets",5005,["_attributeDescriptor"]],"target":"Erhöht den Schaden von Waffen mit Geistskalierung, die Fertigkeitsstärke bei Geistskalierung und das maximale Mana."}
+{"id":["asset","sharedassets0.assets",5006,["_attributeDescriptor"]],"target":"Erhöht Schaden und Fertigkeitsstärke mit Waffen, die mit Geschick skalieren, sowie die kritische Trefferchance."}
+{"id":["asset","sharedassets0.assets",5007,["_attributeDescriptor"]],"target":"Erhöht das maximale Leben."}
+{"id":["asset","sharedassets0.assets",5017,["_weaponTypeClassTag"]],"target":"Bogen"}
+{"id":["asset","sharedassets0.assets",5018,["_weaponTypeClassTag"]],"target":"Katare"}
+{"id":["asset","sharedassets0.assets",5019,["_weaponTypeClassTag"]],"target":"Zepter"}
+{"id":["asset","sharedassets0.assets",5020,["_weaponTypeClassTag"]],"target":"Klinge"}
+{"id":["asset","sharedassets0.assets",5021,["_weaponTypeClassTag"]],"target":"Hammer","retention":"'Hammer' is also the German UI label or stock identifier for  at sharedassets0.assets:5021."}

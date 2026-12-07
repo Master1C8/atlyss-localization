@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Racun"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Salib</color> sebesar <color=yellow>5,8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Hantaman Perisai</color> sebesar <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Bilah</color> sebesar <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Tusukan Maut</color> sebesar <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Katar</color> sebesar <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Cakar Aliran</color> sebesar <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Tongkat Kerajaan</color> sebesar <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Entakan</color> sebesar <color=yellow>3,5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Bilah Raya</color> sebesar <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Hari Gajian</color> sebesar <color=yellow>5,4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Busur</color> sebesar <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Restora</color> sebesar <color=yellow>3,8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Mendapat Anugerah regenerasi Kesehatan saat Eksekusi mengenai musuh."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Eksekusi</color> sebesar <color=yellow>8,5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Bilah Raya</color> sebesar <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Tembakan Bisa</color> sebesar <color=yellow>6,2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Busur</color> sebesar <color=yellow>2,4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Proyektil Aliran</color> sebesar <color=yellow>4,9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Menaikkan bonus daya rusak <color=yellow>Lonceng</color> sebesar <color=yellow>8,2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Eksekusi</color> sebesar <color=yellow>4,3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Menaikkan daya keahlian <color=yellow>Tembakan Bisa</color> sebesar <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Serbuk Arwah"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Menjadi tak terlihat. Efek hilang saat menyerang."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provokasi"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Ancaman naik, Pertahanan turun sebesar $STAT_DEFENSE, dan Daya Serang turun sebesar $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalin"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Seluruh Stamina pulih."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Semburan Darah"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Pendarahan memberikan daya rusak $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Amukan"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Menaikkan semua atribut daya serang sebesar $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Hantaman Perisai"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Tertegun."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Gelombang Kejut"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Tertegun."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Entakan"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Mengurangi laju gerak sebesar $MOVSPEED. Menurunkan Pertahanan sebesar $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Kilatan Salib"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Menurunkan Pertahanan Sihir sebesar $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Tombak Aliran"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Tertegun."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Anugerah Mistik"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Menaikkan Daya Sihir sebesar $STAT_MAGICPOWER dan Pertahanan Sihir sebesar $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"Nova is the same established skill and effect name in Indonesian."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Tertegun."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Menyerap daya rusak hingga $ABSORB."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Awan Gelap"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Buta. Akurasi serangan turun sebesar $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Teror"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Ketakutan. Kehilangan kendali."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Percepatan"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Mempercepat penggunaan dan pengisian ulang keahlian."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Molta is a named spell retained across the skill and status effect."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Terbakar. $APPLY_HEALTH daya rusak api $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Kehancuran"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Memberikan daya rusak bayangan sebesar $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Penciptaan"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Menurunkan Ketahanan Suci sebesar $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Healos is a named spell retained across the skill and status effect."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Memulihkan Kesehatan sebesar $BASEPOWER $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Tangkal Bayangan"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Menaikkan Ketahanan Bayangan sebesar $STAT_RESISTSHADOW dan Pertahanan Sihir sebesar $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Ranjau Duri"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Memberikan daya rusak alam sebesar $BASEPOWER $RATE (laju gerak turun sebesar $MOVSPEED)."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Meterai Licik"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Penghindaran naik sebesar $STAT_EVASION. Peluang Serangan Kritis naik sebesar $STAT_CRITRATE. Daya Tangkas naik sebesar $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Tusukan Maut"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Menurunkan Pertahanan sebesar $STAT_DEFENSE. Mengurangi laju gerak sebesar $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Selubung Kabut"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Membuat pengguna tak terlihat dan memulihkan Kesehatan sebesar $BASEPOWER $RATE (efek hilang saat menyerang)."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Hari Gajian"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Dibuat tertegun dan dirampok oleh Bandit. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Tembakan Bisa"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH daya rusak alam $RATE (Pertahanan turun sebesar $STAT_DEFENSE)."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Senapan Sebar"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Lonceng"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Kitab Sihir"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Tanpa Senjata"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Bilah Raya"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Gada"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Senjata Galah"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Anugerah"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Kutukan"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Kesiagaan"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Keahlian berikutnya yang memenuhi syarat langsung aktif tanpa biaya. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Fokus Batin"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Serangan berikutnya yang memenuhi syarat pasti kritis."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Langkah Tangkas"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Menaikkan laju gerak sebesar $MOVSPEED dan Penghindaran sebesar $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Pemulihan"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Memulihkan Kesehatan sebesar $BASEPOWER $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Lintah Pengisap"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH daya rusak isapan $RATE"}

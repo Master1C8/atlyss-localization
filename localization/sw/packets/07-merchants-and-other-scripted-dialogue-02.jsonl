@@ -1,0 +1,104 @@
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Lango hili linatoa nguvu ovu! Ni tofauti na malango yote uliyowahi kuona."}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Hatima yako ni ipi?"}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "Ghairi"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Hatima yako ni ipi?"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Ghairi"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Salamu, nafsi iliyopotea."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Ulimwengu huu bado una mambo mengi ya kuona, lakini kwa sasa huwezi kuyafikia."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Hadi walinzi wapatikane, nipe Hati ya Uzoefu nami nitakupa zawadi."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "Kwaheri."}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Una Hati ya Uzoefu? Kama unayo, ninaweza kukupa njia mpya..."}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Kwaheri."}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepResponses", 0]], "target": "Nyangumi wa Angani akupe bahati..."}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepRejections", 0]], "target": "Siwezi kulikubali pendekezo hili."}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Baaasi...! Tuna nani hapa...?!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Mgeni kutoka ulimwengu mwingine wa mbali?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "...Kumbe! Hapo ndipo mambo yanapochimbuka!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Mimi ni Ruka, bingwa wa uchimbaji madini!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "Kama wewe, nami nilitoka nchi nyingine, MBALI sana na hapa. Lakini! Nimeshazoea huku, na sasa niko hapa kuonyesha ustadi wangu!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "Unafikiri unaweza kuyatawala haya madini, rafiki?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "Kwaheri."}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu ya kutengeneza vifaa?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 2, "_selectionCaption"]], "target": "Una chochote cha kuuza?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 3, "_selectionCaption"]], "target": "Ninachimbaje madini?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Habari! Unahitaji huduma zangu?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Nafurahi kukuona! Unahitaji msaada?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Kila siku ni siku nzuri ya kuchimba madini!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "Haya, haya! Wakati wa kutengeneza vifaa umefika?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Kwaheri."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Ninachimbaje madini?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Una majukumu ya kutengeneza vifaa?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "Tufanye biashara!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "Sawa, hii hapa orodha yetu ndogo!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Tufanye biashara!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "Baaasi, ninauza sululu kwa bei nzuri ambayo hutaipata mahali pengine!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "Ukiwa na baa za metali, tunaweza kutengeneza vifaa!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "Oo! Niko tayari kufanya biashara!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Kwaheri."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu ya kutengeneza vifaa?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "Aha! Ni rahisi kwelikweli!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "Kwanza, utahitaji sululu. Unaweza kuinunua kwangu, nazitoa kwa punguzo kubwa zaidi!!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "Ukiwa nayo, tafuta mwamba wenye madini! Miamba hiyo hung’aa na kumetameta."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "Uendee huo mwamba, kisha utumie sululu yako! Hapo utaanza kuupiga mfululizo. Kumbuka kwamba sululu huisha baada ya matumizi!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "Angalia pia kiwango cha mwamba! Kadiri kiwango chako cha uchimbaji kinavyozidi cha mwamba, ndivyo Uzoefu utakaopata unavyopungua."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "Utaendelea kuchimba hadi madini yaishe kabisa kwenye mwamba huo. Usiwe na wasiwasi, miamba hiyo hurudi baada ya muda!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "...Ni hayo tu! Inavutia? Inachosha? Mimi naipenda!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogInput"]], "target": "Kuna jambo jingine, rafiki?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu ya kutengeneza vifaa?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 2, "_selectionCaption"]], "target": "Tufanye biashara!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 0]], "target": "Vizuri! Asante, rafiki!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 1]], "target": "Biashara nzuri, nitakichukua!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 2]], "target": "Asante sana sana!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepRejections", 0]], "target": "Hapanaa, sitakichukua."}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 0]], "target": "Tutakitengeneza!"}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 1]], "target": "Unaweza!"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 0]], "target": "Ichukulie kazi hiyo kuwa imekamilika!"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 1]], "target": "Sawa! Vizuri vizuri!"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Habari, rafiki yangu..."}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Ungependa kufanya biashara? (Natumaini una kitu cha kula, nina njaa sana...)"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "Wakati mwingine."}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu?"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 2, "_selectionCaption"]], "target": "Sawa, tufanye biashara."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Habari, rafiki yangu. Unataka kufanya biashara?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Tufanye biashara!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "Sawa, kuna chakula gani leo?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Una majukumu?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "Kwa kweli, huenda nina jambo fulani akilini."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Tufanye biashara."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 0]], "target": "Hmm, asante sana!"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 1]], "target": "Biashara nzuri."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 2]], "target": "Mmm, mhm.", "retention": "Craig’s repeated closed-mouth reaction is intelligible in Swahili as written."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 0]], "target": "Siwezi kukichukua."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 1]], "target": "Sikihitaji, pole."}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 0]], "target": "Sawa, bahati njema."}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 1]], "target": "Nakutakia kila la heri."}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 0]], "target": "Vizuri sana..."}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 1]], "target": "Vizuri, asante."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Habari rafiki, unataka kuvua samaki?"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Naitwa Torta. Nina vifaa vyote vya uvuvi unavyohitaji."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Ukipata samaki wowote, niletee ili tufanye biashara! Sasa unaonaje, rafiki?"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 1, "_selectionCaption"]], "target": "Nitafanya biashara."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Ni siku nzuri ya kuvua samaki, sivyo?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Una Fimbo ya Uvuvi, rafiki?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Chukua kinywaji, twende kuvua samaki!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "Kila siku ni nzuri, hakuna mbaya."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 4]], "target": "Una hamu ya kuvua samaki?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Nitafanya biashara."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "Hizi ndizo bidhaa nilizo nazo!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "Ninauza Fimbo za Uvuvi kwa punguzo zuri!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "Nimefurahi kusikia! Nina bidhaa."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "Umenasa samaki wazuri?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tuonane."}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 0]], "target": "Asante kwa kufanya biashara nami, rafiki!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 1]], "target": "Asante!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 2]], "target": "Makubaliano ni makubaliano!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 3]], "target": "Tumepata wakati mzuri, rafiki."}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepRejections", 0]], "target": "Pole, sichukui hiki."}

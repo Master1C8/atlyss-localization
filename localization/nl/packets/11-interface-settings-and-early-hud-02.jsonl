@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2651, ["m_Text"]], "target": "Omhoog "}
+{"id": ["asset", "level0", 2666, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2669, ["m_Text"]], "target": "Zijwaarts bewegen / richten"}
+{"id": ["asset", "level0", 2679, ["m_Text"]], "target": "Zichtafstand"}
+{"id": ["asset", "level0", 2681, ["m_Text"]], "target": "2.8", "retention": "Stock numeric readout. Preserve the decimal syntax used by the initial UI value."}
+{"id": ["asset", "level0", 2684, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2686, ["m_Text"]], "target": "Zijwaarts bewegen met een wapen in de hand"}
+{"id": ["asset", "level0", 2687, ["m_Text"]], "target": "Pictogrammen bij getallen verbergen"}
+{"id": ["asset", "level0", 2693, ["m_Text"]], "target": "Gaan zitten"}
+{"id": ["asset", "level0", 2696, ["m_Text"]], "target": "PvP inschakelen wanneer beschikbaar"}
+{"id": ["asset", "level0", 2700, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2702, ["m_Text"]], "target": "PvP in- en uitschakelen"}
+{"id": ["asset", "level0", 2703, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "level0", 2709, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2726, ["m_Text"]], "target": "Spelgeluid dempen"}
+{"id": ["asset", "level0", 2738, ["m_Text"]], "target": "Spelerteller voor dit gebied verbergen"}
+{"id": ["asset", "level0", 2739, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2752, ["m_Text"]], "target": "Actie"}
+{"id": ["asset", "level0", 2753, ["m_Text"]], "target": "Zijwaarts bewegen bij gebruik van aanvallende vaardigheden"}
+{"id": ["asset", "level0", 2761, ["m_Text"]], "target": "Multiplayerinstellingen"}
+{"id": ["asset", "level0", 2769, ["m_Text"]], "target": "Toetstoewijzingen herstellen"}
+{"id": ["asset", "level0", 2773, ["m_Text"]], "target": "Audiokanalen"}
+{"id": ["asset", "level0", 2775, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Bilineair (vloeiend)"}
+{"id": ["asset", "level0", 2775, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Dichtstbijzijnde pixel (blokkerig)"}
+{"id": ["asset", "level0", 2780, ["m_Text"]], "target": "Links"}
+{"id": ["asset", "level0", 2782, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2788, ["m_Text"]], "target": "Horizontale camerapositie"}
+{"id": ["asset", "level0", 2793, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Muis en toetsenbord"}
+{"id": ["asset", "level0", 2793, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gamepad", "retention": "Dutch uses the same name for this type of controller."}
+{"id": ["asset", "level0", 2795, ["m_Text"]], "target": "Spelinterface verbergen"}
+{"id": ["asset", "level0", 2798, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2802, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2815, ["m_Text"]], "target": "Optie kiezen"}
+{"id": ["asset", "level0", 2816, ["m_Text"]], "target": "Gamepadindeling"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Venstermodus"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Volledig scherm (randloos)"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Volledig scherm"}
+{"id": ["asset", "level0", 2831, ["m_Text"]], "target": "Gezichtsveld"}
+{"id": ["asset", "level0", 2835, ["m_Text"]], "target": "Tabmenu openen"}
+{"id": ["asset", "level0", 2837, ["m_Text"]], "target": "Pictogrammen boven NPC’s verbergen"}
+{"id": ["asset", "level0", 2841, ["m_Text"]], "target": "Schermtrilling inschakelen"}
+{"id": ["asset", "level0", 2842, ["m_Text"]], "target": "Spel"}
+{"id": ["asset", "level0", 2846, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2849, ["m_Text"]], "target": "Opdrachtenoverzicht verbergen"}
+{"id": ["asset", "level0", 2851, ["m_Text"]], "target": "Toetstoewijzingen herstellen"}
+{"id": ["asset", "level0", 2853, ["m_Text"]], "target": "Snelvakken voor verbruiksvoorwerpen"}
+{"id": ["asset", "level0", 2855, ["m_Text"]], "target": "Vaardighedenset wisselen"}
+{"id": ["asset", "level0", 2856, ["m_Text"]], "target": "Zijwaarts bewegen"}
+{"id": ["asset", "level0", 2858, ["m_Text"]], "target": "Toegankelijkheidsinstellingen"}
+{"id": ["asset", "level0", 2862, ["m_Text"]], "target": "Tabblad Vaardigheden"}
+{"id": ["asset", "level0", 2864, ["m_Text"]], "target": "Camera herpositioneren\nDoel vastzetten (indrukken)"}
+{"id": ["asset", "level0", 2875, ["m_Text"]], "target": "Vervorming onder water inschakelen"}
+{"id": ["asset", "level0", 2876, ["m_Text"]], "target": "Suggestieve lichaamsbewegingen uitschakelen"}
+{"id": ["asset", "level0", 2883, ["m_Text"]], "target": "Interfacevolume"}
+{"id": ["asset", "level0", 2889, ["m_Text"]], "target": "Hoofdvolume"}
+{"id": ["asset", "level0", 2898, ["m_Text"]], "target": "Tabblad Voorwerpen"}
+{"id": ["asset", "level0", 2902, ["m_Text"]], "target": "Verticale camerabediening omkeren"}
+{"id": ["asset", "level0", 2904, ["m_Text"]], "target": "Chat openen"}
+{"id": ["asset", "level0", 2908, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2920, ["m_Text"]], "target": "Camerabeeldinstellingen"}
+{"id": ["asset", "level0", 2923, ["m_Text"]], "target": "Lexicon openen"}
+{"id": ["asset", "level0", 2924, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2927, ["m_Text"]], "target": "Gaan zitten\nVoorwerpsnelvak"}
+{"id": ["asset", "level0", 2929, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2930, ["m_Text"]], "target": "[HOST] bij het personage van de host tonen"}
+{"id": ["asset", "level0", 2931, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2932, ["m_Text"]], "target": "Camera inzoomen\nVoorwerpsnelvak"}
+{"id": ["asset", "level0", 2933, ["m_Text"]], "target": "Interface", "retention": "This is the standard Dutch category name for interface settings."}
+{"id": ["asset", "level0", 2940, ["m_Text"]], "target": "Uitgeschakeld"}
+{"id": ["asset", "level0", 2942, ["m_Text"]], "target": "Aanval opladen"}
+{"id": ["asset", "level0", 2947, ["m_Text"]], "target": "Randverzachting"}
+{"id": ["asset", "level0", 2948, ["m_Text"]], "target": "Naamlabel van eigen personage tonen"}
+{"id": ["asset", "level0", 2953, ["m_Text"]], "target": "Spelvolume"}
+{"id": ["asset", "level0", 2958, ["m_Text"]], "target": "Aanvallen"}
+{"id": ["asset", "level0", 2963, ["m_Text"]], "target": "Laden..."}
+{"id": ["asset", "level0", 2969, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2970, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Toets voor zijwaarts bewegen vasthouden"}
+{"id": ["asset", "level0", 2970, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Zijwaarts bewegen in- en uitschakelen met toets"}
+{"id": ["asset", "level0", 2974, ["m_Text"]], "target": "Herstellen"}
+{"id": ["asset", "level0", 2977, ["m_Text"]], "target": "Tabblad Spelers"}
+{"id": ["asset", "level0", 2982, ["m_Text"]], "target": "Interactie"}
+{"id": ["asset", "level0", 2984, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2987, ["m_Text"]], "target": "Zijwaarts bewegen"}
+{"id": ["asset", "level0", 2993, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "level0", 2995, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 2997, ["m_Text"]], "target": "Herstellen"}
+{"id": ["asset", "level0", 2998, ["m_Text"]], "target": "Horizontale camerabediening omkeren"}
+{"id": ["asset", "level0", 3000, ["m_Text"]], "target": "Algemene naamlabels tonen <color=cyan>(@XX)</color>"}
+{"id": ["asset", "level0", 3002, ["m_Text"]], "target": "Hoog"}
+{"id": ["asset", "level0", 3015, ["m_Text"]], "target": "Venstermodus"}
+{"id": ["asset", "level0", 3020, ["m_Text"]], "target": "Rechts"}
+{"id": ["asset", "level0", 3024, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3029, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3034, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3038, ["m_Text"]], "target": "Optie A"}

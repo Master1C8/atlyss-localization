@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89886,["m_Text"]],"target":"名牌設定"}
+{"id":["asset","resources.assets",89887,["m_Text"]],"target":"名牌設定"}
+{"id":["asset","resources.assets",89893,["m_Text"]],"target":"資源點（lv-0）"}
+{"id":["asset","resources.assets",89900,["m_Text"]],"target":"確認／跳躍"}
+{"id":["asset","resources.assets",89901,["m_Text"]],"target":"確認／跳躍"}
+{"id":["asset","resources.assets",89906,["m_Text"]],"target":"跳躍"}
+{"id":["asset","resources.assets",89907,["m_Text"]],"target":"跳躍"}
+{"id":["asset","resources.assets",89949,["m_Text"]],"target":"正在等待隊長……"}
+{"id":["asset","resources.assets",89954,["m_Text"]],"target":"lv-1","retention":"Stock level shorthand shown in the profession counter."}
+{"id":["asset","resources.assets",89958,["m_Text"]],"target":"選項 A"}
+{"id":["asset","resources.assets",89977,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90001,["m_Text"]],"target":"魔法暴擊"}
+{"id":["asset","resources.assets",90016,["m_Text"]],"target":"0","retention":"Defense numeric default."}
+{"id":["asset","resources.assets",90019,["m_Text"]],"target":"攻擊（按住）\n介面選取 +"}
+{"id":["asset","resources.assets",90020,["m_Text"]],"target":"攻擊（按住）\n介面選取 +"}
+{"id":["asset","resources.assets",90045,["m_Text"]],"target":"調整"}
+{"id":["asset","resources.assets",90051,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90052,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90082,["m_Text"]],"target":"0","retention":"Critical chance numeric default."}
+{"id":["asset","resources.assets",90093,["m_text"]],"target":"子場景名稱"}
+{"id":["asset","resources.assets",90137,["m_Text"]],"target":"尾巴"}
+{"id":["asset","resources.assets",90144,["m_Text"]],"target":"0 / 99","retention":"Experience counter retains its numeric format."}
+{"id":["asset","resources.assets",90145,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",90148,["m_Text"]],"target":"切換配置\n技能欄"}
+{"id":["asset","resources.assets",90149,["m_Text"]],"target":"切換配置\n技能欄"}
+{"id":["asset","resources.assets",90152,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90157,["m_Text"]],"target":"5","retention":"Numeric connected-peer counter."}
+{"id":["asset","resources.assets",90158,["m_Text"]],"target":"任務目標："}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",0,"m_Text"]],"target":"極近"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",1,"m_Text"]],"target":"近"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",2,"m_Text"]],"target":"遠"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",3,"m_Text"]],"target":"極遠"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",0,"m_Text"]],"target":"極近"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",1,"m_Text"]],"target":"近"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",2,"m_Text"]],"target":"遠"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",3,"m_Text"]],"target":"極遠"}
+{"id":["asset","resources.assets",90180,["m_Text"]],"target":"22","retention":"Numeric player-level preview."}
+{"id":["asset","resources.assets",90196,["m_Text"]],"target":"鏡頭顯示設定"}
+{"id":["asset","resources.assets",90202,["m_Text"]],"target":"99","retention":"Numeric current-level panel preview."}
+{"id":["asset","resources.assets",90207,["m_Text"]],"target":"亮度"}
+{"id":["asset","resources.assets",90232,["m_Text"]],"target":"重設鏡頭"}
+{"id":["asset","resources.assets",90233,["m_Text"]],"target":"重設鏡頭"}
+{"id":["asset","resources.assets",90235,["m_Text"]],"target":"II","retention":"Roman numeral II labels this panel position."}
+{"id":["asset","resources.assets",90273,["m_Text"]],"target":"其他部位亮度"}
+{"id":["asset","resources.assets",90279,["m_Text"]],"target":"開啟／關閉"}
+{"id":["asset","resources.assets",90280,["m_Text"]],"target":"開啟／關閉"}
+{"id":["asset","resources.assets",90294,["m_Text"]],"target":"99","retention":"Numeric fire-resistance counter."}
+{"id":["asset","resources.assets",90301,["m_Text"]],"target":"收起／拔出武器"}
+{"id":["asset","resources.assets",90327,["m_Text"]],"target":"快捷欄 1"}
+{"id":["asset","resources.assets",90328,["m_Text"]],"target":"快捷欄 1"}
+{"id":["asset","resources.assets",90361,["m_Text"]],"target":"輔助功能設定"}
+{"id":["asset","resources.assets",90363,["m_Text"]],"target":"/","retention":"Slash separates current and maximum values."}
+{"id":["asset","resources.assets",90370,["m_Text"]],"target":"正在等待隊長……"}
+{"id":["asset","resources.assets",90392,["m_Text"]],"target":"聊天視窗設定"}
+{"id":["asset","resources.assets",90410,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count."}
+{"id":["asset","resources.assets",90436,["m_Text"]],"target":"將遊戲靜音"}
+{"id":["asset","resources.assets",90437,["m_text"]],"target":"遊戲訊息"}
+{"id":["asset","resources.assets",90464,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90465,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90473,["m_Text"]],"target":"傷害／基礎屬性資訊標籤"}
+{"id":["asset","resources.assets",90526,["m_Text"]],"target":"99","retention":"Numeric nature-resistance counter."}
+{"id":["asset","resources.assets",90528,["m_Text"]],"target":"為物品附魔"}
+{"id":["asset","resources.assets",90546,["m_Text"]],"target":"任務分頁"}
+{"id":["asset","resources.assets",90547,["m_Text"]],"target":"任務分頁"}
+{"id":["asset","resources.assets",90562,["m_Text"]],"target":"Atlyss 房間"}
+{"id":["asset","resources.assets",90563,["m_Text"]],"target":"髮色色相"}
+{"id":["asset","resources.assets",90569,["m_Text"]],"target":"12","retention":"Health count on this action slot."}
+{"id":["asset","resources.assets",90591,["m_Text"]],"target":"職業名稱"}
+{"id":["asset","resources.assets",90595,["m_Text"]],"target":"任務目標："}
+{"id":["asset","resources.assets",90602,["m_Text"]],"target":"99","retention":"Numeric current player-level preview."}
+{"id":["asset","resources.assets",90618,["m_Text"]],"target":"0","retention":"Movement speed numeric default."}
+{"id":["asset","resources.assets",90621,["m_Text"]],"target":"顯示設定"}
+{"id":["asset","resources.assets",90622,["m_Text"]],"target":"顯示設定"}
+{"id":["asset","resources.assets",90640,["m_Text"]],"target":"*公開房間會列在清單上，任何人都可加入。"}
+{"id":["asset","resources.assets",90652,["m_Text"]],"target":"遊戲介面設定"}
+{"id":["asset","resources.assets",90653,["m_Text"]],"target":"遊戲介面設定"}
+{"id":["asset","resources.assets",90660,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this action slot."}
+{"id":["asset","resources.assets",90674,["m_Text"]],"target":"啟用水下扭曲著色器"}
+{"id":["asset","resources.assets",90696,["m_Text"]],"target":"0 貨幣"}
+{"id":["asset","resources.assets",90698,["m_Text"]],"target":"停用挑逗性部位晃動"}
+{"id":["asset","resources.assets",90703,["m_Text"]],"target":"99","retention":"Numeric holy-resistance counter."}
+{"id":["asset","resources.assets",90715,["m_Text"]],"target":"0","retention":"Vitality numeric default."}
+{"id":["asset","resources.assets",90723,["m_Text"]],"target":"鏡頭 Y 軸位置"}
+{"id":["asset","resources.assets",90724,["m_Text"]],"target":"鏡頭 Y 軸位置"}
+{"id":["asset","resources.assets",90732,["m_Text"]],"target":"關閉主機（20 秒）"}
+{"id":["asset","resources.assets",90737,["m_Text"]],"target":"返回"}
+{"id":["asset","resources.assets",90766,["m_Text"]],"target":"套用"}
+{"id":["asset","resources.assets",90775,["m_Text"]],"target":"等級需求"}
+{"id":["asset","resources.assets",90777,["m_Text"]],"target":"V","retention":"Roman numeral V labels this panel position."}
+{"id":["asset","resources.assets",90786,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",90836,["m_Text"]],"target":"在遊戲中保留斷線快捷鍵（Ctrl + F12）"}
+{"id":["asset","resources.assets",90837,["m_Text"]],"target":"在遊戲中保留斷線快捷鍵（Ctrl + F12）"}
+{"id":["asset","resources.assets",90843,["m_Text"]],"target":"取消／衝刺\n技能欄"}
+{"id":["asset","resources.assets",90870,["m_Text"]],"target":"12","retention":"Health count on this quick slot."}
+{"id":["asset","resources.assets",90894,["m_Text"]],"target":"其他部位飽和度"}

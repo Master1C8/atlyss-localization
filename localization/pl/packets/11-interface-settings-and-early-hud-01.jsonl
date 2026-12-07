@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Daleko"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Menu zakładek"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Ustawienia etykiet nazw"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Potwierdź / skocz"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Skok"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Atak (przytrzymaj)\nNastępna opcja"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Zmień zestaw\nPole umiejętności"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Bardzo blisko"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Blisko"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Daleko"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Bardzo daleko"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Przywróć położenie kamery"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Włącz / wyłącz"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Szybkie pole 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Zakładka zadań"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Ustawienia ekranu"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Interfejs w grze"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Położenie kamery w osi Y"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Zachowaj skrót rozłączenia (Ctrl + F12) w grze"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Ukryj minimapę"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Ustawienia dźwięku"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Tryb ekranu"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Blok"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Rozdzielczość ekranu"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Exact numeric preview on the horizontal camera slider."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Exact field-of-view preview in degrees."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Wykryj drążek analogowy"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Oddal kamerę\nSzybkie pole przedmiotu"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Dźwięk"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Ukryj powiadomienie o punktach umiejętności"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Filtrowanie tekstur"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Pole umiejętności 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Zryw"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Exact numeric preview on the camera smoothing slider."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Ustawienia sterowania"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Ustawienia okna czatu"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Pole umiejętności 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Blok (przytrzymaj)\nPoprzednia opcja"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Wyłączone"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"Wielopróbkowanie 2x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"Wielopróbkowanie 4x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"Wielopróbkowanie 8x"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Pole umiejętności 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Przytrzymaj klawisz ruchu bokiem"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Ukryj licznik opóźnienia <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Rodzaj sterowania"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Exact numeric preview on the vertical camera slider."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interakcja\nPole umiejętności"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Ruch\nSchowaj broń (naciśnij)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Przetwarzanie końcowe"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Czułość kamery"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Włącz shader Bitcrush"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Wyłącz poświatę zaklęć na sprzęcie"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Resetuj"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Resetuj"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Powrót\nSzybkie pole przedmiotu"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Mysz i klawiatura"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Namierzanie"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Wygładzanie ruchu kamery"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Zakładka statystyk"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Ukryj powiadomienie o punktach atrybutów"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Szybkie pole 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Sterowanie kamerą"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Szybkie pole 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Zastosuj"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Głośność muzyki"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Wycisz muzykę"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Resetuj"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Wygląd kursora"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Filtrowanie anizotropowe"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Wygaszaj tekst czatu"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Dół"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Wybór umiejętności lub przedmiotu (przytrzymaj)\nNawigacja po menu"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Konsola gospodarza"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Wygaszaj komunikaty gry"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Jakość tekstur"}

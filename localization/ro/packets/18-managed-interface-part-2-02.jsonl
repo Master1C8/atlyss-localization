@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Vopseaua e deja aplicată"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Se poate folosi doar într-o zonă sigură"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Clasă necesară - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Ai deja o subclasă"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Nu poți echipa — nivel prea mic"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Nu poți echipa — clasă necompatibilă"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Acțiune în desfășurare"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Ai nevoie de un punct de colectare pentru "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" ca să folosești unealta"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Sub apă"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Necesită nv-{0} la {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Punctul de colectare e gol"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Ai învățat deja abilitatea"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Ai învățat deja abilitatea"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Sănătate la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Mană la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Rezistență la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Sănătate și mană la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Nivel maxim atins"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Ai deja un efect mai puternic"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Niciun punct de abilitate cheltuit"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Niciun punct de atribut cheltuit"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Ai încetat să găzduiești sesiunea "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Te-ai deconectat."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" s-a deschis cu succes!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Canalul de chat #Global a fost dezactivat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Canalul de chat #Global a fost activat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Canalul de chat #Grup a fost dezactivat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Canalul de chat #Grup a fost activat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Canalul de chat #Zonă a fost dezactivat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Canalul de chat #Zonă a fost activat.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Bun venit în ATLYSS (versiunea: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Chatul global e dezactivat."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Chatul de grup e dezactivat."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Chatul de zonă e dezactivat."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Scrie un mesaj... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Chat #Global... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Chat #Grup... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Chat #Zonă... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Conexiunea cu ID-ul {0} a fost exclusă — lipsește cheia versiunii."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Conexiunea cu ID-ul {0} a fost exclusă — acces interzis."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Conexiunea cu ID-ul {0} a fost exclusă — parolă greșită."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' nu este o comandă validă."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Argument nevalid."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Comenzi: \n/shutdown - oprește serverul. Adaugă un număr ca să pornești o numărătoare inversă. (ex.: /shutdown 5)\n/cancelsd - anulează numărătoarea inversă pentru oprirea serverului. Trebuie să existe o numărătoare în curs.\n/starthost - pornește serverul. Serverul trebuie să fie oprit înainte de pornire.\n/kick - exclude un client _gamepadIsDetected. Introdu ca argument ID-ul conexiunii. (ex.: /kick 2)\n/ban - are același efect ca /kick și împiedică adresa clientului să se mai conecteze. (ex.: /ban 2)\n/clearbanlist - golește lista de interdicții salvată în profilul de gazdă.\n/clients - afișează toți clienții _gamepadIsDetected la server și ID-urile conexiunilor.\n/maplist - afișează toate instanțele de hartă încărcate pe server.\n/clear - golește jurnalul consolei."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Serverul e deja în curs de oprire."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Serverul nu e în curs de oprire."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Serverul rulează deja."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Nu există clienți _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Gazda nu poate fi exclusă!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"Nu există connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Nu există clienți _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Accesul gazdei nu poate fi interzis!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"Nu există connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Lista clienților cu acces interzis e goală."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Nu există clienți _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Clienți _gamepadIsDetected găsiți: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Nu există instanțe de hartă încărcate."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Instanțe de hartă găsite: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Lista de interdicții a fost golită."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Acces interzis pentru connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Conexiune exclusă: connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Tipar: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Se conectează"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Diagnostic rendering keeps the short connection identifier label and all three fields."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Gazda nu poate fi exclusă!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Accesul gazdei nu poate fi interzis!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Parolă: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Fără parolă"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Sesiune pentru prieteni (doar cu invitație)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Sesiune Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Port: {0} (TCP)","retention":"The Romanian technical label is also Port, with TCP and the dynamic port number preserved."}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Conexiuni: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Sesiune Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") inițializată..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Tastează '/help' pentru lista comenzilor consolei."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Caracterele '<' și '>' nu sunt permise în mesajele serverului."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Sesiune fără nume"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Participanți: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Latență: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Sesiune ascunsă. Se reia căutarea..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Lista locală a sesiunilor ascunse a fost golită..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Sesiuni ascunse: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam nu a fost inițializat."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Găzduiește sesiunea"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Sesiunile publice vor fi afișate tuturor și oricine se poate alătura."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Poți intra în sesiunile pentru prieteni prin invitație sau din lista de prieteni Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"În sesiunile private poți intra doar la invitația gazdei."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam nu a fost inițializat."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Se caută..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Introdu parola"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Sesiune plină"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Cu parolă"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Intră (prieten)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Altă versiune"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Nevalid"}

@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"هذه الصبغة مستعملة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"لا يُستعمل إلا في منطقة آمنة"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"الفئة المطلوبة - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"الفئة الفرعية معيّنة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"يتعذّر التجهيز - المستوى منخفض"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"يتعذّر التجهيز - الفئة غير مناسبة"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"مشغول"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"يلزم موقع موارد لمهنة "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" لجمع المورد"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"مغمور بالماء"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"يتطلّب المستوى {0} في {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"موقع الموارد فارغ"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"المهارة متعلّمة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"المهارة متعلّمة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"الصحة ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"المانا ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"التحمّل ممتلئ"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"الصحة والمانا ممتلئتان"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"بُلغ الحدّ الأقصى للمستوى"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"هناك حالة أقوى سارية"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"لم تُنفق أيّ نقاط مهارة"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"لم تُنفق أيّ نقاط سمات"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"توقّفت استضافة "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"انقطع الاتصال."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" — تمّت الاستضافة بنجاح!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>عُطّلت قناة محادثة #العامة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>فُعّلت قناة محادثة #العامة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>عُطّلت قناة محادثة #المجموعة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>فُعّلت قناة محادثة #المجموعة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>عُطّلت قناة محادثة #المنطقة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>فُعّلت قناة محادثة #المنطقة.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>أهلا بك في ATLYSS (الإصدار: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"المحادثة العامة معطّلة."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"محادثة المجموعة معطّلة."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"محادثة المنطقة معطّلة."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"إدخال نصّ... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"محادثة #العامة... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"محادثة #المجموعة... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"محادثة #المنطقة... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"طُرد الاتصال ذو المعرّف {0} - لم يُرسل مفتاح الإصدار."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"طُرد الاتصال ذو المعرّف {0} - محظور."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"طُرد الاتصال ذو المعرّف {0} - كلمة المرور غير صحيحة."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' أمر غير صالح."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"قيمة الوسيط غير صالحة."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"الأوامر: \n/shutdown - يوقف الخادم. يمكن إرفاق عدد لبدء عدّ تنازلي. (مثال: /shutdown 5)\n/cancelsd - يلغي العدّ التنازلي الجاري لإيقاف الخادم. يلزم وجود عدّ تنازلي جارٍ.\n/starthost - يهيّئ الخادم. يجب أن يكون مثيل الخادم متوقّفا لتهيئته.\n/kick - يطرد عميلا _gamepadIsDetected. يلزم تمرير رقم معرّف الاتصال. (مثال: /kick 2)\n/ban - مثل أمر الطرد، ويمنع أيضا عنوان العميل من الاتصال بالخادم. (مثال: /ban 2)\n/clearbanlist - يمحو قائمة الحظر المحفوظة في ملف إعدادات المضيف.\n/clients - يعرض كلّ عملاء _gamepadIsDetected على الخادم مع معرّفات اتصالاتهم.\n/maplist - يعرض كلّ نسخ الخرائط المحمّلة على الخادم.\n/clear - يمحو سجلّ وحدة التحكّم."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"الخادم قيد الإيقاف بالفعل."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"الخادم ليس قيد الإيقاف."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"الخادم يعمل بالفعل."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"لا يوجد عملاء _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"لا يمكن طرد المضيف!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"معرّف الاتصال {0} غير موجود."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"لا يوجد عملاء _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"لا يمكن حظر المضيف!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"معرّف الاتصال {0} غير موجود."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"لا يوجد عملاء محظورون في القائمة."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"لا يوجد عملاء _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"عدد عملاء _gamepadIsDetected: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"لا توجد نسخ خرائط محمّلة."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"عدد نسخ الخرائط: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"مُحيت قائمة الحظر."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"حُظر معرّف الاتصال {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"طُرد معرّف الاتصال {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [النمط: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"جارٍ الاتصال"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[معرّف الاتصال: {0}] {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"لا يمكن طرد المضيف!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"لا يمكن حظر المضيف!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"كلمة المرور: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"لا كلمة مرور"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"ردهة للأصدقاء (بالدعوة فقط)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"ردهة Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"المنفذ: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"الاتصالات: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"ردهة Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") هُيّئت..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"لعرض أوامر وحدة التحكّم، يلزم إدخال '/help'."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"لا يُسمح بالرمزين '<' و'>' في رسائل الخادم."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"ردهة بلا اسم"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"اللاعبون: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"زمن الاستجابة: {0} مللي ثانية"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"أُخفيت الردهة. جارٍ تحديث البحث..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"مُسحت ذاكرة الردهات المخفية..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"الردهات المخفية: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"لم يُهيّأ Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"استضافة ردهة"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"تظهر الردهات العامة في القائمة ويمكن لأيّ شخص الانضمام إليها."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"يمكن الانضمام إلى ردهات الأصدقاء بدعوة أو من قائمة أصدقاء Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"لا يمكن الانضمام إلى الردهات الخاصة إلا بدعوة من المضيف."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"لم يُهيّأ Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"جارٍ البحث..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"أدخل كلمة المرور"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"الردهة ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"محمية بكلمة مرور"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"انضمام (صديق)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"إصدار مختلف"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"غير صالح"}

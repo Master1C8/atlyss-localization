@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Hlasitost okolí\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Obraz"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Vertikální synchronizace"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Vypnout rozpad nestvůr na kusy"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Klávesová zkratka"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Zrušení / výpad\nSlot dovednosti"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Vypnout spodní prádlo"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Schovat / vytáhnout zbraň"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Zobrazit zbývající dobu obnovy v akčních slotech"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Hostitel) Povolit znaky Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Návrat"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Slot dovednosti 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Klávesová zkratka"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Slot dovednosti 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Ovládání"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Nastavení kurzoru"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Pohyb"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Hardwarový kurzor"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Slot dovednosti 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Vysoká"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Střední"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Nízká"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Velmi nízká"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Možnost A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Skrýt ukazatel snímkové frekvence <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Pohyb stranou při útoku + pohyb"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Klávesová zkratka"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Hlasitost hlasů\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Klávesová zkratka"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilineární (hladké)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Rychlý slot 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Název dílčí oblasti"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Herní hlášení"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Dovednost vázaná na duši"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Okno chatu"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Hlášení události"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Název dovednosti"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Jas doplňků"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Stock range placeholder counter."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Zdroj surovin (úr-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Zpět"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Čeká se na osobu v čele družiny..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"úr-1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Mag. krit. šance"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Upravit"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Ocas"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Stock numeric experience counter example."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Stock numeric peer count example."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Cíl úkolu:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Stock numeric player level example."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Jas"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral label for the second slot."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Spodek"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Numeric separator shown between values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Stock parenthesized party quest count."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Údaje o poškození a základní vlastnosti"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock numeric nature resistance example."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Očarovat předmět"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Sytost doplňků"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"Serialized editable lobby name may become the advertised server name through MainMenuManager; preserve the stock input value."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Odstín vlasů"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Stock numeric health action-slot example."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Název povolání"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock numeric current player level example."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Veřejné místnosti se zobrazují všem a připojit se může kdokoli."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Stock numeric ammo action-slot example."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 jednotek měny"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Ukončit hostování (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Použít"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Požadovaná úroveň"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral label for the fifth slot."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Stock health action-slot value on this copy of the control."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Stock ammo action-slot value on this copy of the control."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Název povolání"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock numeric vitality counter."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock numeric magic critical counter."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Název dovednosti"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Zrušit"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock numeric maximum mana example."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Použít"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Stock parenthesized party quest count on this control."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Zrušit"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Zpět"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Jas"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock numeric holy resistance example."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Stock numeric mana action-slot example."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Konzole hostitele"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Upravit"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock item counter default."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Numeric divider between values on this control."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Stock numeric player level example on this copy of the control."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock stamina action-slot value."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Stock parenthesized party quest counter on this copy of the control."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock numeric maximum health example."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Odstín vlasů"}

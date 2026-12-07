@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 17310, ["m_Text"]], "target": "身体"}
+{"id": ["asset", "level1", 17330, ["m_Text"]], "target": "发色饱和度"}
+{"id": ["asset", "level1", 17339, ["m_Text"]], "target": "请输入密码……"}
+{"id": ["asset", "level1", 17369, ["m_Text"]], "target": "24/24", "retention": "Numerical current and maximum lobby size."}
+{"id": ["asset", "level1", 17380, ["m_Text"]], "target": "镜像身体"}
+{"id": ["asset", "level1", 17388, ["m_Text"]], "target": "单人游戏"}
+{"id": ["asset", "level1", 17391, ["m_Text"]], "target": "丢弃"}
+{"id": ["asset", "level1", 17392, ["m_Text"]], "target": "距下一级所需经验"}
+{"id": ["asset", "level1", 17399, ["m_Text"]], "target": "设定"}
+{"id": ["asset", "level1", 17428, ["m_Text"]], "target": "0/48", "retention": "Numerical current and maximum values."}
+{"id": ["asset", "level1", 17434, ["m_Text"]], "target": "切换面板"}
+{"id": ["asset", "level1", 17437, ["m_Text"]], "target": "头发"}
+{"id": ["asset", "level1", 17440, ["m_Text"]], "target": "密码"}
+{"id": ["asset", "level1", 17441, ["m_Text"]], "target": "装备"}
+{"id": ["asset", "level1", 17455, ["m_Text"]], "target": "放弃"}
+{"id": ["asset", "level1", 17468, ["m_Text"]], "target": "大厅地区"}
+{"id": ["asset", "level1", 17469, ["m_Text"]], "target": "封禁玩家"}
+{"id": ["asset", "level1", 17475, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric current, maximum, and percentage display."}
+{"id": ["asset", "level1", 17487, ["m_Text"]], "target": "服务器名称"}
+{"id": ["asset", "level1", 17523, ["m_Text"]], "target": "2", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 17534, ["m_Text"]], "target": "物品类型"}
+{"id": ["asset", "level1", 17539, ["m_Text"]], "target": "耐力上限"}
+{"id": ["asset", "level1", 17551, ["m_Text"]], "target": "空栏位"}
+{"id": ["asset", "level1", 17573, ["m_Text"]], "target": "目标名称"}
+{"id": ["asset", "level1", 17581, ["m_Text"]], "target": "诺斯"}
+{"id": ["asset", "level1", 17584, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 17594, ["m_Text"]], "target": "邀请加入大厅"}
+{"id": ["asset", "level1", 17649, ["m_Text"]], "target": "显示 / 隐藏"}
+{"id": ["asset", "level1", 17657, ["m_Text"]], "target": "x00 件交易物品"}
+{"id": ["asset", "level1", 17659, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 17666, ["m_Text"]], "target": "使用心流石（x00）"}
+{"id": ["asset", "level1", 17668, ["m_Text"]], "target": "2", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 17698, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}
+{"id": ["asset", "level1", 17731, ["m_Text"]], "target": "头部"}
+{"id": ["asset", "level1", 17736, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 17742, ["m_Text"]], "target": "灵巧强度"}
+{"id": ["asset", "level1", 17751, ["m_Text"]], "target": "名称"}
+{"id": ["asset", "level1", 17752, ["m_Text"]], "target": "耳朵"}
+{"id": ["asset", "level1", 17769, ["m_Text"]], "target": "刷新货品"}
+{"id": ["asset", "level1", 17771, ["m_Text"]], "target": "Q", "retention": "Stock keyboard key label."}
+{"id": ["asset", "level1", 17778, ["m_Text"]], "target": "客户端"}
+{"id": ["asset", "level1", 17790, ["m_Text"]], "target": "闪避"}
+{"id": ["asset", "level1", 17796, ["m_Text"]], "target": "创建角色"}
+{"id": ["asset", "level1", 17802, ["m_Text"]], "target": "大厅类型"}
+{"id": ["asset", "level1", 17812, ["m_Text"]], "target": "自然抗性"}
+{"id": ["asset", "level1", 17828, ["m_Text"]], "target": "昵称"}
+{"id": ["asset", "level1", 17831, ["m_Text"]], "target": "出售"}
+{"id": ["asset", "level1", 17900, ["m_Text"]], "target": "999", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 17926, ["m_Text"]], "target": "共享任务"}
+{"id": ["asset", "level1", 17927, ["m_Text"]], "target": "初始技能说明"}
+{"id": ["asset", "level1", 17930, ["m_Text"]], "target": "对比度"}
+{"id": ["asset", "level1", 17946, ["m_Text"]], "target": "2", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 17954, ["m_Text"]], "target": "嘴巴"}
+{"id": ["asset", "level1", 17970, ["m_Text"]], "target": "VI", "retention": "Roman numeral tier marker."}
+{"id": ["asset", "level1", 17973, ["m_Text"]], "target": "颜色"}
+{"id": ["asset", "level1", 17984, ["m_Text"]], "target": "眼睛"}
+{"id": ["asset", "level1", 17985, ["m_Text"]], "target": "点数"}
+{"id": ["asset", "level1", 17992, ["m_Text"]], "target": "附近"}
+{"id": ["asset", "level1", 17999, ["m_Text"]], "target": "搜索大厅"}
+{"id": ["asset", "level1", 18023, ["m_Options", "m_Options", 0, "m_Text"]], "target": "附近"}
+{"id": ["asset", "level1", 18023, ["m_Options", "m_Options", 2, "m_Text"]], "target": "全球"}
+{"id": ["asset", "level1", 18035, ["m_Text"]], "target": "x999", "retention": "Compact item stack quantity."}
+{"id": ["asset", "level1", 18055, ["m_Text"]], "target": "身体纹理"}
+{"id": ["asset", "level1", 18057, ["m_Text"]], "target": "创建大厅"}
+{"id": ["asset", "level1", 18058, ["m_Text"]], "target": "冷却倒计时"}
+{"id": ["asset", "level1", 18061, ["m_Text"]], "target": "踢出玩家"}
+{"id": ["asset", "level1", 18102, ["m_Text"]], "target": "拿取物品"}
+{"id": ["asset", "level1", 18108, ["m_Text"]], "target": "暗影抗性"}
+{"id": ["asset", "level1", 18114, ["m_Text"]], "target": "P", "retention": "Stock keyboard key label."}
+{"id": ["asset", "level1", 18144, ["m_Text"]], "target": "地图地点名称"}
+{"id": ["asset", "level1", 18147, ["m_Text"]], "target": "身体饱和度"}
+{"id": ["asset", "level1", 18149, ["m_Text"]], "target": "请输入昵称……"}
+{"id": ["asset", "level1", 18159, ["m_Text"]], "target": "使用"}
+{"id": ["asset", "level1", 18163, ["m_Text"]], "target": "- 地下城名称 -"}
+{"id": ["asset", "level1", 18172, ["m_Text"]], "target": "保存并退出游戏？"}
+{"id": ["asset", "level1", 18180, ["m_Text"]], "target": "手臂"}
+{"id": ["asset", "level1", 18206, ["m_Text"]], "target": "0/48", "retention": "Numerical current and maximum values."}
+{"id": ["asset", "level1", 18214, ["m_Text"]], "target": "头部宽度"}
+{"id": ["asset", "level1", 18230, ["m_Text"]], "target": "I", "retention": "Roman numeral tier marker."}
+{"id": ["asset", "level1", 18248, ["m_Text"]], "target": "服务器名称"}
+{"id": ["asset", "level1", 18258, ["m_Text"]], "target": "选择选项"}
+{"id": ["asset", "level1", 18271, ["m_Text"]], "target": "身体对比度"}
+{"id": ["asset", "level1", 18286, ["m_Text"]], "target": "诺斯"}
+{"id": ["asset", "level1", 18289, ["m_Text"]], "target": "不再显示"}
+{"id": ["asset", "level1", 18299, ["m_Text"]], "target": "使用安吉拉之泪（x00）"}
+{"id": ["asset", "level1", 18310, ["m_Text"]], "target": "<< 上一页"}
+{"id": ["asset", "level1", 18314, ["m_Text"]], "target": "任务"}
+{"id": ["asset", "level1", 18317, ["m_Text"]], "target": "2", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 18319, ["m_Text"]], "target": "盖亚（PvE）"}
+{"id": ["asset", "level1", 18322, ["m_Text"]], "target": "闪避率 %"}
+{"id": ["asset", "level1", 18324, ["m_Text"]], "target": "腹部"}
+{"id": ["asset", "level1", 18350, ["m_Text"]], "target": "物理暴击率"}
+{"id": ["asset", "level1", 18355, ["m_Text"]], "target": "对比度"}
+{"id": ["asset", "level1", 18360, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "level1", 18367, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}

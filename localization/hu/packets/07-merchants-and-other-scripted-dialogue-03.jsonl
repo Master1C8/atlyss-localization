@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm? Ó, szia. Mi újság?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Vivian vagyok, Angela tanítványa."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"A fegyverek és a páncélok bűvölése a szakterületem."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ha van nálad pénz, valószínűleg segíthetek. Csak szépen kérd."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Szóóóval… mi legyen? Érdekel, amit kínálok?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Talán később."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Még szép!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm, igen?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Igen? Mi újság?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Öhm, bűvölni kéne valamit?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hé! Ne ijesztgess már! A mindenit."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Volna valami…"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Bűvöld meg a holmimat!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Jól van, remélem, van rá pénzed."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Nem dolgozom olcsón, úgyhogy gondold meg."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hm? Ja, persze, megoldhatjuk."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Remélem, most valami új holmit hoztál bűvölni…"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Jóóó, csináljuk."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Öhm, igen?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Hülyeségeket ne kérdezz, légy szíves…"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"A bűvölésről van szó?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Rendben, hallgatlak."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Aranyos vagy!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Tanítvány?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Bűvölés?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Sebzést meghatározó tulajdonság?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Oké, így működik a bűvölés."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Adsz egy felszerelési tárgyat. Lehet fegyver vagy páncél."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"A felszereléstől függ, hány koronába kerül. A ritka tárgyak bűvöléséhez csereáru is kell."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Arra figyelj, hogy ne eleve egzotikus legyen a felszerelés. Olyat nem tudok bűvölni."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"A bűvölés kényes művelet. Szinte lehetetlen előre kiválasztani a bűbájt."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Ezért minden alkalommal véletlenszerű bűbájt kapsz."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Remélem, mindent értettél. Nincs kedvem újra elmagyarázni."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Köszi, szia!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Bűvöltetnék valamit."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Jaj, fogd már be…"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Hát, ez nem kérdés."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Biztos vagy benne? Lehet, hogy mást mondanál, miután szétrúgtam az arcod."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Tudod, van, amit jobb magadban tartani."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Tartsd meg magadnak, pajtás."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Aha, Angela tanítványa vagyok. Misztikusként nála tanulok."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Én végül inkább a bűvölésben mélyedtem el, a támadó varázslatok helyett."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Szerintem nyugisabb. Jól is lehet vele keresni, már amikor minden jól megy."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Tisztelem Angelát. Nélküle nem lennék itt. Te is becsüld meg."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Na. Ha egy felszerelhető fegyvert a bűvölőrekeszbe teszel, megváltoztathatod, melyik tulajdonság határozza meg a sebzését."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Attól függően, mit szeretnél, bizonyos kövek kellenek hozzá."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Ha az Erőt akarod, a hatalom köve kell hozzá."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Az Ügyességhez a fürgeség köve kell."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Végül az Elméhez az áramlás köve kell. Megvan? Na szóval…"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Ha már eleve a kívánt tulajdonságtól függ a fegyver sebzése, nem kell hozzá kő. Király, mi?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"A világban is találhatsz ilyen köveket, de árusoktól is vehetsz."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"A kövek drágák, úgyhogy nem húzlak le azzal, hogy még külön is felszámolok valamit. Szóval… szívesen."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Hányszor csináljuk ezt még végig?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Azt kapod, ami jut."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Azt hiszem, egész jól néz ki."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Ahogy mondani szokás, kockadobás kérdése."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Hm, nem hittem, hogy így sikerül."}

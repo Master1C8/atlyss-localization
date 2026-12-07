@@ -1,0 +1,119 @@
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"염료 좀 살래요?"}
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"염료 좀 살래요?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"전에 만난 적 있나요?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"또 만났네요. 염료 사러 왔어요?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"고를 염료가 한가득이에요. 없는 색이 없다니까요!"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89355,["_shopkeepResponses",0]],"target":"고마워요!"}
+{"id":["asset","resources.assets",89355,["_shopkeepRejections",0]],"target":"물건은 사들이지 않아요."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"내가 원하는 것을 가져왔다면 이 보물을 내주지..."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니에요."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"내가 간절히 바라는 것을 가져오면 이건 네 것이야..."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니에요."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"네에에에에....."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니에요."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"네, 네, 네! 내가 필요한 거 가져왔어? 그러면 네가 필요한 걸 줄게."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니에요."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"안녕, 여행자! 난 프랭키야."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"재밌는 물건 좀 있는데, 한번 구경할래?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"다음에 볼게요..."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"위험하지 않아요?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"좋아요, 살게요."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"뭐 좀 사려고?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"난 신경 쓰지 마! 유령이 있든 없든 난 장사하러 왔어!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"뭐 찾는 거 있어?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"안녕! 팔 물건이 좀 있어."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"지금은 괜찮아요."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"위험하지 않아요?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"좋아요, 살게요."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"팔 만한 스킬 두루마리가 좀 있어!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"번팟 좀 넉넉히 챙겨 가, 응?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"또 봐요!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"헤, 그걸 물어보다니 재밌네..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"걱정할 거 없어. 저 언데드들이 나한텐 그렇게 위협적이진 않거든."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"그런데... 앞쪽 지하묘지에 있는 녀석들은 조금 무서워. 거기 털 만한 보물이 좀 있단 말이야..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"죽지 않고 들어가는 방법만 찾으면 꽤 장사가 될 텐데."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"혹시 들어갈 생각이라면 조심해."}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",0]],"target":"정말 고마워, 여행자!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",1]],"target":"예쁜 돈, 반짝이는 돈!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",2]],"target":"나쁘지 않은 선택이지, 응?"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",3]],"target":"여기 나와 있는 것도 괜찮네."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",0]],"target":"이건 안 되겠어, 미안!"}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",1]],"target":"이런 거래는 안 받아."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",2]],"target":"내가 찾는 물건은 아니야."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"헤, 이게 누구지?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"스크릿이 보기엔 손님이 될 것 같은데?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"아아... 그래, 그래, 그래. 스크릿이 환영하지..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"운이 좀 따를 것 같아? 일이 영 뜻대로 안 풀려?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"동전 몇 닢이면 스크릿이 네 여정을 좀 유리하게 만들어 줄 수도 있지..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"스크릿도 재수 옴 붙은 날이 많았어. 그래도 돈 앞에선 달라져. 반짝이는 게 저울을 기울이거든."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"몇 닢 걸어 볼 거면 스크릿한테 말해, 헤헤..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"괜찮아요, 또 봐요."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"해 볼게요."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"스크릿한테 제법 괜찮은 반짝이가 몇 개 있지..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"스크릿이 보기엔 네가 운에 자신 있나 보네..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"저울을 한번 기울여 볼까..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"헤, 한 판 걸 준비 됐어?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"나중에 할게요."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"도박이요?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"좋아요, 해 보죠."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"헤헤... 스크릿한테 물건이 있지."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"스크릿은 네 선택이 마음에 들어! 찌륵, 찌륵, 찌륵..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"공이 어디에 떨어지나 볼까..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"여기 반짝이가 한가득이지..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"그만할래요..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"에에? 스크릿이 말해 주는 걸 깜빡했나 보네."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"스크릿한테 동전을 건네면 좋은 게 나올지도 몰라..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"스크릿이 물건을 어디서 구하는지는 네 알 바 아니지! 입 다물고 있어!"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"스크릿의 판매 목록도 공짜로 다시 뽑을 수 있어! 사기 전엔 뭔지 못 볼 뿐이야."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"여행하면서 네가 강해지면 스크릿도 더 좋은 물건을 내놓지. 기억해 둬."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"알겠어요, 또 봐요."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"한 판 할게요."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",0]],"target":"흠..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",1]],"target":"운을 시험해 봤군, 응?"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",2]],"target":"아, 이게 뭐지? 에헤헤..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",3]],"target":"스크릿은 이 정도면 거래할 만하다고 봐."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",0]],"target":"스크릿은 네 물건 필요 없어."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",1]],"target":"에에에, 싫어!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",2]],"target":"이건 반짝이는 동전이 아니잖아!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",3]],"target":"네가 스크릿한테서 사는 거야. 스크릿은 네 물건 안 사!"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"멍멍! (물건, 물건!!)"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니야..."}
+{"id":["asset","resources.assets",89420,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"으르렁... (이게 다야?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"멍멍! (물건, 물건!!)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"아우, 아우, 아우! (이제야 왔네! 물건은 어디 있어?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"아우, 멍!! (나한테 줄 거 있어?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"또 봐!"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"으르렁... (이게 다야?)"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"안녕하십니까. 저에게 무슨 관심이라도 있으신가요?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"저는 앤절라가 만든 인공체, 환영의 거울입니다. 제 목소리는 저와 저에게 말을 걸기로 한 분에게만 들리지요."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"환영석을 가져오시면 외형을 영구히 바꿔 드릴 수 있습니다. 다만 다른 종족의 모습이 될 수는 없다는 점을 기억하십시오."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"환영석이 뭔가요?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"장비 외형이 뭔가요?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",3,"_selectionCaption"]],"target":"거울 들여다보기"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"아, 그래요. 새로운 외형에 대한 영감이 떠올랐나요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"좋은 생각이 떠오르셨나 보군요..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"새 모습으로 바뀔 준비가 되셨나요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"환영석이 뭔가요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"장비 외형이 뭔가요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"거울 들여다보기"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"시작할까요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"어떤 모습을 생각하고 계신가요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"어떤 외형을 원하시나요?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"시작하지요."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"환영석은 제 힘, 정확히는 제가 해 드리는 일의 원천입니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"꼭 화폐라고 하기는 어렵지만, 교환 아이템으로 취급됩니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"환영석은 비싼 값에 사거나 바깥세상에서 발견할 수 있습니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"외형을 바꿀 때마다 환영석 하나가 듭니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"그렇군요. 그런데..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"장비 외형은 제 도움 없이도 적용할 수 있습니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"다만 그럴 때도 환영석이 필요합니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"소지품 메뉴를 열고, Tab 메뉴 오른쪽 위의 외형 버튼을 누르면 외형 슬롯을 열 수 있습니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"무기와 반지를 제외한 모든 장비의 외형을 바꿀 수 있습니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"외형을 덮어씌우려면 해당 장비 슬롯에 먼저 장비를 장착해야 합니다."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"자신의 레벨보다 높은 장비로는 외형을 바꿀 수 없으니 기억하십시오."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"이제 방법을 아셨으니 이런저런 생각이 떠오르시겠군요?"}

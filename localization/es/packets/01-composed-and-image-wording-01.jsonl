@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100663581,596],"target":"¡No va a acaparar él toda la diversión!"}
+{"id":["managed","Assembly-CSharp.dll",100663581,604],"target":"Parece que necesita nuestra ayuda, hermano."}
+{"id":["managed","Assembly-CSharp.dll",100663581,612],"target":"Es fuerte, ¿verdad? ¡Lo hicimos nosotros!"}
+{"id":["managed","Assembly-CSharp.dll",100663581,620],"target":"¡Venimos a aguaros la fiesta!"}
+{"id":["managed","Assembly-CSharp.dll",100663581,628],"target":"A nuestro constructo no le vendría mal una mano, hermano..."}
+{"id":["managed","Assembly-CSharp.dll",100663581,636],"target":"¡Qué bien, hay gente combatiendo contra nuestra creación!"}
+{"id":["managed","Assembly-CSharp.dll",100663581,738],"target":"Volvéis a por más, ¿eh?"}
+{"id":["managed","Assembly-CSharp.dll",100663581,746],"target":"Han vuelto, hermano."}
+{"id":["managed","Assembly-CSharp.dll",100663581,754],"target":"¿Creéis que tenéis otra oportunidad?"}
+{"id":["managed","Assembly-CSharp.dll",100663581,762],"target":"¡Nos encantará haceros sufrir otra vez!"}
+{"id":["managed","Assembly-CSharp.dll",100663581,770],"target":"¡Qué penita dais!"}
+{"id":["managed","Assembly-CSharp.dll",100664616,217],"target":"La puerta está cerrada. Hace falta una llave de mazmorra."}
+{"id":["managed","Assembly-CSharp.dll",100664997,96],"target":"Has recuperado todas tus fuerzas."}
+{"id":["managed","Assembly-CSharp.dll",100665018,41],"target":"Has abatido a "}
+{"id":["managed","Assembly-CSharp.dll",100665193,1265],"target":"<color=yellow>cada {0} s</color>."}
+{"id":["managed","Assembly-CSharp.dll",100665193,1299],"target":" <color=yellow>Dura {0} s</color>."}
+{"id":["managed","Assembly-CSharp.dll",100665320,540],"target":" (bajas): "}
+{"id":["managed","Assembly-CSharp.dll",100665320,564],"target":" (bajas): "}
+{"id":["managed","Assembly-CSharp.dll",100665477,1329],"target":"Encantamiento actual: "}
+{"id":["managed","Assembly-CSharp.dll",100665478,533],"target":"¡Has conseguido el encantamiento «"}
+{"id":["managed","Assembly-CSharp.dll",100665478,544],"target":"»!"}
+{"id":["managed","Assembly-CSharp.dll",100665639,14],"target":"No tienes suficiente cantidad de "}
+{"id":["managed","Assembly-CSharp.dll",100665639,39],"target":" para transfigurar"}
+{"id":["managed","Assembly-CSharp.dll",100666249,298],"target":"<color=yellow>Recarga: {0} s.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,341],"target":"<color=yellow>Consume {0} de maná.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,384],"target":"<color=yellow>Consume {0} de salud.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,427],"target":"<color=yellow>Consume {0} de resistencia.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,493],"target":"<color=yellow>Tiempo de lanzamiento: {0} s.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,538],"target":"<color=yellow>Lanzamiento instantáneo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,569],"target":"<color=yellow>[Cruceta izquierda]</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,586],"target":"<color=yellow>mantén pulsados [Botón superior izquierdo + Gatillo derecho]</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,683],"target":"<color=yellow>mantén pulsado ["}
+{"id":["managed","Assembly-CSharp.dll",100666249,807],"target":" <color=yellow>Requiere un escudo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,869],"target":" <color=yellow>Requiere un arma cuerpo a cuerpo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,883],"target":" <color=yellow>Requiere un arma pesada cuerpo a cuerpo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,897],"target":" <color=yellow>Requiere un arma a distancia.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,911],"target":" <color=yellow>Requiere un arma pesada a distancia.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,925],"target":" <color=yellow>Requiere un arma mágica.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,939],"target":" <color=yellow>Requiere un arma mágica pesada.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666249,1009],"target":"\n\n<color=cyan>{0} - ({1}) ({2} % de probabilidad)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666344,34],"target":"{0:n0} corona"}
+{"id":["managed","Assembly-CSharp.dll",100666344,63],"target":"{0:n0} coronas"}
+{"id":["managed","Assembly-CSharp.dll",100666426,163],"target":"Habilidad aprendida: "}
+{"id":["managed","Assembly-CSharp.dll",100666508,406],"target":"Tienes que estar en un grupo para enviar mensajes al chat de grupo."}
+{"id":["managed","Assembly-CSharp.dll",100666508,460],"target":"El modo de retransmisión está activado en esta sala."}
+{"id":["managed","Assembly-CSharp.dll",100666567,880],"target":" se ha conectado."}
+{"id":["managed","Assembly-CSharp.dll",100666593,189],"target":"Se ha cancelado el cierre del servidor."}
+{"id":["managed","Assembly-CSharp.dll",100666595,11],"target":" tiene vetada la entrada al servidor."}
+{"id":["managed","Assembly-CSharp.dll",100666596,11],"target":": expulsión del servidor."}
+{"id":["managed","Assembly-CSharp.dll",100666602,66],"target":"El servidor se cerrará pronto (temporizador: {0})."}
+{"id":["managed","Assembly-CSharp.dll",100666602,150],"target":"El servidor se cerrará en {0} s..."}
+{"id":["managed","Assembly-CSharp.dll",100666602,195],"target":"El servidor se cerrará en {0} s..."}
+{"id":["managed","Assembly-CSharp.dll",100666633,51],"target":" se ha desconectado del servidor."}
+{"id":["managed","Assembly-CSharp.dll",100666660,104],"target":"Se ha encontrado {0} sala."}
+{"id":["managed","Assembly-CSharp.dll",100666660,143],"target":"Se han encontrado {0} salas."}
+{"id":["managed","Assembly-CSharp.dll",100666717,35],"target":"Conectando..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,43],"target":"Intentando entrar en comunión..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,51],"target":"Esperando una señal..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,59],"target":"Predicando... ¿o precargando?"}
+{"id":["managed","Assembly-CSharp.dll",100666717,67],"target":"Buscando por dónde entrar..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,75],"target":"Cruzando los dedos..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,83],"target":"Con expectación..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,91],"target":"Aguantando..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,99],"target":"Rezando..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,108],"target":"A la espera..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,117],"target":"Con esperanza..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,126],"target":"Haciendo lo que se puede..."}
+{"id":["managed","Assembly-CSharp.dll",100666717,163],"target":" (CTRL + F12 para cancelar)"}
+{"id":["managed","Assembly-CSharp.dll",100666717,196],"target":" (Botón Atrás para cancelar)"}
+{"id":["managed","Assembly-CSharp.dll",100666769,31],"target":"Se ha perdido la conexión con la persona a la que has invitado."}
+{"id":["managed","Assembly-CSharp.dll",100666769,111],"target":" ha rechazado tu invitación."}
+{"id":["managed","Assembly-CSharp.dll",100666782,176],"target":"El descanso te está sentando bien..."}
+{"id":["managed","Assembly-CSharp.dll",100666783,19],"target":"Ya no tienes el beneficio del descanso."}
+{"id":["managed","Assembly-CSharp.dll",100666838,14],"target":"No se ha encontrado a la persona que buscas."}
+{"id":["managed","Assembly-CSharp.dll",100666838,50],"target":" ya forma parte de un grupo."}
+{"id":["managed","Assembly-CSharp.dll",100666838,86],"target":" no está disponible ahora mismo."}
+{"id":["managed","Assembly-CSharp.dll",100666838,122],"target":" no está disponible ahora mismo."}
+{"id":["managed","Assembly-CSharp.dll",100666838,158],"target":"Enviando invitación a "}
+{"id":["managed","Assembly-CSharp.dll",100666844,96],"target":"Has cedido a "}
+{"id":["managed","Assembly-CSharp.dll",100666844,107],"target":" el liderazgo del grupo."}
+{"id":["managed","Assembly-CSharp.dll",100666844,128],"target":"Ahora lideras el grupo."}
+{"id":["managed","Assembly-CSharp.dll",100666949,55],"target":" está intentando resucitarte."}
+{"id":["managed","Assembly-CSharp.dll",100667147,168],"target":"Se desvanece la apariencia del casco."}
+{"id":["managed","Assembly-CSharp.dll",100667147,222],"target":"Se desvanece la apariencia del peto."}
+{"id":["managed","Assembly-CSharp.dll",100667147,273],"target":"Se desvanece la apariencia de las perneras."}
+{"id":["managed","Assembly-CSharp.dll",100667147,321],"target":"Se desvanece la apariencia de la capa."}
+{"id":["managed","Assembly-CSharp.dll",100667147,369],"target":"Se desvanece la apariencia del escudo."}
+{"id":["managed","Assembly-CSharp.dll",100667188,42],"target":"] Acceso directo al inventario\nPuedes mantener pulsada la tecla de interacción para recoger automáticamente los objetos cercanos."}
+{"id":["managed","Assembly-CSharp.dll",100667188,73],"target":"Puedes mantener pulsado [X] para recoger automáticamente los objetos cercanos."}
+{"id":["managed","Assembly-CSharp.dll",100667196,56],"target":"La puerta está cerrada. Hace falta una llave de mazmorra."}
+{"id":["managed","Assembly-CSharp.dll",100667224,83],"target":"Has recogido {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667240,197],"target":"No tienes la cantidad necesaria de este recurso: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,298],"target":"Has comprado {0} (x{1})."}
+{"id":["managed","Assembly-CSharp.dll",100667257,28],"target":"El objeto «"}
+{"id":["managed","Assembly-CSharp.dll",100667257,44],"target":"» desaparece."}

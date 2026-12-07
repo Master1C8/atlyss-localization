@@ -1,0 +1,95 @@
+{"id":["asset","level0",2251,["_currencyName"]],"target":"크라운"}
+{"id":["asset","level1",16212,["_menuCell_tag"]],"target":"설정"}
+{"id":["asset","level1",16454,["_menuCell_tag"]],"target":"능력치"}
+{"id":["asset","level1",17644,["_equipSlot_altTag"]],"target":"주무기"}
+{"id":["asset","level1",17901,["_menuCell_tag"]],"target":"플레이어 목록"}
+{"id":["asset","level1",18301,["_menuCell_tag"]],"target":"아이템"}
+{"id":["asset","level1",18503,["_menuCell_tag"]],"target":"퀘스트"}
+{"id":["asset","level1",18899,["_equipSlot_altTag"]],"target":"장신구"}
+{"id":["asset","level1",19944,["_menuCell_tag"]],"target":"스킬"}
+{"id":["asset","level1",20957,["_equipSlot_altTag"]],"target":"보조 장비"}
+{"id":["asset","level1",21068,["_equipSlot_altTag"]],"target":"교체 주무기"}
+{"id":["asset","level10",1549,["_resourceNodeTag"]],"target":"초승달 만"}
+{"id":["asset","level11",5660,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level11",5661,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level11",5662,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level11",5693,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level11",5694,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level13",1560,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level13",1561,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level13",1562,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level13",1563,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level13",1564,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level13",1565,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","level14",2197,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level14",2198,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level14",2200,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2201,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2202,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2203,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2204,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2205,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level14",2206,["_resourceNodeTag"]],"target":"사파이트 광석"}
+{"id":["asset","level4",12846,["_resourceNodeTag"]],"target":"성소 호수"}
+{"id":["asset","level6",2027,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level6",2028,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level6",2029,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level6",2030,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level6",2031,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level7",1944,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","level7",1945,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level7",1946,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","level7",1947,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level7",1948,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","level8",4224,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","level8",4225,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level8",4226,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","level8",4227,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level8",4228,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","level8",4248,["_resourceNodeTag"]],"target":"아크우드 연못"}
+{"id":["asset","level8",4288,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","resources.assets",89356,["_shopName"]],"target":"염료 상인"}
+{"id":["asset","resources.assets",89372,["_shopName"]],"target":"네시의 상품"}
+{"id":["asset","resources.assets",89373,["_shopName"]],"target":"테시의 상품"}
+{"id":["asset","resources.assets",89376,["_shopName"]],"target":"코투의 보물"}
+{"id":["asset","resources.assets",89377,["_shopName"]],"target":"리코의 보물"}
+{"id":["asset","resources.assets",89379,["_shopName"]],"target":"광기의 석상이 주는 선물"}
+{"id":["asset","resources.assets",89384,["_shopName"]],"target":"루카의 용광로"}
+{"id":["asset","resources.assets",89409,["_shopName"]],"target":"샐리의 작은 가게"}
+{"id":["asset","resources.assets",89412,["_shopName"]],"target":"크레이그의 장터"}
+{"id":["asset","resources.assets",89414,["_shopName"]],"target":"프랭키의 물품"}
+{"id":["asset","resources.assets",89419,["_shopName"]],"target":"스크릿의 시크릿 시장"}
+{"id":["asset","resources.assets",89422,["_shopName"]],"target":"토르타의 낚시 오두막"}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",2,"_emoteChatMessage"]],"target":"도발합니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",3,"_emoteChatMessage"]],"target":"어깨를 으쓱합니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",4,"_emoteChatMessage"]],"target":"박수를 칩니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",5,"_emoteChatMessage"]],"target":"잠시 생각합니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",6,"_emoteChatMessage"]],"target":"생각에 잠깁니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",7,"_emoteChatMessage"]],"target":"춤을 춥니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",8,"_emoteChatMessage"]],"target":"한쪽을 가리킵니다."}
+{"id":["asset","resources.assets",89432,["_emoteCommandList",9,"_emoteChatMessage"]],"target":"고개를 끄덕입니다."}
+{"id":["asset","resources.assets",89439,["_interactionTag"]],"target":"벌목"}
+{"id":["asset","resources.assets",90493,["_menuCell_tag"]],"target":"설정"}
+{"id":["asset","resources.assets",91357,["_menuCell_tag"]],"target":"스킬"}
+{"id":["asset","resources.assets",91430,["_menuCell_tag"]],"target":"능력치"}
+{"id":["asset","resources.assets",92458,["_menuCell_tag"]],"target":"능력치"}
+{"id":["asset","resources.assets",93252,["_equipSlot_altTag"]],"target":"주무기"}
+{"id":["asset","resources.assets",93947,["_menuCell_tag"]],"target":"설정"}
+{"id":["asset","resources.assets",94403,["_menuCell_tag"]],"target":"플레이어 목록"}
+{"id":["asset","resources.assets",94452,["_menuCell_tag"]],"target":"아이템"}
+{"id":["asset","resources.assets",95439,["_menuCell_tag"]],"target":"퀘스트"}
+{"id":["asset","resources.assets",95672,["_menuCell_tag"]],"target":"아이템"}
+{"id":["asset","resources.assets",95779,["_menuCell_tag"]],"target":"플레이어 목록"}
+{"id":["asset","resources.assets",95785,["_equipSlot_altTag"]],"target":"주무기"}
+{"id":["asset","resources.assets",96755,["_menuCell_tag"]],"target":"플레이어 목록"}
+{"id":["asset","resources.assets",96767,["_equipSlot_altTag"]],"target":"주무기"}
+{"id":["asset","resources.assets",96980,["_resourceNodeTag"]],"target":"앰버라이트 광석"}
+{"id":["asset","resources.assets",97991,["_equipSlot_altTag"]],"target":"주무기"}
+{"id":["asset","resources.assets",98088,["_menuCell_tag"]],"target":"아이템"}
+{"id":["asset","resources.assets",98458,["_menuCell_tag"]],"target":"퀘스트"}
+{"id":["asset","resources.assets",98802,["_menuCell_tag"]],"target":"퀘스트"}
+{"id":["asset","resources.assets",99521,["_equipSlot_altTag"]],"target":"교체 주무기"}
+{"id":["asset","resources.assets",99540,["_resourceNodeTag"]],"target":"고밀도 암석"}
+{"id":["asset","resources.assets",99541,["_resourceNodeTag"]],"target":"묵직한 암석"}
+{"id":["asset","resources.assets",99575,["_menuCell_tag"]],"target":"능력치"}
+{"id":["asset","resources.assets",99848,["_equipSlot_altTag"]],"target":"보조 장비"}

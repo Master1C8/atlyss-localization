@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 100916, ["m_text"]], "target": "(付呪師)"}
+{"id": ["asset", "resources.assets", 100941, ["m_Text"]], "target": "ワールドポータル"}
+{"id": ["asset", "resources.assets", 100953, ["m_Text"]], "target": "幅"}
+{"id": ["asset", "resources.assets", 100954, ["m_Text"]], "target": "種族名"}
+{"id": ["asset", "resources.assets", 100984, ["m_Text"]], "target": "整理"}
+{"id": ["asset", "resources.assets", 100985, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 100986, ["m_Text"]], "target": "アイテムを購入"}
+{"id": ["asset", "resources.assets", 100989, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the action slot."}
+{"id": ["asset", "resources.assets", 100994, ["m_Text"]], "target": "通信遅延"}
+{"id": ["asset", "resources.assets", 101012, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 101021, ["m_Text"]], "target": "プレイヤーを選択"}
+{"id": ["asset", "resources.assets", 101032, ["m_Text"]], "target": "体の模様"}
+{"id": ["asset", "resources.assets", 101033, ["m_Text"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "resources.assets", 101053, ["m_Text"]], "target": "ページ ( 1 / 1 )"}
+{"id": ["asset", "resources.assets", 101081, ["m_Text"]], "target": "ロビー内のプレイヤー：0人"}
+{"id": ["asset", "resources.assets", 101090, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this action-slot cooldown."}
+{"id": ["asset", "resources.assets", 101109, ["m_Text"]], "target": "クエスト選択"}
+{"id": ["asset", "resources.assets", 101126, ["m_Text"]], "target": "精神"}
+{"id": ["asset", "resources.assets", 101138, ["m_Text"]], "target": "セーブファイル"}
+{"id": ["asset", "resources.assets", 101141, ["m_Text"]], "target": "9999クラウン"}
+{"id": ["asset", "resources.assets", 101161, ["m_Text"]], "target": "[レア度]"}
+{"id": ["asset", "resources.assets", 101167, ["m_Text"]], "target": "Steam名"}
+{"id": ["asset", "resources.assets", 101186, ["m_Text"]], "target": "報酬："}
+{"id": ["asset", "resources.assets", 101221, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 101268, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 101272, ["m_Text"]], "target": "経験値 250"}
+{"id": ["asset", "resources.assets", 101283, ["m_Text"]], "target": "頭の幅"}
+{"id": ["asset", "resources.assets", 101315, ["m_Text"]], "target": "胸"}
+{"id": ["asset", "resources.assets", 101334, ["m_Text"]], "target": "9999", "retention": "Numeric sample for the currency counter."}
+{"id": ["asset", "resources.assets", 101337, ["m_Text"]], "target": "攻撃威力"}
+{"id": ["asset", "resources.assets", 101341, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 101350, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 101385, ["m_Text"]], "target": "魔法クリティカル率"}
+{"id": ["asset", "resources.assets", 101387, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 101419, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 101428, ["m_Text"]], "target": "腕"}
+{"id": ["asset", "resources.assets", 101440, ["m_Text"]], "target": "分ける"}
+{"id": ["asset", "resources.assets", 101452, ["m_Text"]], "target": "パーティーを待機中"}
+{"id": ["asset", "resources.assets", 101489, ["m_Text"]], "target": "剛力の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 101501, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 101545, ["m_Text"]], "target": "幅"}
+{"id": ["asset", "resources.assets", 101558, ["m_Text"]], "target": "サーバーメッセージを入力…"}
+{"id": ["asset", "resources.assets", 101595, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this separate action-slot cooldown."}
+{"id": ["asset", "resources.assets", 101609, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 101645, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "resources.assets", 101647, ["m_Text"]], "target": "力尽きました。"}
+{"id": ["asset", "resources.assets", 101666, ["m_Text"]], "target": "エバーロスト"}
+{"id": ["asset", "resources.assets", 101686, ["m_Text"]], "target": "0 / 12人"}
+{"id": ["asset", "resources.assets", 101694, ["m_Text"]], "target": "ロビーの区分"}
+{"id": ["asset", "resources.assets", 101699, ["m_Text"]], "target": "現在の付呪：???"}
+{"id": ["asset", "resources.assets", 101706, ["m_Text"]], "target": "デュアロス"}
+{"id": ["asset", "resources.assets", 101713, ["m_Text"]], "target": "ページ ( 0 / 0 )"}
+{"id": ["asset", "resources.assets", 101731, ["m_Text"]], "target": "自然耐性"}
+{"id": ["asset", "resources.assets", 101802, ["m_Text"]], "target": "アイテム保管庫"}
+{"id": ["asset", "resources.assets", 101806, ["m_Text"]], "target": "涙を使う (x00)"}
+{"id": ["asset", "resources.assets", 101843, ["m_Text"]], "target": "未使用ポイント"}
+{"id": ["asset", "resources.assets", 101862, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this additional action-slot cooldown."}
+{"id": ["asset", "resources.assets", 101943, ["m_Text"]], "target": "1", "retention": "Numeric default for the attribute point counter."}
+{"id": ["asset", "resources.assets", 101969, ["m_Text"]], "target": "公開ロビーでの交流には、ロビーごとに違いがあることにご注意ください。\n\nホストは必要に応じて、接続中のプレイヤーを退出させたり、BANしたりできます。Escメニューからホストコンソールを開き、一覧でプレイヤーを選んでください。一覧の下に退出とBANのボタンがあります。ホストコンソールでは、キャラクター名の横に接続IDが表示されます。\n\nほかのプレイヤーをミュートすることもできます。ゲーム内でプレイヤー一覧タブ [O]（初期設定）を開き、一覧で対象を選んで「ミュート」を押してください。\n\nそれでは、お楽しみください！"}
+{"id": ["asset", "resources.assets", 101999, ["m_Text"]], "target": "ワールドポータル"}
+{"id": ["asset", "resources.assets", 102018, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 102031, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 102044, ["m_Text"]], "target": "x999", "retention": "Numeric sample for the Vanity Stone counter."}
+{"id": ["asset", "resources.assets", 102059, ["m_Text"]], "target": "30", "retention": "Numeric default for this action-slot cooldown."}
+{"id": ["asset", "resources.assets", 102065, ["m_Text"]], "target": "ノス"}
+{"id": ["asset", "resources.assets", 102068, ["m_Text"]], "target": "敏捷の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 102085, ["m_Text"]], "target": "店名"}
+{"id": ["asset", "resources.assets", 102087, ["m_text"]], "target": "(孤独なる者)"}
+{"id": ["asset", "resources.assets", 102088, ["m_text"]], "target": "(染料商)"}
+{"id": ["asset", "resources.assets", 102089, ["m_Text"]], "target": "キャラクターを削除"}
+{"id": ["asset", "resources.assets", 102109, ["m_Text"]], "target": "情報"}
+{"id": ["asset", "resources.assets", 102133, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 102138, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 102147, ["m_Text"]], "target": "初期装備"}
+{"id": ["asset", "resources.assets", 102148, ["m_Text"]], "target": "セーブファイル"}
+{"id": ["asset", "resources.assets", 102152, ["m_Text"]], "target": "マウスとキーボード"}
+{"id": ["asset", "resources.assets", 102166, ["m_Text"]], "target": "9999クラウン"}
+{"id": ["asset", "resources.assets", 102181, ["m_Text"]], "target": "その他の部位のコントラスト"}
+{"id": ["asset", "resources.assets", 102207, ["m_Text"]], "target": "報酬："}
+{"id": ["asset", "resources.assets", 102220, ["m_Text"]], "target": "アクションスキル"}
+{"id": ["asset", "resources.assets", 102230, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 102254, ["m_Text"]], "target": "消費アイテムの使用条件"}
+{"id": ["asset", "resources.assets", 102276, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 102294, ["m_Text"]], "target": "パスワードを入力…"}
+{"id": ["asset", "resources.assets", 102303, ["m_Text"]], "target": "会話テキスト"}
+{"id": ["asset", "resources.assets", 102311, ["m_Text"]], "target": "通信遅延"}
+{"id": ["asset", "resources.assets", 102357, ["m_Text"]], "target": "ページ ( 1 / 1 )"}
+{"id": ["asset", "resources.assets", 102383, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 102390, ["m_Text"]], "target": "筋力"}
+{"id": ["asset", "resources.assets", 102398, ["m_Text"]], "target": "ロビー内のプレイヤー：0人"}
+{"id": ["asset", "resources.assets", 102402, ["m_Text"]], "target": "魂を解き放つ"}
+{"id": ["asset", "resources.assets", 102434, ["m_Text"]], "target": "魔法クリティカル率"}
+{"id": ["asset", "resources.assets", 102439, ["m_Text"]], "target": "オプション"}
+{"id": ["asset", "resources.assets", 102473, ["m_Text"]], "target": "参加"}
+{"id": ["asset", "resources.assets", 102474, ["m_Text"]], "target": "種族名"}

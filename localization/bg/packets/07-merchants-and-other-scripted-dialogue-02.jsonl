@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"От портала струи зла сила! Няма друг портал като този."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Каква съдба избираш?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Отказ"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Каква съдба избираш?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Отказ"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Привет, изгубена душо."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Още много неща в този свят чакат да бъдат видени, но засега не можеш да стигнеш до тях."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Докато намериш пазителите, донеси ми облигация за опит и ще те възнаградя."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Имаш ли облигация за опит? Ако имаш, мога да ти открия нов път..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Нека Небесният кит ти донесе късмет..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Не мога да приема това предложение."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Тааак...! Какво имаме тук...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ново лице, и то от друг свят?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Така ли било! Е, това ми харесва!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Аз съм Рука, върхът в миньорството!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Също като теб идвам от друга земя, МНОГО далеч оттук. Обаче! Вече се оправям и ще покажа на какво ме бива!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Мислиш ли, че ще покажеш на рудата кой командва, а?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Задачи за изработка?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Продаваш ли нещо?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Как се добива руда?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Здрасти! Търсиш услугите ми?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Радвам се да те видя! Трябва ли ти помощ?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Всеки ден е добър за копаене!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ей, ей! Време за изработка ли е?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Как се добива руда?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Задачи за изработка?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Хайде да търгуваме!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Добре, ето ти списъчето!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хайде да търгуваме!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Еее, при мен кирките са на цена, каквато другаде няма да намериш!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Ако имаш слитъци, можем да направим екипировка!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Ооо! Навивам се на сделка!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Задачи за изработка?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"А! Ами изненадващо лесно е!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Първо ти трябва кирка. Можеш да си купиш от мен-- при мен отстъпката е по-голяма!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"След като вземеш кирка, потърси находище на руда! Ще го познаеш по искрящия отблясък."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Приближи се до находището и използвай кирката! И почваш да млатиш. Помни, че кирката е консуматив!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Гледай и нивото на находището! Колкото по-високо е нивото ти по миньорство в сравнение с него, толкова по-малко опит ще получиш."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Ще копаеш, докато в находището не остане руда. Спокойно, с времето тия находища пак се пълнят!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...Това е цялата работа! Интересно ли е? Тъпо ли е? На мен ми харесва!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Още нещо, а?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Задачи за изработка?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Хайде да търгуваме!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Супер! Благодаря ти!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Нелоша сделка. Приемам!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Много-много ти благодаря!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Нее, няма да го взема."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Ще го направим!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Ще се справиш!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Смятай го за готово!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"Така! Чудничко!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Здравей, радвам се да те видя..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Искаш ли да търгуваме? (Дано имаш нещо за ядене. Умирам от глад...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Някой друг път."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Разбира се, да търгуваме."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Пак здравей. Искаш ли да търгуваме?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Хайде да търгуваме!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Добре, какво има в менюто?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Всъщност май имам нещо предвид."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хайде да търгуваме."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Хм, много благодаря!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Добра сделка."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Ммм, мхм."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Не мога да го взема."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Не ми трябва, съжалявам."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"Добре, късмет."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Желая ти много късмет."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Страхотно..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Супер, благодаря."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Здрасти! За риба ли си?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Казвам се Торта. При мен има всичко нужно за риболов."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Донеси ми каквото уловиш и ще се пазарим! Е, какво ще кажеш?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Ще търгувам."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Хубав ден за риболов, а?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Имаш ли си въдица?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Вземи нещо за пиене и да ходим за риба!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Тук всеки ден е хубав. Лоши дни няма."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Сърбят ли те ръцете за риболов?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ще търгувам."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ето какво имам!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Имам добра отстъпка за въдици!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Радвам се да го чуя! Стоката е при мен."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Има ли нещо хубаво в улова?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Доскоро."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Благодаря за сделката!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Благодаря ти!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Сделката си е сделка!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Хубаво си прекарваме, а?"}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Съжалявам, това не го вземам."}

@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 91144, ["m_Text"]], "target": "髪の色を固定"}
+{"id": ["asset", "resources.assets", 91153, ["m_Text"]], "target": "ポータルの案内"}
+{"id": ["asset", "resources.assets", 91163, ["m_Text"]], "target": "0/48", "retention": "Numeric capacity sample for consumable items."}
+{"id": ["asset", "resources.assets", 91184, ["m_Text"]], "target": "アイテムを売る"}
+{"id": ["asset", "resources.assets", 91196, ["m_Text"]], "target": "F4", "retention": "Default key shown in the fourth quick item slot."}
+{"id": ["asset", "resources.assets", 91198, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "resources.assets", 91218, ["m_Text"]], "target": "ロビーのホスト"}
+{"id": ["asset", "resources.assets", 91244, ["m_Text"]], "target": "外見を変更"}
+{"id": ["asset", "resources.assets", 91252, ["m_Text"]], "target": "00:00", "retention": "Clock-format default for the shop reset countdown."}
+{"id": ["asset", "resources.assets", 91253, ["m_Text"]], "target": "更新中…"}
+{"id": ["asset", "resources.assets", 91257, ["m_Text"]], "target": "器用威力"}
+{"id": ["asset", "resources.assets", 91309, ["m_Text"]], "target": "最大プレイヤー数"}
+{"id": ["asset", "resources.assets", 91312, ["m_Text"]], "target": "転移"}
+{"id": ["asset", "resources.assets", 91316, ["m_Text"]], "target": "I", "retention": "Roman numeral in this selector label."}
+{"id": ["asset", "resources.assets", 91356, ["m_Text"]], "target": "x00 交換アイテム"}
+{"id": ["asset", "resources.assets", 91384, ["m_Text"]], "target": "装備名"}
+{"id": ["asset", "resources.assets", 91405, ["m_Text"]], "target": "外見転写"}
+{"id": ["asset", "resources.assets", 91411, ["m_Text"]], "target": "スキルポイント"}
+{"id": ["asset", "resources.assets", 91413, ["m_Text"]], "target": "声の高さ"}
+{"id": ["asset", "resources.assets", 91417, ["m_Text"]], "target": "VIII", "retention": "Roman numeral in the rank marker image."}
+{"id": ["asset", "resources.assets", 91428, ["m_Text"]], "target": "オプション"}
+{"id": ["asset", "resources.assets", 91434, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric sample for the experience bar."}
+{"id": ["asset", "resources.assets", 91440, ["m_Text"]], "target": "通信遅延：0ms"}
+{"id": ["asset", "resources.assets", 91455, ["m_Text"]], "target": "目"}
+{"id": ["asset", "resources.assets", 91466, ["m_Text"]], "target": "髪の色を固定"}
+{"id": ["asset", "resources.assets", 91478, ["m_Text"]], "target": "1個購入"}
+{"id": ["asset", "resources.assets", 91480, ["m_Text"]], "target": "最大マナ"}
+{"id": ["asset", "resources.assets", 91483, ["m_Text"]], "target": "アイテムを捨てる"}
+{"id": ["asset", "resources.assets", 91542, ["m_Text"]], "target": "移動速度 %"}
+{"id": ["asset", "resources.assets", 91557, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 91562, ["m_Text"]], "target": "ゲームを終了"}
+{"id": ["asset", "resources.assets", 91572, ["m_Text"]], "target": "クラス"}
+{"id": ["asset", "resources.assets", 91573, ["m_Text"]], "target": "器用さ"}
+{"id": ["asset", "resources.assets", 91577, ["m_Text"]], "target": "16", "retention": "Numeric default for maximum players."}
+{"id": ["asset", "resources.assets", 91623, ["m_Text"]], "target": "選択を取り消す"}
+{"id": ["asset", "resources.assets", 91650, ["m_Text"]], "target": "体のコントラスト"}
+{"id": ["asset", "resources.assets", 91651, ["m_Text"]], "target": "購入"}
+{"id": ["asset", "resources.assets", 91683, ["m_Text"]], "target": "アイテム"}
+{"id": ["asset", "resources.assets", 91713, ["m_Text"]], "target": "x999", "retention": "Numeric sample for the Vanity Stone counter."}
+{"id": ["asset", "resources.assets", 91718, ["m_Text"]], "target": "クエスト追跡の切替"}
+{"id": ["asset", "resources.assets", 91761, ["m_Text"]], "target": "ロビー名"}
+{"id": ["asset", "resources.assets", 91768, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "resources.assets", 91803, ["m_Text"]], "target": "シングルプレイ"}
+{"id":["asset","resources.assets",91816,["m_Text"]],"target":"#Party","retention":"Keeps the chat panel's Party tab marker identical to the Party toggle notices."}
+{"id": ["asset", "resources.assets", 91823, ["m_Text"]], "target": "2", "retention": "Numeric default for the displayed item quantity."}
+{"id": ["asset", "resources.assets", 91825, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric sample for this separate experience bar."}
+{"id": ["asset", "resources.assets", 91829, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 91833, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 91850, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for evasion."}
+{"id": ["asset", "resources.assets", 91858, ["m_Text"]], "target": "ゲームパッドを検出しました。\n操作方法を選んでください。"}
+{"id": ["asset", "resources.assets", 91859, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "resources.assets", 91873, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 91875, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 91903, ["m_Text"]], "target": "承諾"}
+{"id": ["asset", "resources.assets", 91945, ["m_Text"]], "target": "頭の幅"}
+{"id": ["asset", "resources.assets", 91949, ["m_Text"]], "target": "体のコントラスト"}
+{"id": ["asset", "resources.assets", 91968, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 91977, ["m_Text"]], "target": "最大スタミナ"}
+{"id": ["asset", "resources.assets", 91993, ["m_Text"]], "target": "未使用ポイント"}
+{"id": ["asset", "resources.assets", 92028, ["m_Text"]], "target": "通信遅延：120ms "}
+{"id": ["asset", "resources.assets", 92032, ["m_Text"]], "target": "水耐性"}
+{"id": ["asset", "resources.assets", 92074, ["m_Text"]], "target": "アイテムの説明"}
+{"id": ["asset", "resources.assets", 92097, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 92110, ["m_Options", "m_Options", 0, "m_Text"]], "target": "公開"}
+{"id": ["asset", "resources.assets", 92110, ["m_Options", "m_Options", 1, "m_Text"]], "target": "フレンド"}
+{"id": ["asset", "resources.assets", 92110, ["m_Options", "m_Options", 2, "m_Text"]], "target": "非公開"}
+{"id": ["asset", "resources.assets", 92124, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 92125, ["m_Text"]], "target": "セーブファイル"}
+{"id": ["asset", "resources.assets", 92146, ["m_Text"]], "target": "腕"}
+{"id": ["asset", "resources.assets", 92147, ["m_Text"]], "target": "デュアロス"}
+{"id": ["asset", "resources.assets", 92166, ["m_Text"]], "target": "物理クリティカル率"}
+{"id": ["asset", "resources.assets", 92170, ["m_Text"]], "target": "@Nickname を入力…"}
+{"id": ["asset", "resources.assets", 92185, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 92218, ["m_Text"]], "target": "共通ツールチップ"}
+{"id": ["asset", "resources.assets", 92223, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 92253, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 92261, ["m_Text"]], "target": "売却"}
+{"id": ["asset", "resources.assets", 92272, ["m_Text"]], "target": "ダメージの参照能力値：筋力"}
+{"id": ["asset", "resources.assets", 92282, ["m_Text"]], "target": "最大マナ"}
+{"id": ["asset", "resources.assets", 92297, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 92304, ["m_Text"]], "target": "髪の明るさ"}
+{"id": ["asset", "resources.assets", 92327, ["m_Text"]], "target": "種族名"}
+{"id": ["asset", "resources.assets", 92365, ["m_Text"]], "target": "防御力"}
+{"id": ["asset", "resources.assets", 92368, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum stamina."}
+{"id": ["asset", "resources.assets", 92370, ["m_Text"]], "target": "非表示のロビー：0"}
+{"id": ["asset", "resources.assets", 92376, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum health."}
+{"id": ["asset", "resources.assets", 92380, ["m_Text"]], "target": "クエスト追跡の切替"}
+{"id": ["asset", "resources.assets", 92385, ["m_Text"]], "target": "魔法防御力"}
+{"id": ["asset", "resources.assets", 92386, ["m_Text"]], "target": "体の模様"}
+{"id": ["asset", "resources.assets", 92394, ["m_Text"]], "target": "胸"}
+{"id": ["asset", "resources.assets", 92401, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 92426, ["m_Text"]], "target": "外見転写"}
+{"id": ["asset", "resources.assets", 92433, ["m_Text"]], "target": "スキルポイント"}
+{"id": ["asset", "resources.assets", 92445, ["m_Text"]], "target": "体のコントラスト"}
+{"id": ["asset", "resources.assets", 92468, ["m_Text"]], "target": "オプション"}

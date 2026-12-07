@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Нив.-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Без клавиш"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"The left Shift key is shown by its stock compact physical-key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"The right Shift key is shown by its stock compact physical-key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"The left Control key is shown by its stock compact physical-key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"The right Control key is shown by its stock compact physical-key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Нагоре"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Надолу"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Наляво"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Надясно"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"This is the stock physical-key name for the tilde key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"This is the stock abbreviation for Enter on the numeric keypad."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"This is the name of the Select button on the controller."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"This is the name of the Start button on the controller."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"The compact stock hint identifies the left stick press."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"The compact stock hint identifies the right stick press."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Времето за връзка изтече."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Времето ти още не е изтекло, душичке..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Този свят е съсипан и се нуждае от помощта ти."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Моля те да ми дадеш душата и силата си..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Инстанция "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" е заредена."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" е празна. Инстанцията се разтоварва."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Получи ключ за подземието."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Един ключ за подземието се разпада..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Файлът на героя е изтрит..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Грешка в профила ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), зарежда се резервното копие."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Грешка в профила ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), няма резервно копие. Файлът е изтрит."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Това е находище на ресурс за занаят. За да го използваш, ти трябва еднократен инструмент, който можеш да купиш от търговец."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Получено състояние: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Повторно приложено състояние: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Премахнато състояние: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Отключен маяк за пътуване."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Маякът за пътуване "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" е отключен!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Няма зададено умение"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Тук не можеш да махнеш умението"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"The hyphen marks the first absent skill value."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"The hyphen marks the second absent skill value."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"The hyphen marks the third absent skill value."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"This asterisk is a standalone skill display marker."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Добре дошли в ATLYSS (версия: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Използване на сълза (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Пропуск"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Разбито"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Критичен удар!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Пропуск"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Поглъщане"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Париране"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Имунитет"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} опит"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"FPS is the familiar technical abbreviation for frames per second."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"ПИНГ {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"The two runtime operands are joined by a space with no fixed prose."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"ГОТОВО"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(нив.-{2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"Опит {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Зона {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"An ellipsis stands alone in this display state."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Няма зададен предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Няма останали бройки"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"The dash is the stock blank-value marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Вход в подземието (нив. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Вход в подземието (нив. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Вход в подземието (нив. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Преобразуване към Сила (безплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Преобразуване към Сила (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Преобразуване към Сръчност (безплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Преобразуване към Сръчност (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Използване на камък на потока (безплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Преобразуване към Ум (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Ново омагьосване"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Омагьосване на предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Предметът няма омагьосване"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Не може да се омагьоса"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Този предмет не може да се омагьоса"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"This display joins a generated modifier and the item name without fixed prose."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"This display joins the current and required quantities with the currency or material label."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Не може да се омагьоса"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Постави предмет за омагьосване"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Оръжието не може да се преобразува"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Няма достатъчно камъни на могъществото"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Няма достатъчно камъни на ловкостта"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Няма достатъчно камъни на потока"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Преобразува оръжието си „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":"“. Щетите му вече зависят от Силата!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Преобразува оръжието си „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":"“. Щетите му вече зависят от Сръчността!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Преобразува оръжието си „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":"“. Щетите му вече зависят от Ума!"}

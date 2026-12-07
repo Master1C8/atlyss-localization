@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Dal portale emana un potere malvagio! È diverso da tutti i portali che hai visto finora."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Qual è il tuo destino?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Annulla"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Qual è il tuo destino?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Annulla"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Salute, anima smarrita."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Molte cose di questo mondo devono ancora mostrarsi. Per ora non ci si può avvicinare."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Finché non si troveranno i Guardiani, portami un Buono esperienza e ti ricompenserò."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Addio."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hai un Buono esperienza? Se sì, posso aprirti una nuova via..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Addio."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Che la Balena celeste ti porti fortuna..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Non posso accettare questa offerta."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Beeene...! Che abbiamo qui...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Una nuova faccia da un altro mondo?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Ah, davvero? Sì, la cosa mi solletica!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Io sono Ruka, il portento delle miniere!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Anch’io vengo da un’altra terra, LONTANISSIMA da qui. Ma! Ormai qui so come muovermi, e adesso ti faccio vedere che cosa so fare!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Pensi di poter far vedere a un pezzo di minerale chi comanda, eh?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Addio."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Missioni di fabbricazione?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Vendi qualcosa?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Come si estrae il minerale?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ehilà! Ti servono i miei servizi?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Che bello vederti! Serve una mano?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"È sempre una bella giornata per scavare!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ehi, ehi! È ora di fabbricare?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Addio."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Come si estrae il minerale?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Missioni di fabbricazione?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Facciamo uno scambio!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"D’accordo, ecco la mia listarella!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Facciamo uno scambio!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Bee’, qui i picconi costano meno che da qualunque altra parte!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Se hai i lingotti, possiamo farci dell’equipaggiamento!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Ohh! Sì che ci sto a fare uno scambio!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Addio."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Missioni di fabbricazione?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Ah! Be’, in realtà è un gioco da ragazzi!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Prima ti serve un piccone. Puoi comprarlo da me: li vendo con uno sconto migliore!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Una volta che ce l’hai, cerca un giacimento! I giacimenti sono belli luccicosi, brillano!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Avvicinati a quel benedetto giacimento e usa il piccone! Poi giù a menare colpi. Il piccone è un oggetto consumabile, ricordatelo!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Occhio anche al livello del giacimento! Più il tuo livello di Estrazione supera quello del giacimento, meno esperienza guadagni."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Continuerai a scavare finché non ci sarà più minerale. Niente paura, quei cosi tornano fuori col tempo!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...E questo è quanto! Interessante? Una noia? A me piace un sacco!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Serve altro, eh?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Missioni di fabbricazione?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Facciamo uno scambio!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Forte! Grazie, eh!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Mica male come scambio. Accetto!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Grazie graziissime!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Naaah, non lo prendo."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Ce la faremo!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Ce la fai!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Consideralo fatto!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"D’accordo! Bene benone!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ehilà, che piacere..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ti interessa fare uno scambio? (Spero che tu abbia qualcosa da mangiare. Muoio di fame...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Un’altra volta."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Hai qualche missione?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Certo, facciamo uno scambio."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ehilà, che piacere. Ti va di fare uno scambio?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Hai qualche missione?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Facciamo uno scambio!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"D’accordo, che c’è sul menù?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Hai qualche missione?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"A dire il vero, forse ho qualcosa in mente."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Facciamo uno scambio."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Mmh, grazie mille!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Buono scambio."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Mmm, mh-mh."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Non posso prenderlo."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Non mi interessa, mi spiace."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"D’accordo, buona fortuna."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Ti auguro buona fortuna."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Fantastico..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Bene, grazie."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ehilà, ti va di pescare?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Mi chiamo Torta. Ho tutta l’attrezzatura da pesca che ti serve."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Portami i pesci che prendi e possiamo fare qualche scambio! Allora, che ne dici?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Facciamo uno scambio."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Bella giornata per pescare, eh?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ce l’hai una canna da pesca?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Prendi qualcosa da bere e andiamo a pescare!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ogni giornata è buona, mai una storta."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Ti prudono le mani dalla voglia di pescare?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Facciamo uno scambio."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ecco che cos’ho!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Ho un bello sconto sulle canne da pesca!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Mi fa piacere! Ecco la merce."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Hai pescato qualcosa di buono?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ci vediamo."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Grazie dell’affare, eh!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Grazie!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Un patto è un patto!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Bei momenti, eh."}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Mi spiace, questo non lo prendo."}

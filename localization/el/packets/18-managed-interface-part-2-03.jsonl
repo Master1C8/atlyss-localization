@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Δεν βρέθηκαν λόμπι."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Απέτυχε η δημιουργία λόμπι - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Βρίσκεσαι ήδη σε παιχνίδι. Επίστρεψε στο κύριο μενού για να μπεις σε λόμπι."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Το λόμπι είναι σε αναμονή... Επίλεξε χαρακτήρα για να μπεις!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Η σύνδεση πέτυχε! (CTRL + F12 για ακύρωση)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Η σύνδεση πέτυχε! (Ακύρωση με Back Button)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Αδυναμία συμμετοχής - Το λόμπι δεν υπάρχει πια."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Αδυναμία συμμετοχής - Το λόμπι είναι γεμάτο."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Αδυναμία συμμετοχής - Απρόσμενο σφάλμα."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Αδυναμία συμμετοχής - Η πρόσβαση απορρίφθηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Αδυναμία συμμετοχής - Υπερβολικά πολλές απόπειρες."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Αποσυνδέθηκες."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Η κατάστασή σου είναι πλέον AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Η κατάστασή σου δεν είναι πλέον AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" σε προσκάλεσε σε ομάδα."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"The actual local nametag literal is [HOST] in the source, and the candidate settings labels still display [HOST] verbatim. The translated live tag [ΔΙΟΡΓ.] makes those settings identify a tag the candidate no longer shows. The replacement also keeps the binding’s trailing space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Standard AFK nameplate marker and leading space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Επ-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Επ-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Έχεις πεθάνει"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Σε επαναφόρτιση"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Χωρίς δεξιότητα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Σε επαναφόρτιση"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Δεν έχεις αρκετή Μάνα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Δεν έχεις αρκετή Αντοχή"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Το ξόρκι απέτυχε"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Πλήρης Υγεία"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Πλήρης Μάνα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Πλήρης Αντοχή"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Δεν έχεις αρκετά από το απαιτούμενο αντικείμενο"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Δεν έχεις αρκετά από το απαιτούμενο αντικείμενο"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Δεν έχεις εξοπλίσει ασπίδα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Δεν μπορείς να χρησιμοποιήσεις την ασπίδα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Δεν μπορείς να χρησιμοποιήσεις την ασπίδα"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Η επίδραση είναι ήδη ενεργή"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Η Επιστροφή δεν γίνεται εδώ"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Διακόπηκε"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Έχεις πεθάνει"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Εξάντληση"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Εκτελείς άλλη ενέργεια"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Σε αφόπλισαν"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Γεμάτο απόθεμα εξοπλισμού"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Εκτελείς άλλη ενέργεια"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Σε αφόπλισαν"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Αφαιρέθηκε: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Δεν έχεις αρκετούς Λίθους Ψευδαίσθησης"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Αφαιρέθηκε: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Εξοπλίστηκε: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"ΤΡΑΒΗΓΜΑ"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ΑΚΥΡΩΣΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"ΑΝΑΣΤΑΣΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"ΑΛΛΗΛΕΠΙΔΡΑΣΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"ΑΛΛΗΛΕΠΙΔΡΑΣΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"ΚΡΑΤΗΜΑ"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"ΑΛΛΗΛΕΠΙΔΡΑΣΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"ΤΗΛΕΜΕΤΑΦΟΡΑ"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"ΤΗΛΕΜΕΤΑΦΟΡΑ"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"ΑΝΟΙΓΜΑ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"ΣΥΛΛΟΓΗ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Δεν έχεις αναλάβει την αποστολή"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Γεμάτο απόθεμα εξοπλισμού"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Γεμάτο απόθεμα εξοπλισμού"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Γεμάτο απόθεμα αναλωσίμων"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Γεμάτο απόθεμα ειδών ανταλλαγής"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Ανεπαρκές απόθεμα: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Έλαβες: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Συνέλεξες: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Το αναλώσιμο επαναφορτίζεται"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Έχεις πεθάνει"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Μόνο σε Ασφαλή Ζώνη"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Δεν χρησιμοποιείται εδώ"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Χαμηλό επίπεδο (απαιτείται Επ-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Ακατάλληλη κλάση"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Απέκτησες: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Ξέφυγε"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"Το PvP απενεργοποιήθηκε για σένα."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"Το PvP ενεργοποιήθηκε για σένα."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"Το PvP δεν είναι διαθέσιμο στο ατομικό παιχνίδι"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Το PvP δεν είναι διαθέσιμο εδώ"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Δεν μπορείς να αλλάξεις τη ρύθμιση PvP στην αρένα"}

@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"已达上限"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"网络尚未初始化"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Keep the player-list placeholder for the first unavailable field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Keep the player-list placeholder for the second unavailable field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Keep the player-list placeholder for the third unavailable field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} 名玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"已取消静音： "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"已静音： "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"你不是队长"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"找不到玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"该玩家已加入队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"你尚未加入队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"你尚未加入队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"你不是队长"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"未选择玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"找不到玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"该玩家与你不在同一队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"你尚未加入队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"冷却中"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"刷新列表"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"将玩家静音 / 取消静音"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"邀请入队"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"移交队长"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"传送至队长"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"离开队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"大厅房主"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"延迟：{0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0}（PvE）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0}（PvP）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0}（社交）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0}（角色扮演）"}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"你尚未加入队伍"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"冷却中"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"当前位于地下城"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"找不到队长"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"你就是队长"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"已在同一个地图实例中"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"队长正在加载"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"需要完成引导任务"}

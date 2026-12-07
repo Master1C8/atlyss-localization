@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Távoli"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Lapfüles menü"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Névcímkék beállításai"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Megerősítés / ugrás"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Ugrás"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Támadás (nyomva tartva)\nKijelölés a felületen +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Felszerelésváltás\nKépességhely"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Nagyon közeli"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Közeli"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Távoli"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Nagyon távoli"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Kamera alaphelyzete"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Be- és kikapcsolás"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"1. gyorshely"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Küldetések fül"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Megjelenítési beállítások"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Játékon belüli felület beállításai"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Kamera Y-helyzete"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"A bontás gyorsbillentyűje (Ctrl + F12) játék közben is működjön"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Minitérkép elrejtése"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Hangbeállítások"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Képernyőmód"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Blokkolás"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Képernyőfelbontás"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"A kamera vízszintes helyzetét jelző induló számlálóérték."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"A látómező alapértéke fokban, számjegyekkel."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Analóg kar érzékelése"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Kamera távolítása\nTárgy gyorshelye"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Hang"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Képességpont-értesítőpanel elrejtése"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Textúraszűrés"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"4. képességhely"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Kitörés"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"A kamera simítását jelző induló számlálóérték."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Irányítási beállítások"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Csevegőablak beállításai"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"2. képességhely"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Blokkolás (nyomva tartva)\nKijelölés a felületen -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Kikapcsolva"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"2x többmintavételes élsimítás"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"4x többmintavételes élsimítás"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"8x többmintavételes élsimítás"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"5. képességhely"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Oldalazógomb nyomva tartása"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Pingjelző elrejtése <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Irányítás típusa"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"A kamera függőleges helyzetét jelző induló számlálóérték."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interakció\nKépességhely"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Mozgás\nFegyver elrakása (lenyomva)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Utófeldolgozás"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Kamera érzékenysége"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Bitmélység-csökkentő árnyaló bekapcsolása"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"A bűbájok ragyogásának kikapcsolása"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Visszatérés\nTárgy gyorshelye"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Egér és billentyűzet"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Célpont rögzítése"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Kameramozgás simítása"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Tulajdonságok fül"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Tulajdonságpont-értesítőpanel elrejtése"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"4. gyorshely"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Kamera irányítása"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"3. gyorshely"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Alkalmaz"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Zene hangereje"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Zene némítása"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Egérmutató képe"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Anizotrop szűrés"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Csevegőszöveg elhalványítása"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Le"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Képesség- vagy tárgyhely kiválasztása (nyomva tartva)\nMozgás a felületen"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Házigazda konzolja"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Játékértesítések szövegének elhalványítása"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Textúraminőség"}

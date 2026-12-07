@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Версия 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Вход в подземието (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Вход в подземието (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Хранилище за предмети"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Гея"}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock function-key shortcut."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Изпълнени задачи: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Изход от играта"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Раса"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Initial signed numeric readout."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Текст на резюмето"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Контраст на косата"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Количество"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Омагьосване на предмет"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Открит е контролер.\nИзбери вид управление."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Разделяне"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Prepopulated stock numeric value."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Неизразходвани точки"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Приемане на задача"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Дневник на задачите: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Прякор"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Контраст на допълнителния цвят"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Stock numeral in a separate field."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Премахване"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Парола за публичното лоби"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Описание на умението"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Име на картата"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Име на мястото на картата"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Имай предвид, че общуването в публични лобита може да протича различно във всяко лоби.\n\nКато домакин можеш да изгониш или да забраниш достъпа на свързаните играчи при нужда. Отвори „Конзола на домакина“ от менюто с Esc и избери свързан играч от списъка. Бутоните за изгонване и забрана за достъп са под списъка. Идентификаторите на връзките се показват до имената на героите в конзолата.\n\nМожеш и да заглушаваш други играчи. В играта отвори раздела „Играчи“ с [O] (клавиша по подразбиране), маркирай играч в списъка и натисни „Заглушаване“.\n\nПриятна игра!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Играчи"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Two-digit numerical preview."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Избор на играч"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Луудия"}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Публично"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"За приятели"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Частно"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Separate signed display readout with zero padding."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Присъединяване към групата"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Макс. здраве"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Почистване"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Нулиране на точките"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Separate prepopulated two-position counter."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Избери задача."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Налични точки"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Стойност"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Яркост на косата"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Макс. здраве"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Гръден кош"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Избор на герой"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Други"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Защита"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"00:00 ч."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Тяло"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Initial current and maximum count in this display."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Съобщение"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Можеш да промениш това и от менюто с настройки.\n*След потвърждение това съобщение няма да се показва отново."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Екипировка"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Описание на екипировката"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Сила"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Мощ на атаката"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Initial signed stat value shown with four digits."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Начална екипировка"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Промяна на облика"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Начално умение"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Заглушаване"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Няма налични задачи -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Показатели"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Предмет за задачата:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*След потвърждение този прозорец няма да се показва отново."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Прилагане на камък на могъществото (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Име на инстанцията"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Преобразуване на щетите: Сила"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Височина"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Stock starting single numeral on this widget."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Оттенък на тялото"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"Имаш покана за група от XXXX."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Fourth separately stored signed readout in this packet."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Въведи името на героя, за да потвърдиш."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Следваща >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Умения"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Име на предмета"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"В група"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Управление с контролер"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Потвърждаваш ли случайния избор на всичко?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Присъединяване"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Сравняване на екипировката [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Stock keyboard shortcut printed as a Latin key."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Разбрах"}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89886,["m_Text"]],"target":"Cài đặt bảng tên"}
+{"id":["asset","resources.assets",89887,["m_Text"]],"target":"Cài đặt bảng tên"}
+{"id":["asset","resources.assets",89893,["m_Text"]],"target":"Điểm tài nguyên (lv-0)"}
+{"id":["asset","resources.assets",89900,["m_Text"]],"target":"Xác nhận / Nhảy"}
+{"id":["asset","resources.assets",89901,["m_Text"]],"target":"Xác nhận / Nhảy"}
+{"id":["asset","resources.assets",89906,["m_Text"]],"target":"Nhảy"}
+{"id":["asset","resources.assets",89907,["m_Text"]],"target":"Nhảy"}
+{"id":["asset","resources.assets",89949,["m_Text"]],"target":"Đang chờ trưởng nhóm..."}
+{"id":["asset","resources.assets",89954,["m_Text"]],"target":"lv-1","retention":"Stock short level label and value."}
+{"id":["asset","resources.assets",89958,["m_Text"]],"target":"Tùy chọn A"}
+{"id":["asset","resources.assets",89977,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90001,["m_Text"]],"target":"Chí mạng phép"}
+{"id":["asset","resources.assets",90016,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","resources.assets",90019,["m_Text"]],"target":"Tấn công (giữ)\nChọn mục giao diện +"}
+{"id":["asset","resources.assets",90020,["m_Text"]],"target":"Tấn công (giữ)\nChọn mục giao diện +"}
+{"id":["asset","resources.assets",90045,["m_Text"]],"target":"Chỉnh sửa"}
+{"id":["asset","resources.assets",90051,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90052,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90082,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","resources.assets",90093,["m_text"]],"target":"Tên phân khu"}
+{"id":["asset","resources.assets",90137,["m_Text"]],"target":"Đuôi"}
+{"id":["asset","resources.assets",90144,["m_Text"]],"target":"0 / 99","retention":"Stock current and maximum counter values."}
+{"id":["asset","resources.assets",90145,["m_Text"]],"target":"Hủy"}
+{"id":["asset","resources.assets",90148,["m_Text"]],"target":"Đổi bộ trang bị\nÔ kỹ năng"}
+{"id":["asset","resources.assets",90149,["m_Text"]],"target":"Đổi bộ trang bị\nÔ kỹ năng"}
+{"id":["asset","resources.assets",90152,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90157,["m_Text"]],"target":"5","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90158,["m_Text"]],"target":"Mục tiêu nhiệm vụ:"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",0,"m_Text"]],"target":"Rất gần"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",1,"m_Text"]],"target":"Gần"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",2,"m_Text"]],"target":"Xa"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",3,"m_Text"]],"target":"Rất xa"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",0,"m_Text"]],"target":"Rất gần"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",1,"m_Text"]],"target":"Gần"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",2,"m_Text"]],"target":"Xa"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",3,"m_Text"]],"target":"Rất xa"}
+{"id":["asset","resources.assets",90180,["m_Text"]],"target":"22","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90196,["m_Text"]],"target":"Cài đặt hiển thị camera"}
+{"id":["asset","resources.assets",90202,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90207,["m_Text"]],"target":"Độ sáng"}
+{"id":["asset","resources.assets",90232,["m_Text"]],"target":"Đặt lại camera"}
+{"id":["asset","resources.assets",90233,["m_Text"]],"target":"Đặt lại camera"}
+{"id":["asset","resources.assets",90235,["m_Text"]],"target":"II","retention":"Roman numeral identifying this rank."}
+{"id":["asset","resources.assets",90273,["m_Text"]],"target":"Độ sáng các mục khác"}
+{"id":["asset","resources.assets",90279,["m_Text"]],"target":"Bật / tắt"}
+{"id":["asset","resources.assets",90280,["m_Text"]],"target":"Bật / tắt"}
+{"id":["asset","resources.assets",90294,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90301,["m_Text"]],"target":"Cất / Rút vũ khí"}
+{"id":["asset","resources.assets",90327,["m_Text"]],"target":"Ô nhanh 1"}
+{"id":["asset","resources.assets",90328,["m_Text"]],"target":"Ô nhanh 1"}
+{"id":["asset","resources.assets",90361,["m_Text"]],"target":"Cài đặt trợ năng"}
+{"id":["asset","resources.assets",90363,["m_Text"]],"target":"/","retention":"Separator between the adjacent values."}
+{"id":["asset","resources.assets",90370,["m_Text"]],"target":"Đang chờ trưởng nhóm..."}
+{"id":["asset","resources.assets",90392,["m_Text"]],"target":"Cài đặt khung chat"}
+{"id":["asset","resources.assets",90410,["m_Text"]],"target":"(0)","retention":"Stock bracketed count."}
+{"id":["asset","resources.assets",90436,["m_Text"]],"target":"Tắt âm ứng dụng"}
+{"id":["asset","resources.assets",90437,["m_text"]],"target":"Thông báo hệ thống"}
+{"id":["asset","resources.assets",90464,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90465,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90473,["m_Text"]],"target":"Nhãn thông tin sát thương / chỉ số cơ bản"}
+{"id":["asset","resources.assets",90526,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90528,["m_Text"]],"target":"Phù phép vật phẩm"}
+{"id":["asset","resources.assets",90546,["m_Text"]],"target":"Thẻ Nhiệm vụ"}
+{"id":["asset","resources.assets",90547,["m_Text"]],"target":"Thẻ Nhiệm vụ"}
+{"id":["asset","resources.assets",90562,["m_Text"]],"target":"Phòng ATLYSS"}
+{"id":["asset","resources.assets",90563,["m_Text"]],"target":"Sắc tóc"}
+{"id":["asset","resources.assets",90569,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90591,["m_Text"]],"target":"Tên lớp nhân vật"}
+{"id":["asset","resources.assets",90595,["m_Text"]],"target":"Mục tiêu nhiệm vụ:"}
+{"id":["asset","resources.assets",90602,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90618,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","resources.assets",90621,["m_Text"]],"target":"Cài đặt hiển thị"}
+{"id":["asset","resources.assets",90622,["m_Text"]],"target":"Cài đặt hiển thị"}
+{"id":["asset","resources.assets",90640,["m_Text"]],"target":"*Phòng công khai sẽ xuất hiện trong danh sách để ai cũng có thể tham gia."}
+{"id":["asset","resources.assets",90652,["m_Text"]],"target":"Cài đặt giao diện trong game"}
+{"id":["asset","resources.assets",90653,["m_Text"]],"target":"Cài đặt giao diện trong game"}
+{"id":["asset","resources.assets",90660,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90674,["m_Text"]],"target":"Bật hiệu ứng méo hình dưới nước"}
+{"id":["asset","resources.assets",90696,["m_Text"]],"target":"0 tiền"}
+{"id":["asset","resources.assets",90698,["m_Text"]],"target":"Tắt hiệu ứng nảy ở các bộ phận nhạy cảm"}
+{"id":["asset","resources.assets",90703,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90715,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","resources.assets",90723,["m_Text"]],"target":"Vị trí Y của camera"}
+{"id":["asset","resources.assets",90724,["m_Text"]],"target":"Vị trí Y của camera"}
+{"id":["asset","resources.assets",90732,["m_Text"]],"target":"Đóng phòng (20 giây)"}
+{"id":["asset","resources.assets",90737,["m_Text"]],"target":"Quay lại"}
+{"id":["asset","resources.assets",90766,["m_Text"]],"target":"Áp dụng"}
+{"id":["asset","resources.assets",90775,["m_Text"]],"target":"Cấp yêu cầu"}
+{"id":["asset","resources.assets",90777,["m_Text"]],"target":"V","retention":"Roman numeral identifying this rank."}
+{"id":["asset","resources.assets",90786,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","resources.assets",90836,["m_Text"]],"target":"Giữ phím tắt ngắt kết nối (Ctrl + F12) trong game"}
+{"id":["asset","resources.assets",90837,["m_Text"]],"target":"Giữ phím tắt ngắt kết nối (Ctrl + F12) trong game"}
+{"id":["asset","resources.assets",90843,["m_Text"]],"target":"Hủy / Lướt\nÔ kỹ năng"}
+{"id":["asset","resources.assets",90870,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","resources.assets",90894,["m_Text"]],"target":"Độ bão hòa các mục khác"}

@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Recherche..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Aucune personne trouvée."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Emplacement vide"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Niv. {0} · {1} · {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Niv. {0} · {1} · {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Niv. {0} · {1} · {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0} min"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0} s"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Transmogrification possible)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Transmogrification impossible)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Objet non valide"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Inventaire plein"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Impossible de mettre en réserve"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Réserve pleine"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"GRATUIT"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Compétence passive"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Compétence active"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Compétence de soutien"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Coût en points : {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Compétence inconnue"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Compétence liée à l’âme"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Compétence passive"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Impossible d’harmoniser ici"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(niv. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(niv. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Original placeholder while Who entry data is pending."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Hôte"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Exact latency format, with its original unit and placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Page ( {0} / 15 )","retention":"French page label with preserved pagination and placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Solo"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Rejoindre une partie"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Héberger une partie (publique)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Héberger une partie (amis)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Héberger une partie (privée)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Connexion au salon"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"Fichier {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Créer un personnage"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Choisir un personnage"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Saisis le nom exact du personnage à supprimer."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Recherche de salon annulée."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Paramètres sauvegardés..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Appuie sur une touche"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Sans raccourci"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Stock refresh-rate unit with its leading separator."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Stock aggregate price and currency join."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Comparer l’équipement ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Comparer l’équipement "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Niv. {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Classe : "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Durée : <color=yellow>{0} s.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>À l’équipement : "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>À l’équipement : "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>À l’équipement : augmente la puissance de l’effet de {0} de {1}%.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>À l’équipement : prolonge l’effet de {0} de {1} s.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>À l’équipement : "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Casque (armure)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Plastron (armure)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Jambières (armure)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Cape (armure)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Accessoire (armure)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Équipement mystère"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Inconnu]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Stock mystery equipment glyphs."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Impossible de savoir ce que c’est avant de l’acheter."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} (arme : {1})"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Attribut de dégâts transmuté : {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> Dégâts {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Dégâts de base</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> Dégâts {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Bouclier (main secondaire)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Stock aggregate item price and currency join."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} l’unité)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Objet mystère"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Inconnu]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Impossible de savoir ce que c’est avant de l’acheter."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Original opening tag for the following consumable effect."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"Rend {0} PV."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"Rend {0} PM."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"Rend {0} pts d’endurance."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Confère {0} XP à l’utilisation."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Stock brackets and original dynamic value."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Consommable"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Objet d’échange"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Compétence passive"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Compétence active"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Compétence de soutien"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Compétence : {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} PM"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} PV"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} pts d’endurance"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Stock quantity and required item join."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Incantation instantanée"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"Incantation : {0} s"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"Recharge : {0} s"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>L’effet disparaît à l’impact.</color>"}

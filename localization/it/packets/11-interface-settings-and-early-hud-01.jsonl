@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Lontano"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Menu a schede"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Annulla"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Impostazioni etichette dei nomi"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Conferma / Salta"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Salto"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Attacca (tieni premuto)\nSelezione UI +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Cambia set\nSlot abilità"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Molto vicino"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Vicino"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Lontano"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Molto lontano"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Ripristina visuale"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Attiva / Disattiva"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Slot rapido 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Scheda Missioni"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Impostazioni schermo"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Interfaccia di gioco"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Posizione verticale della visuale"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Mantieni attiva in gioco la scorciatoia di disconnessione (Ctrl + F12)"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Nascondi minimappa"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Impostazioni audio"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Modalità schermo"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Guardia"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Risoluzione dello schermo"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Stock numeric default for the horizontal camera counter."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Stock numeric field-of-view default in degrees."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Rileva lo stick analogico"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Allontana visuale\nSlot rapido oggetto"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Suono"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Nascondi avviso punti abilità"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Filtro delle texture"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Slot abilità 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Scatto"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Stock numeric camera smoothing counter default."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Impostazioni comandi"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Impostazioni della chat"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Slot abilità 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Alza la guardia (tieni premuto)\nSelezione UI -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Disattivato"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"Multicampionamento 2x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"Multicampionamento 4x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"Multicampionamento 8x"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Slot abilità 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Tieni premuto il tasto di movimento laterale"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Nascondi indicatore di latenza <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Tipo di comandi"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Stock numeric default for the vertical camera counter."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interagisci\nSlot abilità"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Movimento\nRinfodera arma (premi)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Post-elaborazione"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Sensibilità della visuale"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Attiva shader Bitcrush"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Disattiva il bagliore dell’incantamento"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Richiamo\nSlot rapido oggetto"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Mouse e tastiera"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Aggancia bersaglio"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Movimento fluido della visuale"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Scheda Statistiche"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Nascondi avviso punti attributo"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Slot rapido 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Controllo visuale"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Slot rapido 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Applica"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Volume della musica"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Disattiva musica"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Aspetto del cursore"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Filtro anisotropico"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Sfuma il testo della chat"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Giù"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Seleziona slot abilità / oggetto (tieni premuto)\nNavigazione UI"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Console dell’host"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Sfuma i messaggi di gioco"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Qualità delle texture"}

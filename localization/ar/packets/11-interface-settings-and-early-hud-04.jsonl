@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Initial attack value."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"اسم المهارة"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"تشبّع التفاصيل"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Initial stamina slot count in this prefab."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"السطوع"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"رجوع"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Atlyss Lobby","retention":"This Text component mirrors the editable stock lobby value through InputField m_TextComponent."}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Initial skill point notification count."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"سطوع التفاصيل"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Initial mana slot count in this prefab."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"السطوع"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"رجوع"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"بعيد"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Initial player level shown here."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Initial value of this copy of the mana slot."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"رجوع"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Initial magic power value."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Initial skill point balance."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Initial mana count in this alternate slot."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Initial current level value in this panel."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"أسفل"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"الذيل"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Initial attribute point count."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"التحكّم بالكاميرا"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"اسم المهارة"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Initial count in this stamina slot."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Zero party quests at initialization with its delimiters."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Initial count in this health item slot."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Initial water resistance value."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Initial dexterity value."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Initial quantity in this alternate health item slot."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"السطوع"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"رجوع"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Initial value in this copy of the health slot."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Initial current mana value."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Initial ammunition quantity in this slot."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Initial critical value."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Initial defense value."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Initial attribute point notification count."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Initial value of this alternate ammunition slot."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Initial fire resistance value."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Initial quantity in this copy of the ammunition slot."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Initial movement speed value."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Initial mana counter value."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Initial magic defense value."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Initial maximum mana display value."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Initial maximum stamina display value."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Initial earth resistance value."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Initial strength value."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Initial stamina counter value."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Initial bracketed quest count for this party component."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"اسم المهارة"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Initial mind value."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Initial experience value."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Initial ammunition count in this action slot."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Initial maximum health value."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral on this secondary layout control."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Initial stamina count in this layout."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Initial stamina count in this additional layout."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"السطوع"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Initial current health value."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Initial health item count in this layout."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Initial quantity in this stamina item slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Initial local health counter value."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Initial target level value."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Initial player level in this HUD label."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"رجوع"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Initial mana item count in this layout."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"وحدة تحكّم المضيف"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Initial test display value for the dungeon key count."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Initial level counter value."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Stock player level in this copy of the label."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Initial evasion value."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Initial shadow resistance value."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Initial mana action slot count in this layout."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Roman numeral that distinguishes the alternate loadout."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"إخفاء لوحة إشعار نقاط المهارة"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Stock initial player level in this prefab."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"بعيد"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"بعيد"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Initial zero value for this prefab party quest counter."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Initial range display in this prefab."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"تشبّع التفاصيل"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"قائمة التبويبات"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"قائمة التبويبات"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"إلغاء"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"إلغاء"}

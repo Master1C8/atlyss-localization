@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"環境音量\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"顯示"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"垂直同步"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"停用怪物肢解效果"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"取消／衝刺\n技能欄"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"停用內衣"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"收起／拔出武器"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"顯示動作欄冷卻計時"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"（擔任房主時）允許 Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"回返"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"技能欄 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"技能欄 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"操作"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"游標設定"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"移動"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"硬體游標模式"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"技能欄 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"高"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"中"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"低"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"極低"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"選項 A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"隱藏影格率指示器 <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"移動中攻擊時側移"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"語音音量\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"雙線性（平滑）"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"快捷欄 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"子場景名稱"}
+{"id":["asset","level1",15979,["m_text"]],"target":"遊戲訊息"}
+{"id":["asset","level1",15980,["m_text"]],"target":"靈魂綁定技能"}
+{"id":["asset","level1",15981,["m_text"]],"target":"聊天視窗"}
+{"id":["asset","level1",15982,["m_text"]],"target":"觸發訊息"}
+{"id":["asset","level1",15983,["m_text"]],"target":"技能名稱"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"其他部位亮度"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Numeric range preview zero."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"資源點（lv-0）"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"返回"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"正在等待隊長……"}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock level shorthand lv-1 shown in the profession counter."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"魔法暴擊"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"調整"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"尾巴"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Experience counter retains the numeric numerator and denominator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Numeric connected-peer counter preview."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"任務目標："}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Numeric player-level counter preview."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"亮度"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral II labels this position in the panel."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"下身"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Slash divides current and maximum values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Parenthesized numeric party quest count."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"傷害／基礎屬性資訊標籤"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric nature-resistance counter."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"為物品附魔"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"其他部位飽和度"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss 房間"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"髮色色相"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Numeric health action-slot counter."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"職業名稱"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Numeric current player-level value."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*公開房間會列在清單上，任何人都可加入。"}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Numeric ammunition action-slot counter."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 貨幣"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"關閉主機（20 秒）"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"套用"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"等級需求"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral V labels this position in the panel."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Numeric health value in this action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Numeric ammunition value in this action slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"職業名稱"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Numeric vitality counter preview."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric magic-critical counter preview."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"技能名稱"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"取消"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric maximum mana value."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"套用"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count preview."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"取消"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"返回"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"亮度"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric holy-resistance counter."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric mana action-slot counter."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"主機控制台"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"調整"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Numeric item count preview."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Slash divides current and maximum values."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric player-level counter default."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Numeric stamina action-slot counter."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count default."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric maximum health preview."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"髮色色相"}

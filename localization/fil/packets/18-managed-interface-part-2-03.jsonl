@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Walang nakitang lobby."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Hindi nagawa ang lobby - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Nasa laro ka ngayon. Bumalik sa Pangunahing Menu para makasali sa lobby."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Nakapila ang pagsali sa lobby... Pumili ng tauhan para sumali!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Nakakonekta na! (CTRL + F12 para Kanselahin)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Nakakonekta na! (Pindutang Bumalik para Kanselahin)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Hindi makasali - Wala na ang lobby."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Hindi makasali - Puno ang lobby."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Hindi makasali - Nagkaroon ng di-inaasahang error."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Hindi makasali - Tinanggihan."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Hindi makasali - Masyado nang maraming pagtatangkang sumali."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Naputol ang koneksiyon."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"AFK ka na ngayon."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Hindi ka na AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" ang nag-imbita sa iyo sa isang pangkat."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Established role marker preceding the player name with its join space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Established AFK status marker appended after the nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Antas-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Antas-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Patay Ka"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Magagamit Muli Mamaya"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Walang Kasanayan"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Magagamit Muli Mamaya"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Kulang ang Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Kulang ang Tibay"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Pumalpak"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Puno ang Buhay"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Puno ang Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Puno ang Tibay"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Kulang ang Dami ng Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Kulang ang Dami ng Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Walang Suot na Kalasag"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Hindi Magamit ang Kalasag"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Hindi Magamit ang Kalasag"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Aktibo Na ang Epekto"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Hindi Magagamit Dito ang Pagbalik"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Naputol"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Patay Ka"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Hindi Pa Handa"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Hapo"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"May Ginagawa Pa"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Inalisan ng Sandata"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Puno na ang Imbentaryo ng Kagamitan"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"May Ginagawa Pa"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Inalisan ng Sandata"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Hinubad ang "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Kulang ang mga Bato ng Ilusyon"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Hinubad ang "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Isinuot ang "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"HILAHIN ANG PISI"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"KANSELAHIN"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"BUHAYIN"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"MAKIPAG-UGNAYAN"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"MAKIPAG-UGNAYAN"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"HAWAKAN"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"MAKIPAG-UGNAYAN"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"MAG-TELEPORT"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"MAG-TELEPORT"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"BUKSAN"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"PULUTIN"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Wala sa Iyo ang Misyong Ito"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Puno na ang Imbentaryo ng Kagamitan"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Puno na ang Imbentaryo ng Kagamitan"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Puno na ang Imbentaryo ng mga Nauubos na Bagay"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Puno na ang Imbentaryo ng mga Bagay na Pampalit"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Kulang ang "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Nakuha mo: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Pinulot ang {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Magagamit Muli ang Nauubos na Bagay Mamaya"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Patay Ka"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Sa Ligtas na Lugar Lang"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Hindi magagamit dito"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Mababang Antas (Kailangan: Antas-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Maling Klase"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Nakakuha ng "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Nakatakas"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"Inalis ang marka mo para sa PvP."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"Minarkahan ka para sa PvP."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"Walang PvP sa Solong Paglalaro"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Bawal ang PvP Dito"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Hindi Mababago ang Marka ng PvP sa Arena"}

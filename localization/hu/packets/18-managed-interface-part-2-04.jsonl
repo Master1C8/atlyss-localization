@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"A küldetésnapló megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Ez a küldetés már folyamatban van"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"A küldetéshez nincs elég hely a leltárban"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Küldetéstárgy átvéve: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Küldetés elfogadva: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"A felszerelésleltár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"A fogyóeszközök leltára megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"A csereáruk leltára megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Feladott küldetés: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Nem vagy csapatban"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Nem te vezeted a csapatot"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Quest tracker uses the item, current count and required count in the same order."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Leadva: {0} db {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" teljesítve!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Küldetés megosztása: "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" → "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"A képességpontjaid visszaállítva."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Már választottál kasztot"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Ezt a kasztot még nem választhatod: {0}. Szükséges szint: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Itt nem választhatsz kasztot"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Már választottál alkasztot"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Szükséges kaszt: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Szükséges kaszt – "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Szükséges szint – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Itt nem választhatsz kasztot"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Képességpontokat szereztél. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Aktivált képesség: "}

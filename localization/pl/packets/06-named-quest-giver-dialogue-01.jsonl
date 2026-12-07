@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Wygląda na to, że mamy świeżą krew."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jeśli chcesz nabrać krzepy i poznać drogi męstwa, porozmawiaj ze mną."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Jeśli masz coś do powiedzenia, mów teraz."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Chcę się dowiedzieć..."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Mów, z czym przychodzisz. Szybko."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Jest wiele do zrobienia."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Mów."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Chcę się dowiedzieć..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Tak?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mam odpowiedź."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Żadne pytanie nie pozostanie bez odpowiedzi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Słucham."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Właściwie..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Kim jesteś?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Kim jest Wojownik?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Parowanie?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Odporności?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Jestem Enok, strażnik-wojownik. Jestem zaciekłością światła. Ciemności zgotuję piekło."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Chyba dopiero poznajesz ten świat. Zjawiasz się późno, gdy zepsucie już go toczy."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Moja moc daje siłę i witalność duszom, które chcą dowieść swej wartości."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Czuję w tobie iskrę determinacji. Ulegniesz strachowi, poniesiesz porażkę."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Jeszcze jedno..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Zagubiona dusza może rozbudzić w sobie zaciekłość Wojownika, gdy dowiedzie, że ma dość siły."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Wojownik rozdziera ciało wrogów. Z upływem krwi uchodzą z nich siły."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Wojownik może zdziesiątkować wrogów wokół siebie, czy to tupnięciem z bliska, czy zabójczym ciosem z oddali."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Opanowanie sztuki walki wymaga najwyższego skupienia."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Jeśli masz do tego smykałkę, wróć do mnie. Mogę cię nauczyć."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Rozumiem. W każdym razie..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Jest sprawa, którą trzeba się zająć."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Zobaczmy, czy podołasz."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Dziś dobry dzień na rozlew krwi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Czas zebrać siły."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jeszcze coś..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Parowanie ciosów to podstawa walki wręcz."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Żeby sparować cios, zablokuj tuż przed tym, jak wróg wyprowadzi atak."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Udane parowanie nie zużyje wytrzymałości."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Zadziała to jednak tylko przy przeciwnikach o sile zbliżonej do twojej."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Jeśli podczas walki okaże się, że przeciwnik jest znacznie silniejszy od ciebie,"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"zabraknie ci sił i szybko stracisz wytrzymałość."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Uważnie obserwuj wrogów. Z dobrą strategią nic ci nie zrobią."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Jeszcze coś..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"W walce musisz zwracać uwagę na odporności i podatność na żywioły."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Wiele potworów w tym świecie jest związanych z różnymi żywiołami."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Czasem potwory mogą zmienić żywioł, z którym są związane."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Jakimkolwiek żywiołem władają, inny będzie ich słabym punktem."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Ogień ustępuje wodzie, a woda naturze i ziemi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Ziemia ustępuje naturze, a natura ogniowi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Świętość i cień są wobec siebie zarazem silne i podatne."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Zapamiętanie tego chwilę zajmie. Wiem, że zdołasz się do tego przyzwyczaić."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Zgoda."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Niech poleje się krew."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"Nadeszła pora."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Coraz lepiej radzisz sobie z tymi zadaniami, zagubiona duszo."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"Dobra robota, zagubiona duszo."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"Polowanie zakończone."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"Dobrze rozegrane."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"No, no! Fajnie zobaczyć nową twarz w tych stronach!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hejka! Chyba cię tu jeszcze nie widziałam."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Hej, kotku, wchodź śmiało!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"Miło, że zagląda tu ktoś nowy!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jestem Sally! Witaj w moim sklepie!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Mam trochę towaru na sprzedaż, ale też skupuję! Jak wpadnie ci w ręce coś błyszczącego, przynieś do mnie!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Po całej krainie działa też mnóstwo osób z mojego fachu! Jak na nie trafisz, powiedz, że to ja cię przysyłam."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Daj znać, jak mogę ci w czymś pomóc!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Jasne, dzięki!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Zobaczę, co masz."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Pewnie, kotku!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"A niech mnie! Ale miło cię widzieć!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"A niech mnie! Ale miło cię widzieć!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hejka! W czym mogę pomóc?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Co mogę dla ciebie zrobić?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic..."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Co to za stworzenie?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Chcę pohandlować!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"O, tak, pewnie! Co tam na drogę? Kupujesz, sprzedajesz?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"O, tak, pewnie! Co tam na drogę? Kupujesz, sprzedajesz?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mam towar, którego ci trzeba!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"W handlu nie ma nudnych dni!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"O? Masz dla mnie coś błyszczącego?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Jak będziesz mieć coś na wymianę, wpadnij znowu!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Jak będziesz mieć coś na wymianę, wpadnij znowu!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Jak zawsze miło! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Trzymaj się, kotku!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Będę tu od zmierzchu do świtu!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Uważaj na siebie, jasne?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"A, to mój mimik, Spike! Nie ugryzie."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"To przyjazny zwierzak, choć potrafi dać w kość! Bez niego nic nie byłoby takie samo."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Wiesz, Spike może przechować twoje rzeczy, jak masz ich za dużo. Fajnie, co?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Akurat chyba coś się znajdzie!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Chyba mam coś dla ciebie!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Parę spraw jest do załatwienia!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do widzenia."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Pohandlujmy!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Wielkie dzięki!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"Interesy z tobą to sama przyjemność!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Coś jeszcze, kotku?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"No, proszę!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"Ale się błyszczy!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"Niezły interes!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Dobijamy targu!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Wybacz, kotku, tutaj za wiele to nie jest warte."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Nie mogę tego wziąć. Może poszukaj kogoś, kto zechce."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"To tutaj niewiele warte."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Hmm, obawiam się, że przy tej wymianie ci nie pomogę."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"Widzę, że chcesz doprowadzić sprawę do końca!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Daj im popalić!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Dobry interes!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"No, niech mnie! Ale dobrze ci poszło!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Ale po cichutku!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Kolejne zadanie z głowy. Skreślamy z listy!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"Wracasz w jednym kawałku, kotku! I to mi się podoba!"}

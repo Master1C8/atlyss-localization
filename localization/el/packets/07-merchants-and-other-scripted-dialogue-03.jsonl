@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Χμ; Α, γεια. Τι τρέχει;"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Είμαι η Βίβιαν, μαθήτρια της Άντζελας."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ειδικότητά μου είναι η γήτευση όπλων και πανοπλιών."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Αν έχεις λεφτά, μάλλον μπορώ να βοηθήσω. Ζήτα το με τρόπο."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Λοιπόοον... τι λες; Σε ενδιαφέρουν οι υπηρεσίες μου;"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Ίσως αργότερα."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Και βέβαια!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Χμ, ναι;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ναι; Τι τρέχει;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Εμ, θες να γητέψω τίποτα;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ε! Μη με τρομάζεις έτσι. Έλεος."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ήθελα να ρωτήσω κάτι..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Γήτεψε τα πράγματά μου!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Εντάξει, ελπίζω να έχεις τα λεφτά."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Οι υπηρεσίες μου δεν είναι φτηνές, οπότε σκέψου το καλά."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Χμ; Α, σωστά, γίνεται κι αυτό."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Ελπίζω να είναι κάτι καινούργιο για γήτευση..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Εντάααξει, πάμε."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Εμ, ναι;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Όχι χαζές ερωτήσεις, παρακαλώ..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Για τη γήτευση πρόκειται;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Εντάξει, σ' ακούω."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Είσαι χαριτωμένη!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Οπότε είσαι μαθήτρια;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Γήτευση;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Κλιμάκωση Όπλου;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Λοιπόν, να πώς δουλεύει η γήτευση."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Μου δίνεις ένα κομμάτι εξοπλισμού. Κάνει είτε όπλο είτε πανοπλία."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Θα σου κοστίσει Κορώνες, ανάλογα με τον εξοπλισμό. Για να γητέψω σπάνια αντικείμενα, θέλω και Είδη Ανταλλαγής."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Κοίτα μόνο να μην ανήκει στην κατηγορία των Εξωτικών. Αυτά δεν μπορώ να τα γητέψω."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Η γήτευση είναι λεπτή δουλειά και σχεδόν αποκλείεται να διαλέξεις ποια γήτευση θα σου τύχει."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Γι' αυτό και κάθε φορά θα παίρνεις μια τυχαία γήτευση."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Ελπίζω να τα κατάλαβες όλα αυτά. Προτιμώ να μην τα ξαναλέω απ' την αρχή."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Ευχαριστώ, τα λέμε!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Θέλω να γητέψω κάτι."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Ουφ, βούλωσ' το..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Ναι, αυτό δεν είναι ερώτηση."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Σίγουρα; Μπορεί να λες άλλα άμα σου χώσω καμιά κλοτσιά στη μούρη."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Ξέρεις, μερικά πράγματα καλύτερα να μένουν ανείπωτα."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Κράτα το για πάρτη σου."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Ναι, είμαι μαθήτρια της Άντζελας. Σπουδάζω κοντά της ως μύστρια."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Εγώ τράβηξα άλλο δρόμο και ασχολήθηκα περισσότερο με τη γήτευση παρά με την επιθετική μαγεία."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Είναι πιο χαλαρά, μου φαίνεται. Βγάζει και καλά λεφτά, όταν πάνε καλά τα πράγματα, τουλάχιστον."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Σέβομαι την Άντζελα. Αν δεν ήταν εκείνη, δεν θα ήμουν εδώ. Να τη σέβεσαι κι εσύ."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Λοιπόν. Αν βάλεις στη θέση γήτευσης ένα όπλο που μπορείς να εξοπλίσεις, μπορείς να αλλάξεις το χαρακτηριστικό που καθορίζει την κλιμάκωση της ζημιάς του."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Ανάλογα με την αλλαγή που θες, θα χρειαστείς κάποιους λίθους."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Για τη Δύναμη θες Λίθους της Ισχύος."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Για την Επιδεξιότητα θες Λίθους της Ευκινησίας."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Τέλος, για τον Νου θες Λίθους της Ροής. Το 'πιασες; Τέλος πάντων..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Αν το όπλο έχει από τη φύση του την κλιμάκωση που θες, δεν θα σου κοστίσει λίθους. Ωραίο, ε;"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Μπορείς να βρεις τους λίθους στον κόσμο, αλλά τους πουλάνε και έμποροι."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Οι λίθοι είναι ακριβοί, οπότε δεν θα σου φορτώσω κι άλλη χρέωση. Ε, λοιπόν... παρακαλώ."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Πόσες φορές θα το κάνουμε ακόμα αυτό;"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Ό,τι σου τύχει."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Δεν φαίνεται και τόσο άσχημο, υποθέτω."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Ζαριά είναι, που λένε."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Χμ, δεν περίμενα να βγει έτσι."}

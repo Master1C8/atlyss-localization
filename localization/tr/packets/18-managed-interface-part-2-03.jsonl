@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Lobi bulunamadı."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Lobi oluşturulamadı - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Şu anda oyundasın. Lobiye katılmak için Ana Menüye dön."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Lobi sıraya alındı... Katılmak için bir karakter seç!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Bağlantı başarılı! (CTRL + F12 ile iptal)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Bağlantı başarılı! (Back Button ile iptal)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Katılınamıyor - Lobi artık yok."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Katılınamıyor - Lobi dolu."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Katılınamıyor - Beklenmeyen hata."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Katılınamıyor - İstek reddedildi."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Katılınamıyor - Çok fazla katılma girişimi."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Bağlantı kesildi."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Artık AFK durumundasın."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Artık AFK değilsin."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" seni bir gruba davet etti."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Agreed fixed host marker immediately before a player-generated display name."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Standard AFK badge and required leading separator."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Sv-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Sv-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Ölüsün"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Bekleme süresi dolmadı"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Beceri yok"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Bekleme süresi dolmadı"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Yeterli mana yok"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Yeterli dayanıklılık yok"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Beceri tutmadı"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Can dolu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mana dolu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Dayanıklılık dolu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Yeterli eşya yok"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Yeterli eşya yok"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Kalkan kuşanılmamış"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Kalkan kullanılamıyor"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Kalkan kullanılamıyor"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Durum zaten etkin"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Buradan Sığınağa dönülemez"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Kesintiye uğradı"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Ölüsün"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Hazır değil"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Yorgun"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Meşgul"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Silahsız bırakıldın"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Teçhizat envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Meşgul"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Silahsız bırakıldın"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Çıkarıldı: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Yeterli İllüzyon Taşı yok"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Çıkarıldı: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Kuşanıldı: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"MAKARAYI SAR"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"İPTAL"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"DİRİLT"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"ETKİLEŞİME GİR"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"ETKİLEŞİME GİR"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"BASILI TUT"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"ETKİLEŞİME GİR"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"IŞINLAN"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"IŞINLAN"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"AÇ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"AL"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Görev alınmamış"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Teçhizat envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Teçhizat envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Tüketilebilir eşya envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Takas eşyası envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Yetersiz: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Alındı: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Alındı: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Tüketilebilir eşyanın bekleme süresi dolmadı"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Ölüsün"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Yalnızca Güvenli Bölgede"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Burada kullanılamaz"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Seviye düşük (Gerekli: Sv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Sınıf uygun değil"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Alındı: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Kaçtı"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP işareti kaldırıldı."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP işareti eklendi."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"Tek Oyunculu modda PvP yapılamaz"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Burada PvP yapılamaz"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Arenada PvP ayarı değiştirilemez"}

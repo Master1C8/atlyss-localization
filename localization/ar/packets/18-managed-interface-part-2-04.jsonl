@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"سجل المهام ممتلئ"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"هذه المهمة جارية بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"لا يمكن قبول المهمة لأن الحقيبة ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"تم استرداد غرض لهدف المهمة: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"تم قبول المهمة: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"حقيبة العتاد ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"حقيبة المستهلكات ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"امتلأت حقيبة «أغراض للمبادلة»"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"تم التخلي عن المهمة: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"لا توجد مجموعة حالية"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"يقتصر هذا الإجراء على قائد المجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Quest objective display format contains only parameter slots and structural punctuation."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"تم تسليم x{0} من {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" — اكتملت المهمة!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"تجري مشاركة "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" مع "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"أُعيد ضبط نقاط المهارة."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"اختيرت فئة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"لا يمكن الترقّي إلى {0}. المستوى المطلوب: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"لا يمكن تعيين الفئة هنا"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"اختيرت فئة فرعية بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"الفئة المطلوبة: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"الفئة المطلوبة - "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"المستوى المطلوب - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"لا يمكن تعيين الفئة هنا"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"تم اكتساب نقاط مهارة. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"أُلقيت المهارة: "}

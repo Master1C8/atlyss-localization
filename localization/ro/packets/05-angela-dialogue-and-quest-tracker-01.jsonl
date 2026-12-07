@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Cartea Misticului"}
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citită"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Stăpânirii Minții"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Curis"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Crângul Semilunii"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"curățat (niv. 15–20)"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sigiliul Crângului Semilunii"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"acordat"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Crângul Semilunii"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"curățat (niv. 20–25)"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Crya"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sigiliul aripii de vest"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"acordat"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Sigiliul aripii de est"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"acordat"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Stăpânirii Forței"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Cartea Războinicului"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citită"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Provocare"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Ammagon","retention":"Numele propriu al soldatului căutat se păstrează conform glosarului."}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"găsit"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Lovituri în rafală"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Cartea Tâlharului"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citită"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Stăpânirii Dexterității"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Adrenalină"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sulul Lovitură țintită"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"citit"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Catacombele"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"curățate (niv. 12–18)"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Catacombele"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"curățate (niv. 6–12)"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Portalul lumii"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"descoperit"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Prăvălia"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"descoperită"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_prefix"]],"target":"Poarta"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_suffix"]],"target":"descoperită"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_prefix"]],"target":"Cazarma"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_suffix"]],"target":"descoperită"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sigiliul"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"acordat"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vai de mine!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"O!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Vai!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ce ușurare să văd că a dat roade chemarea mea... Eram aproape sigură că sufletul tău s-ar fi pierdut."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Sunt Angela Flux, străjera mistică a Sanctuarului."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Îmi închipui că ai câteva întrebări..."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Dar mai întâi, hai să te ajut să te orientezi, bine?"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe curând!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hmm?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hmm?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Da?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"O?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lasă..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Aș vrea să știu..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Ai vreo misiune pentru mine?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Ei bine... Hai să vedem cu ce te-ai putea ocupa, da?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ei bine... Hai să vedem cu ce te-ai putea ocupa, da?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Hm, ei bine... Să vedem..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Lumii ăsteia i-ar prinde bine un strop de puritate, nu crezi?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe curând!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Încă ceva..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Tot ce știu îți stă la îndemână. Cu ce te pot ajuta?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Păi, de fapt..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ce sunt misticii?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Unde ne aflăm?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Cine ești?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Chemarea?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Suntem în Sanctuar, ultimul bastion al păcii în lumea asta pângărită..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Câtă vreme sunt aici, nicio făptură a răului nu poate intra. Soarta mi-a dat să rămân aici și să apăr Sanctuarul."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Înțeleg. Ei bine..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",0,"_dialogInput"]],"target":"Văd că ai multe întrebări, suflețel..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",1,"_dialogInput"]],"target":"Mă număr printre cei trei străjeri care veghează asupra acestor ținuturi încă de la început."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",2,"_dialogInput"]],"target":"Odată puteam vedea totul, dar magia mi-a fost înăbușită de niște... împrejurări nefericite."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",3,"_dialogInput"]],"target":"Tot ce mai pot face acum e să țin laolaltă lumea sfărâmată și să apăr Sanctuarul de întuneric."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogInput"]],"target":"Fără magia mea, sufletul tău ar fi închis pe vecie și s-ar pierde... ar rămâne prins oriunde s-ar afla."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Înțeleg. Ei bine..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Asta e... îngrijorător."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Ești pe mâini bune, suflețel..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Ai încredere. Sunt multe suflete alături de al tău care pot păstra puritatea acestui ținut."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Ține-te tare și umblă cu fruntea sus... Cred în tine."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"O? C-chiar te interesează studiile mele?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Hm-hm... "}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Iartă-mă, nu prea mi se pun asemenea întrebări."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Dacă alegi calea Misticului, îți descătușezi puterile minții și poți rosti vrăji puternice."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Misticii se pot apăra cu scuturi, pot arunca proiectile explozive și străpunge amenințările din apropiere..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Pe scurt, magia ocultă pe care o mânuiesc misticii izvorăște din puterea mea..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Ai multe de pus cap la cap, nu-i așa?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",0,"_dialogInput"]],"target":"A, da..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",1,"_dialogInput"]],"target":"Nu vii din lumea asta, suflețel. Ai trăit cândva undeva departe de aici."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",2,"_dialogInput"]],"target":"S-ar fi putut întâmpla orice, nu știu sigur..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",3,"_dialogInput"]],"target":"Am chemat sufletul tău printre multe altele, ca să trăiești din nou și să aperi lumea asta de întuneric."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogInput"]],"target":"Voi avea mereu grijă ca sufletul tău să rămână curat și la adăpost de făpturile care mișună în afara Sanctuarului."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Înțeleg. Ei bine..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"De ce eu?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",0,"_dialogInput"]],"target":"E încă o șansă la viață pentru tine, nu-i așa?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",1,"_dialogInput"]],"target":"Știu că asta te neliniștește..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",2,"_dialogInput"]],"target":"Dar ar fi păcat să înduri chinul fără sfârșit al purgatoriului. Sufletul tău are mai multă tihnă în lumea asta."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",3,"_dialogInput"]],"target":"De asta sunt cât se poate de sigură, suflețel..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",0]],"target":"Ai grijă de tine, suflețel..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",1]],"target":"Voi veghea alături de tine."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",2]],"target":"Rămâi cu bine, suflețel."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",3]],"target":"Ferește-te de primejdii..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",0]],"target":"A, da... Misiunea asta chiar cere atenție."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",1]],"target":"Te rog să ai grijă... Lumea de afară te poate lua prin surprindere."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",2]],"target":"Mă rog să izbutești în aventura asta..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",3]],"target":"Întoarce-te cu bine..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",0]],"target":"Bună treabă... Mai avem multe în față."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",1]],"target":"A, minunat! Îți voi da o răsplată..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",2]],"target":"Ne-ai dovedit ce dar neprețuit e să te avem alături..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",3]],"target":"Am scăpat de-o grijă..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",4]],"target":"Ostenelile tale merită, fără îndoială, o răsplată..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",5]],"target":"Bravo, dar te rog să te și odihnești când poți..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",6]],"target":"Da, mă bucur de ce ai făcut..."}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>מאפשרת ומשפרת מתקפות טעונות ומתקפות בקפיצה עם נשק שמבוסס על מיומנות.</color>\n\nלביצוע מתקפה טעונה, $CHARGEATKINPUT.\n\nמעניקה גם תוספת נזק של <color=yellow>40%</color> לנשק שמבוסס על מיומנות."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>מאפשרת מתקפות טעונות עם נשק שמבוסס על תבונה.</color>\n\nלביצוע מתקפה טעונה, $CHARGEATKINPUT.\n\nמעניקה גם תוספת נזק של <color=yellow>40%</color> לנשק שמבוסס על תבונה."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>מאפשרת ומשפרת מתקפות טעונות ומתקפות בקפיצה עם נשק שמבוסס על כוח.</color>\n\nלביצוע מתקפה טעונה, $CHARGEATKINPUT.\n\nמעניקה גם תוספת נזק של <color=yellow>40%</color> לנשק שמבוסס על כוח."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"פוגעת במטרות סמוכות מלפנים שוב ושוב וגורמת $DMG נזק בכל פגיעה, עד ארבע פגיעות. אי אפשר להתחמק ממנה."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"מתגרה במטרות מסביב, מעלה את האיום כלפיהן לערך המרבי ומפחיתה את ההגנה שלהן."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"יורה מניפה של קליעים וגורמת \n$DMG נזק פעמיים."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"יורה קליע חודר וממוקד שעובר דרך מטרות וגורם $DMG נזק. אי אפשר להתחמק ממנו."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"משגרת שלושה קליעי אש בבת אחת. כל קליע גורם $DMG נזק אש. שני הראשונים עפים קדימה, והשלישי מקיף את הדמות המטילה."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"משגרת כמה מחטי קרח. כל מחט גורמת $DMG נזק מים. מחילה מצב קסום שמאט מטרות."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"מצמיחה מן הקרקע שורה של תשעה צריחים, שכל אחד מהם גורם $DMG נזק אדמה. הפגיעה עשויה לגרום לדימום."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"מזמנת שלושה עמודים של מים קרים כקרח לפני הדמות. כל עמוד גורם $DMG נזק מים."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"משגרת סמל קסם רוח לפני הדמות. במגע הוא דוחף את המטרות הרחק לאחור וגורם $DMG נזק טבע."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"מזמנת סלע ענק ומטיחה אותו בקרקע, דוחפת מטרות לאחור וגורמת $DMG נזק אדמה."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"משיבה מיד $DMG חיים לדמות המטילה ולבעלי ברית סמוכים."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"משיבה <color=yellow>50</color> מאנה לדמות המטילה על חשבון החיים שלה."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"משיבה מיד את כל הסיבולת לדמות המטילה על חשבון מאנה."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"מונעת דחיפה חזקה לאחור ממתקפות של יריבים שדרגתם נמוכה מדרגת הלוחם, שווה לה או גבוהה ממנה בעד שתי דרגות. <color=yellow>ההשפעה אינה חלה על מלכודות ומפגעים.</color>\n\nמפחיתה את עלות הסיבולת של חסימת מתקפות ב־<color=yellow>50%</color>.\n\nבחסימה מוצלחת יש גם סיכוי של <color=yellow>45%</color> שלא תיצרך סיבולת כלל."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"מאפשרת זינוק של הלוחם ומכה כבדה במטרות סמוכות. כל מטרה סופגת $DMG נזק. \n\nלטעינה יש להחזיק את $DASHINPUT ולשחרר כשהטעינה מלאה. <color=yellow>אי אפשר לטעון בזמן חסימה, תקיפה או הטלת יכולת אחרת.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"הדיפה מתוזמנת מוצלחת מחזירה נזק של קרב פנים אל פנים למטרה.\n\nמאריכה ב־<color=yellow>40%</color> גם את חלון התזמון להדיפה וגם את משך הערעור של המטרות לאחר הדיפה."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"גורמת $DMG נזק למטרות סמוכות ואז מחילה עליהן דימום."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"נשק הלוחם נזרק כמו בומרנג וגורם $DMG נזק מתמשך כל עוד הוא פוגע במטרות."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"מנחיתה מכה קטלנית על מטרות סמוכות וגורמת $DMG נזק. מטרות שאינן עילית עם <color=yellow>30% חיים או פחות</color> מתות מיד. \n\nמשיבה ללוחם חיים בשיעור <color=yellow>15%</color> מהנזק שנגרם."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"מכניסה את הלוחם ואת בעלי הברית הסמוכים לפרץ זעם, <color=lime>שמעלה זמנית את כל מדדי העוצמה.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"גורמת $DMG נזק למטרות סמוכות ומהממת אותן."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"מכה בקרקע ומשחררת גל הלם שגורם $DMG נזק למטרות."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"רוקעת בקרקע וגורמת $DMG נזק למטרות סמוכות."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"מעניקה לפלאדין חן וקצב מחשבה, ומעלה את עוצמת הקסם ואת ההגנה מקסם ב־<color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"מציבה באר קדושה מתחת לפלאדין. הבאר מסבה נזק למטרות סמוכות ומשיבה חיים לבעלי ברית סמוכים ולדמות המטילה לאורך זמן, בשיעור $DMG. יוצרת איום רב."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"מטביעה בפלאדין חותם קדוש. המתקפה הבאה בקרב פנים אל פנים תגרום עוד $DMG נזק למטרות סמוכות."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"פותחת אפשרות לשיגור מהיר מנקודה לנקודה. להבזק יש ללחוץ פעמיים על $DASHINPUT."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"מגבירה את קצב חידוש המאנה ב־<color=yellow>36%</color> ומעלה את המאנה המרבית ב־<color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"יוצרת מוקד קסם מאגי נפיץ שגורם $DMG נזק למטרות שנלכדו בו."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"משגרת קליע קסום שמתפוצץ במגע ופוגע עד ארבע פעמים. כל פגיעה גורמת $DMG נזק כבד."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"מזמנת טופר מאגי קצר טווח שמשסף מטרות פעמיים וגורם $DMG נזק בכל שיסוף."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"משגרת חנית מאגית חודרת לטווח קצר וגורמת $DMG נזק. מחילה לכידה על מטרות סמוכות."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"מעניקה ברכה מיסטית לדמות המטילה ולבעלי ברית סמוכים."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"משחררת מעגל אנרגיה קסומה סביב הדמות, גורמת $DMG נזק ודוחפת לאחור מטרות שנפגעו."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"יוצרת סביב הדמות המטילה מגן קסום שסופג נזק."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"משיבה $DMG חיים לדמות המטילה ולמטרות ידידותיות בסביבה."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"מזמנת ענן מתפרץ של קסם צל שגורם $DMG נזק צל. מעוורת מטרות שנפגעו ומפחיתה את דיוק הפגיעה שלהן."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"מטילה פחד על מטרות שאינן עילית בטווח. הן מתפזרות ללא כיוון לזמן קצר."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"מעניקה לדמות המטילה ולבעלי ברית סמוכים ברכה שמזרזת הטלת יכולות ומקצרת את זמן הצינון שלהן."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"מורידה מן השמיים סערת רסיסי קרח למשך זמן מה. מטרות בטווח קופאות וסופגות $DMG נזק מים."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"משחררת חרוט רחב של קסם אש, גורמת $DMG נזק אש ומציתה כל מטרה שנפגעה בטווח."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"מציבה סמל שיוצר מערבולת של קסם צל. המערבולת פוגעת במטרות בטווח עד שלוש פעמים וגורמת $DMG נזק צל."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"מזמנת בן לוויה קסום שמתמחה בהתקפה. הוא עוקב אחר המאג ותוקף את אותן המטרות בטווח נזק קסום של $DMG. <color=yellow>\n\nכל עוד בן הלוויה נמצא בשטח, המאנה המרבית של הדמות פוחתת בשיעור עלות המאנה של הזימון.</color> הטלה חוזרת מבטלת את הזימון."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"מברכת את הדמות המטילה ואת בעלי הברית הסמוכים. מעניקה להם תוספת של 5% לצבירת ניסיון ומשפרת את עמידותם לקדושה ואת תוספת הריפוי שלהם."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"עוטפת את הדמות המטילה ואת בעלי הברית בסביבה במחסום של אור, שמכה במטרות שתוקפות אותם."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"משגרת קרן קדושה שמרפאה בעלי ברית שעוברים בדרכה וגורמת למטרות $DMG נזק קדוש בכל פגיעה לאורך זמן."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"מסירה השפעות מזיקות מהדמות המטילה ומבעלי הברית בסביבה."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"מצמידה פצצה קדושה מתוזמנת למטרות בסביבה. גורמת $DMG נזק קדוש ומפחיתה את עמידותן לקדושה."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"מזמנת סמל קדוש שמשיב $DMG חיים לדמות המטילה ולבעלי הברית בסביבה, ומחיל עליהם ריפוי לאורך זמן."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"מחיה את כל בעלי הברית שמתו בטווח רחב ומשיבה להם את כל חייהם."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"מעניקה לדמות המטילה ולבעלי ברית סמוכים הגנה שמגבירה עמידות לצל והגנה מקסם."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"פותחת את האפשרות <color=yellow>לקפיצה משולשת, לקפיצת זינוק ולניתור.</color>\n\nלקפיצת זינוק יש ללחוץ פעמיים על $DASHINPUT. לניתור יש להחזיק את המקש."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"מעניקה תוספת התחמקות של <color=yellow>15%</color>, ומגבירה גם את מהירות התנועה ההתחלתית ואת מהירות הזינוק."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"מציבה מלכודת נפץ שמופעלת כשמטרות מתקרבות וגורמת $DMG נזק."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"מציבה מלכודת סביב הדמות וגורמת $DMG נזק מתמשך למטרות בטווח."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"מעניקה לדמות המטילה ולבעלי ברית סמוכים ברכה שממריצה ומגבירה מיומנות."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"מכה במטרות סמוכות, גורמת $DMG נזק ומרעילה אותן."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"מעלה ערפל. הדמות נעשית בלתי נראית ונרפאת לזמן קצר כל עוד היא נסתרת."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"שודדת מטרות סמוכות וגורמת $DMG נזק. המטרות שנפגעו מסוחררות ומפילות מטבעות. מטרה שכבר נשדדה לא תפיל שוב מטבעות."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"יורה קליע מצופה ארס שגורם $DMG נזק ומרעיל את המטרה."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"יורה קליע לאוויר וממטירה רסיסים על השטח שמתחתיו. \n\nגורמת $DMG נזק מתמשך למטרות בשטח."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"מעניקה את ברכת ההפעלה המיידית. ההטלה הבאה תתבצע מיד, ללא צריכת מאנה, חיים או סיבולת. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"מעניקה ברכה שמבטיחה סיכוי של 100% לפגיעה קריטית במתקפה הבאה."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"מעניקה ברכה שמעלה את מהירות התנועה ואת ההתחמקות."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"מחזירה את הדמות למקדש ופותחת שער חזרה אל המקום שממנו יצאה. <color=lime>ניתן להטיל רק מחוץ למקדש.</color>\n\nלחזרה יש ללחוץ על $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"מחילה מצב ריפוי שמשיב חיים בהדרגה."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"מחיה בעל ברית שנפל."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"מטילה סלע שגורם $DMG נזק ומייצר איום רב."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"משגרת קליע שואב שמזמן עלוקות על־טבעיות על המטרה שנפגעה. הנזק שהן גורמות משיב חיים לדמות המטילה."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"מעניקה ברכה שמקנה חסינות לדחיפה לאחור ומפעילה הדיפה מתוזמנת אוטומטית נגד מתקפות שניתן להדוף."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"זריזות"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"מגבירה התחמקות בשיעור $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"התחזקות"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"מגבירה הגנה בשיעור $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"התחדשות"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"משיבה $BASEPOWER חיים $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"חוכמה"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"מגבירה הגנה מקסם בשיעור $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"כישוף מזיק"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"מפחית את כל מדדי העוצמה בשיעור $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"בעירה"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"גורמת $APPLY_HEALTH נזק אש $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"קור"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"מאט את מהירות התנועה בשיעור $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"שבירות"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"מפחיתה את ההגנה בשיעור $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"חתך עמוק"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"גורם $BASEPOWER נזק מדימום $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"רעל"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"גורם $APPLY_HEALTH נזק טבע $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"פיזי"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"קסם"}

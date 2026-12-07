@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",104531,["m_Text"]],"target":"22","retention":"Sample level in the player counter."}
+{"id":["asset","resources.assets",104534,["m_Text"]],"target":"Kamera távolítása\nTárgy gyorshelye"}
+{"id":["asset","resources.assets",104558,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",104561,["m_Text"]],"target":"99","retention":"Sample maximum health value."}
+{"id":["asset","resources.assets",104585,["m_Text"]],"target":"II","retention":"Roman numeral for the second slot."}
+{"id":["asset","resources.assets",104653,["m_Text"]],"target":"Analóg kar érzékelése"}
+{"id":["asset","resources.assets",104708,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",104764,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","resources.assets",104784,["m_Text"]],"target":"Ablakos"}
+{"id":["asset","resources.assets",104785,["m_Text"]],"target":"Ablakos"}
+{"id":["asset","resources.assets",104805,["m_Text"]],"target":"0","retention":"Initial strength counter."}
+{"id":["asset","resources.assets",104867,["m_Text"]],"target":"Jobbra"}
+{"id":["asset","resources.assets",104868,["m_Text"]],"target":"Jobbra"}
+{"id":["asset","resources.assets",104870,["m_Text"]],"target":"12","retention":"Sample mana cost."}
+{"id":["asset","resources.assets",104956,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",104957,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",104972,["m_Text"]],"target":"Játék hangereje"}
+{"id":["asset","resources.assets",105085,["m_Text"]],"target":"Felszerelésváltás\nKépességhely"}
+{"id":["asset","resources.assets",105086,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105087,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105107,["m_Text"]],"target":"12","retention":"Sample stamina cost."}
+{"id":["asset","resources.assets",105164,["m_Text"]],"target":"Kamera alaphelyzete"}
+{"id":["asset","resources.assets",105223,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",105236,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105237,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105274,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",105275,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",105291,["m_Text"]],"target":"Környezeti hangok hangereje\n"}
+{"id":["asset","resources.assets",105292,["m_Text"]],"target":"Környezeti hangok hangereje\n"}
+{"id":["asset","resources.assets",105318,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105361,["m_Text"]],"target":"Támadás (nyomva tartva)\nKijelölés a felületen +"}
+{"id":["asset","resources.assets",105393,["m_Text"]],"target":"Mégse"}
+{"id":["asset","resources.assets",105402,["m_Text"]],"target":"Lapfüles menü"}
+{"id":["asset","resources.assets",105403,["m_Text"]],"target":"Megjelenítés"}
+{"id":["asset","resources.assets",105404,["m_Text"]],"target":"Megjelenítés"}
+{"id":["asset","resources.assets",105456,["m_Text"]],"target":"Megerősítés / ugrás"}
+{"id":["asset","resources.assets",105461,["m_Text"]],"target":"Ugrás"}
+{"id":["asset","resources.assets",105484,["m_Text"]],"target":"12","retention":"Sample stamina cost in the alternate slot."}
+{"id":["asset","resources.assets",105499,["m_Text"]],"target":"99","retention":"Sample current player level."}
+{"id":["asset","resources.assets",105593,["m_Options","m_Options",1,"m_Text"]],"target":"Távoli"}
+{"id":["asset","resources.assets",105594,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",105595,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",105611,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","resources.assets",105621,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",105628,["m_Text"]],"target":"FPS-számláló elrejtése <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",105661,["m_Text"]],"target":"99","retention":"Sample current health value."}
+{"id":["asset","resources.assets",105670,["m_Text"]],"target":"Függőleges szinkron"}
+{"id":["asset","resources.assets",105671,["m_Text"]],"target":"Függőleges szinkron"}
+{"id":["asset","resources.assets",105673,["m_Text"]],"target":"Szörnyek szétszakadásának kikapcsolása"}
+{"id":["asset","resources.assets",105674,["m_Text"]],"target":"Szörnyek szétszakadásának kikapcsolása"}
+{"id":["asset","resources.assets",105698,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105699,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",105767,["m_Text"]],"target":"Mégse / kitörés\nKépességhely"}
+{"id":["asset","resources.assets",105768,["m_Text"]],"target":"Mégse / kitörés\nKépességhely"}
+{"id":["asset","resources.assets",105773,["m_Text"]],"target":"12","retention":"Sample health cost."}
+{"id":["asset","resources.assets",105774,["m_Text"]],"target":"Házigazda konzolja"}
+{"id":["asset","resources.assets",105876,["m_Text"]],"target":"12","retention":"Sample ammunition count."}
+{"id":["asset","resources.assets",105932,["m_Text"]],"target":"Kamera irányítása"}
+{"id":["asset","resources.assets",105939,["m_Text"]],"target":"0","retention":"Initial health counter."}
+{"id":["asset","resources.assets",105949,["m_Text"]],"target":"Farok"}
+{"id":["asset","resources.assets",105999,["m_Text"]],"target":"Felület hangereje"}
+{"id":["asset","resources.assets",106012,["m_Text"]],"target":"12","retention":"Sample stamina cost in the third slot."}
+{"id":["asset","resources.assets",106029,["m_Text"]],"target":"Látótávolság"}
+{"id":["asset","resources.assets",106078,["m_Text"]],"target":"Küldetések fül"}
+{"id":["asset","resources.assets",106086,["m_Text"]],"target":"Mégse"}
+{"id":["asset","resources.assets",106089,["m_Text"]],"target":"Alsónemű elrejtése"}
+{"id":["asset","resources.assets",106090,["m_Text"]],"target":"Alsónemű elrejtése"}
+{"id":["asset","resources.assets",106091,["m_Text"]],"target":"Fő hangerő"}
+{"id":["asset","resources.assets",106124,["m_Text"]],"target":"0","retention":"Initial health counter in the alternate layout."}
+{"id":["asset","resources.assets",106132,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",106138,["m_Text"]],"target":"Fegyver elrakása vagy elővétele"}
+{"id":["asset","resources.assets",106139,["m_Text"]],"target":"Fegyver elrakása vagy elővétele"}
+{"id":["asset","resources.assets",106170,["m_Text"]],"target":"Hátralévő újratöltési idő kijelzése a művelethelyeken"}
+{"id":["asset","resources.assets",106171,["m_Text"]],"target":"Hátralévő újratöltési idő kijelzése a művelethelyeken"}
+{"id":["asset","resources.assets",106277,["m_Text"]],"target":"0","retention":"Initial maximum health value."}
+{"id":["asset","resources.assets",106281,["m_Text"]],"target":"1. gyorshely"}
+{"id":["asset","resources.assets",106346,["m_Text"]],"target":"Unicode engedélyezése (házigazdaként)"}
+{"id":["asset","resources.assets",106347,["m_Text"]],"target":"Unicode engedélyezése (házigazdaként)"}
+{"id":["asset","resources.assets",106378,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","resources.assets",106415,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",106435,["m_Text"]],"target":"Visszatérés"}
+{"id":["asset","resources.assets",106436,["m_Text"]],"target":"Visszatérés"}
+{"id":["asset","resources.assets",106465,["m_Text"]],"target":"1. képességhely"}
+{"id":["asset","resources.assets",106466,["m_Text"]],"target":"1. képességhely"}
+{"id":["asset","resources.assets",106585,["m_Text"]],"target":"Irányítás típusa"}
+{"id":["asset","resources.assets",106590,["m_Text"]],"target":"Mégse"}
+{"id":["asset","resources.assets",106606,["m_Text"]],"target":"99","retention":"Sample target level."}
+{"id":["asset","resources.assets",106609,["m_Text"]],"target":"*A nyilvános előszobák megjelennek a listán, és bárki csatlakozhat hozzájuk."}
+{"id":["asset","resources.assets",106622,["m_Text"]],"target":"22","retention":"Sample player level in the alternate display."}
+{"id":["asset","resources.assets",106655,["m_Text"]],"target":"Atlyss Lobby","retention":"The resources.assets InputField at 106655 supplies the editable host-lobby name. MainMenuManager saves the editable value as _serverName and SteamLobby advertises it under the name key. Restore the exact serialized default and keep profile-seeded and player-entered values literal."}
+{"id":["asset","resources.assets",106660,["m_Text"]],"target":"Globális névcímkék megjelenítése <color=cyan>(@XX)</color>"}
+{"id":["asset","resources.assets",106864,["m_Text"]],"target":"Módosítás"}
+{"id":["asset","resources.assets",106886,["m_Text"]],"target":"Kameramozgás simítása"}
+{"id":["asset","resources.assets",106900,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",106901,["m_Text"]],"target":"Billentyűparancs"}

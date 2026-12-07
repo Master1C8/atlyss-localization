@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"中毒"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>十字</color>的技能威力提高<color=yellow> 5.8%。</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>盾击</color>的技能威力提高<color=yellow> 4.2%。</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>刀剑</color>的伤害加成提高<color=yellow> 1.8%。</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>致命刺击</color>的技能威力提高<color=yellow> 4.2%。</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>拳刃</color>的伤害加成提高<color=yellow> 1.3%。</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>涌流爪</color>的技能威力提高<color=yellow> 2.7%。</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>权杖</color>的伤害加成提高<color=yellow> 1.3%。</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>践踏</color>的技能威力提高<color=yellow> 3.5%。</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>巨刃</color>的伤害加成提高<color=yellow> 2.7%。</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>发薪日</color>的技能威力提高<color=yellow> 5.4%。</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>弓</color>的伤害加成提高<color=yellow> 1.8%。</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>雷斯托拉</color>的技能威力提高<color=yellow> 3.8%。</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"处决命中目标时，获得生命再生增益。"}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>处决</color>的技能威力提高<color=yellow> 8.5%。</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>巨刃</color>的伤害加成提高<color=yellow> 3%。</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>毒箭</color>的技能威力提高<color=yellow> 6.2%。</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>弓</color>的伤害加成提高<color=yellow> 2.4%。</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>涌流弹</color>的技能威力提高<color=yellow> 4.9%。</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>法铃</color>的伤害加成提高<color=yellow> 8.2%。</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>处决</color>的技能威力提高<color=yellow> 4.3%。</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>毒箭</color>的技能威力提高<color=yellow> 2%。</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"幽灵粉末"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"进入隐身状态。攻击时解除。"}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"嘲讽"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"仇恨提高，防御降低 $STAT_DEFENSE，攻击强度降低 $STAT_ATTACKPOWER。"}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"肾上腺素"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"耐力完全恢复。"}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"鲜血喷涌"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"流血，受到 $APPLY_HEALTH 点伤害 $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"狂怒"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"各项强度属性提高 $STAT_ATTACKPOWER。"}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"盾击"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"眩晕。"}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"冲击波"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"眩晕。"}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"践踏"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"移动速度降低 $MOVSPEED。防御降低 $STAT_DEFENSE。"}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"十字闪光"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"魔法防御降低 $STAT_MAGICDEFENSE。"}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"涌流矛"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"眩晕。"}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"灌注"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"法强提高 $STAT_MAGICPOWER，魔法防御提高 $STAT_MAGICDEFENSE。"}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"新星"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"眩晕。"}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"棱镜"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"最多吸收 $ABSORB 点伤害。"}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"暗云"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"致盲，命中率降低 $ACCURACY。"}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"恐惧"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"陷入恐惧，无法操控。"}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"加速"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"加快技能施放与冷却。"}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"莫尔塔"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"焚身，受到 $APPLY_HEALTH 点火系伤害 $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"毁灭"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"受到 $APPLY_HEALTH 点暗影伤害 $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"创生"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"神圣抗性降低 $STAT_RESISTHOLY。"}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"希洛斯"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"恢复 $BASEPOWER 点生命值 $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"暗影结界"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"暗影抗性提高 $STAT_RESISTSHADOW，魔法防御提高 $STAT_MAGICDEFENSE。"}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"铁蒺藜"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"受到 $BASEPOWER 点自然系伤害 $RATE 移动速度降低 $MOVSPEED。"}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"诡诈印记"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"闪避率提高 $STAT_EVASION，暴击率提高 $STAT_CRITRATE，灵巧强度提高 $STAT_DEXPOWER。"}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"致命刺击"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"防御降低 $STAT_DEFENSE。移动速度降低 $MOVSPEED。"}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"雾幕"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"进入隐身状态并恢复 $BASEPOWER 点生命值 $RATE 攻击时解除该效果。"}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"发薪日"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"被盗贼打昏并洗劫。 $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"毒箭"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"受到 $APPLY_HEALTH 点自然系伤害 $RATE 防御降低 $STAT_DEFENSE。"}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"霰弹枪"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"法铃"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"法典"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"徒手"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"巨刃"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"钉头锤"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"长柄武器"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"增益"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"诅咒"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"清念"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"下一个符合条件的技能立即施放，且无消耗。 $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"凝心"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"下次符合条件的攻击必定暴击。"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"健步"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"移动速度提高 $MOVSPEED，闪避率提高 $STAT_EVASION。"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"恢复"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"恢复 $BASEPOWER 点生命值 $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"汲血水蛭"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"受到 $APPLY_HEALTH 点汲血伤害 $RATE"}

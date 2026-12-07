@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Gift"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Kreuz</color> um <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Schildschlag</color> um <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Klingen</color> um <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Tödlicher Stich</color> um <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Kataren</color> um <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Fluxklaue</color> um <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Zeptern</color> um <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Stampfer</color> um <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Großklingen</color> um <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Zahltag</color> um <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Bögen</color> um <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Restora</color> um <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Wenn du mit Hinrichten ein Ziel triffst, erhältst du Regeneration."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Hinrichten</color> um <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Großklingen</color> um <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Giftschuss</color> um <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Bögen</color> um <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Fluxgeschoss</color> um <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Erhöht den Schadensbonus mit <color=yellow>Glocken</color> um <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Hinrichten</color> um <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Erhöht die Fertigkeitsstärke von <color=yellow>Giftschuss</color> um <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Spektralpulver"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Macht unsichtbar. Endet, wenn du angreifst."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Verspotten"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Erhöht die Bedrohung und senkt die Verteidigung um $STAT_DEFENSE sowie die Angriffskraft um $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalin"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Die Ausdauer ist wieder vollständig aufgefüllt."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Blutschwall"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Verursacht $APPLY_HEALTH Blutungsschaden $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Raserei"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Erhöht Angriffskraft, Geschickskraft und Magiekraft um $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Schildschlag"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Betäubt."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Schockwelle"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Betäubt."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Stampfer"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Senkt das Bewegungstempo um $MOVSPEED und die Verteidigung um $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Kreuzblitz"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Senkt die Magieverteidigung um $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Fluxspeer"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Betäubt."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Magische Ermächtigung"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Erhöht die Magiekraft um $STAT_MAGICPOWER und die Magieverteidigung um $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"'Nova' is also the German UI label or stock identifier for  at resources.assets:89489."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Betäubt."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Absorbiert bis zu $ABSORB Schaden."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Dunkle Wolke"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Geblendet. Senkt die Trefferchance um $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Furcht"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Von Furcht gepackt. Keine Kontrolle."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Eile"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Beschleunigt das Wirken und das Abklingen von Fertigkeiten."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"'Molta' is also the German UI label or stock identifier for  at resources.assets:89501."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"In Flammen. $APPLY_HEALTH Feuerschaden $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Verderben"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Verursacht $APPLY_HEALTH Schattenschaden $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Genesis","retention":"'Genesis' is also the German UI label or stock identifier for  at resources.assets:89510."}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Senkt die Heiligresistenz um $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"'Healos' is also the German UI label or stock identifier for  at resources.assets:89512."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Stellt $BASEPOWER Leben wieder her $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Schattenschutz"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Erhöht die Schattenresistenz um $STAT_RESISTSHADOW und die Magieverteidigung um $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Krähenfüße"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Verursacht $BASEPOWER Naturschaden $RATE Senkt das Bewegungstempo um $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Tückisches Signet"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Erhöht das Ausweichen um $STAT_EVASION, die kritische Trefferchance um $STAT_CRITRATE und die Geschickskraft um $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Tödlicher Stich"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Senkt die Verteidigung um $STAT_DEFENSE und das Bewegungstempo um $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Nebelschleier"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Macht unsichtbar und stellt $BASEPOWER Leben wieder her $RATE Der Effekt endet, wenn du angreifst."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Zahltag"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Von jemandem aus der Banditenklasse betäubt und ausgeraubt. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Giftschuss"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH Naturschaden $RATE Senkt die Verteidigung um $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Schrotflinte"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Glocke"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Zauberbuch"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Unbewaffnet"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Großklinge"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Streitkolben"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Stangenwaffe"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Stärkung"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Fluch"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Flinkheit"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Die nächste geeignete Fertigkeit wird sofort ausgelöst und kostet weder Mana noch Leben oder Ausdauer. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Innere Sammlung"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Wenn der nächste geeignete Angriff trifft, landet er garantiert einen kritischen Treffer."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Vorsprung"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Erhöht das Bewegungstempo um $MOVSPEED und das Ausweichen um $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Erholung"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Stellt $BASEPOWER Leben wieder her $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Saugender Blutegel"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH Schaden durch Lebensentzug $RATE"}

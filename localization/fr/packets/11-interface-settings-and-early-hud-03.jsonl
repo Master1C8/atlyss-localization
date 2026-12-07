@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Volume de l’ambiance\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Affichage"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Synchronisation verticale"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Désactiver le démembrement des monstres"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Annuler / Foncer\nEmplacement de compétence"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Désactiver les sous-vêtements"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Rengainer / Dégainer l’arme"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Afficher le temps de recharge des raccourcis d’action"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Hôte) Autoriser Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Rappel"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Emplacement de compétence 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Emplacement de compétence 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Commandes"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Paramètres du curseur"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Déplacement"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Mode curseur matériel"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Emplacement de compétence 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Élevée"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Moyenne"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Basse"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Très basse"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Option A","retention":"French wording for the generic option sample."}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Masquer le compteur d’images par seconde <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Déplacement latéral en attaquant et en bougeant"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Volume des voix\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Raccourci"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilinéaire (lissé)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Raccourci 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Nom de la zone"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Journal de jeu"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Compétence liée à l’âme"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Message de déclenchement"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Nom de la compétence"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Luminosité (divers)"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Initial numeric range sample."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Gisement (niv. 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Retour"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"En attente de la personne à la tête du groupe..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"niv. 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Crit. magique"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Modifier"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Queue"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Sample experience tally with stock values and separator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Sample player count."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Objectif de quête :"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Sample character level in the HUD."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Luminosité"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Original Roman numeral for this tier badge."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Bas"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Stock ratio delimiter."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Sample count for the party quest counter."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Indication des dégâts et de l’attribut de base"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock numeric resistance sample for Nature."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Enchanter l’objet"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Saturation (divers)"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"Default lobby name preserved verbatim for this field."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Teinte des cheveux"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Sample health action-slot count."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Nom de la classe"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock current level sample."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Les salons publics sont visibles de tous et tout le monde peut les rejoindre."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Sample ammunition quantity."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 couronne"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Arrêter le serveur (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Appliquer"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Niveau requis"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Original Roman numeral for this tier badge."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Sample health count on this action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Sample ammunition quantity on this action slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Nom de la classe"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock sample in the vitality counter."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock sample in the magic critical counter."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Nom de la compétence"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Annuler"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock maximum mana sample."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Appliquer"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Sample count in this party quest display."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Annuler"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Retour"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Luminosité"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock numeric resistance sample for Sacré."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Sample mana count in the action slot."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Console de l’hôte"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Modifier"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock item-count sample."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Stock divider glyph."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Unmodified level sample for this player counter."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock stamina count sample."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Sample count in this party quest counter."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock maximum health sample."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Teinte des cheveux"}

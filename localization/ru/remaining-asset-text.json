@@ -1,0 +1,2229 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceInventorySha256": "714aa059e233fd0b1ea6967cdbe8af2f7101b647a8c5d6c4462bfffc5fb3b1d0",
+  "entries": [
+    {
+      "id": [
+        "asset",
+        "level0",
+        2251,
+        [
+          "_currencyName"
+        ]
+      ],
+      "sourceText": "Crowns",
+      "targetText": "Кроны"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        16212,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Options",
+      "targetText": "Настройки"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        16454,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Stats",
+      "targetText": "Характеристики"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        17644,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand",
+      "targetText": "Основная рука"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        17901,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Who",
+      "targetText": "Игроки"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        18301,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Items",
+      "targetText": "Предметы"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        18503,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Quests",
+      "targetText": "Задания"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        18899,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Trinket",
+      "targetText": "Аксессуар"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        19944,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Skills",
+      "targetText": "Умения"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        20957,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Off Hand",
+      "targetText": "Вторая рука"
+    },
+    {
+      "id": [
+        "asset",
+        "level1",
+        21068,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand (Alt)",
+      "targetText": "Основная рука (альт.)"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level10",
+        1506,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level10",
+        1507,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Arcwood Pass",
+      "targetText": "Перевал Арквуд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level10",
+        1508,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Luvora Garden",
+      "targetText": "Сад Лувора"
+    },
+    {
+      "id": [
+        "asset",
+        "level10",
+        1549,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Crescent Cove",
+      "targetText": "Полулунная бухта"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level11",
+        5620,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Road",
+      "targetText": "Полулунная дорога"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level11",
+        5621,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Grove",
+      "targetText": "Полулунная роща"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level11",
+        5622,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Gate of the Moon",
+      "targetText": "Лунные врата"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5660,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5661,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5662,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5693,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5694,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level12",
+        461,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Road",
+      "targetText": "Полулунная дорога"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level13",
+        1544,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Tuul Enclave",
+      "targetText": "Анклав Туул"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level13",
+        1545,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1560,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1561,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1562,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1563,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1564,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1565,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level14",
+        2171,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Tuul Valley",
+      "targetText": "Долина Туул"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level14",
+        2172,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Bularr Fortress",
+      "targetText": "Крепость Буларр"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2197,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2198,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2200,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2201,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2202,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2203,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2204,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2205,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2206,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level15",
+        5313,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Tuul Enclave",
+      "targetText": "Анклав Туул"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level16",
+        1644,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Gate of the Moon",
+      "targetText": "Лунные врата"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level16",
+        1645,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Trial of the Stars",
+      "targetText": "Испытание звёзд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level17",
+        5732,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Wall of the Stars",
+      "targetText": "Стена звёзд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level17",
+        5733,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Wall of the Stars",
+      "targetText": "Стена звёзд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level18",
+        2281,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level18",
+        2282,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Redwoud",
+      "targetText": "Редвуд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level18",
+        2283,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Elwood Tree",
+      "targetText": "Дерево Элвуд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level18",
+        2284,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Wall of the Stars",
+      "targetText": "Стена звёзд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level19",
+        1227,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Gate of the Moon",
+      "targetText": "Лунные врата"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30141,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30142,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30143,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30144,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30145,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30146,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30147,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30148,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level2",
+        30149,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28243,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28244,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28245,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28246,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28247,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level3",
+        28248,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "asset",
+        "level4",
+        12846,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sanctum Lake",
+      "targetText": "Озеро Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level4",
+        12986,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level4",
+        12987,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Sanctum Arena",
+      "targetText": "Арена Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level6",
+        1981,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Sanctum",
+      "targetText": "Санктум"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level6",
+        1982,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Tuul Valley",
+      "targetText": "Долина Туул"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level6",
+        1983,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Effold Terrace",
+      "targetText": "Терраса Эффолд"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level6",
+        1984,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Arcwood Pass",
+      "targetText": "Перевал Арквуд"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        2027,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        2028,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        2029,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        2030,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        2031,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level7",
+        1911,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1944,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1945,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1946,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1947,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1948,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level8",
+        4143,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Executioner's Tomb",
+      "targetText": "Гробница палача"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level8",
+        4144,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Sanctum Catacombs",
+      "targetText": "Катакомбы Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level8",
+        4145,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Outer Sanctum",
+      "targetText": "Окрестности Санктума"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "portal-caption",
+        "level8",
+        4146,
+        [
+          "_scenePortal",
+          "_portalCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Road",
+      "targetText": "Полулунная дорога"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4224,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4225,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4226,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4227,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4228,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4248,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Arcwood Pond",
+      "targetText": "Пруд Арквуда"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4288,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89268,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Sanctum",
+      "targetText": "Санктум"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89269,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Sanctum Catacombs",
+      "targetText": "Катакомбы Санктума"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89270,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Bularr Fortress",
+      "targetText": "Крепость Буларр"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89271,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Keep",
+      "targetText": "Полулунная цитадель"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89272,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Crescent Grove",
+      "targetText": "Полулунная роща"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89273,
+        [
+          "_mapCaptionTitle"
+        ]
+      ],
+      "sourceText": "Wall of the Stars",
+      "targetText": "Стена звёзд"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89356,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Dye Merchant",
+      "targetText": "Лавка красителей"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89372,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Nesh's Wares",
+      "targetText": "Товары Неш"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89373,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Tesh's Wares",
+      "targetText": "Товары Теш"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89376,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Cotoo's Treasures",
+      "targetText": "Сокровища Коту"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89377,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Rikko's Treasures",
+      "targetText": "Сокровища Рикко"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89379,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Mad Statue's Gift",
+      "targetText": "Дар Безумной статуи"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89384,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Ruka's Furnace",
+      "targetText": "Печь Руки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89409,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Sally's Nook",
+      "targetText": "Лавка Салли"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89412,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Craig's Bazaar",
+      "targetText": "Базар Крейга"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89414,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Frankie's Goods",
+      "targetText": "Товары Фрэнки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89419,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Skrit's Sikrit Market",
+      "targetText": "Скрытый рынок Скрита"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89422,
+        [
+          "_shopName"
+        ]
+      ],
+      "sourceText": "Torta's Fishing Shack",
+      "targetText": "Рыбацкая хижина Торты"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          2,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "taunts.",
+      "targetText": "дразнит."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          3,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "shrugs.",
+      "targetText": "пожимает плечами."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          4,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "claps.",
+      "targetText": "хлопает."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          5,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "thinks for a moment.",
+      "targetText": "на мгновение задумывается."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          6,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "ponders.",
+      "targetText": "размышляет."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          7,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "dances.",
+      "targetText": "танцует."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          8,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "points in a direction.",
+      "targetText": "указывает в сторону."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89432,
+        [
+          "_emoteCommandList",
+          9,
+          "_emoteChatMessage"
+        ]
+      ],
+      "sourceText": "nods.",
+      "targetText": "кивает."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89439,
+        [
+          "_interactionTag"
+        ]
+      ],
+      "sourceText": "CUT",
+      "targetText": "РУБИТЬ"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        90493,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Options",
+      "targetText": "Настройки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        91357,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Skills",
+      "targetText": "Умения"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        91430,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Stats",
+      "targetText": "Характеристики"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        92458,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Stats",
+      "targetText": "Характеристики"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        93252,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand",
+      "targetText": "Основная рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        93947,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Options",
+      "targetText": "Настройки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        94403,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Who",
+      "targetText": "Игроки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        94452,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Items",
+      "targetText": "Предметы"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        95439,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Quests",
+      "targetText": "Задания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        95672,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Items",
+      "targetText": "Предметы"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        95779,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Who",
+      "targetText": "Игроки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        95785,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand",
+      "targetText": "Основная рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        96755,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Who",
+      "targetText": "Игроки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        96767,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand",
+      "targetText": "Основная рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        96980,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        97991,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand",
+      "targetText": "Основная рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        98088,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Items",
+      "targetText": "Предметы"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        98458,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Quests",
+      "targetText": "Задания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        98802,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Quests",
+      "targetText": "Задания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99521,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand (Alt)",
+      "targetText": "Основная рука (альт.)"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99540,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Dense Stone",
+      "targetText": "Плотный камень"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99541,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Hefty Stone",
+      "targetText": "Увесистый камень"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99575,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Stats",
+      "targetText": "Характеристики"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99848,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Off Hand",
+      "targetText": "Вторая рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        99910,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        100378,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Trinket",
+      "targetText": "Аксессуар"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        100609,
+        [
+          "_resourceNodeTag"
+        ]
+      ],
+      "sourceText": "Fishing Spot",
+      "targetText": "Место для рыбалки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        101692,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Trinket",
+      "targetText": "Аксессуар"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        102836,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Options",
+      "targetText": "Настройки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        102915,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Trinket",
+      "targetText": "Аксессуар"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        103325,
+        [
+          "_currencyName"
+        ]
+      ],
+      "sourceText": "Crowns",
+      "targetText": "Кроны"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        104220,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Skills",
+      "targetText": "Умения"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        104374,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Off Hand",
+      "targetText": "Вторая рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        104754,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand (Alt)",
+      "targetText": "Основная рука (альт.)"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        105662,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Off Hand",
+      "targetText": "Вторая рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        105871,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand (Alt)",
+      "targetText": "Основная рука (альт.)"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        107352,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Trinket",
+      "targetText": "Аксессуар"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        107690,
+        [
+          "_menuCell_tag"
+        ]
+      ],
+      "sourceText": "Skills",
+      "targetText": "Умения"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        107856,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Off Hand",
+      "targetText": "Вторая рука"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        108288,
+        [
+          "_equipSlot_altTag"
+        ]
+      ],
+      "sourceText": "Main Hand (Alt)",
+      "targetText": "Основная рука (альт.)"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4977,
+        [
+          "_interactionTag"
+        ]
+      ],
+      "sourceText": "FISH",
+      "targetText": "ЛОВИТЬ РЫБУ"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4978,
+        [
+          "_interactionTag"
+        ]
+      ],
+      "sourceText": "MINE",
+      "targetText": "ДОБЫВАТЬ"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4979,
+        [
+          "_raceDescription"
+        ]
+      ],
+      "sourceText": "Forsaken demons who come from an aquatic realm tangled with hellish machinery. By their own will, the Imps were not able to think or act for themselves, following orders from the occult who often summoned them.",
+      "targetText": "Отверженные демоны из водного мира, опутанного адскими механизмами. Импы не могли самостоятельно думать или действовать по своей воле и повиновались оккультистам, которые часто их призывали."
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4979,
+        [
+          "_miscName"
+        ]
+      ],
+      "sourceText": "Horns",
+      "targetText": "Рога"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4980,
+        [
+          "_raceDescription"
+        ]
+      ],
+      "sourceText": "An ancient, thriving race of dryads who are tactful and cunning. Poons have adapted beyond being prey from the Deep Forest, able to take on any foe that stands against them.",
+      "targetText": "Древний процветающий народ тактичных и хитрых дриад. Когда-то пуны были добычей в Глухом лесу. Теперь они способны дать отпор любому врагу."
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4980,
+        [
+          "_miscName"
+        ]
+      ],
+      "sourceText": "Antlers",
+      "targetText": "Ветвистые рога"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4981,
+        [
+          "_raceDescription"
+        ]
+      ],
+      "sourceText": "Reptillian hermits who are naturally adept in the use of magic. The Kubold's homeland resides within a distant arid desert, sealed by arcane energies.",
+      "targetText": "Рептилии-отшельники с врождённой склонностью к магии. Родина куболдов скрыта в далёкой засушливой пустыне, за печатью магических сил."
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4981,
+        [
+          "_miscName"
+        ]
+      ],
+      "sourceText": "Horns",
+      "targetText": "Рога"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4982,
+        [
+          "_raceDescription"
+        ]
+      ],
+      "sourceText": "Elegant and dexterious travellers, and likely to be materialistic. Once matured, Byrdles are sworn to leave their flock from their kingdom to find their eternal destiny.",
+      "targetText": "Изящные, ловкие путешественники, которым обычно дороги материальные блага. Повзрослев, бёрдлы дают обет покинуть свою стаю и королевство, чтобы найти своё вечное предназначение."
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4982,
+        [
+          "_miscName"
+        ]
+      ],
+      "sourceText": "Beak",
+      "targetText": "Клюв"
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4983,
+        [
+          "_raceDescription"
+        ]
+      ],
+      "sourceText": "Compact, yet sturdy. Always eager for adventure beyond their scope. Changs come from a mysteriously advanced civilization, but were often outcasts and seen as troublemakers.",
+      "targetText": "Невысокие и крепкие. Всегда ищут приключений за пределами привычного. Чанги происходят из загадочной развитой цивилизации. Там их часто считали возмутителями спокойствия, и они нередко оказывались изгоями."
+    },
+    {
+      "id": [
+        "asset",
+        "sharedassets0.assets",
+        4983,
+        [
+          "_miscName"
+        ]
+      ],
+      "sourceText": "Whiskers",
+      "targetText": "Усы"
+    }
+  ]
+}

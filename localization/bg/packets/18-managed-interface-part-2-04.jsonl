@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Списъкът със задачи е пълен"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Вече изпълняваш тази задача"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Инвентарът е пълен и не можеш да приемеш задачата"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Получи предмет за задачата: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Приета задача: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Инвентарът за екипировка е пълен"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Инвентарът за консумативи е пълен"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Няма място за стоки за размяна"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Изоставена задача: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Не си в група"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Само водачът на групата може да го направи"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"The objective name and both counter values need only the original punctuation."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Предаде x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" — задачата е завършена!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Споделяш "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" с "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Точките за умения са нулирани."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Вече имаш клас"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Не можеш да преминеш към {0}. Изисква се ниво {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Тук не можеш да избереш клас"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Вече имаш подклас"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Необходим клас: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Необходим клас — "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Необходимо ниво — {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Тук не можеш да избереш клас"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Получи точки за умения. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Използвано умение: "}

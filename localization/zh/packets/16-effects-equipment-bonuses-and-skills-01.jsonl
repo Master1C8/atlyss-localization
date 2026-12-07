@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>解锁并强化灵巧系武器的蓄力攻击和跳跃攻击。</color>\n\n进行蓄力攻击时，$CHARGEATKINPUT。\n\n此外，灵巧系武器的伤害提高<color=yellow>40%</color>。"}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>解锁心智系武器的蓄力攻击。</color>\n\n进行蓄力攻击时，$CHARGEATKINPUT。\n\n此外，心智系武器的伤害提高<color=yellow>40%</color>。"}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>解锁并强化力量系武器的蓄力攻击和跳跃攻击。</color>\n\n进行蓄力攻击时，$CHARGEATKINPUT。\n\n此外，力量系武器的伤害提高<color=yellow>40%</color>。"}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"连续攻击施法者前方近处的目标，每次造成 $DMG 点伤害，最多命中四次。无法闪避。"}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"嘲讽周围的目标，使其仇恨值达到最高，并降低其防御。"}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"向多个方向发射投射物，造成两次伤害，每次 \n$DMG 点。"}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"发射一记能穿透目标的精准射击，造成 $DMG 点伤害。无法闪避。"}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"同时发射三枚火弹，造成 $DMG 点火系伤害。前两枚向前飞去，第三枚绕着施法者旋转。"}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"射出多枚冰针，每枚造成 $DMG 点水系伤害，并施加使目标减速的魔法状态。"}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"将地面塑成一排九根尖石柱，每根造成 $DMG 点土系伤害。命中时可能造成流血。"}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"在施法者前方升起三道冰冷的水柱，每道造成 $DMG 点水系伤害。"}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"向施法者前方打出一枚风之符文，命中时大幅击退目标，并造成 $DMG 点自然系伤害。"}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"召唤巨石砸向地面，击退目标并造成 $DMG 点土系伤害。"}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"立即为施法者和附近盟友恢复 $DMG 点生命值。"}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"消耗施法者的生命值，恢复 <color=yellow>50</color> 点法力。"}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"消耗法力，立即回满施法者的耐力。"}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"对等级低于战士或最多高出 2 级的来袭攻击，消除强击退效果。<color=yellow>对陷阱和环境伤害无效。</color>\n\n格挡攻击的耐力消耗降低 <color=yellow>50%</color>。\n\n此外，成功格挡时有 <color=yellow>45%</color> 的概率不消耗耐力。"}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"战士突进并重击近处目标，对每个目标造成 $DMG 点伤害。 \n\n按住 $DASHINPUT 蓄力，蓄满后松开。<color=yellow>格挡、攻击或施放其他技能时无法蓄力。</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"成功招架近战攻击后，战士可将伤害反弹给攻击者。\n\n此外，招架的有效时长和招架使目标失衡的时间都延长 <color=yellow>40%</color>。"}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"对附近目标造成 $DMG 点伤害，随后使其流血。"}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"战士把武器像回旋镖一样扔出，每次碰到目标都会造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"对近处目标发动致命一击，造成 $DMG 点伤害。生命值<color=yellow>不超过 30%</color>的非精英目标将立即死亡。 \n\n此外，战士恢复相当于伤害量 <color=yellow>15%</color> 的生命值。"}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"使战士及附近盟友陷入狂怒，<color=lime>暂时提高各项强度属性。</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"对近处目标造成 $DMG 点伤害，并使其眩晕。"}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"猛击地面，发出冲击波，对目标造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"用力跺地，对附近目标造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"使圣骑士心神从容、行止有度，法强和魔法防御均提高 <color=yellow>35 点。</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"在圣骑士脚下召唤圣泉，持续伤害附近目标，并治疗附近盟友及施法者，数值为 $DMG。产生大量仇恨。"}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"为圣骑士施加神圣印记，使下一次近战攻击对近处目标额外造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"解锁在两点之间快速传送的能力。连按两次 $DASHINPUT 即可闪现。"}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"法力恢复速度提高 <color=yellow>36%</color>，法力上限提高 <color=yellow>100</color> 点。"}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"凝聚一团会爆炸的奥术魔力，对受影响的目标造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"发射一枚命中时爆炸的魔法飞弹，最多命中四次，每次造成 $DMG 点高额伤害。"}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"召唤一只近距离的奥术利爪，斩击目标两次，每次造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"发出一柄能穿透目标的短程奥术长矛，造成 $DMG 点伤害，并对近处目标施加缚足状态。"}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"为施法者和附近盟友灌注神秘增益。"}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"在施法者周围释放一圈魔力，造成 $DMG 点伤害，并击退命中的目标。"}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"在施法者周围形成吸收伤害的魔法护盾。"}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"为附近友方目标与施法者恢复 $DMG 点生命值。"}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"召出一团爆裂的暗影魔云，造成 $DMG 点暗影伤害。被击中的目标会陷入致盲状态，命中率降低。"}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"使一定范围内的非精英目标陷入恐惧，短时间内四处乱跑。"}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"为施法者和附近盟友施加增益，提高技能施放速度与冷却速度。"}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"引导一场从天而降的冰晶风暴，持续一段时间，冻结范围内的目标并造成 $DMG 点水系伤害。"}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"向前释放宽阔的锥形火焰，造成 $DMG 点火系伤害，并点燃范围内受伤的目标。"}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"召唤符文，引出暗影旋涡，对范围内目标造成 $DMG 点暗影伤害，最多命中三次。"}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"召唤一只擅长进攻的使魔跟随魔导师。它会攻击魔导师攻击的目标，造成的魔法伤害范围为 $DMG。<color=yellow>\n\n使魔在场时，施法者的法力上限会降低，降低量等于召唤消耗的法力。</color>再次施放可遣返使魔。"}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"祝福施法者和附近盟友，使其经验获取加成提高 5%，同时提高神圣抗性和治疗加成。"}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"为施法者和附近盟友施加光之屏障，惩击打中他们的目标。"}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"发出神圣射线，治疗沿途的盟友，并持续伤害敌人，每次命中造成 $DMG 点神圣伤害。"}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"移除施法者与附近盟友身上的减益。"}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"在周围目标身上布下延时神圣炸弹，造成 $DMG 点神圣伤害，并降低神圣抗性。"}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"施放神圣符文，为施法者和附近盟友恢复 $DMG 点生命值，并施加持续治疗效果。"}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"复活大范围内所有死亡的盟友，并使其回满生命值。"}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"为施法者和附近盟友施加结界，提高暗影抗性和魔法防御。"}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"解锁<color=yellow>三段跳、冲刺跳和弹跳。</color>\n\n连按两次 $DASHINPUT 可冲刺跳，按住该键可弹跳。"}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"闪避率提高 <color=yellow>15%</color>，同时提高初始移动速度与冲刺速度。"}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"布置一个爆炸陷阱，有目标靠近时触发，造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"在施法者周围布置陷阱，持续对范围内目标造成 $DMG 点伤害。"}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"给施法者及附近盟友施加使人精力充沛、更加灵巧的增益。"}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"刺击附近目标，造成 $DMG 点伤害，并使其中毒。"}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"唤出雾幕，使施法者短暂隐身，并在隐身期间恢复生命值。"}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"抢劫近处目标，造成 $DMG 点伤害。被击中的怪物会被抢劫并陷入眩晕，同时掉落货币。被抢过的怪物不会再次掉落货币。"}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"射出一枚涂有毒液的投射物，造成 $DMG 点伤害，并使目标中毒。"}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"向空中发射一枚投射物，使碎片如雨般落在下方一定范围内。 \n\n持续对范围内目标造成 $DMG 点伤害。"}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"施加清念增益。下次施法将瞬间完成，无需消耗法力、生命值或耐力。 "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"施加增益，使下一次攻击的暴击率达到 100%。"}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"施加增益，提高移动速度和闪避率。"}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"将你送回圣所，并生成一道可返回施法地点的传送门。<color=lime>只能在圣所以外施放。</color>\n\n按 $RECALLINPUT 施放回返。"}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"施加持续恢复生命值的治疗效果。"}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"复活一名倒下的盟友。"}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"扔出一块石头，造成 $DMG 点伤害，并产生大量仇恨。"}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"射出一枚汲取飞弹，在命中的目标身上生成怪异水蛭。水蛭造成伤害时会为施法者恢复生命值。"}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"施加增益，免疫击退并自动招架来袭的攻击。"}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"敏捷"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"闪避率提高 $STAT_EVASION。"}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"强化"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"防御提高 $STAT_DEFENSE。"}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"再生"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"恢复 $BASEPOWER 点生命值，$RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"智慧"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"魔法防御提高 $STAT_MAGICDEFENSE。"}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"厄咒"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"各项强度属性降低 $STAT_ATTACKPOWER。"}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"灼烧"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"造成 $APPLY_HEALTH 点火系伤害，$RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"寒冷"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"移动速度降低 $MOVSPEED。"}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"脆弱"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"防御降低 $STAT_DEFENSE。"}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"裂伤"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"造成 $BASEPOWER 点流血伤害，$RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"中毒"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"造成 $APPLY_HEALTH 点自然系伤害，$RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"物理"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"魔法"}

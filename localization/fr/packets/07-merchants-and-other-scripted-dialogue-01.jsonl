@@ -1,0 +1,119 @@
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Tu veux acheter de la teinture ?"}
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Tu veux acheter de la teinture ?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"On s’est déjà parlé ?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Rebonjour ! Tu veux acheter de la teinture ?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"T’as l’embarras du choix, j’ai toutes les teintures !"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89355,["_shopkeepResponses",0]],"target":"Merci !"}
+{"id":["asset","resources.assets",89355,["_shopkeepRejections",0]],"target":"Je n’achète rien."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ces trésors sont à toi si tu as ce que je désire…"}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Rapporte-moi ce qui me fait envie et tout ça est à toi…"}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ouiiiii....."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ouiouioui ! Tu as ce qu’il me faut ? En échange, je te donnerai ce qu’il te faut."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Salut, toi ! Moi, c’est Frankie."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"J’ai des trucs intéressants pour toi. Tu veux y jeter un œil ?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Une autre fois…"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"C’est pas dangereux ?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"D’accord, je vais acheter."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Tu veux acheter quelque chose ?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hé, fais pas attention à moi ! Fantômes ou pas, je suis là pour vendre !"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Tu cherches quoi ?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Salut ! J’ai quelques trucs à vendre."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Pas maintenant."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"C’est pas dangereux ?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Bon, je vais acheter."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"J’ai des parchemins de compétence à vendre !"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Fais des réserves de pots de baume, d’accord ?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"À plus !"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Hé, c’est drôle que tu me demandes ça…"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Pas de quoi s’inquiéter. Ces morts-vivants me font pas vraiment peur."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Mais… ceux des catacombes, un peu plus loin, ont l’air assez flippants. Y a du trésor à rafler là-dedans, tu sais…"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Si je trouvais un moyen d’entrer sans y laisser ma peau, je ferais de bonnes affaires."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Fais gaffe si jamais tu comptes y aller."}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",0]],"target":"Merci bien à toi !"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",1]],"target":"Jolies, jolies pièces !"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",2]],"target":"Pas un mauvais choix, hein ?"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",3]],"target":"Finalement, c’est pas si mal, ici."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",0]],"target":"Je peux pas, pardon !"}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",1]],"target":"Je fais pas ce genre d’affaires."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",2]],"target":"C’est pas ce que je cherche."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hé hé, qu’est-ce qu’on a là ?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Skrit voit quelqu’un qui veut acheter ?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ahh… oui oui oui, Skrit te souhaite la bienvenue…"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Tu crois avoir de la chance ? Ça tourne pas comme tu veux ?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Skrit veut bien quelques pièces… Avec un peu de chance, ça t’aidera pour la suite de ton voyage."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Skrit a eu son lot de malchance, mais l’argent sait se faire entendre. Ce qui brille fait pencher la balance."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Si t’as des pièces à miser, parle à Skrit, hé hé…"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Nan, à plus."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Je me lance."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Skrit a quelques beaux trucs qui brillent en réserve…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Skrit se dit que tu crois en ta chance…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Faisons pencher la balance…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hé, ça te dit de tenter ta chance ?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Peut-être plus tard."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Des jeux d’argent ?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"D’accord, c’est parti."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Hé hé… Skrit a la marchandise."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Skrit aime ton choix ! Chk’Chk’Chk…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Voyons où tombe la bille…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Plein de bonnes choses qui brillent, ici…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"J’en ai fini…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Hein ? Skrit a peut-être oublié de te dire…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Donne quelques pièces à Skrit et tu pourrais avoir un joli truc en retour…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Ça te regarde pas, d’où Skrit sort sa marchandise ! Motus !"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Tu peux aussi relancer l’offre de Skrit, sans rien payer ! Tu verras juste pas ce que c’est avant d’acheter."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Skrit propose une meilleure marchandise à mesure que tu gagnes en force. Souviens-t’en."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"D’accord, à plus."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Je vais jouer."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",0]],"target":"Hum…"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",1]],"target":"T’as tenté ta chance, hein ?"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",2]],"target":"Ah, c’est quoi, ça ? Hé hé hé…"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",3]],"target":"Skrit trouve que c’est une affaire."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",0]],"target":"Skrit a pas besoin de tes trucs."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",1]],"target":"Euhhh, nan !"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",2]],"target":"C’est pas des pièces qui brillent, ça !"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",3]],"target":"C’est toi qui achètes chez Skrit. Skrit t’achète rien !"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ouaf ouaf ! (Des objets, des objets !!)"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber…"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (C’est tout ?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ouaf ouaf ! (Des objets, des objets !!)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Aou, aou, aou ! (C’est pas trop tôt ! Où est la marchandise ?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Aouh, ouaf !! (T’as quelque chose pour moi ?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"À plus !"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (C’est tout ?)"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Je te salue. Peut-être souhaites-tu en savoir plus sur moi ?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Je suis le Miroir d’illusion, une création d’Angela. Seule la personne qui choisit de me parler peut entendre ma voix."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Apporte-moi des pierres d’illusion et je pourrai changer ton apparence de façon permanente. Garde à l’esprit que tu ne peux pas prendre la forme d’une autre espèce."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Des pierres d’illusion ?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"L’apparence de l’équipement ?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",3,"_selectionCaption"]],"target":"Regarder dans le miroir."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ah, oui. As-tu trouvé l’inspiration pour une nouvelle apparence ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"On dirait que l’inspiration t’est venue…"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Souhaites-tu adopter une nouvelle apparence ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Des pierres d’illusion ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"L’apparence de l’équipement ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Regarder dans le miroir."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"On commence ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Qu’as-tu en tête ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Quelle apparence recherches-tu ?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Commençons."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Les pierres d’illusion sont la source principale de mon pouvoir, ou plutôt de mon service."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Elles ne constituent pas à proprement parler une monnaie, mais font partie des objets d’échange."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Les pierres d’illusion s’achètent à prix fort ou se trouvent dans le monde extérieur."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Chaque changement d’apparence te coûtera une pierre d’illusion."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Je vois. Sinon…"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Tu peux modifier l’apparence de ton équipement sans recourir à mes services."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Pour cela, il te faudra toutefois des pierres d’illusion."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Ouvre le menu de l’inventaire, puis appuie sur le bouton Apparence en haut à droite du menu à onglets pour accéder aux emplacements d’apparence."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Tu peux modifier l’apparence de tout ton équipement, à l’exception des armes et des anneaux."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Pour changer l’apparence d’un emplacement, tu dois d’abord y avoir équipé une pièce."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Garde à l’esprit que tu ne peux pas transmogrifier une pièce d’équipement dont le niveau dépasse le tien."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"À présent que tu sais tout cela, j’imagine que les idées ne manquent pas, n’est-ce pas ?"}

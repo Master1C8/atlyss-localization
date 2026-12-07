@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Гучність довкілля\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Зображення"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Вертикальна синхронізація"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Вимкнути розліт решток ворогів"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Прив’язка"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Скасувати / Ривок\nКомірка вміння"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Вимкнути спідню білизну"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Сховати / Дістати зброю"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Показувати час відновлення в комірках дій"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"Дозволяти Unicode (на хості)"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Повернення"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Комірка вміння 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Прив’язка"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Комірка вміння 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Керування"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Налаштування курсора"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Рух"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Апаратний курсор"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Комірка вміння 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Висока"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Середня"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Низька"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Дуже низька"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Варіант А"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Приховати лічильник кадрів <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Рухатися вбік, якщо рухаєшся під час атаки"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Прив’язка"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Гучність голосу\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Прив’язка"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Білінійна (плавно)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Швидка комірка 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Назва ділянки"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Ігрові події"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Уміння, прив’язане до душі"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Чат"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Повідомлення події"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Назва вміння"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Яскравість деталей"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Поклад ресурсу (рів. 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Чекаємо на лідера групи..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"рів. 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Маг. крит. удар"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Змінити"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Хвіст"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Мета завдання:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Яскравість"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"The Roman numeral is the displayed tier."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Низ"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"The stock counter delimiter is retained."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Позначка шкоди / базової характеристики"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Зачарувати предмет"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Насиченість деталей"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Лобі Atlyss"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Відтінок волосся"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Назва класу"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Відкриті лобі видно всім, і до них може приєднатися будь-хто."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 од. валюти"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Вимкнути хост (20 с)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Застосувати"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Потрібний рівень"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"The Roman numeral is the displayed tier."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Назва класу"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Назва вміння"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Скасувати"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Застосувати"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Скасувати"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Яскравість"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Консоль хоста"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Змінити"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"The stock counter delimiter is retained."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric UI preview value is locale-neutral."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Відтінок волосся"}

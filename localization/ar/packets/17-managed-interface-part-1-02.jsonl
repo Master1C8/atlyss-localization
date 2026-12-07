@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"العتاد (علامة التبويب {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"المستهلكات (علامة التبويب {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"أغراض للمبادلة (علامة التبويب {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"المستهلكات"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"أغراض للمبادلة"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (كتاب فئة)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (لفافة مهارة)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (مكتملة)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (قيد التنفيذ)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"المهمة غير مكتملة"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"إكمال المهمة"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"اختيار مهمة"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"المهمة مقفلة"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"المهمة غير مكتملة"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"سجلّ المهام ممتلئ"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"قبول المهمة"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"المهمة مقفلة"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"الخبرة {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"الحدّ الأقصى"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"المستهلكات"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"أغراض للمبادلة"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"الأغراض المبيعة"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"شراء الغرض"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"شراء كمية"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"هذا المتجر لا يشتري الأغراض."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"هذا المتجر لا يشتري الأغراض."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"بلا قيمة"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"هذا الغرض غير مطلوب لدى المتجر."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"الكمية غير كافية من: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Placeholder for an empty shop value."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"المستهلكات"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"أغراض للمبادلة"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"الأغراض المبيعة"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"المظهر الوهمي: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"يتعذّر تغيير المظهر"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Initial numeric quantity in the quantity prompt."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"تُركت المهمة: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"مظهر العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"إسقاط الغرض"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"تقسيم الكمية"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"بيع كمية"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"بيع الغرض"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"وضع الغرض في خانة التسحير"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"وضع في المخزن"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"إسقاط الغرض"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"قفل السلاح"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"إظهار / إخفاء"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"إزالة مظهر العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"نزع العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"فرز الأغراض"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"المستهلكات"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"أغراض للمبادلة"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"مظهر العتاد"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"الإحصاءات"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"باهظ الثمن"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"حفظ وخروج"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - الإصدار "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"حُفظ ملف الشخصية..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"حُفظ ملف الشخصية..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"سجلّ المهام ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"المهام المكتملة: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"المهام المكتملة: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (مستوى-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"المهمة مقفلة."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} خبرة"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Retains the order of the generated quest reward value and resource display label."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Placeholder for a cleared quest data field."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(مستوى-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(مستوى-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(كتاب فئة)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(لفافة مهارة)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"خانة فارغة"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"صفحة ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"صفحة ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"سجلّ المهارات العامة"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" — سجلّ المهارات"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" — سجلّ المهارات"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"المهارات العامة"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" — المهارات"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" — المهارات"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>الإحصاء الأساسي:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (الحدّ الأقصى للصحة)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (الحدّ الأقصى للمانا)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (الحدّ الأقصى للتحمّل)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (قوة الهجوم)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (قوة البراعة)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (قوة السحر)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (الدفاع)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (الدفاع السحري)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (احتمال الضربة الحرجة %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (احتمال الضربة السحرية الحرجة %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (احتمال التفادي %)"}

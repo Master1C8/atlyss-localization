@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Księga Mistyka"}
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytana"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój mistrzostwa umysłu"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój Curis"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Gaj Półksiężyca"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"oczyszczony (lv15-20)"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pieczęć Gaju Półksiężyca"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"dostrojona"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Gaj Półksiężyca"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"oczyszczony (lv20-25)"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój Crya"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pieczęć zachodniego skrzydła"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"dostrojona"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Pieczęć wschodniego skrzydła"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"dostrojona"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój mistrzostwa siły"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Księga Wojownika"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytana"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój prowokacji"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Ammagon","retention":"The tracker displays the approved character name in the nominative before the progress state."}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"odnaleziony"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój serii uderzeń"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Księga Bandyty"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytana"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój mistrzostwa zręczności"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój adrenaliny"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Zwój skupionego strzału"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"przeczytany"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Katakumby"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"oczyszczone (lv12-18)"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Katakumby"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"oczyszczone (lv6-12)"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Portal świata"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"odkryty"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Sklep"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"odkryty"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_prefix"]],"target":"Brama"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_suffix"]],"target":"odkryta"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_prefix"]],"target":"Koszary"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_suffix"]],"target":"odkryte"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Pieczęć"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"dostrojona"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"O rety!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ach!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ojej!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Co za ulga, Wezwanie zadziałało... Byłam niemal pewna, że twoja dusza przepadnie."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Jestem Angela Flux, mistyczna strażniczka Sanktuarium."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Rozumiem, że pewnie masz do mnie kilka pytań..."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ale najpierw pomogę ci się tu rozeznać, dobrze?"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm?","retention":"The stock questioning hesitation works as a short Polish reply in this default slot."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm?","retention":"This alternate slot repeats the same natural Polish hesitation as the default line."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Tak?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Och?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Chcę się dowiedzieć..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Masz jakieś zadania?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Cóż... Sprawdźmy, czym możesz się zająć, dobrze?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Cóż... Sprawdźmy, czym możesz się zająć, dobrze?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Hm, cóż... Zobaczmy..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Przydałoby się oczyścić ten świat, prawda?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jeszcze jedno..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Moja wiedza jest do twojej dyspozycji. W czym mogę ci pomóc?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Cóż, właściwie..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Kim są Mistycy?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Gdzie jesteśmy?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Kim jesteś?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Wezwanie?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Jesteśmy w Sanktuarium, ostatnim bastionie spokoju w tym skażonym świecie..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Żadna zła istota tu nie wejdzie, póki tu jestem. Tak chce los. Muszę tu pozostać, by chronić Sanktuarium."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Rozumiem. W każdym razie..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",0,"_dialogInput"]],"target":"Ogromna w tobie ciekawość, maleństwo..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",1,"_dialogInput"]],"target":"Jestem jedną z trojga strażników, którzy trwają przy tej krainie od samego początku."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",2,"_dialogInput"]],"target":"Kiedyś mogłam widzieć wszystko, lecz moja magia została stłumiona przez... niefortunne okoliczności."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",3,"_dialogInput"]],"target":"Mogę już tylko spajać ten rozbity świat i osłaniać Sanktuarium przed ciemnością."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogInput"]],"target":"Bez mojej magii twoja dusza tkwiłaby w uwięzieniu, stracona na zawsze... gdziekolwiek teraz by była."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Rozumiem. W każdym razie..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"To... niepokojące."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Jesteś w dobrych rękach, maleństwo..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Miej wiarę. Obok twojej duszy jest wiele innych, które mogą uchronić tę krainę przed zepsuciem."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Nie trać ducha i trzymaj głowę wysoko... Wierzę w ciebie."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Och? C-ciekawią cię moje nauki?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Ekhm... "}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Wybacz, rzadko ktoś mnie o to pyta."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Wybór klasy Mistyka wyzwala potencjał umysłu i pozwala rzucać potężne zaklęcia."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Mistycy osłaniają się barierą przed obrażeniami, miotają wybuchowymi pociskami i przeszywają wrogów z bliska..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Krótko mówiąc, tajemna magia Mistyków bierze się z mojej własnej mocy..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Sporo do przyswojenia, prawda?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",0,"_dialogInput"]],"target":"Ach, tak..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",1,"_dialogInput"]],"target":"Nie pochodzisz z tego świata, maleństwo. Kiedyś twoje życie toczyło się gdzieś daleko stąd."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",2,"_dialogInput"]],"target":"Mogło się zdarzyć wszystko. Nie mam co do tego pewności..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",3,"_dialogInput"]],"target":"Przywołałam twoją duszę i wiele innych, by mogły znów żyć i chronić ten świat przed ciemnością."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogInput"]],"target":"Zawsze będę dbać o czystość twojej duszy i chronić ją przed tym, co grasuje poza Sanktuarium."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Rozumiem. W każdym razie..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Dlaczego właśnie ja?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",0,"_dialogInput"]],"target":"To dla ciebie kolejna szansa na życie, prawda?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",1,"_dialogInput"]],"target":"Rozumiem, że cię to niepokoi..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",2,"_dialogInput"]],"target":"Ale po śmierci w czyśćcu krąg cierpienia wciąż się powtarza. Twoja dusza zazna więcej spokoju w tym świecie."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",3,"_dialogInput"]],"target":"Tego jestem całkiem pewna, maleństwo..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",0]],"target":"Trzymaj się, maleństwo..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",1]],"target":"Będę czuwać przy tobie."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",2]],"target":"Żegnaj, maleństwo."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",3]],"target":"Uważaj na siebie..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",0]],"target":"Ach, tak... To zadanie z pewnością wymaga skupienia."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",1]],"target":"Proszę, uważaj... Świat na zewnątrz jest nieprzewidywalny."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",2]],"target":"Modlę się o twoje powodzenie, wędrowna duszo..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",3]],"target":"Wróć bezpiecznie..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",0]],"target":"Dobra robota... Jeszcze sporo przed nami."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",1]],"target":"Ach, cudownie! Podaruję ci nagrodę..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",2]],"target":"Twoja obecność okazała się dla nas darem..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",3]],"target":"To o jedno zmartwienie mniej..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",4]],"target":"Za twój trud z pewnością należy się nagroda..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",5]],"target":"Świetnie się spisujesz. Odpocznij tylko, kiedy możesz..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",6]],"target":"Tak, pochwalam to..."}

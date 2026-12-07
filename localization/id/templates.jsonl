@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} dikalahkan: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} dikalahkan: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} dikalahkan: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} mencoba membagikan misi {quest}, tetapi kamu sudah menyelesaikannya.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} mencoba membagikan misi {quest}, tetapi kamu sedang menjalankannya.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} mencoba membagikan misi {quest}, tetapi kamu belum memenuhi syaratnya.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} membagikan misi {quest} kepadamu.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Buka/Tutup Menu Tab\n[{stats}] Pintasan Menu Statistik\n[{skills}] Pintasan Menu Keahlian"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Buka/Tutup Menu Tab\n[Left Shoulder Button] Tab Sebelumnya\n[Right Shoulder Button] Tab Berikutnya"}
+{"id":"level-up-menu-tutorials/3","target":"Sekarang kamu bisa memperoleh Kitab Kelas dari Angela, Sally, atau Enok di Suaka."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Pintasan Menu Inventaris\nTahan tombol interaksi untuk mengambil barang di sekitar secara otomatis."}
+{"id":"auto-pickup-tutorials/2","target":"Tahan [X] untuk mengambil barang di sekitar secara otomatis."}
+{"id":"crown-count/1","target":"{amount:n0} Koin Mahkota"}
+{"id":"crown-count/2","target":"{amount:n0} Koin Mahkota"}
+{"id":"crown-count/3","target":"{amount:n0} Koin Mahkota"}
+{"id":"lobby-result-count/1","target":"{count} lobi ditemukan."}
+{"id":"lobby-result-count/2","target":"{count} lobi ditemukan."}
+{"id":"colossus-branch-pools/1","target":"Dia tak boleh bersenang-senang sendirian, tahu!"}
+{"id":"colossus-branch-pools/2","target":"Sepertinya dia butuh bantuan kita, Saudaraku."}
+{"id":"colossus-branch-pools/3","target":"Kuat, kan? Kami sendiri yang membuatnya!"}
+{"id":"colossus-branch-pools/4","target":"Kami datang buat mengacaukan pesta!"}
+{"id":"colossus-branch-pools/5","target":"Ciptaan kita butuh bantuan, Saudaraku..."}
+{"id":"colossus-branch-pools/6","target":"Wah, ada petualang yang melawan ciptaan kita!"}
+{"id":"colossus-branch-pools/7","target":"Balik lagi, ya?"}
+{"id":"colossus-branch-pools/8","target":"Mereka kembali lagi, Saudaraku."}
+{"id":"colossus-branch-pools/9","target":"Kalian pikir masih punya kesempatan?"}
+{"id":"colossus-branch-pools/10","target":"Dengan senang hati kami akan membuat kalian menderita lagi!"}
+{"id":"colossus-branch-pools/11","target":"Menyedihkan sekali!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Jeda pakai {seconds} dtk.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Menghabiskan {mana} Mana.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Menghabiskan {health} Kesehatan.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Menghabiskan {stamina} Stamina.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Waktu rapal {seconds} dtk.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Rapal seketika.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>tahan [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>tahan [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Memerlukan perisai.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Memerlukan senjata jarak dekat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Memerlukan senjata jarak dekat berat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Memerlukan senjata jarak jauh.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Memerlukan senjata jarak jauh berat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Memerlukan senjata sihir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Memerlukan senjata sihir berat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (Peluang {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>setiap {rate} dtk</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Bertahan {duration} dtk</color>."}
+{"id":"steam-lobby-join-status/1","target":"Menyambungkan..."}
+{"id":"steam-lobby-join-status/2","target":"Mencoba menjalin hubungan..."}
+{"id":"steam-lobby-join-status/3","target":"Menunggu sinyal..."}
+{"id":"steam-lobby-join-status/4","target":"Sedang berkhotbah... eh, sedang menyiapkan cache?"}
+{"id":"steam-lobby-join-status/5","target":"Mencari jalan masuk..."}
+{"id":"steam-lobby-join-status/6","target":"Semoga lancar..."}
+{"id":"steam-lobby-join-status/7","target":"Bersiap-siap..."}
+{"id":"steam-lobby-join-status/8","target":"Bertahan dulu..."}
+{"id":"steam-lobby-join-status/9","target":"Berdoa..."}
+{"id":"steam-lobby-join-status/10","target":"Masih menunggu..."}
+{"id":"steam-lobby-join-status/11","target":"Berharap..."}
+{"id":"steam-lobby-join-status/12","target":"Mengurus semuanya..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 untuk membatalkan)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button untuk membatalkan)"}
+{"id":"generated-network-notices/1","target":"Pintunya terkunci. Perlu Kunci Dungeon."}
+{"id":"generated-network-notices/2","target":"Kamu merasa pulih sepenuhnya."}
+{"id":"generated-network-notices/3","target":"Kamu menumbangkan {player}."}
+{"id":"generated-network-notices/4","target":"Kamu harus bergabung dengan regu untuk mengirim pesan ke obrolan regu."}
+{"id":"generated-network-notices/5","target":"Mode Siaran aktif di lobi ini."}
+{"id":"generated-network-notices/6","target":"{player} tersambung."}
+{"id":"generated-network-notices/7","target":"Pemadaman server dibatalkan."}
+{"id":"generated-network-notices/8","target":"{player} dilarang masuk ke server."}
+{"id":"generated-network-notices/9","target":"{player} dikeluarkan dari server."}
+{"id":"generated-network-notices/10","target":"Server akan segera dimatikan (Pengatur Waktu: {count})."}
+{"id":"generated-network-notices/11","target":"Server akan dimatikan dalam {seconds} detik..."}
+{"id":"generated-network-notices/12","target":"Server akan dimatikan dalam {seconds} detik..."}
+{"id":"generated-network-notices/13","target":"{player} terputus dari server."}
+{"id":"generated-network-notices/14","target":"Koneksi dengan pemain yang diundang terputus."}
+{"id":"generated-network-notices/15","target":"{player} menolak undanganmu."}
+{"id":"generated-network-notices/16","target":"Kamu merasa segar setelah beristirahat..."}
+{"id":"generated-network-notices/17","target":"Kamu tak lagi merasa segar setelah beristirahat."}
+{"id":"generated-network-notices/18","target":"Pemain tidak ditemukan."}
+{"id":"generated-network-notices/19","target":"{player} sudah bergabung dengan regu."}
+{"id":"generated-network-notices/20","target":"{player} sedang sibuk."}
+{"id":"generated-network-notices/21","target":"{player} sedang sibuk."}
+{"id":"generated-network-notices/22","target":"Mengundang {player}..."}
+{"id":"generated-network-notices/23","target":"Kamu menunjuk {player} sebagai pemimpin regu."}
+{"id":"generated-network-notices/24","target":"Sekarang kamu pemimpin regu."}
+{"id":"generated-network-notices/25","target":"{player} sedang mencoba membangkitkanmu."}
+{"id":"generated-network-notices/26","target":"Tampilan di slot Helm lenyap."}
+{"id":"generated-network-notices/27","target":"Tampilan di slot Pelindung Dada lenyap."}
+{"id":"generated-network-notices/28","target":"Tampilan di slot Celana lenyap."}
+{"id":"generated-network-notices/29","target":"Tampilan di slot Jubah lenyap."}
+{"id":"generated-network-notices/30","target":"Tampilan di slot Perisai lenyap."}
+{"id":"generated-network-notices/31","target":"Pintunya terkunci. Perlu Kunci Dungeon."}
+{"id":"generated-network-notices/32","target":"Mengambil {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Kamu kekurangan {cost}."}
+{"id":"generated-network-notices/34","target":"Membeli {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Barang {item} lenyap."}
+{"id":"generated-network-notices/36","target":"Menjatuhkan {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Menjual {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Menjatuhkan {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Memperoleh Poin Atribut. (+{count})"}
+{"id":"generated-network-notices/40","target":"Memperoleh pengalaman. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} naik ke level {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Kamu sekarang level {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Memperoleh Poin Atribut. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} menaikkan {profession} ke level {level}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Kamu menaikkan {profession} ke level {level}!</color>"}
+{"id":"generated-network-notices/46","target":"Memperoleh pengalaman {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} menjadi {class}!"}
+{"id":"generated-network-notices/48","target":"{player} naik tingkat menjadi {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Kamu sekarang menjadi {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Kamu naik tingkat menjadi {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"Pesona Sihir saat ini: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Kamu mendapat Pesona Sihir {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Keahlian dipelajari: {skill}"}
+{"id":"vanity-cost/1","target":"Kamu kekurangan {item}."}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}

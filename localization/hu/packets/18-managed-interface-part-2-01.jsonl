@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Keresés..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Nem található játékos."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Üres hely"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"{0}. sz. {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"{0}. sz. {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"{0}. sz. {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0} p"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0} mp"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(A külső átalakítható)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(A külső nem alakítható át)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Érvénytelen tárgy"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"A leltár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Nem tehető a raktárba"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"A raktár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"INGYEN"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Passzív képesség"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Aktív képesség"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Támogató képesség"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Pontigény: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Még nem tanultad meg"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Lélekhez kötött képesség"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Passzív képesség"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Itt nem köthető lélekhez"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>({1}. sz.)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>({1}. sz.)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"The player-list entry uses an ellipsis while the field is pending."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Házigazda"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Oldal ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Egyjátékos mód"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Csatlakozás játékhoz"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Játék indítása házigazdaként (nyilvános)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Játék indítása házigazdaként (barátoknak)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Játék indítása házigazdaként (privát)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Csatlakozás az előszobához"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"{0}. mentés"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Karakter létrehozása"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Karakter kiválasztása"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"A törléshez pontosan írd be a karakter nevét."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Az előszobák keresése megszakadt."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"A beállítási profil mentve..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Nyomj meg egy gombot"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Nincs hozzárendelve"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Display refresh-rate unit retains the stock leading separator."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Equipment tooltip keeps its two assembled display components."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Felszerelés összevetése ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Felszerelés összevetése "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"{0}. sz."}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Kaszt: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Időtartam: <color=yellow>{0} mp.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>Viseléskor: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>Viseléskor: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>Viseléskor: {0} hatásereje +{1}%.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>Viseléskor: {0} időtartama +{1} mp.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>Viseléskor: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Sisak (páncél)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Mellvért (páncél)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Lábvért (páncél)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Köpeny (páncél)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Csecsebecse (páncél)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Ismeretlen felszerelés"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Ismeretlen]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"The mystery equipment tooltip conceals the value with three question marks."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Csak a vásárlás után derül ki, hogy mi ez."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} ({1} alapú fegyver)"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Sebzést meghatározó új tulajdonság: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}sebzés"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) alapsebzés</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}sebzés"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Pajzs (másik kéz)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Item tooltip combines its supplied value and display label."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} darabonként)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Ismeretlen tárgy"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Ismeretlen]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Csak a vásárlás után derül ki, hogy mi ez."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"The item tooltip opens the exact stock rich-text color tag here."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"{0} életerőpontot állít helyre."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"{0} manát tölt vissza."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"{0} állóképességet tölt vissza."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Használatakor {0} tapasztalatot kapsz."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"The inserted category or descriptor keeps its stock bracket wrapper."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Fogyóeszköz"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Csereáru"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Passzív képesség"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Aktív képesség"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Támogató képesség"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Képességet meghatározó tulajdonság: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} mana"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} életerőpont"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} állóképesség"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Skill tooltip joins two separately prepared text parts with a space."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Azonnal aktiválódik"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"Aktiválási idő: {0} mp"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"Újratöltés: {0} mp"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>Találatkor megszűnik.</color>"}

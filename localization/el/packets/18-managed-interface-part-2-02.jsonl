@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Χρησιμοποιείς ήδη αυτή τη βαφή"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Χρησιμοποιείται μόνο σε Ασφαλή Ζώνη"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Απαιτούμενη κλάση - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Έχεις ήδη υποκλάση"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Αδύνατος ο εξοπλισμός - Χαμηλό επίπεδο"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Αδύνατος ο εξοπλισμός - Ακατάλληλη κλάση"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Εκτελείς άλλη ενέργεια"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Απαιτείται "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" (σημείο συλλογής)"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Κάτω από το νερό"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Απαιτείται Επ-{0} στο επάγγελμα {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Άδειο σημείο συλλογής"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Δεν είναι έτοιμο"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Έχεις ήδη μάθει τη δεξιότητα"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Έχεις ήδη μάθει τη δεξιότητα"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Έχεις πλήρη Υγεία"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Έχεις πλήρη Μάνα"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Έχεις πλήρη Αντοχή"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Έχεις πλήρη Υγεία και Μάνα"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Έφτασες το μέγιστο επίπεδο"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Υπάρχει ισχυρότερη επίδραση"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Δεν έχεις ξοδέψει Πόντους Δεξιότητας"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Δεν έχεις ξοδέψει Πόντους Χαρακτηριστικών"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Τέλος φιλοξενίας: "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Αποσυνδέθηκες."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" φιλοξενείται κανονικά!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Απενεργοποιήθηκε η συνομιλία #Γενικά.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Ενεργοποιήθηκε η συνομιλία #Γενικά.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Απενεργοποιήθηκε η συνομιλία #Ομάδα.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Ενεργοποιήθηκε η συνομιλία #Ομάδα.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Απενεργοποιήθηκε η συνομιλία #Ζώνη.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Ενεργοποιήθηκε η συνομιλία #Ζώνη.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Καλώς ήρθες στο ATLYSS (έκδοση: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Η γενική συνομιλία είναι απενεργοποιημένη."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Η ομαδική συνομιλία είναι απενεργοποιημένη."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Η συνομιλία ζώνης είναι απενεργοποιημένη."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Γράψε μήνυμα... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#Γενικά... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#Ομάδα... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#Ζώνη... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"αποσυνδέθηκε η σύνδεση με ID {0} - δεν στάλθηκε κλειδί έκδοσης."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"αποσυνδέθηκε η σύνδεση με ID {0} - σε αποκλεισμό."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"αποσυνδέθηκε η σύνδεση με ID {0} - λανθασμένος κωδικός πρόσβασης."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' δεν είναι έγκυρη εντολή."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Μη έγκυρο όρισμα."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Εντολές: \n/shutdown - τερματίζει τη λειτουργία του διακομιστή. Πρόσθεσε αριθμό για αντίστροφη μέτρηση. (π.χ. /shutdown 5)\n/cancelsd - ακυρώνει αντίστροφη μέτρηση τερματισμού που βρίσκεται σε εξέλιξη. Απαιτείται ενεργή αντίστροφη μέτρηση.\n/starthost - εκκινεί τον διακομιστή. Απαιτείται να έχει τερματιστεί.\n/kick - αποσυνδέει έναν πελάτη _gamepadIsDetected. Απαιτείται ο αριθμός ID σύνδεσης ως όρισμα. (π.χ. /kick 2)\n/ban - όπως το /kick, αλλά απαγορεύει επίσης στη διεύθυνση του πελάτη να συνδεθεί στον διακομιστή. (π.χ. /ban 2)\n/clearbanlist - εκκαθαρίζει τη λίστα αποκλεισμών που έχει αποθηκευτεί στο προφίλ ρυθμίσεων φιλοξενίας.\n/clients - εμφανίζει όλους τους πελάτες _gamepadIsDetected στον διακομιστή μαζί με τα ID σύνδεσης.\n/maplist - εμφανίζει όλα τα στιγμιότυπα χαρτών που έχουν φορτωθεί στον διακομιστή.\n/clear - εκκαθαρίζει το αρχείο καταγραφής της κονσόλας."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Ο τερματισμός του διακομιστή είναι ήδη σε εξέλιξη."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Δεν βρίσκεται σε εξέλιξη τερματισμός του διακομιστή."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Ο διακομιστής λειτουργεί ήδη."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Δεν υπάρχουν πελάτες _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Δεν μπορείς να αποσυνδέσεις τον διοργανωτή!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"Δεν υπάρχει connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Δεν υπάρχουν πελάτες _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Δεν μπορείς να αποκλείσεις τον διοργανωτή!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"Δεν υπάρχει connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Δεν υπάρχουν αποκλεισμένοι πελάτες στη λίστα."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Δεν υπάρχουν πελάτες _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Βρέθηκαν {0} πελάτες _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Δεν υπάρχουν φορτωμένα στιγμιότυπα χαρτών."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Πλήθος στιγμιοτύπων χαρτών που βρέθηκαν: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Η λίστα αποκλεισμών εκκαθαρίστηκε."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Αποκλείστηκε το connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Αποσυνδέθηκε το connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Πρότυπο: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Σύνδεση σε εξέλιξη"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Connection field label and parameter format preserved."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Δεν μπορείς να αποσυνδέσεις τον διοργανωτή!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Δεν μπορείς να αποκλείσεις τον διοργανωτή!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Κωδικός πρόσβασης: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Χωρίς κωδικό πρόσβασης"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Λόμπι φίλων (μόνο με πρόσκληση)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Λόμπι Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Θύρα: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Συνδέσεις: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Λόμπι Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") αρχικοποιήθηκε..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Πληκτρολόγησε '/help' για τη λίστα εντολών κονσόλας."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Τα '<' και '>' δεν επιτρέπονται στα μηνύματα διακομιστή."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Ανώνυμο λόμπι"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Παίκτες: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Ping: {0}ms","retention":"Conventional latency label and timing unit."}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Το λόμπι αποκρύφτηκε. Ανανέωση αναζήτησης..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Η προσωρινή μνήμη κρυφών λόμπι εκκαθαρίστηκε..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Κρυφά λόμπι: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Το Steam δεν έχει αρχικοποιηθεί."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Φιλοξενία λόμπι"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Τα δημόσια λόμπι δημοσιεύονται ώστε να μπορούν να μπουν όλοι."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Η συμμετοχή στα λόμπι φίλων γίνεται με πρόσκληση ή από τη λίστα φίλων του Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Η συμμετοχή στα ιδιωτικά λόμπι γίνεται μόνο με πρόσκληση από τον διοργανωτή."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Το Steam δεν έχει αρχικοποιηθεί."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Αναζήτηση..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Πληκτρολόγησε τον κωδικό πρόσβασης"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Γεμάτο λόμπι"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Με κωδικό"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Συμμετοχή (φίλος Steam)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Διαφορετική έκδοση"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Μη έγκυρο"}

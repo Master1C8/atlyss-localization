@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"로비를 찾지 못했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"로비 생성 실패 - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"현재 게임 중입니다. 로비에 참가하려면 메인 메뉴로 돌아가세요."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"로비 참가 대기 중... 참가할 캐릭터를 선택하세요!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"연결 성공! (CTRL + F12로 취소)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"연결 성공! (Back Button으로 취소)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"참가 불가 - 로비가 사라졌습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"참가 불가 - 로비가 가득 찼습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"참가 불가 - 예기치 않은 오류가 발생했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"참가 불가 - 참가가 거부되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"참가 불가 - 참가를 너무 많이 시도했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"연결이 끊겼습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"자리 비움 상태로 전환했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"자리 비움 상태를 해제했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" 님이 파티에 초대했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Preserve the bracketed host indicator on the player nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (자리 비움)"}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Preserve the first four-field nameplate frame and level color tag."}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Preserve the second four-field nameplate frame and level color tag."}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"쓰러진 상태입니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"재사용 대기 중"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"스킬 없음"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"재사용 대기 중"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"마나 부족"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"기력 부족"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"시전 실패"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"체력이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"마나가 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"기력이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"아이템 수량 부족"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"아이템 수량 부족"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"장착한 방패가 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"방패를 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"방패를 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"이미 상태 효과가 적용 중입니다"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"여기서는 귀환할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"시전 중단"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"쓰러진 상태입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"아직 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"탈진"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"다른 행동 중입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"무장 해제 상태입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"장비 칸이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"다른 행동 중입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"무장 해제 상태입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"장착 해제: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"환영석이 부족합니다"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"장착 해제: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"장착: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"릴 감기"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"취소"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"부활시키기"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"상호작용"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"상호작용"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"길게 누르기"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"상호작용"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"이동"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"이동"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"열기"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"줍기"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"관련 퀘스트를 진행하고 있지 않습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"장비 칸이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"장비 칸이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"소모품 칸이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"교환 아이템 칸이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"부족: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"획득: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"획득: {0} (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"소모품 재사용 대기 중"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"쓰러진 상태입니다"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"안전 구역에서만 사용 가능"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"여기서는 사용할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"레벨 부족 (필요 레벨: Lv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"직업 조건 미충족"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"획득: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"놓쳤습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP를 해제했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP를 활성화했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"싱글 플레이에서는 PvP를 할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"여기서는 PvP를 할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"투기장에서는 PvP 설정을 바꿀 수 없습니다"}

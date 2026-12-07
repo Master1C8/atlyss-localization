@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2256, ["m_Text"]], "target": "远"}
+{"id": ["asset", "level0", 2258, ["m_Text"]], "target": "Tab 菜单"}
+{"id": ["asset", "level0", 2259, ["m_Text"]], "target": "取消"}
+{"id": ["asset", "level0", 2263, ["m_Text"]], "target": "名牌设置"}
+{"id": ["asset", "level0", 2265, ["m_Text"]], "target": "确认 / 跳跃"}
+{"id": ["asset", "level0", 2266, ["m_Text"]], "target": "跳跃"}
+{"id": ["asset", "level0", 2276, ["m_Text"]], "target": "攻击（按住）\n界面选择 +"}
+{"id": ["asset", "level0", 2277, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2286, ["m_Text"]], "target": "切换配装\n技能栏位"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 0, "m_Text"]], "target": "很近"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 1, "m_Text"]], "target": "近"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 2, "m_Text"]], "target": "远"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 3, "m_Text"]], "target": "很远"}
+{"id": ["asset", "level0", 2289, ["m_Text"]], "target": "重置镜头"}
+{"id": ["asset", "level0", 2293, ["m_Text"]], "target": "切换开关"}
+{"id": ["asset", "level0", 2296, ["m_Text"]], "target": "快捷栏位 1"}
+{"id": ["asset", "level0", 2302, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2303, ["m_Text"]], "target": "任务标签页"}
+{"id": ["asset", "level0", 2307, ["m_Text"]], "target": "显示设置"}
+{"id": ["asset", "level0", 2309, ["m_Text"]], "target": "游戏界面设置"}
+{"id": ["asset", "level0", 2312, ["m_Text"]], "target": "镜头 Y 轴位置"}
+{"id": ["asset", "level0", 2317, ["m_Text"]], "target": "在游戏中保留断开连接快捷键（Ctrl + F12）"}
+{"id": ["asset", "level0", 2319, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2325, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2326, ["m_Text"]], "target": "隐藏小地图"}
+{"id": ["asset", "level0", 2327, ["m_Text"]], "target": "音频设置"}
+{"id": ["asset", "level0", 2330, ["m_Text"]], "target": "屏幕模式"}
+{"id": ["asset", "level0", 2335, ["m_Text"]], "target": "格挡"}
+{"id": ["asset", "level0", 2336, ["m_Text"]], "target": "屏幕分辨率"}
+{"id": ["asset", "level0", 2342, ["m_Text"]], "target": "5", "retention": "Slider value displayed as a numeral."}
+{"id": ["asset", "level0", 2349, ["m_Text"]], "target": "90", "retention": "Slider value displayed as a numeral."}
+{"id": ["asset", "level0", 2365, ["m_Text"]], "target": "检测模拟摇杆"}
+{"id": ["asset", "level0", 2369, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2370, ["m_Text"]], "target": "拉远镜头\n物品快捷栏位"}
+{"id": ["asset", "level0", 2376, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2380, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2383, ["m_Text"]], "target": "音频"}
+{"id": ["asset", "level0", 2384, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2392, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2394, ["m_Text"]], "target": "隐藏技能点提示"}
+{"id": ["asset", "level0", 2397, ["m_Text"]], "target": "纹理过滤"}
+{"id": ["asset", "level0", 2402, ["m_Text"]], "target": "技能栏位 4"}
+{"id": ["asset", "level0", 2404, ["m_Text"]], "target": "冲刺"}
+{"id": ["asset", "level0", 2408, ["m_Text"]], "target": "5", "retention": "Slider value displayed as a numeral."}
+{"id": ["asset", "level0", 2410, ["m_Text"]], "target": "输入设置"}
+{"id": ["asset", "level0", 2413, ["m_Text"]], "target": "聊天框设置"}
+{"id": ["asset", "level0", 2414, ["m_Text"]], "target": "技能栏位 2"}
+{"id": ["asset", "level0", 2418, ["m_Text"]], "target": "格挡（按住）\n界面选择 -"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 0, "m_Text"]], "target": "关闭"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 1, "m_Text"]], "target": "2 倍多重采样"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 2, "m_Text"]], "target": "4 倍多重采样"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 3, "m_Text"]], "target": "8 倍多重采样"}
+{"id": ["asset", "level0", 2421, ["m_Text"]], "target": "技能栏位 5"}
+{"id": ["asset", "level0", 2430, ["m_Text"]], "target": "按住侧移键"}
+{"id": ["asset", "level0", 2444, ["m_Text"]], "target": "隐藏延迟计数器 <color=cyan>(PING XXms)</color>"}
+{"id": ["asset", "level0", 2456, ["m_Text"]], "target": "输入类型"}
+{"id": ["asset", "level0", 2457, ["m_Text"]], "target": "5", "retention": "Slider value displayed as a numeral."}
+{"id": ["asset", "level0", 2469, ["m_Text"]], "target": "互动\n技能栏位"}
+{"id": ["asset", "level0", 2474, ["m_Text"]], "target": "移动\n收起武器（按下）"}
+{"id": ["asset", "level0", 2482, ["m_Text"]], "target": "后期处理"}
+{"id": ["asset", "level0", 2485, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2486, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2499, ["m_Text"]], "target": "镜头灵敏度"}
+{"id": ["asset", "level0", 2512, ["m_Text"]], "target": "启用低色深着色效果"}
+{"id": ["asset", "level0", 2515, ["m_Text"]], "target": "关闭附魔辉光效果"}
+{"id": ["asset", "level0", 2525, ["m_Text"]], "target": "重置"}
+{"id": ["asset", "level0", 2527, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2531, ["m_Text"]], "target": "重置"}
+{"id": ["asset", "level0", 2532, ["m_Text"]], "target": "回返\n物品快捷栏位"}
+{"id": ["asset", "level0", 2533, ["m_Text"]], "target": "鼠标和键盘"}
+{"id": ["asset", "level0", 2544, ["m_Text"]], "target": "锁定目标"}
+{"id": ["asset", "level0", 2545, ["m_Text"]], "target": "镜头平滑"}
+{"id": ["asset", "level0", 2546, ["m_Text"]], "target": "属性标签页"}
+{"id": ["asset", "level0", 2548, ["m_Text"]], "target": "隐藏属性点提示"}
+{"id": ["asset", "level0", 2552, ["m_Text"]], "target": "快捷栏位 4"}
+{"id": ["asset", "level0", 2554, ["m_Text"]], "target": "镜头控制"}
+{"id": ["asset", "level0", 2555, ["m_Text"]], "target": "快捷栏位 3"}
+{"id": ["asset", "level0", 2564, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2570, ["m_Text"]], "target": "应用"}
+{"id": ["asset", "level0", 2575, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2576, ["m_Text"]], "target": "音乐音量"}
+{"id": ["asset", "level0", 2578, ["m_Text"]], "target": "音乐静音"}
+{"id": ["asset", "level0", 2580, ["m_Text"]], "target": "重置"}
+{"id": ["asset", "level0", 2583, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2587, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2591, ["m_Text"]], "target": "光标样式"}
+{"id": ["asset", "level0", 2593, ["m_Text"]], "target": "各向异性过滤"}
+{"id": ["asset", "level0", 2594, ["m_Text"]], "target": "淡出聊天文字"}
+{"id": ["asset", "level0", 2605, ["m_Text"]], "target": "下"}
+{"id": ["asset", "level0", 2606, ["m_Text"]], "target": "选择技能 / 物品栏位（按住）\n界面导航"}
+{"id": ["asset", "level0", 2619, ["m_Text"]], "target": "房主控制台"}
+{"id": ["asset", "level0", 2620, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2633, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2640, ["m_Text"]], "target": "淡出游戏消息"}
+{"id": ["asset", "level0", 2649, ["m_Text"]], "target": "纹理质量"}

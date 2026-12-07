@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"سمّ"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>الصليب السحري</color> بنسبة <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>ضربة بالدرع</color> بنسبة <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>النصال</color> بنسبة <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>طعنة قاتلة</color> بنسبة <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>خناجر كاتار</color> بنسبة <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>مخلب التدفق</color> بنسبة <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>الصولجانات</color> بنسبة <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>دوس</color> بنسبة <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>النصال العظيمة</color> بنسبة <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>يوم القبض</color> بنسبة <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>الأقواس</color> بنسبة <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>ريستورا</color> بنسبة <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"تمنح إصابة هدف بمهارة «إعدام» بركة تجدّد الصحة."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>إعدام</color> بنسبة <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>النصال العظيمة</color> بنسبة <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>طلقة مسمومة</color> بنسبة <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>الأقواس</color> بنسبة <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>قذيفة التدفق</color> بنسبة <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"يزيد مكافأة ضرر <color=yellow>الأجراس</color> بنسبة <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>إعدام</color> بنسبة <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"يزيد قوة مهارة <color=yellow>طلقة مسمومة</color> بنسبة <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"مسحوق طيفيّ"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"اختفاء. ينتهي عند الهجوم."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"استفزاز"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"يزيد التهديد ويخفّض الدفاع بمقدار $STAT_DEFENSE وقوة الهجوم بمقدار $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"أدرينالين"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"استُعيد التحمّل بالكامل."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"اندفاع الدم"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"يُلحق $APPLY_HEALTH من ضرر النزف $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"هيجان"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"يزيد جميع مؤشرات القوة بمقدار $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"ضربة بالدرع"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"صعق."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"موجة صادمة"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"صعق."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"دوس"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"يخفّض سرعة الحركة بمقدار $MOVSPEED. ويخفّض الدفاع بمقدار $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"وميض الصليب"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"يخفّض الدفاع السحري بمقدار $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"رمح التدفق"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"صعق."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"الإمداد السحري"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"يزيد قوة السحر بمقدار $STAT_MAGICPOWER والدفاع السحري بمقدار $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"انفجار نجمي"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"صعق."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"منشور"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"يمتصّ حتى $ABSORB من الضرر."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"سحابة داكنة"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"عمى. تنخفض دقّة الإصابة بمقدار $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"رعب"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"رعب. يتعذّر التحكّم."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"عجلة"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"يسرّع إلقاء المهارات ويقلّل مدّة انتظار إعادة استخدامها."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"مولتا"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"اشتعال. $APPLY_HEALTH من ضرر النار $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"خراب"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"يُلحق $APPLY_HEALTH من ضرر الظلّ $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"التكوين"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"يخفّض مقاومة الضرر المقدّس بمقدار $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"هيلوس"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"يعيد $BASEPOWER من الصحة $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"وقاية من الظلال"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"تزيد مقاومة الظلّ بمقدار $STAT_RESISTSHADOW والدفاع السحري بمقدار $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"أشواك حديدية"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"تُلحق $BASEPOWER من ضرر الطبيعة $RATE تخفّض أيضا سرعة الحركة بمقدار $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"خاتم المكر"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"يزيد التفادي بمقدار $STAT_EVASION. ويزيد احتمال الضربة الحرجة بمقدار $STAT_CRITRATE. ويزيد قوة البراعة بمقدار $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"طعنة قاتلة"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"تخفّض الدفاع بمقدار $STAT_DEFENSE. وتخفّض سرعة الحركة بمقدار $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"ستار الضباب"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"يمنح الاختفاء ويعيد $BASEPOWER من الصحة $RATE يزول التأثير عند الهجوم."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"يوم القبض"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"صعق وسلب على يد قاطع طريق. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"طلقة مسمومة"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH من ضرر الطبيعة $RATE ينخفض الدفاع أيضا بمقدار $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"بندقية خرطوش"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"جرس"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"كتاب تعاويذ"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"بلا سلاح"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"نصل عظيم"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"دبوس حربي"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"سلاح بعمود طويل"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"بركة"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"لعنة"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"التأهب"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"تُلقى المهارة التالية التي يسري عليها التأثير فوريا بلا كلفة. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"التركيز الداخلي"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"ضربة حرجة حتمية في الهجوم التالي الذي يسري عليه التأثير."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"خطوة للأمام"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"تزيد سرعة الحركة بمقدار $MOVSPEED والتفادي بمقدار $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"تعافٍ"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"يعيد $BASEPOWER من الصحة $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"علقة ماصة"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH من ضرر الامتصاص $RATE"}

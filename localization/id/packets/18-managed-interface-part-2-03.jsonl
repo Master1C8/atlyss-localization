@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Tidak ada lobi yang ditemukan."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Gagal membuat lobi - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Kamu sedang bermain. Kembali ke Menu Utama untuk bergabung dengan lobi."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Lobi dalam antrean... Pilih karakter untuk bergabung!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Berhasil terhubung! (CTRL + F12 untuk membatalkan)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Berhasil terhubung! (Tombol Back untuk membatalkan)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Tidak bisa bergabung - Lobi sudah tidak ada."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Tidak bisa bergabung - Lobi penuh."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Tidak bisa bergabung - Terjadi galat tak terduga."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Tidak bisa bergabung - Akses ditolak."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Tidak bisa bergabung - Terlalu banyak percobaan bergabung."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Koneksi terputus."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Kamu kini AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Kamu sudah tidak AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" mengundangmu ke regu."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Shares the short lobby host marker next to the player name."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"AFK is the standard player absence indicator in the localized interface."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Composes host marker, player display name, level and activity marker in the stock order."}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Preserves the alternate branch's nameplate fields and color scope."}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Kamu Tewas"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Masih dalam Jeda"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Tidak Ada Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Masih dalam Jeda"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Mana Tidak Cukup"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Stamina Tidak Cukup"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Gagal Aktif"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Kesehatan Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mana Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Stamina Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Jumlah Barang Tidak Cukup"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Jumlah Barang Tidak Cukup"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Tidak Memakai Perisai"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Perisai Tidak Bisa Digunakan"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Perisai Tidak Bisa Digunakan"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Efek Sudah Aktif"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Tidak Bisa Pulang dari Sini"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Keahlian Terinterupsi"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Kamu Tewas"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Kelelahan"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Sibuk"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Dilucuti"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Inventaris Perlengkapan Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Sibuk"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Dilucuti"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Melepas "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Batu Ilusi Tidak Cukup"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Melepas "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Memakai "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"GULUNG SENAR"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"BATAL"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"BANGKITKAN"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERAKSI"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERAKSI"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"TAHAN"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERAKSI"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"TELEPORTASI"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"TELEPORTASI"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"BUKA"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"AMBIL"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Misi Belum Diambil"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Inventaris Perlengkapan Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Inventaris Perlengkapan Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Inventaris Barang Habis Pakai Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Inventaris Barang Tukar Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Jumlah yang dibutuhkan belum cukup: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Kamu mendapat: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Mengambil {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Barang Habis Pakai Masih dalam Jeda"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Kamu Tewas"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Hanya di Zona Aman"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Tidak bisa digunakan di sini"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Level Terlalu Rendah (Perlu: Lv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Kelas Tidak Sesuai"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Mendapat "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Lolos"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP dinonaktifkan."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP diaktifkan."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"PvP Tidak Tersedia dalam Mode Pemain Tunggal"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"PvP Tidak Tersedia di Sini"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Pengaturan PvP Tidak Bisa Diubah di Arena"}

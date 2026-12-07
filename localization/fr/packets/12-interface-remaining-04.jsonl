@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Version 0.0.0a","retention":"Title and version sample have identical French display wording."}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Entrer dans le donjon (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Entrer dans le donjon (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Stockage d’objets"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Glossary realm name on this selection button."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock key for the fourth quick slot."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Quêtes terminées : 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Quitter le jeu"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Espèce"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Original dexterity power bonus sample."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Texte du résumé"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Contraste des cheveux"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Quantité"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Enchantement d’objet"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Manette détectée.\nChoisis un type de commandes."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Diviser"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Original currency counter sample."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Points à dépenser"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Accepter la quête"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Journal des quêtes : 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Pseudo"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Contraste (divers)"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Item quantity sample."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Teinte"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Retirer"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Mot de passe du salon public"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Description de la compétence"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Nom de la carte"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Nom du lieu"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Les interactions en ligne peuvent varier d’un salon public à l’autre.\n\nSi tu héberges un salon, tu peux expulser ou bannir des personnes au besoin. Ouvre la Console de l’hôte dans le menu Échap, puis sélectionne un client dans la liste. Les boutons d’expulsion et de bannissement se trouvent sous la liste. Les ID de connexion apparaissent à côté des noms de personnage dans cette console.\n\nTu peux aussi mettre d’autres personnes en sourdine. En jeu, ouvre l’onglet Participants avec [O] (touche par défaut), sélectionne la personne souhaitée dans la liste, puis appuie sur le bouton de mise en sourdine.\n\nAmuse-toi bien !"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Participants"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Original quantity sample in this quick slot."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Sélectionner une personne"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Glossary-approved realm name in this text control."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Public","retention":"French lobby visibility label with the same spelling."}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Amis"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privé"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Critical bonus sample."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Rejoindre le groupe"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"PV max."}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Nettoyage"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Réinitialiser les points"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Stock quantity sample in this other quick slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Choisis une quête."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Points disponibles"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Valeur"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Luminosité des cheveux"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"PV max."}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Torse"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Choix du personnage"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Divers"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Défense"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"Original sample for the stock game clock format."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Corps"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Stock gear capacity sample."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturation","retention":"French slider label with equivalent wording."}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Invite contextuelle"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Tu peux aussi modifier ce réglage dans le menu des paramètres.\n*Cette invite ne réapparaîtra plus après confirmation."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Équipement"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Description de l’équipement"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Force"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Puissance d’attaque"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Magic defense bonus sample."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Équipement de départ"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Emplacement vide"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Changer d’apparence"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Compétence initiale"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Sourdine"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Aucune quête disponible -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Attributs"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Objet requis :"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Après confirmation, cette fenêtre ne s’affichera plus."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Appliquer une pierre de puissance (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Nom de l’instance"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Attribut de dégâts transmuté : Force"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Hauteur"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Original attribute counter sample."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Teinte du corps"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX t’invite à rejoindre un groupe."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturation","retention":"French label for this color slider."}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Maximum stamina bonus sample."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Saisis le nom du personnage pour confirmer."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Suivant >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Compétences"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Nom de l’objet"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"Dans un groupe"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Commandes à la manette"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Tout tirer au hasard ?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Rejoindre"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Comparer l’équipement [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Stock shortcut key for skill points."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Compris"}

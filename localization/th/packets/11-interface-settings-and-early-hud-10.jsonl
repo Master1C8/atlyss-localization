@@ -1,0 +1,96 @@
+{"id": ["asset", "resources.assets", 98029, ["m_Text"]], "target": "เคลื่อนด้านข้าง / โหมดเล็ง"}
+{"id": ["asset", "resources.assets", 98122, ["m_text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 98179, ["m_Text"]], "target": "ซ่อนแผงแจ้งเตือนแต้มค่าสถานะ"}
+{"id": ["asset", "resources.assets", 98187, ["m_Text"]], "target": "12", "retention": "Initial stamina count for this action slot."}
+{"id": ["asset", "resources.assets", 98194, ["m_Text"]], "target": "แท็บสกิล"}
+{"id": ["asset", "resources.assets", 98196, ["m_Text"]], "target": "99", "retention": "Initial current player level display."}
+{"id": ["asset", "resources.assets", 98206, ["m_Text"]], "target": "ระยะการแสดงผล"}
+{"id": ["asset", "resources.assets", 98207, ["m_Text"]], "target": "ระยะการแสดงผล"}
+{"id": ["asset", "resources.assets", 98230, ["m_Text"]], "target": "ด้านล่าง"}
+{"id": ["asset", "resources.assets", 98248, ["m_Text"]], "target": "2.8", "retention": "Initial decimal value on this control."}
+{"id": ["asset", "resources.assets", 98249, ["m_Text"]], "target": "2.8", "retention": "Initial decimal value on the duplicate control."}
+{"id": ["asset", "resources.assets", 98267, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98268, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98273, ["m_Text"]], "target": "ปิดการแสดงชุดชั้นใน"}
+{"id": ["asset", "resources.assets", 98298, ["m_Text"]], "target": "จัดตำแหน่งกล้องใหม่\nล็อกเป้าหมาย (กด)"}
+{"id": ["asset", "resources.assets", 98302, ["m_Text"]], "target": "เคลื่อนด้านข้างขณะถืออาวุธ"}
+{"id": ["asset", "resources.assets", 98303, ["m_Text"]], "target": "เคลื่อนด้านข้างขณะถืออาวุธ"}
+{"id": ["asset", "resources.assets", 98304, ["m_Text"]], "target": "ซ่อนไอคอนกำกับตัวเลข"}
+{"id": ["asset", "resources.assets", 98305, ["m_Text"]], "target": "ซ่อนไอคอนกำกับตัวเลข"}
+{"id": ["asset", "resources.assets", 98352, ["m_Text"]], "target": "99", "retention": "Initial current health display."}
+{"id": ["asset", "resources.assets", 98353, ["m_Text"]], "target": "ปรับแต่ง"}
+{"id": ["asset", "resources.assets", 98374, ["m_Text"]], "target": "สลับชุดอาวุธ"}
+{"id": ["asset", "resources.assets", 98385, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 98398, ["m_Text"]], "target": "ช่องลัดไอเทมใช้แล้วหมด"}
+{"id": ["asset", "resources.assets", 98456, ["m_Text"]], "target": "นั่ง"}
+{"id": ["asset", "resources.assets", 98457, ["m_Text"]], "target": "นั่ง"}
+{"id": ["asset", "resources.assets", 98463, ["m_Text"]], "target": "การเคลื่อนด้านข้าง"}
+{"id": ["asset", "resources.assets", 98476, ["m_Text"]], "target": "เปิดสถานะ PvP เมื่อทำได้"}
+{"id": ["asset", "resources.assets", 98477, ["m_Text"]], "target": "เปิดสถานะ PvP เมื่อทำได้"}
+{"id": ["asset", "resources.assets", 98572, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "resources.assets", 98576, ["m_Text"]], "target": "12", "retention": "Initial health count for this action slot."}
+{"id": ["asset", "resources.assets", 98585, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count with stock parentheses."}
+{"id": ["asset", "resources.assets", 98601, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count on this copy with stock parentheses."}
+{"id": ["asset", "resources.assets", 98613, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98614, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98619, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 98657, ["m_Text"]], "target": "สลับสถานะ PvP"}
+{"id": ["asset", "resources.assets", 98658, ["m_Text"]], "target": "สลับสถานะ PvP"}
+{"id": ["asset", "resources.assets", 98664, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98671, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "resources.assets", 98672, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "resources.assets", 98692, ["m_Text"]], "target": "0", "retention": "Initial attribute point count."}
+{"id": ["asset", "resources.assets", 98783, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98784, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 98791, ["m_Text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 98796, ["m_Text"]], "target": "แท็บไอเทม"}
+{"id": ["asset", "resources.assets", 98815, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 98872, ["m_Text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 98904, ["m_Text"]], "target": "เปิดแชต"}
+{"id": ["asset", "resources.assets", 98949, ["m_Text"]], "target": "12", "retention": "Initial stamina count for this action slot copy."}
+{"id": ["asset", "resources.assets", 98953, ["m_Text"]], "target": "กลับทิศกล้องแกน Y"}
+{"id": ["asset", "resources.assets", 98995, ["m_Text"]], "target": "ปิดเสียงแอป"}
+{"id": ["asset", "resources.assets", 98996, ["m_Text"]], "target": "ปิดเสียงแอป"}
+{"id": ["asset", "resources.assets", 99014, ["m_Text"]], "target": "ให้ข้อความแชตค่อย ๆ จาง"}
+{"id": ["asset", "resources.assets", 99033, ["m_Text"]], "target": "0", "retention": "Initial maximum health stat value."}
+{"id": ["asset", "resources.assets", 99094, ["m_Text"]], "target": "ปิดเอฟเฟกต์ศัตรูแตกเป็นชิ้น"}
+{"id": ["asset", "resources.assets", 99097, ["m_Text"]], "target": "ซิงก์แนวตั้ง"}
+{"id": ["asset", "resources.assets", 99130, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "resources.assets", 99162, ["m_Text"]], "target": "5", "retention": "Initial camera smoothing setting."}
+{"id": ["asset", "resources.assets", 99241, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 99283, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 99317, ["m_Text"]], "target": "0", "retention": "Initial strength stat value."}
+{"id": ["asset", "resources.assets", 99320, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "resources.assets", 99323, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ปิด"}
+{"id": ["asset", "resources.assets", 99323, ["m_Options", "m_Options", 1, "m_Text"]], "target": "มัลติแซมปลิง 2x"}
+{"id": ["asset", "resources.assets", 99323, ["m_Options", "m_Options", 2, "m_Text"]], "target": "มัลติแซมปลิง 4x"}
+{"id": ["asset", "resources.assets", 99323, ["m_Options", "m_Options", 3, "m_Text"]], "target": "มัลติแซมปลิง 8x"}
+{"id": ["asset", "resources.assets", 99351, ["m_Text"]], "target": "ซ่อนตัวนับผู้เล่นในอินสแตนซ์"}
+{"id": ["asset", "resources.assets", 99352, ["m_Text"]], "target": "ซ่อนตัวนับผู้เล่นในอินสแตนซ์"}
+{"id": ["asset", "resources.assets", 99359, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 99360, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "resources.assets", 99438, ["m_Text"]], "target": "12", "retention": "Initial stamina count for this separate slot."}
+{"id": ["asset", "resources.assets", 99469, ["m_Text"]], "target": "การควบคุมกล้อง"}
+{"id": ["asset", "resources.assets", 99477, ["m_Text"]], "target": "ช่องลัด 4"}
+{"id": ["asset", "resources.assets", 99502, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count on this panel."}
+{"id": ["asset", "resources.assets", 99532, ["m_Text"]], "target": "การกระทำ"}
+{"id": ["asset", "resources.assets", 99533, ["m_Text"]], "target": "การกระทำ"}
+{"id": ["asset", "resources.assets", 99566, ["m_Text"]], "target": "เคลื่อนด้านข้างขณะร่ายสกิลโจมตี"}
+{"id": ["asset", "resources.assets", 99567, ["m_Text"]], "target": "เคลื่อนด้านข้างขณะร่ายสกิลโจมตี"}
+{"id": ["asset", "resources.assets", 99578, ["m_Text"]], "target": "ช่องลัด 3"}
+{"id": ["asset", "resources.assets", 99585, ["m_Text"]], "target": "(0)", "retention": "Initial party quest count on this last copy."}
+{"id": ["asset", "resources.assets", 99609, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "resources.assets", 99625, ["m_Text"]], "target": "ด้านล่าง"}
+{"id": ["asset", "resources.assets", 99673, ["m_Text"]], "target": "12", "retention": "Initial health count for this action slot copy."}
+{"id": ["asset", "resources.assets", 99690, ["m_Text"]], "target": "ตั้งค่าการเล่นออนไลน์"}
+{"id": ["asset", "resources.assets", 99691, ["m_Text"]], "target": "ตั้งค่าการเล่นออนไลน์"}
+{"id": ["asset", "resources.assets", 99721, ["m_Text"]], "target": "99", "retention": "Initial numeric water resistance value."}
+{"id": ["asset", "resources.assets", 99791, ["m_Text"]], "target": "คืนค่าปุ่มควบคุม"}
+{"id": ["asset", "resources.assets", 99792, ["m_Text"]], "target": "คืนค่าปุ่มควบคุม"}
+{"id": ["asset", "resources.assets", 99872, ["m_Text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "resources.assets", 99876, ["m_Text"]], "target": "ช่องสัญญาณเสียง"}
+{"id": ["asset", "resources.assets", 99877, ["m_Text"]], "target": "ช่องสัญญาณเสียง"}
+{"id": ["asset", "resources.assets", 99906, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ไบลิเนียร์ (เรียบ)"}
+{"id": ["asset", "resources.assets", 99906, ["m_Options", "m_Options", 1, "m_Text"]], "target": "พิกเซลใกล้สุด (คมเป็นเหลี่ยม)"}
+{"id": ["asset", "resources.assets", 99907, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ไบลิเนียร์ (เรียบ)"}
+{"id": ["asset", "resources.assets", 99907, ["m_Options", "m_Options", 1, "m_Text"]], "target": "พิกเซลใกล้สุด (คมเป็นเหลี่ยม)"}

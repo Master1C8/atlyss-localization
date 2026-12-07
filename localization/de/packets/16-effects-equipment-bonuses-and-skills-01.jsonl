@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Schaltet aufgeladene Angriffe und Sprungangriffe mit Waffen frei, die mit Geschick skalieren, und verstärkt diese Angriffe.</color>\n\nZum Aufladen des Angriffs: $CHARGEATKINPUT.\n\nErhöht außerdem den Schaden von Geschickwaffen um <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Schaltet aufgeladene Angriffe mit Waffen frei, die mit Geist skalieren.</color>\n\nZum Aufladen des Angriffs: $CHARGEATKINPUT.\n\nErhöht außerdem den Schaden von Geistwaffen um <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Schaltet aufgeladene Angriffe und Sprungangriffe mit Waffen frei, die mit Stärke skalieren, und verstärkt diese Angriffe.</color>\n\nZum Aufladen des Angriffs: $CHARGEATKINPUT.\n\nErhöht außerdem den Schaden von Stärkewaffen um <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Trifft nahe Ziele vor dir mehrfach und verursacht bis zu viermal $DMG Schaden. Dem Angriff kann nicht ausgewichen werden."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Verspottet Ziele in der Umgebung, baut bei ihnen maximale Bedrohung auf und senkt ihre Verteidigung."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Feuert eine Streuung von Geschossen ab und verursacht \nzweimal $DMG Schaden."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Feuert einen gezielten Schuss ab, der Ziele durchdringt und $DMG Schaden verursacht. Dem Schuss kann nicht ausgewichen werden."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Wirkst du diesen Zauber, entstehen gleichzeitig drei Feuergeschosse, die $DMG Feuerschaden verursachen. Die ersten beiden fliegen nach vorn, das dritte kreist um dich."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Verschießt mehrere Eisnadeln, die je $DMG Wasserschaden verursachen. Der magische Effekt verlangsamt Ziele."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Formt den Boden zu einer Reihe aus neun Steinspitzen, die je $DMG Erdschaden verursachen. Treffer können Blutungen auslösen."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Beschwört vor dir drei Säulen aus eisigem Wasser, die je $DMG Wasserschaden verursachen."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Schickt eine Windglyphe nach vorn. Sie stößt getroffene Ziele weit zurück und verursacht $DMG Naturschaden."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Beschwört einen gewaltigen Felsbrocken und schmettert ihn zu Boden. Stößt Ziele zurück und verursacht $DMG Erdschaden."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Heilt dich und Verbündete in der Nähe sofort um $DMG."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Stellt <color=yellow>50</color> Mana wieder her und kostet dich Lebenspunkte."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Füllt deine Ausdauer sofort vollständig auf. Kostet Mana."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Verhindert starken Rückstoß durch Angriffe bis einschließlich zwei Stufen über deiner eigenen. <color=yellow>Gilt weder für Fallen noch für Umgebungsgefahren.</color>\n\nSenkt die Ausdauerkosten beim Blocken von Angriffen um <color=yellow>50%</color>.\n\nBei einem erfolgreichen Block besteht außerdem eine Chance von <color=yellow>45%</color>, gar keine Ausdauer zu verbrauchen."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Du stürmst vor und versetzt nahen Zielen einen schweren Hieb, der je $DMG Schaden verursacht. \n\nHalte zum Aufladen $DASHINPUT gedrückt. Lass die Taste los, sobald der Angriff voll aufgeladen ist. <color=yellow>Du kannst den Angriff beim Blocken, Angreifen oder Wirken anderer Fertigkeiten nicht aufladen.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Lässt dich Nahkampfschaden bei einer erfolgreichen Parade auf das Ziel zurückwerfen.\n\nVerlängert außerdem das Zeitfenster für Paraden und die Zeit, die das Ziel durch die Parade taumelt, um <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Verursacht bei nahen Zielen $DMG Schaden und lässt sie anschließend bluten."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Du wirfst deine Waffe wie einen Bumerang. Beim Kontakt mit Zielen verursacht sie fortlaufend $DMG Schaden."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Versetzt nahen Zielen einen tödlichen Hieb, der $DMG Schaden verursacht. Ziele ohne Elitestatus sterben sofort, wenn ihr Leben bei <color=yellow>30% oder weniger</color> liegt. \n\nAußerdem werden dir <color=yellow>15%</color> des verursachten Schadens als Leben gutgeschrieben."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Versetzt dich und Verbündete in der Nähe in Raserei <color=lime>und erhöht vorübergehend Angriffskraft, Geschickskraft und Magiekraft.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Fügt nahen Zielen $DMG Schaden zu und betäubt sie."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Schlägt auf den Boden und löst eine Schockwelle aus, die Zielen $DMG Schaden zufügt."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Beim Aufstampfen auf den Boden erleiden nahe Ziele $DMG Schaden."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Schenkt dir in der Paladinklasse Anmut und geistigen Rhythmus. Erhöht Magiekraft und Magieverteidigung um <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Beschwört unter dir einen heiligen Quell. Er schadet nahen Zielen und heilt dich und Verbündete in der Nähe über Zeit jeweils um $DMG. Erzeugt hohe Bedrohung."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Belegt dich als Paladin mit einem heiligen Signet. Dein nächster Nahkampfangriff fügt nahen Zielen zusätzlich $DMG Schaden zu."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Ermöglicht es dir, dich blitzschnell von einem Ort zum anderen zu teleportieren. Drücke für den Blinzelsprung zweimal kurz $DASHINPUT."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Erhöht das Tempo der Manaregeneration um <color=yellow>36%</color> und das maximale Mana um <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Erschafft eine Quelle explosiver arkaner Magie, die betroffenen Zielen $DMG Schaden zufügt."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Wirkt ein magisches Geschoss, das beim Aufprall explodiert, bis zu viermal trifft und pro Treffer $DMG schweren Schaden verursacht."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Beschwört eine arkane Klaue mit kurzer Reichweite, die Ziele zweimal schlägt und pro Hieb $DMG Schaden verursacht."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Erzeugt einen kurzen arkanen Speer, der Ziele durchbohrt und $DMG Schaden verursacht. Nahe Ziele werden festgesetzt."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Gewährt dir und Verbündeten in der Nähe eine mystische Stärkung."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Entfesselt um dich herum einen Ring magischer Energie, der $DMG Schaden verursacht und getroffene Ziele zurückstößt."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Formt um dich einen magischen Schild, der Schaden absorbiert."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Stellt bei dir und befreundeten Zielen in der Nähe $DMG Leben wieder her."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Beschwört eine explodierende Wolke aus Schattenmagie, die $DMG Schattenschaden verursacht. Sie blendet getroffene Ziele und senkt ihre Trefferchance."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Versetzt nahe Ziele ohne Elitestatus in Furcht. Sie laufen für kurze Zeit ziellos auseinander."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Gewährt dir und Verbündeten in der Nähe eine Stärkung. Ihr wirkt Fertigkeiten schneller und ihre Abklingzeiten laufen schneller ab."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Kanalisiert eine Zeit lang einen Sturm aus Eissplittern vom Himmel. Ziele im Wirkungsbereich frieren ein und erleiden $DMG Wasserschaden."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Beschwört in einem weiten Kegel Feuermagie, die $DMG Feuerschaden verursacht und getroffene Ziele im Wirkungsbereich in Brand setzt."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Beschwört eine Glyphe, die einen Wirbel aus Schattenmagie hervorbringt. Sie fügt Zielen im Wirkungsbereich bis zu dreimal $DMG Schattenschaden zu."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Beschwört einen kampfstarken Vertrauten. Er folgt dir als Magus und fügt den Zielen, die du angreifst, $DMG Magieschaden zu. <color=yellow>\n\nSolange der Vertraute beschworen ist, ist dein maximales Mana um die Manakosten verringert.</color> Wirke die Fertigkeit erneut, um ihn zu entlassen."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Segnet dich und Verbündete in der Nähe. Ihr erhaltet 5% mehr Erfahrung sowie einen Bonus auf Heiligresistenz und Heilung."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Hüllt dich und Verbündete in der Nähe in eine Lichtbarriere, die alle straft, die euch treffen."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Wirkt einen heiligen Strahl, der Verbündete auf seinem Weg heilt und getroffenen Zielen fortlaufend $DMG Heiligschaden zufügt."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Entfernt negative Zustände bei dir und Verbündeten in der Nähe."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Belegt Ziele in der Nähe mit einer zeitverzögerten heiligen Bombe, die $DMG Heiligschaden verursacht und ihre Heiligresistenz senkt."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Erschafft eine heilige Glyphe, die dich und Verbündete in der Nähe um $DMG heilt und bei euch einen anhaltenden Heileffekt auslöst."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Belebt alle gefallenen Verbündeten in einem großen Umkreis wieder und stellt dabei ihr Leben vollständig her."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Schützt dich und Verbündete in der Nähe und erhöht eure Schattenresistenz und Magieverteidigung."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Schaltet <color=yellow>Dreifachsprung, Sprintstoßsprung und Abprallen frei.</color>\n\nDrücke für einen Sprintstoßsprung zweimal kurz $DASHINPUT. Halte die Taste zum Abprallen gedrückt."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Gewährt einen Bonus von <color=yellow>15%</color> auf Ausweichen und erhöht zusätzlich das anfängliche Lauftempo und das Sprintstoßtempo."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Platziert eine Sprengfalle, die auslöst, wenn sich Ziele nähern, und $DMG Schaden verursacht."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Platziert um dich eine Falle, die Zielen im Wirkungsbereich fortlaufend $DMG Schaden zufügt."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Gewährt dir und Verbündeten in der Nähe eine belebende Stärkung, die euch geschickter macht."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Trifft Ziele in der Nähe und fügt ihnen $DMG Schaden zu. Vergiftet die Ziele."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Beschwört einen Nebel, der dich für kurze Zeit unsichtbar macht und dich heilt, solange du unsichtbar bist."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Überfällt nahe Ziele und verursacht $DMG Schaden. Getroffene Gegner werden ausgeraubt und betäubt und lassen Währung fallen. Gegner, die bereits ausgeraubt wurden, lassen keine weitere Währung fallen."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Verschießt ein vergiftetes Projektil, das $DMG Schaden verursacht und das Ziel vergiftet."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Feuert ein Geschoss in die Luft. Darunter regnen in einem Umkreis Splitter herab. \n\nFügt Zielen im Bereich fortlaufend $DMG Schaden zu."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Gewährt Freizauber. Deine nächste geeignete Fertigkeit wird sofort ausgelöst und kostet weder Mana noch Leben oder Ausdauer. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Gewährt eine Stärkung, die für den nächsten Angriff eine kritische Trefferchance von 100% garantiert."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Gewährt eine Stärkung, die dein Bewegungstempo und dein Ausweichen erhöht."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Bringt dich ins Refugium zurück und öffnet dort ein Portal, das dich zu deinem Ausgangspunkt zurückbringt. <color=lime>Nur außerhalb des Refugiums wirkbar.</color>\n\nDrücke für Rückkehr $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Löst einen Heileffekt aus, der mit der Zeit Leben wiederherstellt."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Belebt eine gefallene verbündete Seele wieder."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Wirft einen Stein, der $DMG Schaden verursacht und hohe Bedrohung erzeugt."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Verschießt ein saugendes Projektil, das am getroffenen Ziel unheimliche Blutegel hervorbringt. Wenn die Egel Schaden verursachen, heilen sie dich."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Gewährt eine Stärkung, die dich gegen Rückstoß immun macht und alle parierbaren Angriffe automatisch pariert."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Wendigkeit"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Erhöht das Ausweichen um $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Verstärkung"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Erhöht die Verteidigung um $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regeneration","retention":"'Regeneration' is also the German UI label or stock identifier for  at resources.assets:88739."}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Stellt $BASEPOWER Leben wieder her $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Weisheit"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Erhöht die Magieverteidigung um $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Verhexung"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Senkt Angriffskraft, Geschickskraft und Magiekraft um $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Verbrennung"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH Feuerschaden $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Kälte"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Senkt das Bewegungstempo um $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Brüchigkeit"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Senkt die Verteidigung um $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Risswunde"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER Blutungsschaden $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Gift"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH Naturschaden $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Physisch"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Magisch"}

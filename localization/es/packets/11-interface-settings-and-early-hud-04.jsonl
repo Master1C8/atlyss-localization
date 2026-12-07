@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Initial numeric attack value."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Nombre de habilidad"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Saturación de rasgos"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Action-slot stamina sample value."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Sala de ATLYSS"}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Numeric skill-point notice counter."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Brillo de rasgos"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Numeric mana counter for the action slot."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Lejos"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Numeric value on the player level display."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Numeric action-slot mana sample in this instance."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Initial magic-power field value."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Initial skill-point counter."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Numeric mana value on the associated action slot."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Initial current-level display sample."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Parte inferior"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Cola"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Initial attribute-point counter."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Control de cámara"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Nombre de habilidad"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Numeric stamina value for this action slot."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Party quest count and its parentheses."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Numeric health value for this action slot."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Numeric water-resistance value."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Initial dexterity counter."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Numeric health display in this action-slot instance."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Numeric sample in the assigned health counter."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Numeric current-mana display."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Numeric ammo display for this action slot."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Initial critical counter."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Initial defense counter."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Numeric attribute-point notice sample."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Numeric ammunition display in this slot."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Numeric fire-resistance value."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Ammo counter sample in this action-slot instance."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Initial movement-speed value."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Initial mana counter value."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Initial magic-defense value."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Initial maximum mana value."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Initial maximum stamina value."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Numeric earth-resistance value."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Initial strength counter."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Initial stamina counter value."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Parenthesized count for this party-quest display."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Nombre de habilidad"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Initial mind counter."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Initial experience display value."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Action-slot ammo quantity in this UI instance."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Numeric maximum-health display value."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral attached to this interface element."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Stamina sample value in this action-slot instance."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Stamina counter sample for the associated slot."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Brillo"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Numeric current-health display value."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Health sample quantity for this stock action slot."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Numeric stamina display for the associated action slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Initial health counter."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Numeric target-level sample."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Stock player-level number in this field."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Volver"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Mana quantity for the associated action-slot counter."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Consola de anfitrión"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Stock dungeon-key counter value."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Initial level counter."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Numeric player-level value for this UI instance."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Initial evasion counter."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Numeric shadow-resistance value."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Stock mana value in this action-slot display."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Roman numeral identifying the alternate control."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Ocultar aviso de puntos de habilidad"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Stock level number on this player display."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Party-quest count with original delimiters in this instance."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Initial range counter."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Saturación de rasgos"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Menú de pestañas"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Menú de pestañas"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Cancelar"}

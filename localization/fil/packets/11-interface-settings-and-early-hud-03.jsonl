@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Lakas ng Tunog ng Paligid\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Display","retention":"Uses the same familiar display label as the localized Mga Setting ng Display heading."}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Vertical Sync","retention":"Conventional graphics setting name used verbatim in the display menu."}
+{"id":["asset","level0",3051,["m_Text"]],"target":"I-off ang Pagkawatak-watak ng Kaaway"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Kanselahin / Sumugod\nSlot ng Kasanayan"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"I-off ang Panloob na Kasuotan"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Isuksok / Hugutin ang Sandata"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Ipakita bilang numero ang oras bago magamit muli ang mga slot ng aksiyon"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Para sa Host) Payagan ang Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Pagbalik"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Slot ng Kasanayan 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Slot ng Kasanayan 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Mga Kontrol"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Mga Setting ng Cursor"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Paggalaw"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Hardware Cursor Mode","retention":"Standard technical setting name for hardware cursor behavior."}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Slot ng Kasanayan 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Mataas"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Katamtaman"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Mababa"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Napakababa"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Itago ang Bilang ng FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Humakbang Patagilid Habang Umaatake at Gumagalaw"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Lakas ng Boses\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilinear (Makinis)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Mabilisang Slot 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Pangalan ng Lokal na Lugar"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Mga Abiso ng Laro"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Kasanayang Nakabigkis sa Kaluluwa"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Mensahe ng Pangyayari"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Liwanag ng Iba pa"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Serialized numerical default in the range counter."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Pinagkukunan (ant. 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Hinihintay ang Pinuno ng Pangkat..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"ant. 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Kritikal na Mahika"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Baguhin"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Buntot"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Experience counter preserves both stock numerals and separator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Numeric peer counter default."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Layunin ng Misyon:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Numeric placeholder for displayed player level."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral marking the second slot."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Pang-ibaba"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Literal divider rendered between values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Default numeric party quest count including its parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Pinsala / Batayang Katangian"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric Nature resistance placeholder."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Lagyan ng Mahika ang Bagay"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Tindi ng Kulay ng Iba pa"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Lobby ng ATLYSS"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Tono ng Kulay ng Buhok"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Action-slot health count placeholder."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Pangalan ng Klase"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Numeric player level value placeholder."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Ipapakita sa lahat ang mga pampublikong lobby para makasali ang sinuman."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Action-slot ammo count placeholder."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 Salapi"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Isara ang Host (20 seg)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Ilapat"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Kailangang Antas"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral marking the fifth slot."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Second health action-slot count placeholder."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Second ammo action-slot count placeholder."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Pangalan ng Klase"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Numeric Vitality counter default."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric magic critical default."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric maximum Mana default."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Ilapat"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Party quest count placeholder for this quest slot."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric Holy resistance placeholder."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric Mana action-slot placeholder."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Console ng Host"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Baguhin"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Numeric item count default."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Literal divider between this pair of values."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric placeholder for player level in this display instance."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Numeric Stamina action-slot placeholder."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Party quest count placeholder for this quest slot."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric maximum Health default."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Tono ng Kulay ng Buhok"}

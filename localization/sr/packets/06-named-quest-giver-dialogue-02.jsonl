@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Поздрав, ти што овуда путујеш..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ја сам Зуула, некадашња свештеница Светилишта из времена много пре него што се свет распао."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Саслушај моју молбу..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Одавно више нисам жива, али ме свето тло ове капеле чува да ме лудило не обузме."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ако желиш да ми помогнеш, одагнаш моје бриге и подариш мир немртвима под туђом влашћу, имам неколико задатака за тебе како бисмо сузбили зло које вреба унутра."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Хоћеш ли ми помоћи?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Неки други пут."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли неки задатак?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Хоћеш ли помоћи да у овој капели завлада мир?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Толико посла, а тако мало времена..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Катакомбе се морају прочистити..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Још не."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли неки задатак?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Тако сам уморна..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Имам свега неколико задатака за тебе..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Једног дана сви ћемо почивати у миру..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Тиранији ће ускоро доћи крај..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Збогом."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Знам да можеш да обавиш овај задатак."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Учинићемо да мртви коначно нађу мир."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Дошао је твој час... да окончаш његову клетву..."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Можеш ти то..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Још један дан мира за све нас..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"Капела је неко време на сигурном..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Никад нећу заборавити твоју помоћ..."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ко си и шта те доводи?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"...Разумем. Потичеш из другог света."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Слушај, немам много времена за љубазности. Као што можда знаш, ово место врви од чудовишта."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ти „Мехавепрови“ некад су ми били браћа, а сада су машине за убијање, жељне крви."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Претпостављам да је већ било прилике да упознаш Енока? Свестан је у шта се ово место претворило. Много сам научио од њега."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Ако хоћеш да ми помогнеш, можемо заједно да покоримо ово проклето место. Не могу да поднесем да ми то зло хара краљевством."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Збогом."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Хоћеш ли да окончаш муке мојих пријатеља?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Моји пријатељи вапе за твојом помоћи да им окончаш патњу."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Шта год било потребно, повратићемо ову тврђаву."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Збогом."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Какво је ово место?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Помоћи ћу."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Можда имам нешто на уму."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Збогом."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Иза капије пред нама је Тврђава Булар."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Наш народ је ту некад имао напредно краљевство, али се мало пре распада света појавила зла вештица."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Чинила је гнусне ствари мрачном магијом, какве никад у животу нисмо видели."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Пре него што сам схватио шта се догађа, око мене су се нашли моји саборци, претворени у дивља чудовишта с огромним оружјем на главама."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Срећом, мене је мимоишла, па сам се сакрио док је она настављала да преображава моју браћу."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Вероватно сам једини кога је та судбина мимоишла. Али можда тамо негде ипак има још неког из народа Боарус."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"Мени је важније да очистим ово место и проредим та створења. Да коначно нађу мир."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"Хвала!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"Ја не купујем."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Чувај се."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Биће тешко, па се добро припреми."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Нека ти Енокова снага донесе победу."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Поздрави Енока у моје име и захвали му што те је послао да ми својом ратничком вештином помогнеш у борби."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Хвала ти. Вечерас ће ми бити мало лакше на души."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"Народ Боарус захваљује ти на помоћи."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"Дугујем ти најдубљу захвалност."}

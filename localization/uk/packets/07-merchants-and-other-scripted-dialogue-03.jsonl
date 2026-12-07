@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Гм? О, привіт. Що таке?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Я Вівіан, учениця Анджели."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Я знаюся на зачаруванні зброї й обладунків."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Якщо маєш гроші, мабуть, зможу допомогти. Тільки попроси чемно."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ну-у... то що? Цікавлять мої послуги?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Може, пізніше."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Аякже!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Гм, так?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Так? Що таке?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ем, тобі треба щось зачарувати?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Гей! Не лякай мене так. Тьху."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Уже нічого."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хочу дещо спитати..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Зачаруй мої речі!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Гаразд. Сподіваюся, маєш чим платити."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Мої послуги недешеві, тож добре подумай."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Гм? А, точно, це можна."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Сподіваюся, цього разу даси мені зачарувати щось новеньке..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"До-обре, почнімо."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Бувай!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Ем, так?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Тільки без дурних запитань, будь ласка..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Це про зачарування?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Гаразд, слухаю."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Уже нічого."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"У тебе милий вигляд!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Учениця?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Зачарування?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Характеристика шкоди зброї?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Гаразд, ось як працює зачарування."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Ти даєш мені предмет спорядження. Згодиться зброя або обладунок."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Ціна в коронах залежить від спорядження. Щоб зачарувати рідкісну річ, знадобляться ще й предмети для обміну."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Переконайся, що це спорядження не належить до екзотичних. Таке я зачаровувати не можу."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Зачарування — тонка справа. Вибрати, як саме зачарувати предмет, майже неможливо."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Тому щоразу отримаєш випадкове зачарування."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Сподіваюся, усе ясно. Не дуже хочу повторювати."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Дякую, бувай!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Хочу дещо зачарувати."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Ой, замовкни..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Ну, це не запитання."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Справді так думаєш? Може, передумаєш, коли я заціджу тобі ногою в пику."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Знаєш, про деякі речі краще мовчати."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Тримай це при собі."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Ага, я учениця Анджели. Вчуся в неї на містика."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Я вирішила зосередитися на зачаруванні й відійшла від бойової магії."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Так спокійніше. Та й гроші добрі, коли все йде як треба."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Я поважаю Анджелу. Якби не вона, мене тут не було б. І тобі варто її поважати."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Так. Отже, якщо покладеш придатну для спорядження зброю в комірку зачарування, зможеш змінити характеристику, від якої залежить її шкода."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Залежно від того, що саме хочеш зробити, для цього знадобляться камені."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Для Сили потрібні камені могутності."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Для Спритності потрібні камені прудкості."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"І нарешті, для Розуму потрібні камені плину. Ясно? Ну так от..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Якщо шкода зброї від початку залежить від потрібної тобі характеристики, каменів не витратиш. Класно, еге ж?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Камені можна знайти в мандрах або купити в торговців."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Камені й так дорогі, тож я не деру з тебе зайвого. Ну... нема за що."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"І скільки ще разів будемо це робити?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Що випало, те й маєш."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Наче й непогано вийшло."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Як то кажуть, як кубики ляжуть."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Гм, не думала, що так вийде."}

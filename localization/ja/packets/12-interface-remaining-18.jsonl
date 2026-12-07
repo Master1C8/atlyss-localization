@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 106709, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the trade item bag."}
+{"id": ["asset", "resources.assets", 106716, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "resources.assets", 106730, ["m_Text"]], "target": "00", "retention": "Numeric quantity default for this quick item slot."}
+{"id": ["asset", "resources.assets", 106750, ["m_Text"]], "target": "クエスト目標一覧"}
+{"id": ["asset", "resources.assets", 106762, ["m_text"]], "target": "ネシュ"}
+{"id": ["asset", "resources.assets", 106764, ["m_Text"]], "target": "アイテムを購入"}
+{"id": ["asset", "resources.assets", 106784, ["m_Text"]], "target": "初期装備"}
+{"id":["asset","resources.assets",106789,["m_Text"]],"target":"#Global","retention":"Keeps this copy of the channel button consistent with the #Global chat input marker."}
+{"id": ["asset", "resources.assets", 106795, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "resources.assets", 106797, ["m_Text"]], "target": "レベル"}
+{"id": ["asset", "resources.assets", 106802, ["m_Text"]], "target": "conId: 0 (小便のシミ)"}
+{"id": ["asset", "resources.assets", 106818, ["m_Text"]], "target": "初期スキル"}
+{"id": ["asset", "resources.assets", 106824, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 106851, ["m_Text"]], "target": "水耐性"}
+{"id": ["asset", "resources.assets", 106862, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 106870, ["m_text"]], "target": "リッコ"}
+{"id": ["asset", "resources.assets", 106871, ["m_text"]], "target": "コトゥー"}
+{"id": ["asset", "resources.assets", 106876, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "resources.assets", 106889, ["m_Text"]], "target": "攻撃威力"}
+{"id": ["asset", "resources.assets", 106915, ["m_Text"]], "target": "*確定すると、この画面は再表示されません。"}
+{"id": ["asset", "resources.assets", 106918, ["m_Text"]], "target": "付与されるスキル効果："}
+{"id": ["asset", "resources.assets", 106947, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 106951, ["m_Text"]], "target": "体の明るさ"}
+{"id": ["asset", "resources.assets", 106974, ["m_Text"]], "target": "I", "retention": "Roman numeral in the first rank marker image."}
+{"id": ["asset", "resources.assets", 106987, ["m_Text"]], "target": "パネル間を移動"}
+{"id": ["asset", "resources.assets", 106994, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "resources.assets", 107002, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 107025, ["m_Text"]], "target": "ロビーに招待"}
+{"id": ["asset", "resources.assets", 107027, ["m_Text"]], "target": "ミュート"}
+{"id": ["asset", "resources.assets", 107034, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the consumable bag."}
+{"id": ["asset", "resources.assets", 107057, ["m_Text"]], "target": "目標アイテム："}
+{"id": ["asset", "resources.assets", 107058, ["m_Text"]], "target": "F3", "retention": "Default key shown in the third quick item slot."}
+{"id": ["asset", "resources.assets", 107136, ["m_Text"]], "target": "クエストを受ける"}
+{"id": ["asset", "resources.assets", 107137, ["m_Text"]], "target": "1", "retention": "Numeric default for the attribute point counter."}
+{"id": ["asset", "resources.assets", 107138, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric experience bar sample."}
+{"id": ["asset", "resources.assets", 107183, ["m_Text"]], "target": "承諾"}
+{"id": ["asset", "resources.assets", 107205, ["m_Text"]], "target": "体の色相"}
+{"id": ["asset", "resources.assets", 107227, ["m_Text"]], "target": "0/48", "retention": "Numeric capacity sample for trade item inventory."}
+{"id": ["asset", "resources.assets", 107249, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this action-slot cooldown."}
+{"id": ["asset", "resources.assets", 107261, ["m_Text"]], "target": "確認のため、キャラクター名を入力してください。"}
+{"id": ["asset", "resources.assets", 107292, ["m_Text"]], "target": "ゲームパッド"}
+{"id": ["asset", "resources.assets", 107298, ["m_Text"]], "target": "すべてランダムに変更しますか？"}
+{"id": ["asset", "resources.assets", 107299, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "resources.assets", 107311, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 107315, ["m_Text"]], "target": "クエスト目標一覧"}
+{"id": ["asset", "resources.assets", 107353, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 107356, ["m_Text"]], "target": "採掘"}
+{"id": ["asset", "resources.assets", 107398, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the action slot."}
+{"id": ["asset", "resources.assets", 107406, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "resources.assets", 107411, ["m_Text"]], "target": "次へ >>"}
+{"id": ["asset", "resources.assets", 107414, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 107424, ["m_Text"]], "target": "装備名"}
+{"id": ["asset", "resources.assets", 107431, ["m_Text"]], "target": "付与されるスキル効果："}
+{"id": ["asset", "resources.assets", 107433, ["m_Text"]], "target": "スキル"}
+{"id": ["asset", "resources.assets", 107451, ["m_Text"]], "target": "参加"}
+{"id": ["asset", "resources.assets", 107452, ["m_Text"]], "target": "対象名"}
+{"id": ["asset", "resources.assets", 107475, ["m_Text"]], "target": "参加"}
+{"id": ["asset", "resources.assets", 107486, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 107497, ["m_Text"]], "target": "パーティー参加中"}
+{"id": ["asset", "resources.assets", 107498, ["m_Text"]], "target": "最大マナ"}
+{"id": ["asset", "resources.assets", 107502, ["m_text"]], "target": "x22", "retention": "Numeric stack quantity sample with its multiplier prefix."}
+{"id": ["asset", "resources.assets", 107530, ["m_Text"]], "target": "体の色相"}
+{"id": ["asset", "resources.assets", 107537, ["m_Text"]], "target": "アイテムの付呪"}
+{"id": ["asset", "resources.assets", 107553, ["m_Text"]], "target": "16", "retention": "Numeric default for the maximum number of players."}
+{"id": ["asset", "resources.assets", 107560, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 107623, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 107673, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 107698, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this separate action slot."}
+{"id": ["asset", "resources.assets", 107710, ["m_Text"]], "target": "ワールドポータル"}
+{"id": ["asset", "resources.assets", 107723, ["m_Text"]], "target": "+", "retention": "Add-to-party icon glyph."}
+{"id": ["asset", "resources.assets", 107729, ["m_Text"]], "target": "スキルポイント"}
+{"id": ["asset", "resources.assets", 107750, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this separate action-slot cooldown."}
+{"id": ["asset", "resources.assets", 107751, ["m_Text"]], "target": "2", "retention": "Numeric default for the item quantity."}
+{"id": ["asset", "resources.assets", 107752, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 107754, ["m_Text"]], "target": "チュートリアル"}
+{"id": ["asset", "resources.assets", 107786, ["m_Text"]], "target": "敏捷の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 107800, ["m_Text"]], "target": "外す"}
+{"id": ["asset", "resources.assets", 107809, ["m_Text"]], "target": "ロビー名"}
+{"id": ["asset", "resources.assets", 107831, ["m_Text"]], "target": "IV", "retention": "Roman numeral in the fourth rank marker image."}
+{"id": ["asset", "resources.assets", 107836, ["m_Text"]], "target": "店名"}
+{"id": ["asset", "resources.assets", 107840, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for earth resistance."}
+{"id": ["asset", "resources.assets", 107866, ["m_Text"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "resources.assets", 107888, ["m_Text"]], "target": "999", "retention": "Numeric sample for the attribute counter."}
+{"id": ["asset", "resources.assets", 107890, ["m_Text"]], "target": "ロビー内のプレイヤー：0人"}
+{"id": ["asset", "resources.assets", 107928, ["m_Text"]], "target": "幅"}
+{"id": ["asset", "resources.assets", 107941, ["m_Text"]], "target": "クエスト進捗：0/5"}
+{"id": ["asset", "resources.assets", 107952, ["m_Text"]], "target": "マップ名"}
+{"id": ["asset", "resources.assets", 107973, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 107986, ["m_Text"]], "target": "2", "retention": "Numeric default for the target's defense."}
+{"id": ["asset", "resources.assets", 107998, ["m_Text"]], "target": "プレイヤーを選択"}
+{"id": ["asset", "resources.assets", 108003, ["m_Text"]], "target": "染色"}
+{"id": ["asset", "resources.assets", 108011, ["m_Text"]], "target": "通信遅延"}
+{"id": ["asset", "resources.assets", 108015, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 108018, ["m_Text"]], "target": "エバーロスト"}
+{"id": ["asset", "resources.assets", 108047, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the Recall action."}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",96330,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",96333,["m_Options","m_Options",0,"m_Text"]],"target":"Magas"}
+{"id":["asset","resources.assets",96333,["m_Options","m_Options",1,"m_Text"]],"target":"Közepes"}
+{"id":["asset","resources.assets",96333,["m_Options","m_Options",2,"m_Text"]],"target":"Alacsony"}
+{"id":["asset","resources.assets",96333,["m_Options","m_Options",3,"m_Text"]],"target":"Nagyon alacsony"}
+{"id":["asset","resources.assets",96348,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",96352,["m_Text"]],"target":"V","retention":"Az ötödik fokozat római száma ezen a jelölőképen."}
+{"id":["asset","resources.assets",96353,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",96363,["m_Text"]],"target":"Atlyss Lobby","retention":"The resources.assets InputField at 90562 points directly to this Text as m_TextComponent. MainMenuManager saves the editable value as _serverName and SteamLobby advertises it under the name key. Restore the exact serialized default and keep profile-seeded and player-entered values literal."}
+{"id":["asset","resources.assets",96379,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",96386,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",96387,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",96455,["m_Text"]],"target":"99","retention":"A képességpontok itteni értesítőszámlálójának alapértéke."}
+{"id":["asset","resources.assets",96462,["m_Text"]],"target":"II","retention":"A második fokozat római száma ezen a jelölőképen."}
+{"id":["asset","resources.assets",96469,["m_Text"]],"target":"Egérmutató képe"}
+{"id":["asset","resources.assets",96470,["m_Text"]],"target":"Egérmutató képe"}
+{"id":["asset","resources.assets",96481,["m_Text"]],"target":"Anizotrop szűrés"}
+{"id":["asset","resources.assets",96482,["m_Text"]],"target":"Anizotrop szűrés"}
+{"id":["asset","resources.assets",96496,["m_Text"]],"target":"Egyéb elemek fényereje"}
+{"id":["asset","resources.assets",96507,["m_Text"]],"target":"Betöltés..."}
+{"id":["asset","resources.assets",96508,["m_Text"]],"target":"Csevegőszöveg elhalványítása"}
+{"id":["asset","resources.assets",96509,["m_Text"]],"target":"Csevegőszöveg elhalványítása"}
+{"id":["asset","resources.assets",96515,["m_Text"]],"target":"Módosítás"}
+{"id":["asset","resources.assets",96523,["m_Text"]],"target":"Balra"}
+{"id":["asset","resources.assets",96588,["m_Text"]],"target":"0","retention":"A képességpontok első itteni számlálójának alapértéke."}
+{"id":["asset","resources.assets",96620,["m_Text"]],"target":"II","retention":"A váltóhelyet jelző római szám ezen a panelen."}
+{"id":["asset","resources.assets",96634,["m_Text"]],"target":"Billentyűkiosztás visszaállítása"}
+{"id":["asset","resources.assets",96692,["m_Text"]],"target":"Tárgy bűvölése"}
+{"id":["asset","resources.assets",96704,["m_Text"]],"target":"Mégse"}
+{"id":["asset","resources.assets",96708,["m_Text"]],"target":"12","retention":"A manához tartozó első itteni művelethely alapértéke."}
+{"id":["asset","resources.assets",96709,["m_Text"]],"target":"Le"}
+{"id":["asset","resources.assets",96710,["m_Text"]],"target":"Le"}
+{"id":["asset","resources.assets",96711,["m_Text"]],"target":"Képesség- vagy tárgyhely kiválasztása (nyomva tartva)\nMozgás a felületen"}
+{"id":["asset","resources.assets",96712,["m_Text"]],"target":"Képesség- vagy tárgyhely kiválasztása (nyomva tartva)\nMozgás a felületen"}
+{"id":["asset","resources.assets",96733,["m_Text"]],"target":"0","retention":"A támadás kijelzőjének induló értéke ezen a panelen."}
+{"id":["asset","resources.assets",96797,["m_Text"]],"target":"Haj árnyalata"}
+{"id":["asset","resources.assets",96801,["m_Text"]],"target":"0","retention":"A játékosszint itteni számlálójának alapértéke."}
+{"id":["asset","resources.assets",96820,["m_Text"]],"target":"Feltöltött támadás"}
+{"id":["asset","resources.assets",96832,["m_Text"]],"target":"Farok"}
+{"id":["asset","resources.assets",96842,["m_Text"]],"target":"Kamera irányítása"}
+{"id":["asset","resources.assets",96876,["m_Text"]],"target":"Kamera közelítése\nTárgy gyorshelye"}
+{"id":["asset","resources.assets",96884,["m_Text"]],"target":"Házigazda konzolja"}
+{"id":["asset","resources.assets",96885,["m_Text"]],"target":"Házigazda konzolja"}
+{"id":["asset","resources.assets",96889,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",96890,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",96985,["m_Text"]],"target":"Felület"}
+{"id":["asset","resources.assets",97004,["m_Text"]],"target":"Leülés\nTárgy gyorshelye"}
+{"id":["asset","resources.assets",97033,["m_Text"]],"target":"Ablakos"}
+{"id":["asset","resources.assets",97042,["m_Options","m_Options",1,"m_Text"]],"target":"Távoli"}
+{"id":["asset","resources.assets",97043,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",97044,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",97112,["m_Text"]],"target":"Haj árnyalata"}
+{"id":["asset","resources.assets",97113,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97155,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97181,["m_Text"]],"target":"12","retention":"A lőszermennyiség itteni művelethelyének alapértéke."}
+{"id":["asset","resources.assets",97202,["m_Text"]],"target":"99","retention":"Az árnyékellenállás itteni kijelzőjének alapértéke."}
+{"id":["asset","resources.assets",97208,["m_Text"]],"target":"Lexikon megnyitása"}
+{"id":["asset","resources.assets",97252,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97253,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97272,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97293,["m_text"]],"target":"Eseményüzenet"}
+{"id":["asset","resources.assets",97306,["m_Text"]],"target":"0","retention":"A kitérés kijelzőjének alapértéke ezen a panelen."}
+{"id":["asset","resources.assets",97309,["m_Text"]],"target":"Hangbeállítások"}
+{"id":["asset","resources.assets",97386,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","resources.assets",97401,["m_Options","m_Options",0,"m_Text"]],"target":"Oldalazógomb nyomva tartása"}
+{"id":["asset","resources.assets",97401,["m_Options","m_Options",1,"m_Text"]],"target":"Oldalazás kapcsológombbal"}
+{"id":["asset","resources.assets",97403,["m_Text"]],"target":"99","retention":"A maximális életerő itteni számlálójának alapértéke."}
+{"id":["asset","resources.assets",97405,["m_Text"]],"target":"Játékértesítések szövegének elhalványítása"}
+{"id":["asset","resources.assets",97406,["m_Text"]],"target":"Játékértesítések szövegének elhalványítása"}
+{"id":["asset","resources.assets",97416,["m_Text"]],"target":"22","retention":"Ezen a panelen a játékos szintjének kijelzett alapértéke."}
+{"id":["asset","resources.assets",97430,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97444,["m_Text"]],"target":"12","retention":"A mana másik itteni művelethelyének alapértéke."}
+{"id":["asset","resources.assets",97457,["m_Text"]],"target":"Farok"}
+{"id":["asset","resources.assets",97495,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","resources.assets",97496,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","resources.assets",97506,["m_Text"]],"target":"0","retention":"A mágikus erő itteni kijelzőjének alapértéke."}
+{"id":["asset","resources.assets",97517,["m_Text"]],"target":"Támadás"}
+{"id":["asset","resources.assets",97545,["m_Text"]],"target":"0","retention":"Az életerő-tulajdonság itteni kijelzőjének alapértéke."}
+{"id":["asset","resources.assets",97605,["m_Text"]],"target":"0","retention":"A képességpontok további itteni számlálójának alapértéke."}
+{"id":["asset","resources.assets",97617,["m_Text"]],"target":"12","retention":"A mana további itteni művelethelyének alapértéke."}
+{"id":["asset","resources.assets",97632,["m_Text"]],"target":"Textúraminőség"}
+{"id":["asset","resources.assets",97633,["m_Text"]],"target":"Textúraminőség"}
+{"id":["asset","resources.assets",97652,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",97664,["m_Text"]],"target":"Fel "}
+{"id":["asset","resources.assets",97665,["m_Text"]],"target":"Fel "}
+{"id":["asset","resources.assets",97763,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","resources.assets",97766,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","resources.assets",97780,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","resources.assets",97813,["m_Text"]],"target":"0 / 99","retention":"A tapasztalat kijelzőjének eredeti kiinduló értéke és határa."}
+{"id":["asset","resources.assets",97857,["m_Text"]],"target":"Magas"}
+{"id":["asset","resources.assets",97995,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",97996,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",98004,["m_Text"]],"target":"Vissza"}
+{"id":["asset","resources.assets",98016,["m_Text"]],"target":"12","retention":"Az állóképesség itteni művelethelyének alapértéke."}
+{"id":["asset","resources.assets",98028,["m_Text"]],"target":"Oldalazás / célzás módja"}

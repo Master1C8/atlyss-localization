@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Јачина звукова околине\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Приказ"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Вертикална синхронизација"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Искључи распарчавање створења"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Одустани / Налет\nМесто за вештину"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Искључи доњи веш"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Склони / извуци оружје"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Прикажи преостало време опоравка у пољима за радње"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"Дозволи Unicode (кад си домаћин)"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Повратак"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Место за вештину 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Место за вештину 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Команде"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Подешавања курсора"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Кретање"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Режим хардверског курсора"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Место за вештину 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Висок"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Средњи"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Низак"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Врло низак"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Сакриј бројач <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Бочно кретање при нападу у покрету"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Јачина гласа\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Билинеарно (глатко)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Брзо место 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Назив предела"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Поруке игре"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Вештина везана за душу"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Прозор за чет"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Порука о догађају"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Назив вештине"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Осветљеност осталог"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Stock zero placeholder for range."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Налазиште (ниво 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Чека се вођа дружине..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"ниво 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Крит. магијом"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Измени"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Реп"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Stock numeric placeholder for current and required experience."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Stock numeric placeholder for the peer counter."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Циљ задатка:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Stock numeric placeholder for the player level counter."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Stock Roman numeral marking selector II."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Доњи део"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Stock slash separating the displayed values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Stock zero placeholder for the party quest counter."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Ознака штете / основне особине"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock numeric placeholder for nature resistance."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Зачарај предмет"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Засићеност осталог"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"Editable default lobby name. Keep the stock text that can become the advertised lobby name."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Нијанса косе"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for health in the action slot."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Назив класе"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock numeric placeholder for current player level."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Јавне собе ће бити на списку и свако може да им се придружи."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for ammo in the action slot."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 круна"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Угаси сервер (20 с)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Примени"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Потребан ниво"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Stock Roman numeral marking selector V."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for health in this action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for ammunition in this action slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Назив класе"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock zero placeholder for vitality."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock zero placeholder for magic critical."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Назив вештине"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock numeric placeholder for maximum mana."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Примени"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Stock zero placeholder for the party quest counter in this panel."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock numeric placeholder for holy resistance."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for mana in the action slot."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Конзола домаћина"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Измени"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock zero placeholder for the item counter."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Stock slash separating the displayed values."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Stock numeric placeholder for level in this player counter."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock numeric placeholder for stamina in the action slot."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Stock zero placeholder for the party quest counter in this widget."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock zero placeholder for maximum health."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Нијанса косе"}

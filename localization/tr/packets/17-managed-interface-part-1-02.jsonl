@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Teçhizat ({0}. Sekme)"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Tüketilebilirler ({0}. Sekme)"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Takas Eşyaları ({0}. Sekme)"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Tüketilebilirler"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Takas Eşyaları"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Sınıf Kitabı)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Beceri Parşömeni)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (Tamamlandı)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (Devam Ediyor)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Görev Tamamlanmadı"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Görevi Tamamla"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Görev Seç"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Görev Kilitli"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Görev Tamamlanmadı"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Görev Günlüğü Dolu"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Görevi Kabul Et"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Görev Kilitli"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"XP {0} / {1} (%{2})"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"AZAMİ"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Tüketilebilirler"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Takas Eşyaları"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Satılan Eşyalar"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Eşyayı Satın Al"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Birden Fazla Satın Al"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Bu satıcı eşya satın almıyor."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Bu satıcı eşya satın almıyor."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Değersiz"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Bu satıcı bu eşyayı istemiyor."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Yetersiz: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Shop interface empty-value marker."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Tüketilebilirler"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Takas Eşyaları"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Satılan Eşyalar"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"İllüzyon: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Görünüm Aktarılamıyor"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Default quantity in the item prompt."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Bırakılan görev: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Görünüm"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Eşyayı At"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Eşya Yığınını Böl"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Birden Fazla Sat"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Eşyayı Sat"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Efsun Yuvasına Yerleştir"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Depoya Koy"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Eşyayı At"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Silahı Kilitle"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Göster / Gizle"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Görünümü Kaldır"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Teçhizatı Çıkar"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Eşyaları Sırala"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Tüketilebilirler"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Takas Eşyaları"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Görünüm"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"İstatistikler"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Çok pahalı"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Kaydet ve Çık"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - sürüm "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Karakter dosyası kaydedildi..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Karakter dosyası kaydedildi..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Görev Günlüğü ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Tamamlanan Görevler: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Tamamlanan Görevler: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (sv-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Görev kilitli."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Quest reward count is displayed before its unit."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Empty quest details placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(sv-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Sınıf Kitabı)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Beceri Parşömeni)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Boş Yuva"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Sayfa ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Sayfa ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Genel Beceri Kitabı"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" Beceri Kitabı"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" Beceri Kitabı"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Genel Beceriler"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" Becerileri"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" Becerileri"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Temel Değer:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (Azami Can)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (Azami Mana)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (Azami Dayanıklılık)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (Saldırı Gücü)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (Maharet Gücü)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (Büyü Gücü)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (Savunma)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (Büyü Savunması)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (Kritik %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (Büyü Kritiği %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (Kaçınma %)"}

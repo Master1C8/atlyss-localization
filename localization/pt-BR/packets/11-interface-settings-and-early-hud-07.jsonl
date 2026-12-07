@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",92748,["m_Text"]],"target":"Configurações de controles"}
+{"id":["asset","resources.assets",92749,["m_Text"]],"target":"Configurações de controles"}
+{"id":["asset","resources.assets",92774,["m_Text"]],"target":"Configurações do bate-papo"}
+{"id":["asset","resources.assets",92775,["m_Text"]],"target":"Configurações do bate-papo"}
+{"id":["asset","resources.assets",92776,["m_Text"]],"target":"Espaço de habilidade 2"}
+{"id":["asset","resources.assets",92777,["m_Text"]],"target":"Espaço de habilidade 2"}
+{"id":["asset","resources.assets",92809,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",92810,["m_Text"]],"retention":"Maximum mana sample.","target":"99"}
+{"id":["asset","resources.assets",92825,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","resources.assets",92850,["m_Text"]],"target":"Bloquear (segurar)\nSeleção na interface -"}
+{"id":["asset","resources.assets",92851,["m_Text"]],"target":"Bloquear (segurar)\nSeleção na interface -"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",0,"m_Text"]],"target":"Desativada"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",1,"m_Text"]],"target":"Multiamostragem 2x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",2,"m_Text"]],"target":"Multiamostragem 4x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",3,"m_Text"]],"target":"Multiamostragem 8x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",0,"m_Text"]],"target":"Desativada"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",1,"m_Text"]],"target":"Multiamostragem 2x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",2,"m_Text"]],"target":"Multiamostragem 4x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",3,"m_Text"]],"target":"Multiamostragem 8x"}
+{"id":["asset","resources.assets",92886,["m_Text"]],"target":"Espaço de habilidade 5"}
+{"id":["asset","resources.assets",92887,["m_Text"]],"target":"Espaço de habilidade 5"}
+{"id":["asset","resources.assets",92909,["m_Text"]],"retention":"Health slot amount example.","target":"12"}
+{"id":["asset","resources.assets",92956,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",92957,["m_Text"]],"retention":"Initial magic critical rate.","target":"0"}
+{"id":["asset","resources.assets",92983,["m_Text"]],"target":"Manter o atalho de desconexão (Ctrl + F12) durante o jogo"}
+{"id":["asset","resources.assets",93025,["m_Text"]],"target":"Volume da música"}
+{"id":["asset","resources.assets",93050,["m_Text"]],"target":"Silenciar música"}
+{"id":["asset","resources.assets",93074,["m_Text"]],"target":"Segurar tecla de movimento lateral"}
+{"id":["asset","resources.assets",93075,["m_Text"]],"target":"Segurar tecla de movimento lateral"}
+{"id":["asset","resources.assets",93090,["m_Text"]],"retention":"Parenthesized party quest count.","target":"(0)"}
+{"id":["asset","resources.assets",93099,["m_Text"]],"target":"Voltar"}
+{"id":["asset","resources.assets",93148,["m_Text"]],"target":"Voltar"}
+{"id":["asset","resources.assets",93175,["m_Text"]],"target":"Interface no jogo"}
+{"id":["asset","resources.assets",93185,["m_Text"]],"retention":"Health quantity in this action slot.","target":"12"}
+{"id":["asset","resources.assets",93231,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",93332,["m_Text"]],"target":"Ocultar contador de latência <color=cyan>(LATÊNCIA XXms)</color>"}
+{"id":["asset","resources.assets",93333,["m_Text"]],"target":"Ocultar contador de latência <color=cyan>(LATÊNCIA XXms)</color>"}
+{"id":["asset","resources.assets",93343,["m_Text"]],"retention":"Current mana sample.","target":"99"}
+{"id":["asset","resources.assets",93349,["m_Text"]],"target":"Ocultar minimapa"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",0,"m_Text"]],"target":"Em janela"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",1,"m_Text"]],"target":"Tela cheia (sem bordas)"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",2,"m_Text"]],"target":"Tela cheia"}
+{"id":["asset","resources.assets",93383,["m_Text"]],"target":"Campo de visão"}
+{"id":["asset","resources.assets",93433,["m_Text"]],"target":"Brilho de outros elementos"}
+{"id":["asset","resources.assets",93556,["m_Text"]],"retention":"Range numeric example.","target":"0"}
+{"id":["asset","resources.assets",93563,["m_Text"]],"retention":"Ammunition quantity sample.","target":"12"}
+{"id":["asset","resources.assets",93618,["m_Text"]],"target":"Voltar"}
+{"id":["asset","resources.assets",93620,["m_Text"]],"target":"Espaço de habilidade 1"}
+{"id":["asset","resources.assets",93632,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",93646,["m_Text"]],"target":"Ativar tremor de tela"}
+{"id":["asset","resources.assets",93652,["m_Text"]],"target":"Objetivo da missão:"}
+{"id":["asset","resources.assets",93659,["m_Text"]],"target":"Tipo de controle"}
+{"id":["asset","resources.assets",93660,["m_Text"]],"target":"Tipo de controle"}
+{"id":["asset","resources.assets",93664,["m_Text"]],"retention":"First vertical camera setting number.","target":"5"}
+{"id":["asset","resources.assets",93665,["m_Text"]],"retention":"Second vertical camera setting number.","target":"5"}
+{"id":["asset","resources.assets",93716,["m_Text"]],"target":"Brilho de outros elementos"}
+{"id":["asset","resources.assets",93754,["m_Text"]],"retention":"Ammunition amount sample on this slot.","target":"12"}
+{"id":["asset","resources.assets",93779,["m_Text"]],"retention":"Attribute point notification sample.","target":"99"}
+{"id":["asset","resources.assets",93789,["m_Text"]],"retention":"Initial maximum mana value.","target":"0"}
+{"id":["asset","resources.assets",93799,["m_Text"]],"target":"Retorno"}
+{"id":["asset","resources.assets",93819,["m_Text"]],"retention":"Initial magic defense value.","target":"0"}
+{"id":["asset","resources.assets",93866,["m_Text"]],"retention":"Numeric party quest count sample.","target":"(0)"}
+{"id":["asset","resources.assets",93899,["m_Text"]],"target":"Parte de baixo"}
+{"id":["asset","resources.assets",93911,["m_Text"]],"retention":"Initial maximum stamina value.","target":"0"}
+{"id":["asset","resources.assets",93912,["m_Text"]],"target":"Interagir\nEspaço de habilidade"}
+{"id":["asset","resources.assets",93913,["m_Text"]],"target":"Interagir\nEspaço de habilidade"}
+{"id":["asset","resources.assets",93959,["m_Text"]],"retention":"Nature resistance numeric sample.","target":"99"}
+{"id":["asset","resources.assets",94001,["m_Text"]],"target":"Espaço de habilidade 6"}
+{"id":["asset","resources.assets",94002,["m_Text"]],"retention":"Ammunition amount on this action slot.","target":"12"}
+{"id":["asset","resources.assets",94054,["m_Text"]],"target":"Movimentar\nEmbainhar arma (pressionar)"}
+{"id":["asset","resources.assets",94055,["m_Text"]],"target":"Movimentar\nEmbainhar arma (pressionar)"}
+{"id":["asset","resources.assets",94087,["m_Text"]],"target":"Saturação de outros elementos"}
+{"id":["asset","resources.assets",94177,["m_Text"]],"target":"Pós-processamento"}
+{"id":["asset","resources.assets",94178,["m_Text"]],"target":"Pós-processamento"}
+{"id":["asset","resources.assets",94218,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94219,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94221,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94222,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94289,["m_Text"]],"target":"Nome da classe"}
+{"id":["asset","resources.assets",94308,["m_Text"]],"retention":"Earth resistance display sample.","target":"99"}
+{"id":["asset","resources.assets",94325,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",94328,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94360,["m_Text"]],"target":"Saturação de outros elementos"}
+{"id":["asset","resources.assets",94395,["m_Text"]],"retention":"Holy resistance display sample.","target":"99"}
+{"id":["asset","resources.assets",94396,["m_Text"]],"retention":"Mana amount on this action slot.","target":"12"}
+{"id":["asset","resources.assets",94440,["m_Text"]],"retention":"Example value of this party quest counter.","target":"(0)"}
+{"id":["asset","resources.assets",94453,["m_Text"]],"target":"Esquema do controle"}
+{"id":["asset","resources.assets",94480,["m_Text"]],"target":"Sensibilidade da câmera"}
+{"id":["asset","resources.assets",94481,["m_Text"]],"target":"Sensibilidade da câmera"}
+{"id":["asset","resources.assets",94552,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",94712,["m_Text"]],"target":"Ativar efeito de redução de bits"}
+{"id":["asset","resources.assets",94713,["m_Text"]],"target":"Ativar efeito de redução de bits"}
+{"id":["asset","resources.assets",94767,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",94773,["m_Text"]],"target":"Desativar brilho de encantamento"}
+{"id":["asset","resources.assets",94774,["m_Text"]],"target":"Desativar brilho de encantamento"}

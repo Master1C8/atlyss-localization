@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Рів-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Не призначено"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Stock keyboard abbreviation distinguishes the left Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Stock keyboard abbreviation distinguishes the right Shift key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Stock keyboard abbreviation distinguishes the left Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Stock keyboard abbreviation distinguishes the right Control key."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Угору"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Униз"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Ліворуч"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Праворуч"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Тильда"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Stock key abbreviation identifies Enter on the numeric keypad."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Stock button label identifies Select on the controller."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Stock button label identifies Start on the controller."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Stock controller label identifies pressing the left stick."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Stock controller label identifies pressing the right stick."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Час очікування з’єднання вичерпано."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Твій час іще не вичерпано, малечо..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Цей світ розколотий. Йому потрібна твоя допомога."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Благаю, дай мені свою душу й силу..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Копію мапи "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" завантажено."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" спорожніла. Вивантаження копії мапи."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Ти отримуєш ключ від підземелля."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Ключ від підземелля розсіюється..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Файл персонажа видалено..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Помилка профілю ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"). Використано резервне збереження."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Помилка профілю ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"). Резервного збереження немає. Файл видалено."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Це родовище ресурсів для ремесла. Щоб зібрати ресурси, потрібен витратний інструмент. Його можна придбати в торговців."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Накладено стан: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Стан накладено повторно: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Знято стан: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Точку порталу світу налаштовано."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Налаштовано точку «"}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":"»!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Уміння не призначено"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Тут не можна прибрати вміння"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"The stock separator carries no translatable wording."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"The stock empty value is a dash."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"The stock fallback is a dash."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Stock asterisk is a display marker."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Вітаємо в ATLYSS (версія: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Використати Сльозу (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Промах"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Розбито"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Критичний удар!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Промах"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Поглинання"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Парирування"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Імунітет"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} ДСВ"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Stock FPS abbreviation and line break carry the framerate into the next line."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"Затримка: {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"This display separates two caller-supplied values with a space."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"ЗАДАНО"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(рів-{2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"Досвід {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Зона «{0}» -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Stock ellipsis is the display fallback."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Предмет не призначено"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Предмет закінчився"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"The stock dash represents an empty slot."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Увійти до підземелля (рів. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Увійти до підземелля (рів. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Увійти до підземелля (рів. {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Перейти на силу (безкоштовно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Перейти на силу (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Перейти на спритність (безкоштовно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Перейти на спритність (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Застосувати Камінь плину (безкоштовно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Перейти на розум (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Змінити зачарування"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Зачарувати предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"На предметі немає зачарування"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Зачарування недоступне"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Цей предмет не можна зачарувати"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"The caller supplies both display values for this item cost."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"The numeric progress and item expression supplies all display text dynamically."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Зачарування недоступне"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Встав предмет, щоб його зачарувати"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Трансмутація зброї недоступна"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Бракує каменів могутності"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Бракує каменів прудкості"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Бракує каменів плину"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Твоя зброя «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":"» тепер завдає шкоди залежно від сили!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Твоя зброя «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":"» тепер завдає шкоди залежно від спритності!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Твоя зброя «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":"» тепер завдає шкоди залежно від розуму!"}

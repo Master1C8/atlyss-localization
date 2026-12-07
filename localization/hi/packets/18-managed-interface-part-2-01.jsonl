@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"खोज जारी है..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"कोई खिलाड़ी नहीं मिला।"}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"ख़ाली खाँचा"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Lv-{0} {1} {2}","retention":"Preserve the compact display assembled for the first character slot branch."}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Lv-{0} {1} {2}","retention":"Preserve the compact display assembled for the second character slot branch."}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Lv-{0} {1} {2}","retention":"Preserve the compact display assembled for the third character slot branch."}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}मि"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}से"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(रूप बदल सकते हैं)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(रूप नहीं बदल सकते)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"अमान्य वस्तु"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"वस्तु-सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"वस्तु भंडार में नहीं रख सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"वस्तु भंडार भरा है"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"मुफ़्त"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"निष्क्रिय कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"सक्रिय कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"सहायक कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"अंकों का ख़र्च: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"कौशल सीखा नहीं है"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"आत्मा से बँधा कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"निष्क्रिय कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"यहाँ कौशल तय नहीं कर सकते"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"Keep the stock level marker for the first player-name branch."}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"Keep the stock level marker for the second player-name branch."}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Stock waiting indicator in the player entry."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"होस्ट"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Retain the compact latency unit in the player entry."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"पन्ना ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"एकल खेल"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"खेल में शामिल हों"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"खेल होस्ट करें (सार्वजनिक)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"खेल होस्ट करें (दोस्तों के लिए)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"खेल होस्ट करें (निजी)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"लॉबी से जुड़ें"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"फ़ाइल {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"पात्र बनाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"पात्र चुनें"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"पात्र मिटाने के लिए उसका सही नाम लिखें।"}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"लॉबी की खोज रद्द हुई।"}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"सेटिंग्स प्रोफ़ाइल सहेजी गई..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"कोई कुंजी दबाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"कुंजी तय नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Stock frequency unit and spacing appended to a refresh rate."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Tooltip header combines two already formatted display parts."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"साज-सामान की तुलना ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"साज-सामान की तुलना "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Lv-{0}","retention":"Keep the compact level format for equipment requirements."}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"वर्ग: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> असर <color=yellow>{0} सेकंड</color> तक रहता है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>धारण करने पर: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>धारण करने पर: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>धारण करने पर {0} का असर {1}% बढ़ता है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>धारण करने पर {0} का असर {1} सेकंड ज़्यादा रहता है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>धारण करने पर: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"शिरस्त्राण (कवच)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"धड़ का कवच (कवच)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"पैरों का पहनावा (कवच)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"लबादा (कवच)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"आभूषण (कवच)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"रहस्यमय साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[अज्ञात]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Stock punctuation masking unrevealed equipment information."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"ख़रीदने के बाद ही पता चलेगा कि यह क्या है।"}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} ({1} का हथियार)"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"क्षति का बदला हुआ आधार: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}क्षति"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) मूल क्षति</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}क्षति"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"ढाल (दूसरा हाथ)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Caller assembles the item display fields with stock spacing."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>(प्रति वस्तु {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"रहस्यमय वस्तु"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[अज्ञात]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"ख़रीदने के बाद ही पता चलेगा कि यह क्या है।"}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Standalone opening markup for the visible item stats block."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"{0} स्वास्थ्य वापस मिलता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"{0} माना वापस मिलता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"{0} दमखम वापस मिलता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"इस्तेमाल करने पर {0} अनुभव मिलता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Display token remains enclosed in the caller's stock brackets."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"इस्तेमाल की वस्तु"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"विनिमय की वस्तु"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"निष्क्रिय कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"सक्रिय कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"सहायक कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"{0} का कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} माना"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} स्वास्थ्य"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} दमखम"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"The skill stats caller provides both display fragments."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"तुरंत प्रयोग"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"प्रयोग में {0} सेकंड"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"दोबारा प्रयोग तक {0} सेकंड"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>वार लगने पर असर ख़त्म।</color>"}

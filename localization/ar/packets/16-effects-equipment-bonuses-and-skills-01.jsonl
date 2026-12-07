@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>يتيح الهجمات المشحونة وهجمات القفز بأسلحة البراعة ويقوّيها.</color>\n\nلتنفيذ هجوم مشحون، يلزم $CHARGEATKINPUT.\n\nويزيد أيضا ضرر أسلحة البراعة بنسبة <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>يتيح الهجمات المشحونة بأسلحة العقل.</color>\n\nلتنفيذ هجوم مشحون، يلزم $CHARGEATKINPUT.\n\nويزيد أيضا ضرر أسلحة العقل بنسبة <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>يتيح الهجمات المشحونة وهجمات القفز بأسلحة القوة ويقوّيها.</color>\n\nلتنفيذ هجوم مشحون، يلزم $CHARGEATKINPUT.\n\nويزيد أيضا ضرر أسلحة القوة بنسبة <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"يصيب الأهداف القريبة أمام الشخصية بعدّة ضربات، تُلحق كلّ منها $DMG من الضرر، حتى أربع مرات. لا يمكن تفاديه."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"يستفزّ الأهداف المحيطة، ويرفع التهديد لديها إلى الحدّ الأقصى ويخفّض دفاعها."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"يطلق مقذوفات متشعّبة، وتُلحق \n$DMG من الضرر مرتين."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"يطلق طلقة مركّزة تخترق الأهداف وتُلحق بها $DMG من الضرر. لا يمكن تفاديها."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"يطلق ثلاث قذائف نارية دفعة واحدة، تُلحق $DMG من ضرر النار. تتّجه القذيفتان الأوليان إلى الأمام، وتدور الثالثة حول الشخصية."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"يطلق عدّة إبر جليدية، تُلحق كلّ منها $DMG من ضرر الماء. وتُصيب الأهداف بحالة سحرية تُبطئها."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"يشكّل الأرض في صفّ من تسعة نتوءات، يُلحق كلّ منها $DMG من ضرر الأرض. وقد تسبّب الإصابة حالة نزف."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"يُنشئ ثلاثة أعمدة من الماء المتجمّد أمام الشخصية، يُلحق كلّ منها $DMG من ضرر الماء."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"يطلق أمام الشخصية رمزا مسحورا بالريح، يدفع الأهداف بقوة إلى الوراء عند إصابتها. يُلحق $DMG من ضرر الطبيعة."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"يستدعي صخرة هائلة ويهوي بها على الأرض، فيدفع الأهداف إلى الوراء. يُلحق $DMG من ضرر الأرض."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"يشفي الشخصية والحلفاء القريبين فورا بمقدار $DMG."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"يستعيد <color=yellow>50</color> من مانا الشخصية على حساب صحتها."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"يستعيد تحمّل الشخصية بالكامل فوريا على حساب المانا."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"يمنع الارتداد الشديد من الهجمات الواردة إذا لم يتجاوز مستواها مستوى المحارب بأكثر من مستويين. <color=yellow>لا يسري على الفخاخ والمخاطر البيئية.</color>\n\nيخفّض كلفة صدّ الهجمات من التحمّل بنسبة <color=yellow>50%</color>.\n\nويمنح أيضا احتمالا قدره <color=yellow>45%</color> لعدم استهلاك التحمّل عند نجاح الصدّ."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"يدفع المحارب إلى الاندفاع وتوجيه هجوم ثقيل إلى الأهداف القريبة، يُلحق بكلّ منها $DMG من الضرر. \n\nاضغط مطوّلا على $DASHINPUT للشحن، ثم حرّر الزرّ عند اكتمال الشحن. <color=yellow>لا يمكن الشحن أثناء الصدّ أو الهجوم أو إلقاء مهارة أخرى.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"يتيح للمحارب ردّ ضرر الاشتباك على المهاجم عند نجاح الصدّ الموقوت.\n\nويزيد أيضا مهلة الصدّ الموقوت ومدّة ترنّح الأهداف بسببه بنسبة <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"يُلحق بالأهداف القريبة $DMG من الضرر، ثم يصيبها بحالة نزف."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"يرمي المحارب سلاحه كسلاح مرتدّ، فيُلحق $DMG من الضرر بشكل متواصل عند ملامسة الأهداف."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"يوجّه ضربة فتاكة إلى الأهداف القريبة، تُلحق $DMG من الضرر. تموت الأهداف من خارج النخبة فوريا إذا كانت صحتها عند <color=yellow>30% أو أقلّ</color>. \n\nويستعيد المحارب أيضا صحة تعادل <color=yellow>15%</color> من الضرر."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"يُدخل المحارب وحلفاءه القريبين في نوبة هيجان <color=lime>تزيد كل إحصاءات القدرة مؤقّتا.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"يُلحق بالأهداف القريبة $DMG من الضرر ويصعقها."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"يضرب الأرض ويطلق موجة صادمة تُلحق بالأهداف $DMG من الضرر."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"يدوس الأرض ويُلحق بالأهداف القريبة $DMG من الضرر."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"يمنح الفارس المقدّس سكينة وإيقاعا ذهنيا، ويزيد كلا من قوة السحر والدفاع السحري بمقدار <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"يُنشئ نبعا مقدّسا تحت الفارس المقدّس، فيُلحق ضررا بالأهداف القريبة ويشفي الشخصية وحلفاءها القريبين بمقدار $DMG على مدى زمني. يولّد تهديدا عاليا."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"يضع على الفارس المقدّس ختما مقدّسا يجعل هجوم الاشتباك التالي يُلحق بالأهداف القريبة ضررا إضافيا مقداره $DMG."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"يتيح الانتقال الآني السريع من نقطة إلى أخرى. اضغط $DASHINPUT مرتين متتاليتين للانتقال."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"يزيد سرعة تجدّد المانا بنسبة <color=yellow>36%</color>، وحدّها الأقصى بمقدار <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"يُنشئ منبعا من السحر الخفيّ المتفجّر، يُلحق بالأهداف المُصابة $DMG من الضرر."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"يطلق مقذوفا سحريا ينفجر عند الاصطدام، ويصيب حتى أربع مرات، تُلحق كلّ منها $DMG من الضرر الشديد."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"يستحضر مخلبا سحريا قصير المدى يمزّق الأهداف مرتين، ويُلحق $DMG من الضرر في كلّ مرة."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"يطلق رمحا سحريا قصيرا نافذا يُلحق $DMG من الضرر. ويقيّد حركة الأهداف المجاورة."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"يمنح الشخصية والحلفاء القريبين بركة سحرية."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"يبعث حلقة من الطاقة السحرية حول الشخصية، فتُلحق $DMG من الضرر وتدفع الأهداف المُصابة إلى الوراء."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"يشكّل درعا سحريا حول الشخصية يمتصّ الضرر."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"يستعيد للشخصية والأهداف الصديقة القريبة صحة بمقدار $DMG."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"يستحضر سحابة من سحر الظلّ تنفجر وتُلحق $DMG من ضرر الظلّ. وتُصيب الأهداف التي تبلغها بالعمى، فتقلّ دقّة إصابتها."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"يبثّ الرعب في أهداف من خارج النخبة ضمن نطاق قريب، فتتفرّق على غير هدى لمدّة قصيرة."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"يمنح الشخصية وحلفاءها القريبين تعزيزا يسرّع إلقاء المهارات ويقلّل مدّة انتظار إعادة استخدامها."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"يستحضر من السماء عاصفة من شظايا الجليد تستمرّ لبعض الوقت، فتجمّد الأهداف في النطاق وتُلحق بها $DMG من ضرر الماء."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"يستحضر مخروطا عريضا من سحر النار، يُلحق $DMG من ضرر النار ويضرمها في كلّ هدف يُصيبه داخل النطاق."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"يستحضر رمزا يولّد دوّامة من سحر الظلّ، تُصيب الأهداف ضمن نطاقها حتى ثلاث مرات، وتُلحق بها $DMG من ضرر الظلّ."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"يستدعي رفيقا سحريا هجوميا يتبع الساحر ويهاجم الأهداف التي يهاجمها، بضرر سحري يتراوح ضمن $DMG. <color=yellow>\n\nطوال بقاء الرفيق في الميدان، ينخفض الحدّ الأقصى لمانا الشخصية بمقدار كلفة الإلقاء من المانا.</color> يمكن إلقاء المهارة مرة أخرى لصرف الرفيق."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"يبارك من يلقي التعويذة والحلفاء القريبين، فيزيد مكافأة اكتساب الخبرة بنسبة 5%، ويعزّز مقاومة الضرر المقدّس ومكافأة الشفاء."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"يحيط الشخصية والحلفاء القريبين بحاجز من النور يضرب كلّ من يصيب أحدهم."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"يطلق شعاعا مقدّسا يشفي الحلفاء الذين يمرّ بهم، ويصيب الأهداف باستمرار، فيُلحق $DMG من الضرر المقدّس عند كلّ إصابة."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"يزيل الحالات الضارّة عن الشخصية والحلفاء المحيطين."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"يلصق بالأهداف المحيطة قنبلة مقدّسة موقوتة تُلحق $DMG من الضرر المقدّس وتخفّض مقاومتها له."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"يلقي رمزا مقدّسا يشفي الشخصية والحلفاء المحيطين بمقدار $DMG، ويمنحهم حالة شفاء تدريجي."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"يعيد إلى الحياة جميع الحلفاء الساقطين في نطاق واسع، ويستعيدون كامل صحتهم عند إحيائهم."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"يمنح الشخصية والحلفاء القريبين وقاية تزيد مقاومتهم للظلّ ودفاعهم السحري."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"يتيح <color=yellow>القفز الثلاثي، والقفز الاندفاعي، والارتداد.</color>\n\nللقفز الاندفاعي، يلزم الضغط على $DASHINPUT مرتين متتاليتين، وللارتداد يلزم إبقاء الزرّ مضغوطا."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"يزيد التفادي بنسبة <color=yellow>15%</color>، ويرفع أيضا سرعة بدء الحركة وسرعة الاندفاع."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"ينصب فخّا متفجّرا يعمل عندما يقترب منه هدف، ويُلحق $DMG من الضرر."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"ينصب فخّا يحيط بالشخصية، ويُلحق $DMG من الضرر باستمرار بالأهداف ضمن نطاقه."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"يمنح الشخصية والحلفاء القريبين بركة تنشّطهم وتعزّز براعتهم."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"يضرب الأهداف القريبة ويُلحق بها $DMG من الضرر. ويصيبها بحالة تسمّم."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"يستدعي ضبابا يُخفي الشخصية ويشفيها لمدّة قصيرة أثناء اختفائها."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"يسلب الأهداف القريبة ويُلحق بها $DMG من الضرر. تصعق الضربة الأعداء وتسلبهم، فتسقط منهم نقود عند إصابتهم. ومن سبق سلبه لا تسقط منه النقود مرة أخرى."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"يطلق مقذوفا مطليّا بالسمّ يُلحق $DMG من الضرر. ويصيب الهدف بحالة تسمّم."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"يطلق مقذوفا في الهواء، فتمطر شظاياه المنطقة تحته. \n\nيُلحق $DMG من الضرر باستمرار بالأهداف في المنطقة."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"يمنح بركة الإلقاء الحرّ. يصبح الإلقاء التالي فوريا دون استهلاك المانا أو الصحة أو التحمل. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"يمنح تعزيزا يجعل احتمال الضربة الحرجة في الهجوم التالي 100%."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"يمنح تعزيزا يزيد سرعة الحركة وكذلك التفادي."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"يعيد شخصيتك إلى الملاذ، ويفتح بوّابة للرجوع إلى موضع انطلاق العودة. <color=lime>لا يمكن الإلقاء إلا خارج الملاذ.</color>\n\nللعودة، يلزم الضغط على $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"يمنح حالة شفاء تستعيد الصحة تدريجيا."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"يعيد حليفا سقط في القتال إلى الحياة."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"يرمي حجرا يُلحق $DMG من الضرر ويولّد تهديدا عاليا."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"يطلق مقذوفا ماصّا يُنشئ علقات غامضة على الهدف المُصاب، وتشفي الشخصية حين تُلحق الضرر."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"يمنح حالة بركة تقي من الدفع إلى الوراء وتصدّ تلقائيا الهجمات الواردة بصدّ موقوت."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"رشاقة"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"تزيد التفادي بمقدار $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"تحصين"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"يزيد الدفاع بمقدار $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"تجدّد"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"يعيد $BASEPOWER من الصحة $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"حكمة"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"تزيد الدفاع السحري بمقدار $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"سحر ضار"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"يخفّض جميع مؤشرات القوة بمقدار $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"احتراق"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH من ضرر النار $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"برد"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"يخفّض سرعة الحركة بمقدار $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"هشاشة"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"تخفّض الدفاع بمقدار $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"جرح نازف"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER من ضرر النزف $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"تسمّم"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH من ضرر الطبيعة $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"جسدي"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"سحري"}

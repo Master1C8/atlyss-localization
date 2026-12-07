@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"독"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>십자 폭발</color> 스킬 위력이 <color=yellow>5.8% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>방패 강타</color> 스킬 위력이 <color=yellow>4.2% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>칼날 무기</color>의 피해 보너스가 <color=yellow>1.8% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>맹독 찌르기</color> 스킬 위력이 <color=yellow>4.2% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>카타르</color>의 피해 보너스가 <color=yellow>1.3% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>플럭스 발톱</color> 스킬 위력이 <color=yellow>2.7% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>마법 홀</color>의 피해 보너스가 <color=yellow>1.3% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>발구르기</color> 스킬 위력이 <color=yellow>3.5% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>대검</color>의 피해 보너스가 <color=yellow>2.7% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>월급날</color> 스킬 위력이 <color=yellow>5.4% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>활</color>의 피해 보너스가 <color=yellow>1.8% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>레스토라</color> 스킬 위력이 <color=yellow>3.8% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"처형이 대상에게 적중하면 체력 재생 강화 효과를 얻습니다."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>처형</color> 스킬 위력이 <color=yellow>8.5% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>대검</color>의 피해 보너스가 <color=yellow>3% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>독화살</color> 스킬 위력이 <color=yellow>6.2% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>활</color>의 피해 보너스가 <color=yellow>2.4% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>플럭스 탄환</color> 스킬 위력이 <color=yellow>4.9% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>종</color>의 피해 보너스가 <color=yellow>8.2% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>처형</color> 스킬 위력이 <color=yellow>4.3% 증가합니다.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>독화살</color> 스킬 위력이 <color=yellow>2% 증가합니다.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"망령 가루"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"모습을 감춥니다. 공격하면 효과가 해제됩니다."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"도발"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"위협 수준이 높아집니다. 방어력이 $STAT_DEFENSE만큼, 공격력이 $STAT_ATTACKPOWER만큼 감소합니다."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"아드레날린"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"기력을 모두 회복했습니다."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"피분출"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"출혈 피해 $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"격노"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"모든 위력 수치가 $STAT_ATTACKPOWER만큼 증가합니다."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"방패 강타"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"기절."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"충격파"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"기절."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"발구르기"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"이동 속도가 $MOVSPEED만큼 감소합니다. 방어력이 $STAT_DEFENSE만큼 감소합니다."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"십자 섬광"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"마법 방어력이 $STAT_MAGICDEFENSE만큼 감소합니다."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"플럭스 창"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"기절."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"마력 주입"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"마법 위력이 $STAT_MAGICPOWER만큼, 마법 방어력이 $STAT_MAGICDEFENSE만큼 증가합니다."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"노바"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"기절."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"프리즘"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"피해를 최대 $ABSORB만큼 흡수합니다."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"어둠 구름"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"실명 상태입니다. 명중률이 $ACCURACY만큼 감소합니다."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"공포"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"공포에 빠져 조작할 수 없습니다."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"가속"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"스킬 시전 속도가 빨라지고 재사용 대기시간이 줄어듭니다."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"몰타"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"불길에 휩싸입니다. 불 피해 $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"파멸"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"어둠 피해 $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"창세"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"신성 저항이 $STAT_RESISTHOLY만큼 감소합니다."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"힐로스"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"체력을 $BASEPOWER만큼 회복 $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"어둠 방호"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"어둠 저항이 $STAT_RESISTSHADOW만큼, 마법 방어력이 $STAT_MAGICDEFENSE만큼 증가합니다."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"마름쇠"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"자연 피해 $BASEPOWER $RATE 이동 속도가 $MOVSPEED만큼 감소합니다."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"간계의 인장"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"회피율이 $STAT_EVASION만큼 증가합니다. 치명타 확률이 $STAT_CRITRATE만큼 증가합니다. 손재주 위력이 $STAT_DEXPOWER만큼 증가합니다."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"맹독 찌르기"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"방어력이 $STAT_DEFENSE만큼 감소합니다. 이동 속도가 $MOVSPEED만큼 감소합니다."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"안개 장막"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"모습을 감추고 체력을 $BASEPOWER만큼 회복합니다 $RATE 공격하면 효과가 해제됩니다."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"월급날"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"무법자에게 습격당해 가진 것을 빼앗기고 기절했습니다.$DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"독화살"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"자연 피해 $APPLY_HEALTH $RATE 방어력이 $STAT_DEFENSE만큼 감소합니다."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"산탄총"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"종"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"마도서"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"맨손"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"대검"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"철퇴"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"장병기"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"강화 효과"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"저주"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"신속"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"다음으로 사용하는 적용 대상 스킬은 자원 소모 없이 즉시 시전됩니다.$DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"내면 집중"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"다음 적용 대상 공격이 반드시 치명타로 적중합니다."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"가벼운 발걸음"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"이동 속도가 $MOVSPEED만큼, 회피율이 $STAT_EVASION만큼 증가합니다."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"회복"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"체력을 $BASEPOWER만큼 회복 $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"흡수 거머리"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"생명력 흡수 피해 $APPLY_HEALTH $RATE"}

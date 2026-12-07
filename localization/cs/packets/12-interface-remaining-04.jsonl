@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - verze 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Vstoupit do podzemí (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Vstoupit do podzemí (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Úložiště předmětů"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Official lobby realm name displayed on the realm button."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock quick item slot key prompt."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Splněné úkoly: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Ukončit hru"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Rasa"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Stock dexterity power modifier with sign and zero padding."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Shrnutí"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Kontrast vlasů"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Množství"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Očarování předmětů"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Byl rozpoznán gamepad.\nVyber typ ovládání."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Rozdělit"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Stock currency value."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Nerozdělené body"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Přijmout úkol"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Deník úkolů: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Přezdívka"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Kontrast doplňků"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Stock stack quantity."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Odstín"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Odebrat"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Heslo veřejné místnosti"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Popis dovednosti"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Název mapy"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Název místa na mapě"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Počítej s tím, že chování ostatních při veřejné hře po síti se může místnost od místnosti lišit.\n\nPři hostování můžeš podle potřeby připojené hráče vyhodit nebo jim zakázat přístup. V nabídce po stisku klávesy Esc otevři Konzoli hostitele a vyber ze seznamu někoho z připojených. Pod seznamem jsou tlačítka pro vyhození a zákaz přístupu. V Konzoli hostitele jsou ID připojení uvedena vedle jmen postav.\n\nOstatní hráče můžeš také ztlumit. Ve hře otevři kartu Hráči klávesou [O] (výchozí ovládání), vyber někoho ze seznamu a stiskni „Ztlumit“.\n\nDobře se bav!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Hráči"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Stock quick item quantity with zero padding."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Vybrat hráče"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Official lobby realm name retained in the Czech glossary."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Veřejná"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Pro přátele"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Soukromá"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Stock physical critical modifier with sign and zero padding."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Přidat se k družině"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Max. zdraví"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Obměna nabídky"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Obnovit body"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Stock quick item quantity with zero padding."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Vyber úkol."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Body k rozdělení"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Hodnota"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Jas vlasů"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Max. zdraví"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"KLÁVESA"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Hrudník"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Výběr postavy"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Doplňky"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Obrana"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"00:00"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Tělo"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Stock gear capacity counter."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Sytost"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Výzva k akci"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Typ ovládání můžeš změnit i v nastavení.\n*Po potvrzení se tato výzva už nezobrazí."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Výbava"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Popis výbavy"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Síla"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"KLÁVESA"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Síla útoku"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Stock magic defense modifier with sign and zero padding."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Počáteční výbava"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Prázdný slot"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Změnit vzhled"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Počáteční dovednost"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Ztlumit"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Žádné dostupné úkoly -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Vlastnosti"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Předmět úkolu:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Po potvrzení se toto okno už nezobrazí."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"KLÁVESA"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Použít Kámen moci (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Název instance mapy"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Transmutace poškození: síla"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Výška"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Stock unspent attribute point count."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Odstín těla"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX tě zve do družiny."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Sytost"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Stock maximum stamina modifier with sign and zero padding."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Potvrď zadáním jména postavy."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Další >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Dovednosti"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Název předmětu"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"V družině"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Ovládání gamepadem"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Vygenerovat vše náhodně?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Připojit se"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Porovnat výbavu [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Stock skill point window key prompt."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Rozumím"}

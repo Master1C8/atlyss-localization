@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} – ținte răpuse: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} – ținte răpuse: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} – ținte răpuse: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} a încercat să-ți transmită misiunea „{quest}”, dar ai terminat-o deja.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} a încercat să-ți transmită misiunea „{quest}”, dar o ai deja în curs.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} a încercat să-ți transmită misiunea „{quest}”, dar nu îndeplinești cerințele.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} ți-a transmis misiunea „{quest}”.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Deschide sau închide meniul cu file\n[{stats}] Scurtătură către atribute\n[{skills}] Scurtătură către abilități"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Deschide sau închide meniul cu file\n[Left Shoulder Button] Fila anterioară\n[Right Shoulder Button] Fila următoare"}
+{"id":"level-up-menu-tutorials/3","target":"Acum poți primi o carte de clasă de la Angela, Sally sau Enok, în Sanctuar."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Scurtătură către inventar\nȚine apăsată tasta de interacțiune ca să ridici automat obiectele din apropiere."}
+{"id":"auto-pickup-tutorials/2","target":"Ține apăsat [X] ca să ridici automat obiectele din apropiere."}
+{"id":"crown-count/1","target":"{amount:n0} coroană"}
+{"id":"crown-count/2","target":"{amount:n0} coroane"}
+{"id":"crown-count/3","target":"{amount:n0} de coroane"}
+{"id":"lobby-result-count/1","target":"Sesiuni găsite: {count}."}
+{"id":"lobby-result-count/2","target":"Sesiuni găsite: {count}."}
+{"id":"colossus-branch-pools/1","target":"Doar n-o să se distreze numai el!"}
+{"id":"colossus-branch-pools/2","target":"Se pare că are nevoie de ajutorul nostru, frate."}
+{"id":"colossus-branch-pools/3","target":"E puternic, nu? Noi l-am făcut!"}
+{"id":"colossus-branch-pools/4","target":"Am venit să vă stricăm petrecerea!"}
+{"id":"colossus-branch-pools/5","target":"Creația noastră are nevoie de puțin ajutor, frate..."}
+{"id":"colossus-branch-pools/6","target":"Ce frumos, niște aventurieri se luptă cu creația noastră!"}
+{"id":"colossus-branch-pools/7","target":"V-ați întors după încă o porție, așa-i?"}
+{"id":"colossus-branch-pools/8","target":"S-au întors, frate."}
+{"id":"colossus-branch-pools/9","target":"Credeți că mai aveți vreo șansă?"}
+{"id":"colossus-branch-pools/10","target":"Abia așteptăm să vă facem iar să suferiți!"}
+{"id":"colossus-branch-pools/11","target":"Ce jalnic!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Timp de reîncărcare: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Cost de mană: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Cost de sănătate: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Cost de rezistență: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Timp de lansare: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Lansare instantanee.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>ține apăsat [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>ține apăsat [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Necesită un scut.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Necesită o armă de corp la corp.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Necesită o armă grea de corp la corp.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Necesită o armă de la distanță.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Necesită o armă grea de la distanță.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Necesită o armă magică.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Necesită o armă magică grea.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (șansă: {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>la fiecare {rate} s</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Durează {duration} s</color>."}
+{"id":"steam-lobby-join-status/1","target":"Se stabilește conexiunea..."}
+{"id":"steam-lobby-join-status/2","target":"Încercăm să intrăm în comuniune..."}
+{"id":"steam-lobby-join-status/3","target":"Așteptăm un semnal..."}
+{"id":"steam-lobby-join-status/4","target":"Predicăm... sau preîncărcăm?"}
+{"id":"steam-lobby-join-status/5","target":"Căutăm o cale de intrare..."}
+{"id":"steam-lobby-join-status/6","target":"Ținem pumnii..."}
+{"id":"steam-lobby-join-status/7","target":"Stăm în așteptare..."}
+{"id":"steam-lobby-join-status/8","target":"Rezistăm..."}
+{"id":"steam-lobby-join-status/9","target":"Ne rugăm..."}
+{"id":"steam-lobby-join-status/10","target":"Mai așteptăm..."}
+{"id":"steam-lobby-join-status/11","target":"Tragem speranță..."}
+{"id":"steam-lobby-join-status/12","target":"Ne descurcăm..."}
+{"id":"steam-lobby-join-status/13","target":" (Anulezi cu CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (butonul Back pentru anulare)"}
+{"id":"generated-network-notices/1","target":"Ușa e încuiată. Ai nevoie de o cheie de temniță."}
+{"id":"generated-network-notices/2","target":"Simți că ți-ai recăpătat toate puterile."}
+{"id":"generated-network-notices/3","target":"Ai doborât: {player}."}
+{"id":"generated-network-notices/4","target":"Ca să scrii pe canalul de grup, trebuie să faci parte dintr-un grup."}
+{"id":"generated-network-notices/5","target":"Modul de streaming este activ în această sesiune."}
+{"id":"generated-network-notices/6","target":"{player} s-a conectat."}
+{"id":"generated-network-notices/7","target":"Oprirea serverului a fost anulată."}
+{"id":"generated-network-notices/8","target":"{player} are accesul interzis pe server."}
+{"id":"generated-network-notices/9","target":"{player} – excludere de pe server."}
+{"id":"generated-network-notices/10","target":"Serverul se va opri în curând (cronometru setat: {count})."}
+{"id":"generated-network-notices/11","target":"Serverul se oprește în {seconds} s..."}
+{"id":"generated-network-notices/12","target":"Serverul se oprește în {seconds} s..."}
+{"id":"generated-network-notices/13","target":"{player} s-a deconectat de la server."}
+{"id":"generated-network-notices/14","target":"S-a pierdut conexiunea cu persoana pe care ai invitat-o."}
+{"id":"generated-network-notices/15","target":"{player} ți-a refuzat invitația."}
+{"id":"generated-network-notices/16","target":"Simți că ți-ai recăpătat puterile..."}
+{"id":"generated-network-notices/17","target":"Odihna nu mai are efect."}
+{"id":"generated-network-notices/18","target":"Nu s-a găsit nicio persoană pentru invitație."}
+{"id":"generated-network-notices/19","target":"{player} face deja parte dintr-un grup."}
+{"id":"generated-network-notices/20","target":"{player} nu poate răspunde acum."}
+{"id":"generated-network-notices/21","target":"{player} nu poate răspunde acum."}
+{"id":"generated-network-notices/22","target":"Se trimite invitația către {player}..."}
+{"id":"generated-network-notices/23","target":"Ai ales ca {player} să conducă grupul."}
+{"id":"generated-network-notices/24","target":"Acum conduci grupul."}
+{"id":"generated-network-notices/25","target":"{player} încearcă să te readucă la viață."}
+{"id":"generated-network-notices/26","target":"Aspectul din slotul pentru coif dispare."}
+{"id":"generated-network-notices/27","target":"Aspectul din slotul pentru armura de trunchi dispare."}
+{"id":"generated-network-notices/28","target":"Aspectul din slotul pentru pantaloni dispare."}
+{"id":"generated-network-notices/29","target":"Aspectul din slotul pentru pelerină dispare."}
+{"id":"generated-network-notices/30","target":"Aspectul din slotul pentru scut dispare."}
+{"id":"generated-network-notices/31","target":"Ușa e încuiată. Ai nevoie de o cheie de temniță."}
+{"id":"generated-network-notices/32","target":"Ai ridicat: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Resurse insuficiente: {cost}."}
+{"id":"generated-network-notices/34","target":"Ai cumpărat: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"A dispărut: {item}."}
+{"id":"generated-network-notices/36","target":"Ai aruncat: {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Ai vândut: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Ai aruncat: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Ai obținut puncte de atribut. (+{count})"}
+{"id":"generated-network-notices/40","target":"Ai câștigat experiență. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} a ajuns la nivelul {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Ai ajuns la nivelul {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Ai obținut puncte de atribut. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} a ajuns la nivelul {level} în meseria „{profession}”."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Ai ajuns la nivelul {level} în meseria „{profession}”!</color>"}
+{"id":"generated-network-notices/46","target":"Ai câștigat experiență în meseria „{profession}”. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} are acum clasa {class}!"}
+{"id":"generated-network-notices/48","target":"{player} a obținut specializarea {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Ai acum clasa {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Ai obținut specializarea {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/2","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/3","target":"Vrăjire curentă: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Ai obținut vrăjirea: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Abilitate învățată: {skill}"}
+{"id":"vanity-cost/1","target":"Resurse insuficiente: {item}."}
+{"id":"creep-nameplate/1","target":"{creep} ({modifier})"}

@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Cấp {0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"TỐI ĐA"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Chưa gán"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Ký hiệu phím Shift trái trên nhãn gán phím."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Ký hiệu phím Shift phải trên nhãn gán phím."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Ký hiệu phím Ctrl trái trên nhãn gán phím."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Ký hiệu phím Ctrl phải trên nhãn gán phím."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Lên"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Xuống"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Trái"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Phải"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Tên phím dấu ngã dùng để nhận diện phím trên bàn phím."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Ký hiệu Enter của cụm phím số, khác Enter chính."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Nhãn nút Select trên tay cầm."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Nhãn nút Start trên tay cầm."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Ký hiệu thao tác nhấn cần trái trên tay cầm."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Ký hiệu thao tác nhấn cần phải trên tay cầm."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Kết nối đã quá thời gian chờ."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Đời bé vẫn chưa kết thúc đâu, bé con..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Thế giới này đã tan vỡ và đang cần con giúp sức."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Ta cầu xin con, hãy cho ta mượn linh hồn và sức mạnh của con..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Phiên bản đồ "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" đã tải xong."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" không còn ai. Đang dỡ phiên bản đồ."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Bạn đã nhận được chìa khóa hầm ngục."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Một chìa khóa hầm ngục tan biến..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Đã xóa tệp nhân vật..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Lỗi hồ sơ ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), đang dùng tệp lưu dự phòng."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Lỗi hồ sơ ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), không tìm thấy tệp lưu dự phòng. Đã xóa tệp."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Đây là điểm thu thập tài nguyên nghề phụ. Để khai thác, bạn cần dụng cụ tiêu hao có thể mua từ người bán hàng."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Nhận hiệu ứng: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Áp dụng lại hiệu ứng: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Đã gỡ hiệu ứng: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Đã kích hoạt điểm dịch chuyển của Cổng Dịch Chuyển."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Đã kích hoạt điểm dịch chuyển "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":"!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Chưa gán kỹ năng"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Không thể bỏ gán kỹ năng ở đây"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Dấu chỉ ô kỹ năng không có phím đã gán ở nhánh thứ nhất."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Dấu chỉ ô kỹ năng không có phím đã gán ở nhánh thứ hai."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Dấu chỉ ô kỹ năng không có phím đã gán ở nhánh thứ ba."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Dấu riêng của ô kỹ năng trong nhánh hiển thị này."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Chào mừng đến với ATLYSS (phiên bản: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Dùng Nước Mắt (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Trượt"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Vỡ thế thủ"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Chặn"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Chí mạng!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Trượt"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Hấp thụ"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Đỡ đúng nhịp"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Miễn nhiễm"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Chặn"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Đơn vị FPS cùng vị trí giá trị và xuống dòng của bộ đếm."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Chỉ ghép hai giá trị của biểu tượng ngày đêm với khoảng cách nguồn."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"ĐÃ BẬT"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(cấp {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"TỐI ĐA"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Khu vực {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Dấu chờ thay tên trong ô thành viên nhóm."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Chưa gán vật phẩm"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Đã hết vật phẩm"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Ký hiệu giữ chỗ của giao diện Cổng Dịch Chuyển."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Vào hầm ngục (Cấp {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Vào hầm ngục (Cấp {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Vào hầm ngục (Cấp {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Chuyển sang Sức mạnh (Miễn phí)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Chuyển sang Sức mạnh (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Chuyển sang Khéo léo (Miễn phí)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Chuyển sang Khéo léo (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Dùng Đá Dòng Phép (Miễn phí)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Chuyển sang Tâm trí (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Phù phép lại"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Phù phép vật phẩm"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Vật phẩm này chưa được phù phép"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Không thể phù phép"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Vật phẩm này không thể phù phép"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Định dạng chỉ ghép số lượng và nhãn vật phẩm hoặc tiền đã hiển thị."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Định dạng ghép lượng hiện có, lượng cần và nhãn tài nguyên."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Không thể phù phép"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Đặt vật phẩm vào để phù phép"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Không thể chuyển thuộc tính của vũ khí"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Không đủ Đá Hùng Lực"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Không đủ Đá Nhanh Nhẹn"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Không đủ Đá Dòng Phép"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Vũ khí "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" của bạn giờ tính sát thương theo Sức mạnh!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Vũ khí "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" của bạn giờ tính sát thương theo Khéo léo!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Vũ khí "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" của bạn giờ tính sát thương theo Tâm trí!"}

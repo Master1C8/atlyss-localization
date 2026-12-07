@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Versão 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Entrar na masmorra (NVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Entrar na masmorra (NVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Depósito de itens"}
+{"id":["asset","level1",19641,["m_Text"]],"retention":"Approved proper name on the realm selector.","target":"Gaia"}
+{"id":["asset","level1",19653,["m_Text"]],"retention":"Physical consumable shortcut.","target":"F4"}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Missões concluídas: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Sair do jogo"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Raça"}
+{"id":["asset","level1",19724,["m_Text"]],"retention":"Signed Dexterity power stat example.","target":"+0000"}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Texto do resumo"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Contraste do cabelo"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Quantidade"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Encantar item"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Controle detectado.\nSelecione um tipo de controle."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Dividir"}
+{"id":["asset","level1",19822,["m_Text"]],"retention":"Currency amount sample.","target":"9999"}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Pontos disponíveis"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Aceitar missão"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Registro de missões: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Apelido"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Contraste de outros elementos"}
+{"id":["asset","level1",19882,["m_Text"]],"retention":"Numeric item quantity sample.","target":"2"}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Matiz"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Remover"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Senha da sala pública"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Descrição da habilidade"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Nome do mapa"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Nome do local no mapa"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"A experiência no multijogador público pode variar de uma sala para outra.\n\nQuem hospeda a sala pode expulsar ou banir jogadores conectados, se necessário. Para isso, abra o Console do anfitrião no menu de pausa e selecione alguém na lista. Os botões de expulsar e banir ficam abaixo da lista. Os IDs de conexão aparecem ao lado dos nomes dos personagens no Console do anfitrião.\n\nVocê também pode silenciar outras pessoas. Abra a aba Quem com [O] (tecla padrão) durante o jogo, selecione alguém na lista e pressione o botão «Silenciar».\n\nDivirta-se!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Quem"}
+{"id":["asset","level1",20009,["m_Text"]],"retention":"Zero-padded quick-item count.","target":"00"}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Selecionar jogador"}
+{"id":["asset","level1",20019,["m_Text"]],"retention":"Approved realm name in this option.","target":"Loodia"}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Pública"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Amigos"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privada"}
+{"id":["asset","level1",20042,["m_Text"]],"retention":"Signed physical critical stat sample.","target":"+0000"}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Entrar no grupo"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Vida máxima"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Renovação"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Redefinir pontos"}
+{"id":["asset","level1",20161,["m_Text"]],"retention":"Numeric quick-item count on this separate slot.","target":"00"}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Selecione uma missão."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Pontos disponíveis"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Valor"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Brilho do cabelo"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Vida máxima"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Peito"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Seleção de personagem"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Outros"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Defesa"}
+{"id":["asset","level1",20225,["m_Text"]],"retention":"Stock clock value and AM indicator.","target":"12 AM"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Corpo"}
+{"id":["asset","level1",20245,["m_Text"]],"retention":"Equipment capacity sample.","target":"24/24"}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturação"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Aviso contextual"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Também é possível configurar isso no menu de opções.\n*Este aviso não aparecerá novamente após a confirmação."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Equipamento"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Descrição do equipamento"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Força"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Poder de Ataque"}
+{"id":["asset","level1",20302,["m_Text"]],"retention":"Signed magic defense sample.","target":"+0000"}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Equipamento inicial"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Espaço vazio"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Mudar aparência"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Habilidade inicial"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Silenciar"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Nenhuma missão disponível -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Atributos"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Item do objetivo:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Após confirmar, esta janela não aparecerá novamente."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TECLA"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Aplicar Pedra do Poder (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Nome da instância do mapa"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Transmutar dano: Força"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Altura"}
+{"id":["asset","level1",20403,["m_Text"]],"retention":"Numeric unspent point sample.","target":"1"}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Matiz do corpo"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX convidou você para um grupo."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturação"}
+{"id":["asset","level1",20421,["m_Text"]],"retention":"Signed maximum stamina sample.","target":"+0000"}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Digite o nome do personagem para confirmar."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Próximo >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Habilidades"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Nome do item"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"No grupo"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Controle por gamepad"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Sortear tudo?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Entrar"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Comparar equipamento [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"retention":"Physical skill point shortcut.","target":"K"}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Entendi"}

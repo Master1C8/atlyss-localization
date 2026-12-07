@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",98345,["m_text"]],"target":"Sally","retention":"Nombre aprobado del personaje."}
+{"id":["asset","resources.assets",98363,["m_Text"]],"target":"2","retention":"Cantidad de muestra en la ranura."}
+{"id":["asset","resources.assets",98372,["m_Text"]],"target":"Equipo"}
+{"id":["asset","resources.assets",98399,["m_Text"]],"target":"Habilidad inicial"}
+{"id":["asset","resources.assets",98409,["m_Text"]],"target":"Saturación del cabello"}
+{"id":["asset","resources.assets",98440,["m_Text"]],"target":"Equipo inicial"}
+{"id":["asset","resources.assets",98490,["m_Text"]],"target":"EXP sig. nivel"}
+{"id":["asset","resources.assets",98496,["m_Text"]],"target":"Soltar"}
+{"id":["asset","resources.assets",98504,["m_Text"]],"target":"Tomar objeto"}
+{"id":["asset","resources.assets",98520,["m_Text"]],"target":"Actualizando..."}
+{"id":["asset","resources.assets",98523,["m_Text"]],"target":"Color","retention":"La etiqueta de personalización conserva su grafía en español."}
+{"id":["asset","resources.assets",98530,["m_Text"]],"target":"Dividir"}
+{"id":["asset","resources.assets",98531,["m_Text"]],"target":"Defensa mág."}
+{"id":["asset","resources.assets",98532,["m_Text"]],"target":"Misiones"}
+{"id":["asset","resources.assets",98563,["m_Text"]],"target":"Navegar por los paneles"}
+{"id":["asset","resources.assets",98567,["m_Text"]],"target":"TECLA"}
+{"id":["asset","resources.assets",98594,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",98598,["m_Text"]],"target":"Resist. sagrada"}
+{"id":["asset","resources.assets",98625,["m_Text"]],"target":"2","retention":"Cantidad de muestra de esta variante de ranura."}
+{"id":["asset","resources.assets",98628,["m_Text"]],"target":"Contador de tiempo de lanzamiento"}
+{"id":["asset","resources.assets",98633,["m_Text"]],"target":"*Al confirmar, esta ventana dejará de aparecer."}
+{"id":["asset","resources.assets",98649,["m_text"]],"target":"Etiqueta de nombre del objeto"}
+{"id":["asset","resources.assets",98678,["m_Text"]],"target":"Tono del cuerpo"}
+{"id":["asset","resources.assets",98680,["m_Text"]],"target":"1","retention":"Valor de muestra del contador de atributos."}
+{"id":["asset","resources.assets",98681,["m_Text"]],"target":"Fijar color del cabello"}
+{"id":["asset","resources.assets",98684,["m_Text"]],"target":"Escribe un apodo..."}
+{"id":["asset","resources.assets",98690,["m_Text"]],"target":"Descripción de habilidad inicial"}
+{"id":["asset","resources.assets",98691,["m_Text"]],"target":"XXXX te invitó a un grupo."}
+{"id":["asset","resources.assets",98721,["m_Text"]],"target":"Jugar con control"}
+{"id":["asset","resources.assets",98722,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia a la sombra."}
+{"id":["asset","resources.assets",98731,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de poder de ataque."}
+{"id":["asset","resources.assets",98740,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de maná máximo."}
+{"id":["asset","resources.assets",98742,["m_Text"]],"target":"Abandonar"}
+{"id":["asset","resources.assets",98789,["m_Text"]],"target":"Nombre de instancia del mapa"}
+{"id":["asset","resources.assets",98816,["m_Text"]],"target":"Tono"}
+{"id":["asset","resources.assets",98830,["m_text"]],"target":"Etiqueta de nombre del objeto"}
+{"id":["asset","resources.assets",98858,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",98864,["m_Text"]],"target":"¿Quieres dejar todo al azar?"}
+{"id":["asset","resources.assets",98871,["m_Text"]],"target":"2","retention":"Cantidad de muestra de esta otra ranura."}
+{"id":["asset","resources.assets",98884,["m_Text"]],"target":"0/48","retention":"Espacio inicial del inventario de equipo."}
+{"id":["asset","resources.assets",98886,["m_Text"]],"target":"Nombre de ubicación en el mapa"}
+{"id":["asset","resources.assets",98896,["m_Text"]],"target":"Página ( 1 / 1 )"}
+{"id":["asset","resources.assets",98936,["m_Text"]],"target":"#Global","retention":"Nombre del canal de alcance global, de grafía compartida."}
+{"id":["asset","resources.assets",98945,["m_Text"]],"target":"Liberar alma"}
+{"id":["asset","resources.assets",98955,["m_Text"]],"target":"Tomar"}
+{"id":["asset","resources.assets",98970,["m_Text"]],"target":"Poder mág."}
+{"id":["asset","resources.assets",98972,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia a la naturaleza."}
+{"id":["asset","resources.assets",98999,["m_Text"]],"target":"2","retention":"Cantidad de muestra de objetos."}
+{"id":["asset","resources.assets",99016,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","resources.assets",99065,["m_Text"]],"target":"K","retention":"Tecla del panel de habilidades."}
+{"id":["asset","resources.assets",99081,["m_Text"]],"target":"Contador de tiempo de lanzamiento"}
+{"id":["asset","resources.assets",99083,["m_Text"]],"target":"Tu tiempo aún no se acaba, criaturita..."}
+{"id":["asset","resources.assets",99089,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia sagrada."}
+{"id":["asset","resources.assets",99109,["m_Text"]],"target":"Tipo de equipo"}
+{"id":["asset","resources.assets",99121,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","resources.assets",99126,["m_Text"]],"target":"Borrar registro"}
+{"id":["asset","resources.assets",99127,["m_Text"]],"target":"Equipo"}
+{"id":["asset","resources.assets",99132,["m_Text"]],"target":"Defensa mág."}
+{"id":["asset","resources.assets",99163,["m_text"]],"target":"Puntos: 2"}
+{"id":["asset","resources.assets",99164,["m_Text"]],"target":"#Grupo"}
+{"id":["asset","resources.assets",99179,["m_Text"]],"target":"9999 coronas"}
+{"id":["asset","resources.assets",99202,["m_Text"]],"target":"Recompensas:"}
+{"id":["asset","resources.assets",99203,["m_Text"]],"target":"Objeto de objetivo:"}
+{"id":["asset","resources.assets",99208,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",99212,["m_Text"]],"target":"Soltar"}
+{"id":["asset","resources.assets",99224,["m_Text"]],"target":"Resist. sagrada"}
+{"id":["asset","resources.assets",99232,["m_Text"]],"target":"Boca"}
+{"id":["asset","resources.assets",99246,["m_Text"]],"target":"Crítico fís. %"}
+{"id":["asset","resources.assets",99281,["m_Text"]],"target":"Aviso sobre el juego en línea"}
+{"id":["asset","resources.assets",99287,["m_Text"]],"target":"Mensaje de error"}
+{"id":["asset","resources.assets",99297,["m_Text"]],"target":"Contraste del cuerpo"}
+{"id":["asset","resources.assets",99299,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","resources.assets",99302,["m_text"]],"target":"Frankie","retention":"Nombre aprobado del personaje."}
+{"id":["asset","resources.assets",99306,["m_Text"]],"target":"ATLYSS - Versión 0.0.0a"}
+{"id":["asset","resources.assets",99324,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia a la sombra en esta variante."}
+{"id":["asset","resources.assets",99325,["m_Text"]],"target":"Defensa"}
+{"id":["asset","resources.assets",99330,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de poder de ataque en esta variante."}
+{"id":["asset","resources.assets",99334,["m_Text"]],"target":"En grupo"}
+{"id":["asset","resources.assets",99386,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de maná máximo en esta variante."}
+{"id":["asset","resources.assets",99398,["m_Text"]],"target":"Página ( 0 / 0 )"}
+{"id":["asset","resources.assets",99399,["m_Text"]],"target":"Cambiar apariencia"}
+{"id":["asset","resources.assets",99415,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","resources.assets",99444,["m_Text"]],"target":"Vitalidad"}
+{"id":["asset","resources.assets",99453,["m_Text"]],"target":"Brillo del cabello"}
+{"id":["asset","resources.assets",99456,["m_Text"]],"target":"Eliminar personaje"}
+{"id":["asset","resources.assets",99462,["m_text"]],"target":"9999","retention":"Precio de muestra del objeto."}
+{"id":["asset","resources.assets",99464,["m_Text"]],"target":"Profesión"}
+{"id":["asset","resources.assets",99472,["m_Text"]],"target":"I","retention":"Numeral romano de la primera ranura."}
+{"id":["asset","resources.assets",99489,["m_Text"]],"target":"Misiones completadas: 0"}
+{"id":["asset","resources.assets",99491,["m_Text"]],"target":"Escribe un mensaje..."}
+{"id":["asset","resources.assets",99511,["m_Text"]],"target":"Escribe la contraseña..."}
+{"id":["asset","resources.assets",99545,["m_Text"]],"target":"Etiqueta de nombre de la entidad"}
+{"id":["asset","resources.assets",99560,["m_Text"]],"target":"Pecho"}
+{"id":["asset","resources.assets",99596,["m_Text"]],"target":"Contraste de rasgos adicionales"}
+{"id":["asset","resources.assets",99610,["m_Text"]],"target":"120000x","retention":"Valor de muestra del contador de coronas."}

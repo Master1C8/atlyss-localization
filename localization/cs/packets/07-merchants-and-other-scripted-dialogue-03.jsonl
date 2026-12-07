@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm? Jo, ahoj. Co je?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jsem Vivian, Angelina učednice."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Mojí specialitou je očarování zbraní a zbroje."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Jestli máš nějaký peníze, nejspíš ti můžu pomoct. Stačí pěkně poprosit."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Tááák... jak to bude? Chceš využít mých služeb?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Možná později."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"To si piš!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm, jo?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Jo? Co je?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ehm, potřebuješ něco očarovat?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hej! Takhle mě nelekej. Ježiš."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Nic."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Chci se na něco zeptat..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Očaruj mi výbavu!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Tak jo, doufám, že na to máš."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Moje služby nejsou levný, tak si to dobře rozmysli."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hm? Jo vlastně, to můžeme."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Ať je to něco, co jsem ještě neočarovávala..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Dobřéé, jdem na to."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Tak zatím!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Ehm, ano?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Hlavně žádný pitomý otázky..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Je to kvůli očarování?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Tak jo, poslouchám."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Nic."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Jsi roztomilá!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Učednice?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Očarování?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Rozhodující vlastnost zbraně?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Tak jo, očarování funguje takhle."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Dáš mi kus výbavy. Zbraň nebo zbroj, obojí jde."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Podle toho, co mi dáš, tě to bude stát koruny. K očarování vzácných předmětů potřebuju navíc předměty ke směně."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Hlavně mi nenos výbavu, která už je exotická. Tu očarovat neumím."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Očarování je jemná práce a je skoro nemožný si vybrat, jak dopadne."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Pokaždý proto dostaneš náhodný očarování."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Doufám, že je to všechno jasný. Nerada bych ti to vysvětlovala znova."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Díky, tak zatím!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Nechám si něco očarovat."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Ach jo, sklapni..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Jo, ale tohle není otázka."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Vážně? Po kopanci do ksichtu možná budeš mluvit jinak."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Víš, některý věci je prostě lepší neříkat."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Nech si to pro sebe, jo?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Jo, jsem Angelina učednice. Jsem mystička a studuju u ní."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Vydala jsem se vlastní cestou a víc se věnuju očarování než útočný magii."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Přijde mi to víc v klidu. A dá se na tom slušně vydělat, teda když to jde dobře."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Angely si vážím. Bez ní bych tu vůbec nebyla. Měj k ní úctu taky."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Tak jo. Když do slotu pro očarování vložíš zbraň, kterou můžeš nasadit, dá se změnit vlastnost určující její poškození."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Podle toho, jakou vlastnost chceš, k tomu budeš potřebovat nějaký kameny."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Na sílu potřebuješ kameny moci."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Na obratnost kameny hbitosti."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"A nakonec na mysl kameny toku. Jasný? Každopádně..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Jestli je vlastnost, na kterou chceš přejít, zbrani vrozená, žádný kameny nepotřebuješ. Bezva, ne?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Kameny najdeš různě po světě, ale dají se i koupit u prodejců."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Kameny jsou drahý, tak tě nebudu škubat a nic k ceně nepřihodím. Takže... není zač."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Kolikrát to ještě budeme dělat?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Co padne, to dostaneš."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Řekla bych, že to nevypadá tak zle."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Zkrátka hod kostkou, jak se říká."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Hm, takhle jsem nečekala, že to dopadne."}

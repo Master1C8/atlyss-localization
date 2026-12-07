@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Stock numeric display default for attack."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Назив вештине"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Засићеност осталог"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot stamina."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Atlyss Lobby","retention":"Text component of the lobby name input level1/16227; it shows the original editable value."}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Stock numeric display default for the skill point notice."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Осветљеност осталог"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot mana."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Далеко"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Stock numeric display default for the displayed player level."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot mana."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Stock numeric display default for magic power."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Stock numeric display default for skill points."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot mana."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Stock numeric display default for the current level."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Доњи део"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Реп"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Stock numeric display default for attribute points."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Управљање камером"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Назив вештине"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot stamina."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Stock numeric display default for the party quest counter."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot health."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Stock numeric display default for water resistance."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Stock numeric display default for dexterity."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot health."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot health."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Stock numeric display default for current mana."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot ammunition."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Stock numeric display default for critical hits."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Stock numeric display default for defense."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Stock numeric display default for the attribute point notice."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot ammunition."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Stock numeric display default for fire resistance."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot ammunition."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Stock numeric display default for movement speed."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Stock numeric display default for the mana counter."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Stock numeric display default for magic defense."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Stock numeric display default for maximum mana."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Stock numeric display default for maximum stamina."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Stock numeric display default for earth resistance."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Stock numeric display default for strength."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Stock numeric display default for the stamina counter."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Stock numeric display default for the party quest counter."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Назив вештине"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Stock numeric display default for mind."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Stock numeric display default for experience."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot ammunition."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Stock numeric display default for maximum health."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Stock Roman numeral for the second group."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot stamina."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot stamina."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Осветљеност"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Stock numeric display default for current health."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot health."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot stamina."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Stock numeric display default for the health counter."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Stock numeric display default for the target level."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Stock numeric display default for the player level."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot mana."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Конзола домаћина"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Stock numeric display default for the dungeon key counter."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Stock numeric display default for the level counter."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Stock numeric display default for the player level."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Stock numeric display default for evasion."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Stock numeric display default for shadow resistance."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Stock numeric display default for action slot mana."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Stock Roman numeral naming the alternate set."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Сакриј обавештење о поенима вештина"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Stock numeric display default for the player level."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Далеко"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Далеко"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Stock numeric display default for the party quest counter."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Stock numeric display default for the range counter."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Засићеност осталог"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Мени картица"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Мени картица"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Одустани"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Одустани"}

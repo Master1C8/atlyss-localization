@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - 版本 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"進入地城（LVX-XX）"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"進入地城（LVX-XX）"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"物品倉庫"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Glossary preserves the realm-button name Gaia."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Literal F4 quickslot key."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"已完成任務：0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"離開遊戲"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"種族"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Signed numeric dexterity power sample."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"摘要文字"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"髮色對比"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"數量"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"物品附魔"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"偵測到遊戲控制器。\n請選擇操作方式。"}
+{"id":["asset","level1",19798,["m_Text"]],"target":"拆分"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Numeric currency counter sample."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"未分配點數"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"接受任務"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"任務日誌：0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"暱稱"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"其他部位對比"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Numeric item quantity sample."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"色相"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"移除"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"公開房間密碼"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"技能說明"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"地圖名稱"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"地圖位置名稱"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"公開連線的互動體驗可能因房間而異。\n\n主持人可視需要踢出或封鎖連線玩家。請在 Esc 選單開啟主機控制台，再從清單選取一名連線玩家。清單下方有踢出和封鎖按鈕。主機控制台會在角色名稱旁顯示連線 ID。\n\n你也可以將其他玩家設為靜音。在遊戲中開啟玩家名單分頁 [O]（預設按鍵），從清單選取一名玩家，再按下「靜音」按鈕。\n\n祝你玩得開心！"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"玩家名單"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Numeric item quickslot quantity sample with leading zero."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"選擇玩家"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Glossary preserves the lobby-region name Loodia."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"公開"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"好友"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"私人"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Signed numeric physical critical stat sample."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"加入隊伍"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"生命值上限"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"清理"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"重設點數"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Numeric quickslot quantity sample with leading zero for this widget."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"請選擇任務。"}
+{"id":["asset","level1",20172,["m_Text"]],"target":"可用點數"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"價值"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"髮色亮度"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"生命值上限"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"按鍵"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"胸部"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"選擇角色"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"其他"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"防禦"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"午夜 12 點"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"身體"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Numeric equipment capacity sample."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"飽和度"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"情境提示"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*你也可以在設定選單變更操作方式。\n*確認後將不再顯示這則提示。"}
+{"id":["asset","level1",20267,["m_Text"]],"target":"裝備"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"裝備說明"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"力量"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"按鍵"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"攻擊力"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Signed numeric magic defense sample."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"初始裝備"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"空欄位"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"變更外觀"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"初始技能"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"靜音"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- 無可用任務 -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"屬性"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"任務目標物品："}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*確認後將不再顯示此視窗。"}
+{"id":["asset","level1",20362,["m_Text"]],"target":"按鍵"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"使用蠻力石（x00）"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"地圖實例名稱"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"傷害轉化：力量"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"高度"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Numeric available attribute point sample."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"身體色相"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX 邀請你加入隊伍。"}
+{"id":["asset","level1",20420,["m_Text"]],"target":"飽和度"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Signed numeric maximum stamina sample."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"輸入角色名稱以確認。"}
+{"id":["asset","level1",20437,["m_Text"]],"target":"下一頁 >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"技能"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"物品名稱"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"已加入隊伍"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"控制器操作"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"確定要將所有項目隨機設定嗎？"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"加入"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"比較裝備 [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Literal K skill point shortcut."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"知道了"}

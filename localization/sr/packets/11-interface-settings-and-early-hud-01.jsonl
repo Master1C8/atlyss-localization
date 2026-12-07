@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Далеко"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Мени картица"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Одустани"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Подешавања ознака с именом"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Потврди / Скочи"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Скок"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Напад (држи)\nИзбор у менију +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Промена сета\nМесто за вештину"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Врло близу"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Близу"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Далеко"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Врло далеко"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Врати камеру у почетни положај"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Укључи / искључи"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Брзо место 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Картица задатака"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Подешавања приказа"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Подешавања интерфејса у игри"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Положај камере по оси Y"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Задржи пречицу (Ctrl + F12) за прекид везе у игри"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Сакриј мини-мапу"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Подешавања звука"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Режим екрана"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Блок"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Резолуција екрана"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Stock numeric display default for the horizontal camera slider."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Stock numeric display default for the field-of-view slider."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Препознај аналогну палицу"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Удаљи камеру\nБрзо место за предмет"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Звук"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Сакриј обавештење о поенима вештина"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Филтрирање текстура"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Место за вештину 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Налет"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Stock numeric display default for the camera smoothing slider."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Подешавања команди"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Подешавања прозора за чет"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Место за вештину 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Блок (држи)\nИзбор у менију -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Искључено"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"Вишеструко узорковање 2×"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"Вишеструко узорковање 4×"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"Вишеструко узорковање 8×"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Место за вештину 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Држи тастер за бочно кретање"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Сакриј показивач кашњења <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Врста команди"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Stock numeric display default for the vertical camera slider."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Интеракција\nМесто за вештину"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Кретање\nСклони оружје (притисни)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Накнадна обрада"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Осетљивост камере"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Укључи шејдер за снижавање дубине боја"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Искључи сјај зачаране опреме"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Врати подразумевано"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Врати подразумевано"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Повратак\nБрзо место за предмет"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Миш и тастатура"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Усмеравање на мету"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Ублажавање кретања камере"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Картица статистике"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Сакриј обавештење о поенима особина"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Брзо место 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Управљање камером"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Брзо место 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Примени"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Јачина музике"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Искључи музику"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Врати подразумевано"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Изглед курсора"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Анизотропно филтрирање"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Постепено сакривај текст чета"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Доле"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Избор места за вештину / предмет (држи)\nКретање кроз мени"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Конзола домаћина"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Опција А"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Тастер"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Постепено сакривај поруке игре"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Квалитет текстура"}

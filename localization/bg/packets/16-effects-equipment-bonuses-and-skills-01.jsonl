@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Отключва и усилва заредените атаки и атаките със скок с оръжия, които разчитат на Сръчност.</color>\n\nЗа заредена атака $CHARGEATKINPUT.\n\nДава и <color=yellow>40%</color> бонус към щетите от оръжия със Сръчност."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Отключва заредените атаки с оръжия, които разчитат на Ум.</color>\n\nЗа заредена атака $CHARGEATKINPUT.\n\nДава и <color=yellow>40%</color> бонус към щетите от оръжия с Ум."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Отключва и усилва заредените атаки и атаките със скок с оръжия, които разчитат на Сила.</color>\n\nЗа заредена атака $CHARGEATKINPUT.\n\nДава и <color=yellow>40%</color> бонус към щетите от оръжия със Сила."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Покосва най-близките цели отпред до четири пъти за по $DMG щети. Ударите не могат да бъдат избегнати."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Провокира околните цели, вдига до максимум заплахата, която представляваш за тях, и намалява защитата им."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Изстрелва ветрило от снаряди, които нанасят \nпо $DMG щети два пъти."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Изстрелва прицелен снаряд, който пронизва целите и нанася $DMG щети. Не може да бъде избегнат."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Изстрелва три огнени снаряда наведнъж за $DMG щети от Огън. Първите два летят напред, а третият обикаля около теб."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Изстрелва няколко ледени игли, всяка от които нанася $DMG щети от Вода. Налага магическо състояние, което забавя целите."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Издига от повърхността редица от девет шипа. Всеки нанася $DMG щети от Земя и може да причини кървене при попадение."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Издига пред теб три стълба от ледена вода, всеки от които нанася $DMG щети от Вода."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Изпраща пред теб знак на вятъра, който силно отблъсква поразените цели. Нанася $DMG щети от Природа."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Призовава огромна канара, която се стоварва на земята и отблъсква целите. Нанася $DMG щети от Земя."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Мигновено възстановява $DMG здраве на теб и на близките ти съюзници."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Възстановява <color=yellow>50</color> мана за сметка на здравето ти."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Мигновено възстановява цялата ти издръжливост за сметка на мана."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Премахва силното отблъскване от атаки с ниво до две над твоето като Воин. <color=yellow>Не важи за капани и други опасности.</color>\n\nНамалява разхода на издръжливост при блокиране с <color=yellow>50%</color>.\n\nОсвен това дава <color=yellow>45%</color> шанс успешният блок да не изразходва издръжливост."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Втурваш се напред и нанасяш тежък удар за $DMG щети на всяка близка цел. \n\nЗадръж $DASHINPUT, за да заредиш, и пусни при пълен заряд. <color=yellow>Не можеш да зареждаш, докато блокираш, атакуваш или изпълняваш друго умение.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"При успешно париране като Воин връщаш щетите от близък бой към целта.\n\nУдължава прозореца за париране и времето, за което целта залита след париране, с <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Нанася $DMG щети на близките цели и ги кара да кървят."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Като Воин хвърляш оръжието си като бумеранг, който нанася $DMG щети многократно, докато се сблъсква с цели."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Поразява близките цели със смъртоносен удар за $DMG щети. Неелитните цели, на които остават <color=yellow>30% или по-малко</color> здраве, умират мигновено. \n\nВъзстановява и здравето ти като Воин с <color=yellow>15%</color> от нанесените щети."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Докарва теб и близките ти съюзници до пристъп на ярост, <color=lime>който временно повишава всички показатели за мощ.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Нанася $DMG щети на близките цели и ги зашеметява."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Удря земята и изпраща ударна вълна, която нанася $DMG щети на целите."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Тропва по земята и нанася $DMG щети на близките цели."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Дарява Паладина с лекота и ритъм на ума, повишавайки магическата мощ и магическата защита с <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Създава свещен извор под теб, който с течение на времето нанася по $DMG щети на близките цели и възстановява също толкова здраве на теб и близките ти съюзници. Поражда голяма заплаха."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Поставя свещен печат върху Паладина. Следващата атака в близък бой нанася допълнително $DMG щети на близките цели."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Отключва бързо телепортиране от една точка до друга. Натисни $DASHINPUT два пъти за мигновен скок."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Увеличава скоростта на възстановяване на мана с <color=yellow>36%</color>, а максималната мана с <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Създава източник на взривна тайнствена магия, който нанася $DMG щети на засегнатите цели."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Изстрелва магически снаряд, който се взривява при сблъсък и може да порази до четири пъти за по $DMG тежки щети."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Призовава магически нокът с малък обсег, който разсича целите два пъти и нанася по $DMG щети на удар."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Изстрелва пробивно магическо копие на късо разстояние за $DMG щети. Налага на близките цели състояние, което сковава движението им."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Дарява теб и близките ти съюзници с мистична благословия."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Изпраща пръстен от магическа енергия около теб, който нанася $DMG щети и отблъсква поразените цели."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Създава около теб магически щит, който поглъща щети."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Възстановява $DMG здраве на теб и близките ти съюзници."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Създава избухващ облак от сенчеста магия за $DMG щети от Сянка. Заслепява поразените цели и намалява точността им."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Всява страх у близките неелитни цели в определен радиус, така че за кратко те се разбягват без посока."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Дава на теб и съюзниците ти наблизо благословия, която ускорява изпълнението на уменията и намалява времето до повторната им употреба."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Изсипва буря от ледени късове от небето за известно време. Замразява целите в радиуса и им нанася $DMG щети от Вода."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Призовава широк конус от огнена магия, който нанася $DMG щети от Огън и подпалва засегнатите цели в обсега."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Призовава знак, който завихря сенчеста магия и удря целите в радиуса до три пъти за по $DMG щети от Сянка."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Призовава боен магически спътник, който те следва като Маг и атакува същите цели като теб, нанасяйки $DMG магически щети. <color=yellow>\n\nДокато спътникът е призован, пределът на маната ти намалява с разхода на мана за това умение.</color> Използвай умението отново, за да го отпратиш."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Благославя теб и близките ти съюзници, като увеличава бонуса към получения опит с 5% и повишава устойчивостта на святост и бонуса към лечението."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Поставя преграда от светлина върху теб и близките ти съюзници. Тя поразява враговете, които ви ударят."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Изстрелва свещен лъч, който лекува съюзниците по пътя си и многократно нанася по $DMG свещени щети на целите, които порази."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Премахва вредните състояния от теб и близките ти съюзници."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Поставя върху околните цели свещена бомба със закъснител, която нанася $DMG щети от Святост и намалява устойчивостта им на святост."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Призовава свещен знак, който възстановява $DMG здраве на теб и близките ти съюзници и ви лекува постепенно."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Съживява всички паднали съюзници в голям радиус и възстановява цялото им здраве."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Поставя закрила върху теб и близките ти съюзници, която повишава устойчивостта ви на Сянка и магическата ви защита."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Отключва <color=yellow>троен скок, скок с устрем и отскок.</color>\n\nЗа скок с устрем натисни $DASHINPUT два пъти. За отскок задръж."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Дава <color=yellow>15%</color> бонус към избягването на удари и ускорява потеглянето и устрема."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Поставя взривен капан, който се задейства, когато цел се приближи, и нанася $DMG щети."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Поставя капан около теб, който многократно нанася по $DMG щети на целите в радиуса."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Дава на теб и близките ти съюзници благословия, която ви ободрява и повишава сръчността ви."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Удря близките цели за $DMG щети и ги отравя."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Призовава мъгла, която те скрива от поглед. Възстановяваш здраве за кратко, докато трае невидимостта."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Обира близките цели и им нанася $DMG щети. Поразените чудовища са ограбени и зашеметени, а при удара изпускат пари. Вече ограбените чудовища не пускат пари втори път."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Изстрелва намазан с отрова снаряд, който нанася $DMG щети и отравя целта."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Изстрелва снаряд във въздуха, а отломките му се сипят в областта под него. \n\nНанася многократно по $DMG щети на целите в областта."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Дава благословията „Мигновено умение“. Следващото умение се задейства мигновено, без да изразходва мана, здраве или издръжливост. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Дава благословия, която осигурява 100% шанс за критичен удар при следващата атака."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Дава благословия, която увеличава скоростта на движение и шанса за избягване на атаки."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Връща те в Светилището и оставя портал към мястото, откъдето се връщаш. <color=lime>Използва се само извън Светилището.</color>\n\nЗа завръщане натисни $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Прилага лечебно състояние, което постепенно възстановява здраве."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Съживява паднал съюзник."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Хвърля камък, който нанася $DMG щети и поражда голяма заплаха."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Изстрелва снаряд, който призовава зловещи пиявици върху поразената цел. Те ти възстановяват здраве, докато нанасят щети."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Дава благословия, която те предпазва от отблъскване и автоматично парира входящите атаки."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Ловкост"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Увеличава избягването на атаки с $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Укрепване"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Повишава защитата с $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Възстановяване"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Възстановява $BASEPOWER здраве $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Мъдрост"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Повишава магическата защита с $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Уроки"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Намалява всички показатели за мощ с $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Изгаряне"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH щети от Огън $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Студ"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Намалява скоростта на движение с $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Чупливост"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Намалява защитата с $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Дълбока рана"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER щети от кървене $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Отрова"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH щети от Природа $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Физическо"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Магическо"}

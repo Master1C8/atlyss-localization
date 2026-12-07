@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"לא נמצאו חדרי לובי."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"יצירת הלובי נכשלה – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"כבר התחיל משחק. יש לחזור לתפריט הראשי כדי להצטרף ללובי."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"נרשמה בקשת הצטרפות ללובי... כדי להצטרף יש לבחור דמות!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"ההתחברות הצליחה! (לביטול: CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"ההתחברות הצליחה! (לביטול: כפתור Back)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"אי אפשר להצטרף – הלובי כבר לא קיים."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"אי אפשר להצטרף – הלובי מלא."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"אי אפשר להצטרף – אירעה שגיאה לא צפויה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"אי אפשר להצטרף – ההצטרפות נדחתה."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"אי אפשר להצטרף – יותר מדי ניסיונות הצטרפות."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"החיבור נותק."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"מצב AFK הופעל."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"מצב AFK כובה."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" – הזמנה להצטרף לקבוצה."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"The nameplate prefix [HOST] and its separator are a fixed host-role display marker."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"The AFK abbreviation is shared with the other presence indicators, and the initial separator is supplied by this suffix."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(דרגה {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(דרגה {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"הדמות שלך מתה"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"בזמן צינון"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"אין יכולת"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"בזמן צינון"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"אין מספיק מאנה"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"אין מספיק סיבולת"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"ההטלה כשלה"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"החיים מלאים"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"המאנה מלאה"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"הסיבולת מלאה"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"אין מספיק יחידות מהפריט"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"אין מספיק יחידות מהפריט"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"אין מגן ביד"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"אי אפשר להשתמש במגן"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"אי אפשר להשתמש במגן"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"ההשפעה כבר פעילה"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"אי אפשר להשתמש בחזרה כאן"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"ההטלה נקטעה"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"הדמות שלך מתה"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"תשישות"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"פעולה בעיצומה"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"ללא נשק"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"מלאי הציוד מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"פעולה בעיצומה"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"ללא נשק"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"ציוד שהוסר: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"אין מספיק אבני אשליה"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"ציוד שהוסר: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"ציוד שנלבש: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"למשוך בחוט"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"לבטל"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"להחיות"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"לפעול"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"לפעול"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"להחזיק"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"לפעול"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"להשתגר"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"להשתגר"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"לפתוח"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"להרים"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"המשימה אינה פעילה"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"מלאי הציוד מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"מלאי הציוד מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"מלאי הפריטים המתכלים מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"מלאי פריטי המסחר מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"אין מספיק "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"התקבל: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"נאסף: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"הפריט המתכלה בזמן צינון"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"הדמות שלך מתה"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"באזור בטוח בלבד"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"אי אפשר להשתמש כאן"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"הדרגה נמוכה מדי (נדרשת דרגה {0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"המקצוע לא מתאים"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"התקבל: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"הדג ברח"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"סימון PvP הוסר."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"סימון PvP הופעל."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"קרבות PvP אינם זמינים במשחק יחיד"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"קרבות PvP אינם זמינים כאן"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"אי אפשר לשנות את סימון ה־PvP בזירה"}

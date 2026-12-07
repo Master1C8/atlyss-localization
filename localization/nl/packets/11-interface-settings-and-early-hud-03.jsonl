@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 3039, ["m_Text"]], "target": "Omgevingsvolume\n"}
+{"id": ["asset", "level0", 3041, ["m_Text"]], "target": "Beeld"}
+{"id": ["asset", "level0", 3050, ["m_Text"]], "target": "Verticale synchronisatie"}
+{"id": ["asset", "level0", 3051, ["m_Text"]], "target": "Uiteenspatten van vijanden uitschakelen"}
+{"id": ["asset", "level0", 3053, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3056, ["m_Text"]], "target": "Annuleren / sprintstoot\nVaardigheidsvak"}
+{"id": ["asset", "level0", 3070, ["m_Text"]], "target": "Ondergoed uitschakelen"}
+{"id": ["asset", "level0", 3072, ["m_Text"]], "target": "Wapen opbergen / trekken"}
+{"id": ["asset", "level0", 3074, ["m_Text"]], "target": "Afkoeltijd op actievakken tonen"}
+{"id": ["asset", "level0", 3081, ["m_Text"]], "target": "(Host) Unicode toestaan"}
+{"id": ["asset", "level0", 3085, ["m_Text"]], "target": "Terugkeer"}
+{"id": ["asset", "level0", 3089, ["m_Text"]], "target": "Vaardigheidsvak 1"}
+{"id": ["asset", "level0", 3097, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3112, ["m_Text"]], "target": "Vaardigheidsvak 6"}
+{"id": ["asset", "level0", 3120, ["m_Text"]], "target": "Bediening"}
+{"id": ["asset", "level0", 3125, ["m_Text"]], "target": "Cursorinstellingen"}
+{"id": ["asset", "level0", 3126, ["m_Text"]], "target": "Bewegen"}
+{"id": ["asset", "level0", 3129, ["m_Text"]], "target": "Hardwarecursor"}
+{"id": ["asset", "level0", 3132, ["m_Text"]], "target": "Vaardigheidsvak 3"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Hoog"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gemiddeld"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Laag"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 3, "m_Text"]], "target": "Zeer laag"}
+{"id": ["asset", "level0", 3137, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "level0", 3141, ["m_Text"]], "target": "Beeldsnelheid verbergen <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "level0", 3155, ["m_Text"]], "target": "Zijwaarts bewegen tijdens aanvallen en bewegen"}
+{"id": ["asset", "level0", 3160, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3169, ["m_Text"]], "target": "Stemvolume\n"}
+{"id": ["asset", "level0", 3176, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "level0", 3180, ["m_Text"]], "target": "Bilineair (vloeiend)"}
+{"id": ["asset", "level0", 3183, ["m_Text"]], "target": "Snelvak 2"}
+{"id": ["asset", "level1", 15978, ["m_text"]], "target": "Naam van subscène"}
+{"id": ["asset", "level1", 15979, ["m_text"]], "target": "Spelmeldingen"}
+{"id": ["asset", "level1", 15980, ["m_text"]], "target": "Zielgebonden vaardigheid"}
+{"id": ["asset", "level1", 15981, ["m_text"]], "target": "Chatvenster"}
+{"id": ["asset", "level1", 15982, ["m_text"]], "target": "Activeringsmelding"}
+{"id": ["asset", "level1", 15983, ["m_text"]], "target": "Naam van vaardigheid"}
+{"id": ["asset", "level1", 16033, ["m_Text"]], "target": "Helderheid overige delen"}
+{"id": ["asset", "level1", 16038, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "level1", 16066, ["m_Text"]], "target": "Grondstoffenbron (lv-0)"}
+{"id": ["asset", "level1", 16078, ["m_Text"]], "target": "Terug"}
+{"id": ["asset", "level1", 16079, ["m_Text"]], "target": "Wachten op groepsleider..."}
+{"id": ["asset", "level1", 16081, ["m_Text"]], "target": "lv-1", "retention": "Retains the stock profession-level placeholder, including its prefix."}
+{"id": ["asset", "level1", 16094, ["m_Text"]], "target": "Mag. krit. treffer"}
+{"id": ["asset", "level1", 16102, ["m_Text"]], "target": "Aanpassen"}
+{"id": ["asset", "level1", 16123, ["m_Text"]], "target": "Staart"}
+{"id": ["asset", "level1", 16125, ["m_Text"]], "target": "0 / 99", "retention": "Retains both experience values and the stock separator."}
+{"id": ["asset", "level1", 16128, ["m_Text"]], "target": "5", "retention": "Retains the stock player count placeholder."}
+{"id": ["asset", "level1", 16129, ["m_Text"]], "target": "Opdrachtdoel:"}
+{"id": ["asset", "level1", 16134, ["m_Text"]], "target": "22", "retention": "Retains the stock player-level display value."}
+{"id": ["asset", "level1", 16143, ["m_Text"]], "target": "Helderheid"}
+{"id": ["asset", "level1", 16147, ["m_Text"]], "target": "II", "retention": "Preserves the stock roman numeral II shown with the selector."}
+{"id": ["asset", "level1", 16158, ["m_Text"]], "target": "Onderkant"}
+{"id": ["asset", "level1", 16178, ["m_Text"]], "target": "/", "retention": "Preserves the separator in the composed value display."}
+{"id": ["asset", "level1", 16193, ["m_Text"]], "target": "(0)", "retention": "Retains the party quest count and its parentheses."}
+{"id": ["asset", "level1", 16211, ["m_Text"]], "target": "Schade / basiseigenschap"}
+{"id": ["asset", "level1", 16217, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "level1", 16218, ["m_Text"]], "target": "Voorwerp betoveren"}
+{"id": ["asset", "level1", 16220, ["m_Text"]], "target": "Verzadiging overige delen"}
+{"id": ["asset", "level1", 16227, ["m_Text"]], "target": "ATLYSS-lobby"}
+{"id": ["asset", "level1", 16228, ["m_Text"]], "target": "Haartint"}
+{"id": ["asset", "level1", 16229, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 16237, ["m_Text"]], "target": "Klassenaam"}
+{"id": ["asset", "level1", 16240, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "level1", 16248, ["m_Text"]], "target": "*Iedereen kan openbare lobby’s zien en eraan deelnemen."}
+{"id": ["asset", "level1", 16250, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 16257, ["m_Text"]], "target": "0 valuta"}
+{"id": ["asset", "level1", 16264, ["m_Text"]], "target": "Host afsluiten (20 sec)"}
+{"id": ["asset", "level1", 16270, ["m_Text"]], "target": "Toepassen"}
+{"id": ["asset", "level1", 16273, ["m_Text"]], "target": "Vereist niveau"}
+{"id": ["asset", "level1", 16274, ["m_Text"]], "target": "V", "retention": "Preserves the stock roman numeral V shown with the selector."}
+{"id": ["asset", "level1", 16301, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 16325, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 16390, ["m_Text"]], "target": "Klassenaam"}
+{"id": ["asset", "level1", 16432, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "level1", 16509, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "level1", 16597, ["m_Text"]], "target": "Naam van vaardigheid"}
+{"id": ["asset", "level1", 16798, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "level1", 16846, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "level1", 16852, ["m_Text"]], "target": "Toepassen"}
+{"id": ["asset", "level1", 16924, ["m_Text"]], "target": "(0)", "retention": "Retains the party quest count and its parentheses."}
+{"id": ["asset", "level1", 17066, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "level1", 17253, ["m_Text"]], "target": "Terug"}
+{"id": ["asset", "level1", 17260, ["m_Text"]], "target": "Helderheid"}
+{"id": ["asset", "level1", 17282, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "level1", 17283, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 17394, ["m_Text"]], "target": "Hostconsole"}
+{"id": ["asset", "level1", 17412, ["m_Text"]], "target": "Aanpassen"}
+{"id": ["asset", "level1", 17445, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "level1", 17456, ["m_Text"]], "target": "/", "retention": "Preserves the separator in the composed value display."}
+{"id": ["asset", "level1", 17467, ["m_Text"]], "target": "22", "retention": "Retains the stock player-level display value."}
+{"id": ["asset", "level1", 17481, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "level1", 17486, ["m_Text"]], "target": "(0)", "retention": "Retains the party quest count and its parentheses."}
+{"id": ["asset", "level1", 17531, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "level1", 17619, ["m_Text"]], "target": "Haartint"}

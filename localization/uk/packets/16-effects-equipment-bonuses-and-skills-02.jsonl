@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Отрута"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Хрест»</color> на <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Удар щитом»</color> на <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>клинків</color> на <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Убивчий випад»</color> на <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>катарів</color> на <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Пазур плину»</color> на <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>скіпетрів</color> на <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Тупіт»</color> на <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>великих клинків</color> на <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«День платні»</color> на <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>луків</color> на <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Рестора»</color> на <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Успішне влучання вмінням «Страта» дає дар відновлення здоров’я."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Страта»</color> на <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>великих клинків</color> на <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Отруйний постріл»</color> на <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>луків</color> на <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Заряд плину»</color> на <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Підвищує надбавку до шкоди від <color=yellow>дзвонів</color> на <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Страта»</color> на <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Підвищує потужність уміння <color=yellow>«Отруйний постріл»</color> на <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Примарний порошок"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Приховує тебе від очей. Атака припиняє дію."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Провокація"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Підвищує загрозу. Знижує захист на $STAT_DEFENSE і потужність атаки на $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Адреналін"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Витривалість повністю відновлено."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Потік крові"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Кровотеча завдає $APPLY_HEALTH шкоди $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Лють"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Підвищує всі показники потужності на $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Удар щитом"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Приголомшення."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Ударна хвиля"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Приголомшення."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Тупіт"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Зменшує швидкість руху на $MOVSPEED. Знижує захист на $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Спалах хреста"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Знижує магічний захист на $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Спис плину"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Приголомшення."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Насичення"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Підвищує магічну потужність на $STAT_MAGICPOWER і магічний захист на $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Нова"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Приголомшення."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Призма"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Поглинає до $ABSORB шкоди."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Темна хмара"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Осліплення. Точність знижено на $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Страх"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Страх. Керування недоступне."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Поспіх"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Прискорює застосування й відновлення вмінь."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Молта"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Підпал. $APPLY_HEALTH шкоди вогнем $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Руїна"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Завдає $APPLY_HEALTH шкоди тінню $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Зародження"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Знижує опір святості на $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Хілос"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Відновлює $BASEPOWER здоров’я $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Захист від тіні"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Підвищує опір тіні на $STAT_RESISTSHADOW і магічний захист на $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Колючки"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Завдає $BASEPOWER шкоди природою $RATE Зменшує швидкість руху на $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Підступний перстень"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Підвищує ухилення на $STAT_EVASION. Підвищує шанс критичного удару на $STAT_CRITRATE. Підвищує потужність спритності на $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Убивчий випад"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Знижує захист на $STAT_DEFENSE. Зменшує швидкість руху на $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Завіса імли"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Приховує від очей і відновлює $BASEPOWER здоров’я $RATE Атака припиняє дію."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"День платні"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Розбійник приголомшив і пограбував тебе. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Отруйний постріл"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH шкоди природою $RATE Знижує захист на $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Дробовик"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Дзвін"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Гримуар"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Без зброї"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Великий клинок"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Булава"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Древкова зброя"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Дар"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Прокляття"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Вільне застосування"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Наступне вміння, на яке діє цей дар, спрацює миттєво й без витрат. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Внутрішня зосередженість"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Наступна атака, на яку діє посилення, гарантовано завдасть критичного удару."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"На крок попереду"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Підвищує швидкість руху на $MOVSPEED і ухилення на $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Відновлення"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Відновлює $BASEPOWER здоров’я $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Висмоктувальна п’явка"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH шкоди з висмоктуванням здоров’я $RATE"}

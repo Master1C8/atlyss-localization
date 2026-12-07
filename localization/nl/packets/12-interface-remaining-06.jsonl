@@ -1,0 +1,95 @@
+{"id": ["asset", "level8", 3876, ["m_text"]], "target": "Frankie", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "level8", 3877, ["m_text"]], "target": "(Verkoop van kleurstoffen)"}
+{"id": ["asset", "level8", 3878, ["m_text"]], "target": "Trip", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "level8", 3879, ["m_text"]], "target": "(Handel)"}
+{"id": ["asset", "level8", 3880, ["m_text"]], "target": "Nesh", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "level8", 3881, ["m_text"]], "target": "(Geest van de kapel)"}
+{"id": ["asset", "resources.assets", 62433, ["m_Text"]], "target": "MAGIËR VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62434, ["m_Text"]], "target": "PALADIJN VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62435, ["m_Text"]], "target": "KRIJGER VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62436, ["m_Text"]], "target": "BANDIET VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62437, ["m_Text"]], "target": "MYSTICUS VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62438, ["m_Text"]], "target": "BISSCHOP VRIJGESPEELD"}
+{"id": ["asset", "resources.assets", 62439, ["m_Text"]], "target": "VAARDIGHEID GELEERD"}
+{"id": ["asset", "resources.assets", 89658, ["m_Text"]], "target": "Tint overige delen"}
+{"id": ["asset", "resources.assets", 89662, ["m_Text"]], "target": "Stroomsteen toepassen (x00)"}
+{"id": ["asset", "resources.assets", 89681, ["m_Text"]], "target": "III", "retention": "Preserves the stock roman numeral III shown with the selector."}
+{"id": ["asset", "resources.assets", 89688, ["m_Text"]], "target": "2.5", "retention": "Preserves the stock decimal cooldown preview."}
+{"id": ["asset", "resources.assets", 89700, ["m_Text"]], "target": "Voer @bijnaam in..."}
+{"id": ["asset", "resources.assets", 89713, ["m_Text"]], "target": "Armen"}
+{"id": ["asset", "resources.assets", 89727, ["m_Text"]], "target": "VII", "retention": "Preserves the stock roman numeral VII shown with the selector."}
+{"id": ["asset", "resources.assets", 89740, ["m_Text"]], "target": "Multiplayer", "retention": "Established Dutch mode label."}
+{"id": ["asset", "resources.assets", 89832, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 89863, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 89950, ["m_Text"]], "target": "I", "retention": "Preserves the stock roman numeral I shown with the selector."}
+{"id": ["asset", "resources.assets", 89953, ["m_text"]], "target": "(Hoofdkoopvrouw)"}
+{"id": ["asset", "resources.assets", 89993, ["m_text"]], "target": "Tesh", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "resources.assets", 89994, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 90013, ["m_Text"]], "target": "2.5", "retention": "Preserves the stock decimal cooldown preview."}
+{"id": ["asset", "resources.assets", 90054, ["m_Text"]], "target": "Voorwerp verkopen"}
+{"id": ["asset", "resources.assets", 90057, ["m_Text"]], "target": "Naam van voorwerp"}
+{"id": ["asset", "resources.assets", 90060, ["m_Text"]], "target": "Verwijderen"}
+{"id": ["asset", "resources.assets", 90068, ["m_Text"]], "target": "Multiplayer", "retention": "Established Dutch mode label."}
+{"id": ["asset", "resources.assets", 90074, ["m_Text"]], "target": "Lobbynaam"}
+{"id": ["asset", "resources.assets", 90075, ["m_Text"]], "target": "VIII", "retention": "Preserves the stock roman numeral VIII shown with the selector."}
+{"id": ["asset", "resources.assets", 90085, ["m_Text"]], "target": "Breedte"}
+{"id": ["asset", "resources.assets", 90113, ["m_Text"]], "target": "Stemhoogte"}
+{"id": ["asset", "resources.assets", 90164, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "resources.assets", 90170, ["m_Text"]], "target": "Gaia", "retention": "Preserves the approved lobby region name."}
+{"id": ["asset", "resources.assets", 90208, ["m_Text"]], "target": "x00 ruilvoorwerp"}
+{"id": ["asset", "resources.assets", 90215, ["m_Text"]], "target": "Hoogte"}
+{"id": ["asset", "resources.assets", 90264, ["m_Text"]], "target": "Waarde"}
+{"id": ["asset", "resources.assets", 90288, ["m_Text"]], "target": "Verkopen"}
+{"id": ["asset", "resources.assets", 90303, ["m_Text"]], "target": "Lichaamstextuur"}
+{"id": ["asset", "resources.assets", 90329, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "resources.assets", 90362, ["m_Text"]], "target": "Streammodus (chat uitschakelen)"}
+{"id": ["asset", "resources.assets", 90364, ["m_Text"]], "target": "Bijnaam"}
+{"id": ["asset", "resources.assets", 90424, ["m_Text"]], "target": "Vaardigheden"}
+{"id": ["asset", "resources.assets", 90440, ["m_Text"]], "target": "ATLYSS - Versie 0.0.0a"}
+{"id": ["asset", "resources.assets", 90450, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 90472, ["m_Text"]], "target": "Uitrusting"}
+{"id": ["asset", "resources.assets", 90494, ["m_Text"]], "target": "Armen"}
+{"id": ["asset", "resources.assets", 90552, ["m_Text"]], "target": "Voorwerpen"}
+{"id": ["asset", "resources.assets", 90584, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 90600, ["m_Text"]], "target": "Assortiment opnieuw loten"}
+{"id": ["asset", "resources.assets", 90611, ["m_text"]], "target": "Personagevak"}
+{"id": ["asset", "resources.assets", 90612, ["m_Text"]], "target": "Borst"}
+{"id": ["asset", "resources.assets", 90617, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 90623, ["m_Text"]], "target": "Naam invoeren..."}
+{"id": ["asset", "resources.assets", 90627, ["m_Text"]], "target": "2.5", "retention": "Preserves the stock decimal cooldown preview."}
+{"id": ["asset", "resources.assets", 90629, ["m_Text"]], "target": "Lichaamstextuur"}
+{"id": ["asset", "resources.assets", 90632, ["m_Text"]], "target": "Steam-naam"}
+{"id": ["asset", "resources.assets", 90646, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 90675, ["m_Text"]], "target": "Mag. krit. %"}
+{"id": ["asset", "resources.assets", 90706, ["m_Text"]], "target": "Naam van volk"}
+{"id": ["asset", "resources.assets", 90730, ["m_text"]], "target": "Naamlabel van speler"}
+{"id": ["asset", "resources.assets", 90738, ["m_Text"]], "target": "Tint overige delen"}
+{"id": ["asset", "resources.assets", 90755, ["m_Text"]], "target": "Haar"}
+{"id": ["asset", "resources.assets", 90767, ["m_Text"]], "target": "Mag. kracht"}
+{"id": ["asset", "resources.assets", 90795, ["m_Text"]], "target": "Buik"}
+{"id": ["asset", "resources.assets", 90797, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 90820, ["m_text"]], "target": "Angela Flux", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "resources.assets", 90828, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 90831, ["m_Text"]], "target": "Lichaam"}
+{"id": ["asset", "resources.assets", 90832, ["m_Text"]], "target": "00", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 90872, ["m_Text"]], "target": "III", "retention": "Preserves the stock roman numeral III shown with the selector."}
+{"id": ["asset", "resources.assets", 90875, ["m_Text"]], "target": "Host", "retention": "Standard Dutch multiplayer label for the lobby host."}
+{"id": ["asset", "resources.assets", 90888, ["m_Text"]], "target": "Max. mana"}
+{"id": ["asset", "resources.assets", 90904, ["m_Text"]], "target": "Personage kiezen"}
+{"id": ["asset", "resources.assets", 90907, ["m_Text"]], "target": "Mond"}
+{"id": ["asset", "resources.assets", 90923, ["m_Text"]], "target": "Dualos", "retention": "Preserves the approved lobby region name."}
+{"id": ["asset", "resources.assets", 90942, ["m_Text"]], "target": "Kerker betreden (LVX-XX)"}
+{"id": ["asset", "resources.assets", 90948, ["m_Text"]], "target": "Niet meer tonen"}
+{"id": ["asset", "resources.assets", 90966, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 90979, ["m_Text"]], "target": "Bijnaam"}
+{"id": ["asset", "resources.assets", 90982, ["m_Text"]], "target": "Verdediging"}
+{"id": ["asset", "resources.assets", 90993, ["m_Text"]], "target": "VII", "retention": "Preserves the stock roman numeral VII shown with the selector."}
+{"id": ["asset", "resources.assets", 90994, ["m_Text"]], "target": "Spel afsluiten"}
+{"id": ["asset", "resources.assets", 90999, ["m_Text"]], "target": "Mag. verdediging"}
+{"id": ["asset", "resources.assets", 91011, ["m_Text"]], "target": "Gegevensnaam"}
+{"id": ["asset", "resources.assets", 91014, ["m_Text"]], "target": "Stroomsteen toepassen (x00)"}
+{"id": ["asset", "resources.assets", 91026, ["m_Text"]], "target": "Statistieken"}
+{"id": ["asset", "resources.assets", 91038, ["m_Text"]], "target": "Vitaliteit"}
+{"id": ["asset", "resources.assets", 91077, ["m_Text"]], "target": "Fys. krit. %"}
+{"id": ["asset", "resources.assets", 91112, ["m_Text"]], "target": "Console sluiten"}
+{"id": ["asset", "resources.assets", 91143, ["m_Text"]], "target": "[Zeldzaamheid]"}

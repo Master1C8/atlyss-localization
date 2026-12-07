@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} — здолано ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} — здолано ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} — здолано ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} пропонує тобі завдання «{quest}», але це завдання вже виконано.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} пропонує тобі завдання «{quest}», але воно вже активне в тебе.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} пропонує тобі завдання «{quest}», але ти не відповідаєш вимогам.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} ділиться з тобою завданням «{quest}».</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Відкрити або закрити меню вкладок\n[{stats}] Меню характеристик\n[{skills}] Меню вмінь"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Відкрити або закрити меню вкладок\n[Left Shoulder Button] Попередня вкладка\n[Right Shoulder Button] Наступна вкладка"}
+{"id":"level-up-menu-tutorials/3","target":"Тепер ти можеш отримати Книгу класу в Анджели, Саллі або Енока у Святилищі."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Меню інвентарю\nУтримуй клавішу взаємодії, щоб автоматично підбирати предмети поруч."}
+{"id":"auto-pickup-tutorials/2","target":"Утримуй [X], щоб автоматично підбирати предмети поруч."}
+{"id":"crown-count/1","target":"{amount:n0} корона"}
+{"id":"crown-count/2","target":"{amount:n0} корони"}
+{"id":"crown-count/3","target":"{amount:n0} корон"}
+{"id":"lobby-result-count/1","target":"Знайдено лобі: {count}."}
+{"id":"lobby-result-count/2","target":"Знайдено лобі: {count}."}
+{"id":"colossus-branch-pools/1","target":"Хай і нам буде весело, а не йому одному!"}
+{"id":"colossus-branch-pools/2","target":"Схоже, йому потрібна наша допомога, брате."}
+{"id":"colossus-branch-pools/3","target":"Сильний, правда? Ми самі його зробили!"}
+{"id":"colossus-branch-pools/4","target":"Ми тут, щоб зірвати вечірку!"}
+{"id":"colossus-branch-pools/5","target":"Нашому творінню треба допомогти, брате..."}
+{"id":"colossus-branch-pools/6","target":"Як мило! Поглянь, шукачі пригод б’ються з нашим творінням!"}
+{"id":"colossus-branch-pools/7","target":"Повернулися за новою порцією, га?"}
+{"id":"colossus-branch-pools/8","target":"Брате, вони знову тут."}
+{"id":"colossus-branch-pools/9","target":"Гадаєте, у вас є ще один шанс?"}
+{"id":"colossus-branch-pools/10","target":"З радістю змусимо вас знову страждати!"}
+{"id":"colossus-branch-pools/11","target":"Яке жалюгідне видовище!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Перезарядка: {seconds} с.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Витрата мани: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Витрата здоров’я: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Витрата витривалості: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Час застосування: {seconds} с.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>миттєве застосування.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>утримуй [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>утримуй [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Потрібен щит.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Потрібна зброя ближнього бою.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Потрібна важка зброя ближнього бою.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Потрібна зброя дальнього бою.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Потрібна важка зброя дальнього бою.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Потрібна магічна зброя.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Потрібна важка магічна зброя.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (шанс {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>з інтервалом {rate} с</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Триває {duration} с</color>."}
+{"id":"steam-lobby-join-status/1","target":"Встановлюємо з’єднання..."}
+{"id":"steam-lobby-join-status/2","target":"Пробуємо встановити духовний зв’язок..."}
+{"id":"steam-lobby-join-status/3","target":"Чекаємо на сигнал..."}
+{"id":"steam-lobby-join-status/4","target":"Проповідь... чи то попереднє кешування?"}
+{"id":"steam-lobby-join-status/5","target":"Шукаємо, як увійти..."}
+{"id":"steam-lobby-join-status/6","target":"Тримаємо кулаки..."}
+{"id":"steam-lobby-join-status/7","target":"Чекаємо з нетерпінням..."}
+{"id":"steam-lobby-join-status/8","target":"Не здаємося..."}
+{"id":"steam-lobby-join-status/9","target":"Молимося..."}
+{"id":"steam-lobby-join-status/10","target":"Вичікуємо..."}
+{"id":"steam-lobby-join-status/11","target":"Сподіваємося..."}
+{"id":"steam-lobby-join-status/12","target":"Даємо собі раду..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 — скасувати)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button — скасувати)"}
+{"id":"generated-network-notices/1","target":"Двері замкнено. Потрібен ключ від підземелля."}
+{"id":"generated-network-notices/2","target":"Ти відчуваєш, що сили повністю відновилися."}
+{"id":"generated-network-notices/3","target":"Тобі вдалося вбити: {player}."}
+{"id":"generated-network-notices/4","target":"Щоб писати в чат групи, спершу вступи до групи."}
+{"id":"generated-network-notices/5","target":"У цьому лобі ввімкнено режим трансляції."}
+{"id":"generated-network-notices/6","target":"{player} тепер на сервері."}
+{"id":"generated-network-notices/7","target":"Вимкнення сервера скасовано."}
+{"id":"generated-network-notices/8","target":"Доступ до сервера заблоковано для {player}."}
+{"id":"generated-network-notices/9","target":"Із сервера виключено: {player}."}
+{"id":"generated-network-notices/10","target":"Сервер скоро вимкнеться (заданий таймер: {count})."}
+{"id":"generated-network-notices/11","target":"Сервер вимкнеться через {seconds} с..."}
+{"id":"generated-network-notices/12","target":"Сервер вимкнеться через {seconds} с..."}
+{"id":"generated-network-notices/13","target":"{player} більше не на сервері."}
+{"id":"generated-network-notices/14","target":"Зв’язок із запрошеним гравцем втрачено."}
+{"id":"generated-network-notices/15","target":"{player} відхиляє твоє запрошення."}
+{"id":"generated-network-notices/16","target":"Почуваєшся бадьоро після відпочинку..."}
+{"id":"generated-network-notices/17","target":"Дія відпочинку скінчилася."}
+{"id":"generated-network-notices/18","target":"Гравця не знайдено."}
+{"id":"generated-network-notices/19","target":"{player} уже в групі."}
+{"id":"generated-network-notices/20","target":"{player} зараз не може прийняти запрошення."}
+{"id":"generated-network-notices/21","target":"{player} зараз не може прийняти запрошення."}
+{"id":"generated-network-notices/22","target":"Надсилаємо запрошення для {player}..."}
+{"id":"generated-network-notices/23","target":"Ти передаєш керівництво групою. Тепер її очолює {player}."}
+{"id":"generated-network-notices/24","target":"Тепер ти очолюєш групу."}
+{"id":"generated-network-notices/25","target":"{player} намагається повернути тебе до життя."}
+{"id":"generated-network-notices/26","target":"Накладений вигляд у комірці для шолома розсіюється."}
+{"id":"generated-network-notices/27","target":"Накладений вигляд у комірці для нагрудника розсіюється."}
+{"id":"generated-network-notices/28","target":"Накладений вигляд у комірці для поножів розсіюється."}
+{"id":"generated-network-notices/29","target":"Накладений вигляд у комірці для плаща розсіюється."}
+{"id":"generated-network-notices/30","target":"Накладений вигляд у комірці для щита розсіюється."}
+{"id":"generated-network-notices/31","target":"Двері замкнено. Потрібен ключ від підземелля."}
+{"id":"generated-network-notices/32","target":"Підібрано: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Бракує для оплати: {cost}."}
+{"id":"generated-network-notices/34","target":"Куплено: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"{item} зникає."}
+{"id":"generated-network-notices/36","target":"Викинуто: {currency} ({amount})."}
+{"id":"generated-network-notices/37","target":"Продано: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Викинуто: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Отримано очки характеристик. (+{count})"}
+{"id":"generated-network-notices/40","target":"Здобуто досвід. (+{amount})"}
+{"id":"generated-network-notices/41","target":"Новий рівень: {player} — {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Твій новий рівень — {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Отримано очки характеристик. (+{count})"}
+{"id":"generated-network-notices/44","target":"Новий рівень професії «{profession}» у {player}: {level}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Твій новий рівень професії «{profession}» — {level}!</color>"}
+{"id":"generated-network-notices/46","target":"Здобуто досвід у професії «{profession}». (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} отримує клас «{class}»!"}
+{"id":"generated-network-notices/48","target":"{player} переходить до підкласу «{subclass}»!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Твій новий клас — «{class}»!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Твій новий підклас — «{subclass}»!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/2","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/3","target":"Поточне зачарування: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Отримано зачарування «{modifier}»!"}
+{"id":"skill-scroll-learning/1","target":"Опановано вміння: {skill}"}
+{"id":"vanity-cost/1","target":"Бракує для зміни вигляду: {item}."}
+{"id":"creep-nameplate/1","target":"{modifier} · {creep}"}

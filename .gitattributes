@@ -1,0 +1,8 @@
+/localization/*/packets/*.jsonl -text -whitespace
+/localization/*/templates.jsonl -text -whitespace
+/localization/ru/*.psv -text -whitespace
+/localization/ru/*.json -text -whitespace
+/localization/audit/*.json -text -whitespace
+/localization/audit/ru/*.json -text -whitespace
+/integration/complex-text/fonts/*-OFL.txt -text -whitespace
+/LOCALIZATION.md -text -whitespace

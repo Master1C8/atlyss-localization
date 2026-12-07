@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 3039, ["m_Text"]], "target": "ระดับเสียงบรรยากาศ\n"}
+{"id": ["asset", "level0", 3041, ["m_Text"]], "target": "การแสดงผล"}
+{"id": ["asset", "level0", 3050, ["m_Text"]], "target": "ซิงก์แนวตั้ง"}
+{"id": ["asset", "level0", 3051, ["m_Text"]], "target": "ปิดเอฟเฟกต์ศัตรูแตกเป็นชิ้น"}
+{"id": ["asset", "level0", 3053, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 3056, ["m_Text"]], "target": "ยกเลิก / พุ่งตัว\nช่องสกิล"}
+{"id": ["asset", "level0", 3070, ["m_Text"]], "target": "ปิดการแสดงชุดชั้นใน"}
+{"id": ["asset", "level0", 3072, ["m_Text"]], "target": "เก็บ / ชักอาวุธ"}
+{"id": ["asset", "level0", 3074, ["m_Text"]], "target": "แสดงตัวนับคูลดาวน์ในช่องแอ็กชัน"}
+{"id": ["asset", "level0", 3081, ["m_Text"]], "target": "(เมื่อเป็นโฮสต์) อนุญาตอักขระ Unicode"}
+{"id": ["asset", "level0", 3085, ["m_Text"]], "target": "หวนคืน"}
+{"id": ["asset", "level0", 3089, ["m_Text"]], "target": "ช่องสกิล 1"}
+{"id": ["asset", "level0", 3097, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 3112, ["m_Text"]], "target": "ช่องสกิล 6"}
+{"id": ["asset", "level0", 3120, ["m_Text"]], "target": "การควบคุม"}
+{"id": ["asset", "level0", 3125, ["m_Text"]], "target": "ตั้งค่าเคอร์เซอร์"}
+{"id": ["asset", "level0", 3126, ["m_Text"]], "target": "การเคลื่อนที่"}
+{"id": ["asset", "level0", 3129, ["m_Text"]], "target": "โหมดเคอร์เซอร์ฮาร์ดแวร์"}
+{"id": ["asset", "level0", 3132, ["m_Text"]], "target": "ช่องสกิล 3"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 0, "m_Text"]], "target": "สูง"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 1, "m_Text"]], "target": "ปานกลาง"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 2, "m_Text"]], "target": "ต่ำ"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 3, "m_Text"]], "target": "ต่ำมาก"}
+{"id": ["asset", "level0", 3137, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "level0", 3141, ["m_Text"]], "target": "ซ่อนตัวแสดงอัตราเฟรม <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "level0", 3155, ["m_Text"]], "target": "เคลื่อนด้านข้างขณะโจมตีและเคลื่อนที่"}
+{"id": ["asset", "level0", 3160, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 3169, ["m_Text"]], "target": "ระดับเสียงพูด\n"}
+{"id": ["asset", "level0", 3176, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 3180, ["m_Text"]], "target": "ไบลิเนียร์ (เรียบ)"}
+{"id": ["asset", "level0", 3183, ["m_Text"]], "target": "ช่องลัด 2"}
+{"id": ["asset", "level1", 15978, ["m_text"]], "target": "ชื่อพื้นที่ย่อย"}
+{"id": ["asset", "level1", 15979, ["m_text"]], "target": "ข้อความแจ้งเหตุการณ์ในเกม"}
+{"id": ["asset", "level1", 15980, ["m_text"]], "target": "สกิลผูกวิญญาณ"}
+{"id": ["asset", "level1", 15981, ["m_text"]], "target": "กล่องแชต"}
+{"id": ["asset", "level1", 15982, ["m_text"]], "target": "ข้อความเมื่อเกิดเหตุการณ์"}
+{"id": ["asset", "level1", 15983, ["m_text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "level1", 16033, ["m_Text"]], "target": "ความสว่างของส่วนอื่น ๆ"}
+{"id": ["asset", "level1", 16038, ["m_Text"]], "target": "0", "retention": "Initial range readout retains the stock numeral."}
+{"id": ["asset", "level1", 16066, ["m_Text"]], "target": "จุดเก็บทรัพยากร (lv-0)"}
+{"id": ["asset", "level1", 16078, ["m_Text"]], "target": "กลับ"}
+{"id": ["asset", "level1", 16079, ["m_Text"]], "target": "กำลังรอหัวหน้าปาร์ตี้..."}
+{"id": ["asset", "level1", 16081, ["m_Text"]], "target": "lv-1", "retention": "Stock profession level field uses the short level notation."}
+{"id": ["asset", "level1", 16094, ["m_Text"]], "target": "คริติคอลเวท"}
+{"id": ["asset", "level1", 16102, ["m_Text"]], "target": "ปรับแต่ง"}
+{"id": ["asset", "level1", 16123, ["m_Text"]], "target": "หาง"}
+{"id": ["asset", "level1", 16125, ["m_Text"]], "target": "0 / 99", "retention": "Stock experience readout retains both values and separator."}
+{"id": ["asset", "level1", 16128, ["m_Text"]], "target": "5", "retention": "Initial connected-player readout retains the stock numeral."}
+{"id": ["asset", "level1", 16129, ["m_Text"]], "target": "เป้าหมายเควสต์:"}
+{"id": ["asset", "level1", 16134, ["m_Text"]], "target": "22", "retention": "Initial player level readout retains the stock numeral."}
+{"id": ["asset", "level1", 16143, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "level1", 16147, ["m_Text"]], "target": "II", "retention": "Stock Roman numeral marks the second stage."}
+{"id": ["asset", "level1", 16158, ["m_Text"]], "target": "ด้านล่าง"}
+{"id": ["asset", "level1", 16178, ["m_Text"]], "target": "/", "retention": "Stock separator belongs between the two readout values."}
+{"id": ["asset", "level1", 16193, ["m_Text"]], "target": "(0)", "retention": "Stock party quest count retains its numeric format."}
+{"id": ["asset", "level1", 16211, ["m_Text"]], "target": "ป้ายข้อมูลความเสียหาย / ค่าสถานะพื้นฐาน"}
+{"id": ["asset", "level1", 16217, ["m_Text"]], "target": "99", "retention": "Initial nature resistance readout retains the stock numeral."}
+{"id": ["asset", "level1", 16218, ["m_Text"]], "target": "ลงมนตร์ไอเทม"}
+{"id": ["asset", "level1", 16220, ["m_Text"]], "target": "ความอิ่มสีของส่วนอื่น ๆ"}
+{"id": ["asset", "level1", 16227, ["m_Text"]], "target": "ห้อง ATLYSS"}
+{"id": ["asset", "level1", 16228, ["m_Text"]], "target": "เฉดสีผม"}
+{"id": ["asset", "level1", 16229, ["m_Text"]], "target": "12", "retention": "Initial health slot value retains the stock numeral."}
+{"id": ["asset", "level1", 16237, ["m_Text"]], "target": "ชื่อสายอาชีพ"}
+{"id": ["asset", "level1", 16240, ["m_Text"]], "target": "99", "retention": "Initial current-level readout retains the stock numeral."}
+{"id": ["asset", "level1", 16248, ["m_Text"]], "target": "*ห้องสาธารณะจะปรากฏในรายการให้ทุกคนเข้าร่วมได้"}
+{"id": ["asset", "level1", 16250, ["m_Text"]], "target": "12", "retention": "Initial ammunition slot value retains the stock numeral."}
+{"id": ["asset", "level1", 16257, ["m_Text"]], "target": "0 หน่วยเงิน"}
+{"id": ["asset", "level1", 16264, ["m_Text"]], "target": "ปิดโฮสต์ (20 วินาที)"}
+{"id": ["asset", "level1", 16270, ["m_Text"]], "target": "นำไปใช้"}
+{"id": ["asset", "level1", 16273, ["m_Text"]], "target": "เลเวลที่ต้องการ"}
+{"id": ["asset", "level1", 16274, ["m_Text"]], "target": "V", "retention": "Stock Roman numeral marks the fifth stage."}
+{"id": ["asset", "level1", 16301, ["m_Text"]], "target": "12", "retention": "Initial alternate health slot value retains the stock numeral."}
+{"id": ["asset", "level1", 16325, ["m_Text"]], "target": "12", "retention": "Initial alternate ammunition slot value retains the stock numeral."}
+{"id": ["asset", "level1", 16390, ["m_Text"]], "target": "ชื่อสายอาชีพ"}
+{"id": ["asset", "level1", 16432, ["m_Text"]], "target": "0", "retention": "Initial vitality readout retains the stock numeral."}
+{"id": ["asset", "level1", 16509, ["m_Text"]], "target": "0", "retention": "Initial magic critical readout retains the stock numeral."}
+{"id": ["asset", "level1", 16597, ["m_Text"]], "target": "ชื่อสกิล"}
+{"id": ["asset", "level1", 16798, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "level1", 16846, ["m_Text"]], "target": "99", "retention": "Initial maximum mana readout retains the stock numeral."}
+{"id": ["asset", "level1", 16852, ["m_Text"]], "target": "นำไปใช้"}
+{"id": ["asset", "level1", 16924, ["m_Text"]], "target": "(0)", "retention": "Initial party-tracker count retains the stock numeric format."}
+{"id": ["asset", "level1", 17066, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "level1", 17253, ["m_Text"]], "target": "กลับ"}
+{"id": ["asset", "level1", 17260, ["m_Text"]], "target": "ความสว่าง"}
+{"id": ["asset", "level1", 17282, ["m_Text"]], "target": "99", "retention": "Initial holy resistance readout retains the stock numeral."}
+{"id": ["asset", "level1", 17283, ["m_Text"]], "target": "12", "retention": "Initial mana slot value retains the stock numeral."}
+{"id": ["asset", "level1", 17394, ["m_Text"]], "target": "คอนโซลของโฮสต์"}
+{"id": ["asset", "level1", 17412, ["m_Text"]], "target": "ปรับแต่ง"}
+{"id": ["asset", "level1", 17445, ["m_Text"]], "target": "0", "retention": "Initial item count retains the stock numeral."}
+{"id": ["asset", "level1", 17456, ["m_Text"]], "target": "/", "retention": "Stock divider between values retains the slash."}
+{"id": ["asset", "level1", 17467, ["m_Text"]], "target": "22", "retention": "Initial alternate player level readout retains the stock numeral."}
+{"id": ["asset", "level1", 17481, ["m_Text"]], "target": "12", "retention": "Initial stamina slot value retains the stock numeral."}
+{"id": ["asset", "level1", 17486, ["m_Text"]], "target": "(0)", "retention": "Initial alternate party quest count retains the stock numeric format."}
+{"id": ["asset", "level1", 17531, ["m_Text"]], "target": "0", "retention": "Initial maximum health readout retains the stock numeral."}
+{"id": ["asset", "level1", 17619, ["m_Text"]], "target": "เฉดสีผม"}

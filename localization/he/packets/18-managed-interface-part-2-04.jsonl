@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"יומן המשימות מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"המשימה הזו כבר פעילה"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"המלאי מלא ואי אפשר לקבל את המשימה"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"פריט ליעד המשימה התקבל: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"משימה התקבלה: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"מלאי הציוד מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"מלאי הפריטים המתכלים מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"מלאי פריטי המסחר מלא"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"משימה ננטשה: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"כדי לשתף משימה צריך להצטרף לקבוצה."}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"השיתוף זמין רק להנהגת הקבוצה"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Stock numeric display '{0}: ({1} / {2})' in <Apply_QuestItemProgress>g__Iterate_ScriptableQuests|25_0."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"נמסרו x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" – המשימה הושלמה!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"משתפים את "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" עם "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"נקודות היכולת אופסו."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"כבר נבחר מקצוע"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"אי אפשר להתקדם למקצוע {0}. דרגה נדרשת: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"אי אפשר לבחור מקצוע כאן"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"כבר נבחר מקצוע משנה"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"מקצוע נדרש: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"מקצוע נדרש – "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"דרגה נדרשת – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"אי אפשר לבחור מקצוע כאן"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"התקבלו נקודות יכולת. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"הוטלה יכולת: "}

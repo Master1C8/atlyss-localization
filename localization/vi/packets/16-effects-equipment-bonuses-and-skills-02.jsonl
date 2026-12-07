@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Độc"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Thánh Giá</color> thêm <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Đập Khiên</color> thêm <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Lưỡi kiếm</color> thêm <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Đâm Chí Tử</color> thêm <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Katar</color> thêm <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Vuốt Dòng Phép</color> thêm <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Quyền trượng</color> thêm <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Giậm Đất</color> thêm <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Vũ khí lưỡi lớn</color> thêm <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Ngày Lĩnh Lương</color> thêm <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Cung</color> thêm <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Restora</color> thêm <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Nhận ân huệ hồi Máu khi đánh trúng mục tiêu bằng Kết Liễu."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Kết Liễu</color> thêm <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Vũ khí lưỡi lớn</color> thêm <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Bắn Độc</color> thêm <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Cung</color> thêm <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Đạn Dòng Phép</color> thêm <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Tăng sát thương của <color=yellow>Chuông</color> thêm <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Kết Liễu</color> thêm <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Tăng uy lực của <color=yellow>Bắn Độc</color> thêm <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Bột U Ảnh"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Tàng hình. Hiệu ứng mất khi tấn công."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Khiêu khích"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Tăng độ uy hiếp, giảm Phòng thủ đi $STAT_DEFENSE và Uy lực tấn công đi $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Tăng Adrenaline"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Hồi toàn bộ Thể lực."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Máu Phun"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương chảy máu $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Cuồng Nộ"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Tăng mọi chỉ số Uy lực thêm $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Đập Khiên"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Choáng."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Sóng Chấn Động"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Choáng."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Giậm Đất"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Giảm tốc độ di chuyển đi $MOVSPEED. Giảm Phòng thủ đi $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Chớp Thánh Giá"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Giảm Phòng thủ phép đi $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Giáo Dòng Phép"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Choáng."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Truyền Phép"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Tăng Uy lực phép thêm $STAT_MAGICPOWER và Phòng thủ phép thêm $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Tân Tinh"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Choáng."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Lăng Kính"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Hấp thụ tối đa $ABSORB sát thương."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Mây Đen"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Bị mù. Giảm độ chính xác khi tấn công đi $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Gieo Sợ Hãi"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Hoảng sợ. Mất kiểm soát."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Tăng Tốc"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Tăng tốc độ thi triển và hồi chiêu kỹ năng."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Tên phép giữ theo danh mục kỹ năng đã duyệt."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Bốc cháy. Gây $APPLY_HEALTH sát thương Lửa $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Tàn Phá"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương Bóng tối $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Khai Sinh"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Giảm Kháng Thánh đi $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Tên phép giữ theo danh mục kỹ năng đã duyệt."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Hồi $BASEPOWER Máu $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Kết Giới Bóng Tối"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Tăng Kháng Bóng tối thêm $STAT_RESISTSHADOW và Phòng thủ phép thêm $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Chông Sắt"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Gây $BASEPOWER sát thương Tự nhiên $RATE Giảm tốc độ di chuyển đi $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Ấn Gian Xảo"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Tăng Né tránh thêm $STAT_EVASION. Tăng khả năng chí mạng thêm $STAT_CRITRATE. Tăng Uy lực khéo léo thêm $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Đâm Chí Tử"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Giảm Phòng thủ đi $STAT_DEFENSE. Giảm tốc độ di chuyển đi $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Màn Sương"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Cho khả năng tàng hình và hồi $BASEPOWER Máu $RATE Tấn công sẽ làm mất hiệu ứng."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Ngày Lĩnh Lương"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Bị Đạo tặc đánh choáng và cướp tiền. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Bắn Độc"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương Tự nhiên $RATE Giảm Phòng thủ đi $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Súng bắn đạn ghém"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Chuông"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Pháp điển"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Tay không"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Vũ khí lưỡi lớn"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Chùy"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Vũ khí cán dài"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Ân huệ"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Lời nguyền"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Sẵn sàng"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Kỹ năng kế tiếp đủ điều kiện sẽ thi triển tức thì, không tốn Mana, Máu hay Thể lực. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Tập Trung Nội Tại"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Đòn đánh kế tiếp đủ điều kiện chắc chắn chí mạng."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Chớp thời cơ"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Tăng tốc độ di chuyển thêm $MOVSPEED và Né tránh thêm $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Hồi Phục"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Hồi $BASEPOWER Máu $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Đỉa Hút Máu"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Gây $APPLY_HEALTH sát thương hút sinh lực $RATE"}

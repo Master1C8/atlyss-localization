@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Veneno"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Cruz</color> un <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Golpe de escudo</color> un <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>hojas</color> un <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Punzada letal</color> un <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>katares</color> un <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Garra de flujo</color> un <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>cetros</color> un <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Pisotón</color> un <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>grandes hojas</color> un <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Día de pago</color> un <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>arcos</color> un <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Restora</color> un <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Obtienes un beneficio de regeneración de salud al acertar a un objetivo con Ejecutar."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Ejecutar</color> un <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>grandes hojas</color> un <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Disparo venenoso</color> un <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>arcos</color> un <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Proyectil de flujo</color> un <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta la bonificación de daño con <color=yellow>campanas</color> un <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Ejecutar</color> un <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta el poder de la habilidad <color=yellow>Disparo venenoso</color> un <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Polvo espectral"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Te vuelve invisible. El efecto se cancela al atacar."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provocación"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Aumenta la amenaza. Reduce la defensa en $STAT_DEFENSE y el poder de ataque en $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalina"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Recuperas toda la resistencia."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Chorro de sangre"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño por sangrado $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Furia"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Aumenta todos los atributos de poder en $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Golpe de escudo"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Aturdimiento."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Onda de choque"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Aturdimiento."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Pisotón"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Reduce la velocidad de movimiento en $MOVSPEED. Reduce la defensa en $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Destello de Cruz"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Reduce la defensa mágica en $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Lanza de flujo"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Aturdimiento."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Imbuir"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Aumenta el poder mágico en $STAT_MAGICPOWER y la defensa mágica en $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"Same coined skill name as the associated ability."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Aturdimiento."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Absorbe hasta $ABSORB de daño."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Nube oscura"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Ceguera. Reduce la precisión de los golpes en $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Miedo"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Miedo. Pierdes el control."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Celeridad"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Acelera el lanzamiento y la recarga de habilidades."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Spell name retained as in its skill entry."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Inmolación. Inflige $APPLY_HEALTH de daño de fuego $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Ruina"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño de sombra $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Génesis"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Reduce la resistencia sagrada en $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Spell name retained as in its skill entry."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Restaura $BASEPOWER de salud $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Protección contra sombras"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Aumenta la resistencia a la sombra en $STAT_RESISTSHADOW y la defensa mágica en $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Abrojos"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Inflige $BASEPOWER de daño de naturaleza $RATE Reduce la velocidad de movimiento en $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Sello artero"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Aumenta la esquiva en $STAT_EVASION. Aumenta la probabilidad de golpe crítico en $STAT_CRITRATE. Aumenta el poder de destreza en $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Punzada letal"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Reduce la defensa en $STAT_DEFENSE. Reduce la velocidad de movimiento en $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Velo de niebla"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Te vuelve invisible y restaura $BASEPOWER de salud $RATE El efecto se cancela al atacar."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Día de pago"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Te aturdieron y te robaron con una habilidad de la clase Bandido. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Disparo venenoso"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño de naturaleza $RATE Reduce la defensa en $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Escopeta"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Campana"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Tomo"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Sin armas"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Gran hoja"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Maza"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Arma de asta"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Beneficio"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Maldición"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Claridad"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"La próxima habilidad compatible se lanza al instante sin gastar maná, salud ni resistencia. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Concentración interior"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Garantiza un golpe crítico en el próximo ataque compatible."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Ventaja"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Aumenta la velocidad de movimiento en $MOVSPEED y la esquiva en $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Recuperación"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Restaura $BASEPOWER de salud $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Sanguijuela drenante"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño de drenaje $RATE"}

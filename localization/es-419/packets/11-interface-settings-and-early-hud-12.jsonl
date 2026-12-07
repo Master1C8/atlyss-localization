@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",101503,["m_Text"]],"target":"Ranuras rápidas de consumibles"}
+{"id":["asset","resources.assets",101505,["m_Text"]],"target":"Brillo de rasgos adicionales"}
+{"id":["asset","resources.assets",101559,["m_Text"]],"target":"Cambiar configuración"}
+{"id":["asset","resources.assets",101560,["m_Text"]],"target":"Cambiar configuración"}
+{"id":["asset","resources.assets",101564,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",101585,["m_Text"]],"target":"Desplazamiento lateral"}
+{"id":["asset","resources.assets",101586,["m_Text"]],"target":"Desplazamiento lateral"}
+{"id":["asset","resources.assets",101598,["m_Text"]],"target":"Ajustes de accesibilidad"}
+{"id":["asset","resources.assets",101599,["m_Text"]],"target":"Ajustes de accesibilidad"}
+{"id":["asset","resources.assets",101604,["m_Text"]],"target":"Ocultar contador de jugadores en la instancia"}
+{"id":["asset","resources.assets",101620,["m_Text"]],"target":"Sentarte"}
+{"id":["asset","resources.assets",101621,["m_Text"]],"target":"0","retention":"Valor inicial del contador de maná del HUD."}
+{"id":["asset","resources.assets",101656,["m_Text"]],"target":"2.8","retention":"Valor numérico inicial indicado en este campo."}
+{"id":["asset","resources.assets",101663,["m_Text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",101684,["m_Text"]],"target":"Nodo de recursos (niv. 0)"}
+{"id":["asset","resources.assets",101704,["m_Text"]],"target":"Pestaña Habilidades"}
+{"id":["asset","resources.assets",101705,["m_Text"]],"target":"Pestaña Habilidades"}
+{"id":["asset","resources.assets",101740,["m_Text"]],"target":"Reubicar la cámara\nFijar objetivo (presionar)"}
+{"id":["asset","resources.assets",101741,["m_Text"]],"target":"Reubicar la cámara\nFijar objetivo (presionar)"}
+{"id":["asset","resources.assets",101744,["m_Text"]],"target":"Desplazarte de lado al empuñar un arma"}
+{"id":["asset","resources.assets",101778,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",101786,["m_Text"]],"target":"0","retention":"Valor inicial de defensa mostrado en este contador."}
+{"id":["asset","resources.assets",101809,["m_Text"]],"target":"0","retention":"Valor inicial de defensa mágica mostrado en este contador."}
+{"id":["asset","resources.assets",101842,["m_Text"]],"target":"Saturación de rasgos adicionales"}
+{"id":["asset","resources.assets",101855,["m_Text"]],"target":"Ajustes de pantalla"}
+{"id":["asset","resources.assets",101871,["m_text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",101885,["m_Text"]],"target":"0","retention":"Valor inicial de mente que muestra este indicador."}
+{"id":["asset","resources.assets",101915,["m_Text"]],"target":"Activar distorsión bajo el agua"}
+{"id":["asset","resources.assets",101916,["m_Text"]],"target":"Activar distorsión bajo el agua"}
+{"id":["asset","resources.assets",101923,["m_Text"]],"target":"Ajustes de juego en línea"}
+{"id":["asset","resources.assets",101931,["m_Text"]],"target":"niv. 1"}
+{"id":["asset","resources.assets",101937,["m_Text"]],"target":"Desactivar el movimiento sugerente del cuerpo"}
+{"id":["asset","resources.assets",101938,["m_Text"]],"target":"Desactivar el movimiento sugerente del cuerpo"}
+{"id":["asset","resources.assets",101951,["m_Text"]],"target":"0","retention":"Valor inicial del máximo de maná de este panel."}
+{"id":["asset","resources.assets",101976,["m_Text"]],"target":"Posición vertical de la cámara"}
+{"id":["asset","resources.assets",102009,["m_Text"]],"target":"Volumen ambiental\n"}
+{"id":["asset","resources.assets",102023,["m_Text"]],"target":"5","retention":"Valor inicial de conexiones que indica este contador."}
+{"id":["asset","resources.assets",102043,["m_Text"]],"target":"22","retention":"Valor inicial del nivel que indica este contador."}
+{"id":["asset","resources.assets",102048,["m_Text"]],"target":"0 / 99","retention":"Fracción inicial de este contador de experiencia."}
+{"id":["asset","resources.assets",102049,["m_Text"]],"target":"Modo de desplazamiento lateral / puntería"}
+{"id":["asset","resources.assets",102052,["m_Text"]],"target":"0","retention":"Valor inicial de crítico que muestra este contador."}
+{"id":["asset","resources.assets",102061,["m_Text"]],"target":"0","retention":"Valor inicial de maná que muestra este contador."}
+{"id":["asset","resources.assets",102100,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102108,["m_text"]],"target":"Nombre de la zona"}
+{"id":["asset","resources.assets",102141,["m_Text"]],"target":"Volumen de la interfaz"}
+{"id":["asset","resources.assets",102142,["m_Text"]],"target":"Volumen de la interfaz"}
+{"id":["asset","resources.assets",102153,["m_Text"]],"target":"/","retention":"Separador que presenta este indicador de valores."}
+{"id":["asset","resources.assets",102177,["m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",102183,["m_Text"]],"target":"Parte inferior"}
+{"id":["asset","resources.assets",102223,["m_Text"]],"target":"99","retention":"Valor inicial de resistencia al fuego mostrado en el panel."}
+{"id":["asset","resources.assets",102225,["m_Text"]],"target":"0","retention":"Valor inicial de fuerza mostrado en el panel."}
+{"id":["asset","resources.assets",102236,["m_Text"]],"target":"Volumen general"}
+{"id":["asset","resources.assets",102237,["m_Text"]],"target":"Volumen general"}
+{"id":["asset","resources.assets",102307,["m_Text"]],"target":"Saturación de rasgos adicionales"}
+{"id":["asset","resources.assets",102317,["m_Text"]],"target":"Pestaña Objetos"}
+{"id":["asset","resources.assets",102318,["m_Text"]],"target":"Pestaña Objetos"}
+{"id":["asset","resources.assets",102353,["m_Text"]],"target":"Invertir el eje Y de la cámara"}
+{"id":["asset","resources.assets",102354,["m_Text"]],"target":"Invertir el eje Y de la cámara"}
+{"id":["asset","resources.assets",102384,["m_Text"]],"target":"Abrir chat"}
+{"id":["asset","resources.assets",102385,["m_Text"]],"target":"Abrir chat"}
+{"id":["asset","resources.assets",102407,["m_Text"]],"target":"0","retention":"Valor inicial de resistencia máxima que indica este contador."}
+{"id":["asset","resources.assets",102460,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102461,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102470,["m_Text"]],"target":"99","retention":"Valor inicial de resistencia al daño sagrado mostrado en el panel."}
+{"id":["asset","resources.assets",102475,["m_Text"]],"target":"12","retention":"Valor inicial del contador de munición de la ranura de este panel."}
+{"id":["asset","resources.assets",102483,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102529,["m_Text"]],"target":"99","retention":"Valor inicial de resistencia a la tierra mostrado en el panel."}
+{"id":["asset","resources.assets",102547,["m_Text"]],"target":"12","retention":"Valor inicial del contador de salud de la ranura del panel."}
+{"id":["asset","resources.assets",102549,["m_Text"]],"target":"0","retention":"Valor inicial de la velocidad de movimiento de este contador."}
+{"id":["asset","resources.assets",102554,["m_Text"]],"target":"Brillo de rasgos adicionales"}
+{"id":["asset","resources.assets",102636,["m_Options","m_Options",0,"m_Text"]],"target":"Muy cerca"}
+{"id":["asset","resources.assets",102636,["m_Options","m_Options",1,"m_Text"]],"target":"Cerca"}
+{"id":["asset","resources.assets",102636,["m_Options","m_Options",2,"m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",102636,["m_Options","m_Options",3,"m_Text"]],"target":"Muy lejos"}
+{"id":["asset","resources.assets",102638,["m_Text"]],"target":"Activar o desactivar la marca de JcJ"}
+{"id":["asset","resources.assets",102667,["m_Text"]],"target":"Ajustes de visualización de la cámara"}
+{"id":["asset","resources.assets",102668,["m_Text"]],"target":"Ajustes de visualización de la cámara"}
+{"id":["asset","resources.assets",102691,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102708,["m_Text"]],"target":"5","retention":"Valor inicial indicado por el contador de cámara horizontal."}
+{"id":["asset","resources.assets",102722,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",102737,["m_Text"]],"target":"Abrir léxico"}
+{"id":["asset","resources.assets",102738,["m_Text"]],"target":"Abrir léxico"}
+{"id":["asset","resources.assets",102748,["m_Text"]],"target":"12","retention":"Valor inicial de munición indicado en el contador de esta ranura de acción."}
+{"id":["asset","resources.assets",102777,["m_Text"]],"target":"90","retention":"Valor inicial indicado por el contador de campo de visión."}
+{"id":["asset","resources.assets",102821,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102827,["m_Text"]],"target":"12","retention":"Valor inicial de salud indicado en el contador de esta ranura de acción."}
+{"id":["asset","resources.assets",102832,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102833,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",102849,["m_Text"]],"target":"Volver"}
+{"id":["asset","resources.assets",102858,["m_Text"]],"target":"Sala de Atlyss"}
+{"id":["asset","resources.assets",102866,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",102895,["m_Text"]],"target":"Sentarte\nRanura rápida de objeto"}
+{"id":["asset","resources.assets",102896,["m_Text"]],"target":"Sentarte\nRanura rápida de objeto"}
+{"id":["asset","resources.assets",102902,["m_Text"]],"target":"0","retention":"Valor inicial de resistencia que muestra este contador."}
+{"id":["asset","resources.assets",102940,["m_Text"]],"target":"Asignar tecla"}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Odblokowuje i wzmacnia ataki ładowane oraz ataki z wyskoku bronią opartą na zręczności.</color>\n\nAby wykonać atak ładowany, $CHARGEATKINPUT.\n\nDodatkowo zwiększa obrażenia broni opartej na zręczności o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Odblokowuje ataki ładowane bronią opartą na umyśle.</color>\n\nAby wykonać atak ładowany, $CHARGEATKINPUT.\n\nDodatkowo zwiększa obrażenia broni opartej na umyśle o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Odblokowuje i wzmacnia ataki ładowane oraz ataki z wyskoku bronią opartą na sile.</color>\n\nAby wykonać atak ładowany, $CHARGEATKINPUT.\n\nDodatkowo zwiększa obrażenia broni opartej na sile o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Trafia pobliskie cele z przodu do czterech razy, zadając po $DMG obrażeń. Tych trafień nie da się uniknąć."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Prowokuje cele w pobliżu, podnosząc do maksimum poziom zagrożenia w ich oczach i zmniejszając ich obronę."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Wystrzeliwuje wiązkę pocisków, zadając \ndwukrotnie po $DMG obrażeń."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Oddaje skupiony strzał przebijający cele i zadający $DMG obrażeń. Tego strzału nie da się uniknąć."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Wystrzeliwuje naraz trzy ogniste pociski zadające $DMG obrażeń od ognia. Dwa pierwsze lecą do przodu, a trzeci krąży wokół osoby rzucającej zaklęcie."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Przywołuje kilka lodowych igieł. Każda zadaje $DMG obrażeń od wody. Nakłada efekt magiczny, który spowalnia cele."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Kształtuje podłoże w rząd dziewięciu skalnych kolców. Każdy zadaje $DMG obrażeń od ziemi. Trafienie może wywołać krwawienie."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Wznosi trzy słupy lodowatej wody przed osobą rzucającą zaklęcie. Każdy zadaje $DMG obrażeń od wody."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Wysyła glif magii wiatru do przodu, silnie odrzucając trafione cele. Zadaje $DMG obrażeń od natury."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Przywołuje olbrzymi głaz, który rozbija się o podłoże i odrzuca cele. Zadaje $DMG obrażeń od ziemi."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Natychmiast przywraca $DMG zdrowia osobie rzucającej zaklęcie i pobliskim sojusznikom."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Przywraca <color=yellow>50</color> many kosztem zdrowia osoby używającej umiejętności."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Natychmiast przywraca całą wytrzymałość kosztem many osoby używającej umiejętności."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Zapobiega silnemu odrzuceniu od ataków na poziomie niższym, równym lub najwyżej o dwa wyższym od poziomu Wojownika. <color=yellow>Nie dotyczy pułapek ani zagrożeń środowiskowych.</color>\n\nZmniejsza koszt wytrzymałości przy blokowaniu ataków o <color=yellow>50%</color>.\n\nDodatkowo daje <color=yellow>45%</color> szansy na pominięcie kosztu wytrzymałości przy udanym bloku."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Wojownik wykonuje zryw i wyprowadza ciężki cios, który zadaje pobliskim celom po $DMG obrażeń. \n\nPrzytrzymaj $DASHINPUT, by naładować atak, i puść przy pełnym naładowaniu. <color=yellow>Nie można ładować ataku podczas blokowania, atakowania ani używania innych umiejętności.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Po udanym parowaniu Wojownik odbija obrażenia od ataku wręcz, zadając je atakującemu.\n\nDodatkowo wydłuża czas na parowanie i oszołomienie celu po parowaniu o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Zadaje pobliskim celom $DMG obrażeń, a potem wywołuje u nich krwawienie."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Wojownik ciska bronią jak bumerangiem. Zadaje ona ciągłe obrażenia w wysokości $DMG podczas kontaktu z celami."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Zadaje pobliskim celom śmiertelny cios za $DMG obrażeń. Cele nieelitarne, którym zostało <color=yellow>30% zdrowia lub mniej</color>, giną natychmiast. \n\nDodatkowo przywraca Wojownikowi zdrowie w wysokości <color=yellow>15%</color> zadanych obrażeń."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Wprawia Wojownika i pobliskich sojuszników w szał, <color=lime>tymczasowo zwiększając wszystkie statystyki mocy.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Zadaje pobliskim celom $DMG obrażeń i ogłusza je."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Uderza w ziemię i wyzwala falę uderzeniową, zadając celom $DMG obrażeń."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Tupnięcie w ziemię zadaje pobliskim celom $DMG obrażeń."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Obdarza Paladyna gracją i rytmem umysłu, zwiększając moc magiczną i obronę magiczną o <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Tworzy pod Paladynem świętą studnię. Z czasem zadaje pobliskim celom po $DMG obrażeń i leczy o tyle Paladyna oraz pobliskich sojuszników. Generuje dużo zagrożenia."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Nakłada na Paladyna święty sygnet. Następny atak wręcz zada dodatkowe $DMG obrażeń pobliskim celom."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Pozwala szybko przenieść się z miejsca na miejsce. Naciśnij $DASHINPUT dwa razy, by się teleportować."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Przyspiesza regenerację many o <color=yellow>36%</color> i zwiększa maksymalną manę o <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Tworzy źródło wybuchowej magii tajemnej, zadając trafionym celom $DMG obrażeń."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Miota magicznym pociskiem, który wybucha przy uderzeniu. Trafia do czterech razy, za każdym razem zadając duże obrażenia w wysokości $DMG."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Przywołuje tajemny szpon o krótkim zasięgu, który tnie cele dwa razy, zadając po $DMG obrażeń."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Wypuszcza tajemną włócznię o krótkim zasięgu. Włócznia przebija cele i zadaje $DMG obrażeń. Pęta pobliskie cele."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Nasyca osobę rzucającą zaklęcie i pobliskich sojuszników mistycznym dobrodziejstwem."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Emituje krąg magicznej energii wokół osoby rzucającej zaklęcie, zadając $DMG obrażeń. Odrzuca trafione cele."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Tworzy wokół osoby rzucającej zaklęcie magiczną osłonę, która pochłania obrażenia."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Przywraca $DMG zdrowia pobliskim przyjaznym celom i osobie rzucającej zaklęcie."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Przywołuje wybuchową chmurę magii cienia, która zadaje $DMG obrażeń od cienia. Oślepia trafione cele, zmniejszając ich celność."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Przeraża pobliskie nieelitarne cele w zasięgu, przez co na krótko rozbiegają się bez celu."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Przyspiesza rzucanie i odnawianie umiejętności u osoby rzucającej zaklęcie oraz pobliskich sojuszników."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Przez pewien czas podtrzymuje spadającą z nieba burzę odłamków lodu, zamrażając cele w zasięgu i zadając im $DMG obrażeń od wody."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Przywołuje szeroki stożek ognia, który zadaje $DMG obrażeń od ognia i podpala wszystkie cele, które nim trafisz."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Przywołuje glif tworzący wir magii cienia. Trafia cele w zasięgu do trzech razy, zadając po $DMG obrażeń od cienia."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Przyzywa bojowego chowańca, który podąża za Magusem i atakuje te same cele, zadając obrażenia magiczne w zakresie $DMG. <color=yellow>\n\nGdy chowaniec jest przyzwany, maksymalna mana osoby rzucającej zaklęcie zmniejsza się o koszt many.</color> Ponowne rzucenie odsyła chowańca."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Błogosławi osobę rzucającą zaklęcie oraz pobliskich sojuszników. Zwiększa ich premię do zdobywanego doświadczenia o 5%, a także odporność na świętość i premię do leczenia."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Osłania osobę rzucającą zaklęcie i otaczających sojuszników barierą światła, która razi atakujące ich cele."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Wysyła święty promień, który leczy sojuszników na swojej drodze i zadaje trafionym celom ciągłe obrażenia od świętości w wysokości $DMG."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Usuwa szkodliwe efekty z osoby rzucającej zaklęcie i pobliskich sojuszników."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Nakłada na otaczające cele świętą bombę z opóźnionym zapłonem. Zadaje $DMG obrażeń od świętości i zmniejsza ich odporność na świętość."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Rzuca święty glif, który natychmiast przywraca $DMG zdrowia osobie rzucającej zaklęcie i pobliskim sojusznikom oraz nakłada na nich efekt leczenia w czasie."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Wskrzesza wszystkich poległych sojuszników w dużym promieniu i przywraca im pełnię zdrowia."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Nakłada osłonę na osobę rzucającą zaklęcie i pobliskich sojuszników, zwiększając ich odporność na cień i obronę magiczną."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Odblokowuje <color=yellow>potrójny skok, skok ze zrywem i odbicie.</color>\n\nNaciśnij $DASHINPUT dwa razy, by skoczyć ze zrywem, i przytrzymaj, by się odbić."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Zwiększa szansę na unik o <color=yellow>15%</color>, a także początkową szybkość ruchu i szybkość zrywu."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Rozstawia wybuchową pułapkę. Uruchamia się, gdy zbliży się cel, i zadaje $DMG obrażeń."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Rozstawia pułapkę wokół osoby używającej umiejętności. Zadaje celom w promieniu ciągłe obrażenia w wysokości $DMG."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Nakłada dobrodziejstwo dodające energii i zręczności osobie używającej umiejętności oraz pobliskim sojusznikom."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Uderza pobliskie cele, zadając $DMG obrażeń i zatruwając je."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Przywołuje mgłę, która zapewnia niewidzialność osobie używającej umiejętności i leczy ją przez krótki czas, dopóki pozostaje niewidzialna."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Napada na pobliskie cele, zadając $DMG obrażeń. Trafione stworzenia są okradane i ogłuszane, a przy ciosie wypada z nich waluta. Raz okradzione stworzenia nie upuszczą waluty ponownie."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Wystrzeliwuje pocisk pokryty jadem. Zadaje $DMG obrażeń i nakłada truciznę."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Wystrzeliwuje pocisk w górę, zasypując obszar pod nim odłamkami. \n\nZadaje celom na tym obszarze ciągłe obrażenia w wysokości $DMG."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Nakłada dobrodziejstwo Swobodne rzucanie. Następna umiejętność, na którą działa ten efekt, uruchomi się od razu i nie zużyje many, zdrowia ani wytrzymałości. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Nakłada dobrodziejstwo zapewniające 100% szansy na trafienie krytyczne przy następnym ataku."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Nakłada dobrodziejstwo zwiększające szybkość ruchu i szansę na unik."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Przenosi cię do Sanktuarium i tworzy portal powrotny do miejsca użycia umiejętności. <color=lime>Można użyć tylko poza Sanktuarium.</color>\n\nAby użyć Powrotu, naciśnij $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Nakłada efekt leczniczy, który przywraca zdrowie z upływem czasu."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Wskrzesza poległego sojusznika."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Ciska kamieniem, zadając $DMG obrażeń i generując dużo zagrożenia."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Wystrzeliwuje pocisk, który przywołuje na trafionym celu upiorne pijawki. Ich ataki leczą osobę rzucającą zaklęcie."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Nakłada dobrodziejstwo zapewniające niewrażliwość na odrzucenie oraz automatyczne parowanie ataków, które da się sparować."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Zwinność"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Zwiększa szansę na unik o $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Wzmocnienie"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Zwiększa obronę o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regeneracja"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Przywraca $BASEPOWER zdrowia $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Mądrość"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Zwiększa obronę magiczną o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Złorzeczenie"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Zmniejsza wszystkie statystyki mocy o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Podpalenie"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od ognia $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Chłód"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Zmniejsza szybkość ruchu o $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Kruchość"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Zmniejsza obronę o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Rozcięcie"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"Zadaje $BASEPOWER obrażeń od krwawienia $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Trucizna"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od natury $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fizyczny"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Magiczny"}

@@ -1,0 +1,90 @@
+{"id":["asset","resources.assets",106960,["m_Text"]],"target":"/","retention":"Original divider separating two resource values."}
+{"id":["asset","resources.assets",106977,["m_Text"]],"target":"0","retention":"Exact preview of the attribute point count."}
+{"id":["asset","resources.assets",107091,["m_Text"]],"target":"II","retention":"Second entry retains its original Roman numeral."}
+{"id":["asset","resources.assets",107093,["m_Text"]],"target":"12","retention":"Keeps the exact mana cost preview on this slot."}
+{"id":["asset","resources.assets",107114,["m_Text"]],"target":"Konsola gospodarza"}
+{"id":["asset","resources.assets",107119,["m_Text"]],"target":"12","retention":"Keeps the exact stamina cost preview on this slot."}
+{"id":["asset","resources.assets",107189,["m_Text"]],"target":"22","retention":"Preserves initial numerical player level value at this binding."}
+{"id":["asset","resources.assets",107190,["m_Text"]],"target":"Włącz shader Bitcrush"}
+{"id":["asset","resources.assets",107193,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",107195,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",107219,["m_Text"]],"target":"Ruch\nSchowaj broń (naciśnij)"}
+{"id":["asset","resources.assets",107247,["m_Text"]],"target":"Wyłącz poświatę zaklęć na sprzęcie"}
+{"id":["asset","resources.assets",107276,["m_Text"]],"target":"99","retention":"Keeps the existing dungeon key test count."}
+{"id":["asset","resources.assets",107284,["m_Text"]],"target":"Pole umiejętności 6"}
+{"id":["asset","resources.assets",107285,["m_Text"]],"target":"Pole umiejętności 6"}
+{"id":["asset","resources.assets",107380,["m_Text"]],"target":"Sterowanie"}
+{"id":["asset","resources.assets",107381,["m_Text"]],"target":"Sterowanie"}
+{"id":["asset","resources.assets",107400,["m_Text"]],"target":"Interakcja\nPole umiejętności"}
+{"id":["asset","resources.assets",107476,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",107519,["m_Text"]],"target":"Ustawienia kursora"}
+{"id":["asset","resources.assets",107520,["m_Text"]],"target":"Ustawienia kursora"}
+{"id":["asset","resources.assets",107564,["m_Text"]],"target":"Ruch"}
+{"id":["asset","resources.assets",107565,["m_Text"]],"target":"Ruch"}
+{"id":["asset","resources.assets",107567,["m_Text"]],"target":"0","retention":"Original numerical experience preview in this prefab."}
+{"id":["asset","resources.assets",107602,["m_Text"]],"target":"Zryw"}
+{"id":["asset","resources.assets",107614,["m_Text"]],"target":"Odcień włosów"}
+{"id":["asset","resources.assets",107617,["m_Text"]],"target":"Tryb kursora sprzętowego"}
+{"id":["asset","resources.assets",107618,["m_Text"]],"target":"Tryb kursora sprzętowego"}
+{"id":["asset","resources.assets",107626,["m_Text"]],"target":"Resetuj"}
+{"id":["asset","resources.assets",107675,["m_Text"]],"target":"Pole umiejętności 3"}
+{"id":["asset","resources.assets",107676,["m_Text"]],"target":"Pole umiejętności 3"}
+{"id":["asset","resources.assets",107726,["m_Text"]],"target":"0","retention":"Preserves this level counter's initial display value."}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",0,"m_Text"]],"target":"Wysoka"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",1,"m_Text"]],"target":"Średnia"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",2,"m_Text"]],"target":"Niska"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",3,"m_Text"]],"target":"Bardzo niska"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",0,"m_Text"]],"target":"Wysoka"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",1,"m_Text"]],"target":"Średnia"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",2,"m_Text"]],"target":"Niska"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",3,"m_Text"]],"target":"Bardzo niska"}
+{"id":["asset","resources.assets",107769,["m_Text"]],"target":"Obrażenia / statystyka bazowa"}
+{"id":["asset","resources.assets",107797,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",107798,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",107813,["m_Text"]],"target":"Pole umiejętności 4"}
+{"id":["asset","resources.assets",107833,["m_Text"]],"target":"22","retention":"Keeps the exact stock player level shown in this field."}
+{"id":["asset","resources.assets",107851,["m_Text"]],"target":"Ogon"}
+{"id":["asset","resources.assets",107892,["m_Text"]],"target":"Wygląd kursora"}
+{"id":["asset","resources.assets",107895,["m_Text"]],"target":"Ukryj licznik klatek <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107896,["m_Text"]],"target":"Ukryj licznik klatek <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107903,["m_Text"]],"target":"Filtrowanie anizotropowe"}
+{"id":["asset","resources.assets",107915,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",107925,["m_Text"]],"target":"0","retention":"Exact stock numerical evasion preview."}
+{"id":["asset","resources.assets",107932,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",107964,["m_Text"]],"target":"Jasność"}
+{"id":["asset","resources.assets",107980,["m_Text"]],"target":"99","retention":"Keeps stock numerical shadow resistance preview."}
+{"id":["asset","resources.assets",108056,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108078,["m_Text"]],"target":"12","retention":"Retains the mana cost preview bound to this action slot."}
+{"id":["asset","resources.assets",108088,["m_Text"]],"target":"Wymagany poziom"}
+{"id":["asset","resources.assets",108092,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108102,["m_Text"]],"target":"12","retention":"Retains the stamina cost preview bound to this action slot."}
+{"id":["asset","resources.assets",108122,["m_Text"]],"target":"Ruch bokiem przy ataku i poruszaniu się"}
+{"id":["asset","resources.assets",108123,["m_Text"]],"target":"Ruch bokiem przy ataku i poruszaniu się"}
+{"id":["asset","resources.assets",108142,["m_Text"]],"target":"Zmień"}
+{"id":["asset","resources.assets",108156,["m_Text"]],"target":"0","retention":"Keeps the exact numeric dexterity preview at this binding."}
+{"id":["asset","resources.assets",108243,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108244,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108268,["m_Text"]],"target":"0","retention":"Keeps the exact numeric magic power preview at this binding."}
+{"id":["asset","resources.assets",108368,["m_Text"]],"target":"Jasność"}
+{"id":["asset","resources.assets",108382,["m_Text"]],"target":"II","retention":"Exact Roman numeral in this second indicator."}
+{"id":["asset","resources.assets",108396,["m_Text"]],"target":"Głośność głosów\n"}
+{"id":["asset","resources.assets",108397,["m_Text"]],"target":"Głośność głosów\n"}
+{"id":["asset","resources.assets",108419,["m_Text"]],"target":"Przytrzymaj klawisz ruchu bokiem"}
+{"id":["asset","resources.assets",108445,["m_Text"]],"target":"Blok (przytrzymaj)\nPoprzednia opcja"}
+{"id":["asset","resources.assets",108476,["m_text"]],"target":"Komunikat zdarzenia"}
+{"id":["asset","resources.assets",108497,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108498,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",108514,["m_Text"]],"target":"Traf. kryt. mag."}
+{"id":["asset","resources.assets",108539,["m_Text"]],"target":"99","retention":"The stock numerical skill point notice preview is retained."}
+{"id":["asset","resources.assets",108555,["m_Text"]],"target":"Pole umiejętności 5"}
+{"id":["asset","resources.assets",108560,["m_Text"]],"target":"Dwuliniowe (gładkie)"}
+{"id":["asset","resources.assets",108561,["m_Text"]],"target":"Dwuliniowe (gładkie)"}
+{"id":["asset","resources.assets",108563,["m_Text"]],"target":"Pokaż liczniki czasu odnowienia przy akcjach"}
+{"id":["asset","resources.assets",108572,["m_Text"]],"target":"Kanały dźwięku"}
+{"id":["asset","resources.assets",108628,["m_Text"]],"target":"Szybkie pole 2"}
+{"id":["asset","resources.assets",108629,["m_Text"]],"target":"Szybkie pole 2"}
+{"id":["asset","resources.assets",108632,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",108645,["m_Text"]],"target":"Odcień włosów"}
+{"id":["asset","resources.assets",108660,["m_Text"]],"target":"Pole umiejętności 2"}
+{"id":["asset","resources.assets",108672,["m_Text"]],"target":"II","retention":"Stock alternate mode Roman numeral."}
+{"id":["asset","resources.assets",108701,["m_Text"]],"target":"Ustawienia sterowania"}

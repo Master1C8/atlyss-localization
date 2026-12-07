@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"साज-सामान (टैब {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"इस्तेमाल की वस्तुएँ (टैब {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"विनिमय की वस्तुएँ (टैब {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"इस्तेमाल की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"विनिमय की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(lv-{1})</color>","retention":"Highlight the item name in cyan and its unmet level in red using the stock format."}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>","retention":"Retain stock rarity and level colors for the caller's item fields."}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>","retention":"Retain stock gray level color and item display assembly."}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>","retention":"Retain stock yellow level color and item display assembly."}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>","retention":"Retain stock orange level color and item display assembly."}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>","retention":"Retain stock red level color and item display assembly."}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (lv-{1})</color>","retention":"Keep the stock compact level label in the combined cyan display."}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (वर्ग-ग्रंथ)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (कौशल-पत्र)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (पूरा)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (जारी)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"अभियान अधूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"अभियान पूरा करें"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"अभियान चुनें"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"अभियान बंद है"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"अभियान अधूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"अभियानों की सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"अभियान स्वीकारें"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"अभियान बंद है"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"अनुभव {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"अधिकतम"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"इस्तेमाल की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"विनिमय की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"बेची हुई वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"वस्तु ख़रीदें"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"मात्रा चुनकर ख़रीदें"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"यह व्यापारी वस्तुएँ नहीं ख़रीदता।"}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"यह व्यापारी वस्तुएँ नहीं ख़रीदता।"}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"कोई मूल्य नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"यह व्यापारी यह वस्तु नहीं ख़रीदेगा।"}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"मात्रा कम है: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Shopkeeper empty-state dash generated in the stock behavior."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"इस्तेमाल की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"विनिमय की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"बेची हुई वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"मायावी रूप: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"रूप नहीं बदल सकते"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Default quantity for the single-item prompt."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"छोड़ा गया अभियान: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"सजावटी रूप"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"वस्तु गिराएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"ढेर बाँटें"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"मात्रा चुनकर बेचें"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"वस्तु बेचें"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"खाँचे की वस्तु पर मंत्र चढ़ाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"वस्तु भंडार में रखें"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"वस्तु गिराएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"हथियार लॉक"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"दिखाएँ / छिपाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"सजावटी रूप हटाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"साज-सामान उतारें"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"वस्तुएँ क्रम में लगाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"इस्तेमाल की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"विनिमय की वस्तुएँ"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"साज-सामान"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"सजावटी रूप"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"आँकड़े"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"बहुत महँगा है"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"सहेजकर बाहर निकलें"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - संस्करण "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"पात्र की फ़ाइल सहेजी गई..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"पात्र की फ़ाइल सहेजी गई..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"अभियानों की सूची ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"पूरे हुए अभियान: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"पूरे हुए अभियान: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (lv-{1})","retention":"Keep the compact level marker after the quest name."}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"अभियान बंद है।"}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} अनुभव"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Apply_QuestInfo already provides both display fields."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Placeholder used after clearing the displayed quest."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(lv-{1})","retention":"Keep the compact level marker on its own line below the item name."}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>","retention":"Keep item and level on separate stock-color lines."}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(वर्ग-ग्रंथ)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(कौशल-पत्र)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"ख़ाली खाँचा"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"पन्ना ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"पन्ना ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"सामान्य कौशल-पुस्तिका"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" कौशल-पुस्तिका"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" कौशल-पुस्तिका"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"सामान्य कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" के कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" के कौशल"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>मूल आँकड़ा:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (अधिकतम स्वास्थ्य)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (अधिकतम माना)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (अधिकतम दमखम)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (हमले की शक्ति)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (दक्षता की शक्ति)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (जा. शक्ति)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (रक्षा)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (जा. रक्षा)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (क्रिटिकल %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (जा. क्रिटिकल %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (बचाव %)"}

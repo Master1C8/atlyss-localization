@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Odemkne a vylepší nabíjené útoky a útoky ze skoku se zbraněmi založenými na obratnosti.</color>\n\nNabití útoku: $CHARGEATKINPUT.\n\nNavíc zvyšuje poškození zbraní založených na obratnosti o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Odemkne nabíjené útoky se zbraněmi založenými na mysli.</color>\n\nNabití útoku: $CHARGEATKINPUT.\n\nNavíc zvyšuje poškození zbraní založených na mysli o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Odemkne a vylepší nabíjené útoky a útoky ze skoku se zbraněmi založenými na síle.</color>\n\nNabití útoku: $CHARGEATKINPUT.\n\nNavíc zvyšuje poškození zbraní založených na síle o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Udeří na blízké cíle před tebou. Každému způsobí až čtyřikrát poškození za $DMG bodů. Nelze mu uhnout."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Vyprovokuje okolní cíle, zvýší vůči nim hrozbu na maximum a sníží jim obranu."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Vystřelí vějíř střel a dvakrát způsobí poškození za \n$DMG bodů."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Vypálí mířenou střelu, která proniká cíli a způsobí jim poškození za $DMG bodů. Nelze jí uhnout."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Vyšle tři ohnivé střely naráz. Každá způsobí ohnivé poškození za $DMG bodů. První dvě letí vpřed, třetí krouží kolem tebe."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Vyšle několik ledových jehel. Každá způsobí poškození vodou za $DMG bodů. Zasažené cíle magicky zpomalí."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Vytvaruje ze země řadu devíti hrotů. Každý způsobí poškození zemí za $DMG bodů. Zásah může vyvolat krvácení."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Vyvolá před tebou tři sloupy ledové vody. Každý způsobí poškození vodou za $DMG bodů."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Vyšle před tebe glyf větrné magie, který zasažené cíle prudce odhodí. Způsobí poškození živlem přírody za $DMG bodů."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Vyvolá obří balvan, který udeří do země a odhodí cíle. Způsobí poškození zemí za $DMG bodů."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Okamžitě tobě i blízkým spojencům obnoví $DMG bodů zdraví."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Obnoví <color=yellow>50</color> bodů many za cenu části tvého zdraví."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Okamžitě obnoví všechnu výdrž za cenu many."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Zabrání silnému odhození při útocích s úrovní nejvýše o dvě vyšší, než je úroveň válečníka. <color=yellow>Nevztahuje se na pasti a nebezpečí prostředí.</color>\n\nSnižuje spotřebu výdrže při blokování útoků o <color=yellow>50%</color>.\n\nPři úspěšném bloku je navíc <color=yellow>45%</color> šance, že se výdrž nespotřebuje."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Prudce vyrazíš vpřed a zasadíš blízkým cílům těžkou ránu. Každému způsobíš poškození za $DMG bodů. \n\nDrž $DASHINPUT, dokud se útok plně nenabije, pak tlačítko pusť. <color=yellow>Útok nelze nabíjet při blokování, útočení ani sesílání jiných dovedností.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Při úspěšném vykrytí vrátí útočníkovi poškození zblízka.\n\nNavíc prodlouží čas na vykrytí a následné vyvedení cíle z rovnováhy o <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Způsobí blízkým cílům poškození za $DMG bodů a vyvolá u nich krvácení."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Vrhneš zbraň jako bumerang. Při střetech s cíli jim průběžně způsobuje poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Zasadí blízkým cílům smrtící ránu a způsobí jim poškození za $DMG bodů. Neelitní cíle okamžitě zabije, zbývá-li jim <color=yellow>30% nebo méně</color> zdraví. \n\nNavíc obnoví zdraví ve výši <color=yellow>15%</color> způsobeného poškození."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Probudí v tobě a blízkých spojencích zuřivost, čímž <color=lime>dočasně zvýší všechny ukazatele útočné síly.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Způsobí blízkým cílům poškození za $DMG bodů a omráčí je."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Úderem do země vyšle rázovou vlnu, která cílům způsobí poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Dupnutím způsobí okolním cílům poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Propůjčí paladinovi ladnost a rytmus mysli, čímž zvýší magickou sílu a magickou obranu o <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Pod paladinem vytvoří posvátný pramen, který v okolí průběžně zraňuje nepřátele a léčí paladina i spojence za $DMG bodů. Vytváří vysokou hrozbu."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Obdaří paladina posvátnou pečetí. Příští útok zblízka způsobí blízkým cílům dodatečné poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Umožní rychlou teleportaci z místa na místo. Mžik provedeš dvojím stisknutím $DASHINPUT."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Zrychluje obnovu many o <color=yellow>36%</color> a zvyšuje její maximum o <color=yellow>100</color> bodů."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Vytvoří ohnisko výbušné arkánní magie, které zasaženým cílům způsobí poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Vypustí magickou střelu, která při dopadu exploduje a může zasáhnout až čtyřikrát. Každý zásah způsobí těžké poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Vyvolá arkánní dráp krátkého dosahu, který cíle dvakrát sekne. Každé seknutí způsobí poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Vyšle krátké průrazné arkánní kopí, které způsobí poškození za $DMG bodů a spoutá blízké cíle."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Udělí tobě i blízkým spojencům mystické požehnání."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Vyzařuje kolem tebe kruh magické energie, který odhazuje zasažené cíle a způsobuje jim poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Vytvoří kolem tebe magický štít, který pohlcuje poškození."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Obnoví tobě i blízkým spojencům $DMG bodů zdraví."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Vyvolá výbušný oblak stínové magie, který způsobí stínové poškození za $DMG bodů. Zasažené cíle oslepí a sníží jim přesnost."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Vyděsí blízké neelitní cíle, které se na krátkou dobu bezhlavě rozprchnou."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Udělí tobě i blízkým spojencům požehnání, které zrychlí sesílání i obnovování dovedností."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Na určitou dobu vyvolá z nebe bouři ledových střepů. Cíle v zasažené oblasti zmrazí a způsobí jim poškození vodou za $DMG bodů."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Vyšlehne široký kužel ohnivé magie, který způsobí ohnivé poškození za $DMG bodů a zasažené cíle zapálí."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Vyvolá glyf, z něhož se zvedne vír stínové magie. Cílům v dosahu až třikrát způsobí stínové poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Přivolá bojového familiára, který tě následuje a útočí na stejné cíle jako ty. Způsobuje magické poškození v rozmezí $DMG bodů. <color=yellow>\n\nDokud je familiár přivolaný, tvoje maximální mana je nižší o cenu seslání.</color> Dalším sesláním ho odvoláš."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Požehná tobě i blízkým spojencům. Zvýší zisk zkušeností o 5%, odolnost vůči posvátnu i bonus k léčení."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Obklopí tebe a blízké spojence světelnou bariérou, která trestá každého, kdo vás zasáhne."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Vyšle posvátný paprsek, který léčí spojence v dráze a při každém zásahu průběžně způsobuje nepřátelům posvátné poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Odstraní škodlivé stavy z tebe i blízkých spojenců."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Umístí na okolní cíle časované posvátné nálože. Způsobí jim posvátné poškození za $DMG bodů a sníží jim odolnost vůči posvátnu."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Sesílá posvátný glyf, který tobě i blízkým spojencům obnoví $DMG bodů zdraví a poté vás postupně léčí."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Vzkřísí všechny padlé spojence v širokém okolí a obnoví jim veškeré zdraví."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Chrání tebe i blízké spojence zvýšením odolnosti vůči stínu a magické obrany."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Odemkne <color=yellow>trojitý skok, skok z výpadu a odraz.</color>\n\nDvojím stisknutím $DASHINPUT skočíš z výpadu, podržením se odrazíš."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Přidá <color=yellow>15%</color> k úhybu a zvýší rychlost při rozběhu i výpadu."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Položí výbušnou past. Spustí se, když se přiblíží cíl, a způsobí poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Rozloží kolem tebe past, která cílům v dosahu průběžně způsobuje poškození za $DMG bodů."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Udělí tobě i blízkým spojencům požehnání dodávající energii a obratnost."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Udeří na blízké cíle a způsobí jim poškození za $DMG bodů. Zasažené cíle otráví."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Vyvolá mlhu, která tě skryje a po krátkou dobu neviditelnosti tě léčí."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Oloupí blízké cíle, omráčí je a způsobí jim poškození za $DMG bodů. Zasaženým vypadnou peníze. Z už oloupených cílů další peníze nezískáš."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Vypálí otrávenou střelu a způsobí poškození za $DMG bodů. Zasažený cíl otráví."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Vystřelí do vzduchu střelu, z níž se na oblast pod ní snese déšť střepin. \n\nCílům v oblasti průběžně způsobuje poškození za $DMG bodů."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Udělí požehnání Volné seslání. Příští dovednost, na kterou se účinek vztahuje, sešleš okamžitě bez spotřeby many, zdraví či výdrže. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Udělí dočasný účinek, který zaručí 100% šanci na kritický zásah při příštím útoku."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Udělí požehnání zvyšující rychlost pohybu i úhyb."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Přenese tě do Svatyně a otevře portál zpět na místo seslání. <color=lime>Lze seslat jen mimo Svatyni.</color>\n\nNávrat aktivuješ stisknutím $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Udělí stav, který postupně obnovuje zdraví."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Vzkřísí padlého spojence."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Hodí kámen, který způsobí poškození za $DMG bodů a vytvoří vysokou hrozbu."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Vypálí střelu, která na zasaženém cíli vyvolá přízračné pijavice. Když cíli způsobují poškození, obnovují ti zdraví."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Udělí požehnání, které tě chrání před odhozením a automaticky vykrývá útoky, které lze vykrýt."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Hbitost"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Zvyšuje úhyb o $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Posílení"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Zvyšuje obranu o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regenerace"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Obnovuje $BASEPOWER bodů zdraví $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Moudrost"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Zvyšuje magickou obranu o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Uřknutí"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Snižuje všechny ukazatele útočné síly o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Hoření"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"Způsobuje ohnivé poškození za $APPLY_HEALTH bodů $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Chlad"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Snižuje rychlost pohybu o $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Křehkost"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Snižuje obranu o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Tržná rána"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"Způsobuje poškození krvácením za $BASEPOWER bodů $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Jed"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"Způsobuje poškození živlem přírody za $APPLY_HEALTH bodů $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fyzický"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Magický"}

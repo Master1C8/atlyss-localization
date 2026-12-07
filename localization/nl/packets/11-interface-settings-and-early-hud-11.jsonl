@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 99952, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 99976, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 99980, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100002, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "resources.assets", 100018, ["m_Text"]], "target": "Links"}
+{"id": ["asset", "resources.assets", 100019, ["m_Text"]], "target": "Links"}
+{"id": ["asset", "resources.assets", 100037, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 100049, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100050, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100059, ["m_text"]], "target": "Chatvenster"}
+{"id": ["asset", "resources.assets", 100065, ["m_Text"]], "target": "Textuurfiltering"}
+{"id": ["asset", "resources.assets", 100148, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100205, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100208, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 100210, ["m_Text"]], "target": "Horizontale camerapositie"}
+{"id": ["asset", "resources.assets", 100211, ["m_Text"]], "target": "Horizontale camerapositie"}
+{"id": ["asset", "resources.assets", 100220, ["m_Text"]], "target": "(0)", "retention": "Retains the party quest count and its parentheses."}
+{"id": ["asset", "resources.assets", 100263, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100272, ["m_Text"]], "target": "Stemvolume\n"}
+{"id": ["asset", "resources.assets", 100277, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 100316, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Muis en toetsenbord"}
+{"id": ["asset", "resources.assets", 100316, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gamepad", "retention": "Standard Dutch loanword for the input device."}
+{"id": ["asset", "resources.assets", 100317, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Muis en toetsenbord"}
+{"id": ["asset", "resources.assets", 100317, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gamepad", "retention": "Standard Dutch loanword for the input device."}
+{"id": ["asset", "resources.assets", 100331, ["m_Text"]], "target": "Spelinterface verbergen"}
+{"id": ["asset", "resources.assets", 100332, ["m_Text"]], "target": "Spelinterface verbergen"}
+{"id": ["asset", "resources.assets", 100356, ["m_Text"]], "target": "[HOST] bij het personage van de host tonen"}
+{"id": ["asset", "resources.assets", 100376, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100377, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100398, ["m_Text"]], "target": "Helderheid"}
+{"id": ["asset", "resources.assets", 100447, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 100451, ["m_text"]], "target": "Spelmeldingen"}
+{"id": ["asset", "resources.assets", 100478, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 100486, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 100508, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100509, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100550, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100551, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 100658, ["m_Text"]], "target": "Nabewerking"}
+{"id": ["asset", "resources.assets", 100699, ["m_Text"]], "target": "Terug"}
+{"id": ["asset", "resources.assets", 100712, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100739, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100768, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 100789, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100794, ["m_Text"]], "target": "Cameragevoeligheid"}
+{"id": ["asset", "resources.assets", 100805, ["m_Text"]], "target": "Optie kiezen"}
+{"id": ["asset", "resources.assets", 100806, ["m_Text"]], "target": "Optie kiezen"}
+{"id": ["asset", "resources.assets", 100807, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100810, ["m_Text"]], "target": "Gamepadindeling"}
+{"id": ["asset", "resources.assets", 100811, ["m_Text"]], "target": "Gamepadindeling"}
+{"id": ["asset", "resources.assets", 100849, ["m_text"]], "target": "Naam van vaardigheid"}
+{"id": ["asset", "resources.assets", 100869, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 100882, ["m_Text"]], "target": "Terug"}
+{"id": ["asset", "resources.assets", 100908, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 100931, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 100992, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 101029, ["m_Text"]], "target": "Doel vastzetten"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Venstermodus"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Volledig scherm (randloos)"}
+{"id": ["asset", "resources.assets", 101030, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Volledig scherm"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Venstermodus"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Volledig scherm (randloos)"}
+{"id": ["asset", "resources.assets", 101031, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Volledig scherm"}
+{"id": ["asset", "resources.assets", 101042, ["m_Text"]], "target": "Gezichtsveld"}
+{"id": ["asset", "resources.assets", 101043, ["m_Text"]], "target": "Gezichtsveld"}
+{"id": ["asset", "resources.assets", 101044, ["m_Text"]], "target": "Tabblad Statistieken"}
+{"id": ["asset", "resources.assets", 101080, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 101133, ["m_Text"]], "target": "Naamlabel van eigen personage tonen"}
+{"id": ["asset", "resources.assets", 101144, ["m_Text"]], "target": "Muis en toetsenbord"}
+{"id": ["asset", "resources.assets", 101150, ["m_Text"]], "target": "Tabmenu openen"}
+{"id": ["asset", "resources.assets", 101151, ["m_Text"]], "target": "Tabmenu openen"}
+{"id": ["asset", "resources.assets", 101169, ["m_Text"]], "target": "Pictogrammen boven NPC’s verbergen"}
+{"id": ["asset", "resources.assets", 101170, ["m_Text"]], "target": "Pictogrammen boven NPC’s verbergen"}
+{"id": ["asset", "resources.assets", 101191, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 101219, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 101274, ["m_Text"]], "target": "Schermtrilling inschakelen"}
+{"id": ["asset", "resources.assets", 101275, ["m_Text"]], "target": "Schermtrilling inschakelen"}
+{"id": ["asset", "resources.assets", 101288, ["m_Text"]], "target": "Spel"}
+{"id": ["asset", "resources.assets", 101289, ["m_Text"]], "target": "Spel"}
+{"id": ["asset", "resources.assets", 101297, ["m_Text"]], "target": "5", "retention": "Retains the stock numeric readout of five."}
+{"id": ["asset", "resources.assets", 101300, ["m_Text"]], "target": "Terugkeer\nVoorwerpsnelvak"}
+{"id": ["asset", "resources.assets", 101312, ["m_Text"]], "target": "Herstellen"}
+{"id": ["asset", "resources.assets", 101325, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 101366, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 101378, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 101379, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 101403, ["m_Text"]], "target": "Opdrachtenoverzicht verbergen"}
+{"id": ["asset", "resources.assets", 101404, ["m_Text"]], "target": "Opdrachtenoverzicht verbergen"}
+{"id": ["asset", "resources.assets", 101448, ["m_Text"]], "target": "Toetstoewijzingen herstellen"}
+{"id": ["asset", "resources.assets", 101449, ["m_Text"]], "target": "Toetstoewijzingen herstellen"}
+{"id": ["asset", "resources.assets", 101457, ["m_text"]], "target": "Naam van vaardigheid"}
+{"id": ["asset", "resources.assets", 101458, ["m_Text"]], "target": "Klassenaam"}
+{"id": ["asset", "resources.assets", 101468, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 101499, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 101502, ["m_Text"]], "target": "Snelvakken voor verbruiksvoorwerpen"}

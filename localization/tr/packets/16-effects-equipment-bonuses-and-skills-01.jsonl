@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Maharet temelli silahlarla yüklü saldırı ve sıçrama saldırısı yapmayı açar ve bu saldırıları güçlendirir.</color>\n\nYüklü saldırı: $CHARGEATKINPUT.\n\nAyrıca Maharet silahlarına <color=yellow>%40</color> hasar bonusu verir."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Zihin temelli silahlarla yüklü saldırı yapmayı açar.</color>\n\nYüklü saldırı: $CHARGEATKINPUT.\n\nAyrıca Zihin silahlarına <color=yellow>%40</color> hasar bonusu verir."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Kuvvet temelli silahlarla yüklü saldırı ve sıçrama saldırısı yapmayı açar ve bu saldırıları güçlendirir.</color>\n\nYüklü saldırı: $CHARGEATKINPUT.\n\nAyrıca Kuvvet silahlarına <color=yellow>%40</color> hasar bonusu verir."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Önündeki bitişik hedeflere peş peşe en fazla dört kez vurur ve her vuruşta $DMG hasar verir. Bu saldırıdan kaçınılamaz."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Çevredeki hedefleri kışkırtır, onlara karşı tehdidi azami düzeye çıkarır ve savunmalarını düşürür."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Saçılan mermiler ateşler ve iki kez \n$DMG hasar verir."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Hedefleri delip geçen, odaklanmış bir atış yaparak $DMG hasar verir. Bu saldırıdan kaçınılamaz."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Tek seferde $DMG ateş hasarı veren üç ateş mermisi fırlatır. İlk ikisi ileri gider, üçüncüsü ise büyüyü yapanın çevresinde dolanır."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Her biri $DMG su hasarı veren birden çok buz iğnesi fırlatır. Hedefleri yavaşlatan büyülü bir durum uygular."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Yerden sıra hâlinde dokuz sivri kaya çıkarır. Her biri $DMG toprak hasarı verir ve isabet ettiğinde kanamaya yol açabilir."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Önünde üç dondurucu su sütunu oluşturur. Her sütun $DMG su hasarı verir."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Öne doğru bir rüzgâr büyüsü glifi gönderir. İsabet ettiği hedefleri uzağa savurur ve $DMG doğa hasarı verir."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Devasa bir kaya çağırıp yere çarpar, hedefleri savurur ve $DMG toprak hasarı verir."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Beceriyi kullananın ve yakındaki müttefiklerin canını anında $DMG yeniler."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Beceriyi kullananın canı karşılığında <color=yellow>50</color> mana yeniler."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Mana karşılığında beceriyi kullananın tüm dayanıklılığını anında yeniler."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Savaşçının, seviyesi Savaşçının seviyesini iki seviyeden fazla geçmeyen saldırılarla uzağa savrulmasını önler. <color=yellow>Tuzaklara ve çevresel tehlikelere karşı geçerli değildir.</color>\n\nSaldırıları bloklamanın dayanıklılık bedelini <color=yellow>%50</color> azaltır.\n\nAyrıca başarılı bloklarda dayanıklılık harcamama ihtimali <color=yellow>%45</color> olur."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Savaşçı hızla atılıp bitişik hedeflere ağır bir darbe indirir ve her birine $DMG hasar verir. \n\nGüç toplamak için $DASHINPUT tuşunu basılı tut, tamamen dolduğunda bırak. <color=yellow>Blok yaparken, saldırırken veya başka bir beceri kullanırken güç toplanamaz.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Savaşçının başarıyla savuşturduğu yakın dövüş saldırılarının hasarını hedefe geri yansıtmasını sağlar.\n\nAyrıca savuşturma aralığını ve hedeflerin savuşturma sonucu sendeleme süresini <color=yellow>%40</color> artırır."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Yakındaki hedeflere $DMG hasar verir, ardından kanama uygular."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Savaşçı silahını bumerang gibi fırlatır. Silah temas ettiği hedeflere sürekli $DMG hasar verir."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Bitişik hedeflere ölümcül bir darbe indirip $DMG hasar verir. Canı <color=yellow>%30 veya altına</color> inmiş seçkin olmayan hedefleri anında öldürür. \n\nAyrıca verdiği hasarın <color=yellow>%15’ini</color> Savaşçının canına ekler."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Savaşçıyı ve yakındaki müttefiklerini öfkeye boğarak <color=lime>tüm güç değerlerini geçici olarak artırır.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Bitişik hedeflere $DMG hasar verir ve onları sersemletir."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Yere vurarak hedeflere $DMG hasar veren bir şok dalgası yayar."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Yeri çiğneyerek yakındaki hedeflere $DMG hasar verir."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Paladine zihinsel uyum ve ahenk kazandırarak büyü gücünü ve büyü savunmasını <color=yellow>35</color> artırır."}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Paladinin ayaklarının altında kutsal bir kuyu açar. Kuyu zamanla yakındaki hedeflere hasar verir, Paladini ve yakındaki müttefikleri iyileştirir. Her iki etkinin değeri de $DMG kadardır. Yüksek tehdit oluşturur."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Paladine kutsal bir mühür verir. Bir sonraki yakın dövüş saldırısı bitişik hedeflere $DMG ek hasar verir."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Bir noktadan diğerine hızla ışınlanmayı açar. Anlık sıçrama için $DASHINPUT tuşuna iki kez bas."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Mana yenilenme hızını <color=yellow>%36</color>, Azami Manayı ise <color=yellow>100</color> artırır."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Etkilenen hedeflere $DMG hasar veren, patlayıcı bir gizem büyüsü kaynağı oluşturur."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Temas ettiğinde patlayıp en fazla dört kez isabet eden bir büyü mermisi fırlatır. Her isabet $DMG ağır hasar verir."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Kısa menzilli büyülü bir pençe çağırır. Pençe hedefleri iki kez biçer ve her kesikte $DMG hasar verir."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Hedefleri delip geçen kısa, büyülü bir mızrak fırlatarak $DMG hasar verir. Bitişik hedefleri yere sabitler."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Beceriyi kullanana ve yakındaki müttefiklere mistik bir nimet verir."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Beceriyi kullananın çevresinde $DMG hasar veren bir büyü enerjisi halkası yayar. Vurduğu hedefleri savurur."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Beceriyi kullananın çevresinde hasarı emen sihirli bir kalkan oluşturur."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Beceriyi kullananın ve yakındaki dost hedeflerin canını $DMG yeniler."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Patlayan bir gölge büyüsü bulutu çağırarak $DMG gölge hasarı verir. İsabet alan hedefleri kör edip isabet oranlarını düşürür."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Etki alanındaki seçkin olmayan hedeflerin içine korku salar ve kısa süre boyunca rastgele kaçışmalarına neden olur."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Beceriyi kullananın ve yakındaki müttefiklerin beceri kullanma hızını artırır, bekleme sürelerinin daha hızlı dolmasını sağlar."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Bir süre gökten buz parçaları yağdırır. Etki alanındaki hedefleri dondurur ve onlara $DMG su hasarı verir."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Geniş bir koniye ateş büyüsü yayarak $DMG ateş hasarı verir ve alan içindeki etkilenen tüm hedefleri tutuşturur."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Gölge büyüsünden bir girdap oluşturan glif çağırır. Girdap çevresindeki hedeflere en fazla üç kez vurur ve her vuruşta $DMG gölge hasarı verir."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Magus’u takip eden ve onun saldırdığı hedeflere $DMG aralığında büyü hasarı veren, saldırı odaklı bir büyü yoldaşı çağırır. <color=yellow>\n\nYoldaş sahada kaldığı sürece beceriyi kullananın Azami Manası, becerinin mana bedeli kadar düşer.</color> Beceriyi yeniden kullanarak yoldaşını geri gönderebilirsin."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Beceriyi kullananı ve yakındaki müttefikleri kutsar. Deneyim kazanma bonuslarını %5 artırır, kutsal hasar dirençlerini ve iyileştirme bonuslarını yükseltir."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Beceriyi kullananı ve çevredeki müttefikleri ışıktan bir engelle korur. Onlara saldıran hedefleri cezalandırır."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"İçinden geçtiği müttefikleri iyileştiren ve isabet ettiği hedeflere sürekli $DMG kutsal hasar veren bir ışın gönderir."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Beceriyi kullananın ve çevredeki müttefiklerin üzerindeki olumsuz durumları kaldırır."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Çevredeki hedeflere, süre sonunda $DMG kutsal hasar veren ve kutsal hasar dirençlerini düşüren bir kutsal bomba yerleştirir."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Beceriyi kullananın ve çevredeki müttefiklerin canını $DMG yenileyen kutsal bir glif çağırır ve hepsine zamanla iyileşme sağlayan bir durum uygular."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Geniş bir alandaki ölü müttefiklerin tamamını diriltir ve canlarını sonuna kadar doldurur."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Beceriyi kullananı ve yakındaki müttefikleri koruyarak gölge hasarı dirençlerini ve büyü savunmalarını artırır."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"<color=yellow>Üçlü sıçrama, atılarak sıçrama ve sekme</color> yeteneklerini açar.\n\nAtılarak sıçramak için $DASHINPUT tuşuna iki kez bas. Sekmek için tuşu basılı tut."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"<color=yellow>%15</color> kaçınma bonusu verir, ayrıca ilk hareket hızını ve atılma hızını artırır."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Bir hedef yaklaştığında patlayıp $DMG hasar veren bir tuzak kurar."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Beceriyi kullananın çevresine bir tuzak kurar. Etki alanındaki hedefler sürekli $DMG hasar alır."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Beceriyi kullanana ve yakındaki müttefiklere güç ve maharet veren bir nimet uygular."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Yakındaki hedefleri vurup $DMG hasar verir ve zehirler."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Beceriyi kullananı görünmez kılan bir sis çağırır. Görünmezken kısa süreliğine can yeniler."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Bitişik hedefleri soyup $DMG hasar verir. Vurulan yaratıklar soyulup sersemler ve para düşürür. Daha önce soyulan yaratıklar yeniden para düşürmez."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Zehir kaplı bir mermi atar. $DMG hasar verir ve zehir uygular."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Havaya bir mermi atar. Mermi, aşağıdaki bir alana şarapnel yağdırır. \n\nAlandaki hedeflere sürekli $DMG hasar verir."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Serbest Atım nimeti verir. Sonraki beceri anında gerçekleşir ve mana, can ya da dayanıklılık harcamaz. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Bir sonraki saldırının %100 ihtimalle kritik vuruş olmasını sağlayan bir güçlendirme verir."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Hareket hızını ve kaçınmayı artıran bir güçlendirme verir."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Seni Sığınağa döndürür ve beceriyi kullandığın yere geri dönmeni sağlayan bir geçit açar. <color=lime>Yalnızca Sığınak dışında kullanılabilir.</color>\n\nSığınağa dönmek için $RECALLINPUT tuşuna bas."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Zamanla can yenileyen bir durum uygular."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Düşen bir müttefiki diriltir."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Bir taş fırlatarak $DMG hasar verir ve yüksek tehdit oluşturur."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Vurduğu hedefte tekinsiz sülükler oluşturan bir mermi fırlatır. Sülükler hasar verdikçe beceriyi kullananın canını yeniler."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Savrulmayı önleyen ve gelen saldırıları otomatik olarak savuşturan bir nimet verir."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Atiklik"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Kaçınmayı $STAT_EVASION artırır."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Takviye"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Savunmayı $STAT_DEFENSE artırır."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Yenilenme"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"$BASEPOWER can yeniler, $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Bilgelik"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Büyü savunmasını $STAT_MAGICDEFENSE artırır."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Beddua"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Tüm güç değerlerini $STAT_ATTACKPOWER düşürür."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Yanık"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH ateş hasarı verir, $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Soğuk"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Hareket hızını $MOVSPEED azaltır."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Kırılganlık"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Savunmayı $STAT_DEFENSE düşürür."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Derin Kesik"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER kanama hasarı verir, $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Zehir"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH doğa hasarı verir, $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fiziksel"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Büyü"}

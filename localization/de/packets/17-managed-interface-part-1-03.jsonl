@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"'MAX' is also the German UI label or stock identifier for <Apply_StatsCellData>g__Handle_StatCounterDisplays|43_0 at Assembly-CSharp.dll:100665855."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Netzwerk nicht initialisiert"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Preserve the numeric or symbol display value '-' for Handle_CellUpdate at Assembly-CSharp.dll:100665886."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Preserve the numeric or symbol display value '-' for Handle_CellUpdate at Assembly-CSharp.dll:100665886."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Preserve the numeric or symbol display value '-' for Handle_CellUpdate at Assembly-CSharp.dll:100665886."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} Personen"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Stummschaltung aufgehoben: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Stummgeschaltet: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Du hast die Gruppenleitung nicht"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Die gesuchte Person wurde nicht gefunden"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Diese Person ist bereits in einer Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Du bist in keiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Du bist in keiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Du hast die Gruppenleitung nicht"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Keine Person ausgewählt"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Die gesuchte Person wurde nicht gefunden"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Diese Person ist nicht in deiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Du bist in keiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Klingt noch ab"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Liste aktualisieren"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Stummschaltung umschalten"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"In Gruppe einladen"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Gruppenleitung übergeben"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Zur Gruppenleitung teleportieren"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Gruppe verlassen"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Lobby-Host"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Ping: {0}ms","retention":"'Ping: {0}ms' is also the German UI label or stock identifier for <Handle_CellUpdate>g__Handle_LocalLatencyDisplay|39_0 at Assembly-CSharp.dll:100665902."}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"'{0} (PvE)' is also the German UI label or stock identifier for <Handle_CellUpdate>g__Handle_RealmInfoDisplay|39_1 at Assembly-CSharp.dll:100665903."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"'{0} (PvP)' is also the German UI label or stock identifier for <Handle_CellUpdate>g__Handle_RealmInfoDisplay|39_1 at Assembly-CSharp.dll:100665903."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Gesellig)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"'{0} (RP)' is also the German UI label or stock identifier for <Handle_CellUpdate>g__Handle_RealmInfoDisplay|39_1 at Assembly-CSharp.dll:100665903."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Du bist in keiner Gruppe"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Klingt noch ab"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Du bist gerade in einem Verlies"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Keine Gruppenleitung gefunden"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Du hast die Gruppenleitung"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"In derselben Karteninstanz"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Die Gruppenleitung lädt noch"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Erfordert die Einführungsquest"}

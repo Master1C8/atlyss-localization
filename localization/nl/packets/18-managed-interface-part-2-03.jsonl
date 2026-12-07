@@ -1,0 +1,96 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100666681, 175], "target": "Geen lobby's gevonden."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666700, 14], "target": "Lobby aanmaken mislukt - {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666706, 18], "target": "Je zit al in een spel. Keer terug naar het hoofdmenu om mee te doen aan een lobby."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666706, 34], "target": "Lobby staat klaar... Kies een personage om mee te doen!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 99], "target": "Verbonden! (CTRL + F12 om te annuleren)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 119], "target": "Verbonden! (Back Button om te annuleren)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 135], "target": "Meedoen mislukt - de lobby bestaat niet meer."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 147], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 159], "target": "Meedoen mislukt - de lobby is vol."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 171], "target": "Meedoen mislukt - onverwachte fout."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 183], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 195], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 207], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 219], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 231], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 243], "target": "Meedoen mislukt - toegang geweigerd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666708, 255], "target": "Meedoen mislukt - te veel pogingen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666710, 5], "target": "Verbinding verbroken."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666734, 29], "target": "Je bent nu AFK."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666734, 47], "target": "Je bent niet meer AFK."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666768, 117], "target": " heeft je uitgenodigd voor een groep."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666776, 81], "target": "[HOST] ", "retention": "Preserves the host tag and the separator before the character name."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666776, 174], "target": " (AFK)", "retention": "Preserves the AFK marker and its separator after the character name and level."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666776, 672], "target": "{0}{1} <color=yellow>(niv. {2})</color>{3}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666776, 737], "target": "{0}{1} <color=yellow>(niv. {2})</color>{3}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 82], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 108], "target": "Je bent dood"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 128], "target": "Vaardigheid heeft nog afkoeltijd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 153], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 178], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 218], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 243], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666885, 273], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 83], "target": "Geen vaardigheid toegewezen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 123], "target": "Vaardigheid heeft nog afkoeltijd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 239], "target": "Te weinig mana"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 277], "target": "Te weinig uithoudingsvermogen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 315], "target": "Mislukt"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 363], "target": "Gezondheid vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 411], "target": "Mana vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 459], "target": "Uithoudingsvermogen vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 575], "target": "Te weinig van dit voorwerp"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 608], "target": "Te weinig van dit voorwerp"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 1054], "target": "Je draagt geen schild"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 1174], "target": "Schild onbruikbaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 1284], "target": "Schild onbruikbaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666887, 1397], "target": "Dit effect is al actief"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666888, 53], "target": "Je kunt hier geen Terugkeer gebruiken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666943, 13], "target": "Onderbroken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667001, 170], "target": "Je bent dood"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667001, 203], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667001, 268], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667001, 301], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667001, 334], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667041, 122], "target": "Uitgeput"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667115, 95], "target": "Bezig"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667115, 428], "target": "Ontwapend"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667117, 83], "target": "Uitrustingsinventaris vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667117, 149], "target": "Bezig"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667117, 432], "target": "Ontwapend"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667117, 570], "target": "Afgedaan: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667122, 79], "target": "Te weinig illusiestenen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667154, 203], "target": "Afgedaan: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667154, 394], "target": "Uitgerust: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667166, 134], "target": "BINNENHALEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667166, 151], "target": "ANNULEREN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667167, 29], "target": "TOT LEVEN WEKKEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667169, 29], "target": "GEBRUIKEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667170, 29], "target": "GEBRUIKEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667171, 29], "target": "VASTHOUDEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667175, 29], "target": "GEBRUIKEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667178, 47], "target": "TELEPORTEREN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667179, 47], "target": "TELEPORTEREN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667181, 29], "target": "OPENEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667185, 126], "target": "OPPAKKEN"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667185, 258], "target": "Opdracht niet actief"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667235, 54], "target": "Uitrustingsinventaris vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667235, 95], "target": "Uitrustingsinventaris vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667235, 226], "target": "Inventaris voor verbruiksvoorwerpen vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667235, 354], "target": "Inventaris voor ruilvoorwerpen vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667240, 225], "target": "Te weinig "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667240, 597], "target": "Gekregen: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667248, 157], "target": "Opgepakt: {0}. (+{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 59], "target": "Verbruiksvoorwerp heeft nog afkoeltijd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 107], "target": "Je bent dood"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 144], "target": "Alleen in een veilige zone"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 174], "target": "Hier niet te gebruiken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 209], "target": "Niveau te laag (vereist: niv. {0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667249, 278], "target": "Ongeschikte klasse"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667441, 223], "target": "Gekregen: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667449, 550], "target": "Ontsnapt"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667453, 14], "target": "PvP uitgeschakeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100667453, 87], "target": "PvP ingeschakeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100667458, 150], "target": "PvP is niet beschikbaar in de modus voor één speler"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667458, 179], "target": "PvP is hier niet beschikbaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667458, 209], "target": "Je kunt PvP in de arena niet in- of uitschakelen"}

@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"検索中…"}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"プレイヤーが見つかりませんでした。"}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"空きスロット"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Lv.{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Lv.{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Lv.{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}分"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}秒"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(外見転写可)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(外見転写不可)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"無効なアイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"持ち物に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"保管庫に入れられません"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"保管庫に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"無料"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"パッシブスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"アクションスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"サポートスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"必要ポイント：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"未習得のスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"魂に結びついたスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"パッシブスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"ここでは同調できません"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"…"}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"ホスト"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Short millisecond readout retains its standard unit."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"ページ ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"シングルプレイ"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"ゲームに参加"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"ゲームをホスト (公開)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"ゲームをホスト (フレンド)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"ゲームをホスト (非公開)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"ロビーに接続"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"ファイル {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"キャラクターを作成"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"キャラクターを選択"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"削除するには正しいキャラクター名を入力してください。"}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"ロビー検索をキャンセルしました。"}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"設定を保存しました…"}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"キーを押してください"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"未割り当て"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Frequency unit appended to a numeric display with an existing leading space."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Modifier and equipment name retain the caller's space-delimited order."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"装備を比較 ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"装備を比較 "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Lv.{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"クラス： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> 効果時間：<color=yellow>{0}秒。</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>装備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>装備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>装備時：{0}の状態効果の威力が{1}%上がる。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>装備時：{0}の状態効果が{1}秒長く続く。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>装備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"兜 (防具)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"胴装備 (防具)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"脚装備 (防具)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"マント (防具)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"装飾品 (防具)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"謎の装備"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[不明]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Stock glyphs conceal the unknown equipment details."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"買うまで中身はわからない。"}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} ({1}系武器)"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"変成後の参照能力値：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}ダメージ"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) 基礎ダメージ</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}ダメージ"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"盾 (オフハンド)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"The formatted amount and currency label are joined by one space at this fallback call site."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>(1個あたり{2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"謎のアイテム"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[不明]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"買うまで中身はわからない。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Standalone opening tag for a caller-assembled tooltip."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"体力を{0}回復する。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"マナを{0}回復する。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"スタミナを{0}回復する。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"使うと経験値を{0}獲得する。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Brackets frame the existing item tooltip value."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"消費アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"交換アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"パッシブスキル"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"アクションスキル"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"サポートスキル"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"{0}スキル"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"マナ {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"体力 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"スタミナ {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Keeps the caller's quantity and item name in their existing order."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"即時発動"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"詠唱 {0}秒"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"クールダウン {0}秒"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>被弾すると解除される。</color>"}

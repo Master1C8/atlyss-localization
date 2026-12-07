@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Nv-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"MÁX"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Sin asignar"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"Mayús izq."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"Mayús der."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"Ctrl izq."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"Ctrl der."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Arriba"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Abajo"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Izquierda"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Derecha"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"The displayed key is identified by the same name in Spanish."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"Intro num."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Selección"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Inicio"}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"Palanca izq. (pulsar)"}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"Palanca der. (pulsar)"}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Se agotó el tiempo de conexión."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Tu tiempo aún no termina, criaturita..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Este mundo está roto y necesita tu ayuda."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Te suplico que me prestes tu alma y tu fuerza..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Instancia "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" cargada."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" está vacía. Descargando la instancia."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Recibiste una llave de mazmorra."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Una llave de mazmorra se disipa..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Archivo de personaje eliminado..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Error de perfil ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"). Se usará la partida de respaldo."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Error de perfil ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"). No se encontró una partida de respaldo. Se eliminó el archivo."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Es un nodo de recursos de profesión. Para usarlo necesitas una herramienta consumible que puedes comprar en el comercio."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Efecto recibido: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Efecto reaplicado: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Efecto eliminado: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Activaste una baliza del Portal del Mundo."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>¡Activaste la baliza de "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":"!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Sin habilidad asignada"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"No puedes quitar la habilidad aquí"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Empty action-slot keycap placeholder uses the stock glyph."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Blank shortcut label for this action-slot branch uses the stock glyph."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Unassigned shortcut indicator is the stock dash."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"The action-slot marker is the stock asterisk."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Te damos la bienvenida a ATLYSS (versión: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Usar lágrima (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Fallo"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Roto"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Bloqueo"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"¡Crítico!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Fallo"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Absorción"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Parada"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Inmune"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Bloqueo"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} EXP","retention":"The floating experience indicator uses the approved EXP abbreviation and stock alignment."}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"FPS is the unchanged technical counter label and uses the supplied number."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"Latencia {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"The day and time display joins the two existing variables with one space."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"ACTIVO"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(nv. {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"EXP {0} / {1} ({2}%)","retention":"The experience bar retains the approved EXP and shows current, total and percentage."}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"MÁX"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Zona {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Ellipsis is the waiting placeholder in this party entry."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Sin objeto asignado"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Ya no te quedan"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Empty World Portal selection uses the stock dash."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Entrar a la mazmorra (NV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Entrar a la mazmorra (NV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Entrar a la mazmorra (NV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Transmutar a fuerza (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Transmutar a fuerza (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Transmutar a destreza (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Transmutar a destreza (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Aplicar piedra de flujo (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Transmutar a mente (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Volver a encantar"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Encantar objeto"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Este objeto no tiene encantamiento"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"No se puede encantar"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Este objeto no se puede encantar"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"This enchanter value combines its two supplied fields with a space."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Maintains the stock amount display and the separately supplied label."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"No se puede encantar"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Coloca el objeto que quieras encantar"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"No se puede transmutar el arma"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Te faltan piedras de poder"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Te faltan piedras de agilidad"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Te faltan piedras de flujo"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"¡El daño de tu arma ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":") ahora depende de la fuerza!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"¡El daño de tu arma ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":") ahora depende de la destreza!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"¡El daño de tu arma ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":") ahora depende de la mente!"}

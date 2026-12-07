@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Attack value default."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Tindi ng Kulay ng Iba pa"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Stamina action-slot numeral."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Lobby ng ATLYSS"}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Pending skill point counter placeholder."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Liwanag ng Iba pa"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Mana action-slot numeral."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Malayo"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Player level placeholder for this UI instance."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Mana action-slot numeral for this slot."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Magic power default value."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Available skill point default value."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Default Mana action-slot value for this slot."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Current player level placeholder."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Pang-ibaba"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Buntot"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Available attribute point default value."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Kontrol sa Kamera"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Default Stamina action-slot value."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Stock quest counter with parentheses."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Health action-slot default value."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Water resistance placeholder."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Dexterity default value."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Second Health action-slot default value."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Health count shown in this action slot."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Current Mana placeholder."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Ammo quantity in this action slot."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Numeric physical critical chance default."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Numeric defense default."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Pending stat point notice placeholder."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Ammo quantity default for this slot."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Fire resistance placeholder."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Default ammo quantity for this action slot."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Numeric movement speed default."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Numeric current Mana default."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Magic defense default value."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Numeric maximum Mana default."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Numeric maximum Stamina default."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Earth resistance placeholder."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Strength attribute default."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Stamina HUD default value."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Party quest count with its stock parentheses."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Mind attribute default."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Experience counter default."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Default action-slot ammo quantity."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Numeric maximum Health placeholder."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral marking the second loadout."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Stock Stamina action-slot count."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Stock Stamina count for this action slot."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Numeric current Health placeholder."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Stock Health action-slot count."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Stamina count in this action slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Current Health HUD default."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Target level placeholder."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Player level placeholder in this subview."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Mana count in this action slot."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Console ng Host"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Numeric test dungeon key counter."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Numeric level default in this counter."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Numeric player level placeholder in this view."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Numeric evasion default."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Shadow resistance placeholder."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Mana action-slot default for this instance."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Roman numeral for the alternate loadout."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Itago ang Panel ng Abiso sa mga Punto ng Kasanayan"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Player level placeholder on this instance."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Malayo"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Malayo"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Party quest count including stock parentheses."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Numeric range default."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Tindi ng Kulay ng Iba pa"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Menu ng mga Tab"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Menu ng mga Tab"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Kanselahin"}

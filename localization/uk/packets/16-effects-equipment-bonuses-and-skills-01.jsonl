@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Відкриває й посилює заряджені атаки та атаки в стрибку зі зброєю від спритності.</color>\n\nЗаряджена атака: $CHARGEATKINPUT.\n\nТакож збільшує шкоду зброї від спритності на <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Відкриває заряджені атаки зі зброєю від розуму.</color>\n\nЗаряджена атака: $CHARGEATKINPUT.\n\nТакож збільшує шкоду зброї від розуму на <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Відкриває й посилює заряджені атаки та атаки в стрибку зі зброєю від сили.</color>\n\nЗаряджена атака: $CHARGEATKINPUT.\n\nТакож збільшує шкоду зброї від сили на <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"До чотирьох разів уражає цілі просто перед тобою та завдає по $DMG шкоди за удар. Від цієї атаки не можна ухилитися."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Провокує цілі навколо, доводячи загрозу до максимуму та знижуючи їхній захист."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Вистрілює кількома снарядами віялом і двічі завдає\nпо $DMG шкоди."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Робить прицільний постріл навиліт і завдає $DMG шкоди. Від цієї атаки не можна ухилитися."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Випускає водночас три заряди, що завдають $DMG шкоди вогнем. Перші два летять уперед, а третій кружляє навколо тебе."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Випускає кілька крижаних голок, кожна з яких завдає $DMG шкоди водою. Накладає магічне сповільнення на цілі."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Підіймає з поверхні ряд із дев’яти шпилів. Кожен завдає $DMG шкоди землею. Влучання може спричинити кровотечу."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Створює перед тобою три стовпи крижаної води. Кожен завдає $DMG шкоди водою."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Посилає вперед гліф вітру, який сильно відкидає уражені цілі. Завдає $DMG шкоди природою."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Викликає величезний валун і кидає його на землю, відкидаючи цілі. Завдає $DMG шкоди землею."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Миттєво відновлює тобі й союзникам поблизу по $DMG здоров’я."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Відновлює <color=yellow>50</color> мани коштом здоров’я."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Миттєво відновлює всю витривалість коштом мани."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Не дає атакам сильно відкинути воїна, якщо їхній рівень не перевищує рівня воїна більш ніж на два. <color=yellow>Не діє проти пасток і небезпек довкілля.</color>\n\nЗменшує витрати витривалості на блокування атак на <color=yellow>50%</color>.\n\nТакож дає <color=yellow>45%</color> шансу взагалі не витратити витривалість за успішного блоку."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Воїн кидається вперед і завдає найближчим цілям важкого удару по $DMG шкоди кожній. \n\nУтримуй $DASHINPUT, доки атака повністю зарядиться, тоді відпусти. <color=yellow>Не можна заряджати під час блокування, атаки чи застосування інших умінь.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Дає воїну змогу повернути цілі шкоду від її ближньої атаки, якщо вдалося її парирувати.\n\nТакож подовжує вікно парирування та час, на який парирування виводить ціль із рівноваги, на <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Завдає $DMG шкоди цілям поблизу та спричиняє кровотечу."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Воїн кидає зброю, наче бумеранг. Поки вона торкається цілі, та раз по раз зазнає по $DMG шкоди."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Завдає найближчим цілям смертельного удару на $DMG шкоди. Цілі <color=yellow>з 30% здоров’я або менше</color> гинуть миттєво, якщо вони не елітні. \n\nТакож воїн відновлює здоров’я в обсязі <color=yellow>15%</color> завданої шкоди."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Воїна й союзників поблизу охоплює лють, яка <color=lime>тимчасово підвищує всі показники потужності.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Завдає найближчим цілям $DMG шкоди й приголомшує їх."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Ударяє об землю та здіймає ударну хвилю, що завдає цілям $DMG шкоди."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Тупає по землі, завдаючи цілям поблизу $DMG шкоди."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Дарує паладину витонченість і ясний ритм думки, підвищуючи магічну потужність і магічний захист на <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Створює під паладином святу криницю, що періодично завдає цілям поруч по $DMG шкоди та відновлює стільки ж здоров’я паладину й союзникам поруч. Створює велику загрозу."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Накладає на паладина святу печать. Наступна ближня атака завдасть найближчим цілям ще $DMG шкоди."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Дозволяє швидко телепортуватися з однієї точки в іншу. Для цього двічі швидко натисни $DASHINPUT."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Прискорює відновлення мани на <color=yellow>36%</color> і підвищує її максимум на <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Створює осередок вибухової магії, що завдає ураженим цілям $DMG шкоди."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Випускає магічний снаряд, який вибухає при зіткненні й завдає до чотирьох потужних ударів по $DMG шкоди кожен."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Викликає магічний пазур ближньої дії, що двічі розтинає цілі, завдаючи щоразу по $DMG шкоди."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Випускає магічний спис ближньої дії, який пробиває цілі, завдає $DMG шкоди й сковує ворогів поруч."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Наділяє тебе й союзників поблизу містичним даром."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Випускає навколо тебе кільце магічної енергії, що завдає $DMG шкоди й відкидає уражені цілі."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Огортає тебе магічним щитом, який поглинає шкоду."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Відновлює тобі й дружнім цілям поруч по $DMG здоров’я."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Створює хмару тіньової магії, що вибухає й завдає $DMG шкоди тінню. Уражені цілі сліпнуть, і їхня точність знижується."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Лякає всіх неелітних ворогів у радіусі дії. Вони ненадовго розбігаються хто куди."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Прискорює застосування й відновлення вмінь для тебе й союзників поблизу."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Якийсь час обрушує з неба крижані уламки, що заморожують цілі в зоні дії та завдають їм $DMG шкоди водою."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Випускає вогонь широким конусом, завдаючи $DMG шкоди вогнем і підпалюючи всі уражені цілі."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Створює гліф, що здіймає вихор тіньової магії. Цілі в радіусі дії зазнають до трьох ударів по $DMG шкоди тінню."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Прикликає бойового фамільяра, який іде за магусом і атакує ті самі цілі, завдаючи магічної шкоди в межах $DMG. <color=yellow>\n\nПоки фамільяр у світі, максимальний запас мани зменшується на вартість прикликання.</color> Повторне застосування відпускає фамільяра."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Благословляє тебе й союзників поблизу, підвищуючи надбавку до досвіду на 5%, а також опір святості й бонус до зцілення."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Ставить на тебе й союзників поруч заслін зі світла, який карає тих, хто вас уражає."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Випускає святий промінь. Він зцілює союзників на своєму шляху й раз по раз завдає ураженим цілям по $DMG шкоди святістю."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Знімає негативні стани з тебе й союзників навколо."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Накладає на цілі навколо святу бомбу зі сповільненою дією. Вона завдає $DMG шкоди святістю й знижує їхній опір святості."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Створює святий гліф, що негайно відновлює тобі й союзникам навколо по $DMG здоров’я та продовжує зцілювати з часом."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Воскрешає всіх полеглих союзників у великому радіусі, повністю відновлюючи їхнє здоров’я."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Накладає на тебе й союзників поруч оберіг, що підвищує опір тіні й магічний захист."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Дозволяє <color=yellow>робити потрійний стрибок, стрибати з ривком і відскакувати.</color>\n\nДвічі натисни $DASHINPUT для стрибка з ривком. Утримуй, щоб відскочити."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Дає <color=yellow>15%</color> надбавки до ухилення й підвищує початкову швидкість руху та швидкість ривка."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Ставить вибухову пастку. Вона спрацьовує, коли ціль наближається, і завдає $DMG шкоди."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Ставить пастку навколо тебе, яка раз по раз завдає цілям у радіусі дії по $DMG шкоди."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Наділяє тебе й союзників поблизу даром, що додає бадьорості й спритності."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Уражає цілі поруч, завдаючи $DMG шкоди й отруюючи їх."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Огортає тебе імлою, яка ненадовго приховує тебе від очей і зцілює, поки ти поза полем зору."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Грабує цілі поруч, завдаючи $DMG шкоди. Уражені вороги приголомшені й кидають гроші. З уже пограбованих ворогів гроші вдруге не випадають."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Вистрілює отруєним снарядом, який завдає $DMG шкоди й отруює ціль."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Випускає снаряд у повітря, і його уламки засипають ділянку під ним. \n\nЦілі в зоні дії раз по раз зазнають по $DMG шкоди."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Накладає дар «Вільне застосування». Наступне вміння, на яке діє цей дар, спрацює миттєво, без витрат мани, здоров’я чи витривалості. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Накладає посилення, яке дає наступній атаці 100% шансу критичного удару."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Підвищує швидкість руху та ухилення."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Повертає тебе до Святилища й відкриває портал назад до місця, звідки застосовано вміння. <color=lime>Діє лише за межами Святилища.</color>\n\nДля повернення натисни $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Накладає ефект поступового відновлення здоров’я."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Повертає до життя полеглого союзника."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Кидає камінь, завдає $DMG шкоди та створює велику загрозу."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Випускає снаряд, який насилає на уражену ціль химерних п’явок. Вони завдають шкоди й тим самим зцілюють тебе."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Накладає дар, що захищає від відкидання й автоматично парирує атаки, які можна парирувати."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Прудкість"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Підвищує ухилення на $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Посилення"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Підвищує захист на $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Відновлення"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Відновлює $BASEPOWER здоров’я $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Мудрість"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Підвищує магічний захист на $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Навроки"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Знижує всі показники потужності на $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Горіння"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH шкоди вогнем $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Холод"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Зменшує швидкість руху на $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Крихкість"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Знижує захист на $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Рвана рана"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER шкоди від кровотечі $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Отрута"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH шкоди природою $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Фізична"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Магічна"}

@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Suche läuft..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Keine Personen gefunden."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Leerer Platz"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Lv-{0} {1} {2}","retention":"'Lv-{0} {1} {2}' is also the German UI label or stock identifier for <Update>g__Handle_FilledSlotDisplay|11_1 at Assembly-CSharp.dll:100665925."}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Lv-{0} {1} {2}","retention":"'Lv-{0} {1} {2}' is also the German UI label or stock identifier for <Update>g__Handle_FilledSlotDisplay|11_1 at Assembly-CSharp.dll:100665925."}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Lv-{0} {1} {2}","retention":"'Lv-{0} {1} {2}' is also the German UI label or stock identifier for <Update>g__Handle_FilledSlotDisplay|11_1 at Assembly-CSharp.dll:100665925."}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}m","retention":"'{0}m' is also the German UI label or stock identifier for Handle_ConditionData at Assembly-CSharp.dll:100665927."}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}s","retention":"'{0}s' is also the German UI label or stock identifier for Handle_ConditionData at Assembly-CSharp.dll:100665927."}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Transmogrifizierbar)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Nicht transmogrifizierbar)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Ungültiger Gegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Inventar voll"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Einlagern nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Lager voll"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"GRATIS"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Passive Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Aktive Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Unterstützungsfertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Punktekosten: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Fertigkeit nicht erlernt"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Seelengebundene Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Passive Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Abstimmen hier nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"'{0} <color=yellow>(lv-{1})</color>' is also the German UI label or stock identifier for Handle_WhoDataEntry at Assembly-CSharp.dll:100666001."}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"'{0} <color=yellow>(lv-{1})</color>' is also the German UI label or stock identifier for Handle_WhoDataEntry at Assembly-CSharp.dll:100666001."}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Preserve the numeric or symbol display value '...' for Handle_WhoDataEntry at Assembly-CSharp.dll:100666001."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Host","retention":"'Host' is also the German UI label or stock identifier for Handle_WhoDataEntry at Assembly-CSharp.dll:100666001."}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"'{0}ms' is also the German UI label or stock identifier for Handle_WhoDataEntry at Assembly-CSharp.dll:100666001."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Seite ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Einzelspieler"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Spiel beitreten"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Spiel hosten (öffentlich)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Spiel hosten (Freunde)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Spiel hosten (privat)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Lobbyverbindung"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"Datei {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Figur erstellen"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Figur auswählen"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Gib zum Löschen den exakten Namen der Figur ein."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Lobbysuche abgebrochen."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Einstellungsprofil gespeichert..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Drücke eine Taste"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Nicht belegt"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"' Hz' is also the German UI label or stock identifier for <Start>g__Init_ResolutionCache|140_5 at Assembly-CSharp.dll:100666219."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"'{0} {1}' is also the German UI label or stock identifier for Update at Assembly-CSharp.dll:100666230."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Ausrüstung vergleichen ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Ausrüstung vergleichen "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Lv-{0}","retention":"'Lv-{0}' is also the German UI label or stock identifier for Apply_EquipStats at Assembly-CSharp.dll:100666231."}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Klasse: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Hält <color=yellow>{0} Sek.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>Beim Ausrüsten: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>Beim Ausrüsten: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>Beim Ausrüsten: Stärke des Zustands {0} um {1}% erhöht.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>Beim Ausrüsten: Dauer des Zustands {0} um {1} Sek. verlängert.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>Beim Ausrüsten: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Helm (Rüstung)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Brustschutz (Rüstung)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Beinkleid (Rüstung)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Umhang (Rüstung)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Schmuck (Rüstung)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Geheime Ausrüstung"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Unbekannt]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"'???' is also the German UI label or stock identifier for <Apply_EquipStats>g__Display_GambleEquipTooltip|87_0 at Assembly-CSharp.dll:100666233."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Was das ist, erfährst du erst nach dem Kauf."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} (Waffe: {1})"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Schadensskalierung: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}Schaden"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Grundschaden</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}Schaden"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Schild (Nebenhand)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"'{0} {1}' is also the German UI label or stock identifier for Apply_ItemStats at Assembly-CSharp.dll:100666240."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} pro Stück)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Geheimer Gegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Unbekannt]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Was das ist, erfährst du erst nach dem Kauf."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"'<color=lime>' is also the German UI label or stock identifier for Apply_ItemStats at Assembly-CSharp.dll:100666240."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"Stellt {0} Leben wieder her."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"Stellt {0} Mana wieder her."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"Stellt {0} Ausdauer wieder her."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Gewährt bei Verwendung {0} EP."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"'[{0}]' is also the German UI label or stock identifier for Apply_ItemStats at Assembly-CSharp.dll:100666240."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Verbrauchsgegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Tauschgegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Passive Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Aktive Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Unterstützungsfertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Fertigkeit ({0})"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} Mana","retention":"'{0} Mana' is also the German UI label or stock identifier for Apply_SkillStats at Assembly-CSharp.dll:100666244."}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} Leben"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} Ausdauer"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"'{0} {1}' is also the German UI label or stock identifier for Apply_SkillStats at Assembly-CSharp.dll:100666244."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Sofort wirkbar"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"{0} Sek. Zauberzeit"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"{0} Sek. Abklingzeit"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>Endet bei einem Treffer.</color>"}

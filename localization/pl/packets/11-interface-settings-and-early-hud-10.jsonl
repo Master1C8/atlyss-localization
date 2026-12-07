@@ -1,0 +1,96 @@
+{"id":["asset","resources.assets",98029,["m_Text"]],"target":"Tryb ruchu bokiem / celowania"}
+{"id":["asset","resources.assets",98122,["m_text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",98179,["m_Text"]],"target":"Ukryj powiadomienie o punktach atrybutów"}
+{"id":["asset","resources.assets",98187,["m_Text"]],"target":"12","retention":"Exact sample for the action slot's stamina cost."}
+{"id":["asset","resources.assets",98194,["m_Text"]],"target":"Zakładka umiejętności"}
+{"id":["asset","resources.assets",98196,["m_Text"]],"target":"99","retention":"Exact current player level preview in this prefab."}
+{"id":["asset","resources.assets",98206,["m_Text"]],"target":"Zasięg renderowania"}
+{"id":["asset","resources.assets",98207,["m_Text"]],"target":"Zasięg renderowania"}
+{"id":["asset","resources.assets",98230,["m_Text"]],"target":"Dół"}
+{"id":["asset","resources.assets",98248,["m_Text"]],"target":"2.8","retention":"Preserves the displayed numeric value and decimal notation."}
+{"id":["asset","resources.assets",98249,["m_Text"]],"target":"2.8","retention":"Second slider preview retains the same numerical value and separator."}
+{"id":["asset","resources.assets",98267,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98268,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98273,["m_Text"]],"target":"Wyłącz bieliznę"}
+{"id":["asset","resources.assets",98298,["m_Text"]],"target":"Zmień położenie kamery\nNamierz cel (naciśnij)"}
+{"id":["asset","resources.assets",98302,["m_Text"]],"target":"Ruch bokiem przy dobytej broni"}
+{"id":["asset","resources.assets",98303,["m_Text"]],"target":"Ruch bokiem przy dobytej broni"}
+{"id":["asset","resources.assets",98304,["m_Text"]],"target":"Ukryj ikony przy liczbach"}
+{"id":["asset","resources.assets",98305,["m_Text"]],"target":"Ukryj ikony przy liczbach"}
+{"id":["asset","resources.assets",98352,["m_Text"]],"target":"99","retention":"Stock numeric preview of current health on the HUD."}
+{"id":["asset","resources.assets",98353,["m_Text"]],"target":"Zmień"}
+{"id":["asset","resources.assets",98374,["m_Text"]],"target":"Zmień zestaw"}
+{"id":["asset","resources.assets",98385,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",98398,["m_Text"]],"target":"Szybkie pola przedmiotów użytkowych"}
+{"id":["asset","resources.assets",98456,["m_Text"]],"target":"Usiądź"}
+{"id":["asset","resources.assets",98457,["m_Text"]],"target":"Usiądź"}
+{"id":["asset","resources.assets",98463,["m_Text"]],"target":"Ruch bokiem"}
+{"id":["asset","resources.assets",98476,["m_Text"]],"target":"Włącz PvP, gdy jest dostępne"}
+{"id":["asset","resources.assets",98477,["m_Text"]],"target":"Włącz PvP, gdy jest dostępne"}
+{"id":["asset","resources.assets",98572,["m_Text"]],"target":"Jasność"}
+{"id":["asset","resources.assets",98576,["m_Text"]],"target":"12","retention":"Keeps this action slot's preview health cost."}
+{"id":["asset","resources.assets",98585,["m_Text"]],"target":"(0)","retention":"This prefab shows the original party quest count sample."}
+{"id":["asset","resources.assets",98601,["m_Text"]],"target":"(0)","retention":"Other party quest count prefab retains its separate exact sample."}
+{"id":["asset","resources.assets",98613,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98614,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98619,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",98657,["m_Text"]],"target":"Przełącz PvP"}
+{"id":["asset","resources.assets",98658,["m_Text"]],"target":"Przełącz PvP"}
+{"id":["asset","resources.assets",98664,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98671,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",98672,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",98692,["m_Text"]],"target":"0","retention":"Preserves available attribute points sample in this panel."}
+{"id":["asset","resources.assets",98783,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98784,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",98791,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",98796,["m_Text"]],"target":"Zakładka przedmiotów"}
+{"id":["asset","resources.assets",98815,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",98872,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",98904,["m_Text"]],"target":"Otwórz czat"}
+{"id":["asset","resources.assets",98949,["m_Text"]],"target":"12","retention":"Retains the numeric stamina cost in this action slot."}
+{"id":["asset","resources.assets",98953,["m_Text"]],"target":"Odwróć oś Y kamery"}
+{"id":["asset","resources.assets",98995,["m_Text"]],"target":"Wycisz grę"}
+{"id":["asset","resources.assets",98996,["m_Text"]],"target":"Wycisz grę"}
+{"id":["asset","resources.assets",99014,["m_Text"]],"target":"Wygaszaj tekst czatu"}
+{"id":["asset","resources.assets",99033,["m_Text"]],"target":"0","retention":"Keeps exact numeric preview of maximum health."}
+{"id":["asset","resources.assets",99094,["m_Text"]],"target":"Wyłącz efekt rozrywania potworów na kawałki"}
+{"id":["asset","resources.assets",99097,["m_Text"]],"target":"Synchronizacja pionowa"}
+{"id":["asset","resources.assets",99130,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",99162,["m_Text"]],"target":"5","retention":"Camera smoothing retains the displayed stock sample."}
+{"id":["asset","resources.assets",99241,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",99283,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",99317,["m_Text"]],"target":"0","retention":"Keeps the numeric strength preview in this statistics panel."}
+{"id":["asset","resources.assets",99320,["m_Text"]],"target":"Jasność"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",0,"m_Text"]],"target":"Wyłączone"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",1,"m_Text"]],"target":"Wielopróbkowanie 2x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",2,"m_Text"]],"target":"Wielopróbkowanie 4x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",3,"m_Text"]],"target":"Wielopróbkowanie 8x"}
+{"id":["asset","resources.assets",99351,["m_Text"]],"target":"Ukryj licznik graczy w instancji"}
+{"id":["asset","resources.assets",99352,["m_Text"]],"target":"Ukryj licznik graczy w instancji"}
+{"id":["asset","resources.assets",99359,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",99360,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",99438,["m_Text"]],"target":"12","retention":"Exact stamina cost preview for this separate action slot."}
+{"id":["asset","resources.assets",99469,["m_Text"]],"target":"Sterowanie kamerą"}
+{"id":["asset","resources.assets",99477,["m_Text"]],"target":"Szybkie pole 4"}
+{"id":["asset","resources.assets",99502,["m_Text"]],"target":"(0)","retention":"Party quest count preview preserves both digits and punctuation."}
+{"id":["asset","resources.assets",99532,["m_Text"]],"target":"Czynność"}
+{"id":["asset","resources.assets",99533,["m_Text"]],"target":"Czynność"}
+{"id":["asset","resources.assets",99566,["m_Text"]],"target":"Ruch bokiem przy używaniu zdolności ofensywnych"}
+{"id":["asset","resources.assets",99567,["m_Text"]],"target":"Ruch bokiem przy używaniu zdolności ofensywnych"}
+{"id":["asset","resources.assets",99578,["m_Text"]],"target":"Szybkie pole 3"}
+{"id":["asset","resources.assets",99585,["m_Text"]],"target":"(0)","retention":"Retains the stock parentheses and count at this tracker binding."}
+{"id":["asset","resources.assets",99609,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",99625,["m_Text"]],"target":"Dół"}
+{"id":["asset","resources.assets",99673,["m_Text"]],"target":"12","retention":"This action slot keeps the exact numerical health cost sample."}
+{"id":["asset","resources.assets",99690,["m_Text"]],"target":"Ustawienia gry sieciowej"}
+{"id":["asset","resources.assets",99691,["m_Text"]],"target":"Ustawienia gry sieciowej"}
+{"id":["asset","resources.assets",99721,["m_Text"]],"target":"99","retention":"Preserves exact numeric water resistance preview."}
+{"id":["asset","resources.assets",99791,["m_Text"]],"target":"Przywróć domyślne klawisze"}
+{"id":["asset","resources.assets",99792,["m_Text"]],"target":"Przywróć domyślne klawisze"}
+{"id":["asset","resources.assets",99872,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",99876,["m_Text"]],"target":"Kanały dźwięku"}
+{"id":["asset","resources.assets",99877,["m_Text"]],"target":"Kanały dźwięku"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",0,"m_Text"]],"target":"Dwuliniowe (gładkie)"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",1,"m_Text"]],"target":"Najbliższy sąsiad (ostre piksele)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",0,"m_Text"]],"target":"Dwuliniowe (gładkie)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",1,"m_Text"]],"target":"Najbliższy sąsiad (ostre piksele)"}

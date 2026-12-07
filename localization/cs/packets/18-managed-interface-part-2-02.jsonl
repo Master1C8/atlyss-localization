@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Toto barvivo už používáš"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Lze použít jen v bezpečné zóně"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Vyžaduje povolání – "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Už máš zvolenou specializaci"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Nelze nasadit – nízká úroveň"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Nelze nasadit – jiné povolání"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Právě probíhá jiná akce"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Zdroj surovin pro profesi "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" musí být v dosahu."}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Jsi pod vodou"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Vyžaduje úroveň {0} v profesi {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Zdroj surovin je vyčerpaný"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Tuto dovednost už umíš"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Tuto dovednost už umíš"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Zdraví je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Mana je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Výdrž je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Zdraví i mana jsou na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Už máš nejvyšší úroveň"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Už působí silnější stav"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Zatím nemáš rozdělené žádné body dovedností"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Zatím nemáš rozdělené žádné body vlastností"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Ukončeno hostování: "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Spojení ukončeno."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" – místnost je připravena ke hře!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Kanál #Globální je vypnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Kanál #Globální je zapnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Kanál #Družina je vypnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Kanál #Družina je zapnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Kanál #Oblast je vypnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Kanál #Oblast je zapnutý.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Vítej v ATLYSS (verze: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Globální chat je vypnutý."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Chat družiny je vypnutý."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Chat oblasti je vypnutý."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Napiš zprávu... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#Globální chat... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#Družina... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#Oblast... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Odpojeno připojení s ID {0} – chybí klíč verze."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Odpojeno připojení s ID {0} – platí zákaz připojení."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Odpojeno připojení s ID {0} – nesprávné heslo."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' není platný příkaz."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Neplatný argument."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Příkazy: \n/shutdown - vypne server. Číslem zadáš délku odpočtu. (např. /shutdown 5)\n/cancelsd - zruší právě běžící odpočet do vypnutí serveru. Odpočet musí běžet.\n/starthost - spustí server. Server musí být vypnutý.\n/kick - odpojí klienta. Jako argument zadej číselné ID připojení. (např. /kick 2)\n/ban - odpojí klienta stejně jako /kick a zakáže připojení z jeho adresy. (např. /ban 2)\n/clearbanlist - vymaže seznam zákazů připojení uložený v nastavení hostitele.\n/clients - vypíše připojené klienty a jejich ID připojení.\n/maplist - vypíše všechny instance map načtené na serveru.\n/clear - vymaže výpis konzole."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Vypínání serveru už probíhá."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Server se právě nevypíná."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Server už běží."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Nejsou připojeni žádní klienti."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Hostitele nelze odpojit!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"ID připojení {0} neexistuje."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Nejsou připojeni žádní klienti."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Hostiteli nelze zakázat připojení!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"ID připojení {0} neexistuje."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Seznam zákazů připojení je prázdný."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Nejsou připojeni žádní klienti."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Počet připojených klientů: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Žádné instance map nejsou načtené."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Počet instancí map: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Seznam zákazů připojení byl vymazán."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Připojení s ID {0} bylo zakázáno."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Vykázáno ze serveru (ID připojení: {0})."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Vzor: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Připojuje se"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Totéž technické označení identifikátoru jako v záznamu konzole se dvěma dynamickými poli."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Hostitele nelze odpojit!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Hostiteli nelze zakázat připojení!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Heslo: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Bez hesla"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Místnost pro přátele (jen na pozvání)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Místnost Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Port: {0} (TCP)","retention":"Stejný český technický termín a značka protokolu TCP."}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Připojení: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Místnost Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") je připravena..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Seznam příkazů konzole zobrazíš příkazem '/help'."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Zprávy serveru nesmí obsahovat '<' ani '>'."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Místnost bez názvu"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Hráči: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Odezva: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Místnost byla skryta. Obnovuje se seznam..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Seznam skrytých místností byl vymazán..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Skryté místnosti: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam není připravený."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Hostit místnost"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Veřejná místnost se zobrazí v seznamu a může se připojit kdokoli."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Do místnosti pro přátele se lze připojit na pozvání nebo přes seznam přátel ve službě Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Do soukromé místnosti se lze připojit jen na pozvání hostitele."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam není připravený."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Hledá se..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Zadej heslo"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Místnost je plná"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"S heslem"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Připojit se (přátelé)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Jiná verze"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Neplatná"}

@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 105296, ["m_Text"]], "target": "2", "retention": "Numeric default for the target's magic defense."}
+{"id": ["asset", "resources.assets", 105306, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "resources.assets", 105309, ["m_Text"]], "target": "- 受けられるクエストがありません -"}
+{"id": ["asset", "resources.assets", 105310, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the equipment bag."}
+{"id": ["asset", "resources.assets", 105363, ["m_Text"]], "target": "目標アイテム："}
+{"id": ["asset", "resources.assets", 105369, ["m_Text"]], "target": "操作ガイド"}
+{"id": ["asset", "resources.assets", 105383, ["m_Text"]], "target": "クエスト目標一覧"}
+{"id": ["asset", "resources.assets", 105390, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 105405, ["m_Text"]], "target": "装備の説明"}
+{"id": ["asset", "resources.assets", 105413, ["m_Text"]], "target": "精神"}
+{"id": ["asset", "resources.assets", 105417, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 105448, ["m_Text"]], "target": "112025.aX", "retention": "Stock version string sample with its suffix."}
+{"id": ["asset", "resources.assets", 105451, ["m_Text"]], "target": "選択肢"}
+{"id": ["asset", "resources.assets", 105454, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this action slot."}
+{"id": ["asset", "resources.assets", 105497, ["m_Text"]], "target": "攻撃威力"}
+{"id": ["asset", "resources.assets", 105506, ["m_Text"]], "target": "公開"}
+{"id": ["asset", "resources.assets", 105515, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for magic defense."}
+{"id": ["asset", "resources.assets", 105518, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 105522, ["m_text"]], "target": "ヴィヴィアン"}
+{"id": ["asset", "resources.assets", 105526, ["m_Text"]], "target": "本日のメッセージ"}
+{"id": ["asset", "resources.assets", 105548, ["m_Text"]], "target": "ポイントをリセット"}
+{"id": ["asset", "resources.assets", 105568, ["m_Text"]], "target": "近く"}
+{"id": ["asset", "resources.assets", 105575, ["m_Text"]], "target": "ロビー検索"}
+{"id": ["asset", "resources.assets", 105593, ["m_Options", "m_Options", 0, "m_Text"]], "target": "近く"}
+{"id": ["asset", "resources.assets", 105593, ["m_Options", "m_Options", 2, "m_Text"]], "target": "全世界"}
+{"id": ["asset", "resources.assets", 105596, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 105603, ["m_Text"]], "target": "次のレベルまでの経験値"}
+{"id": ["asset", "resources.assets", 105626, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "resources.assets", 105629, ["m_Text"]], "target": "外見を変更"}
+{"id": ["asset", "resources.assets", 105666, ["m_Text"]], "target": "ガイア"}
+{"id": ["asset", "resources.assets", 105685, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 105697, ["m_Text"]], "target": "ミュート"}
+{"id": ["asset", "resources.assets", 105700, ["m_Text"]], "target": "- 受けられるクエストがありません -"}
+{"id": ["asset", "resources.assets", 105728, ["m_Text"]], "target": "目標アイテム："}
+{"id": ["asset", "resources.assets", 105769, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this separate action slot."}
+{"id": ["asset", "resources.assets", 105817, ["m_Text"]], "target": "承諾"}
+{"id": ["asset", "resources.assets", 105830, ["m_Text"]], "target": "剛力の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 105833, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 105845, ["m_Text"]], "target": "@Globalname", "retention": "Sample of a global name identifier with its @ prefix."}
+{"id": ["asset", "resources.assets", 105847, ["m_Text"]], "target": "マップのインスタンス名"}
+{"id": ["asset", "resources.assets", 105854, ["m_Text"]], "target": "確定"}
+{"id": ["asset", "resources.assets", 105860, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 105874, ["m_Text"]], "target": "ダメージの参照能力値：筋力"}
+{"id": ["asset", "resources.assets", 105875, ["m_Text"]], "target": "高さ"}
+{"id": ["asset", "resources.assets", 105890, ["m_Text"]], "target": "2", "retention": "Numeric sample for this item-quantity display."}
+{"id": ["asset", "resources.assets", 105902, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 105911, ["m_Text"]], "target": "キャラクターの種族"}
+{"id": ["asset", "resources.assets", 105970, ["m_Text"]], "target": "XXXXさんからパーティーへの招待が届きました。"}
+{"id": ["asset", "resources.assets", 105985, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 105988, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum stamina."}
+{"id": ["asset", "resources.assets", 105991, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum health."}
+{"id": ["asset", "resources.assets", 106022, ["m_Text"]], "target": "次へ >>"}
+{"id": ["asset", "resources.assets", 106041, ["m_Text"]], "target": "スキル"}
+{"id": ["asset", "resources.assets", 106058, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "resources.assets", 106075, ["m_Text"]], "target": "キャラクター作成"}
+{"id": ["asset", "resources.assets", 106093, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 106100, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 106108, ["m_Text"]], "target": "アイテム名"}
+{"id": ["asset", "resources.assets", 106115, ["m_Text"]], "target": "パーティー参加中"}
+{"id": ["asset", "resources.assets", 106172, ["m_text"]], "target": "チャットテキスト"}
+{"id": ["asset", "resources.assets", 106180, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 106185, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 106194, ["m_Text"]], "target": "装備を比較 [F]"}
+{"id": ["asset", "resources.assets", 106207, ["m_Text"]], "target": "染色"}
+{"id": ["asset", "resources.assets", 106214, ["m_Text"]], "target": "K", "retention": "Default key shown for the skill point action."}
+{"id": ["asset", "resources.assets", 106219, ["m_Text"]], "target": "了解"}
+{"id": ["asset", "resources.assets", 106227, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for fire resistance."}
+{"id": ["asset", "resources.assets", 106234, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "resources.assets", 106262, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 106307, ["m_Text"]], "target": "インスタンス [instanceID]"}
+{"id": ["asset", "resources.assets", 106323, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 106324, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "resources.assets", 106326, ["m_text"]], "target": "クレイグ"}
+{"id": ["asset", "resources.assets", 106340, ["m_Text"]], "target": "アイテム保管庫"}
+{"id": ["asset", "resources.assets", 106381, ["m_Text"]], "target": "オンラインプレイの注意事項"}
+{"id": ["asset", "resources.assets", 106393, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 106394, ["m_Text"]], "target": "敏捷の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 106427, ["m_Text"]], "target": "配信モード（チャットを無効化）"}
+{"id": ["asset", "resources.assets", 106434, ["m_Text"]], "target": "キャラクター選択"}
+{"id": ["asset", "resources.assets", 106496, ["m_Text"]], "target": "マップインスタンス"}
+{"id": ["asset", "resources.assets", 106504, ["m_Text"]], "target": "外す"}
+{"id": ["asset", "resources.assets", 106522, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 106525, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 106537, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 106550, ["m_Text"]], "target": "F1", "retention": "Default key for the first quick item slot."}
+{"id": ["asset", "resources.assets", 106556, ["m_Text"]], "target": "IV", "retention": "Roman numeral in the fourth rank marker image."}
+{"id": ["asset", "resources.assets", 106601, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 106604, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for evasion."}
+{"id": ["asset", "resources.assets", 106611, ["m_Text"]], "target": "体を左右反転"}
+{"id": ["asset", "resources.assets", 106620, ["m_Text"]], "target": "声の高さ"}
+{"id": ["asset", "resources.assets", 106627, ["m_Text"]], "target": "*設定メニューでも変更できます。\n*確定すると、この案内は再表示されません。"}
+{"id": ["asset", "resources.assets", 106640, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "resources.assets", 106661, ["m_Text"]], "target": "現在の付呪：???"}
+{"id": ["asset", "resources.assets", 106673, ["m_Text"]], "target": "0 FPS\n通信遅延 0"}
+{"id": ["asset", "resources.assets", 106706, ["m_Text"]], "target": "筋力"}

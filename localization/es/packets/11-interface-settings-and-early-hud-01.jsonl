@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Lejos"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Menú de pestañas"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Ajustes de etiquetas de nombre"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Confirmar / Saltar"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Saltar"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Atacar (mantener)\nSelección de interfaz +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Cambiar configuración\nRanura de habilidad"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Muy cerca"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Cerca"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Lejos"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Muy lejos"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Restablecer cámara"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Activar / Desactivar"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Acceso rápido 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Pestaña Misiones"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Ajustes de pantalla"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Ajustes de la interfaz de juego"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Posición Y de la cámara"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Mantener activo el atajo de desconexión (Ctrl + F12) durante la partida"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Ocultar minimapa"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Ajustes de sonido"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Modo de pantalla"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Bloquear"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Resolución de pantalla"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Numeric preset displayed by the horizontal camera counter."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Numeric preset displayed by the field-of-view counter."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Detectar stick analógico"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Alejar la cámara\nAcceso rápido a objeto"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Sonido"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Ocultar aviso de puntos de habilidad"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Filtrado de texturas"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Ranura de habilidad 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Impulso"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Numeric preset displayed by the camera smoothing counter."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Ajustes de controles"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Ajustes del cuadro de chat"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Ranura de habilidad 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Bloquear (mantener)\nSelección de interfaz -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Desactivado"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"Multimuestreo 2x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"Multimuestreo 4x"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"Multimuestreo 8x"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Ranura de habilidad 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Mantener tecla de desplazamiento lateral"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Ocultar contador de latencia <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Tipo de control"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Numeric preset displayed by the vertical camera counter."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interactuar\nRanura de habilidad"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Movimiento\nEnvainar arma (pulsar)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Posprocesado"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Sensibilidad de la cámara"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Activar el sombreador Bitcrush"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Desactivar el brillo de encantamiento"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Restablecer"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Restablecer"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Regreso\nAcceso rápido a objeto"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Ratón y teclado"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Fijar objetivo"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Suavizado de cámara"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Pestaña Atributos"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Ocultar aviso de puntos de atributo"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Acceso rápido 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Control de cámara"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Acceso rápido 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Volumen de la música"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Silenciar música"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Restablecer"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Imagen del cursor"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Filtrado anisotrópico"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Atenuar texto del chat"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Abajo"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Seleccionar ranura de habilidad u objeto (mantener)\nNavegar por la interfaz"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Consola de anfitrión"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Opción A"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Atenuar texto de los avisos del juego"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Calidad de texturas"}

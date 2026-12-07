@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv-{0}","retention":"Preserve the stock compact level format in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"최대"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"미지정"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Preserve the stock left Shift key alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Preserve the stock right Shift key alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Preserve the stock left Ctrl key alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Preserve the stock right Ctrl key alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"위"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"아래"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"왼쪽"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"오른쪽"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Preserve the stock tilde key alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Preserve the stock keypad Enter alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Preserve the stock Select controller button label in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Preserve the stock Start controller button label in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Preserve the stock left stick press alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Preserve the stock right stick press alias in this field."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"연결 시간이 초과되었습니다."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"아직 네 삶은 끝나지 않았단다, 작은 아이야..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"이 세계는 무너졌고, 네 도움이 필요하단다."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"네 영혼과 힘을 빌려주렴..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"인스턴스 "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" 로드 완료."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":"에 아무도 없습니다. 인스턴스를 닫습니다."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"던전 열쇠를 받았습니다."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"던전 열쇠 하나가 사라집니다..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"캐릭터 파일을 삭제했습니다..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"프로필 오류("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"). 백업 저장 파일을 사용합니다."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"프로필 오류("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"). 백업 저장 파일을 찾지 못해 파일을 삭제했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"전문 기술로 채집하는 자원 지점입니다. 여기서 채집하려면 상인에게서 구입할 수 있는 소모성 도구가 필요합니다."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"상태 효과 적용: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"상태 효과 재적용: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"상태 효과 해제: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"세계 차원문의 이동 표지에 동조했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>동조: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" 이동 표지!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"지정된 스킬 없음"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"여기서는 스킬을 해제할 수 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Preserve the stock first vacant slot marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Preserve the stock second vacant slot marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Preserve the stock third vacant slot marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Preserve the stock asterisk action slot marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>ATLYSS에 오신 것을 환영합니다 (버전: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"눈물 사용 (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"빗나감"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     파괴"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   막기"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"치명타!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"빗나감"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"흡수"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"패링"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"면역"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   막기"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} 경험치"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Preserve the stock FPS counter label and newline in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0}ms","retention":"Preserve the stock ping counter label and millisecond unit in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Preserve the stock two-field day/night icon join in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"고정"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(lv-{2})</color>","retention":"Preserve the stock profession progress frame and closing color tag in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"경험치 {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"최대"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- {0} 구역 -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Preserve the stock party placeholder ellipsis in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"지정된 아이템 없음"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"아이템이 다 떨어졌습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Preserve the stock world portal empty state marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"던전 입장 (레벨 {0}~{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"던전 입장 (레벨 {0}~{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"던전 입장 (레벨 {0}~{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"힘으로 전환 (무료)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"힘으로 전환 (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"손재주로 전환 (무료)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"손재주로 전환 (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"플럭스의 돌 사용 (무료)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"정신으로 전환 (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"마법 부여 다시 뽑기"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"아이템에 마법 부여"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"이 아이템에는 마법 부여 효과가 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"마법 부여 불가"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"이 아이템에는 마법을 부여할 수 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Preserve the stock two-field enchanter display join in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Preserve the stock current/required enchanter count and label in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"마법 부여 불가"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"마법을 부여할 아이템을 넣으세요."}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"무기 피해 적용 능력치를 바꿀 수 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"완력의 돌이 부족합니다."}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"민첩의 돌이 부족합니다."}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"플럭스의 돌이 부족합니다."}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"무기 피해 적용 능력치 변경: "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" — 이제 힘을 기준으로 피해량을 계산합니다!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"무기 피해 적용 능력치 변경: "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" — 이제 손재주를 기준으로 피해량을 계산합니다!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"무기 피해 적용 능력치 변경: "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" — 이제 정신을 기준으로 피해량을 계산합니다!"}

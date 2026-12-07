@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"Standard maximum-stat abbreviation in this display."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Réseau non initialisé"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Stock empty field marker in the Participants tab."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Stock empty field marker in the second Participants tab field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Stock empty field marker in the third Participants tab field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} personnes"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Mise en sourdine levée pour "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Mise en sourdine activée pour "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Tu ne diriges pas le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Personne introuvable"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Cette personne fait déjà partie d’un groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Tu ne fais partie d’aucun groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Tu ne fais partie d’aucun groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Tu ne diriges pas le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Aucune personne sélectionnée"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Personne introuvable"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Cette personne ne fait pas partie de ton groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Tu ne fais partie d’aucun groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Recharge en cours"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Actualiser la liste"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Mettre en sourdine ou lever la sourdine"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Inviter dans le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Confier la direction du groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Se téléporter auprès de la personne à la tête du groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Quitter le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Hôte du salon"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Latence : {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (JcE)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (JcJ)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Social)","retention":"French realm category uses the same label."}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Retains the conventional French roleplay label."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Tu ne fais partie d’aucun groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Recharge en cours"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Tu es dans un donjon"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Impossible de trouver qui dirige le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Tu diriges le groupe"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Tu es dans la même instance"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"La personne à la tête du groupe est en cours de chargement"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Termine la quête d’introduction"}

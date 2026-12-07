@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"यह रंग पहले से लगा है"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"सिर्फ़ सुरक्षित क्षेत्र में इस्तेमाल कर सकते हैं"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"ज़रूरी वर्ग - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"उपवर्ग पहले से तय है"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"धारण नहीं कर सकते - स्तर कम है"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"धारण नहीं कर सकते - वर्ग उपयुक्त नहीं है"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"अभी व्यस्त"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"ज़रूरी है: "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" संसाधन स्थल"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"अभी पानी के अंदर हैं"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"ज़रूरत: Lv-{0} {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"संसाधन स्थल ख़ाली है"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"कौशल पहले से सीखा है"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"कौशल पहले से सीखा है"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"स्वास्थ्य पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"माना पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"दमखम पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"स्वास्थ्य और माना पूरे हैं"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"अधिकतम स्तर पर हैं"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"इससे प्रबल असर पहले से लगा है"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"कोई कौशल-अंक ख़र्च नहीं हुआ"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"कोई गुण-अंक ख़र्च नहीं हुआ"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"होस्टिंग बंद हुई: "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"कनेक्शन टूट गया।"}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" की होस्टिंग शुरू हो गई!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>#सभी चैट चैनल बंद है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>#सभी चैट चैनल चालू है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>#दल चैट चैनल बंद है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>#दल चैट चैनल चालू है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>#क्षेत्र चैट चैनल बंद है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>#क्षेत्र चैट चैनल चालू है।</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>ATLYSS में स्वागत है (संस्करण: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"सभी की चैट बंद है।"}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"दल की चैट बंद है।"}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"क्षेत्र की चैट बंद है।"}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"संदेश लिखें... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#सभी चैट... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#दल चैट... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#क्षेत्र चैट... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"कनेक्शन आईडी {0} हटाई - संस्करण कुंजी नहीं भेजी गई।"}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"कनेक्शन आईडी {0} हटाई - आने पर रोक है।"}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"कनेक्शन आईडी {0} हटाई - ग़लत पासवर्ड।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' अमान्य कमांड है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"अमान्य मान।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"कमांड: \n/shutdown - सर्वर बंद करता है। उलटी गिनती के लिए साथ में एक संख्या दें। (उदाहरण: /shutdown 5)\n/cancelsd - सर्वर बंद करने की चालू उलटी गिनती रद्द करता है। गिनती चल रही होनी चाहिए।\n/starthost - सर्वर शुरू करता है। इसके लिए सर्वर की प्रति बंद होनी चाहिए।\n/kick - _gamepadIsDetected क्लाइंट को बाहर करता है। कनेक्शन आईडी की संख्या देना ज़रूरी है। (उदाहरण: /kick 2)\n/ban - बाहर करने के साथ ही क्लाइंट के पते से सर्वर पर दोबारा जुड़ने पर रोक लगाता है। (उदाहरण: /ban 2)\n/clearbanlist - होस्ट की सेटिंग्स प्रोफ़ाइल में सहेजी गई प्रतिबंध सूची मिटाता है।\n/clients - सर्वर के सभी _gamepadIsDetected क्लाइंट उनकी कनेक्शन आईडी के साथ दिखाता है।\n/maplist - सर्वर पर लोड नक्शों की सभी प्रतियाँ दिखाता है।\n/clear - कंसोल लॉग साफ़ करता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"सर्वर पहले ही बंद होने की प्रक्रिया में है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"सर्वर अभी बंद होने की प्रक्रिया में नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"सर्वर पहले से चल रहा है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"कोई _gamepadIsDetected क्लाइंट नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"होस्ट को बाहर नहीं कर सकते!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"connectionID {0} मौजूद नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"कोई _gamepadIsDetected क्लाइंट नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"होस्ट के आने पर रोक नहीं लगा सकते!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"connectionID {0} मौजूद नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"सूची में किसी क्लाइंट के आने पर रोक दर्ज नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"कोई _gamepadIsDetected क्लाइंट नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"{0} _gamepadIsDetected क्लाइंट मिले।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"नक्शे की कोई प्रति लोड नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"नक्शों की {0} प्रतियाँ मिलीं।"}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"प्रतिबंध सूची मिट गई।"}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"connectionID {0} पर रोक लगी।"}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"connectionID {0} को बाहर किया।"}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [पैटर्न: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"कनेक्शन बन रहा है"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Keep the console's technical peer identifier label and ordered display fields."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"होस्ट को बाहर नहीं कर सकते!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"होस्ट के आने पर रोक नहीं लगा सकते!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"पासवर्ड: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"पासवर्ड नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"दोस्तों की लॉबी (सिर्फ़ निमंत्रण से)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Steamworks की लॉबी"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"पोर्ट: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"कनेक्शन: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Steam लॉबी ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") शुरू हो गई..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"कंसोल कमांड की सूची के लिए '/help' लिखें।"}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"सर्वर संदेशों में '<' और '>' इस्तेमाल नहीं कर सकते।"}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"बिना नाम की लॉबी"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"खिलाड़ी: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"पिंग: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"लॉबी छिपा दी गई। दोबारा खोज जारी है..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"छिपी लॉबियों का कैश साफ़ हुआ..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"छिपी लॉबियाँ: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam शुरू नहीं हुआ है।"}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"लॉबी होस्ट करें"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"सार्वजनिक लॉबियाँ सबको दिखेंगी और कोई भी उनमें शामिल हो सकता है।"}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"दोस्तों की लॉबी में निमंत्रण से या Steam की मित्र सूची से शामिल हो सकते हैं।"}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"निजी लॉबी में सिर्फ़ होस्ट के निमंत्रण से शामिल हो सकते हैं।"}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam शुरू नहीं हुआ है।"}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"खोज जारी है..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"पासवर्ड लिखें"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"लॉबी भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"पासवर्ड चाहिए"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"शामिल हों (दोस्त)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"अलग संस्करण"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"अमान्य"}

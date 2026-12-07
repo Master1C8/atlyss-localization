@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"找不到房間。"}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"建立房間失敗 - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"目前正在遊戲中。請重新啟動並回到主選單，再加入房間。"}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"已準備加入房間……選擇角色即可加入！"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"連線成功！（按 CTRL + F12 取消）"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"連線成功！（按 Back Button 取消）"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"無法加入 - 房間已不存在。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"無法加入 - 房間已滿。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"無法加入 - 發生未預期的錯誤。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"無法加入 - 遭拒絕。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"無法加入 - 加入嘗試次數過多。"}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"連線已中斷。"}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"你目前處於離開狀態。"}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"你已解除離開狀態。"}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" 邀請你加入隊伍。"}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Handle_NameTagDisplay uses the literal [HOST] prefix and all four setting captions name that exact marker. The original ASCII space still joins the prefix to the nickname. With a sample active host named Rin, level 12, and no optional suffix, the assembled label is [HOST] Rin <color=yellow>（等級 12）</color>."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" （離開）"}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>（等級 {2}）</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>（等級 {2}）</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"你已死亡"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"冷卻中"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"沒有技能"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"冷卻中"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"法力不足"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"耐力不足"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"施放失敗"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"生命值已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"法力已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"耐力已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"物品數量不足"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"物品數量不足"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"尚未裝備盾牌"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"盾牌無法使用"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"盾牌無法使用"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"此狀態已生效"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"無法在此回返"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"施放中斷"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"你已死亡"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"疲憊"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"忙碌中"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"遭到繳械"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"裝備欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"忙碌中"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"遭到繳械"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"已卸下 "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"幻象石不足"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"已卸下 "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"已裝備 "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"收線"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"取消"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"復活"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"互動"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"互動"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"按住"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"互動"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"傳送"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"傳送"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"開啟"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"拾取"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"未接取任務"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"裝備欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"裝備欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"消耗品欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"交易物品欄已滿"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"數量不足： "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"你獲得了： "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"已拾取 {0}。（+{1}）"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"消耗品冷卻中"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"你已死亡"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"僅限安全區"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"無法在此使用"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"等級不足（需要等級 {0}）"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"職業不符"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"取得 "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"跑掉了"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"已關閉 PvP 標記。"}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"已開啟 PvP 標記。"}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"單人模式無法進行 PvP"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"此處無法進行 PvP"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"競技場內無法切換 PvP 狀態"}

@@ -1,0 +1,1046 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "entries": [
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89301,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Rageboar",
+      "targetText": "Яростный кабан"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89244,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Rageboar Head",
+      "targetText": "Голова яростного кабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89196,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Boomboar Head",
+      "targetText": "Голова громокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89264,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Warboar Head",
+      "targetText": "Голова боевого кабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89279,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Galius",
+      "targetText": "Галиус"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89267,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Wizboar Scepter",
+      "targetText": "Скипетр кабана-мага"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89304,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Wizboar",
+      "targetText": "Кабан-маг"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        88858,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Nulversa Cape",
+      "targetText": "Плащ Нульверсы"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89215,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Flux Stone",
+      "targetText": "Камень потока"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89216,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Fluxfern",
+      "targetText": "Папоротник потока"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89221,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Glyphik Pg.1",
+      "targetText": "Книжица глифов, стр. 1"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89222,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Glyphik Pg.2",
+      "targetText": "Книжица глифов, стр. 2"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89223,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Glyphik Pg.3",
+      "targetText": "Книжица глифов, стр. 3"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89224,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Glyphik Pg.4",
+      "targetText": "Книжица глифов, стр. 4"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89225,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Glyphik Pg.5",
+      "targetText": "Книжица глифов, стр. 5"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89318,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Slimek",
+      "targetText": "Слизняк"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89280,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Slime Diva",
+      "targetText": "Дива слизней"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89227,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Golem Gem",
+      "targetText": "Камень голема"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89310,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Mini Golem",
+      "targetText": "Малый голем"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89292,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Golem",
+      "targetText": "Голем"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89329,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Lesser Wisp",
+      "targetText": "Малый огонёк"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89331,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Greater Wisp",
+      "targetText": "Высший огонёк"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89249,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Slime Core",
+      "targetText": "Ядро слизня"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89251,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Slime Ears",
+      "targetText": "Уши слизня"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89314,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Slime",
+      "targetText": "Слизень"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89323,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Deadwood",
+      "targetText": "Сухостой"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89284,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Carbuncle",
+      "targetText": "Карбункул"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89307,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Red Minchroom",
+      "targetText": "Красный минчрум"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89306,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Blue Minchroom",
+      "targetText": "Синий минчрум"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89293,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Monolith",
+      "targetText": "Монолит"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89276,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Colossus",
+      "targetText": "Колосс"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89322,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Barknaught",
+      "targetText": "Корорыцарь"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89287,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Death Knight",
+      "targetText": "Рыцарь смерти"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89308,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Aqua Muchroom",
+      "targetText": "Водяной мачрум"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89309,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Gale Muchroom",
+      "targetText": "Вихревой мачрум"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89294,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Demigolem",
+      "targetText": "Полуголем"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89237,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Might Stone",
+      "targetText": "Камень мощи"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89199,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Burnrose",
+      "targetText": "Огнероза"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89235,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Mekboar Spear",
+      "targetText": "Копьё мехокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89299,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Mekboar",
+      "targetText": "Мехокабан"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89210,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Dense Ore",
+      "targetText": "Плотная руда"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89201,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Coal",
+      "targetText": "Уголь"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89185,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Amberite Ore",
+      "targetText": "Амберитовая руда"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89202,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Copper Cluster",
+      "targetText": "Сросток меди"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89248,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Sapphite Ore",
+      "targetText": "Сапфитовая руда"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89230,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Iron Cluster",
+      "targetText": "Сросток железа"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89220,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Ghostdust",
+      "targetText": "Призрачная пыль"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89218,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Geist Collar",
+      "targetText": "Ошейник духа"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89226,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Golem Core",
+      "targetText": "Ядро голема"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89037,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Mekspear",
+      "targetText": "Мехокопьё"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89245,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Rageboar Spear",
+      "targetText": "Копьё яростного кабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89229,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Hellsludge Core",
+      "targetText": "Ядро адской жижи"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        88872,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Golem Chestpiece",
+      "targetText": "Нагрудник голема"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89239,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Monolith Core",
+      "targetText": "Ядро монолита"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89240,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Monolith Gem",
+      "targetText": "Камень монолита"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89203,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Cursed Note",
+      "targetText": "Проклятая записка"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89042,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Serrated Blade",
+      "targetText": "Зазубренный клинок"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89214,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Firebreath Gland",
+      "targetText": "Железа огненного дыхания"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89183,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Agility Stone",
+      "targetText": "Камень ловкости"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89260,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Vinethorn",
+      "targetText": "Шип лозы"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89195,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Boomboar Gear",
+      "targetText": "Шестерёнка громокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89233,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Mekboar Nail",
+      "targetText": "Гвоздь мехокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89197,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Boomboar Pouch",
+      "targetText": "Сумка громокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89236,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Mekboar Spine",
+      "targetText": "Шип мехокабана"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89252,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Slimek Core",
+      "targetText": "Ядро слизняка"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89052,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Rude Blade",
+      "targetText": "Дерзкий клинок"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89241,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Mouth Bittertooth",
+      "targetText": "Горький зуб Пасти"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89254,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Slimek Eye",
+      "targetText": "Глаз слизняка"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89205,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Deathgel Core",
+      "targetText": "Ядро смертельного студня"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89192,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Blightwood Stick",
+      "targetText": "Ветка чахлодрева"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89191,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Blightwood Log",
+      "targetText": "Бревно чахлодрева"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "item-name",
+        "resources.assets",
+        89212,
+        [
+          "_itemName"
+        ]
+      ],
+      "sourceText": "Epic Carrot",
+      "targetText": "Эпическая морковь"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89290,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Mini Geist",
+      "targetText": "Малый дух"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89291,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Geist",
+      "targetText": "Дух"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89330,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Miasma",
+      "targetText": "Миазма"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89289,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Poltergeist",
+      "targetText": "Полтергейст"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89315,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Hellsludge",
+      "targetText": "Адская жижа"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89333,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Toxin",
+      "targetText": "Токсин"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89319,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Deathgel",
+      "targetText": "Смертельный студень"
+    },
+    {
+      "id": [
+        "display-overlay",
+        "creep-name",
+        "resources.assets",
+        89274,
+        [
+          "_creepName"
+        ]
+      ],
+      "sourceText": "Lord Zuulneruda",
+      "targetText": "Лорд Зууленруда"
+    }
+  ]
+}

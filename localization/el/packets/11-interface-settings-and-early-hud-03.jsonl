@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Ένταση ήχων περιβάλλοντος\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Οθόνη"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Κατακόρυφος συγχρονισμός"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Απενεργοποίηση εφέ διαμελισμού πλασμάτων"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Ακύρωση / Εφόρμηση\nΘέση δεξιότητας"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Απόκρυψη εσωρούχων"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Θηκάρωμα / Τράβηγμα όπλου"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Εμφάνιση μετρητών χρόνου αναμονής στις θέσεις ενεργειών"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"Να επιτρέπονται χαρακτήρες Unicode (κατά τη φιλοξενία)"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Θέση δεξιότητας 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Θέση δεξιότητας 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Χειρισμός"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Ρυθμίσεις δείκτη"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Κίνηση"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Δείκτης υλικού"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Θέση δεξιότητας 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Υψηλή"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Μέτρια"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Χαμηλή"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Πολύ χαμηλή"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Απόκρυψη μετρητή καρέ <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Πλάγια κίνηση κατά την επίθεση εν κινήσει"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Ένταση φωνής\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Διγραμμικό (ομαλό)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Γρήγορη θέση 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Όνομα περιοχής"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Μηνύματα παιχνιδιού"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Δεξιότητα δεμένη με την ψυχή"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Συνομιλία"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Μήνυμα συμβάντος"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Φωτεινότητα βοηθητικού χρώματος"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Numeric range preview in the skill UI."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Κόμβος πόρων (επ. 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Αναμονή για τον αρχηγό της ομάδας..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"επ. 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Κρίσιμο μαγ. χτύπημα"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Τροποποίηση"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Ουρά"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Numeric experience example shows current and required experience."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Numeric peer count display seed."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Στόχος αποστολής:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Numeric player-level display preview."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"The stock rank marker uses Roman numeral II."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Κάτω μέρος"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Divider between the two values in this stat readout."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Numeric shared quest count displayed in parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Πληροφορίες ζημιάς / βασικού χαρακτηριστικού"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric nature resistance placeholder."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Γήτεψε το αντικείμενο"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Κορεσμός βοηθητικού χρώματος"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Λόμπι ATLYSS"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Απόχρωση μαλλιών"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Numeric health quantity preview for this action slot."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Όνομα κλάσης"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Numeric current-level value shown in the player-level widget."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Τα δημόσια λόμπι θα εμφανίζονται στη λίστα, ώστε να μπορεί να μπει οποιοσδήποτε."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Numeric ammunition counter preview for this action slot."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 νομίσματα"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Τερματισμός φιλοξενίας (20 δευτ.)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Εφαρμογή"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Απαιτούμενο επίπεδο"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"The stock rank marker uses Roman numeral V."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Numeric health quantity preview for another action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Numeric ammunition preview on this action slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Όνομα κλάσης"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Numeric vitality value shown before stat population."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric magical critical hit value shown before stat population."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric maximum mana field preview."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Εφαρμογή"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Parenthesized counter for this shared quest UI row."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric holy resistance placeholder."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric mana quantity preview in this action slot."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Κονσόλα φιλοξενίας"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Τροποποίηση"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Numeric item count placeholder for this stack."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Divider between current and maximum values in this readout."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric player-level preview in this second field."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Numeric stamina quantity preview in this action slot."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Parenthesized counter for another shared quest UI row."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric maximum health value before the row is populated."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Απόχρωση μαλλιών"}

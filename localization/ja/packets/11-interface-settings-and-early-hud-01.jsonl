@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2256, ["m_Text"]], "target": "遠い"}
+{"id": ["asset", "level0", 2258, ["m_Text"]], "target": "タブメニュー"}
+{"id": ["asset", "level0", 2259, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "level0", 2263, ["m_Text"]], "target": "ネームタグ設定"}
+{"id": ["asset", "level0", 2265, ["m_Text"]], "target": "決定 / ジャンプ"}
+{"id": ["asset", "level0", 2266, ["m_Text"]], "target": "ジャンプ"}
+{"id": ["asset", "level0", 2276, ["m_Text"]], "target": "攻撃（長押し）\nUI選択 +"}
+{"id": ["asset", "level0", 2277, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2286, ["m_Text"]], "target": "スキル構成切替\nスキルスロット"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 0, "m_Text"]], "target": "非常に近い"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 1, "m_Text"]], "target": "近い"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 2, "m_Text"]], "target": "遠い"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 3, "m_Text"]], "target": "非常に遠い"}
+{"id": ["asset", "level0", 2289, ["m_Text"]], "target": "カメラをリセット"}
+{"id": ["asset", "level0", 2293, ["m_Text"]], "target": "オン / オフを切替"}
+{"id": ["asset", "level0", 2296, ["m_Text"]], "target": "クイックスロット1"}
+{"id": ["asset", "level0", 2302, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2303, ["m_Text"]], "target": "クエストタブ"}
+{"id": ["asset", "level0", 2307, ["m_Text"]], "target": "画面設定"}
+{"id": ["asset", "level0", 2309, ["m_Text"]], "target": "ゲーム内UI設定"}
+{"id": ["asset", "level0", 2312, ["m_Text"]], "target": "カメラの高さ"}
+{"id": ["asset", "level0", 2317, ["m_Text"]], "target": "ゲーム中も切断キー（Ctrl + F12）を有効にする"}
+{"id": ["asset", "level0", 2319, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2325, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2326, ["m_Text"]], "target": "ミニマップを非表示"}
+{"id": ["asset", "level0", 2327, ["m_Text"]], "target": "オーディオ設定"}
+{"id": ["asset", "level0", 2330, ["m_Text"]], "target": "画面モード"}
+{"id": ["asset", "level0", 2335, ["m_Text"]], "target": "ガード"}
+{"id": ["asset", "level0", 2336, ["m_Text"]], "target": "画面解像度"}
+{"id": ["asset", "level0", 2342, ["m_Text"]], "target": "5", "retention": "Default numeric value of the horizontal camera sensitivity counter."}
+{"id": ["asset", "level0", 2349, ["m_Text"]], "target": "90", "retention": "Default numeric field-of-view counter."}
+{"id": ["asset", "level0", 2365, ["m_Text"]], "target": "アナログスティックを検出"}
+{"id": ["asset", "level0", 2369, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2370, ["m_Text"]], "target": "カメラをズームアウト\nアイテムクイックスロット"}
+{"id": ["asset", "level0", 2376, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "level0", 2380, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2383, ["m_Text"]], "target": "オーディオ"}
+{"id": ["asset", "level0", 2384, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2392, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "level0", 2394, ["m_Text"]], "target": "スキルポイント通知パネルを非表示"}
+{"id": ["asset", "level0", 2397, ["m_Text"]], "target": "テクスチャフィルタリング"}
+{"id": ["asset", "level0", 2402, ["m_Text"]], "target": "スキルスロット4"}
+{"id": ["asset", "level0", 2404, ["m_Text"]], "target": "ダッシュ"}
+{"id": ["asset", "level0", 2408, ["m_Text"]], "target": "5", "retention": "Default numeric value of the camera smoothing counter."}
+{"id": ["asset", "level0", 2410, ["m_Text"]], "target": "入力設定"}
+{"id": ["asset", "level0", 2413, ["m_Text"]], "target": "チャット欄の設定"}
+{"id": ["asset", "level0", 2414, ["m_Text"]], "target": "スキルスロット2"}
+{"id": ["asset", "level0", 2418, ["m_Text"]], "target": "ガード（長押し）\nUI選択 -"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 0, "m_Text"]], "target": "無効"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 1, "m_Text"]], "target": "2x マルチサンプリング"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 2, "m_Text"]], "target": "4x マルチサンプリング"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 3, "m_Text"]], "target": "8x マルチサンプリング"}
+{"id": ["asset", "level0", 2421, ["m_Text"]], "target": "スキルスロット5"}
+{"id": ["asset", "level0", 2430, ["m_Text"]], "target": "横移動キーを長押し"}
+{"id": ["asset", "level0", 2444, ["m_Text"]], "target": "遅延表示を非表示 <color=cyan>(PING XXms)</color>"}
+{"id": ["asset", "level0", 2456, ["m_Text"]], "target": "入力方式"}
+{"id": ["asset", "level0", 2457, ["m_Text"]], "target": "5", "retention": "Default numeric value of the vertical camera sensitivity counter."}
+{"id": ["asset", "level0", 2469, ["m_Text"]], "target": "調べる\nスキルスロット"}
+{"id": ["asset", "level0", 2474, ["m_Text"]], "target": "移動\n武器をしまう（押す）"}
+{"id": ["asset", "level0", 2482, ["m_Text"]], "target": "ポストプロセス"}
+{"id": ["asset", "level0", 2485, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2486, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2499, ["m_Text"]], "target": "カメラ感度"}
+{"id": ["asset", "level0", 2512, ["m_Text"]], "target": "ビットクラッシュシェーダーを有効にする"}
+{"id": ["asset", "level0", 2515, ["m_Text"]], "target": "付呪の発光効果を無効にする"}
+{"id": ["asset", "level0", 2525, ["m_Text"]], "target": "リセット"}
+{"id": ["asset", "level0", 2527, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "level0", 2531, ["m_Text"]], "target": "リセット"}
+{"id": ["asset", "level0", 2532, ["m_Text"]], "target": "帰還\nアイテムクイックスロット"}
+{"id": ["asset", "level0", 2533, ["m_Text"]], "target": "マウスとキーボード"}
+{"id": ["asset", "level0", 2544, ["m_Text"]], "target": "ロックオン"}
+{"id": ["asset", "level0", 2545, ["m_Text"]], "target": "カメラの滑らかさ"}
+{"id": ["asset", "level0", 2546, ["m_Text"]], "target": "能力値タブ"}
+{"id": ["asset", "level0", 2548, ["m_Text"]], "target": "能力値ポイント通知パネルを非表示"}
+{"id": ["asset", "level0", 2552, ["m_Text"]], "target": "クイックスロット4"}
+{"id": ["asset", "level0", 2554, ["m_Text"]], "target": "カメラ操作"}
+{"id": ["asset", "level0", 2555, ["m_Text"]], "target": "クイックスロット3"}
+{"id": ["asset", "level0", 2564, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2570, ["m_Text"]], "target": "適用"}
+{"id": ["asset", "level0", 2575, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2576, ["m_Text"]], "target": "音楽の音量"}
+{"id": ["asset", "level0", 2578, ["m_Text"]], "target": "音楽をミュート"}
+{"id": ["asset", "level0", 2580, ["m_Text"]], "target": "リセット"}
+{"id": ["asset", "level0", 2583, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2587, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2591, ["m_Text"]], "target": "カーソルの見た目"}
+{"id": ["asset", "level0", 2593, ["m_Text"]], "target": "異方性フィルタリング"}
+{"id": ["asset", "level0", 2594, ["m_Text"]], "target": "チャットの文字を徐々に消す"}
+{"id": ["asset", "level0", 2605, ["m_Text"]], "target": "下"}
+{"id": ["asset", "level0", 2606, ["m_Text"]], "target": "スキル / アイテムスロット選択（長押し）\nUI操作"}
+{"id": ["asset", "level0", 2619, ["m_Text"]], "target": "ホストコンソール"}
+{"id": ["asset", "level0", 2620, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "level0", 2633, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 2640, ["m_Text"]], "target": "ゲームログの文字を徐々に消す"}
+{"id": ["asset", "level0", 2649, ["m_Text"]], "target": "テクスチャ品質"}

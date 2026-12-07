@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} — победени: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} — победени: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} — победени: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} се опита да сподели задачата „{quest}“, но тя вече е сред изпълнените ти задачи.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} се опита да сподели задачата „{quest}“, но тя вече е сред текущите ти задачи.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} се опита да сподели задачата „{quest}“, но не отговаряш на изискванията.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} сподели с теб задачата „{quest}“.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Отваряне/затваряне на менюто с раздели\n[{stats}] Меню с показатели\n[{skills}] Меню с умения"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Отваряне/затваряне на менюто с раздели\n[Left Shoulder Button] Предишен раздел\n[Right Shoulder Button] Следващ раздел"}
+{"id":"level-up-menu-tutorials/3","target":"Вече можеш да получиш Том за клас от Анджела, Сали или Енок в Светилището."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Меню с инвентар\nЗадръж клавиша за взаимодействие, за да вземаш автоматично предметите наблизо."}
+{"id":"auto-pickup-tutorials/2","target":"Задръж [X], за да вземаш автоматично предметите наблизо."}
+{"id":"crown-count/1","target":"{amount:n0} корона"}
+{"id":"crown-count/2","target":"{amount:n0} корони"}
+{"id":"crown-count/3","target":"{amount:n0} корони"}
+{"id":"lobby-result-count/1","target":"{count} намерено лоби."}
+{"id":"lobby-result-count/2","target":"{count} намерени лобита."}
+{"id":"colossus-branch-pools/1","target":"Няма само той да се забавлява, я!"}
+{"id":"colossus-branch-pools/2","target":"Май има нужда от помощта ни, братко."}
+{"id":"colossus-branch-pools/3","target":"Силен е, а? Сами го направихме!"}
+{"id":"colossus-branch-pools/4","target":"Дойдохме да ви развалим веселбата!"}
+{"id":"colossus-branch-pools/5","target":"Творението ни има нужда от помощ, братко..."}
+{"id":"colossus-branch-pools/6","target":"Колко хубаво! Приключенци се бият с творението ни!"}
+{"id":"colossus-branch-pools/7","target":"Пак сте тук за още, а?"}
+{"id":"colossus-branch-pools/8","target":"Пак се върнаха, братко."}
+{"id":"colossus-branch-pools/9","target":"Мислите, че имате още един шанс?"}
+{"id":"colossus-branch-pools/10","target":"С удоволствие пак ще ви измъчим!"}
+{"id":"colossus-branch-pools/11","target":"Колко жалко!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>{seconds} сек. до повторна употреба.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Разход: {mana} мана.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Разход: {health} здраве.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Разход: {stamina} издръжливост.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>{seconds} сек. за изпълнение.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Мигновено изпълнение.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>задръж [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>задръж [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Изисква щит.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Изисква оръжие за близък бой.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Изисква тежко оръжие за близък бой.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Изисква оръжие за дистанционен бой.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Изисква тежко оръжие за дистанционен бой.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Изисква магическо оръжие.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Изисква тежко магическо оръжие.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% шанс)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>на всеки {rate} секунди</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Продължителност: {duration} секунди</color>."}
+{"id":"steam-lobby-join-status/1","target":"Свързване..."}
+{"id":"steam-lobby-join-status/2","target":"Опит за духовна връзка..."}
+{"id":"steam-lobby-join-status/3","target":"Чакаме сигнал..."}
+{"id":"steam-lobby-join-status/4","target":"Проповядваме... или само подготвяме кеша?"}
+{"id":"steam-lobby-join-status/5","target":"Търсим откъде да влезем..."}
+{"id":"steam-lobby-join-status/6","target":"Стискаме палци..."}
+{"id":"steam-lobby-join-status/7","target":"В трепетно очакване..."}
+{"id":"steam-lobby-join-status/8","target":"Държим се..."}
+{"id":"steam-lobby-join-status/9","target":"Молим се..."}
+{"id":"steam-lobby-join-status/10","target":"В изчакване..."}
+{"id":"steam-lobby-join-status/11","target":"Надяваме се..."}
+{"id":"steam-lobby-join-status/12","target":"Някак се справяме..."}
+{"id":"steam-lobby-join-status/13","target":" (Отказ с CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (Отказ с Back Button)"}
+{"id":"generated-network-notices/1","target":"Вратата е заключена. Трябва ти ключ за подземието."}
+{"id":"generated-network-notices/2","target":"Усещаш как силите ти се възвръщат напълно."}
+{"id":"generated-network-notices/3","target":"Елиминира {player}."}
+{"id":"generated-network-notices/4","target":"Трябва да си в група, за да пишеш в груповия чат."}
+{"id":"generated-network-notices/5","target":"В това лоби е включен режимът за стрийминг."}
+{"id":"generated-network-notices/6","target":"{player} се свърза."}
+{"id":"generated-network-notices/7","target":"Изключването на сървъра е отменено."}
+{"id":"generated-network-notices/8","target":"Достъпът на {player} до сървъра е забранен."}
+{"id":"generated-network-notices/9","target":"Сървърът изгони {player}."}
+{"id":"generated-network-notices/10","target":"Сървърът скоро ще се изключи (зададен таймер: {count})."}
+{"id":"generated-network-notices/11","target":"Сървърът ще се изключи след {seconds} сек..."}
+{"id":"generated-network-notices/12","target":"Сървърът ще се изключи след {seconds} сек..."}
+{"id":"generated-network-notices/13","target":"{player} прекъсна връзката със сървъра."}
+{"id":"generated-network-notices/14","target":"Връзката с получателя на поканата прекъсна."}
+{"id":"generated-network-notices/15","target":"{player} отклони поканата ти."}
+{"id":"generated-network-notices/16","target":"Почивката ти се отразява добре..."}
+{"id":"generated-network-notices/17","target":"Ефектът от почивката отмина."}
+{"id":"generated-network-notices/18","target":"Няма такъв играч."}
+{"id":"generated-network-notices/19","target":"{player} вече е в група."}
+{"id":"generated-network-notices/20","target":"{player} в момента няма възможност."}
+{"id":"generated-network-notices/21","target":"{player} в момента няма възможност."}
+{"id":"generated-network-notices/22","target":"Изпраща се покана до {player}..."}
+{"id":"generated-network-notices/23","target":"Предаде на {player} водачеството на групата."}
+{"id":"generated-network-notices/24","target":"Вече ти водиш групата."}
+{"id":"generated-network-notices/25","target":"{player} се опитва да те съживи."}
+{"id":"generated-network-notices/26","target":"Илюзията в слота за шлем се разсейва."}
+{"id":"generated-network-notices/27","target":"Илюзията в слота за нагръдник се разсейва."}
+{"id":"generated-network-notices/28","target":"Илюзията в слота за крачоли се разсейва."}
+{"id":"generated-network-notices/29","target":"Илюзията в слота за пелерина се разсейва."}
+{"id":"generated-network-notices/30","target":"Илюзията в слота за щит се разсейва."}
+{"id":"generated-network-notices/31","target":"Вратата е заключена. Трябва ти ключ за подземието."}
+{"id":"generated-network-notices/32","target":"Взе {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Недостатъчно количество: {cost}."}
+{"id":"generated-network-notices/34","target":"Купи {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Предметът {item} изчезва."}
+{"id":"generated-network-notices/36","target":"Хвърли {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Продаде {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Хвърли {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Получи точки за показатели. (+{count})"}
+{"id":"generated-network-notices/40","target":"Получи опит. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} достигна ниво {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Вече си на ниво {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Получи точки за показатели. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} достигна ниво {level} в занаят „{profession}“."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Достигна ниво {level} в занаят „{profession}“!</color>"}
+{"id":"generated-network-notices/46","target":"Получи опит за занаят „{profession}“. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} прие клас {class}!"}
+{"id":"generated-network-notices/48","target":"{player} премина към подклас {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Вече си в клас {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Премина към подклас {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} — {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} — {item}"}
+{"id":"gear-modifier-display/3","target":"Текущо омагьосване: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Получи {modifier} като омагьосване!"}
+{"id":"skill-scroll-learning/1","target":"Научи умение: {skill}"}
+{"id":"vanity-cost/1","target":"Недостатъчно количество: {item}."}
+{"id":"creep-nameplate/1","target":"{modifier} — {creep}"}

@@ -1,0 +1,29 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100667269, 102], "target": "丢弃了 {0} {1}。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667273, 105], "target": "卖出了{0} (x{1})。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667277, 381], "target": "丢弃了{0}。 (-{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667503, 246], "target": "已击败{0}：({1} / {2})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 142], "target": " 想与你分享任务 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 154], "target": "，但你已完成该任务。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 231], "target": " 想与你分享任务 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 243], "target": "，但你已接取该任务。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 320], "target": " 想与你分享任务 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 332], "target": "，但你尚未满足接取条件。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 400], "target": " 与你分享了任务 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667520, 412], "target": "。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667595, 64], "target": "<color=yellow>你现在的职业是 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667596, 46], "target": "<color=yellow>你已进阶为 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667604, 165], "target": "获得属性点。 (+{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667614, 114], "target": "获得经验值。 (+{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667615, 101], "target": "{0}升到了 {1} 级。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667615, 144], "target": "<color=yellow>你升到了 {0} 级！</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667615, 176], "target": "获得属性点。 (+{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667636, 56], "target": "] 打开或关闭标签菜单\n["}
+{"id": ["managed", "Assembly-CSharp.dll", 100667636, 98], "target": "] 打开属性菜单\n["}
+{"id": ["managed", "Assembly-CSharp.dll", 100667636, 140], "target": "] 打开技能菜单"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667636, 172], "target": "[Start] 打开或关闭标签菜单\n[Left Shoulder Button] 上一个标签页\n[Right Shoulder Button] 下一个标签页"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667636, 206], "target": "你现在可以在圣所找安吉拉、莎莉或埃诺克领取职业典籍了。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667660, 368], "target": "{0}的{1}升到了 {2} 级。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667660, 413], "target": "<color=yellow>你的{0}升到了 {1} 级！</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667660, 515], "target": "获得{0}经验值。 (+{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667670, 59], "target": " 成为了 "}
+{"id": ["managed", "Assembly-CSharp.dll", 100667672, 54], "target": " 进阶为 "}

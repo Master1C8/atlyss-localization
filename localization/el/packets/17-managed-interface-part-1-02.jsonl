@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Εξοπλισμός (Καρτέλα {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Αναλώσιμα (Καρτέλα {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Είδη Ανταλλαγής (Καρτέλα {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Αναλώσιμα"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Είδη Ανταλλαγής"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Τόμος Κλάσης)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Πάπυρος Δεξιότητας)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (Ολοκληρώθηκε)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (Σε εξέλιξη)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Η αποστολή εκκρεμεί"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Ολοκλήρωση αποστολής"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Επίλεξε αποστολή"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Κλειδωμένη αποστολή"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Η αποστολή εκκρεμεί"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Γεμάτο ημερολόγιο αποστολών"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Αποδοχή αποστολής"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Κλειδωμένη αποστολή"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"ΜΕΓ"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Αναλώσιμα"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Είδη Ανταλλαγής"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Πουλημένα αντικείμενα"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Αγορά αντικειμένου"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Αγορά πολλών τεμαχίων"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Αυτό το κατάστημα δεν αγοράζει αντικείμενα."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Αυτό το κατάστημα δεν αγοράζει αντικείμενα."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Χωρίς αξία"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Αυτό το κατάστημα δεν θέλει το αντικείμενο."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Ανεπαρκές απόθεμα: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Shop empty-state marker."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Αναλώσιμα"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Είδη Ανταλλαγής"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Πουλημένα αντικείμενα"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Ψευδαίσθηση: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Η αλλαγή εμφάνισης δεν είναι διαθέσιμη"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Default quantity numeral."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Εγκαταλείφθηκε η αποστολή: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Εμφάνιση"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Πέταγμα αντικειμένου"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Διαίρεση στοίβας"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Πώληση ποσότητας"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Πώληση αντικειμένου"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Τοποθέτηση για γήτευση"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Τοποθέτηση στην αποθήκη"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Πέταγμα αντικειμένου"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Κλείδωμα όπλου"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Εμφάνιση / Απόκρυψη"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Αφαίρεση καλλωπισμού"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Αφαίρεση εξοπλισμού"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Ταξινόμηση αντικειμένων"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Αναλώσιμα"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Είδη Ανταλλαγής"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Εξοπλισμός"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Εμφάνιση"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Στατιστικά"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Πολύ ακριβό"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Αποθήκευση & Έξοδος"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - έκδ. "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Το αρχείο χαρακτήρα αποθηκεύτηκε..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Το αρχείο χαρακτήρα αποθηκεύτηκε..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Ημερολόγιο Αποστολών ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Ολοκληρωμένες αποστολές: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Ολοκληρωμένες αποστολές: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (επ-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Η αποστολή είναι κλειδωμένη."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Reward parameters already carry the content."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Empty Quest Menu detail marker."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(επ-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(επ-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Τόμος Κλάσης)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Πάπυρος Δεξιότητας)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Κενή θέση"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Σελίδα ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Σελίδα ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Βιβλίο γενικών δεξιοτήτων"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" • Βιβλίο δεξιοτήτων"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" • Βιβλίο δεξιοτήτων"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Γενικές δεξιότητες"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" • Δεξιότητες"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" • Δεξιότητες"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Βασικό στατιστικό:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (Μέγ. Υγεία)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (Μέγ. Μάνα)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (Μέγ. Αντοχή)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (Ισχύς Επίθεσης)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (Ισχύς Επιδεξιότητας)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (Μαγική Ισχύς)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (Άμυνα)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (Μαγική Άμυνα)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (Πιθαν. Κρίσιμου Χτυπ.)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (Πιθαν. Μαγικού Κρίσιμου Χτυπ.)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (Ποσοστό Αποφυγής)"}

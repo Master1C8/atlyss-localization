@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep}: eliminazioni ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep}: eliminazioni ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep}: eliminazioni ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} ha provato a condividere la missione {quest}, ma l’hai già completata.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} ha provato a condividere la missione {quest}, ma l’hai già in corso.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} ha provato a condividere la missione {quest}, ma non soddisfi i requisiti.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} ha condiviso la missione {quest} con te.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Apri o chiudi il menu a schede\n[{stats}] Apri il menu delle statistiche\n[{skills}] Apri il menu delle abilità"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Apri o chiudi il menu a schede\n[Left Shoulder Button] Scheda precedente\n[Right Shoulder Button] Scheda successiva"}
+{"id":"level-up-menu-tutorials/3","target":"Ora puoi ottenere un Tomo di classe da Angela, Sally o Enok al Santuario."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Apri l’inventario\nTieni premuto il tasto di interazione per raccogliere automaticamente gli oggetti vicini."}
+{"id":"auto-pickup-tutorials/2","target":"Tieni premuto [X] per raccogliere automaticamente gli oggetti vicini."}
+{"id":"crown-count/1","target":"{amount} Corona"}
+{"id":"crown-count/2","target":"{amount} Corone"}
+{"id":"crown-count/3","target":"{amount} Corone"}
+{"id":"lobby-result-count/1","target":"Trovata {count} lobby."}
+{"id":"lobby-result-count/2","target":"Trovate {count} lobby."}
+{"id":"colossus-branch-pools/1","target":"Mica può divertirsi solo lui!"}
+{"id":"colossus-branch-pools/2","target":"Mi sa che ha bisogno del nostro aiuto, fratello."}
+{"id":"colossus-branch-pools/3","target":"È forte, eh? L’abbiamo fatto con le nostre mani!"}
+{"id":"colossus-branch-pools/4","target":"Siamo qui per rovinare la festa!"}
+{"id":"colossus-branch-pools/5","target":"Al nostro costrutto serve una mano, fratello..."}
+{"id":"colossus-branch-pools/6","target":"Che bello, c’è chi si avventura a sfidare la nostra creazione!"}
+{"id":"colossus-branch-pools/7","target":"Ne volete ancora, eh?"}
+{"id":"colossus-branch-pools/8","target":"Sono di nuovo qui, fratello."}
+{"id":"colossus-branch-pools/9","target":"Pensate di avere un’altra possibilità?"}
+{"id":"colossus-branch-pools/10","target":"Saremo felici di farvi soffrire ancora!"}
+{"id":"colossus-branch-pools/11","target":"Che pena!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Ricarica: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Costa {mana} punti mana.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Costa {health} punti vita.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Costa {stamina} punti vigore.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Tempo di lancio: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Lancio istantaneo.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>tieni premuto [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>tieni premuto [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Richiede uno scudo.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Richiede un’arma da mischia.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Richiede un’arma da mischia pesante.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Richiede un’arma a distanza.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Richiede un’arma a distanza pesante.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Richiede un’arma magica.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Richiede un’arma magica pesante.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (probabilità: {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>ogni {rate} s</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Dura {duration} s</color>."}
+{"id":"steam-lobby-join-status/1","target":"Connessione in corso..."}
+{"id":"steam-lobby-join-status/2","target":"Tentativo di entrare in comunione..."}
+{"id":"steam-lobby-join-status/3","target":"In attesa di un segnale..."}
+{"id":"steam-lobby-join-status/4","target":"Prepariamo il sermone... o la cache?"}
+{"id":"steam-lobby-join-status/5","target":"Cerchiamo un varco..."}
+{"id":"steam-lobby-join-status/6","target":"Incrociamo le dita..."}
+{"id":"steam-lobby-join-status/7","target":"In trepida attesa..."}
+{"id":"steam-lobby-join-status/8","target":"Teniamo duro..."}
+{"id":"steam-lobby-join-status/9","target":"Preghiamo..."}
+{"id":"steam-lobby-join-status/10","target":"Aspettiamo..."}
+{"id":"steam-lobby-join-status/11","target":"Speriamo..."}
+{"id":"steam-lobby-join-status/12","target":"Ci stiamo organizzando..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 per annullare)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button per annullare)"}
+{"id":"generated-network-notices/1","target":"La porta è chiusa a chiave. Serve una chiave del dungeon."}
+{"id":"generated-network-notices/2","target":"Ti senti in piena forma."}
+{"id":"generated-network-notices/3","target":"Hai fatto fuori {player}."}
+{"id":"generated-network-notices/4","target":"Devi far parte di un gruppo per inviare messaggi nella chat di gruppo."}
+{"id":"generated-network-notices/5","target":"In questa lobby è attiva la modalità streaming."}
+{"id":"generated-network-notices/6","target":"{player} ha effettuato l’accesso."}
+{"id":"generated-network-notices/7","target":"Spegnimento del server annullato."}
+{"id":"generated-network-notices/8","target":"{player} ha ricevuto un ban dal server."}
+{"id":"generated-network-notices/9","target":"{player} ha subito un’espulsione dal server."}
+{"id":"generated-network-notices/10","target":"Il server si spegnerà a breve (timer impostato: {count})."}
+{"id":"generated-network-notices/11","target":"Spegnimento del server tra {seconds} s..."}
+{"id":"generated-network-notices/12","target":"Spegnimento del server tra {seconds} s..."}
+{"id":"generated-network-notices/13","target":"{player}: connessione al server chiusa."}
+{"id":"generated-network-notices/14","target":"Connessione persa con chi hai invitato."}
+{"id":"generated-network-notices/15","target":"{player} ha rifiutato il tuo invito."}
+{"id":"generated-network-notices/16","target":"Il riposo ti ha rinvigorito..."}
+{"id":"generated-network-notices/17","target":"L’effetto del riposo è svanito."}
+{"id":"generated-network-notices/18","target":"Impossibile trovare la persona cercata."}
+{"id":"generated-network-notices/19","target":"{player} fa già parte di un gruppo."}
+{"id":"generated-network-notices/20","target":"{player} non è al momento disponibile."}
+{"id":"generated-network-notices/21","target":"{player} non è al momento disponibile."}
+{"id":"generated-network-notices/22","target":"Invito in corso per {player}..."}
+{"id":"generated-network-notices/23","target":"Hai affidato a {player} la guida del gruppo."}
+{"id":"generated-network-notices/24","target":"Ora sei a capo del gruppo."}
+{"id":"generated-network-notices/25","target":"{player} cerca di rianimarti."}
+{"id":"generated-network-notices/26","target":"L’aspetto applicato allo slot dell’elmo svanisce."}
+{"id":"generated-network-notices/27","target":"L’aspetto applicato allo slot della corazza svanisce."}
+{"id":"generated-network-notices/28","target":"L’aspetto applicato allo slot dei gambali svanisce."}
+{"id":"generated-network-notices/29","target":"L’aspetto applicato allo slot del mantello svanisce."}
+{"id":"generated-network-notices/30","target":"L’aspetto applicato allo slot dello scudo svanisce."}
+{"id":"generated-network-notices/31","target":"La porta è chiusa a chiave. Serve una chiave del dungeon."}
+{"id":"generated-network-notices/32","target":"Hai raccolto {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Non ne hai abbastanza: {cost}."}
+{"id":"generated-network-notices/34","target":"Hai acquistato {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"L’oggetto {item} svanisce."}
+{"id":"generated-network-notices/36","target":"Hai lasciato a terra {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Hai venduto {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Hai lasciato a terra {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Hai ottenuto punti attributo. (+{count})"}
+{"id":"generated-network-notices/40","target":"Hai guadagnato esperienza. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} ha raggiunto il livello {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Hai raggiunto il livello {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Hai ottenuto punti attributo. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} ha raggiunto il livello {level} in {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Hai raggiunto il livello {level} in {profession}!</color>"}
+{"id":"generated-network-notices/46","target":"Hai guadagnato esperienza in {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} ha scelto la classe {class}!"}
+{"id":"generated-network-notices/48","target":"{player} ha ottenuto la sottoclasse {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>La tua classe ora è {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Hai ottenuto la sottoclasse {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} · {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} · {modifier}"}
+{"id":"gear-modifier-display/3","target":"Incantamento attuale: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Nuovo incantamento: «{modifier}»!"}
+{"id":"skill-scroll-learning/1","target":"Abilità appresa: {skill}"}
+{"id":"vanity-cost/1","target":"Non hai abbastanza «{item}»."}
+{"id":"creep-nameplate/1","target":"{creep} · {modifier}"}

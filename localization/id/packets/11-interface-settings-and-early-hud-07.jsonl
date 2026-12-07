@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",92748,["m_Text"]],"target":"Pengaturan Kontrol"}
+{"id":["asset","resources.assets",92749,["m_Text"]],"target":"Pengaturan Kontrol"}
+{"id":["asset","resources.assets",92774,["m_Text"]],"target":"Pengaturan Kotak Obrolan"}
+{"id":["asset","resources.assets",92775,["m_Text"]],"target":"Pengaturan Kotak Obrolan"}
+{"id":["asset","resources.assets",92776,["m_Text"]],"target":"Slot Keahlian 2"}
+{"id":["asset","resources.assets",92777,["m_Text"]],"target":"Slot Keahlian 2"}
+{"id":["asset","resources.assets",92809,["m_Text"]],"target":"Kecerahan"}
+{"id":["asset","resources.assets",92810,["m_Text"]],"target":"99","retention":"Sample maximum Mana value."}
+{"id":["asset","resources.assets",92825,["m_Text"]],"target":"Terapkan"}
+{"id":["asset","resources.assets",92850,["m_Text"]],"target":"Blok (Tahan)\nPemilihan Antarmuka -"}
+{"id":["asset","resources.assets",92851,["m_Text"]],"target":"Blok (Tahan)\nPemilihan Antarmuka -"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",0,"m_Text"]],"target":"Nonaktif"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",1,"m_Text"]],"target":"Multisampling 2x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",2,"m_Text"]],"target":"Multisampling 4x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",3,"m_Text"]],"target":"Multisampling 8x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",0,"m_Text"]],"target":"Nonaktif"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",1,"m_Text"]],"target":"Multisampling 2x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",2,"m_Text"]],"target":"Multisampling 4x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",3,"m_Text"]],"target":"Multisampling 8x"}
+{"id":["asset","resources.assets",92886,["m_Text"]],"target":"Slot Keahlian 5"}
+{"id":["asset","resources.assets",92887,["m_Text"]],"target":"Slot Keahlian 5"}
+{"id":["asset","resources.assets",92909,["m_Text"]],"target":"12","retention":"Sample Health count in this slot."}
+{"id":["asset","resources.assets",92956,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",92957,["m_Text"]],"target":"0","retention":"Initial magic critical rate value."}
+{"id":["asset","resources.assets",92983,["m_Text"]],"target":"Pertahankan pintasan putus koneksi (Ctrl + F12) saat bermain"}
+{"id":["asset","resources.assets",93025,["m_Text"]],"target":"Volume Musik"}
+{"id":["asset","resources.assets",93050,["m_Text"]],"target":"Bisukan Musik"}
+{"id":["asset","resources.assets",93074,["m_Text"]],"target":"Tahan Tombol Gerak Menyamping"}
+{"id":["asset","resources.assets",93075,["m_Text"]],"target":"Tahan Tombol Gerak Menyamping"}
+{"id":["asset","resources.assets",93090,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count."}
+{"id":["asset","resources.assets",93099,["m_Text"]],"target":"Kembali"}
+{"id":["asset","resources.assets",93148,["m_Text"]],"target":"Kembali"}
+{"id":["asset","resources.assets",93175,["m_Text"]],"target":"Pengaturan Antarmuka Gim"}
+{"id":["asset","resources.assets",93185,["m_Text"]],"target":"12","retention":"Sample Health count in the other slot."}
+{"id":["asset","resources.assets",93231,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",93332,["m_Text"]],"target":"Sembunyikan Penghitung Ping <color=cyan>(PING XXms)</color>"}
+{"id":["asset","resources.assets",93333,["m_Text"]],"target":"Sembunyikan Penghitung Ping <color=cyan>(PING XXms)</color>"}
+{"id":["asset","resources.assets",93343,["m_Text"]],"target":"99","retention":"Sample current Mana value."}
+{"id":["asset","resources.assets",93349,["m_Text"]],"target":"Sembunyikan Peta Mini"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",0,"m_Text"]],"target":"Berjendela"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",1,"m_Text"]],"target":"Layar Penuh (Tanpa Bingkai)"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",2,"m_Text"]],"target":"Layar Penuh"}
+{"id":["asset","resources.assets",93383,["m_Text"]],"target":"Bidang Pandang"}
+{"id":["asset","resources.assets",93433,["m_Text"]],"target":"Kecerahan Lainnya"}
+{"id":["asset","resources.assets",93556,["m_Text"]],"target":"0","retention":"Initial numeric range value."}
+{"id":["asset","resources.assets",93563,["m_Text"]],"target":"12","retention":"Sample ammunition quantity in this slot."}
+{"id":["asset","resources.assets",93618,["m_Text"]],"target":"Kembali"}
+{"id":["asset","resources.assets",93620,["m_Text"]],"target":"Slot Keahlian 1"}
+{"id":["asset","resources.assets",93632,["m_Text"]],"target":"Batal"}
+{"id":["asset","resources.assets",93646,["m_Text"]],"target":"Aktifkan Guncangan Layar"}
+{"id":["asset","resources.assets",93652,["m_Text"]],"target":"Tujuan Misi:"}
+{"id":["asset","resources.assets",93659,["m_Text"]],"target":"Jenis Kontrol"}
+{"id":["asset","resources.assets",93660,["m_Text"]],"target":"Jenis Kontrol"}
+{"id":["asset","resources.assets",93664,["m_Text"]],"target":"5","retention":"Initial vertical camera setting value."}
+{"id":["asset","resources.assets",93665,["m_Text"]],"target":"5","retention":"Initial vertical camera setting in the paired view."}
+{"id":["asset","resources.assets",93716,["m_Text"]],"target":"Kecerahan Lainnya"}
+{"id":["asset","resources.assets",93754,["m_Text"]],"target":"12","retention":"Sample ammunition quantity in the paired control."}
+{"id":["asset","resources.assets",93779,["m_Text"]],"target":"99","retention":"Sample count for available stat points."}
+{"id":["asset","resources.assets",93789,["m_Text"]],"target":"0","retention":"Initial maximum Mana value."}
+{"id":["asset","resources.assets",93799,["m_Text"]],"target":"Pulang"}
+{"id":["asset","resources.assets",93819,["m_Text"]],"target":"0","retention":"Initial magic defense value."}
+{"id":["asset","resources.assets",93866,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this view."}
+{"id":["asset","resources.assets",93899,["m_Text"]],"target":"Bawah"}
+{"id":["asset","resources.assets",93911,["m_Text"]],"target":"0","retention":"Initial maximum Stamina value."}
+{"id":["asset","resources.assets",93912,["m_Text"]],"target":"Interaksi\nSlot Keahlian"}
+{"id":["asset","resources.assets",93913,["m_Text"]],"target":"Interaksi\nSlot Keahlian"}
+{"id":["asset","resources.assets",93959,["m_Text"]],"target":"99","retention":"Sample nature resistance value."}
+{"id":["asset","resources.assets",94001,["m_Text"]],"target":"Slot Keahlian 6"}
+{"id":["asset","resources.assets",94002,["m_Text"]],"target":"12","retention":"Sample ammunition quantity in this HUD slot."}
+{"id":["asset","resources.assets",94054,["m_Text"]],"target":"Gerakan\nSarungkan Senjata (Tekan)"}
+{"id":["asset","resources.assets",94055,["m_Text"]],"target":"Gerakan\nSarungkan Senjata (Tekan)"}
+{"id":["asset","resources.assets",94087,["m_Text"]],"target":"Saturasi Lainnya"}
+{"id":["asset","resources.assets",94177,["m_Text"]],"target":"Pascapemrosesan"}
+{"id":["asset","resources.assets",94178,["m_Text"]],"target":"Pascapemrosesan"}
+{"id":["asset","resources.assets",94218,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",94219,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",94221,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",94222,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",94289,["m_Text"]],"target":"Nama Kelas"}
+{"id":["asset","resources.assets",94308,["m_Text"]],"target":"99","retention":"Sample earth resistance value."}
+{"id":["asset","resources.assets",94325,["m_Text"]],"target":"Kecerahan"}
+{"id":["asset","resources.assets",94328,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","resources.assets",94360,["m_Text"]],"target":"Saturasi Lainnya"}
+{"id":["asset","resources.assets",94395,["m_Text"]],"target":"99","retention":"Sample holy resistance value."}
+{"id":["asset","resources.assets",94396,["m_Text"]],"target":"12","retention":"Sample Mana slot quantity."}
+{"id":["asset","resources.assets",94440,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this panel."}
+{"id":["asset","resources.assets",94453,["m_Text"]],"target":"Tata Letak Kontroler"}
+{"id":["asset","resources.assets",94480,["m_Text"]],"target":"Sensitivitas Kamera"}
+{"id":["asset","resources.assets",94481,["m_Text"]],"target":"Sensitivitas Kamera"}
+{"id":["asset","resources.assets",94552,["m_Text"]],"target":"Kecerahan"}
+{"id":["asset","resources.assets",94712,["m_Text"]],"target":"Aktifkan Shader Bitcrush"}
+{"id":["asset","resources.assets",94713,["m_Text"]],"target":"Aktifkan Shader Bitcrush"}
+{"id":["asset","resources.assets",94767,["m_Text"]],"target":"Batal"}
+{"id":["asset","resources.assets",94773,["m_Text"]],"target":"Nonaktifkan Efek Kilau Pesona Sihir"}
+{"id":["asset","resources.assets",94774,["m_Text"]],"target":"Nonaktifkan Efek Kilau Pesona Sihir"}

@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2651, ["m_Text"]], "target": "上 "}
+{"id": ["asset", "level0", 2666, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2669, ["m_Text"]], "target": "侧移 / 瞄准模式"}
+{"id": ["asset", "level0", 2679, ["m_Text"]], "target": "渲染距离"}
+{"id": ["asset", "level0", 2681, ["m_Text"]], "target": "2.8", "retention": "Default numerical slider reading."}
+{"id": ["asset", "level0", 2684, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2686, ["m_Text"]], "target": "持武器时侧移"}
+{"id": ["asset", "level0", 2687, ["m_Text"]], "target": "隐藏数值图标"}
+{"id": ["asset", "level0", 2693, ["m_Text"]], "target": "坐下"}
+{"id": ["asset", "level0", 2696, ["m_Text"]], "target": "在可用时开启 PvP 标记"}
+{"id": ["asset", "level0", 2700, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2702, ["m_Text"]], "target": "切换 PvP 标记"}
+{"id": ["asset", "level0", 2703, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2709, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2726, ["m_Text"]], "target": "应用静音"}
+{"id": ["asset", "level0", 2738, ["m_Text"]], "target": "隐藏当前区域玩家计数"}
+{"id": ["asset", "level0", 2739, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2752, ["m_Text"]], "target": "操作"}
+{"id": ["asset", "level0", 2753, ["m_Text"]], "target": "施放攻击技能时侧移"}
+{"id": ["asset", "level0", 2761, ["m_Text"]], "target": "联机设置"}
+{"id": ["asset", "level0", 2769, ["m_Text"]], "target": "重置按键绑定"}
+{"id": ["asset", "level0", 2773, ["m_Text"]], "target": "音频声道"}
+{"id": ["asset", "level0", 2775, ["m_Options", "m_Options", 0, "m_Text"]], "target": "双线性（平滑）"}
+{"id": ["asset", "level0", 2775, ["m_Options", "m_Options", 1, "m_Text"]], "target": "最近邻（像素感）"}
+{"id": ["asset", "level0", 2780, ["m_Text"]], "target": "左"}
+{"id": ["asset", "level0", 2782, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2788, ["m_Text"]], "target": "镜头 X 轴位置"}
+{"id": ["asset", "level0", 2793, ["m_Options", "m_Options", 0, "m_Text"]], "target": "鼠标和键盘"}
+{"id": ["asset", "level0", 2793, ["m_Options", "m_Options", 1, "m_Text"]], "target": "手柄"}
+{"id": ["asset", "level0", 2795, ["m_Text"]], "target": "隐藏游戏界面"}
+{"id": ["asset", "level0", 2798, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2802, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2815, ["m_Text"]], "target": "选择选项"}
+{"id": ["asset", "level0", 2816, ["m_Text"]], "target": "手柄布局"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 0, "m_Text"]], "target": "窗口模式"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 1, "m_Text"]], "target": "全屏（无边框）"}
+{"id": ["asset", "level0", 2829, ["m_Options", "m_Options", 2, "m_Text"]], "target": "全屏"}
+{"id": ["asset", "level0", 2831, ["m_Text"]], "target": "视野范围"}
+{"id": ["asset", "level0", 2835, ["m_Text"]], "target": "打开 Tab 菜单"}
+{"id": ["asset", "level0", 2837, ["m_Text"]], "target": "隐藏 NPC 头顶图标"}
+{"id": ["asset", "level0", 2841, ["m_Text"]], "target": "启用屏幕震动"}
+{"id": ["asset", "level0", 2842, ["m_Text"]], "target": "游戏"}
+{"id": ["asset", "level0", 2846, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2849, ["m_Text"]], "target": "隐藏任务追踪"}
+{"id": ["asset", "level0", 2851, ["m_Text"]], "target": "重置按键绑定"}
+{"id": ["asset", "level0", 2853, ["m_Text"]], "target": "消耗品快捷栏位"}
+{"id": ["asset", "level0", 2855, ["m_Text"]], "target": "切换配装"}
+{"id": ["asset", "level0", 2856, ["m_Text"]], "target": "侧移"}
+{"id": ["asset", "level0", 2858, ["m_Text"]], "target": "辅助功能设置"}
+{"id": ["asset", "level0", 2862, ["m_Text"]], "target": "技能标签页"}
+{"id": ["asset", "level0", 2864, ["m_Text"]], "target": "调整镜头位置\n锁定目标（按下）"}
+{"id": ["asset", "level0", 2875, ["m_Text"]], "target": "启用水下扭曲效果"}
+{"id": ["asset", "level0", 2876, ["m_Text"]], "target": "关闭敏感部位晃动"}
+{"id": ["asset", "level0", 2883, ["m_Text"]], "target": "界面音量"}
+{"id": ["asset", "level0", 2889, ["m_Text"]], "target": "主音量"}
+{"id": ["asset", "level0", 2898, ["m_Text"]], "target": "物品标签页"}
+{"id": ["asset", "level0", 2902, ["m_Text"]], "target": "反转镜头 Y 轴"}
+{"id": ["asset", "level0", 2904, ["m_Text"]], "target": "打开聊天"}
+{"id": ["asset", "level0", 2908, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2920, ["m_Text"]], "target": "镜头显示设置"}
+{"id": ["asset", "level0", 2923, ["m_Text"]], "target": "打开图鉴"}
+{"id": ["asset", "level0", 2924, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2927, ["m_Text"]], "target": "坐下\n物品快捷栏位"}
+{"id": ["asset", "level0", 2929, ["m_Text"]], "target": "按键绑定"}
+{"id":["asset","level0",2930,["m_Text"]],"target":"在房主角色名旁显示 [房主] 标记"}
+{"id": ["asset", "level0", 2931, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2932, ["m_Text"]], "target": "拉近镜头\n物品快捷栏位"}
+{"id": ["asset", "level0", 2933, ["m_Text"]], "target": "界面"}
+{"id": ["asset", "level0", 2940, ["m_Text"]], "target": "关闭"}
+{"id": ["asset", "level0", 2942, ["m_Text"]], "target": "蓄力攻击"}
+{"id": ["asset", "level0", 2947, ["m_Text"]], "target": "抗锯齿"}
+{"id": ["asset", "level0", 2948, ["m_Text"]], "target": "显示自己的角色名牌"}
+{"id": ["asset", "level0", 2953, ["m_Text"]], "target": "游戏音量"}
+{"id": ["asset", "level0", 2958, ["m_Text"]], "target": "攻击"}
+{"id": ["asset", "level0", 2963, ["m_Text"]], "target": "加载中……"}
+{"id": ["asset", "level0", 2969, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2970, ["m_Options", "m_Options", 0, "m_Text"]], "target": "按住侧移键"}
+{"id": ["asset", "level0", 2970, ["m_Options", "m_Options", 1, "m_Text"]], "target": "按键切换侧移"}
+{"id": ["asset", "level0", 2974, ["m_Text"]], "target": "重置"}
+{"id": ["asset", "level0", 2977, ["m_Text"]], "target": "玩家列表标签页"}
+{"id": ["asset", "level0", 2982, ["m_Text"]], "target": "互动"}
+{"id": ["asset", "level0", 2984, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2987, ["m_Text"]], "target": "侧移"}
+{"id": ["asset", "level0", 2993, ["m_Text"]], "target": "选项 A"}
+{"id": ["asset", "level0", 2995, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 2997, ["m_Text"]], "target": "重置"}
+{"id": ["asset", "level0", 2998, ["m_Text"]], "target": "反转镜头 X 轴"}
+{"id": ["asset", "level0", 3000, ["m_Text"]], "target": "显示全局名牌 <color=cyan>(@XX)</color>"}
+{"id": ["asset", "level0", 3002, ["m_Text"]], "target": "高"}
+{"id": ["asset", "level0", 3015, ["m_Text"]], "target": "窗口模式"}
+{"id": ["asset", "level0", 3020, ["m_Text"]], "target": "右"}
+{"id": ["asset", "level0", 3024, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 3029, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 3034, ["m_Text"]], "target": "按键绑定"}
+{"id": ["asset", "level0", 3038, ["m_Text"]], "target": "选项 A"}

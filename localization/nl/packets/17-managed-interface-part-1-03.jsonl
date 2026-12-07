@@ -1,0 +1,39 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100665855, 153], "target": "MAX", "retention": "Keeps the compact maximum readout, also used in Dutch."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 485], "target": "Netwerk niet geïnitialiseerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 501], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 517], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 533], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 616], "target": "{0} / {1} spelers"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 74], "target": "Dempen opgeheven voor "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 233], "target": "Gedempt: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 63], "target": "Je leidt de groep niet"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 98], "target": "Speler niet gevonden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 137], "target": "Speler zit al in een groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665890, 22], "target": "Je zit niet in een groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 22], "target": "Je zit niet in een groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 65], "target": "Je leidt de groep niet"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 94], "target": "Geen speler geselecteerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 131], "target": "Speler niet gevonden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 170], "target": "Speler zit niet in je groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 31], "target": "Je zit niet in een groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 59], "target": "Teleporteren nog niet beschikbaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 120], "target": "Lijst vernieuwen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 158], "target": "Speler dempen / dempen opheffen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 196], "target": "Uitnodigen voor groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 234], "target": "Leiding overdragen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 272], "target": "Naar groepsleider teleporteren"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 310], "target": "Groep verlaten"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 18], "target": "Lobbyhost"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 46], "target": "Ping: {0} ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 57], "target": "{0} (PvE)", "retention": "Preserves the realm value and PvE acronym."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 95], "target": "{0} (PvP)", "retention": "Preserves the realm value and PvP acronym."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 133], "target": "{0} (Sociaal)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 171], "target": "{0} (RP)", "retention": "Preserves the realm value and roleplay acronym."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 60], "target": "Je zit niet in een groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 89], "target": "Teleporteren nog niet beschikbaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 119], "target": "Je zit in een kerker"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 160], "target": "Geen groepsleider gevonden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 195], "target": "Jij leidt de groep"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 240], "target": "Jullie zitten in dezelfde gebiedssessie"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 270], "target": "De groepsleider is nog aan het laden"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 356], "target": "Introductieopdracht vereist"}

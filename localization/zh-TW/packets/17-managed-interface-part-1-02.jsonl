@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"裝備（分頁 {0}）"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"消耗品（分頁 {0}）"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"交易物品（分頁 {0}）"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"消耗品"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"交易物品"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0}（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" （職業典籍）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" （技能卷軸）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" （已完成）"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> （進行中）"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"任務未完成"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"完成任務"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"選擇任務"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"任務未解鎖"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"任務未完成"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"任務日誌已滿"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"接受任務"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"任務未解鎖"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"經驗值 {0} / {1}（{2}%）"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"已滿"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"消耗品"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"交易物品"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"已售物品"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"購買物品"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"批量購買"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"這位商人不收購物品。"}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"這位商人不收購物品。"}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"沒有價值"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"這位商人不收購這件物品。"}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"不足： "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Shop display uses a dash when it has no value to display."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"消耗品"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"交易物品"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"已售物品"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"幻象： "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"無法塑形"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Quantity prompt begins with the numeric quantity 1."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"已放棄任務： "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"外觀"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"丟棄物品"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"拆分物品"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"批量出售"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"出售物品"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"將物品放入附魔欄"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"放入倉庫"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"丟棄物品"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"鎖定武器"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"顯示／隱藏"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"卸下外觀"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"卸下裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"排序物品"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"消耗品"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"交易物品"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"裝備"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"外觀"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"屬性"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"太貴了"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"儲存並離開"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - 版本 "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"角色檔案已儲存……"}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"角色檔案已儲存……"}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"任務日誌（{0} / {1}）"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"已完成任務：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"已完成任務：0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0}（等級 {1}）"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"任務未解鎖。"}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} 經驗值"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Reward's separately formatted count and item are joined with a space."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Cleared quest pane uses the stock dash."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n（等級 {1}）"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>（職業典籍）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>（技能卷軸）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"空欄位"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"第 {0} 頁／共 {1} 頁"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"第 1 頁／共 1 頁"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"通用技能書"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" 技能書"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" 技能書"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"通用技能"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" 技能"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" 技能"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>基礎屬性：</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i>（生命值上限）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i>（法力上限）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i>（耐力上限）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i>（攻擊力）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i>（靈巧威力）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i>（魔法威力）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i>（防禦力）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i>（魔法防禦力）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i>（暴擊率）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i>（魔法暴擊率）"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i>（閃避率）"}

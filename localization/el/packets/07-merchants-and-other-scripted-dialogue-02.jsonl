@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Η πύλη αναδίδει μια σατανική δύναμη! Δεν μοιάζει με καμιά πύλη που έχεις δει ως τώρα."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ποιο είναι το πεπρωμένο σου;"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ποιο είναι το πεπρωμένο σου;"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Χαίρε, Χαμένη Ψυχή."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Πολλά μένει ακόμη να δεις σ' αυτόν τον κόσμο, μα για την ώρα δεν μπορείς να τα πλησιάσεις."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ώσπου να βρεθούν οι φύλακες, δώσε μου ένα Ομόλογο Εμπειρίας και θα σε ανταμείψω."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Έχεις κανένα Ομόλογο Εμπειρίας; Αν έχεις, μπορώ να σου ανοίξω έναν καινούργιο δρόμο..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Είθε η Ουράνια Φάλαινα να σου φέρει τύχη..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Δεν μπορώ να δεχτώ την προσφορά."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Λοιπόοον...! Τι έχουμε εδώ...;!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Κι άλλη ψυχή που μας έρχεται από άλλον κόσμο;"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Για δες! Ε, μου αρέσει αυτό!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Με λένε Ρούκα και στην εξόρυξη δεν με φτάνει κανείς!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Σαν κι εσένα, ήρθα από άλλον τόπο, ΠΟΛΥ μακριά από δω. Αλλά! Βρήκα τα πατήματά μου και τώρα ήρθα να δείξω τι ξέρω να κάνω!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Για πες, λες να δείξεις στο μετάλλευμα ποιος κάνει κουμάντο;"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Αποστολές Κατασκευής;"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Πουλάς τίποτα;"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Πώς κάνω εξόρυξη;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Γεια σου! Χρειάζεσαι τις υπηρεσίες μου;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Χαίρομαι που σε βλέπω! Θες βοήθεια;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Κάθε μέρα κάνει για εξόρυξη!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ε, ε! Ώρα για μαστορέματα;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Πώς κάνω εξόρυξη;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Αποστολές Κατασκευής;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Πάμε για ανταλλαγή!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Λοιπόν, ορίστε η λιστούλα!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Πάμε για ανταλλαγή!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Εεε, τέτοια τιμή για αξίνες δεν πρόκειται να βρεις πουθενά αλλού!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Αν έχεις τις ράβδους, μπορούμε να φτιάξουμε εξοπλισμό!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Ωω! Μέσα για ανταλλαγή!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Αποστολές Κατασκευής;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Α! Ε, βασικά είναι πανεύκολο!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Πρώτα θα χρειαστείς μια αξίνα. Σου πουλάω εγώ. Έχω καλύτερη έκπτωση στις αξίνες!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Μόλις βρεις αξίνα, ψάξε για κοίτασμα μεταλλεύματος! Τα κοιτάσματα λαμπυρίζουν για τα καλά."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Πλησίασε το κοίτασμα και χρησιμοποίησε την αξίνα! Θα αρχίσεις να βαράς. Η αξίνα είναι αναλώσιμη, να το θυμάσαι!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Πρόσεχε και το επίπεδο του κοιτάσματος! Όσο πιο ψηλά είναι το επίπεδό σου στην Εξόρυξη σε σχέση με το κοίτασμα, τόσο λιγότερη Εμπειρία θα παίρνεις."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Θα συνεχίσεις να σκάβεις ώσπου να στερέψει τελείως το κοίτασμα. Μην ανησυχείς, αυτά τα ρημάδια ξαναβγαίνουν με τον καιρό!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...Κι αυτό ήταν όλο! Ενδιαφέρον; Βαρετό; Εμένα μ' αρέσει!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Τίποτε άλλο; Λέγε!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Αποστολές Κατασκευής;"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Πάμε για ανταλλαγή!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Τέλεια! Σ' ευχαριστώ!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Καλή ανταλλαγή, το παίρνω!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Ευχαριστώ πολύ πολύ!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Μπαα, δεν το παίρνω."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Θα τα καταφέρουμε!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Το 'χεις!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Έγινε!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"Ωραία! Πολύ ωραία!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Γεια σου, καλή μου ψυχή..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Σε ενδιαφέρει καμιά ανταλλαγή; (Μακάρι να έχεις τίποτα φαγώσιμο, πεθαίνω της πείνας...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Καμιά άλλη φορά."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Έχεις καμιά αποστολή;"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Αμέ, ας κάνουμε ανταλλαγή."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Γεια σου, καλή μου ψυχή. Θες να κάνουμε ανταλλαγή;"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Έχεις καμιά αποστολή;"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Πάμε για ανταλλαγή!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Λοιπόν, τι έχει το μενού;"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Έχεις καμιά αποστολή;"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Μάλλον έχω κάτι κατά νου, για να πω την αλήθεια."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ας κάνουμε ανταλλαγή."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Χμ, ευχαριστώ πολύ!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Καλή ανταλλαγή."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Μμμ, μχμ."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Δεν μπορώ να το πάρω."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Δεν με ενδιαφέρει, συγγνώμη."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"Εντάξει, καλή τύχη."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Σου εύχομαι καλή τύχη."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Τέλεια..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Ωραία, ευχαριστώ."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Γεια χαρά! Ψάρεμα ήρθες να κάνεις;"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Με λένε Τόρτα. Έχω όλα τα σύνεργα που χρειάζεσαι για ψάρεμα."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ό,τι ψάρια πιάσεις, φέρ' τα μου να κάνουμε ανταλλαγή! Λοιπόν, τι λες;"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Θα κάνω ανταλλαγή."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ωραία μέρα για ψάρεμα, ε;"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Πήρες κανένα καλάμι ψαρέματος;"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Πάρε κάτι να πιεις και πάμε για ψάρεμα!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Πάντα είναι καλή μέρα. Κακή δεν έχει."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Σε τρώει να πας για ψάρεμα;"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Θα κάνω ανταλλαγή."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ορίστε τι έχω!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Έχω καλή έκπτωση στα καλάμια ψαρέματος!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Χαίρομαι που τ' ακούω! Έχω τα σύνεργα."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Έπιασες τίποτα καλό;"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Ευχαριστώ για τη συναλλαγή!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Ευχαριστώ!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Συμφωνία είναι συμφωνία!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Ωραία περνάμε, ε;"}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Συγγνώμη, αυτό δεν το παίρνω."}

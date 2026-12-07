@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} — חיסולים: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} — חיסולים: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} — חיסולים: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>ניסיון שיתוף מאת {sender}: המשימה {quest} כבר הושלמה.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>ניסיון שיתוף מאת {sender}: המשימה {quest} כבר פעילה אצלך.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>ניסיון שיתוף מאת {sender}: טרם עמדת בדרישות של {quest}.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>המשימה {quest} שותפה איתך על ידי {sender}.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] פתיחה וסגירה של תפריטי הלשוניות\n[{stats}] קיצור לתפריט המאפיינים\n[{skills}] קיצור לתפריט היכולות"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] פתיחה וסגירה של תפריטי הלשוניות\n[Left Shoulder Button] ללשונית הקודמת\n[Right Shoulder Button] ללשונית הבאה"}
+{"id":"level-up-menu-tutorials/3","target":"עכשיו אפשר לקבל ספר מקצוע מאנג׳לה, מסאלי או מאנוק במקדש."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] קיצור לתיק הפריטים\nאפשר להחזיק את מקש הפעולה כדי לאסוף אוטומטית פריטים סמוכים."}
+{"id":"auto-pickup-tutorials/2","target":"אפשר להחזיק את [X] כדי לאסוף אוטומטית פריטים סמוכים."}
+{"id":"crown-count/1","target":"{amount:n0} כתר"}
+{"id":"crown-count/2","target":"{amount:n0} כתרים"}
+{"id":"crown-count/3","target":"{amount:n0} כתרים"}
+{"id":"lobby-result-count/1","target":"נמצא לובי אחד ({count})."}
+{"id":"lobby-result-count/2","target":"תוצאות חיפוש לובי: {count}."}
+{"id":"colossus-branch-pools/1","target":"אי אפשר להשאיר לו את כל הכיף, נכון?"}
+{"id":"colossus-branch-pools/2","target":"נראה שהוא זקוק לעזרתנו, אחי."}
+{"id":"colossus-branch-pools/3","target":"חזק, מה? בנינו אותו בעצמנו!"}
+{"id":"colossus-branch-pools/4","target":"באנו להרוס את המסיבה!"}
+{"id":"colossus-branch-pools/5","target":"היציר שלנו צריך קצת עזרה, אחי..."}
+{"id":"colossus-branch-pools/6","target":"איזה יופי, יש פה הרפתקנים שנלחמים ביציר שלנו!"}
+{"id":"colossus-branch-pools/7","target":"שוב כאן? לא הספיק לך?"}
+{"id":"colossus-branch-pools/8","target":"הנה הם שוב, אחי."}
+{"id":"colossus-branch-pools/9","target":"נדמה לך שיש לך עוד סיכוי?"}
+{"id":"colossus-branch-pools/10","target":"נשמח לגרום לך לסבול שוב!"}
+{"id":"colossus-branch-pools/11","target":"כמה עלוב!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>זמן צינון: {seconds} שנ׳.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>עלות: {mana} מאנה.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>עלות: {health} נק׳ חיים.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>עלות: {stamina} סיבולת.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>זמן הטלה: {seconds} שנ׳.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>הטלה מיידית.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>יש להחזיק [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>יש להחזיק [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>נדרש מגן.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>נדרש נשק לקרב פנים אל פנים.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>נדרש נשק כבד לקרב פנים אל פנים.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>נדרש נשק לטווח רחוק.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>נדרש נשק כבד לטווח רחוק.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>נדרש נשק קסום.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>נדרש נשק קסום כבד.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (סיכוי של {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>כל {rate} שנ׳</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>משך ההשפעה: {duration} שנ׳</color>."}
+{"id":"steam-lobby-join-status/1","target":"מתחברים..."}
+{"id":"steam-lobby-join-status/2","target":"מנסים ליצור קשר..."}
+{"id":"steam-lobby-join-status/3","target":"מחכים לאות..."}
+{"id":"steam-lobby-join-status/4","target":"נושאים דרשה... או שאמרנו טעינה מראש?"}
+{"id":"steam-lobby-join-status/5","target":"מחפשים דרך פנימה..."}
+{"id":"steam-lobby-join-status/6","target":"מחזיקים אצבעות..."}
+{"id":"steam-lobby-join-status/7","target":"מצפים..."}
+{"id":"steam-lobby-join-status/8","target":"מחזיקים מעמד..."}
+{"id":"steam-lobby-join-status/9","target":"מתפללים..."}
+{"id":"steam-lobby-join-status/10","target":"ממתינים..."}
+{"id":"steam-lobby-join-status/11","target":"מקווים..."}
+{"id":"steam-lobby-join-status/12","target":"מסתדרים..."}
+{"id":"steam-lobby-join-status/13","target":" (לביטול: CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (לביטול: כפתור Back)"}
+{"id":"generated-network-notices/1","target":"הדלת נעולה. נדרש מפתח למבוך."}
+{"id":"generated-network-notices/2","target":"כל הכוחות שלך התחדשו."}
+{"id":"generated-network-notices/3","target":"חיסלת את {player}."}
+{"id":"generated-network-notices/4","target":"כדי לשלוח הודעות בצ׳אט הקבוצה, צריך להצטרף לקבוצה."}
+{"id":"generated-network-notices/5","target":"מצב שידור פעיל בלובי הזה."}
+{"id":"generated-network-notices/6","target":"התחברות: {player}."}
+{"id":"generated-network-notices/7","target":"כיבוי השרת בוטל."}
+{"id":"generated-network-notices/8","target":"חסימה בשרת: {player}."}
+{"id":"generated-network-notices/9","target":"הוצאה מהשרת: {player}."}
+{"id":"generated-network-notices/10","target":"השרת יכבה בקרוב (טיימר שנקבע: {count})."}
+{"id":"generated-network-notices/11","target":"השרת יכבה בעוד {seconds} שנ׳..."}
+{"id":"generated-network-notices/12","target":"השרת יכבה בעוד {seconds} שנ׳..."}
+{"id":"generated-network-notices/13","target":"התנתקות מהשרת: {player}."}
+{"id":"generated-network-notices/14","target":"אבד החיבור לדמות שאליה נשלחה ההזמנה."}
+{"id":"generated-network-notices/15","target":"ההזמנה שלך נדחתה על ידי {player}."}
+{"id":"generated-network-notices/16","target":"המנוחה מחזירה לך כוחות..."}
+{"id":"generated-network-notices/17","target":"השפעת המנוחה פגה."}
+{"id":"generated-network-notices/18","target":"הדמות המבוקשת לא נמצאה."}
+{"id":"generated-network-notices/19","target":"{player} כבר בקבוצה."}
+{"id":"generated-network-notices/20","target":"{player} כרגע ללא אפשרות להצטרף."}
+{"id":"generated-network-notices/21","target":"{player} כרגע ללא אפשרות להצטרף."}
+{"id":"generated-network-notices/22","target":"שולחים הזמנה אל {player}..."}
+{"id":"generated-network-notices/23","target":"העברת את הנהגת הקבוצה לידי {player}."}
+{"id":"generated-network-notices/24","target":"הקבוצה עכשיו בהנהגתך."}
+{"id":"generated-network-notices/25","target":"ניסיון להחיות אותך מצד {player}."}
+{"id":"generated-network-notices/26","target":"מראה הנוי של הקסדה מתפוגג."}
+{"id":"generated-network-notices/27","target":"מראה הנוי של שריון החזה מתפוגג."}
+{"id":"generated-network-notices/28","target":"מראה הנוי של מגיני הרגליים מתפוגג."}
+{"id":"generated-network-notices/29","target":"מראה הנוי של הגלימה מתפוגג."}
+{"id":"generated-network-notices/30","target":"מראה הנוי של המגן מתפוגג."}
+{"id":"generated-network-notices/31","target":"הדלת נעולה. נדרש מפתח למבוך."}
+{"id":"generated-network-notices/32","target":"נאסף: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"אין מספיק {cost}."}
+{"id":"generated-network-notices/34","target":"נקנה: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"הפריט {item} נעלם."}
+{"id":"generated-network-notices/36","target":"הושלך: {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"נמכר: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"הושלך: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"התקבלו נקודות מאפיינים. (+{count})"}
+{"id":"generated-network-notices/40","target":"התקבל ניסיון. (+{amount})"}
+{"id":"generated-network-notices/41","target":"עלייה לדרגה {level}: {player}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>הגעת לדרגה {level}!</color>"}
+{"id":"generated-network-notices/43","target":"התקבלו נקודות מאפיינים. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} — עלייה לדרגה {level} במקצוע {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>הגעת לדרגה {level} במקצוע {profession}!</color>"}
+{"id":"generated-network-notices/46","target":"התקבל ניסיון במקצוע {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} — מקצוע חדש: {class}!"}
+{"id":"generated-network-notices/48","target":"{player} — התמחות חדשה: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>המקצוע החדש שלך: {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>ההתמחות החדשה שלך: {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"כישוף נוכחי: {modifier}"}
+{"id":"gear-modifier-display/4","target":"הוטל כישוף חדש: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"יכולת חדשה שנלמדה: {skill}"}
+{"id":"vanity-cost/1","target":"אין מספיק יחידות של {item}"}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

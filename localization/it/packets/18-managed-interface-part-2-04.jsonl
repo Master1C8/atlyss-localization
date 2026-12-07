@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Registro missioni pieno"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Hai già in corso questa missione"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Inventario pieno: impossibile accettare la missione"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Hai recuperato l’oggetto dell’obiettivo: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Missione accettata: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Inventario equipaggiamento pieno"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Inventario consumabili pieno"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Inventario oggetti da scambio pieno"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Missione abbandonata: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Non fai parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Non sei a capo del gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Keep the localized item parameter and both objective counts in the exact stock layout."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Hai consegnato x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" completata!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Condivisione della missione "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" con "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Punti abilità azzerati."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Hai già una classe"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Impossibile passare a {0}. Livello richiesto: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Non puoi scegliere una classe qui"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Hai già una sottoclasse"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Classe richiesta: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Classe richiesta - "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Livello richiesto - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Non puoi scegliere una classe qui"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Hai ottenuto punti abilità. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Abilità lanciata: "}

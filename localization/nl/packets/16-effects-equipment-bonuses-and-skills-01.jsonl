@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Ontgrendelt en versterkt opgeladen aanvallen en springaanvallen met wapens op basis van Behendigheid.</color>\n\nVoor een opgeladen aanval: $CHARGEATKINPUT.\n\nGeeft ook <color=yellow>40%</color> extra schade met wapens op basis van Behendigheid."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Ontgrendelt opgeladen aanvallen met wapens op basis van Geest.</color>\n\nVoor een opgeladen aanval: $CHARGEATKINPUT.\n\nGeeft ook <color=yellow>40%</color> extra schade met wapens op basis van Geest."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Ontgrendelt en versterkt opgeladen aanvallen en springaanvallen met wapens op basis van Kracht.</color>\n\nVoor een opgeladen aanval: $CHARGEATKINPUT.\n\nGeeft ook <color=yellow>40%</color> extra schade met wapens op basis van Kracht."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Treft doelen vlak voor je tot vier keer voor telkens $DMG schade. Kan niet worden ontweken."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Daagt omringende doelen uit, brengt je dreiging bij hen op het maximum en verlaagt hun verdediging."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Vuurt een waaier van projectielen af die twee keer \n$DMG schade toebrengen."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Vuurt een gericht schot af dat door doelen heen gaat en $DMG schade toebrengt. Kan niet worden ontweken."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Vuurt drie vuurprojectielen tegelijk af die $DMG vuurschade toebrengen. De eerste twee vliegen vooruit, terwijl het derde om je heen draait."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Vuurt meerdere ijsnaalden af die elk $DMG waterschade toebrengen. Veroorzaakt een magisch effect dat doelen vertraagt."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Laat een rij van negen steenpunten uit de grond rijzen die elk $DMG aardeschade toebrengen. Kan bij een treffer een bloeding veroorzaken."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Roept vlak voor je drie zuilen ijskoud water op die elk $DMG waterschade toebrengen."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Stuurt een teken van windmagie voor je uit dat getroffen doelen ver terugstoot. Brengt $DMG natuurschade toe."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Roept een enorm rotsblok op en slaat het tegen de grond, waardoor doelen worden teruggestoten. Brengt $DMG aardeschade toe."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Geneest jou en nabije bondgenoten onmiddellijk voor $DMG."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Herstelt <color=yellow>50</color> mana ten koste van je gezondheid."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Vult onmiddellijk al je uithoudingsvermogen aan ten koste van mana."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Voorkomt sterke terugstoting bij aanvallen tot en met twee niveaus boven het niveau van de Krijger. <color=yellow>Geldt niet voor vallen en omgevingsgevaren.</color>\n\nBlokkeren kost <color=yellow>50%</color> minder uithoudingsvermogen.\n\nBovendien heb je <color=yellow>45%</color> kans dat een geslaagde blokkering geen uithoudingsvermogen kost."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Laat de Krijger naar voren schieten en doelen vlakbij raken met een zware aanval die elk doel $DMG schade toebrengt. \n\nHoud $DASHINPUT ingedrukt om op te laden. Laat los zodra de aanval volledig is opgeladen. <color=yellow>Je kunt niet opladen tijdens het blokkeren, aanvallen of gebruiken van andere vaardigheden.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Laat de Krijger schade van een aanval van dichtbij terugkaatsen naar de aanvaller als die aanval wordt gepareerd.\n\nVerlengt bovendien zowel het tijdsvenster om te pareren als de tijd dat het doel uit balans is na een parering met <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Brengt nabije doelen $DMG schade toe en laat ze daarna bloeden."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"De Krijger werpt het wapen als een boemerang. Het blijft $DMG schade toebrengen zolang het doelen raakt."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Brengt doelen vlakbij met een dodelijke slag $DMG schade toe. Doelen die geen elite zijn en <color=yellow>30% of minder</color> gezondheid hebben, sterven onmiddellijk. \n\nDe Krijger krijgt <color=yellow>15%</color> van de toegebrachte schade terug als gezondheid."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"De Krijger en nabije bondgenoten raken in een razernij, waardoor <color=lime>al hun krachtwaarden tijdelijk stijgen.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Brengt doelen vlakbij $DMG schade toe en verdooft ze."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Slaat op de grond en veroorzaakt een schokgolf die doelen $DMG schade toebrengt."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Stampt op de grond en brengt nabije doelen $DMG schade toe."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Geeft de Paladijn gratie en een gelijkmatige geest. Verhoogt magische kracht en magische verdediging met <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Vormt een heilige bron onder de Paladijn die nabije doelen geleidelijk schade toebrengt en de Paladijn en nabije bondgenoten geleidelijk geneest. Beide effecten hebben een waarde van $DMG. Wekt veel dreiging op."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Geeft de Paladijn een heilig zegel, waardoor de volgende aanval van dichtbij doelen vlakbij $DMG extra schade toebrengt."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Ontgrendelt de mogelijkheid om je snel te verplaatsen door te teleporteren. Druk twee keer kort op $DASHINPUT om te teleporteren."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Verhoogt de snelheid van manaherstel met <color=yellow>36%</color> en de maximale mana met <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Roept een bron van explosieve arcane magie op die getroffen doelen $DMG schade toebrengt."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Vuurt een magisch projectiel af dat bij inslag ontploft. Het kan tot vier keer raken en brengt per treffer maar liefst $DMG schade toe."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Roept een arcane klauw met kort bereik op die doelen twee keer raakt en per uithaal $DMG schade toebrengt."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Vuurt een doorborende arcane speer met kort bereik af en brengt $DMG schade toe. Belemmert de beweging van doelen vlakbij."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Geeft jou en nabije bondgenoten een mystieke zegen."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Laat een ring van magische energie om je heen uitzetten, die $DMG schade toebrengt en getroffen doelen terugstoot."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Vormt een magisch schild om je heen dat schade absorbeert."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Herstelt $DMG gezondheid bij jou en nabije bondgenoten."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Roept een uiteenspattende wolk van schaduwmagie op die $DMG schaduwschade toebrengt. Verblindt getroffen doelen, waardoor ze minder nauwkeurig raken."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Jaagt doelen die geen elite zijn binnen een straal om je heen angst aan, waardoor ze korte tijd doelloos uiteenrennen."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Geeft jou en nabije bondgenoten een versterking waarmee jullie vaardigheden sneller inzetten en minder lang op hergebruik hoeven te wachten."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Laat een tijdlang ijsscherven uit de lucht neerkomen. Doelen binnen het gebied bevriezen en krijgen $DMG waterschade."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Ontketent een brede kegel van vuurmagie die $DMG vuurschade toebrengt en getroffen doelen binnen het gebied in brand zet."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Roept een teken op waaruit een wervel van schaduwmagie ontstaat. Die kan doelen in het gebied tot drie keer raken voor telkens $DMG schaduwschade."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Roept een aanvallende magische metgezel op die de Magiër volgt en dezelfde doelen aanvalt. De metgezel brengt $DMG magische schade toe. <color=yellow>\n\nZolang de metgezel rondloopt, is je maximale mana verlaagd met de manakosten van deze vaardigheid.</color> Gebruik de vaardigheid opnieuw om de metgezel weg te sturen."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Zegent jou en nabije bondgenoten. Voor iedereen stijgt de bonus op verdiende ervaring met 5% en nemen de weerstand tegen heilige schade en de genezingsbonus toe."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Geeft jou en omringende bondgenoten een barrière van licht die doelen straft als ze jullie raken."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Vuurt een heilige straal af die bondgenoten op zijn pad geneest en doelen telkens $DMG heilige schade toebrengt als ze geraakt worden."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Heft nadelige toestanden op bij jou en omringende bondgenoten."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Plaatst een heilige tijdbom op omringende doelen, die $DMG heilige schade toebrengt en hun weerstand tegen heilige schade verlaagt."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Roept een heilig teken op dat jou en omringende bondgenoten voor $DMG geneest en jullie gezondheid daarna geleidelijk blijft herstellen."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Brengt alle gesneuvelde bondgenoten binnen een grote straal weer tot leven en herstelt al hun gezondheid."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Geeft jou en nabije bondgenoten een beschermend effect dat jullie weerstand tegen schaduwschade en jullie magische verdediging verhoogt."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Ontgrendelt <color=yellow>drievoudig springen, springen vanuit een sprintstoot en stuiteren.</color>\n\nDruk twee keer kort op $DASHINPUT om vanuit een sprintstoot te springen. Houd de toets ingedrukt om te stuiteren."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Geeft <color=yellow>15%</color> extra ontwijking en verhoogt zowel je beginsnelheid bij het bewegen als je snelheid tijdens een sprintstoot."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Plaatst een explosieve val die afgaat zodra er doelen dichtbij komen en $DMG schade toebrengt."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Plaatst een val om je heen die doelen binnen het gebied voortdurend $DMG schade toebrengt."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Geeft jou en nabije bondgenoten een opwekkende zegen die de behendigheid verhoogt."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Raakt nabije doelen, brengt $DMG schade toe en vergiftigt ze."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Roept mist op waardoor je verdwijnt en korte tijd geneest zolang je onzichtbaar bent."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Overvalt doelen vlakbij en brengt $DMG schade toe. Getroffen wezens raken verdoofd en laten geld vallen. Wezens die al overvallen zijn, laten niet opnieuw geld vallen."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Vuurt een projectiel met een laagje gif af dat $DMG schade toebrengt en het doel vergiftigt."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Vuurt een projectiel de lucht in dat in het gebied eronder scherven laat neerkomen. \n\nBrengt doelen in het gebied voortdurend $DMG schade toe."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Geeft de zegen Vrije inzet. De volgende geschikte vaardigheid wordt onmiddellijk uitgevoerd en kost geen mana, gezondheid of uithoudingsvermogen. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Geeft een versterking waardoor je volgende aanval 100% kans op een kritieke treffer heeft."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Verhoogt je bewegingssnelheid en je ontwijking."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Brengt je terug naar het Heiligdom en opent een portaal naar de plek waar je vandaan kwam. <color=lime>Alleen buiten het Heiligdom te gebruiken.</color>\n\nDruk op $RECALLINPUT om terug te keren."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Geeft een genezende toestand die geleidelijk gezondheid herstelt."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Brengt een gesneuvelde bondgenoot weer tot leven."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Gooit een steen die $DMG schade toebrengt en veel dreiging opwekt."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Vuurt een aftappend projectiel af dat op het getroffen doel griezelige bloedzuigers laat verschijnen. Jij geneest wanneer ze schade toebrengen."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Geeft een zegen die terugstoting voorkomt en inkomende aanvallen automatisch pareert als ze te pareren zijn."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Lenigheid"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Verhoogt ontwijking met $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Versterking"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Verhoogt verdediging met $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regeneratie"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Herstelt $BASEPOWER gezondheid $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Wijsheid"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Verhoogt magische verdediging met $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Beheksting"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Verlaagt alle krachtwaarden met $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Verbranding"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH vuurschade $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Kou"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Verlaagt bewegingssnelheid met $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Broosheid"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Verlaagt verdediging met $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Scheurwond"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER bloedingsschade $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Gif"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH natuurschade $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fysiek"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Magisch"}

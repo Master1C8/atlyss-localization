@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} का संहार: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} का संहार: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} का संहार: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} ने आपके साथ {quest} अभियान साझा करने की कोशिश की, मगर यह अभियान आपने पहले ही पूरा कर लिया है।</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} ने आपके साथ {quest} अभियान साझा करने की कोशिश की, मगर यह आपके अभियानों की सूची में पहले से है।</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} ने आपके साथ {quest} अभियान साझा करने की कोशिश की, मगर इसकी शर्तें अभी पूरी नहीं हैं।</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} ने आपके साथ {quest} अभियान साझा किया।</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] टैब मेनू खोलें या बंद करें\n[{stats}] आँकड़ों का मेनू खोलें\n[{skills}] कौशल मेनू खोलें"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] टैब मेनू खोलें या बंद करें\n[Left Shoulder Button] पिछला टैब मेनू\n[Right Shoulder Button] अगला टैब मेनू"}
+{"id":"level-up-menu-tutorials/3","target":"अब अभयधाम में एंजेला, सैली या एनोक से वर्ग-ग्रंथ लिया जा सकता है।"}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] वस्तु-सूची खोलें\nआसपास की वस्तुएँ अपने-आप उठाने के लिए संपर्क की कुंजी दबाए रखें।"}
+{"id":"auto-pickup-tutorials/2","target":"आसपास की वस्तुएँ अपने-आप उठाने के लिए [X] दबाए रखें।"}
+{"id":"crown-count/1","target":"{amount:n0} मुकुट"}
+{"id":"crown-count/2","target":"{amount:n0} मुकुट"}
+{"id":"crown-count/3","target":"{amount:n0} मुकुट"}
+{"id":"lobby-result-count/1","target":"{count} लॉबी मिली।"}
+{"id":"lobby-result-count/2","target":"{count} लॉबियाँ मिलीं।"}
+{"id":"colossus-branch-pools/1","target":"सारा मज़ा वही अकेला कैसे ले सकता है!"}
+{"id":"colossus-branch-pools/2","target":"लगता है उसे हमारी मदद चाहिए, भाई।"}
+{"id":"colossus-branch-pools/3","target":"दमदार है, है ना? हमने उसे खुद बनाया है!"}
+{"id":"colossus-branch-pools/4","target":"इस जश्न में खलल डालने आ गए हम!"}
+{"id":"colossus-branch-pools/5","target":"हमारे बनाए योद्धा को थोड़ी मदद चाहिए, भाई..."}
+{"id":"colossus-branch-pools/6","target":"वाह, हमारी रचना से साहसियों की भिड़ंत हो रही है!"}
+{"id":"colossus-branch-pools/7","target":"फिर हाज़िर हो, एक और मुकाबले के लिए?"}
+{"id":"colossus-branch-pools/8","target":"इनकी फिर वापसी हुई है, भाई।"}
+{"id":"colossus-branch-pools/9","target":"तुम्हें लगता है कि अब भी कोई मौका है?"}
+{"id":"colossus-branch-pools/10","target":"तुम्हें फिर तड़पाने में हमें बड़ी खुशी होगी!"}
+{"id":"colossus-branch-pools/11","target":"क्या दयनीय हाल है!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>दोबारा प्रयोग तक {seconds} सेकंड।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>खर्च: {mana} माना।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>खर्च: {health} स्वास्थ्य।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>खर्च: {stamina} दमखम।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>प्रयोग में {seconds} सेकंड लगते हैं।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>तुरंत प्रयोग।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>दबाए रखें [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>दबाए रखें [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>ढाल चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>पास से वार करने वाला हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>पास से वार करने वाला भारी हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>दूर से वार करने वाला हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>दूर से वार करने वाला भारी हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>जादुई हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>भारी जादुई हथियार चाहिए।</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% संभावना)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>हर {rate} सेकंड में</color>।"}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>{duration} सेकंड तक असर रहता है</color>।"}
+{"id":"steam-lobby-join-status/1","target":"कनेक्शन बन रहा है..."}
+{"id":"steam-lobby-join-status/2","target":"संपर्क साधने की कोशिश..."}
+{"id":"steam-lobby-join-status/3","target":"संकेत का इंतज़ार..."}
+{"id":"steam-lobby-join-status/4","target":"प्रवचन... या प्री-कैशिंग?"}
+{"id":"steam-lobby-join-status/5","target":"भीतर जाने का रास्ता ढूँढ़ रहे हैं..."}
+{"id":"steam-lobby-join-status/6","target":"बस किस्मत साथ दे..."}
+{"id":"steam-lobby-join-status/7","target":"उत्सुकता बढ़ रही है..."}
+{"id":"steam-lobby-join-status/8","target":"धीरज रख रहे हैं..."}
+{"id":"steam-lobby-join-status/9","target":"दुआ कर रहे हैं..."}
+{"id":"steam-lobby-join-status/10","target":"प्रतीक्षा जारी है..."}
+{"id":"steam-lobby-join-status/11","target":"उम्मीद लगाए हैं..."}
+{"id":"steam-lobby-join-status/12","target":"किसी तरह संभाल रहे हैं..."}
+{"id":"steam-lobby-join-status/13","target":" (रद्द करने के लिए CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (रद्द करने के लिए Back Button)"}
+{"id":"generated-network-notices/1","target":"दरवाज़ा बंद है। इसे खोलने के लिए कालकोठरी की चाबी चाहिए।"}
+{"id":"generated-network-notices/2","target":"आपमें फिर से पूरी जान आ गई है।"}
+{"id":"generated-network-notices/3","target":"आपने {player} को मार गिराया।"}
+{"id":"generated-network-notices/4","target":"दल की चैट में संदेश भेजने के लिए किसी दल में शामिल होना ज़रूरी है।"}
+{"id":"generated-network-notices/5","target":"इस लॉबी में स्ट्रीम मोड चालू है।"}
+{"id":"generated-network-notices/6","target":"{player} का कनेक्शन जुड़ गया।"}
+{"id":"generated-network-notices/7","target":"सर्वर बंद करने का आदेश रद्द हुआ।"}
+{"id":"generated-network-notices/8","target":"सर्वर पर {player} के आने पर रोक है।"}
+{"id":"generated-network-notices/9","target":"{player} को सर्वर से निकाल दिया गया।"}
+{"id":"generated-network-notices/10","target":"सर्वर जल्द ही बंद होगा (तय समय: {count})।"}
+{"id":"generated-network-notices/11","target":"सर्वर {seconds} सेकंड में बंद होगा..."}
+{"id":"generated-network-notices/12","target":"सर्वर {seconds} सेकंड में बंद होगा..."}
+{"id":"generated-network-notices/13","target":"{player} का सर्वर से कनेक्शन टूट गया।"}
+{"id":"generated-network-notices/14","target":"जिसे निमंत्रण भेजा था, उससे कनेक्शन टूट गया।"}
+{"id":"generated-network-notices/15","target":"{player} ने आपका निमंत्रण ठुकरा दिया।"}
+{"id":"generated-network-notices/16","target":"आराम से अब तरोताज़ा महसूस हो रहा है..."}
+{"id":"generated-network-notices/17","target":"आराम का असर अब खत्म हो गया है।"}
+{"id":"generated-network-notices/18","target":"किसी खिलाड़ी से मेल नहीं मिला।"}
+{"id":"generated-network-notices/19","target":"{player} पहले से ही एक दल में है।"}
+{"id":"generated-network-notices/20","target":"{player} अभी व्यस्त है।"}
+{"id":"generated-network-notices/21","target":"{player} अभी व्यस्त है।"}
+{"id":"generated-network-notices/22","target":"{player} को निमंत्रण भेज रहे हैं..."}
+{"id":"generated-network-notices/23","target":"आपने दल की कमान {player} को सौंप दी।"}
+{"id":"generated-network-notices/24","target":"अब दल की कमान आपके हाथ में है।"}
+{"id":"generated-network-notices/25","target":"{player} आपको फिर से जीवित करने की कोशिश में है।"}
+{"id":"generated-network-notices/26","target":"सिर के कवच वाले खाने का सजावटी रूप मिट गया।"}
+{"id":"generated-network-notices/27","target":"धड़ के कवच वाले खाने का सजावटी रूप मिट गया।"}
+{"id":"generated-network-notices/28","target":"पैरों के पहनावे वाले खाने का सजावटी रूप मिट गया।"}
+{"id":"generated-network-notices/29","target":"लबादे वाले खाने का सजावटी रूप मिट गया।"}
+{"id":"generated-network-notices/30","target":"ढाल वाले खाने का सजावटी रूप मिट गया।"}
+{"id":"generated-network-notices/31","target":"दरवाज़ा बंद है। इसे खोलने के लिए कालकोठरी की चाबी चाहिए।"}
+{"id":"generated-network-notices/32","target":"उठाई गई मुद्रा: {currency}। (+{amount})"}
+{"id":"generated-network-notices/33","target":"पर्याप्त मात्रा नहीं: {cost}।"}
+{"id":"generated-network-notices/34","target":"{item} की खरीद हुई (x{quantity})।"}
+{"id":"generated-network-notices/35","target":"गायब हुई वस्तु: {item}।"}
+{"id":"generated-network-notices/36","target":"गिराई गई मुद्रा: {amount} {currency}।"}
+{"id":"generated-network-notices/37","target":"{item} की बिक्री हुई (x{quantity})।"}
+{"id":"generated-network-notices/38","target":"गिराई गई वस्तु: {item}। (-{quantity})"}
+{"id":"generated-network-notices/39","target":"गुण-अंक मिले। (+{count})"}
+{"id":"generated-network-notices/40","target":"अनुभव मिला। (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} का स्तर बढ़कर {level} हो गया।"}
+{"id":"generated-network-notices/42","target":"<color=yellow>अब आपका स्तर {level} है!</color>"}
+{"id":"generated-network-notices/43","target":"गुण-अंक मिले। (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} का {profession} स्तर बढ़कर {level} हो गया।"}
+{"id":"generated-network-notices/45","target":"<color=yellow>आपका {profession} स्तर बढ़कर {level} हो गया!</color>"}
+{"id":"generated-network-notices/46","target":"{profession} का अनुभव मिला। (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} का नया वर्ग: {class}!"}
+{"id":"generated-network-notices/48","target":"{player} का नया उपवर्ग: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>अब आपका वर्ग है {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>अब आपका नया उपवर्ग है {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"अभी चढ़ा मंत्र: {modifier}"}
+{"id":"gear-modifier-display/4","target":"आपके साज-सामान पर {modifier} मंत्र चढ़ गया!"}
+{"id":"skill-scroll-learning/1","target":"सीखा गया कौशल: {skill}"}
+{"id":"vanity-cost/1","target":"मात्रा कम है: {item}।"}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

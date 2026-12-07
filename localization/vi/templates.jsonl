@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Đã hạ {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Đã hạ {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Đã hạ {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} đã thử chia sẻ nhiệm vụ {quest}, nhưng bạn đã hoàn thành nhiệm vụ này.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} đã thử chia sẻ nhiệm vụ {quest}, nhưng bạn đang làm nhiệm vụ này.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} đã thử chia sẻ nhiệm vụ {quest}, nhưng bạn chưa đủ điều kiện.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} đã chia sẻ nhiệm vụ {quest} với bạn.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Hiện hoặc ẩn menu Tab\n[{stats}] Mở bảng chỉ số\n[{skills}] Mở bảng kỹ năng"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Hiện hoặc ẩn menu Tab\n[Left Shoulder Button] Sang thẻ trước\n[Right Shoulder Button] Sang thẻ sau"}
+{"id":"level-up-menu-tutorials/3","target":"Giờ bạn có thể nhận Sách nghề từ Angela, Sally hoặc Enok ở Thánh Điện."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Mở túi đồ\nBạn có thể giữ phím tương tác để tự động nhặt vật phẩm ở gần."}
+{"id":"auto-pickup-tutorials/2","target":"Bạn có thể giữ [X] để tự động nhặt vật phẩm ở gần."}
+{"id":"crown-count/1","target":"{amount:n0} Xu Vương Miện"}
+{"id":"crown-count/2","target":"{amount:n0} Xu Vương Miện"}
+{"id":"crown-count/3","target":"{amount:n0} Xu Vương Miện"}
+{"id":"lobby-result-count/1","target":"Tìm thấy {count} phòng."}
+{"id":"lobby-result-count/2","target":"Tìm thấy {count} phòng."}
+{"id":"colossus-branch-pools/1","target":"Đâu thể để hắn vui một mình được!"}
+{"id":"colossus-branch-pools/2","target":"Có vẻ hắn cần anh em mình giúp rồi."}
+{"id":"colossus-branch-pools/3","target":"Hắn mạnh đấy chứ? Chính anh em ta làm ra hắn đấy!"}
+{"id":"colossus-branch-pools/4","target":"Anh em ta đến phá cuộc vui đây!"}
+{"id":"colossus-branch-pools/5","target":"Tạo vật của anh em mình cần giúp rồi..."}
+{"id":"colossus-branch-pools/6","target":"Hay quá, có mấy nhà thám hiểm đang đánh tạo vật của anh em ta kìa!"}
+{"id":"colossus-branch-pools/7","target":"Lại đến xin thêm đòn à?"}
+{"id":"colossus-branch-pools/8","target":"Huynh đệ à, bọn chúng quay lại nữa rồi kìa."}
+{"id":"colossus-branch-pools/9","target":"Các ngươi tưởng lần này có cơ hội sao?"}
+{"id":"colossus-branch-pools/10","target":"Anh em ta sẵn lòng cho các ngươi nếm khổ thêm lần nữa!"}
+{"id":"colossus-branch-pools/11","target":"Thảm hại quá!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Hồi chiêu {seconds} giây.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Tiêu hao {mana} Mana.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Tiêu hao {health} Máu.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Tiêu hao {stamina} Thể lực.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Thi triển trong {seconds} giây.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Thi triển tức thì.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>giữ [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>giữ [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Cần có khiên.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Cần có vũ khí cận chiến.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Cần có vũ khí cận chiến hạng nặng.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Cần có vũ khí tầm xa.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Cần có vũ khí tầm xa hạng nặng.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Cần có vũ khí phép thuật.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Cần có vũ khí phép thuật hạng nặng.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (Xác suất {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>mỗi {rate} giây</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Kéo dài {duration} giây</color>."}
+{"id":"steam-lobby-join-status/1","target":"Đang kết nối..."}
+{"id":"steam-lobby-join-status/2","target":"Đang cố thông linh..."}
+{"id":"steam-lobby-join-status/3","target":"Đang đợi tín hiệu..."}
+{"id":"steam-lobby-join-status/4","target":"Đang giảng đạo... hay đang nạp trước bộ đệm nhỉ?"}
+{"id":"steam-lobby-join-status/5","target":"Đang tìm lối vào..."}
+{"id":"steam-lobby-join-status/6","target":"Đang cầu may..."}
+{"id":"steam-lobby-join-status/7","target":"Đang trông ngóng..."}
+{"id":"steam-lobby-join-status/8","target":"Vẫn đang cầm cự..."}
+{"id":"steam-lobby-join-status/9","target":"Đang cầu nguyện..."}
+{"id":"steam-lobby-join-status/10","target":"Đang chờ đợi..."}
+{"id":"steam-lobby-join-status/11","target":"Đang hy vọng..."}
+{"id":"steam-lobby-join-status/12","target":"Đang xoay xở..."}
+{"id":"steam-lobby-join-status/13","target":" (Nhấn CTRL + F12 để hủy)"}
+{"id":"steam-lobby-join-status/14","target":" (Nhấn Back Button để hủy)"}
+{"id":"generated-network-notices/1","target":"Cửa đã khóa. Cần Chìa khóa hầm ngục."}
+{"id":"generated-network-notices/2","target":"Bạn cảm thấy đã hồi phục hoàn toàn."}
+{"id":"generated-network-notices/3","target":"Bạn đã hạ {player}."}
+{"id":"generated-network-notices/4","target":"Bạn phải vào nhóm mới gửi được tin nhắn trong kênh nhóm."}
+{"id":"generated-network-notices/5","target":"Phòng này đã bật Chế độ phát trực tiếp."}
+{"id":"generated-network-notices/6","target":"{player} đã kết nối."}
+{"id":"generated-network-notices/7","target":"Đã hủy tắt máy chủ."}
+{"id":"generated-network-notices/8","target":"{player} bị cấm vào máy chủ."}
+{"id":"generated-network-notices/9","target":"{player} đã bị đuổi khỏi máy chủ."}
+{"id":"generated-network-notices/10","target":"Máy chủ sắp tắt (Hẹn giờ: {count})."}
+{"id":"generated-network-notices/11","target":"Máy chủ sẽ tắt sau {seconds} giây..."}
+{"id":"generated-network-notices/12","target":"Máy chủ sẽ tắt sau {seconds} giây..."}
+{"id":"generated-network-notices/13","target":"{player} đã ngắt kết nối với máy chủ."}
+{"id":"generated-network-notices/14","target":"Đã mất kết nối với người chơi được mời."}
+{"id":"generated-network-notices/15","target":"{player} đã từ chối lời mời của bạn."}
+{"id":"generated-network-notices/16","target":"Bạn thấy khỏe khoắn sau khi nghỉ ngơi..."}
+{"id":"generated-network-notices/17","target":"Hiệu ứng nghỉ ngơi đã hết."}
+{"id":"generated-network-notices/18","target":"Không tìm thấy người chơi."}
+{"id":"generated-network-notices/19","target":"{player} đã ở trong một nhóm."}
+{"id":"generated-network-notices/20","target":"{player} đang bận."}
+{"id":"generated-network-notices/21","target":"{player} đang bận."}
+{"id":"generated-network-notices/22","target":"Đang mời {player}..."}
+{"id":"generated-network-notices/23","target":"Bạn đã chuyển quyền trưởng nhóm cho {player}."}
+{"id":"generated-network-notices/24","target":"Bạn đã trở thành trưởng nhóm."}
+{"id":"generated-network-notices/25","target":"{player} đang tìm cách hồi sinh bạn."}
+{"id":"generated-network-notices/26","target":"Ngoại hình trang bị ở ô Mũ đã tan biến."}
+{"id":"generated-network-notices/27","target":"Ngoại hình trang bị ở ô Áo đã tan biến."}
+{"id":"generated-network-notices/28","target":"Ngoại hình trang bị ở ô Quần đã tan biến."}
+{"id":"generated-network-notices/29","target":"Ngoại hình trang bị ở ô Áo choàng đã tan biến."}
+{"id":"generated-network-notices/30","target":"Ngoại hình trang bị ở ô Khiên đã tan biến."}
+{"id":"generated-network-notices/31","target":"Cửa đã khóa. Cần Chìa khóa hầm ngục."}
+{"id":"generated-network-notices/32","target":"Đã nhặt {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Không đủ {cost}."}
+{"id":"generated-network-notices/34","target":"Đã mua {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"{item} biến mất."}
+{"id":"generated-network-notices/36","target":"Đã thả {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Đã bán {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Đã thả {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Đã nhận Điểm thuộc tính. (+{count})"}
+{"id":"generated-network-notices/40","target":"Đã nhận Kinh nghiệm. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} đã lên cấp {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Bạn đã lên cấp {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Đã nhận Điểm thuộc tính. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} đã nâng {profession} lên cấp {level}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Bạn đã nâng {profession} lên cấp {level}!</color>"}
+{"id":"generated-network-notices/46","target":"Đã nhận kinh nghiệm cho {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} đã trở thành {class}!"}
+{"id":"generated-network-notices/48","target":"{player} đã thăng tiến thành {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Bạn đã trở thành {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Bạn đã thăng tiến thành {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"Phù phép hiện tại: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Bạn đã nhận được phù phép {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Đã học kỹ năng: {skill}"}
+{"id":"vanity-cost/1","target":"Không đủ {item}"}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}

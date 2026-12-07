@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"已使用此染劑"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"只能在安全區使用"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"所需職業 - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"已選定副職業"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"無法裝備 - 等級不足"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"無法裝備 - 職業不符"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"忙碌中"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"需要 "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" 資源點"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"已浸在水中"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"需要等級 {0} 的{1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"資源點已空"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"尚未就緒"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"已習得此技能"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"已習得此技能"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"生命值已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"法力已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"耐力已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"生命值與法力已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"已達等級上限"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"已有更強的狀態效果"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"尚未分配任何技能點"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"尚未分配任何屬性點"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"已停止開設 "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"連線已中斷。"}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" 已成功建立！"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>已停用 #Global 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>已啟用 #Global 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>已停用 #Party 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>已啟用 #Party 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>已停用 #Zone 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>已啟用 #Zone 聊天頻道。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>歡迎來到 ATLYSS (版本： "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"全域聊天已停用。"}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"隊伍聊天已停用。"}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"區域聊天已停用。"}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"輸入文字……（/g, /p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#Global 聊天……（>/g, /p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#Party 聊天……（/g, >/p, /z）"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#Zone 聊天……（/g, /p, >/z）"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"已踢出連線 ID {0} - 未送出版本金鑰。"}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"已踢出連線 ID {0} - 已遭封鎖。"}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"已踢出連線 ID {0} - 密碼錯誤。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' 不是有效的指令。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"無效的參數。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"指令： \n/shutdown - 關閉伺服器。可附加數字以倒數關閉。（例如：/shutdown 5）\n/cancelsd - 取消正在進行的關閉倒數。須有倒數正在進行。\n/starthost - 啟動伺服器。伺服器須處於關閉狀態才可啟動。\n/kick - 踢出已連線的 _gamepadIsDetected 用戶端。須指定連線 ID 編號。（例如：/kick 2）\n/ban - 功能同踢出，並封鎖該用戶端位址，不得連線至伺服器。（例如：/ban 2）\n/clearbanlist - 清除主機設定檔中儲存的封鎖名單。\n/clients - 顯示所有已連線至伺服器的 _gamepadIsDetected 用戶端及其連線 ID。\n/maplist - 顯示伺服器上所有已載入的地圖實例。\n/clear - 清除主控台紀錄。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"伺服器已在關閉程序中。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"伺服器目前沒有進行關閉程序。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"伺服器已在執行。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"沒有已連線的 _gamepadIsDetected 用戶端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"無法踢出主機！"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"連線 ID {0} 不存在。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"沒有已連線的 _gamepadIsDetected 用戶端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"無法封鎖主機！"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"連線 ID {0} 不存在。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"封鎖名單上沒有用戶端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"沒有已連線的 _gamepadIsDetected 用戶端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"找到 {0} 個已連線的 _gamepadIsDetected 用戶端。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"沒有已載入的地圖實例。"}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"找到 {0} 個地圖實例。"}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"已清除封鎖名單。"}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"已封鎖連線 ID {0}。"}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"已踢出連線 ID {0}。"}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [配置：{1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"連線中"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[連線 ID：{0}] {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"無法踢出主機！"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"無法封鎖主機！"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"密碼： "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"無密碼"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"好友房間（僅限邀請）"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Steamworks 房間"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"連接埠：{0}（TCP）"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"連線數：{0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Steam 房間（"}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":"）已初始化……"}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"輸入 '/help' 可查看主控台指令清單。"}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"伺服器訊息不得含有 '<' 和 '>'。"}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"未命名房間"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"玩家： "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"延遲：{0} 毫秒"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"已隱藏房間。正在重新搜尋……"}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"已清除隱藏房間的快取……"}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"隱藏的房間：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam 尚未初始化。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"建立房間"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"公開房間會列在房間清單，任何人都可以加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"好友房間可透過邀請或 Steam 好友名單加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"私人房間僅限受主機邀請的人加入。"}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam 尚未初始化。"}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"搜尋中……"}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"輸入密碼"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"房間已滿"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"設有密碼"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"加入（好友）"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"版本不同"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"無效"}

@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 101503, ["m_Text"]], "target": "消耗品クイックスロット"}
+{"id": ["asset", "resources.assets", 101505, ["m_Text"]], "target": "その他の部位の明るさ"}
+{"id": ["asset", "resources.assets", 101559, ["m_Text"]], "target": "スキル構成切替"}
+{"id": ["asset", "resources.assets", 101560, ["m_Text"]], "target": "スキル構成切替"}
+{"id": ["asset", "resources.assets", 101564, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 101585, ["m_Text"]], "target": "横移動"}
+{"id": ["asset", "resources.assets", 101586, ["m_Text"]], "target": "横移動"}
+{"id": ["asset", "resources.assets", 101598, ["m_Text"]], "target": "アクセシビリティ設定"}
+{"id": ["asset", "resources.assets", 101599, ["m_Text"]], "target": "アクセシビリティ設定"}
+{"id": ["asset", "resources.assets", 101604, ["m_Text"]], "target": "同じエリアにいるプレイヤーの人数を非表示"}
+{"id": ["asset", "resources.assets", 101620, ["m_Text"]], "target": "座る"}
+{"id": ["asset", "resources.assets", 101621, ["m_Text"]], "target": "0", "retention": "Default numeric mana counter."}
+{"id": ["asset", "resources.assets", 101656, ["m_Text"]], "target": "2.8", "retention": "Numeric version text displayed on the settings interface."}
+{"id": ["asset", "resources.assets", 101663, ["m_Text"]], "target": "スキル名"}
+{"id": ["asset", "resources.assets", 101684, ["m_Text"]], "target": "採集地点（Lv.0）"}
+{"id": ["asset", "resources.assets", 101704, ["m_Text"]], "target": "スキルタブ"}
+{"id": ["asset", "resources.assets", 101705, ["m_Text"]], "target": "スキルタブ"}
+{"id": ["asset", "resources.assets", 101740, ["m_Text"]], "target": "カメラの位置を戻す\nロックオン（押す）"}
+{"id": ["asset", "resources.assets", 101741, ["m_Text"]], "target": "カメラの位置を戻す\nロックオン（押す）"}
+{"id": ["asset", "resources.assets", 101744, ["m_Text"]], "target": "武器を構えている間は横移動"}
+{"id": ["asset", "resources.assets", 101778, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 101786, ["m_Text"]], "target": "0", "retention": "Default numeric defense."}
+{"id": ["asset", "resources.assets", 101809, ["m_Text"]], "target": "0", "retention": "Default numeric magic defense."}
+{"id": ["asset", "resources.assets", 101842, ["m_Text"]], "target": "その他の部位の彩度"}
+{"id": ["asset", "resources.assets", 101855, ["m_Text"]], "target": "画面設定"}
+{"id": ["asset", "resources.assets", 101871, ["m_text"]], "target": "スキル名"}
+{"id": ["asset", "resources.assets", 101885, ["m_Text"]], "target": "0", "retention": "Default numeric mind stat."}
+{"id": ["asset", "resources.assets", 101915, ["m_Text"]], "target": "水中のゆがみシェーダーを有効にする"}
+{"id": ["asset", "resources.assets", 101916, ["m_Text"]], "target": "水中のゆがみシェーダーを有効にする"}
+{"id": ["asset", "resources.assets", 101923, ["m_Text"]], "target": "ネットプレイ設定"}
+{"id": ["asset", "resources.assets", 101931, ["m_Text"]], "target": "Lv.1"}
+{"id": ["asset", "resources.assets", 101937, ["m_Text"]], "target": "性的な揺れ表現を無効にする"}
+{"id": ["asset", "resources.assets", 101938, ["m_Text"]], "target": "性的な揺れ表現を無効にする"}
+{"id": ["asset", "resources.assets", 101951, ["m_Text"]], "target": "0", "retention": "Default numeric maximum mana."}
+{"id": ["asset", "resources.assets", 101976, ["m_Text"]], "target": "カメラの高さ"}
+{"id": ["asset", "resources.assets", 102009, ["m_Text"]], "target": "環境音の音量\n"}
+{"id": ["asset", "resources.assets", 102023, ["m_Text"]], "target": "5", "retention": "Default numeric peer count."}
+{"id": ["asset", "resources.assets", 102043, ["m_Text"]], "target": "22", "retention": "Default numeric player level in this display."}
+{"id": ["asset", "resources.assets", 102048, ["m_Text"]], "target": "0 / 99", "retention": "Default current-to-required experience values and separator."}
+{"id": ["asset", "resources.assets", 102049, ["m_Text"]], "target": "横移動 / 照準モード"}
+{"id": ["asset", "resources.assets", 102052, ["m_Text"]], "target": "0", "retention": "Default numeric critical rate."}
+{"id": ["asset", "resources.assets", 102061, ["m_Text"]], "target": "0", "retention": "Default numeric mana counter."}
+{"id": ["asset", "resources.assets", 102100, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102108, ["m_text"]], "target": "エリア名"}
+{"id": ["asset", "resources.assets", 102141, ["m_Text"]], "target": "UIの音量"}
+{"id": ["asset", "resources.assets", 102142, ["m_Text"]], "target": "UIの音量"}
+{"id": ["asset", "resources.assets", 102153, ["m_Text"]], "target": "/", "retention": "Stock separator between the paired numeric values."}
+{"id": ["asset", "resources.assets", 102177, ["m_Text"]], "target": "遠い"}
+{"id": ["asset", "resources.assets", 102183, ["m_Text"]], "target": "下部"}
+{"id": ["asset", "resources.assets", 102223, ["m_Text"]], "target": "99", "retention": "Default numeric fire resistance."}
+{"id": ["asset", "resources.assets", 102225, ["m_Text"]], "target": "0", "retention": "Default numeric strength."}
+{"id": ["asset", "resources.assets", 102236, ["m_Text"]], "target": "全体の音量"}
+{"id": ["asset", "resources.assets", 102237, ["m_Text"]], "target": "全体の音量"}
+{"id": ["asset", "resources.assets", 102307, ["m_Text"]], "target": "その他の部位の彩度"}
+{"id": ["asset", "resources.assets", 102317, ["m_Text"]], "target": "アイテムタブ"}
+{"id": ["asset", "resources.assets", 102318, ["m_Text"]], "target": "アイテムタブ"}
+{"id": ["asset", "resources.assets", 102353, ["m_Text"]], "target": "カメラの上下操作を反転"}
+{"id": ["asset", "resources.assets", 102354, ["m_Text"]], "target": "カメラの上下操作を反転"}
+{"id": ["asset", "resources.assets", 102384, ["m_Text"]], "target": "チャットを開く"}
+{"id": ["asset", "resources.assets", 102385, ["m_Text"]], "target": "チャットを開く"}
+{"id": ["asset", "resources.assets", 102407, ["m_Text"]], "target": "0", "retention": "Default numeric maximum stamina."}
+{"id": ["asset", "resources.assets", 102460, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102461, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102470, ["m_Text"]], "target": "99", "retention": "Default numeric holy resistance."}
+{"id": ["asset", "resources.assets", 102475, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "resources.assets", 102483, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102529, ["m_Text"]], "target": "99", "retention": "Default numeric earth resistance."}
+{"id": ["asset", "resources.assets", 102547, ["m_Text"]], "target": "12", "retention": "Default health quantity in this action slot."}
+{"id": ["asset", "resources.assets", 102549, ["m_Text"]], "target": "0", "retention": "Default numeric movement speed."}
+{"id": ["asset", "resources.assets", 102554, ["m_Text"]], "target": "その他の部位の明るさ"}
+{"id": ["asset", "resources.assets", 102636, ["m_Options", "m_Options", 0, "m_Text"]], "target": "非常に近い"}
+{"id": ["asset", "resources.assets", 102636, ["m_Options", "m_Options", 1, "m_Text"]], "target": "近い"}
+{"id": ["asset", "resources.assets", 102636, ["m_Options", "m_Options", 2, "m_Text"]], "target": "遠い"}
+{"id": ["asset", "resources.assets", 102636, ["m_Options", "m_Options", 3, "m_Text"]], "target": "非常に遠い"}
+{"id": ["asset", "resources.assets", 102638, ["m_Text"]], "target": "PvPフラグを切替"}
+{"id": ["asset", "resources.assets", 102667, ["m_Text"]], "target": "カメラ表示設定"}
+{"id": ["asset", "resources.assets", 102668, ["m_Text"]], "target": "カメラ表示設定"}
+{"id": ["asset", "resources.assets", 102691, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102708, ["m_Text"]], "target": "5", "retention": "Default numeric horizontal camera sensitivity."}
+{"id": ["asset", "resources.assets", 102722, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 102737, ["m_Text"]], "target": "用語集を開く"}
+{"id": ["asset", "resources.assets", 102738, ["m_Text"]], "target": "用語集を開く"}
+{"id": ["asset", "resources.assets", 102748, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "resources.assets", 102777, ["m_Text"]], "target": "90", "retention": "Default numeric field of view."}
+{"id": ["asset", "resources.assets", 102821, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102827, ["m_Text"]], "target": "12", "retention": "Default health quantity in this action slot."}
+{"id": ["asset", "resources.assets", 102832, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102833, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 102849, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 102858, ["m_Text"]], "target": "ATLYSSのロビー"}
+{"id": ["asset", "resources.assets", 102866, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 102895, ["m_Text"]], "target": "座る\nアイテムクイックスロット"}
+{"id": ["asset", "resources.assets", 102896, ["m_Text"]], "target": "座る\nアイテムクイックスロット"}
+{"id": ["asset", "resources.assets", 102902, ["m_Text"]], "target": "0", "retention": "Default numeric stamina counter."}
+{"id": ["asset", "resources.assets", 102940, ["m_Text"]], "target": "キー割り当て"}

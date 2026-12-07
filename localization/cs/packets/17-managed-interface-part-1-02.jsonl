@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Výbava (karta {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Spotřební předměty (karta {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Předměty ke směně (karta {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Spotřební předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Předměty ke směně"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Kniha povolání)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Svitek dovednosti)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (Splněno)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (Probíhá)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Úkol ještě není splněný"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Odevzdat úkol"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Vyber úkol"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Úkol je uzamčený"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Úkol ještě není splněný"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Deník úkolů je plný"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Přijmout úkol"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Úkol je uzamčený"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"ZK {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"MAX","retention":"Zkratka maxima na ukazateli zkušeností v nabídce úkolů."}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Spotřební předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Předměty ke směně"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Prodané předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Koupit předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Koupit více kusů"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Tady se předměty nevykupují."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Tady se předměty nevykupují."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Bez hodnoty"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"O tento předmět tu není zájem."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Nedostatečné množství: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Pomlčka značí prázdnou hodnotu v okně obchodu."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Spotřební předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Předměty ke směně"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Prodané předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Iluze: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Vzhled nelze změnit"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Výchozí počet kusů v zadávacím poli, který musí jít přečíst jako číslo."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Opuštěný úkol: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Vzhled výbavy"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Odhodit předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Rozdělit hromádku"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Prodat více kusů"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Prodat předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Očarovat předmět v políčku"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Uložit do úložiště"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Odhodit předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Uzamknout zbraň"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Zobrazit / skrýt"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Odebrat vzhled"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Sundat výbavu"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Seřadit předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Spotřební předměty"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Předměty ke směně"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Výbava"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Vzhled výbavy"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Statistiky"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Příliš drahé"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Uložit a ukončit"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - ver. ","retention":"Název hry a společná zkratka verze před dynamickým číslem."}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Soubor postavy byl uložen..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Soubor postavy byl uložen..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Deník úkolů ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Splněné úkoly: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Splněné úkoly: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (úr-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Úkol je uzamčený."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} ZK"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Společný formát čísla a popisku odměny v jediném řádku."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Pomlčka při vyprázdnění detailu úkolu."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(úr-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(úr-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Kniha povolání)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Svitek dovednosti)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Prázdné políčko"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Strana ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Strana ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Kniha obecných dovedností"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" – kniha dovedností"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" – kniha dovedností"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Obecné dovednosti"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" – dovednosti"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" – dovednosti"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Základní hodnota:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (Max. zdraví)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (Max. mana)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (Max. výdrž)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (Síla útoku)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (Síla obratnosti)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (Mag. síla)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (Obrana)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (Magická obrana)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (Fyz. krit. šance)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (Mag. krit. šance)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (Úhyb)"}

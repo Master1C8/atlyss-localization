@@ -1,0 +1,2261 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "entries": [
+    {
+      "id": [
+        "asset",
+        "level10",
+        1429,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5108,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You are worthy...",
+      "targetText": "Твоя душа достойна…"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5680,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Seek the gate with the lonely torch...",
+      "targetText": "Ищи ворота, у которых горит одинокий факел…"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5681,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Look ahead, and peer through the window...",
+      "targetText": "Смотри вперёд и загляни в окно…"
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5763,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "level11",
+        5764,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "level13",
+        1591,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level14",
+        2045,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5104,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5283,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "You dare challenge us? Bah!",
+      "targetText": "Осмеливаешься бросить нам вызов? Ха!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5283,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "There's no turning back now!",
+      "targetText": "Теперь назад дороги нет!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5283,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "Another enters for punishment!",
+      "targetText": "Ещё одна душа вошла. Её ждёт наказание!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5285,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You've come this far... now prove yourself!",
+      "targetText": "Путь привёл тебя сюда… Теперь докажи, чего стоишь!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5286,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "Our brethren will not falter!",
+      "targetText": "Наши братья не дрогнут!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5286,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Face our newfound strength!",
+      "targetText": "Испытай нашу новую силу!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5367,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The rightmost gate opens...",
+      "targetText": "Крайние правые ворота открываются…"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5368,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The middlemost gate opens...",
+      "targetText": "Средние ворота открываются…"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5440,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Your final challenge awaits!",
+      "targetText": "Тебя ждёт последнее испытание!"
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5491,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "level16",
+        1692,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "level17",
+        5921,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Checkpoint 2!",
+      "targetText": "Контрольная точка 2!"
+    },
+    {
+      "id": [
+        "asset",
+        "level17",
+        5922,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Checkpoint 1!",
+      "targetText": "Контрольная точка 1!"
+    },
+    {
+      "id": [
+        "asset",
+        "level17",
+        5923,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Checkpoint 3!",
+      "targetText": "Контрольная точка 3!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27754,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27759,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27839,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27957,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28081,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28345,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28425,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28706,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28757,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28971,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29306,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29508,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29549,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29583,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29667,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30031,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "We are restless...",
+      "targetText": "Нам нет покоя…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30031,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "This is no place for you...",
+      "targetText": "Тебе здесь не место…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30031,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "Join us...",
+      "targetText": "Присоединяйся к нам…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30032,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "Who dares disturb our rest?",
+      "targetText": "Кто осмелился потревожить наш покой?"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30032,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Darkness is waiting for you...",
+      "targetText": "Тьма ждёт тебя…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30032,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "Only death is welcome here...",
+      "targetText": "Здесь рады лишь смерти…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30034,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A nice dose of slime!",
+      "targetText": "Изрядная порция слизи!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30036,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Turn back, now!",
+      "targetText": "Поверни назад, немедленно!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30037,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You will regret this...",
+      "targetText": "Ты об этом пожалеешь…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30040,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Stay with us... here, forever.",
+      "targetText": "Останься с нами… здесь, навеки."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30042,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Attack, my children!",
+      "targetText": "В атаку, дети мои!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30044,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Death is coming for you!",
+      "targetText": "Смерть идёт за тобой!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30045,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "My children must feed!",
+      "targetText": "Моим детям нужна пища!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30046,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Your time has come!",
+      "targetText": "Твой час пробил!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30047,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You've made a mistake coming here...",
+      "targetText": "Зря ты здесь…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30050,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Will you not let us rest?",
+      "targetText": "Неужели не дашь нам покоя?"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30052,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Your corpse will keep us company...",
+      "targetText": "Твой труп составит нам компанию…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30055,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The voices... the voices!!",
+      "targetText": "Голоса… голоса!!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30057,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "We will never rest...",
+      "targetText": "Нам никогда не обрести покой…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30231,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30232,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30233,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30234,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30235,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30236,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30237,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30238,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30409,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "How rewarding!",
+      "targetText": "Вот это награда!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30410,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The doorway opens...",
+      "targetText": "Открывается проход…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30411,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A gate opens...",
+      "targetText": "Ворота открываются…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30413,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The doorway opens...",
+      "targetText": "Открывается проход…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30414,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A gate opens...",
+      "targetText": "Ворота открываются…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        30419,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A distant doorway opens...",
+      "targetText": "Где-то вдали открывается проход…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31167,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "Free, at last...",
+      "targetText": "Наконец-то свобода…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "Foolish little beings!",
+      "targetText": "Глупые мелкие создания!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Suffer alongside us, the living dead!",
+      "targetText": "Страдайте вместе с нами, живыми мертвецами!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "Your pain is our pleasure!",
+      "targetText": "Ваша боль нам в радость!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          3
+        ]
+      ],
+      "sourceText": "I will consume you!!",
+      "targetText": "Я вас поглощу!!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          4
+        ]
+      ],
+      "sourceText": "Your time is running short...",
+      "targetText": "Время на исходе…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          5
+        ]
+      ],
+      "sourceText": "Ha-ha-ha!!",
+      "targetText": "Ха-ха-ха!!"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31168,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          6
+        ]
+      ],
+      "sourceText": "I hunger for your soul...",
+      "targetText": "Я жажду твоей души…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31269,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26048,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26075,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26641,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27050,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27274,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27450,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27538,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27575,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27735,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27820,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Sweep Completed!",
+      "targetText": "Зачистка завершена!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28148,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You will not stop our efforts!",
+      "targetText": "Ты нас не остановишь!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28150,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A daring fall...",
+      "targetText": "Смелый прыжок вниз…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28151,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Are you afraid?",
+      "targetText": "Боишься?"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28152,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Your journey ends here...",
+      "targetText": "Твой путь заканчивается здесь…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28153,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Enjoy your final moments!",
+      "targetText": "Наслаждайся последними мгновениями!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28154,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Corruption for all!",
+      "targetText": "Скверна для всех!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28156,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You have no right to be here!",
+      "targetText": "Ты не имеешь права здесь находиться!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28157,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Let the games begin!",
+      "targetText": "Да начнётся игра!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28158,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The final stand!",
+      "targetText": "Последний рубеж!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28160,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Too close, too near!",
+      "targetText": "Близко, слишком близко!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28162,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "The corruption of the ancient beings...",
+      "targetText": "Скверна древних существ…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28162,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "They're coming...",
+      "targetText": "Они идут…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28163,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A beautiful view...",
+      "targetText": "Прекрасный вид…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28166,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "I hope you like poison...",
+      "targetText": "Надеюсь, ты любишь яд…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28167,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "You're not leaving here!",
+      "targetText": "Тебе отсюда не уйти!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28169,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "The corruption will consume you!",
+      "targetText": "Скверна поглотит тебя!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28169,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "This temple is sacred ground!",
+      "targetText": "Земля этого храма священна!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28307,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28308,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28309,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28310,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28311,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28404,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The journey begins...",
+      "targetText": "Путешествие начинается…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28405,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Access granted!",
+      "targetText": "Доступ открыт!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28406,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Open sesame!",
+      "targetText": "Сезам, откройся!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28407,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A special gate is waiting for you...",
+      "targetText": "Тебя ждут особые ворота…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28410,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A gateway opens...",
+      "targetText": "Открывается проход…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28411,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "The pot house opens!",
+      "targetText": "Дом горшков открывается!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28412,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "A gateway of the green flames open...",
+      "targetText": "Открывается проход в зелёном пламени…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        28413,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "Your reward awaits...",
+      "targetText": "Тебя ждёт награда…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        29022,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "He was perfect... Damn you!",
+      "targetText": "Он был совершенен… Чтоб тебя!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        29022,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Our creation is ruined!",
+      "targetText": "Наше творение уничтожено!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        29022,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "This isn't over!",
+      "targetText": "Это ещё не конец!"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        29022,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          3
+        ]
+      ],
+      "sourceText": "We will make sure you suffer!",
+      "targetText": "Мы заставим тебя страдать!"
+    },
+    {
+      "id": [
+        "asset",
+        "level4",
+        12613,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[Dpad Up / Down] Zoom Camera\n[Right Stick Press] Reposition Camera\n\n[A] Jump + Double Jump\n[B] Dash",
+      "targetText": "[Крестовина вверх / вниз] Приблизить или отдалить камеру\n[Нажатие правого стика] Вернуть камеру\n\n[A] Прыжок и двойной прыжок\n[B] Рывок"
+    },
+    {
+      "id": [
+        "asset",
+        "level4",
+        12767,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[Mouse Wheel] Zoom Camera\n[Space] Jump + Double Jump\n[Left Shift] Hold to Strafe\n[E] Dash",
+      "targetText": "[Колесо мыши] Приблизить или отдалить камеру\n[Пробел] Прыжок и двойной прыжок\n[Левый Shift] Удерживай для движения боком\n[E] Рывок"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        1796,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[L Mouse] Hold to Attack\n[R Mouse] Hold to Block\n[M Mouse] Lock On Target\n\nTiming your blocks can parry many enemy attacks.",
+      "targetText": "[ЛКМ] Удерживай для атаки\n[ПКМ] Удерживай для блока\n[СКМ] Захват цели\n\nЕсли поставить блок вовремя, можно парировать многие атаки врагов."
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        1886,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        1901,
+        [
+          "_triggerMessage",
+          "_singleMessage"
+        ]
+      ],
+      "sourceText": "An elite foe approaches!",
+      "targetText": "Приближается элитный противник!"
+    },
+    {
+      "id": [
+        "asset",
+        "level6",
+        1915,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[R Trigger] Hold to Attack\n[L Trigger] Hold to Block\n[Right Stick Press] Lock On Target\n\nTiming your blocks can parry many enemy attacks.",
+      "targetText": "[RT] Удерживай для атаки\n[LT] Удерживай для блока\n[Нажатие правого стика] Захват цели\n\nЕсли поставить блок вовремя, можно парировать многие атаки врагов."
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1698,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[Dpad Left] Cast Recall\n\nRecalling spawns a portal in Sanctum that will return you to where you recalled from.",
+      "targetText": "[Крестовина влево] Применить Возврат\n\nВозврат открывает в Санктуме портал, через который можно вернуться в точку отправления."
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1762,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "Aiiieee!",
+      "targetText": "А-а-ай!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1762,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Next time I won't be so easy!",
+      "targetText": "В следующий раз так легко не отделаешься!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1762,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "This isn't over!!",
+      "targetText": "Это ещё не конец!!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1762,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          3
+        ]
+      ],
+      "sourceText": "How disappointing...",
+      "targetText": "Какое разочарование…"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1764,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "[G] Cast Recall\n\nRecalling spawns a portal in Sanctum that will return you to where you recalled from.",
+      "targetText": "[G] Применить Возврат\n\nВозврат открывает в Санктуме портал, через который можно вернуться в точку отправления."
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1925,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          0
+        ]
+      ],
+      "sourceText": "How dare you!",
+      "targetText": "Как ты смеешь!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1925,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          1
+        ]
+      ],
+      "sourceText": "Ah, a stepping stool!",
+      "targetText": "О, подставочка под ноги!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1925,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          2
+        ]
+      ],
+      "sourceText": "Leave them alone!",
+      "targetText": "Оставь их в покое!"
+    },
+    {
+      "id": [
+        "asset",
+        "level7",
+        1925,
+        [
+          "_triggerMessage",
+          "_triggerMessageArray",
+          3
+        ]
+      ],
+      "sourceText": "Mind your business!",
+      "targetText": "Не лезь куда не просят!"
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        3990,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "Safe Zone Regions can be found in some Field Zone maps. You can modify your skill loadouts, and prevent enemies from attacking you here.",
+      "targetText": "В некоторых полевых локациях есть безопасные зоны. Здесь можно менять наборы умений, и враги на тебя не нападут."
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4039,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "In multiplayer sessions, you can invite other players to parties in the Who Tab Menu. You can also view their locations, profiles, and other information with this tab.",
+      "targetText": "В сетевой игре можно приглашать других игроков в группу на вкладке «Игроки». Там же видны их местоположение, профили и другие сведения."
+    },
+    {
+      "id": [
+        "asset",
+        "level8",
+        4327,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        94663,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Resurrection Shrine. In dungeons, you will respawn to one if you die.",
+      "targetText": "Это святилище возрождения. Если погибнешь в подземелье, возродишься у такого святилища."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        96839,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "Enter Tutorial Text Here",
+      "targetText": "Введите текст подсказки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        107820,
+        [
+          "_tutorialPrompt"
+        ]
+      ],
+      "sourceText": "This is a Waypoint Beacon. Being near one will unlock it, allowing you to teleport here from the World Portal in Sanctum.",
+      "targetText": "Это путевой маяк. Подойди к нему, чтобы открыть точку перемещения. После этого сюда можно переместиться через Портал миров в Санктуме."
+    },
+    {
+      "id": [
+        "asset",
+        "level15",
+        5440,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "Complete all the trials, and this door will open...",
+      "targetText": "Пройди все испытания, и эта дверь откроется…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27754,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27759,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27839,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        27957,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28081,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28345,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28425,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28706,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28757,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        28971,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29306,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29508,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29549,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29583,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        29667,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level2",
+        31269,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26048,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26075,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        26641,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27050,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27274,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27450,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27538,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27575,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27735,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    },
+    {
+      "id": [
+        "asset",
+        "level3",
+        27820,
+        [
+          "_triggerMessage",
+          "_incompleteMessage"
+        ]
+      ],
+      "sourceText": "There is still evil lurking here...",
+      "targetText": "Здесь всё ещё таится зло…"
+    }
+  ]
+}

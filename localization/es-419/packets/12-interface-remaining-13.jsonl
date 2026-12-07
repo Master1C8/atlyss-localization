@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99615,["m_Text"]],"target":"Poder de destreza"}
+{"id":["asset","resources.assets",99616,["m_Text"]],"target":"2.5","retention":"Formato decimal del contador de recarga."}
+{"id":["asset","resources.assets",99633,["m_Text"]],"target":"Cuerpo"}
+{"id":["asset","resources.assets",99634,["m_Text"]],"target":"Salir del juego"}
+{"id":["asset","resources.assets",99636,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia a la naturaleza."}
+{"id":["asset","resources.assets",99645,["m_Text"]],"target":"Ojos"}
+{"id":["asset","resources.assets",99656,["m_Text"]],"target":"250 EXP","retention":"Cantidad de muestra con la abreviatura aprobada de experiencia."}
+{"id":["asset","resources.assets",99658,["m_Text"]],"target":"Fijar color del cabello"}
+{"id":["asset","resources.assets",99671,["m_Text"]],"target":"Tono"}
+{"id":["asset","resources.assets",99677,["m_Text"]],"target":"Tono del cuerpo"}
+{"id":["asset","resources.assets",99683,["m_Text"]],"target":"TECLA"}
+{"id":["asset","resources.assets",99718,["m_Text"]],"target":"Silenciar"}
+{"id":["asset","resources.assets",99719,["m_Text"]],"target":"Confirmar"}
+{"id":["asset","resources.assets",99724,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",99736,["m_Text"]],"target":"Tipo de equipo"}
+{"id":["asset","resources.assets",99762,["m_Text"]],"target":"Eliminar personaje"}
+{"id":["asset","resources.assets",99763,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de resistencia sagrada."}
+{"id":["asset","resources.assets",99781,["m_Text"]],"target":"Texto del resumen"}
+{"id":["asset","resources.assets",99786,["m_Text"]],"target":"Página ( 0 / 0 )"}
+{"id":["asset","resources.assets",99822,["m_Text"]],"target":"F","retention":"Tecla de interacción."}
+{"id":["asset","resources.assets",99824,["m_Text"]],"target":"Fijar color del cabello"}
+{"id":["asset","resources.assets",99838,["m_Text"]],"target":"Escribe aquí..."}
+{"id":["asset","resources.assets",99853,["m_Text"]],"target":"Destreza"}
+{"id":["asset","resources.assets",99857,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de defensa."}
+{"id":["asset","resources.assets",99860,["m_Text"]],"target":"Cantidad"}
+{"id":["asset","resources.assets",99878,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",99901,["m_Text"]],"target":"Nombre de ubicación en el mapa"}
+{"id":["asset","resources.assets",99921,["m_Text"]],"target":"F2","retention":"Tecla de la ranura rápida."}
+{"id":["asset","resources.assets",99935,["m_Text"]],"target":"Raza"}
+{"id":["asset","resources.assets",99997,["m_Text"]],"target":"Vel. mov. %"}
+{"id":["asset","resources.assets",99998,["m_Text"]],"target":"Se detectó un control.\nSelecciona un tipo de control."}
+{"id":["asset","resources.assets",100025,["m_text"]],"target":"Torta","retention":"Nombre aprobado del personaje."}
+{"id":["asset","resources.assets",100040,["m_Text"]],"target":"Clase"}
+{"id":["asset","resources.assets",100051,["m_Text"]],"target":"9999","retention":"Valor de muestra del contador de coronas."}
+{"id":["asset","resources.assets",100052,["m_Text"]],"target":"Ancho de la cabeza"}
+{"id":["asset","resources.assets",100053,["m_Text"]],"target":"Un jugador"}
+{"id":["asset","resources.assets",100058,["m_Text"]],"target":"Contraste del cuerpo"}
+{"id":["asset","resources.assets",100063,["m_Text"]],"target":"- No hay misiones disponibles -"}
+{"id":["asset","resources.assets",100089,["m_Text"]],"target":"Eliminar personaje"}
+{"id":["asset","resources.assets",100090,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",100125,["m_Text"]],"target":"Nombre de tienda"}
+{"id":["asset","resources.assets",100133,["m_Text"]],"target":"Crítico fís."}
+{"id":["asset","resources.assets",100138,["m_Text"]],"target":"Registro de misiones: 0 / 5"}
+{"id":["asset","resources.assets",100144,["m_Text"]],"target":"Aplicar piedra de poder (x00)"}
+{"id":["asset","resources.assets",100146,["m_Text"]],"target":"+0000","retention":"Valor inicial de bonificación de poder mágico."}
+{"id":["asset","resources.assets",100191,["m_Text"]],"target":"Altura"}
+{"id":["asset","resources.assets",100196,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",100222,["m_Text"]],"target":"Nombre de ubicación en el mapa"}
+{"id":["asset","resources.assets",100239,["m_Text"]],"target":"Dividir"}
+{"id":["asset","resources.assets",100254,["m_Text"]],"target":"Crear sala"}
+{"id":["asset","resources.assets",100268,["m_Text"]],"target":"Contraseña de la sala"}
+{"id":["asset","resources.assets",100290,["m_Text"]],"target":"Panel de tutorial"}
+{"id":["asset","resources.assets",100298,["m_Text"]],"target":"Eliminar personaje"}
+{"id":["asset","resources.assets",100301,["m_Text"]],"target":"Rechazar"}
+{"id":["asset","resources.assets",100326,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",100328,["m_Text"]],"target":"Puntos sin gastar"}
+{"id":["asset","resources.assets",100347,["m_Text"]],"target":"Recompensas:"}
+{"id":["asset","resources.assets",100351,["m_Text"]],"target":"Salir del juego"}
+{"id":["asset","resources.assets",100389,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",100406,["m_Text"]],"target":"Nombre del mapa"}
+{"id":["asset","resources.assets",100407,["m_Text"]],"target":"Tinte"}
+{"id":["asset","resources.assets",100430,["m_Text"]],"target":"Selección de misión"}
+{"id":["asset","resources.assets",100435,["m_Text"]],"target":"Resist. a la sombra"}
+{"id":["asset","resources.assets",100436,["m_Text"]],"target":"Habilidad de mente"}
+{"id":["asset","resources.assets",100452,["m_Text"]],"target":"9999 coronas"}
+{"id":["asset","resources.assets",100456,["m_Text"]],"target":"Salas ocultas: 0"}
+{"id":["asset","resources.assets",100462,["m_Text"]],"target":"Boca"}
+{"id":["asset","resources.assets",100476,["m_Text"]],"target":"00","retention":"Cantidad de muestra de la ranura rápida."}
+{"id":["asset","resources.assets",100483,["m_Text"]],"target":"Multijugador"}
+{"id":["asset","resources.assets",100516,["m_Text"]],"target":"Rasgos adicionales"}
+{"id":["asset","resources.assets",100519,["m_Text"]],"target":"Resist. a la tierra"}
+{"id":["asset","resources.assets",100524,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",100535,["m_Text"]],"target":"Apodo"}
+{"id":["asset","resources.assets",100570,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",100572,["m_text"]],"target":"(Depósito de objetos)"}
+{"id":["asset","resources.assets",100576,["m_Text"]],"target":"Ancho"}
+{"id":["asset","resources.assets",100621,["m_text"]],"target":"(Artesanía de minerales)"}
+{"id":["asset","resources.assets",100638,["m_Text"]],"target":"Archivo 0"}
+{"id":["asset","resources.assets",100639,["m_Text"]],"target":"Contraste de rasgos adicionales"}
+{"id":["asset","resources.assets",100669,["m_Text"]],"target":"Tono"}
+{"id":["asset","resources.assets",100690,["m_Text"]],"target":"- Tipo de zona -"}
+{"id":["asset","resources.assets",100695,["m_Text"]],"target":"Tipo de objeto"}
+{"id":["asset","resources.assets",100698,["m_text"]],"target":"(Guardián guerrero)"}
+{"id":["asset","resources.assets",100711,["m_Text"]],"target":"30","retention":"Tiempo de recarga de muestra."}
+{"id":["asset","resources.assets",100746,["m_Text"]],"target":"Descripción de la raza"}
+{"id":["asset","resources.assets",100748,["m_Text"]],"target":"Registro de la consola de anfitrión"}
+{"id":["asset","resources.assets",100788,["m_Text"]],"target":"Altura"}
+{"id":["asset","resources.assets",100809,["m_Text"]],"target":"Brillo del cabello"}
+{"id":["asset","resources.assets",100815,["m_Text"]],"target":"Ojos"}
+{"id":["asset","resources.assets",100842,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",100864,["m_Text"]],"target":"Textura  del cuerpo"}
+{"id":["asset","resources.assets",100887,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",100910,["m_Text"]],"target":"Tono de voz"}
+{"id":["asset","resources.assets",100913,["m_Text"]],"target":"250 EXP","retention":"Cantidad de muestra de esta variante de recompensa de experiencia."}
+{"id":["asset","resources.assets",100915,["m_Text"]],"target":"Habilidad de mente"}

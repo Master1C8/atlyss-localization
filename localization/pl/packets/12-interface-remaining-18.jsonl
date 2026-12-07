@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",106709,["m_Text"]],"target":"24/24","retention":"Exact count and capacity preview for trade items."}
+{"id":["asset","resources.assets",106716,["m_Text"]],"target":"Wejdź do lochu (LVX-XX)"}
+{"id":["asset","resources.assets",106730,["m_Text"]],"target":"00","retention":"Keeps the quick-item preview's two-digit zero formatting."}
+{"id":["asset","resources.assets",106750,["m_Text"]],"target":"Lista celów zadania"}
+{"id":["asset","resources.assets",106762,["m_text"]],"target":"Nesh","retention":"Nesh's world label keeps the approved name."}
+{"id":["asset","resources.assets",106764,["m_Text"]],"target":"Kup przedmiot"}
+{"id":["asset","resources.assets",106784,["m_Text"]],"target":"Wyposażenie początkowe"}
+{"id":["asset","resources.assets",106789,["m_Text"]],"target":"#Globalny"}
+{"id":["asset","resources.assets",106795,["m_Text"]],"target":"Głowa"}
+{"id":["asset","resources.assets",106797,["m_Text"]],"target":"Poziom"}
+{"id":["asset","resources.assets",106802,["m_Text"]],"target":"conId: 0 (plama po szczynach)"}
+{"id":["asset","resources.assets",106818,["m_Text"]],"target":"Umiejętność początkowa"}
+{"id":["asset","resources.assets",106824,["m_Text"]],"target":"Nasycenie"}
+{"id":["asset","resources.assets",106851,["m_Text"]],"target":"Odporność na wodę"}
+{"id":["asset","resources.assets",106862,["m_Text"]],"target":"WŁ."}
+{"id":["asset","resources.assets",106870,["m_text"]],"target":"Rikko","retention":"The world label for Rikko keeps the approved proper name."}
+{"id":["asset","resources.assets",106871,["m_text"]],"target":"Cotoo","retention":"The world label for Cotoo keeps the approved proper name."}
+{"id":["asset","resources.assets",106876,["m_Text"]],"target":"Nazwa obszaru"}
+{"id":["asset","resources.assets",106889,["m_Text"]],"target":"Moc ataku"}
+{"id":["asset","resources.assets",106915,["m_Text"]],"target":"*Po zatwierdzeniu to okno już się nie pojawi."}
+{"id":["asset","resources.assets",106918,["m_Text"]],"target":"Nakładane efekty umiejętności:"}
+{"id":["asset","resources.assets",106947,["m_Text"]],"target":"Atrybuty"}
+{"id":["asset","resources.assets",106951,["m_Text"]],"target":"Jasność ciała"}
+{"id":["asset","resources.assets",106974,["m_Text"]],"target":"I","retention":"Original first image Roman numeral."}
+{"id":["asset","resources.assets",106987,["m_Text"]],"target":"Przechodź między panelami"}
+{"id":["asset","resources.assets",106994,["m_Text"]],"target":"Uszy"}
+{"id":["asset","resources.assets",107002,["m_Text"]],"target":"Statystyki"}
+{"id":["asset","resources.assets",107025,["m_Text"]],"target":"Zaproś do poczekalni"}
+{"id":["asset","resources.assets",107027,["m_Text"]],"target":"Wycisz"}
+{"id":["asset","resources.assets",107034,["m_Text"]],"target":"24/24","retention":"Consumable count and capacity preview stays exact."}
+{"id":["asset","resources.assets",107057,["m_Text"]],"target":"Przedmiot zadania:"}
+{"id":["asset","resources.assets",107058,["m_Text"]],"target":"F3","retention":"Physical quick item keycap preserved exactly."}
+{"id":["asset","resources.assets",107136,["m_Text"]],"target":"Przyjmij zadanie"}
+{"id":["asset","resources.assets",107137,["m_Text"]],"target":"1","retention":"Preserves the original number in this attribute count preview."}
+{"id":["asset","resources.assets",107138,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Exact original ratio and percentage in the experience preview."}
+{"id":["asset","resources.assets",107183,["m_Text"]],"target":"Przyjmij"}
+{"id":["asset","resources.assets",107205,["m_Text"]],"target":"Odcień ciała"}
+{"id":["asset","resources.assets",107227,["m_Text"]],"target":"0/48","retention":"Exact trade item inventory preview, including divider."}
+{"id":["asset","resources.assets",107249,["m_Text"]],"target":"2.5","retention":"The cooldown value and decimal point remain exact."}
+{"id":["asset","resources.assets",107261,["m_Text"]],"target":"Wpisz nazwę postaci, aby potwierdzić."}
+{"id":["asset","resources.assets",107292,["m_Text"]],"target":"Sterowanie kontrolerem"}
+{"id":["asset","resources.assets",107298,["m_Text"]],"target":"Wylosować wszystkie ustawienia wyglądu?"}
+{"id":["asset","resources.assets",107299,["m_Text"]],"target":"Moc mag."}
+{"id":["asset","resources.assets",107311,["m_Text"]],"target":"Nasycenie włosów"}
+{"id":["asset","resources.assets",107315,["m_Text"]],"target":"Lista celów zadania"}
+{"id":["asset","resources.assets",107353,["m_Text"]],"target":"Pseudonim"}
+{"id":["asset","resources.assets",107356,["m_Text"]],"target":"Górnictwo"}
+{"id":["asset","resources.assets",107398,["m_Text"]],"target":"KLAWISZ"}
+{"id":["asset","resources.assets",107406,["m_Text"]],"target":"Kontrast włosów"}
+{"id":["asset","resources.assets",107411,["m_Text"]],"target":"Dalej >>"}
+{"id":["asset","resources.assets",107414,["m_Text"]],"target":"Ciało"}
+{"id":["asset","resources.assets",107424,["m_Text"]],"target":"Nazwa przedmiotu wyposażenia"}
+{"id":["asset","resources.assets",107431,["m_Text"]],"target":"Nakładane efekty umiejętności:"}
+{"id":["asset","resources.assets",107433,["m_Text"]],"target":"Umiejętności"}
+{"id":["asset","resources.assets",107451,["m_Text"]],"target":"Dołącz"}
+{"id":["asset","resources.assets",107452,["m_Text"]],"target":"Nazwa celu"}
+{"id":["asset","resources.assets",107475,["m_Text"]],"target":"Dołącz"}
+{"id":["asset","resources.assets",107486,["m_Text"]],"target":"Załóż"}
+{"id":["asset","resources.assets",107497,["m_Text"]],"target":"W drużynie"}
+{"id":["asset","resources.assets",107498,["m_Text"]],"target":"Maks. mana"}
+{"id":["asset","resources.assets",107502,["m_text"]],"target":"x22","retention":"This stack preview retains its numeric quantity and exact prefix."}
+{"id":["asset","resources.assets",107530,["m_Text"]],"target":"Odcień ciała"}
+{"id":["asset","resources.assets",107537,["m_Text"]],"target":"Zaklinanie przedmiotu"}
+{"id":["asset","resources.assets",107553,["m_Text"]],"target":"16","retention":"Keeps the original sample maximum player count."}
+{"id":["asset","resources.assets",107560,["m_Text"]],"target":"Włosy"}
+{"id":["asset","resources.assets",107623,["m_Text"]],"target":"Puste pole"}
+{"id":["asset","resources.assets",107673,["m_Text"]],"target":"Ustawienia"}
+{"id":["asset","resources.assets",107698,["m_Text"]],"target":"KLAWISZ"}
+{"id":["asset","resources.assets",107710,["m_Text"]],"target":"Portal świata"}
+{"id":["asset","resources.assets",107723,["m_Text"]],"target":"+","retention":"Literal plus symbol for adding someone to the party."}
+{"id":["asset","resources.assets",107729,["m_Text"]],"target":"Punkty umiejętności"}
+{"id":["asset","resources.assets",107750,["m_Text"]],"target":"2.5","retention":"This action slot retains the original decimal cooldown preview."}
+{"id":["asset","resources.assets",107751,["m_Text"]],"target":"2","retention":"This item binding retains its exact stock stack preview."}
+{"id":["asset","resources.assets",107752,["m_Text"]],"target":"Odcień detali"}
+{"id":["asset","resources.assets",107754,["m_Text"]],"target":"Panel samouczka"}
+{"id":["asset","resources.assets",107786,["m_Text"]],"target":"Użyj kamienia zwinności (x00)"}
+{"id":["asset","resources.assets",107800,["m_Text"]],"target":"Usuń"}
+{"id":["asset","resources.assets",107809,["m_Text"]],"target":"Nazwa poczekalni"}
+{"id":["asset","resources.assets",107831,["m_Text"]],"target":"IV","retention":"Exact Roman numeral for this fourth image slot."}
+{"id":["asset","resources.assets",107836,["m_Text"]],"target":"Nazwa sklepu"}
+{"id":["asset","resources.assets",107840,["m_Text"]],"target":"+0000","retention":"Earth resistance keeps the exact stock signed numerical preview."}
+{"id":["asset","resources.assets",107866,["m_Text"]],"target":"Gracze"}
+{"id":["asset","resources.assets",107888,["m_Text"]],"target":"999","retention":"Keeps the fixed numerical attribute counter preview."}
+{"id":["asset","resources.assets",107890,["m_Text"]],"target":"Gracze w poczekalni: 0"}
+{"id":["asset","resources.assets",107928,["m_Text"]],"target":"Szerokość"}
+{"id":["asset","resources.assets",107941,["m_Text"]],"target":"Postęp zadania: 0/5"}
+{"id":["asset","resources.assets",107952,["m_Text"]],"target":"Nazwa mapy"}
+{"id":["asset","resources.assets",107973,["m_Text"]],"target":"Włosy"}
+{"id":["asset","resources.assets",107986,["m_Text"]],"target":"2","retention":"Keeps the exact fixed target defense preview."}
+{"id":["asset","resources.assets",107998,["m_Text"]],"target":"Wybierz gracza"}
+{"id":["asset","resources.assets",108003,["m_Text"]],"target":"Barwnik"}
+{"id":["asset","resources.assets",108011,["m_Text"]],"target":"Ping","retention":"Conventional Polish networking column label in the player list."}
+{"id":["asset","resources.assets",108015,["m_Text"]],"target":"Odcień"}
+{"id":["asset","resources.assets",108018,["m_Text"]],"target":"Everlost","retention":"The map label keeps the proper name of this forest."}
+{"id":["asset","resources.assets",108047,["m_Text"]],"target":"KLAWISZ"}

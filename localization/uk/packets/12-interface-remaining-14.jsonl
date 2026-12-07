@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Зачарівниця)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Світовий портал"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Назва раси"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Очищення"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Кількість"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Купити предмет"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"КЛАВІША"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Затримка"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Відтінок"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Вибери учасника гри"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Текстура тіла"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Гравці"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Сторінка ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"Учасників у лобі: 0"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Stock sample displays the original decimal format."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Вибір завдання"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Розум"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Файл збереження"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 корон"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Рідкісність]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Ім’я в Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Винагороди:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Відтінок деталей"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Відтінок"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 досвіду"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Ширина голови"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Груди"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Stock numeric preview is language-neutral."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Потужність атаки"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Кількість"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Насиченість"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Маг. крит., %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Тіло"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Контрастність"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Руки"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Розділити"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Очікування групи"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Застосувати камінь могутності (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Відтінок деталей"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Введи повідомлення для сервера..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Stock sample displays the original decimal format."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Відтінок"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Ухилення"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Твоє життя скінчилося."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Вічнозгуба"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"Учасників: 0 / 12"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Регіон лобі"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Поточне зачарування: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Дуалос"}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Сторінка ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Опір природі"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Сховище предметів"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Використати сльозу (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Невитрачені очки"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Stock sample displays the original decimal format."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Stock numeric preview is language-neutral."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Зважай, що досвід мережевої гри у відкритих лобі може різнитися.\n\nЯкщо ти хост, то за потреби можеш вигнати або заблокувати учасників. Для цього відкрий консоль хоста в меню Esc і вибери учасника зі списку. Кнопки для цих дій розташовані під списком. У консолі хоста ідентифікатор підключення показано біля імені персонажа.\n\nТакож можна приглушити інших гравців. У грі відкрий вкладку «Гравці» клавішею [O] (стандартна прив’язка), вибери гравця зі списку й натисни «Приглушити».\n\nГарної гри!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Світовий портал"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Відтінок деталей"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Характеристики"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Quantity sample retains the stock multiplier and value."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Stock numeric preview is language-neutral."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Нот"}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Застосувати камінь прудкості (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Назва крамниці"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Самітник)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Барвники)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Видалити персонажа"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Інформація"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Псевдонім"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Кількість"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Початкове спорядження"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Файл збереження"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Клавіатура й миша"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 корон"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Контрастність деталей"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Винагороди:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Активне вміння"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Відтінок"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Умова використання витратного предмета"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Контрастність"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Введи пароль..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Текст діалогу"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Затримка"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Сторінка ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Насиченість"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Сила"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"Учасників у лобі: 0"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Відпустити душу"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Маг. крит., %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Налаштування"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Приєднатися"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Назва раси"}

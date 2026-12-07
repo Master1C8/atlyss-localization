@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Úr-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"MAX","retention":"Stejná zavedená zkratka maxima na ukazateli zkušeností."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Nepřiřazeno"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LShift"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"PShift"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Zkrácený popisek levé klávesy Ctrl podle stock mapování kláves."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"PCtrl"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Nahoru"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Dolů"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Doleva"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Doprava"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Vlnovka"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"NumEnter"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Nápis na tlačítku ovladače."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Nápis na tlačítku ovladače."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"Stisk L páčky"}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"Stisk P páčky"}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Vypršel časový limit připojení."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Tvůj čas ještě nevypršel, dušičko..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Tenhle svět je zlomený a potřebuje tvou pomoc."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Prosím tě o tvou duši a sílu..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Instance ","retention":"Zavedený termín pro samostatnou kopii oblasti v hostitelské konzoli."}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" načtena."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" je prázdná. Instance se uvolní."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Do rukou se ti dostal klíč k podzemí."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Klíč k podzemí se rozplývá..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Soubor postavy byl smazán..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Chyba profilu ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), načítá se záložní uložená pozice."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Chyba profilu ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), záložní uložená pozice nenalezena. Soubor byl smazán."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Tady můžeš získat suroviny pro svou profesi. Potřebuješ spotřební nástroj, který prodávají obchodníci."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Získaný stav: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Obnovený stav: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Odebraný stav: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Cestovní maják Portálu světa je naladěn."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Maják "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" je naladěn!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Nepřiřazená dovednost"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Tady nelze odebrat dovednost"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Pomlčka pro prázdný slot v této větvi popisku."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Pomlčka pro slot s nepřiřazenou klávesou v této větvi popisku."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Pomlčka pro prázdný slot ve druhé větvi mapování ovládání."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Značka zvláštního slotu v mapování ovládání."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Vítej v ATLYSS (verze: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Použít slzu (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Vedle"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Prolomeno"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Blok"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Kritický zásah!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Vedle"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Pohlceno"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Vykrytí"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Imunita"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Blok"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} ZK"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"{0} FPS\n"}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"Odezva {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Hodnota hodin a její přípona jsou oddělené mezerou jako ve stock sestavení."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"AKTIVNÍ"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(úr-{2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"ZK {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"MAX","retention":"Stejná zkratka maxima u zkušeností postavy."}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"– Oblast {0} –"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Zástupný text položky družiny během načítání."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Nepřiřazený předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Předmět došel"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Pomlčka v seznamu portálu bez vybrané hodnoty."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Vstoupit do podzemí (ÚR {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Vstoupit do podzemí (ÚR {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Vstoupit do podzemí (ÚR {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Transmutace na sílu (zdarma)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Transmutace na sílu (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Transmutace na obratnost (zdarma)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Transmutace na obratnost (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Použít kámen toku (zdarma)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Transmutace na mysl (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Obměnit očarování"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Očarovat předmět"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Tento předmět není očarovaný"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Nelze očarovat"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Tento předmět nelze očarovat"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Formát sestavuje popisek z hodnoty a názvu bez dalšího překladu."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Sestavení poměru a názvu materiálu používá stejný zápis."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Nelze očarovat"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Vlož předmět k očarování"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Zbraň nelze transmutovat"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Chybí kameny moci"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Chybí kameny hbitosti"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Chybí kameny toku"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Zbraň "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" teď způsobuje poškození podle síly!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Zbraň "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" teď způsobuje poškození podle obratnosti!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Zbraň "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" teď způsobuje poškození podle mysli!"}

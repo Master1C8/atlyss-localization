@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Deník úkolů je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Tento úkol už máš"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Inventář je příliš plný na přijetí úkolu"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Získán předmět k úkolu: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Přijatý úkol: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Inventář výbavy je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Inventář spotřebních předmětů je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Inventář předmětů ke směně je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Opuštěný úkol: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Nejsi v družině"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Nevedeš družinu"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Stejný formát názvu cíle a postupu se dvěma dynamickými počty."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Odevzdáno: x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" – splněno!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Sdílení úkolu "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" s postavou "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Body dovedností byly vráceny."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Už máš zvolené povolání"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Povolání {0} zatím nelze zvolit. Vyžadovaná úroveň: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Tady nelze zvolit povolání"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Už máš zvolenou specializaci"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Vyžaduje povolání: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Vyžaduje povolání – "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Vyžaduje úroveň – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Tady nelze zvolit povolání"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Získáváš body dovedností. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Seslaná dovednost: "}

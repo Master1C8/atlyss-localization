@@ -1,0 +1,95 @@
+{"id":["display-overlay","unassigned-class-name","level0",2251,["_emptyClassName"]],"target":"Novato"}
+{"id":["display-overlay","equipment-slot-name","level1",17588,["_equipSlot_tag"]],"target":"Perneiras"}
+{"id":["display-overlay","equipment-slot-name","level1",19033,["_equipSlot_tag"]],"target":"Capacete"}
+{"id":["display-overlay","equipment-slot-name","level1",19574,["_equipSlot_tag"]],"target":"Peitoral"}
+{"id":["display-overlay","equipment-slot-name","level1",21008,["_equipSlot_tag"]],"target":"Capa"}
+{"id":["display-overlay","class-name","resources.assets",88729,["_className"]],"target":"Guerreiro"}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",0,"_classTierName"]],"retention":"Established RPG class name for the Fighter subclass.","target":"Berserker"}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",1,"_classTierName"]],"target":"Paladino"}
+{"id":["display-overlay","class-name","resources.assets",88730,["_className"]],"target":"Místico"}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",0,"_classTierName"]],"retention":"Approved Mystic subclass spelling.","target":"Magus"}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",1,"_classTierName"]],"target":"Bispo"}
+{"id":["display-overlay","class-name","resources.assets",88731,["_className"]],"target":"Bandido"}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",0,"_classTierName"]],"target":"Ladino"}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",1,"_classTierName"]],"target":"Engenheiro"}
+{"id":["display-overlay","element-name","resources.assets",88732,["_elementName"]],"target":"Fogo"}
+{"id":["display-overlay","element-name","resources.assets",88733,["_elementName"]],"target":"Água"}
+{"id":["display-overlay","element-name","resources.assets",88734,["_elementName"]],"target":"Natureza"}
+{"id":["display-overlay","element-name","resources.assets",88735,["_elementName"]],"target":"Terra"}
+{"id":["display-overlay","element-name","resources.assets",88736,["_elementName"]],"target":"Sagrado"}
+{"id":["display-overlay","creep-name","resources.assets",89274,["_creepName"]],"target":"Lorde Zuulneruda"}
+{"id":["display-overlay","creep-name","resources.assets",89275,["_creepName"]],"target":"Lorde Kaluuz"}
+{"id":["display-overlay","creep-name","resources.assets",89276,["_creepName"]],"target":"Colosso"}
+{"id":["display-overlay","creep-name","resources.assets",89277,["_creepName"]],"retention":"Approved boss name.","target":"Valdur"}
+{"id":["display-overlay","creep-name","resources.assets",89279,["_creepName"]],"retention":"Approved boss name.","target":"Galius"}
+{"id":["display-overlay","creep-name","resources.assets",89280,["_creepName"]],"target":"Diva Gosmenta"}
+{"id":["display-overlay","creep-name","resources.assets",89281,["_creepName"]],"retention":"Distinct creature proper name.","target":"Agnis"}
+{"id":["display-overlay","creep-name","resources.assets",89282,["_creepName"]],"retention":"Approved name of one of the brothers.","target":"Alshar"}
+{"id":["display-overlay","creep-name","resources.assets",89283,["_creepName"]],"retention":"Approved name of the other brother.","target":"Stezza"}
+{"id":["display-overlay","creep-name","resources.assets",89284,["_creepName"]],"target":"Carbúnculo"}
+{"id":["display-overlay","creep-name","resources.assets",89285,["_creepName"]],"retention":"Approved name of the water-aligned Death Knight.","target":"Nagrath"}
+{"id":["display-overlay","creep-name","resources.assets",89286,["_creepName"]],"retention":"Approved name of the fire-aligned Death Knight.","target":"Sirius"}
+{"id":["display-overlay","creep-name","resources.assets",89287,["_creepName"]],"target":"Cavaleiro da Morte"}
+{"id":["display-overlay","creep-name","resources.assets",89288,["_creepName"]],"target":"Fungoso"}
+{"id":["display-overlay","creep-name","resources.assets",89289,["_creepName"]],"retention":"Established name for this separate kind of ghost.","target":"Poltergeist"}
+{"id":["display-overlay","creep-name","resources.assets",89290,["_creepName"]],"target":"Mini Espectro"}
+{"id":["display-overlay","creep-name","resources.assets",89291,["_creepName"]],"target":"Espectro"}
+{"id":["display-overlay","creep-name","resources.assets",89292,["_creepName"]],"retention":"Approved construct label.","target":"Golem"}
+{"id":["display-overlay","creep-name","resources.assets",89293,["_creepName"]],"target":"Monólito"}
+{"id":["display-overlay","creep-name","resources.assets",89294,["_creepName"]],"target":"Semigolem"}
+{"id":["display-overlay","creep-name","resources.assets",89295,["_creepName"]],"target":"Crâniconcha"}
+{"id":["display-overlay","creep-name","resources.assets",89296,["_creepName"]],"target":"Mandrágora"}
+{"id":["display-overlay","creep-name","resources.assets",89297,["_creepName"]],"target":"Raiz Pecaminosa"}
+{"id":["display-overlay","creep-name","resources.assets",89298,["_creepName"]],"retention":"Distinct creature proper name.","target":"Rokkamek"}
+{"id":["display-overlay","creep-name","resources.assets",89299,["_creepName"]],"target":"Mecajavali"}
+{"id":["display-overlay","creep-name","resources.assets",89300,["_creepName"]],"target":"Javali Canhoneiro"}
+{"id":["display-overlay","creep-name","resources.assets",89301,["_creepName"]],"target":"Javali Furioso"}
+{"id":["display-overlay","creep-name","resources.assets",89302,["_creepName"]],"retention":"Distinct creature proper name.","target":"Kruole"}
+{"id":["display-overlay","creep-name","resources.assets",89303,["_creepName"]],"target":"Javali de Guerra"}
+{"id":["display-overlay","creep-name","resources.assets",89304,["_creepName"]],"target":"Javalmago"}
+{"id":["display-overlay","creep-name","resources.assets",89305,["_creepName"]],"retention":"Distinct creature proper name.","target":"Gahool"}
+{"id":["display-overlay","creep-name","resources.assets",89306,["_creepName"]],"target":"Minicogumelo Azul"}
+{"id":["display-overlay","creep-name","resources.assets",89307,["_creepName"]],"target":"Minicogumelo Vermelho"}
+{"id":["display-overlay","creep-name","resources.assets",89308,["_creepName"]],"target":"Megacogumelo Aquático"}
+{"id":["display-overlay","creep-name","resources.assets",89309,["_creepName"]],"target":"Megacogumelo do Vendaval"}
+{"id":["display-overlay","creep-name","resources.assets",89310,["_creepName"]],"target":"Minigolem"}
+{"id":["display-overlay","creep-name","resources.assets",89311,["_creepName"]],"target":"Bocudos"}
+{"id":["display-overlay","creep-name","resources.assets",89312,["_creepName"]],"target":"Sopro de Fogo"}
+{"id":["display-overlay","creep-name","resources.assets",89313,["_creepName"]],"target":"Goela"}
+{"id":["display-overlay","creep-name","resources.assets",89314,["_creepName"]],"target":"Gosma"}
+{"id":["display-overlay","creep-name","resources.assets",89315,["_creepName"]],"target":"Lodo Infernal"}
+{"id":["display-overlay","creep-name","resources.assets",89316,["_creepName"]],"target":"Cria de Piche"}
+{"id":["display-overlay","creep-name","resources.assets",89317,["_creepName"]],"target":"Grandão"}
+{"id":["display-overlay","creep-name","resources.assets",89318,["_creepName"]],"target":"Gosmento"}
+{"id":["display-overlay","creep-name","resources.assets",89319,["_creepName"]],"target":"Geleia Mortal"}
+{"id":["display-overlay","creep-name","resources.assets",89320,["_creepName"]],"retention":"Distinct creature proper name.","target":"Dolkin"}
+{"id":["display-overlay","creep-name","resources.assets",89321,["_creepName"]],"target":"Madeira Pestilenta"}
+{"id":["display-overlay","creep-name","resources.assets",89322,["_creepName"]],"target":"Couraçado de Casca"}
+{"id":["display-overlay","creep-name","resources.assets",89323,["_creepName"]],"target":"Lenho Morto"}
+{"id":["display-overlay","creep-name","resources.assets",89324,["_creepName"]],"target":"Boneco de Treino de Novato"}
+{"id":["display-overlay","creep-name","resources.assets",89325,["_creepName"]],"target":"Boneco de Treino de Classe"}
+{"id":["display-overlay","creep-name","resources.assets",89326,["_creepName"]],"target":"Boneco de Treino de Elite"}
+{"id":["display-overlay","creep-name","resources.assets",89327,["_creepName"]],"retention":"Distinct creature proper name.","target":"Vout"}
+{"id":["display-overlay","creep-name","resources.assets",89328,["_creepName"]],"retention":"Distinct creature proper name.","target":"Vultia"}
+{"id":["display-overlay","creep-name","resources.assets",89329,["_creepName"]],"target":"Fogo-Fátuo Menor"}
+{"id":["display-overlay","creep-name","resources.assets",89330,["_creepName"]],"retention":"Established Brazilian Portuguese noun for this creature's namesake.","target":"Miasma"}
+{"id":["display-overlay","creep-name","resources.assets",89331,["_creepName"]],"target":"Fogo-Fátuo Maior"}
+{"id":["display-overlay","creep-name","resources.assets",89332,["_creepName"]],"retention":"Distinct creature proper name.","target":"Nograd"}
+{"id":["display-overlay","creep-name","resources.assets",89333,["_creepName"]],"target":"Toxina"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89339,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Ammagon"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89354,["_nameTag"]],"retention":"Approved short form on the dialogue speaker slot.","target":"Angela"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89355,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Trip"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89369,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Enok"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89370,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Nesh"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89371,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Tesh"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89374,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Cotoo"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89375,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Rikko"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89378,["_nameTag"]],"target":"Estátua Insana"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89383,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Ruka"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89408,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Sally"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89411,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Craig"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89413,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Frankie"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89415,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Skrit"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89420,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Spike"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89421,["_nameTag"]],"retention":"Approved NPC name on the dialogue speaker slot.","target":"Torta"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89423,["_nameTag"]],"target":"Espelho da Ilusão"}

@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Zdravím tě, duše na cestách..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jsem Zuula, bývalá kněžka Svatyně z časů dávno před Rozlomením světa."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Vyslyš mou prosbu..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Mám daleko k živým, ale na posvěcené půdě této kaple mě šílenství ještě nepohltilo."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Pokud mi chceš pomoci utišit mé obavy a dopřát klid ovládaným nemrtvým, mám několik úkolů, jimiž lze potlačit zlo uvnitř."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Pomůžeš mi?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Někdy jindy."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Přivádí tě sem snaha zachovat klid této kaple?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Práce je tolik a času tak málo..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Katakomby je třeba očistit..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ještě ne."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Máš pro mě úkoly?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Jsem tak unavená..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mám pro tebe jen několik úkolů..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Jednou všichni spočineme..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Tyranie brzy skončí..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Vím, že tento úkol zvládneš."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Dopřejeme mrtvým klid, jednou provždy."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Nastal tvůj čas... ukonči jeho kletbu..."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Dokážeš to..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Další den míru, pro nás všechny..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"Kaple je prozatím v bezpečí..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Na tvou pomoc nikdy nezapomenu..."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Kdo jsi a co tu děláš?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"...Aha. Nejsi z tohohle světa."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Poslyš, nemám moc času na zdvořilosti. Jak možná víš, tohle místo se hemží zrůdami."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ti „mechokanci“ bývali mí bratři. Teď jsou to stroje na zabíjení a ženou se za krví."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ty už máš setkání s Enokem za sebou, že? Ví, co se z tohohle místa stalo. Hodně mě toho naučil."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Jestli mi chceš pomoct, můžeme tohle zavržené místo společně zpacifikovat. Nesnesu pohled na své království zamořené zlem."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Můžeme ukončit trápení, které mí přátelé snášejí?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Duše na cestách, mí přátelé tě prosí o pomoc, aby jejich utrpení skončilo."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ať to stojí, co to stojí, vezmeme si pevnost zpátky."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Co je to za místo?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Pomůžu ti."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Možná mám jeden nápad."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sbohem."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Za branou před námi leží Pevnost Bularr."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Bývalo to vzkvétající království našeho lidu. Krátce před Rozlomením světa se ale objevila zlá čarodějka."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Prováděla odporné věci s temnou magií. Nikdy v životě jsme nic takového neviděli."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Než jsem se nadál, obklopovali mě mí druhové, proměnění v divoké zrůdy s ohromnými zbraněmi na hlavách."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Naštěstí jsem jí nepadl do spárů. Schoval jsem se, zatímco dál prováděla své dílo na mých bratrech."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Nejspíš jsem vyvázl jako jediný. Ale třeba, jen třeba, se někde ještě ukrývá někdo z Boarusů."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"Chci hlavně tohle místo očistit a držet počet těch tvorů na uzdě. Ať mohou sami dojít klidu."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"Díky!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"Tomu nevěřím."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Opatruj se."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Bude to tvrdá zkouška. Dobře se připrav."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Ať ti Enokova síla přinese vítězství."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Pozdravuj ode mě Enoka a poděkuj mu. Poslal mi do boje opravdu schopnou posilu."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Děkuji, duše na cestách. Dnes v noci budu mít v hlavě o něco větší klid."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"Boarusové ti děkují za tvé služby."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"Jsem ti nesmírně vděčný."}

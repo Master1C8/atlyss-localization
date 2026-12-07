@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"ไม่พบห้อง"}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"เปิดห้องไม่สำเร็จ - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"กำลังอยู่ในเกม กลับไปที่เมนูหลักเพื่อเข้าร่วมห้อง"}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"เข้าคิวรอเข้าห้องแล้ว... เลือกตัวละครเพื่อเข้าร่วม!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"เชื่อมต่อสำเร็จ! (กด CTRL + F12 เพื่อยกเลิก)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"เชื่อมต่อสำเร็จ! (กดปุ่ม Back เพื่อยกเลิก)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"เข้าร่วมไม่ได้ - ห้องปิดไปแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"เข้าร่วมไม่ได้ - ห้องเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"เข้าร่วมไม่ได้ - เกิดข้อผิดพลาดที่ไม่คาดคิด"}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"เข้าร่วมไม่ได้ - ถูกปฏิเสธ"}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"เข้าร่วมไม่ได้ - พยายามเข้าร่วมหลายครั้งเกินไป"}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"ตัดการเชื่อมต่อแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"คุณอยู่ในสถานะ AFK แล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"คุณออกจากสถานะ AFK แล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" ชวนคุณเข้าปาร์ตี้"}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"The four toggle labels name the stock [HOST] marker explicitly. The managed nameplate formats concatenate the prefix and opaque player nickname through {0}{1}. Keeping the literal marker and its single trailing separator produces [HOST] Lin <color=yellow>(เลเวล-12)</color> (AFK) for the host example and preserves the name seam."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"ป้ายสถานะ AFK ต่อท้ายชื่อผู้เล่นและคงตัวย่อที่ใช้ในข้อความแจ้งเตือน"}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(เลเวล-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(เลเวล-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"คุณเสียชีวิตแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"ยังติดคูลดาวน์"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"ไม่มีสกิล"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"ยังติดคูลดาวน์"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"มานาไม่พอ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"กำลังกายไม่พอ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"ร่ายไม่สำเร็จ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"พลังชีวิตเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"มานาเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"กำลังกายเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"ไอเทมมีไม่พอ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"ไอเทมมีไม่พอ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"ไม่ได้สวมโล่"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"ใช้โล่ไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"ใช้โล่ไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"มีสถานะนี้อยู่แล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"หวนคืนจากตรงนี้ไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"ถูกขัดจังหวะ"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"คุณเสียชีวิตแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"ยังไม่พร้อม"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"เหนื่อยล้า"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"กำลังทำอย่างอื่น"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"ถูกปลดอาวุธ"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"ช่องเก็บอุปกรณ์เต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"กำลังทำอย่างอื่น"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"ถูกปลดอาวุธ"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"ถอด "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"หินมายาไม่พอ"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"ถอด "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"สวมใส่ "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"กรอสาย"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ยกเลิก"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"ชุบชีวิต"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"โต้ตอบ"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"โต้ตอบ"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"กดค้าง"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"โต้ตอบ"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"เคลื่อนย้าย"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"เคลื่อนย้าย"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"เปิด"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"เก็บ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"ยังไม่ได้รับเควสต์นี้"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"ช่องเก็บอุปกรณ์เต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"ช่องเก็บอุปกรณ์เต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"ช่องเก็บไอเทมสิ้นเปลืองเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"ช่องเก็บไอเทมแลกเปลี่ยนเต็ม"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"มีไม่พอ: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"คุณได้รับ: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"เก็บ {0} แล้ว (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"ไอเทมสิ้นเปลืองยังติดคูลดาวน์"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"คุณเสียชีวิตแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"ใช้ได้เฉพาะในเขตปลอดภัย"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"ใช้ตรงนี้ไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"เลเวลไม่ถึง (ต้องเลเวล-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"สายอาชีพไม่ตรง"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"ได้รับ: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"หลุดไปแล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"ปิดสถานะ PvP แล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"เปิดสถานะ PvP แล้ว"}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"ใช้ PvP ในโหมดเล่นคนเดียวไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"ใช้ PvP ตรงนี้ไม่ได้"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"สลับสถานะ PvP ในลานประลองไม่ได้"}

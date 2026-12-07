@@ -1,0 +1,60 @@
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "หืม? อ้าว หวัดดี มีอะไร?"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "ฉันชื่อ Vivian เป็นลูกศิษย์ของ Angela"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "ฉันถนัดลงมนตร์ให้อาวุธกับชุดเกราะ"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "ถ้ามีเงิน ฉันก็น่าจะช่วยได้ แค่ขอดี ๆ ก็พอ"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "แล้ววว... จะเอายังไงดีล่ะ? สนใจใช้บริการไหม?"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไว้คราวหน้า"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 1, "_selectionCaption"]], "target": "แน่นอน!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "หืม ว่าไง?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "ว่าไง? มีอะไร?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "เอ่อ จะให้ช่วยลงมนตร์เหรอ?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "เฮ้! อย่าทำให้ตกใจแบบนั้นสิ โธ่"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "มีเรื่องอยากถาม..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "ลงมนตร์ให้ของหน่อย!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "ได้ หวังว่ามีเงินพอนะ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "ค่าบริการฉันไม่ถูกนะ คิดให้ดีล่ะ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "หืม? อ้อ ใช่ ทำแบบนั้นได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "ขอให้เป็นของที่ยังไม่เคยลงมนตร์ให้ทีเถอะ..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 4]], "target": "โอเคคค ลงมือเลย"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "แล้วเจอกัน!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "เอ่อ ว่าไง?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "ขอล่ะ อย่าถามอะไรโง่ ๆ นะ..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "เรื่องลงมนตร์เหรอ?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 3]], "target": "ได้ กำลังฟังอยู่"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "น่ารักจัง!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "ลูกศิษย์เหรอ?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "ลงมนตร์ยังไง?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 4, "_selectionCaption"]], "target": "ค่าสถานะที่กำหนดความเสียหายอาวุธ?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "เอาล่ะ การลงมนตร์ทำแบบนี้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "เอาอุปกรณ์มาให้ฉันชิ้นหนึ่ง จะเป็นอาวุธหรือชุดเกราะก็ได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "ต้องจ่ายเหรียญคราวน์ตามชนิดของอุปกรณ์ ถ้าเป็นไอเทมหายากก็ต้องใช้ไอเทมแลกเปลี่ยนเพิ่มด้วย"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "ดูให้ดีว่าอุปกรณ์เดิมไม่ได้อยู่ระดับเอ็กโซติก ฉันลงมนตร์ของพวกนั้นไม่ได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "การลงมนตร์เป็นเรื่องละเอียดอ่อน แทบจะเลือกไม่ได้เลยว่าอยากได้มนตร์แบบไหน"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "เพราะงั้นแต่ละครั้งจะสุ่มมนตร์เสริมให้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "หวังว่าเข้าใจหมดแล้วนะ ฉันไม่อยากอธิบายใหม่อีกรอบ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 0, "_selectionCaption"]], "target": "ขอบใจ แล้วเจอกัน!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 1, "_selectionCaption"]], "target": "ขอลงมนตร์ให้ของสักชิ้น"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 0]], "target": "อึ๋ย หุบปากเถอะ..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 1]], "target": "เออ นั่นไม่ใช่คำถาม"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 2]], "target": "แน่ใจเหรอ? ถ้าโดนฉันเตะเข้าหน้าอาจจะไม่พูดแบบนั้นแล้วก็ได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 3]], "target": "รู้ไหม บางเรื่องเก็บไว้ไม่พูดจะดีกว่า"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 4]], "target": "เก็บไว้ในใจก็พอ เพื่อน"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 0, "_dialogInput"]], "target": "ใช่ ฉันเป็นลูกศิษย์ของ Angela เป็นนักมนตราที่ร่วมศึกษาวิชาของเธอ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 1, "_dialogInput"]], "target": "ฉันแยกมาศึกษาเรื่องลงมนตร์โดยเฉพาะ แทนที่จะเรียนเวทโจมตีต่อ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 2, "_dialogInput"]], "target": "ฉันว่าสบายใจกว่า แถมรายได้ดีด้วย ถ้าทุกอย่างไปได้สวยน่ะนะ"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 3, "_dialogInput"]], "target": "ฉันเคารพ Angela ถ้าไม่มีเธอ ฉันคงไม่ได้มาอยู่ตรงนี้ คุณก็ควรเคารพเธอเหมือนกัน"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 0, "_dialogInput"]], "target": "เอาล่ะ ถ้าเอาอาวุธที่สวมใส่ได้ใส่ช่องลงมนตร์ ก็เปลี่ยนค่าสถานะที่ใช้คำนวณความเสียหายของมันได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 1, "_dialogInput"]], "target": "จะเปลี่ยนเป็นแบบไหนก็ต้องใช้หินตามแบบนั้น"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 2, "_dialogInput"]], "target": "ถ้าจะเปลี่ยนเป็นพละกำลัง ต้องใช้หินพลัง"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 3, "_dialogInput"]], "target": "ความคล่องมือต้องใช้หินว่องไว"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 4, "_dialogInput"]], "target": "สุดท้าย จิตพลังต้องใช้หินกระแสเวท เข้าใจไหม? เอาเถอะ..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 5, "_dialogInput"]], "target": "ถ้าอาวุธอิงค่าสถานะที่ต้องการโดยพื้นฐานอยู่แล้ว ก็ไม่ต้องเสียหิน เจ๋งใช่ไหมล่ะ?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 6, "_dialogInput"]], "target": "หินพวกนี้หาได้ทั่วไปในโลก หรือจะซื้อจากพ่อค้าแม่ค้าก็ได้"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 7, "_dialogInput"]], "target": "หินแพงอยู่แล้ว ฉันใจดีพอที่จะไม่คิดเงินเพิ่ม ก็... ไม่ต้องขอบคุณหรอก"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 0]], "target": "นี่เราจะทำแบบนี้กันอีกกี่รอบเนี่ย?"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 1]], "target": "ได้อะไรก็เอาอย่างนั้นแหละ"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 2]], "target": "ดูไม่แย่นักนะ ฉันว่างั้น"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 3]], "target": "แล้วแต่ดวง อย่างที่เขาว่ากัน"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 4]], "target": "หืม ไม่นึกว่าจะออกมาแบบนี้"}

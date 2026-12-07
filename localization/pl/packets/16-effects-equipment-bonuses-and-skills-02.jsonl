@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Trucizna"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Krzyż</color> o <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Uderzenie tarczą</color> o <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>ostrzy</color> o <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Zabójcze pchnięcie</color> o <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>katarów</color> o <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Szpon przepływu</color> o <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>bereł</color> o <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Tupnięcie</color> o <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>wielkich ostrzy</color> o <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Wypłata</color> o <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>łuków</color> o <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Restora</color> o <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Skuteczne trafienie Egzekucją zapewnia dobrodziejstwo regeneracji zdrowia."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Egzekucja</color> o <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>wielkich ostrzy</color> o <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Jadowity strzał</color> o <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>łuków</color> o <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Pocisk przepływu</color> o <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zwiększa premię do obrażeń od <color=yellow>dzwonów</color> o <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Egzekucja</color> o <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zwiększa moc umiejętności <color=yellow>Jadowity strzał</color> o <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Widmowy proszek"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Zapewnia niewidzialność. Wykonanie ataku przerywa efekt."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Prowokacja"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Zwiększa zagrożenie, zmniejsza obronę o $STAT_DEFENSE, a moc ataku o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalina"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Przywraca całą wytrzymałość."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Tryskająca krew"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od krwawienia $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Szał"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Zwiększa wszystkie statystyki mocy o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Uderzenie tarczą"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Ogłuszenie."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Fala uderzeniowa"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Ogłuszenie."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Tupnięcie"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Zmniejsza szybkość ruchu o $MOVSPEED, a obronę o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Błysk krzyża"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Zmniejsza obronę magiczną o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Włócznia przepływu"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Ogłuszenie."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Nasycenie"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Zwiększa moc magiczną o $STAT_MAGICPOWER, a obronę magiczną o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"This effect shares the original spell's retained proper label."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Ogłuszenie."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Pryzmat"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Pochłania do $ABSORB obrażeń."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Mroczna chmura"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Oślepienie. Obniża celność trafień o $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Strach"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Strach. Utrata kontroli."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Pośpiech"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Przyspiesza rzucanie i odnawianie umiejętności."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Approved spell name retained for its corresponding magical effect."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Spalanie. Zadaje $APPLY_HEALTH obrażeń od ognia $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Zagłada"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od cienia $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Geneza"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Zmniejsza odporność na świętość o $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Approved spell name retained for the associated healing effect."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Przywraca $BASEPOWER zdrowia $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Osłona cienia"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Zwiększa odporność na cień o $STAT_RESISTSHADOW, a obronę magiczną o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Kolczatki"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Zadaje $BASEPOWER obrażeń od natury $RATE Zmniejsza szybkość ruchu o $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Podstępny sygnet"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Zwiększa szansę na unik o $STAT_EVASION. Zwiększa szansę na trafienie krytyczne o $STAT_CRITRATE. Zwiększa moc zręczności o $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Zabójcze pchnięcie"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Zmniejsza obronę o $STAT_DEFENSE. Zmniejsza szybkość ruchu o $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Zasłona mgły"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Zapewnia niewidzialność i przywraca $BASEPOWER zdrowia $RATE Wykonanie ataku przerywa efekt."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Wypłata"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Bandyta ogłusza i okrada cel. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Jadowity strzał"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od natury $RATE Zmniejsza obronę o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Strzelba"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Dzwon"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Księga zaklęć"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Bez broni"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Wielkie ostrze"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Buława"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Broń drzewcowa"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Dobrodziejstwo"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Klątwa"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Swobodne rzucanie"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Następną umiejętność, na którą działa ten efekt, rzucasz natychmiast i bez kosztu many, zdrowia ani wytrzymałości. Wymagane przedmioty nadal są zużywane. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Wewnętrzne skupienie"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Gwarantuje trafienie krytyczne przy następnym ataku, na który działa ten efekt."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Przewaga"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Zwiększa szybkość ruchu o $MOVSPEED, a szansę na unik o $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Odpoczynek"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Przywraca $BASEPOWER zdrowia $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Wysysająca pijawka"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Zadaje $APPLY_HEALTH obrażeń od wysysania $RATE"}

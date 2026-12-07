@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"환경음 음량\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"화면"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"수직 동기화"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"몬스터가 산산이 흩어지는 효과 끄기"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"취소 / 대시\n스킬 슬롯"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"속옷 표시 끄기"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"무기 넣기 / 꺼내기"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"액션 슬롯 재사용 대기시간 표시"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(호스트) 유니코드 허용"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"귀환"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"스킬 슬롯 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"스킬 슬롯 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"조작"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"커서 설정"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"이동"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"하드웨어 커서 모드"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"스킬 슬롯 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"높음"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"중간"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"낮음"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"매우 낮음"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"FPS 표시 숨기기 <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"공격하며 이동할 때 옆걸음"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"음성 음량\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"이중 선형(부드럽게)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"빠른 슬롯 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"하위 지역 이름"}
+{"id":["asset","level1",15979,["m_text"]],"target":"게임 알림"}
+{"id":["asset","level1",15980,["m_text"]],"target":"영혼 귀속 스킬"}
+{"id":["asset","level1",15981,["m_text"]],"target":"채팅창"}
+{"id":["asset","level1",15982,["m_text"]],"target":"발동 메시지"}
+{"id":["asset","level1",15983,["m_text"]],"target":"스킬 이름"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"기타 요소 밝기"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Exact zero for the stock range readout."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"채집 지점 (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"돌아가기"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"파티장 대기 중..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Preserves the profession level indicator's stock identifier-like lv-1 example."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"마법 치명타"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"변경"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"꼬리"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Preserves the two stock experience counters and their separator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Exact stock player-count example."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"퀘스트 목표:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Exact stock player-level example for this HUD counter."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"밝기"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Preserves the Roman numeral designating UI icon II."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"하의"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Preserves the value divider glyph."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Preserves the party-quest count's exact placeholder value and parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"피해량 / 기본 능력치 정보"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Exact stock nature resistance readout."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"아이템에 마법 부여"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"기타 요소 채도"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss 로비"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"머리카락 색조"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Exact stock example for this health-action-slot count."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"직업 이름"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Exact stock current-level value."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*공개 로비는 목록에 표시되며 누구나 입장할 수 있습니다."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Exact stock ammunition slot count."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"화폐 0"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"호스트 종료(20초)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"적용"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"요구 레벨"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Preserves the Roman numeral designating UI icon V."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Exact stock example for this distinct health-action-slot count."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Exact stock example for this distinct ammunition slot count."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"직업 이름"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Exact zero for vitality."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Exact zero for the magic-critical display."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"스킬 이름"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"취소"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Exact stock maximum mana example."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"적용"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Exact other party-quest display's count and parentheses."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"취소"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"돌아가기"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"밝기"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Exact stock holy resistance readout."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Exact stock mana-action-slot count."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"호스트 콘솔"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"변경"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Exact zero for the item count."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Preserves this separate UI's value divider glyph."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Exact stock player-level example for this separate HUD counter."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Exact stock stamina-action-slot count."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Exact count and punctuation for this third party-quest display."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Exact zero for the maximum-health display."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"머리카락 색조"}

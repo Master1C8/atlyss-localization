@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Bűvölő)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Világkapu"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Szélesség"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Faj neve"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Árukészlet rendezése"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Mennyiség"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Tárgy vásárlása"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Ping","retention":"Standard latency column label used in Hungarian."}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Játékos kiválasztása"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Test textúrája"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Játékosok"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Oldal ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"0 játékos az előszobában"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Sample cooldown value with stock dot."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Küldetés kiválasztása"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Elme"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Mentésfájl"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 korona"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Ritkaság]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Steam-név"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Jutalmak:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Egyéb elemek árnyalata"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 XP"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Fej szélessége"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Mellkas"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Sample currency count."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Támadóerő"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Mennyiség"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Telítettség"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Mág. krit. %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Test"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Kontraszt"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Karok"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Szétosztás"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Várakozás a csapatra"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"A hatalom kövének használata (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Egyéb elemek árnyalata"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Szélesség"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Írd be a szerverüzenetet..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Sample cooldown value in the alternate slot."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Kitérés"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Meghaltál."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Örökvesztett"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 játékos"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Előszobai régió"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Jelenlegi bűbáj: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"Approved region name."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Oldal ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Természetellenállás"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Tárgyraktár"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Könny használata (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Elkölthető pontok"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Sample cooldown value in the third slot."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Sample attribute count."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"A nyilvános többjátékos előszobákban eltérő élmények érhetnek.\n\nHázigazdaként szükség esetén eltávolíthatod vagy kitilthatod a csatlakozott játékosokat. Ehhez nyisd meg a Házigazda konzolját az Escape menüben, és válassz ki egy csatlakozott játékost. A lista alatti gombokkal távolíthatod el vagy tilthatod ki. A kapcsolatazonosítókat a karakternevek mellett találod a Házigazda konzolján.\n\nMás játékosokat el is némíthatsz. A játékban nyisd meg a Játékosok fület az [O] billentyűvel (alapbeállítás), jelölj ki egy játékost a listán, majd nyomd meg a „Némítás” gombot.\n\nJó szórakozást!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Világkapu"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Egyéb elemek árnyalata"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Tulajdonságok"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Sample illusion stone count with stock multiplier prefix."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Sample cooldown value in whole seconds."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Approved region name."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"A fürgeség kövének használata (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Bolt neve"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(A magányos)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Festékkereskedő)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Karakter törlése"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Infó"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Becenév"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Mennyiség"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Kezdőfelszerelés"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Mentésfájl"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Irányítás billentyűzettel és egérrel"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 korona"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Egyéb elemek kontrasztja"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Jutalmak:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Aktív képesség"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Fogyóeszköz használatának feltétele"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Kontraszt"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Írd be a jelszót..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Párbeszéd szövege"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Ping","retention":"Standard latency column label in the alternate interface."}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Oldal ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Telítettség"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Erő"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"0 játékos az előszobában"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Lélek elengedése"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Mág. krit. %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Beállítások"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Csatlakozás"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Faj neve"}

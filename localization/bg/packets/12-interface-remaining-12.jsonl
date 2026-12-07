@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",98345,["m_text"]],"target":"Сали"}
+{"id":["asset","resources.assets",98363,["m_Text"]],"target":"2","retention":"Stock numeric field initialized to two."}
+{"id":["asset","resources.assets",98372,["m_Text"]],"target":"Екипировка"}
+{"id":["asset","resources.assets",98399,["m_Text"]],"target":"Начално умение"}
+{"id":["asset","resources.assets",98409,["m_Text"]],"target":"Наситеност на косата"}
+{"id":["asset","resources.assets",98440,["m_Text"]],"target":"Начална екипировка"}
+{"id":["asset","resources.assets",98490,["m_Text"]],"target":"Опит до следв. ниво"}
+{"id":["asset","resources.assets",98496,["m_Text"]],"target":"Хвърляне"}
+{"id":["asset","resources.assets",98504,["m_Text"]],"target":"Вземане на предмет"}
+{"id":["asset","resources.assets",98520,["m_Text"]],"target":"Опресняване..."}
+{"id":["asset","resources.assets",98523,["m_Text"]],"target":"Цвят"}
+{"id":["asset","resources.assets",98530,["m_Text"]],"target":"Разделяне"}
+{"id":["asset","resources.assets",98531,["m_Text"]],"target":"Маг. защита"}
+{"id":["asset","resources.assets",98532,["m_Text"]],"target":"Задачи"}
+{"id":["asset","resources.assets",98563,["m_Text"]],"target":"Преминаване между панели"}
+{"id":["asset","resources.assets",98567,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","resources.assets",98594,["m_Text"]],"target":"Показатели"}
+{"id":["asset","resources.assets",98598,["m_Text"]],"target":"Уст. на святост"}
+{"id":["asset","resources.assets",98625,["m_Text"]],"target":"2","retention":"Stock numeric seed in this separate field."}
+{"id":["asset","resources.assets",98628,["m_Text"]],"target":"Брояч за активиране"}
+{"id":["asset","resources.assets",98633,["m_Text"]],"target":"*След потвърждение този прозорец няма да се показва отново."}
+{"id":["asset","resources.assets",98649,["m_text"]],"target":"Табелка на предмета"}
+{"id":["asset","resources.assets",98678,["m_Text"]],"target":"Оттенък на тялото"}
+{"id":["asset","resources.assets",98680,["m_Text"]],"target":"1","retention":"Stock numeric seed in this widget."}
+{"id":["asset","resources.assets",98681,["m_Text"]],"target":"Заключване на цвета на косата"}
+{"id":["asset","resources.assets",98684,["m_Text"]],"target":"Въведи прякор..."}
+{"id":["asset","resources.assets",98690,["m_Text"]],"target":"Първоначално описание на умението"}
+{"id":["asset","resources.assets",98691,["m_Text"]],"target":"Имаш покана за група от XXXX."}
+{"id":["asset","resources.assets",98721,["m_Text"]],"target":"Управление с контролер"}
+{"id":["asset","resources.assets",98722,["m_Text"]],"target":"+0000","retention":"Stock signed value on this statistic."}
+{"id":["asset","resources.assets",98731,["m_Text"]],"target":"+0000","retention":"Stock signed value in the next statistic field."}
+{"id":["asset","resources.assets",98740,["m_Text"]],"target":"+0000","retention":"Independent signed readout with the same stock zero padding."}
+{"id":["asset","resources.assets",98742,["m_Text"]],"target":"Изоставяне"}
+{"id":["asset","resources.assets",98789,["m_Text"]],"target":"Име на инстанцията"}
+{"id":["asset","resources.assets",98816,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",98830,["m_text"]],"target":"Табелка на предмета"}
+{"id":["asset","resources.assets",98858,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","resources.assets",98864,["m_Text"]],"target":"Потвърждаваш ли случайния избор на всичко?"}
+{"id":["asset","resources.assets",98871,["m_Text"]],"target":"2","retention":"Stock numerical seed in a third two-valued field."}
+{"id":["asset","resources.assets",98884,["m_Text"]],"target":"0/48","retention":"Stock lobby population and capacity."}
+{"id":["asset","resources.assets",98886,["m_Text"]],"target":"Име на мястото на картата"}
+{"id":["asset","resources.assets",98896,["m_Text"]],"target":"Страница ( 1 / 1 )"}
+{"id":["asset","resources.assets",98936,["m_Text"]],"target":"#Общ"}
+{"id":["asset","resources.assets",98945,["m_Text"]],"target":"Освобождаване на душата"}
+{"id":["asset","resources.assets",98955,["m_Text"]],"target":"Вземане"}
+{"id":["asset","resources.assets",98970,["m_Text"]],"target":"Маг. мощ"}
+{"id":["asset","resources.assets",98972,["m_Text"]],"target":"+0000","retention":"Stock initial signed numerical readout in this widget."}
+{"id":["asset","resources.assets",98999,["m_Text"]],"target":"2","retention":"Fourth separately stored widget initially displaying two."}
+{"id":["asset","resources.assets",99016,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","resources.assets",99065,["m_Text"]],"target":"K","retention":"Stock Latin key shown on the skill shortcut widget."}
+{"id":["asset","resources.assets",99081,["m_Text"]],"target":"Брояч за активиране"}
+{"id":["asset","resources.assets",99083,["m_Text"]],"target":"Времето ти още не е изтекло, душичке..."}
+{"id":["asset","resources.assets",99089,["m_Text"]],"target":"+0000","retention":"Stock signed four-position readout on a separate statistic."}
+{"id":["asset","resources.assets",99109,["m_Text"]],"target":"Вид екипировка"}
+{"id":["asset","resources.assets",99121,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","resources.assets",99126,["m_Text"]],"target":"Изчистване на дневника"}
+{"id":["asset","resources.assets",99127,["m_Text"]],"target":"Екипировка"}
+{"id":["asset","resources.assets",99132,["m_Text"]],"target":"Маг. защита"}
+{"id":["asset","resources.assets",99163,["m_text"]],"target":"Точки: 2"}
+{"id":["asset","resources.assets",99164,["m_Text"]],"target":"#Група"}
+{"id":["asset","resources.assets",99179,["m_Text"]],"target":"9999 корони"}
+{"id":["asset","resources.assets",99202,["m_Text"]],"target":"Награди:"}
+{"id":["asset","resources.assets",99203,["m_Text"]],"target":"Предмет за задачата:"}
+{"id":["asset","resources.assets",99208,["m_Text"]],"target":"Показатели"}
+{"id":["asset","resources.assets",99212,["m_Text"]],"target":"Хвърляне"}
+{"id":["asset","resources.assets",99224,["m_Text"]],"target":"Уст. на святост"}
+{"id":["asset","resources.assets",99232,["m_Text"]],"target":"Уста"}
+{"id":["asset","resources.assets",99246,["m_Text"]],"target":"Физ. крит. удар %"}
+{"id":["asset","resources.assets",99281,["m_Text"]],"target":"Важно за онлайн играта"}
+{"id":["asset","resources.assets",99287,["m_Text"]],"target":"Съобщение за грешка"}
+{"id":["asset","resources.assets",99297,["m_Text"]],"target":"Контраст на тялото"}
+{"id":["asset","resources.assets",99299,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","resources.assets",99302,["m_text"]],"target":"Франки"}
+{"id":["asset","resources.assets",99306,["m_Text"]],"target":"ATLYSS - Версия 0.0.0a"}
+{"id":["asset","resources.assets",99324,["m_Text"]],"target":"+0000","retention":"Stock numeric preview with sign and four zeros."}
+{"id":["asset","resources.assets",99325,["m_Text"]],"target":"Защита"}
+{"id":["asset","resources.assets",99330,["m_Text"]],"target":"+0000","retention":"Signed numeric preview stored in a different field."}
+{"id":["asset","resources.assets",99334,["m_Text"]],"target":"В група"}
+{"id":["asset","resources.assets",99386,["m_Text"]],"target":"+0000","retention":"Signed four-digit preview on another statistic."}
+{"id":["asset","resources.assets",99398,["m_Text"]],"target":"Страница ( 0 / 0 )"}
+{"id":["asset","resources.assets",99399,["m_Text"]],"target":"Промяна на облика"}
+{"id":["asset","resources.assets",99415,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","resources.assets",99444,["m_Text"]],"target":"Жизненост"}
+{"id":["asset","resources.assets",99453,["m_Text"]],"target":"Яркост на косата"}
+{"id":["asset","resources.assets",99456,["m_Text"]],"target":"Изтриване на герой"}
+{"id":["asset","resources.assets",99462,["m_text"]],"target":"9999","retention":"Prepopulated numerical display with no text."}
+{"id":["asset","resources.assets",99464,["m_Text"]],"target":"Занаят"}
+{"id":["asset","resources.assets",99472,["m_Text"]],"target":"I","retention":"Stock Latin key printed on its shortcut label."}
+{"id":["asset","resources.assets",99489,["m_Text"]],"target":"Изпълнени задачи: 0"}
+{"id":["asset","resources.assets",99491,["m_Text"]],"target":"Въведи съобщение..."}
+{"id":["asset","resources.assets",99511,["m_Text"]],"target":"Въведи парола..."}
+{"id":["asset","resources.assets",99545,["m_Text"]],"target":"Табелка на обект"}
+{"id":["asset","resources.assets",99560,["m_Text"]],"target":"Гръден кош"}
+{"id":["asset","resources.assets",99596,["m_Text"]],"target":"Контраст на допълнителния цвят"}
+{"id":["asset","resources.assets",99610,["m_Text"]],"target":"120000x","retention":"Initial stack value with stock trailing multiplier."}

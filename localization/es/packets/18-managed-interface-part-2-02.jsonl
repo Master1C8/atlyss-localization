@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Ya llevas este tinte"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Solo se puede usar en una zona segura"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Clase requerida - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Ya tienes una subclase asignada"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"No se puede equipar - Nivel insuficiente"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"No se puede equipar - Clase no válida"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Acción en curso"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Hace falta un punto de "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" para usar esto"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Bajo el agua"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Requiere {1} de nivel {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Punto de recursos agotado"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Aún no se puede usar"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Ya has aprendido esta habilidad"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Ya has aprendido esta habilidad"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Tienes la salud al máximo"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Tienes el maná al máximo"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Tienes la resistencia al máximo"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Tienes la salud y el maná al máximo"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Ya has alcanzado el nivel máximo"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Ya tienes un estado más potente"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"No has gastado puntos de habilidad"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"No has gastado puntos de atributo"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Se ha dejado de alojar "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Se ha cerrado la conexión."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" se ha alojado correctamente."}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Se ha desactivado el chat #Global.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Se ha activado el chat #Global.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Se ha desactivado el chat #Grupo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Se ha activado el chat #Grupo.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Se ha desactivado el chat #Zona.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Se ha activado el chat #Zona.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Te damos la bienvenida a ATLYSS (versión: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"El chat global está desactivado."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"El chat de grupo está desactivado."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"El chat de zona está desactivado."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Escribe aquí... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Chat #Global... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Chat #Grupo... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Chat #Zona... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Se ha expulsado a la conexión con ID {0}: no ha enviado la clave de versión."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Se ha expulsado a la conexión con ID {0}: está vetada."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Se ha expulsado a la conexión con ID {0}: contraseña incorrecta."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' no es un comando válido."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Argumento no válido."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Comandos: \n/shutdown - Cierra el servidor. Añade un número como argumento para iniciar una cuenta atrás. (p. ej.: /shutdown 5)\n/cancelsd - Cancela una cuenta atrás de cierre del servidor. Debe haber una cuenta atrás en curso.\n/starthost - Inicializa el servidor. La instancia del servidor debe estar cerrada.\n/kick - Expulsa a un cliente _gamepadIsDetected. Debes indicar el número de ID de la conexión como argumento. (p. ej.: /kick 2)\n/ban - Igual que /kick, pero además impide que la dirección del cliente se conecte al servidor. (p. ej.: /ban 2)\n/clearbanlist - Borra la lista de vetos guardada en el perfil de ajustes de anfitrión.\n/clients - Muestra todos los clientes _gamepadIsDetected del servidor y sus ID de conexión.\n/maplist - Muestra todas las instancias de mapa cargadas en el servidor.\n/clear - Vacía el registro de la consola."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"El servidor ya está en proceso de cierre."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"El servidor no está en proceso de cierre."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"El servidor ya está en marcha."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"No hay clientes _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"¡No se puede expulsar al anfitrión!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"La connectionID {0} no existe."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"No hay clientes _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"¡No se puede vetar al anfitrión!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"La connectionID {0} no existe."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"No hay clientes en la lista de vetos."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"No hay clientes _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Clientes _gamepadIsDetected encontrados: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"No hay instancias de mapa cargadas."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Instancias de mapa encontradas: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Se ha borrado la lista de vetos."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Se ha vetado la connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Se ha expulsado a la connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Patrón: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Conectando"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Keep the connection identifier, both dynamic labels and the original order."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"¡No se puede expulsar al anfitrión!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"¡No se puede vetar al anfitrión!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Contraseña: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Sin contraseña"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Sala de amistades (solo con invitación)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Sala de Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Puerto: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Conexiones: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Sala de Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") inicializada..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Escribe «/help» para ver la lista de comandos de la consola."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"No se permiten «<» ni «>» en los mensajes del servidor."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Sala sin nombre"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Participantes: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Latencia: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Sala oculta. Actualizando búsqueda..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Se ha vaciado la caché de salas ocultas..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Salas ocultas: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam no está inicializado."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Alojar sala"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Las salas públicas se mostrarán para que cualquiera pueda entrar."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Puedes unirte a las salas de amistades con una invitación o desde la lista de amistades de Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Solo puedes unirte a las salas privadas si te invita quien las aloja."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam no está inicializado."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Buscando..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Introduce la contraseña"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Sala llena"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Con contraseña"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Unirse (amistad)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Versión distinta"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"No válido"}

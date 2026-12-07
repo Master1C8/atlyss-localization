@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Legyőzve — {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Legyőzve — {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Legyőzve — {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} megpróbálta megosztani veled ezt a küldetést: „{quest}”. Már teljesítetted.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} megpróbálta megosztani veled ezt a küldetést: „{quest}”. Ez a küldetés már aktív nálad.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} megpróbálta megosztani veled ezt a küldetést: „{quest}”. Nem teljesíted a feltételeit.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} megosztotta veled ezt a küldetést: „{quest}”.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] A lapfüles menü megnyitása és bezárása\n[{stats}] Tulajdonságok megnyitása\n[{skills}] Képességek megnyitása"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] A lapfüles menü megnyitása és bezárása\n[Left Shoulder Button] Előző lap\n[Right Shoulder Button] Következő lap"}
+{"id":"level-up-menu-tutorials/3","target":"A Menedékben most már kérhetsz kasztkönyvet Angelától, Sallytől vagy Enoktól."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] A Tárgyak lap megnyitása\nTartsd lenyomva az interakció gombját a közeli tárgyak automatikus felvételéhez."}
+{"id":"auto-pickup-tutorials/2","target":"Tartsd lenyomva az [X] gombot a közeli tárgyak automatikus felvételéhez."}
+{"id":"crown-count/1","target":"{amount:n0} korona"}
+{"id":"crown-count/2","target":"{amount:n0} korona"}
+{"id":"crown-count/3","target":"{amount:n0} korona"}
+{"id":"lobby-result-count/1","target":"{count} előszobát találtunk."}
+{"id":"lobby-result-count/2","target":"{count} előszobát találtunk."}
+{"id":"colossus-branch-pools/1","target":"Nem hagyhatjuk, hogy csak ő szórakozzon!"}
+{"id":"colossus-branch-pools/2","target":"Úgy látszik, elkél neki a segítségünk, fivérem."}
+{"id":"colossus-branch-pools/3","target":"Erős, mi? Mi magunk építettük!"}
+{"id":"colossus-branch-pools/4","target":"Eljöttünk elrontani a mulatságotokat!"}
+{"id":"colossus-branch-pools/5","target":"Segítségre szorul a teremtményünk, fivérem..."}
+{"id":"colossus-branch-pools/6","target":"Nahát, kalandorok csatáznak a teremtményünkkel! Milyen kedves!"}
+{"id":"colossus-branch-pools/7","target":"Visszajöttetek még egy körre, mi?"}
+{"id":"colossus-branch-pools/8","target":"Már megint itt vannak, fivérem."}
+{"id":"colossus-branch-pools/9","target":"Azt hiszitek, most lesz esélyetek?"}
+{"id":"colossus-branch-pools/10","target":"Szívesen megkínozunk benneteket még egyszer!"}
+{"id":"colossus-branch-pools/11","target":"Milyen szánalmas!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Újratöltés: {seconds} mp.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Manaigény: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Életerőpont-igény: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Állóképesség-igény: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Aktiválási idő: {seconds} mp.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Azonnal aktiválódik.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>tartsd lenyomva: [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>tartsd lenyomva: [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Pajzs szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Közelharci fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Nehéz közelharci fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Távolsági fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Nehéz távolsági fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Mágikus fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Nehéz mágikus fegyver szükséges.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% esély)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>{rate} mp-enként</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Időtartam: {duration} mp</color>."}
+{"id":"steam-lobby-join-status/1","target":"Csatlakozás..."}
+{"id":"steam-lobby-join-status/2","target":"Fohászkodunk a kapcsolatért..."}
+{"id":"steam-lobby-join-status/3","target":"Jelre várunk..."}
+{"id":"steam-lobby-join-status/4","target":"Előimádkozás... vagy mégis előtöltés?"}
+{"id":"steam-lobby-join-status/5","target":"Keressük a bejáratot..."}
+{"id":"steam-lobby-join-status/6","target":"Szorítunk..."}
+{"id":"steam-lobby-join-status/7","target":"Már nagyon várjuk..."}
+{"id":"steam-lobby-join-status/8","target":"Még kitartunk..."}
+{"id":"steam-lobby-join-status/9","target":"Imádkozunk..."}
+{"id":"steam-lobby-join-status/10","target":"Várakozás..."}
+{"id":"steam-lobby-join-status/11","target":"Reménykedünk..."}
+{"id":"steam-lobby-join-status/12","target":"Intézkedünk..."}
+{"id":"steam-lobby-join-status/13","target":" (Megszakítás: CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (Megszakítás: Back Button)"}
+{"id":"generated-network-notices/1","target":"Az ajtó zárva van. Kazamatakulcs kell hozzá."}
+{"id":"generated-network-notices/2","target":"Úgy érzed, teljesen felfrissültél."}
+{"id":"generated-network-notices/3","target":"Kiiktattad: {player}."}
+{"id":"generated-network-notices/4","target":"A csapatcsevegéshez csapattagnak kell lenned."}
+{"id":"generated-network-notices/5","target":"Ebben az előszobában be van kapcsolva a Közvetítő mód."}
+{"id":"generated-network-notices/6","target":"{player} csatlakozott."}
+{"id":"generated-network-notices/7","target":"A szerver leállítását megszakították."}
+{"id":"generated-network-notices/8","target":"{player} ki van tiltva a szerverről."}
+{"id":"generated-network-notices/9","target":"{player} játékost kirúgták a szerverről."}
+{"id":"generated-network-notices/10","target":"A szerver hamarosan leáll (beállított idő: {count})."}
+{"id":"generated-network-notices/11","target":"A szerver {seconds} másodperc múlva leáll..."}
+{"id":"generated-network-notices/12","target":"A szerver {seconds} másodperc múlva leáll..."}
+{"id":"generated-network-notices/13","target":"{player} kapcsolata megszakadt a szerverrel."}
+{"id":"generated-network-notices/14","target":"Megszakadt a kapcsolat a meghívott játékossal."}
+{"id":"generated-network-notices/15","target":"{player} visszautasította a meghívásodat."}
+{"id":"generated-network-notices/16","target":"Kipihentnek érzed magad..."}
+{"id":"generated-network-notices/17","target":"Már nem vagy kipihent."}
+{"id":"generated-network-notices/18","target":"A játékos nem található."}
+{"id":"generated-network-notices/19","target":"{player} már csapattag."}
+{"id":"generated-network-notices/20","target":"{player} jelenleg elfoglalt."}
+{"id":"generated-network-notices/21","target":"{player} jelenleg elfoglalt."}
+{"id":"generated-network-notices/22","target":"Meghívó küldése: {player}..."}
+{"id":"generated-network-notices/23","target":"Átadtad a csapat vezetését. Új vezető: {player}."}
+{"id":"generated-network-notices/24","target":"Mostantól te vezeted a csapatot."}
+{"id":"generated-network-notices/25","target":"{player} megpróbál feltámasztani."}
+{"id":"generated-network-notices/26","target":"Szertefoszlik a sisakhelyen lévő illúzió."}
+{"id":"generated-network-notices/27","target":"Szertefoszlik a mellvérthelyen lévő illúzió."}
+{"id":"generated-network-notices/28","target":"Szertefoszlik a lábvérthelyen lévő illúzió."}
+{"id":"generated-network-notices/29","target":"Szertefoszlik a köpenyhelyen lévő illúzió."}
+{"id":"generated-network-notices/30","target":"Szertefoszlik a pajzshelyen lévő illúzió."}
+{"id":"generated-network-notices/31","target":"Az ajtó zárva van. Kazamatakulcs kell hozzá."}
+{"id":"generated-network-notices/32","target":"Felvéve: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Nincs elég: {cost}."}
+{"id":"generated-network-notices/34","target":"Megvetted: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Eltűnik: {item}."}
+{"id":"generated-network-notices/36","target":"Eldobtad: {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Eladtad: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Eldobtad: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Tulajdonságpontot kaptál. (+{count})"}
+{"id":"generated-network-notices/40","target":"Tapasztalatot szereztél. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} elérte ezt a szintet: {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Elérted a(z) {level}. szintet!</color>"}
+{"id":"generated-network-notices/43","target":"Tulajdonságpontot kaptál. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} szakmai szintet lépett: {profession}, {level}. szint."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Szintet léptél ebben a szakmában: {profession}, {level}. szint!</color>"}
+{"id":"generated-network-notices/46","target":"Szakmai tapasztalatot szereztél: {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} új kasztja: {class}!"}
+{"id":"generated-network-notices/48","target":"{player} új alkasztba lépett: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>A választott kasztod: {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Az új alkasztod: {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"Jelenlegi bűbáj: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Az új bűbájod: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Megtanult képesség: {skill}"}
+{"id":"vanity-cost/1","target":"Nincs elég ebből a tárgyból: {item}."}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

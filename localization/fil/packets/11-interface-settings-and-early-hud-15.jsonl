@@ -1,0 +1,90 @@
+{"id":["asset","resources.assets",106960,["m_Text"]],"target":"/","retention":"Value separator between numeric readings."}
+{"id":["asset","resources.assets",106977,["m_Text"]],"target":"0","retention":"Numeric attribute-point default."}
+{"id":["asset","resources.assets",107091,["m_Text"]],"target":"II","retention":"Roman numeral for the second slot."}
+{"id":["asset","resources.assets",107093,["m_Text"]],"target":"12","retention":"Numeric mana count on this action slot."}
+{"id":["asset","resources.assets",107114,["m_Text"]],"target":"Console ng Host"}
+{"id":["asset","resources.assets",107119,["m_Text"]],"target":"12","retention":"Numeric stamina count on this action slot."}
+{"id":["asset","resources.assets",107189,["m_Text"]],"target":"22","retention":"Numeric player-level default."}
+{"id":["asset","resources.assets",107190,["m_Text"]],"target":"I-on ang Bitcrush Shader"}
+{"id":["asset","resources.assets",107193,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",107195,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",107219,["m_Text"]],"target":"Gumalaw\nIsuksok ang Sandata (Pindutin)"}
+{"id":["asset","resources.assets",107247,["m_Text"]],"target":"I-off ang Kinang mula sa Paglalapat ng Mahika"}
+{"id":["asset","resources.assets",107276,["m_Text"]],"target":"99","retention":"Numeric dungeon key counter default."}
+{"id":["asset","resources.assets",107284,["m_Text"]],"target":"Slot ng Kasanayan 6"}
+{"id":["asset","resources.assets",107285,["m_Text"]],"target":"Slot ng Kasanayan 6"}
+{"id":["asset","resources.assets",107380,["m_Text"]],"target":"Mga Kontrol"}
+{"id":["asset","resources.assets",107381,["m_Text"]],"target":"Mga Kontrol"}
+{"id":["asset","resources.assets",107400,["m_Text"]],"target":"Makipag-ugnayan\nSlot ng Kasanayan"}
+{"id":["asset","resources.assets",107476,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",107519,["m_Text"]],"target":"Mga Setting ng Cursor"}
+{"id":["asset","resources.assets",107520,["m_Text"]],"target":"Mga Setting ng Cursor"}
+{"id":["asset","resources.assets",107564,["m_Text"]],"target":"Paggalaw"}
+{"id":["asset","resources.assets",107565,["m_Text"]],"target":"Paggalaw"}
+{"id":["asset","resources.assets",107567,["m_Text"]],"target":"0","retention":"Numeric experience readout default."}
+{"id":["asset","resources.assets",107602,["m_Text"]],"target":"Sumugod"}
+{"id":["asset","resources.assets",107614,["m_Text"]],"target":"Tono ng Kulay ng Buhok"}
+{"id":["asset","resources.assets",107617,["m_Text"]],"target":"Hardware Cursor Mode","retention":"Standard cursor mode name in graphics settings."}
+{"id":["asset","resources.assets",107618,["m_Text"]],"target":"Hardware Cursor Mode","retention":"Standard cursor mode name in the second graphics settings panel."}
+{"id":["asset","resources.assets",107626,["m_Text"]],"target":"Ibalik sa Dati"}
+{"id":["asset","resources.assets",107675,["m_Text"]],"target":"Slot ng Kasanayan 3"}
+{"id":["asset","resources.assets",107676,["m_Text"]],"target":"Slot ng Kasanayan 3"}
+{"id":["asset","resources.assets",107726,["m_Text"]],"target":"0","retention":"Numeric level default."}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",0,"m_Text"]],"target":"Mataas"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",1,"m_Text"]],"target":"Katamtaman"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",2,"m_Text"]],"target":"Mababa"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",3,"m_Text"]],"target":"Napakababa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",0,"m_Text"]],"target":"Mataas"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",1,"m_Text"]],"target":"Katamtaman"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",2,"m_Text"]],"target":"Mababa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",3,"m_Text"]],"target":"Napakababa"}
+{"id":["asset","resources.assets",107769,["m_Text"]],"target":"Pinsala / Batayang Katangian"}
+{"id":["asset","resources.assets",107797,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","resources.assets",107798,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","resources.assets",107813,["m_Text"]],"target":"Slot ng Kasanayan 4"}
+{"id":["asset","resources.assets",107833,["m_Text"]],"target":"22","retention":"Numeric player-level default on this control."}
+{"id":["asset","resources.assets",107851,["m_Text"]],"target":"Buntot"}
+{"id":["asset","resources.assets",107892,["m_Text"]],"target":"Itsura ng Cursor"}
+{"id":["asset","resources.assets",107895,["m_Text"]],"target":"Itago ang Bilang ng FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107896,["m_Text"]],"target":"Itago ang Bilang ng FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107903,["m_Text"]],"target":"Anisotropic na Pag-filter"}
+{"id":["asset","resources.assets",107915,["m_Text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","resources.assets",107925,["m_Text"]],"target":"0","retention":"Numeric Evasion default."}
+{"id":["asset","resources.assets",107932,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",107964,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","resources.assets",107980,["m_Text"]],"target":"99","retention":"Numeric Shadow resistance default."}
+{"id":["asset","resources.assets",108056,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108078,["m_Text"]],"target":"12","retention":"Numeric mana count on this action slot."}
+{"id":["asset","resources.assets",108088,["m_Text"]],"target":"Kailangang Antas"}
+{"id":["asset","resources.assets",108092,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108102,["m_Text"]],"target":"12","retention":"Numeric stamina count on this action slot."}
+{"id":["asset","resources.assets",108122,["m_Text"]],"target":"Humakbang Patagilid Habang Umaatake at Gumagalaw"}
+{"id":["asset","resources.assets",108123,["m_Text"]],"target":"Humakbang Patagilid Habang Umaatake at Gumagalaw"}
+{"id":["asset","resources.assets",108142,["m_Text"]],"target":"Baguhin"}
+{"id":["asset","resources.assets",108156,["m_Text"]],"target":"0","retention":"Numeric Dexterity default."}
+{"id":["asset","resources.assets",108243,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108244,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108268,["m_Text"]],"target":"0","retention":"Numeric Magic Power default."}
+{"id":["asset","resources.assets",108368,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","resources.assets",108382,["m_Text"]],"target":"II","retention":"Roman numeral identifying this slot as two."}
+{"id":["asset","resources.assets",108396,["m_Text"]],"target":"Lakas ng Boses\n"}
+{"id":["asset","resources.assets",108397,["m_Text"]],"target":"Lakas ng Boses\n"}
+{"id":["asset","resources.assets",108419,["m_Text"]],"target":"Pindutin nang Matagal ang Key sa Paghakbang Patagilid"}
+{"id":["asset","resources.assets",108445,["m_Text"]],"target":"Humarang (Pindutin nang matagal)\nPagpili sa UI -"}
+{"id":["asset","resources.assets",108476,["m_text"]],"target":"Mensahe ng Pangyayari"}
+{"id":["asset","resources.assets",108497,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108498,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",108514,["m_Text"]],"target":"Krit. ng Mahika"}
+{"id":["asset","resources.assets",108539,["m_Text"]],"target":"99","retention":"Numeric pending skill point count."}
+{"id":["asset","resources.assets",108555,["m_Text"]],"target":"Slot ng Kasanayan 5"}
+{"id":["asset","resources.assets",108560,["m_Text"]],"target":"Bilinear (Makinis)"}
+{"id":["asset","resources.assets",108561,["m_Text"]],"target":"Bilinear (Makinis)"}
+{"id":["asset","resources.assets",108563,["m_Text"]],"target":"Ipakita bilang numero ang oras bago magamit muli ang mga slot ng aksiyon"}
+{"id":["asset","resources.assets",108572,["m_Text"]],"target":"Mga Channel ng Tunog"}
+{"id":["asset","resources.assets",108628,["m_Text"]],"target":"Mabilisang Slot 2"}
+{"id":["asset","resources.assets",108629,["m_Text"]],"target":"Mabilisang Slot 2"}
+{"id":["asset","resources.assets",108632,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",108645,["m_Text"]],"target":"Tono ng Kulay ng Buhok"}
+{"id":["asset","resources.assets",108660,["m_Text"]],"target":"Slot ng Kasanayan 2"}
+{"id":["asset","resources.assets",108672,["m_Text"]],"target":"II","retention":"Roman numeral identifies the alternate slot."}
+{"id":["asset","resources.assets",108701,["m_Text"]],"target":"Mga Setting ng Kontrol"}

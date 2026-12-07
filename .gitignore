@@ -1,6 +1,10 @@
 /*
 !/.gitignore
 !/README.md
+!/ARCHIVE.md
+!/.gitattributes
+!/LOCALIZATION.md
+!/archive-sha256.txt
 !/installer/
 !/installer/README.md
 !/installer/build_windows.py

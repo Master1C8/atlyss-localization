@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Nem található előszoba."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Az előszoba létrehozása sikertelen – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Már játékban vagy. Lépj vissza a főmenübe, ha előszobához csatlakoznál."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Csatlakozás előkészítve... Válassz karaktert a belépéshez!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Sikeres kapcsolódás! (Megszakítás: CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Sikeres kapcsolódás! (Megszakítás: Back gomb)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Nem lehet csatlakozni – az előszoba már nem létezik."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Nem lehet csatlakozni – az előszoba megtelt."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Nem lehet csatlakozni – váratlan hiba."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Nem lehet csatlakozni – a belépést elutasították."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Nem lehet csatlakozni – túl sok csatlakozási kísérlet."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"A kapcsolat megszakadt."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Mostantól távol vagy (AFK)."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Már nem vagy távol (AFK)."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" meghívott a csapatába."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Exact technical host badge and space on the player nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Exact technical away badge and space on the player nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>({2}. sz.)</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>({2}. sz.)</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Halott vagy"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Még töltődik"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Nincs képesség"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Még töltődik"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Nincs elég mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Nincs elég állóképesség"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"A képesség elenyészett"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Az életerőpontok maximumon vannak"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"A mana maximumon van"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Az állóképesség maximumon van"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Nincs elég a tárgyból"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Nincs elég a tárgyból"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Nincs pajzs felszerelve"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"A pajzs nem használható"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"A pajzs nem használható"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Ez a hatás már aktív"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Innen nem térhetsz vissza"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Megszakítva"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Halott vagy"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Kimerültél"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Foglalt"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Lefegyverezve"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"A felszerelésleltár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Foglalt"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Lefegyverezve"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Levetted: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Nincs elég illúziókő"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Levetted: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Felszerelted: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"BEHÚZÁS"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"MÉGSE"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"FELTÁMASZTÁS"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERAKCIÓ"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERAKCIÓ"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"TARTSD LENYOMVA"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERAKCIÓ"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"TELEPORTÁLÁS"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"TELEPORTÁLÁS"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"KINYITÁS"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"FELVÉTEL"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Ez a küldetés nincs az aktív küldetéseid között."}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"A felszerelésleltár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"A felszerelésleltár megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"A fogyóeszközök leltára megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"A csereáruk leltára megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Nincs elegendő: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Megkaptad: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Felvéve: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"A fogyóeszköz még töltődik"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Halott vagy"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Csak biztonságos zónában"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Itt nem használható"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Túl alacsony szint (szükséges: {0}. sz.)"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Nem megfelelő kaszt"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Megszerezted: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Megszökött"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"A PvP-jelzés kikapcsolva."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"A PvP-jelzés bekapcsolva."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"Egyjátékos módban nem lehet PvP-zni"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Itt nem lehet PvP-zni"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Az arénában nem módosítható a PvP-jelzés"}

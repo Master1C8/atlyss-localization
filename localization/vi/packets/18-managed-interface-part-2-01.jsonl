@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Đang tìm..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Không tìm thấy người chơi."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Ô trống"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Cấp {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Cấp {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Cấp {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0} phút"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0} giây"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Có thể đổi diện mạo)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Không thể đổi diện mạo)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Vật phẩm không hợp lệ"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Túi đồ đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Không thể cất vào kho"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Kho đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"MIỄN PHÍ"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Kỹ năng bị động"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Kỹ năng chủ động"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Kỹ năng hỗ trợ"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Điểm cần: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Chưa học kỹ năng này"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Kỹ năng gắn với linh hồn"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Kỹ năng bị động"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Không thể gán vào đây"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(cấp {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(cấp {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Dấu chờ ở dòng người chơi khi thông tin chưa có."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Chủ phòng"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Trang ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Chơi đơn"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Vào phòng"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Mở phòng (Công khai)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Mở phòng (Bạn bè)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Mở phòng (Riêng tư)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Kết nối vào phòng"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"Tệp {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Tạo nhân vật"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Chọn nhân vật"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Nhập đúng tên nhân vật để xóa."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Đã hủy tìm phòng."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Đã lưu hồ sơ cài đặt..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Nhấn một phím"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Chưa gán"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Đơn vị tần số quét, giữ khoảng trắng để nối sau số."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Định dạng ghép hai thành phần tên trang bị với khoảng cách nguồn."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"So sánh trang bị ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"So sánh trang bị "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Cấp {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Nghề: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Kéo dài <color=yellow>{0} giây.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>Khi trang bị: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>Khi trang bị: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>Khi trang bị: Tăng uy lực hiệu ứng {0} thêm {1}%.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>Khi trang bị: Tăng thời lượng hiệu ứng {0} thêm {1} giây.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>Khi trang bị: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Mũ giáp (Giáp)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Giáp ngực (Giáp)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Quần giáp (Giáp)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Áo choàng (Giáp)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Phụ kiện (Giáp)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Trang bị bí ẩn"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Chưa rõ]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Dấu che thông tin của trang bị bí ẩn."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Bạn chỉ biết đây là món gì sau khi mua."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} (Vũ khí {1})"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Thuộc tính tính sát thương: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> Sát thương {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Sát thương cơ bản</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> Sát thương {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Khiên (Tay phụ)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Định dạng ghép hai thành phần mô tả vật phẩm với khoảng cách nguồn."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} mỗi món)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Vật phẩm bí ẩn"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Chưa rõ]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Bạn chỉ biết đây là món gì sau khi mua."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Thẻ màu mở để ghép với phần mô tả ở bước sau."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"Hồi {0} Máu."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"Hồi {0} Mana."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"Hồi {0} Thể lực."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Nhận {0} kinh nghiệm khi dùng."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Dấu ngoặc bao giá trị đã được định dạng của vật phẩm."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Vật phẩm tiêu hao"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Vật phẩm trao đổi"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Kỹ năng bị động"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Kỹ năng chủ động"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Kỹ năng hỗ trợ"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Kỹ năng {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} Mana tiêu hao"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} Máu tiêu hao"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} Thể lực tiêu hao"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Định dạng ghép hai thành phần trong chú giải kỹ năng."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Thi triển tức thì"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"Thi triển {0} giây"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"Hồi chiêu {0} giây"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>Mất hiệu ứng khi trúng đòn.</color>"}

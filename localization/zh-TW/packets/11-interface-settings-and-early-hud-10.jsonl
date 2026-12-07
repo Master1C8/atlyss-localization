@@ -1,0 +1,96 @@
+{"id":["asset","resources.assets",98029,["m_Text"]],"target":"側移／瞄準模式"}
+{"id":["asset","resources.assets",98122,["m_text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",98179,["m_Text"]],"target":"隱藏屬性點數提示面板"}
+{"id":["asset","resources.assets",98187,["m_Text"]],"target":"12","retention":"Numeric stamina value on this action slot."}
+{"id":["asset","resources.assets",98194,["m_Text"]],"target":"技能分頁"}
+{"id":["asset","resources.assets",98196,["m_Text"]],"target":"99","retention":"Numeric current level preview."}
+{"id":["asset","resources.assets",98206,["m_Text"]],"target":"繪製距離"}
+{"id":["asset","resources.assets",98207,["m_Text"]],"target":"繪製距離"}
+{"id":["asset","resources.assets",98230,["m_Text"]],"target":"下身"}
+{"id":["asset","resources.assets",98248,["m_Text"]],"target":"2.8","retention":"Numeric camera settings value 2.8."}
+{"id":["asset","resources.assets",98249,["m_Text"]],"target":"2.8","retention":"Numeric camera settings value in this copy."}
+{"id":["asset","resources.assets",98267,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98268,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98273,["m_Text"]],"target":"停用內衣"}
+{"id":["asset","resources.assets",98298,["m_Text"]],"target":"重設鏡頭位置\n鎖定目標（按下）"}
+{"id":["asset","resources.assets",98302,["m_Text"]],"target":"持武器時側移"}
+{"id":["asset","resources.assets",98303,["m_Text"]],"target":"持武器時側移"}
+{"id":["asset","resources.assets",98304,["m_Text"]],"target":"隱藏數值圖示"}
+{"id":["asset","resources.assets",98305,["m_Text"]],"target":"隱藏數值圖示"}
+{"id":["asset","resources.assets",98352,["m_Text"]],"target":"99","retention":"Current health numeric preview."}
+{"id":["asset","resources.assets",98353,["m_Text"]],"target":"調整"}
+{"id":["asset","resources.assets",98374,["m_Text"]],"target":"切換配置"}
+{"id":["asset","resources.assets",98385,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",98398,["m_Text"]],"target":"消耗品快捷欄"}
+{"id":["asset","resources.assets",98456,["m_Text"]],"target":"坐下"}
+{"id":["asset","resources.assets",98457,["m_Text"]],"target":"坐下"}
+{"id":["asset","resources.assets",98463,["m_Text"]],"target":"側移"}
+{"id":["asset","resources.assets",98476,["m_Text"]],"target":"可進行 PvP 時開啟 PvP 標記"}
+{"id":["asset","resources.assets",98477,["m_Text"]],"target":"可進行 PvP 時開啟 PvP 標記"}
+{"id":["asset","resources.assets",98572,["m_Text"]],"target":"亮度"}
+{"id":["asset","resources.assets",98576,["m_Text"]],"target":"12","retention":"Numeric health counter on this action slot."}
+{"id":["asset","resources.assets",98585,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count."}
+{"id":["asset","resources.assets",98601,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this second slot."}
+{"id":["asset","resources.assets",98613,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98614,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98619,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",98657,["m_Text"]],"target":"切換 PvP 標記"}
+{"id":["asset","resources.assets",98658,["m_Text"]],"target":"切換 PvP 標記"}
+{"id":["asset","resources.assets",98664,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98671,["m_Text"]],"target":"選項 A"}
+{"id":["asset","resources.assets",98672,["m_Text"]],"target":"選項 A"}
+{"id":["asset","resources.assets",98692,["m_Text"]],"target":"0","retention":"Numeric attribute point counter zero."}
+{"id":["asset","resources.assets",98783,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98784,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",98791,["m_Text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",98796,["m_Text"]],"target":"物品分頁"}
+{"id":["asset","resources.assets",98815,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",98872,["m_Text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",98904,["m_Text"]],"target":"開啟聊天"}
+{"id":["asset","resources.assets",98949,["m_Text"]],"target":"12","retention":"Numeric stamina count shown on this action slot."}
+{"id":["asset","resources.assets",98953,["m_Text"]],"target":"反轉鏡頭 Y 軸"}
+{"id":["asset","resources.assets",98995,["m_Text"]],"target":"將遊戲靜音"}
+{"id":["asset","resources.assets",98996,["m_Text"]],"target":"將遊戲靜音"}
+{"id":["asset","resources.assets",99014,["m_Text"]],"target":"淡出聊天文字"}
+{"id":["asset","resources.assets",99033,["m_Text"]],"target":"0","retention":"Maximum health numeric default."}
+{"id":["asset","resources.assets",99094,["m_Text"]],"target":"停用怪物肢解效果"}
+{"id":["asset","resources.assets",99097,["m_Text"]],"target":"垂直同步"}
+{"id":["asset","resources.assets",99130,["m_Text"]],"target":"取消"}
+{"id":["asset","resources.assets",99162,["m_Text"]],"target":"5","retention":"Numeric camera smoothing setting."}
+{"id":["asset","resources.assets",99241,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",99283,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",99317,["m_Text"]],"target":"0","retention":"Strength numeric default."}
+{"id":["asset","resources.assets",99320,["m_Text"]],"target":"亮度"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",0,"m_Text"]],"target":"停用"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",1,"m_Text"]],"target":"2 倍多重取樣"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",2,"m_Text"]],"target":"4 倍多重取樣"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",3,"m_Text"]],"target":"8 倍多重取樣"}
+{"id":["asset","resources.assets",99351,["m_Text"]],"target":"隱藏玩家人數計數器"}
+{"id":["asset","resources.assets",99352,["m_Text"]],"target":"隱藏玩家人數計數器"}
+{"id":["asset","resources.assets",99359,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",99360,["m_Text"]],"target":"按鍵設定"}
+{"id":["asset","resources.assets",99438,["m_Text"]],"target":"12","retention":"Stamina count on this quick slot."}
+{"id":["asset","resources.assets",99469,["m_Text"]],"target":"鏡頭控制"}
+{"id":["asset","resources.assets",99477,["m_Text"]],"target":"快捷欄 4"}
+{"id":["asset","resources.assets",99502,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count default."}
+{"id":["asset","resources.assets",99532,["m_Text"]],"target":"動作"}
+{"id":["asset","resources.assets",99533,["m_Text"]],"target":"動作"}
+{"id":["asset","resources.assets",99566,["m_Text"]],"target":"施放攻擊技能時側移"}
+{"id":["asset","resources.assets",99567,["m_Text"]],"target":"施放攻擊技能時側移"}
+{"id":["asset","resources.assets",99578,["m_Text"]],"target":"快捷欄 3"}
+{"id":["asset","resources.assets",99585,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this instance."}
+{"id":["asset","resources.assets",99609,["m_Text"]],"target":"選項 A"}
+{"id":["asset","resources.assets",99625,["m_Text"]],"target":"下身"}
+{"id":["asset","resources.assets",99673,["m_Text"]],"target":"12","retention":"Health count on this quick slot."}
+{"id":["asset","resources.assets",99690,["m_Text"]],"target":"連線遊戲設定"}
+{"id":["asset","resources.assets",99691,["m_Text"]],"target":"連線遊戲設定"}
+{"id":["asset","resources.assets",99721,["m_Text"]],"target":"99","retention":"Numeric water-resistance counter."}
+{"id":["asset","resources.assets",99791,["m_Text"]],"target":"重設按鍵設定"}
+{"id":["asset","resources.assets",99792,["m_Text"]],"target":"重設按鍵設定"}
+{"id":["asset","resources.assets",99872,["m_Text"]],"target":"技能名稱"}
+{"id":["asset","resources.assets",99876,["m_Text"]],"target":"音訊聲道"}
+{"id":["asset","resources.assets",99877,["m_Text"]],"target":"音訊聲道"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",0,"m_Text"]],"target":"雙線性（平滑）"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",1,"m_Text"]],"target":"最鄰近（銳利）"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",0,"m_Text"]],"target":"雙線性（平滑）"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",1,"m_Text"]],"target":"最鄰近（銳利）"}

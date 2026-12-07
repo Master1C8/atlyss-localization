@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"최대"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"네트워크가 초기화되지 않았습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Preserve the first vacant player-list field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Preserve the second vacant player-list field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Preserve the third vacant player-list field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"플레이어 {0} / {1}명"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"음소거 해제: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"음소거: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"파티장만 초대할 수 있습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"플레이어를 찾을 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"이미 파티에 속한 플레이어입니다"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"파티에 속해 있지 않습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"파티에 속해 있지 않습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"파티장만 위임할 수 있습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"선택한 플레이어가 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"플레이어를 찾을 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"선택한 플레이어가 같은 파티에 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"파티에 속해 있지 않습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"재사용 대기 중"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"목록 새로 고침"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"플레이어 음소거 / 해제"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"파티 초대"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"파티장 위임"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"파티장에게 이동"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"파티 나가기"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"로비 호스트"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"핑: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Keep the PvE realm category abbreviation and name binding."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Keep the PvP realm category abbreviation and name binding."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (친목)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Keep the RP realm category abbreviation and name binding."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"파티에 속해 있지 않습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"재사용 대기 중"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"던전에 있습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"파티장을 찾을 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"본인이 파티장입니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"같은 맵 인스턴스에 있습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"파티장이 로딩 중입니다"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"도입 퀘스트를 완료해야 합니다"}

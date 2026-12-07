@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Verslagen – {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Verslagen – {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Verslagen – {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} probeerde de opdracht ‘{quest}’ met je te delen, maar je hebt die al voltooid.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} probeerde de opdracht ‘{quest}’ met je te delen, maar je bent er al mee bezig.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} probeerde de opdracht ‘{quest}’ met je te delen, maar je voldoet niet aan de vereisten.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} heeft de opdracht ‘{quest}’ met je gedeeld.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Tabmenu’s openen of sluiten\n[{stats}] Sneltoets eigenschappenmenu\n[{skills}] Sneltoets vaardighedenmenu"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Tabmenu’s openen of sluiten\n[Left Shoulder Button] Vorig tabmenu\n[Right Shoulder Button] Volgend tabmenu"}
+{"id":"level-up-menu-tutorials/3","target":"Je kunt nu een klasseboek krijgen van Angela, Sally of Enok in het Heiligdom."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Sneltoets inventaris\nHoud de interactietoets ingedrukt om automatisch voorwerpen in de buurt op te rapen."}
+{"id":"auto-pickup-tutorials/2","target":"Houd [X] ingedrukt om automatisch voorwerpen in de buurt op te rapen."}
+{"id":"crown-count/1","target":"{amount:n0} Kroon"}
+{"id":"crown-count/2","target":"{amount:n0} Kronen"}
+{"id":"crown-count/3","target":"{amount:n0} Kronen"}
+{"id":"lobby-result-count/1","target":"{count} lobby gevonden."}
+{"id":"lobby-result-count/2","target":"{count} lobby’s gevonden."}
+{"id":"colossus-branch-pools/1","target":"Hij mag niet in z’n eentje alle lol hebben, hoor!"}
+{"id":"colossus-branch-pools/2","target":"Zo te zien heeft hij onze hulp nodig, broer."}
+{"id":"colossus-branch-pools/3","target":"Sterk, hè? We hebben hem zelf gemaakt!"}
+{"id":"colossus-branch-pools/4","target":"We komen het feestje verstoren!"}
+{"id":"colossus-branch-pools/5","target":"Ons maaksel kan wel wat hulp gebruiken, broer..."}
+{"id":"colossus-branch-pools/6","target":"Wat leuk, er vechten avonturiers tegen ons maaksel!"}
+{"id":"colossus-branch-pools/7","target":"Terug voor meer, hè?"}
+{"id":"colossus-branch-pools/8","target":"Ze zijn er weer, broer."}
+{"id":"colossus-branch-pools/9","target":"Denk je dat je nog een kans maakt?"}
+{"id":"colossus-branch-pools/10","target":"We laten je graag nog eens lijden!"}
+{"id":"colossus-branch-pools/11","target":"Wat zielig!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>{seconds} sec. afkoeltijd.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Kost {mana} mana.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Kost {health} gezondheid.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Kost {stamina} uithoudingsvermogen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>{seconds} sec. spreuktijd.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Meteen inzetbaar.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>houd [Left Shoulder Button + Right Trigger] ingedrukt</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>houd [{binding}] ingedrukt</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Vereist een schild.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Vereist een slagwapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Vereist een zwaar slagwapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Vereist een afstandswapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Vereist een zwaar afstandswapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Vereist een magisch wapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Vereist een zwaar magisch wapen.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% kans)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>elke {rate} sec</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Duurt {duration} sec</color>."}
+{"id":"steam-lobby-join-status/1","target":"Verbinding maken..."}
+{"id":"steam-lobby-join-status/2","target":"Contact zoeken..."}
+{"id":"steam-lobby-join-status/3","target":"Wachten op een signaal..."}
+{"id":"steam-lobby-join-status/4","target":"Aan het preken... of aan het precachen?"}
+{"id":"steam-lobby-join-status/5","target":"Een ingang zoeken..."}
+{"id":"steam-lobby-join-status/6","target":"Duimen maar..."}
+{"id":"steam-lobby-join-status/7","target":"Vol verwachting..."}
+{"id":"steam-lobby-join-status/8","target":"Nog even volhouden..."}
+{"id":"steam-lobby-join-status/9","target":"Bidden..."}
+{"id":"steam-lobby-join-status/10","target":"In afwachting..."}
+{"id":"steam-lobby-join-status/11","target":"Hopen..."}
+{"id":"steam-lobby-join-status/12","target":"Het hoofd boven water houden..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 om te annuleren)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button om te annuleren)"}
+{"id":"generated-network-notices/1","target":"De deur zit op slot. Je hebt een kerkersleutel nodig."}
+{"id":"generated-network-notices/2","target":"Je voelt je weer helemaal fit."}
+{"id":"generated-network-notices/3","target":"Je hebt {player} uitgeschakeld."}
+{"id":"generated-network-notices/4","target":"Je moet in een groep zitten om berichten naar de groepschat te sturen."}
+{"id":"generated-network-notices/5","target":"Streammodus is ingeschakeld in deze lobby."}
+{"id":"generated-network-notices/6","target":"{player} heeft verbinding gemaakt."}
+{"id":"generated-network-notices/7","target":"Het afsluiten van de server is geannuleerd."}
+{"id":"generated-network-notices/8","target":"{player} is van de server verbannen."}
+{"id":"generated-network-notices/9","target":"{player} is van de server verwijderd."}
+{"id":"generated-network-notices/10","target":"De server sluit binnenkort af (ingestelde timer: {count})."}
+{"id":"generated-network-notices/11","target":"De server sluit over {seconds} seconden af..."}
+{"id":"generated-network-notices/12","target":"De server sluit over {seconds} seconden af..."}
+{"id":"generated-network-notices/13","target":"{player} heeft geen verbinding meer met de server."}
+{"id":"generated-network-notices/14","target":"De verbinding met de uitgenodigde speler is weggevallen."}
+{"id":"generated-network-notices/15","target":"{player} heeft je uitnodiging afgewezen."}
+{"id":"generated-network-notices/16","target":"Je voelt je uitgerust..."}
+{"id":"generated-network-notices/17","target":"Je bent niet langer uitgerust."}
+{"id":"generated-network-notices/18","target":"Speler niet gevonden."}
+{"id":"generated-network-notices/19","target":"{player} zit al in een groep."}
+{"id":"generated-network-notices/20","target":"{player} is op dit moment bezet."}
+{"id":"generated-network-notices/21","target":"{player} is op dit moment bezet."}
+{"id":"generated-network-notices/22","target":"Bezig met uitnodigen van {player}..."}
+{"id":"generated-network-notices/23","target":"Je hebt de leiding over de groep aan {player} gegeven."}
+{"id":"generated-network-notices/24","target":"Je leidt nu de groep."}
+{"id":"generated-network-notices/25","target":"{player} probeert je weer tot leven te wekken."}
+{"id":"generated-network-notices/26","target":"Het aangepaste uiterlijk van je helm verdwijnt."}
+{"id":"generated-network-notices/27","target":"Het aangepaste uiterlijk van je borststuk verdwijnt."}
+{"id":"generated-network-notices/28","target":"Het aangepaste uiterlijk van je beenbescherming verdwijnt."}
+{"id":"generated-network-notices/29","target":"Het aangepaste uiterlijk van je mantel verdwijnt."}
+{"id":"generated-network-notices/30","target":"Het aangepaste uiterlijk van je schild verdwijnt."}
+{"id":"generated-network-notices/31","target":"De deur zit op slot. Je hebt een kerkersleutel nodig."}
+{"id":"generated-network-notices/32","target":"{currency} opgeraapt. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Onvoldoende: {cost}."}
+{"id":"generated-network-notices/34","target":"{item} gekocht (x{quantity})."}
+{"id":"generated-network-notices/35","target":"{item} verdwijnt."}
+{"id":"generated-network-notices/36","target":"{amount} {currency} laten vallen."}
+{"id":"generated-network-notices/37","target":"{item} verkocht (x{quantity})."}
+{"id":"generated-network-notices/38","target":"{item} laten vallen. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Eigenschapspunten gekregen. (+{count})"}
+{"id":"generated-network-notices/40","target":"Ervaring opgedaan. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} heeft niveau {level} bereikt."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Je hebt niveau {level} bereikt!</color>"}
+{"id":"generated-network-notices/43","target":"Eigenschapspunten gekregen. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} heeft niveau {level} bereikt in {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Je hebt niveau {level} bereikt in {profession}!</color>"}
+{"id":"generated-network-notices/46","target":"Ervaring opgedaan in {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} heeft nu de klasse {class}!"}
+{"id":"generated-network-notices/48","target":"{player} is gepromoveerd tot {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Je klasse is nu {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Je bent gepromoveerd tot {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"Huidige betovering: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Je hebt de betovering ‘{modifier}’ gekregen!"}
+{"id":"skill-scroll-learning/1","target":"Vaardigheid geleerd: {skill}"}
+{"id":"vanity-cost/1","target":"Meer nodig van: {item}"}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

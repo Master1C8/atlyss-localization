@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"retention":"Initial attack value.","target":"0"}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Saturação de outros elementos"}
+{"id":["asset","level1",17724,["m_Text"]],"retention":"Stamina action slot sample.","target":"12"}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Brilho"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Voltar"}
+{"id":["asset","level1",17804,["m_Text"]],"retention":"The UI caption mirrors the stock lobby default.","target":"Atlyss Lobby"}
+{"id":["asset","level1",17821,["m_Text"]],"retention":"Skill point notification count sample.","target":"99"}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Brilho de outros elementos"}
+{"id":["asset","level1",17891,["m_Text"]],"retention":"Mana action slot sample.","target":"12"}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Brilho"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Opção A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Voltar"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Longe"}
+{"id":["asset","level1",18116,["m_Text"]],"retention":"Local level label sample.","target":"22"}
+{"id":["asset","level1",18132,["m_Text"]],"retention":"Mana action slot amount sample.","target":"12"}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Voltar"}
+{"id":["asset","level1",18146,["m_Text"]],"retention":"Initial magic power reading.","target":"0"}
+{"id":["asset","level1",18181,["m_Text"]],"retention":"Initial skill point count.","target":"0"}
+{"id":["asset","level1",18184,["m_Text"]],"retention":"Mana value example for this action slot.","target":"12"}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Opção A"}
+{"id":["asset","level1",18330,["m_Text"]],"retention":"Initial character level display example.","target":"99"}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Parte de baixo"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Cauda"}
+{"id":["asset","level1",18467,["m_Text"]],"retention":"Initial unspent attribute point count.","target":"0"}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Controle da câmera"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18651,["m_Text"]],"retention":"Numeric stamina amount in the action slot.","target":"12"}
+{"id":["asset","level1",18685,["m_Text"]],"retention":"Parenthesized party quest count example.","target":"(0)"}
+{"id":["asset","level1",18710,["m_Text"]],"retention":"Numeric health amount in the action slot.","target":"12"}
+{"id":["asset","level1",18722,["m_Text"]],"retention":"Water resistance display example.","target":"99"}
+{"id":["asset","level1",18757,["m_Text"]],"retention":"Initial Dexterity reading.","target":"0"}
+{"id":["asset","level1",18777,["m_Text"]],"retention":"Health amount example in a different action slot.","target":"12"}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Brilho"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Voltar"}
+{"id":["asset","level1",18874,["m_Text"]],"retention":"Numeric example for this health slot.","target":"12"}
+{"id":["asset","level1",18921,["m_Text"]],"retention":"Current mana display example.","target":"99"}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",18934,["m_Text"]],"retention":"Ammunition quantity example for this slot.","target":"12"}
+{"id":["asset","level1",18999,["m_Text"]],"retention":"Initial critical rate reading.","target":"0"}
+{"id":["asset","level1",19024,["m_Text"]],"retention":"Initial defense reading.","target":"0"}
+{"id":["asset","level1",19038,["m_Text"]],"retention":"Attribute point announcement count example.","target":"99"}
+{"id":["asset","level1",19054,["m_Text"]],"retention":"Ammunition quantity sample in this action slot.","target":"12"}
+{"id":["asset","level1",19122,["m_Text"]],"retention":"Fire resistance numeric example.","target":"99"}
+{"id":["asset","level1",19131,["m_Text"]],"retention":"Numeric ammunition quantity for this action slot.","target":"12"}
+{"id":["asset","level1",19220,["m_Text"]],"retention":"Initial movement speed display.","target":"0"}
+{"id":["asset","level1",19256,["m_Text"]],"retention":"Mana meter initial value.","target":"0"}
+{"id":["asset","level1",19316,["m_Text"]],"retention":"Initial magic defense reading.","target":"0"}
+{"id":["asset","level1",19348,["m_Text"]],"retention":"Initial maximum mana reading.","target":"0"}
+{"id":["asset","level1",19450,["m_Text"]],"retention":"Initial maximum stamina reading.","target":"0"}
+{"id":["asset","level1",19481,["m_Text"]],"retention":"Earth resistance numeric example.","target":"99"}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",19567,["m_Text"]],"retention":"Initial Strength reading.","target":"0"}
+{"id":["asset","level1",19611,["m_Text"]],"retention":"Stamina meter initial reading.","target":"0"}
+{"id":["asset","level1",19685,["m_Text"]],"retention":"Party quest counter sample with parentheses.","target":"(0)"}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","level1",19833,["m_Text"]],"retention":"Initial Mind reading.","target":"0"}
+{"id":["asset","level1",19918,["m_Text"]],"retention":"Initial experience reading.","target":"0"}
+{"id":["asset","level1",19948,["m_Text"]],"retention":"Ammunition quantity slot example.","target":"12"}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","level1",20043,["m_Text"]],"retention":"Maximum health sample.","target":"99"}
+{"id":["asset","level1",20049,["m_Text"]],"retention":"Roman numeral for slot two.","target":"II"}
+{"id":["asset","level1",20197,["m_Text"]],"retention":"Stamina action slot quantity example.","target":"12"}
+{"id":["asset","level1",20296,["m_Text"]],"retention":"Sample number on the second stamina slot.","target":"12"}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Brilho"}
+{"id":["asset","level1",20328,["m_Text"]],"retention":"Current health sample.","target":"99"}
+{"id":["asset","level1",20363,["m_Text"]],"retention":"Numeric health slot example.","target":"12"}
+{"id":["asset","level1",20430,["m_Text"]],"retention":"Numeric stamina slot example.","target":"12"}
+{"id":["asset","level1",20468,["m_Text"]],"retention":"Health meter initial value.","target":"0"}
+{"id":["asset","level1",20610,["m_Text"]],"retention":"Target level sample.","target":"99"}
+{"id":["asset","level1",20617,["m_Text"]],"retention":"Player level display sample.","target":"22"}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Voltar"}
+{"id":["asset","level1",20759,["m_Text"]],"retention":"Mana sample on this action slot.","target":"12"}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Console do anfitrião"}
+{"id":["asset","level1",20797,["m_Text"]],"retention":"Dungeon Key count sample.","target":"99"}
+{"id":["asset","level1",20915,["m_Text"]],"retention":"Initial level counter.","target":"0"}
+{"id":["asset","level1",20949,["m_Text"]],"retention":"Player level sample.","target":"22"}
+{"id":["asset","level1",20982,["m_Text"]],"retention":"Initial evasion value.","target":"0"}
+{"id":["asset","level1",20994,["m_Text"]],"retention":"Shadow resistance sample.","target":"99"}
+{"id":["asset","level1",21018,["m_Text"]],"retention":"Mana amount on this example slot.","target":"12"}
+{"id":["asset","level1",21180,["m_Text"]],"retention":"Roman numeral identifying the alternate slot.","target":"II"}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Ocultar aviso de pontos de habilidade"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"retention":"Character level sample for this display.","target":"22"}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Longe"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Longe"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"retention":"Party quest count default.","target":"(0)"}
+{"id":["asset","resources.assets",89770,["m_Text"]],"retention":"Numeric range display sample.","target":"0"}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Saturação de outros elementos"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Menu de abas"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Menu de abas"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Cancelar"}

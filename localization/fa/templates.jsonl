@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} از پا درآمده: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} از پا درآمده: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} از پا درآمده: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} خواست مأموریت «{quest}» را با شما هم‌رسان کند، اما قبلاً آن را تمام کرده‌اید.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} خواست مأموریت «{quest}» را با شما هم‌رسان کند، اما همین حالا مشغول این مأموریت هستید.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} خواست مأموریت «{quest}» را با شما هم‌رسان کند، اما پیش‌نیازهایش را ندارید.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} مأموریت «{quest}» را با شما هم‌رسان کرد.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] باز و بسته کردن منوهای زبانه‌ای\n[{stats}] میان‌بر منوی ویژگی‌ها\n[{skills}] میان‌بر منوی مهارت‌ها"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] باز و بسته کردن منوهای زبانه‌ای\n[Left Shoulder Button] زبانهٔ قبلی\n[Right Shoulder Button] زبانهٔ بعدی"}
+{"id":"level-up-menu-tutorials/3","target":"حالا می‌توانید در پناهگاه از آنجلا، سالی یا انوک کتاب رده بگیرید."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] میان‌بر منوی کوله‌پشتی\nبرای برداشتن خودکار اشیای نزدیک، کلید تعامل را نگه دارید."}
+{"id":"auto-pickup-tutorials/2","target":"برای برداشتن خودکار اشیای نزدیک، [X] را نگه دارید."}
+{"id":"crown-count/1","target":"{amount:n0} تاج"}
+{"id":"crown-count/2","target":"{amount:n0} تاج"}
+{"id":"crown-count/3","target":"{amount:n0} تاج"}
+{"id":"lobby-result-count/1","target":"{count} لابی پیدا شد."}
+{"id":"lobby-result-count/2","target":"{count} لابی پیدا شد."}
+{"id":"colossus-branch-pools/1","target":"نمی‌شه بذاریم همهٔ خوشی‌ها مال خودش باشه!"}
+{"id":"colossus-branch-pools/2","target":"برادر، انگار به کمکمون نیاز داره."}
+{"id":"colossus-branch-pools/3","target":"قویه، مگه نه؟ خودمون ساختیمش!"}
+{"id":"colossus-branch-pools/4","target":"اومدیم مهمونی رو به هم بزنیم!"}
+{"id":"colossus-branch-pools/5","target":"برادر، سازه‌مون یه کم کمک می‌خواد..."}
+{"id":"colossus-branch-pools/6","target":"چه خوب! یه عده ماجراجو افتادن به جون ساخته‌مون!"}
+{"id":"colossus-branch-pools/7","target":"باز اومدین که بیشتر کتک بخورین؟"}
+{"id":"colossus-branch-pools/8","target":"برادر، دوباره برگشتن."}
+{"id":"colossus-branch-pools/9","target":"فکر می‌کنین دوباره شانسی دارین؟"}
+{"id":"colossus-branch-pools/10","target":"خوشحال می‌شیم دوباره عذابتون بدیم!"}
+{"id":"colossus-branch-pools/11","target":"چه رقت‌انگیز!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>زمان بازیابی: {seconds} ثانیه.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>{mana} مانا مصرف می‌کند.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>{health} سلامتی مصرف می‌کند.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>{stamina} بنیه مصرف می‌کند.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>زمان اجرا: {seconds} ثانیه.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>اجرای آنی.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>[Left Shoulder Button + Right Trigger] را نگه دارید</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>[{binding}] را نگه دارید</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>به سپر نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>به سلاح نزدیک‌برد نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>به سلاح سنگین نزدیک‌برد نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>به سلاح دوربرد نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>به سلاح سنگین دوربرد نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>به سلاح جادویی نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>به سلاح جادویی سنگین نیاز دارد.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (با احتمال {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>هر {rate} ثانیه</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>{duration} ثانیه دوام دارد</color>."}
+{"id":"steam-lobby-join-status/1","target":"در حال اتصال..."}
+{"id":"steam-lobby-join-status/2","target":"در پی ارتباط معنوی..."}
+{"id":"steam-lobby-join-status/3","target":"در انتظار نشانه‌ای..."}
+{"id":"steam-lobby-join-status/4","target":"در حال موعظه... یا داشتیم پیش‌بارگذاری می‌کردیم؟"}
+{"id":"steam-lobby-join-status/5","target":"در جست‌وجوی راه ورود..."}
+{"id":"steam-lobby-join-status/6","target":"امیدواریم بگیرد..."}
+{"id":"steam-lobby-join-status/7","target":"چشم‌به‌راه..."}
+{"id":"steam-lobby-join-status/8","target":"در حال تاب آوردن..."}
+{"id":"steam-lobby-join-status/9","target":"در حال دعا..."}
+{"id":"steam-lobby-join-status/10","target":"همچنان منتظر..."}
+{"id":"steam-lobby-join-status/11","target":"هنوز امیدواریم..."}
+{"id":"steam-lobby-join-status/12","target":"فعلاً داریم دوام می‌آوریم..."}
+{"id":"steam-lobby-join-status/13","target":" (لغو با CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (لغو با Back Button)"}
+{"id":"generated-network-notices/1","target":"در قفل است. به کلید سیاه‌چال نیاز دارید."}
+{"id":"generated-network-notices/2","target":"حس می‌کنید کاملاً سرحال شده‌اید."}
+{"id":"generated-network-notices/3","target":"از پا درآوردید: {player}."}
+{"id":"generated-network-notices/4","target":"برای فرستادن پیام در گفت‌وگوی گروه باید عضو یک گروه باشید."}
+{"id":"generated-network-notices/5","target":"حالت پخش زنده در این لابی فعال است."}
+{"id":"generated-network-notices/6","target":"{player} وصل شد."}
+{"id":"generated-network-notices/7","target":"خاموش شدن سرور لغو شد."}
+{"id":"generated-network-notices/8","target":"{player} دیگر اجازهٔ ورود به سرور را ندارد."}
+{"id":"generated-network-notices/9","target":"{player} از سرور اخراج شد."}
+{"id":"generated-network-notices/10","target":"سرور به‌زودی خاموش می‌شود (زمان تنظیم‌شده: {count})."}
+{"id":"generated-network-notices/11","target":"سرور تا {seconds} ثانیهٔ دیگر خاموش می‌شود..."}
+{"id":"generated-network-notices/12","target":"سرور تا {seconds} ثانیهٔ دیگر خاموش می‌شود..."}
+{"id":"generated-network-notices/13","target":"{player} دیگر به سرور متصل نیست."}
+{"id":"generated-network-notices/14","target":"ارتباط با بازیکن دعوت‌شده قطع شد."}
+{"id":"generated-network-notices/15","target":"{player} دعوتتان را رد کرد."}
+{"id":"generated-network-notices/16","target":"حس می‌کنید خستگی از تنتان درآمده..."}
+{"id":"generated-network-notices/17","target":"اثر استراحت از بین رفت."}
+{"id":"generated-network-notices/18","target":"بازیکن پیدا نشد."}
+{"id":"generated-network-notices/19","target":"{player} از قبل عضو یک گروه است."}
+{"id":"generated-network-notices/20","target":"{player} فعلاً مشغول است."}
+{"id":"generated-network-notices/21","target":"{player} فعلاً مشغول است."}
+{"id":"generated-network-notices/22","target":"در حال دعوت از {player}..."}
+{"id":"generated-network-notices/23","target":"رهبری گروه را به {player} سپردید."}
+{"id":"generated-network-notices/24","target":"حالا رهبر گروه هستید."}
+{"id":"generated-network-notices/25","target":"{player} دارد تلاش می‌کند شما را احیا کند."}
+{"id":"generated-network-notices/26","target":"نمای تجهیزات در جایگاه کلاه‌خود محو شد."}
+{"id":"generated-network-notices/27","target":"نمای تجهیزات در جایگاه بالاپوش محو شد."}
+{"id":"generated-network-notices/28","target":"نمای تجهیزات در جایگاه ساق‌پوش محو شد."}
+{"id":"generated-network-notices/29","target":"نمای تجهیزات در جایگاه شنل محو شد."}
+{"id":"generated-network-notices/30","target":"نمای تجهیزات در جایگاه سپر محو شد."}
+{"id":"generated-network-notices/31","target":"در قفل است. به کلید سیاه‌چال نیاز دارید."}
+{"id":"generated-network-notices/32","target":"{currency} را برداشتید. (+{amount})"}
+{"id":"generated-network-notices/33","target":"{cost} کافی ندارید."}
+{"id":"generated-network-notices/34","target":"{item} را خریدید (x{quantity})."}
+{"id":"generated-network-notices/35","target":"شیء «{item}» ناپدید شد."}
+{"id":"generated-network-notices/36","target":"{amount} {currency} را انداختید."}
+{"id":"generated-network-notices/37","target":"{item} را فروختید (x{quantity})."}
+{"id":"generated-network-notices/38","target":"{item} را انداختید. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"امتیاز ویژگی گرفتید. (+{count})"}
+{"id":"generated-network-notices/40","target":"تجربه کسب کردید. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} به سطح {level} رسید."}
+{"id":"generated-network-notices/42","target":"<color=yellow>به سطح {level} رسیدید!</color>"}
+{"id":"generated-network-notices/43","target":"امتیاز ویژگی گرفتید. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} در حرفهٔ {profession} به سطح {level} رسید."}
+{"id":"generated-network-notices/45","target":"<color=yellow>در حرفهٔ {profession} به سطح {level} رسیدید!</color>"}
+{"id":"generated-network-notices/46","target":"در حرفهٔ {profession} تجربه کسب کردید. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} به ردهٔ {class} پیوست!"}
+{"id":"generated-network-notices/48","target":"{player} به زیرردهٔ {subclass} ارتقا یافت!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>حالا در ردهٔ {class} هستید!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>به زیرردهٔ {subclass} ارتقا یافتید!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/2","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/3","target":"افسون فعلی: {modifier}"}
+{"id":"gear-modifier-display/4","target":"افسون «{modifier}» را گرفتید!"}
+{"id":"skill-scroll-learning/1","target":"مهارت آموخته‌شده: {skill}"}
+{"id":"vanity-cost/1","target":"مقدار {item} کافی نیست."}
+{"id":"creep-nameplate/1","target":"{creep} ({modifier})"}

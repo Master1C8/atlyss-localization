@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",98345,["m_text"]],"target":"Sally","retention":"Approved name of the Grand Merchant."}
+{"id":["asset","resources.assets",98363,["m_Text"]],"target":"2","retention":"Default inventory item count."}
+{"id":["asset","resources.assets",98372,["m_Text"]],"target":"Teçhizat"}
+{"id":["asset","resources.assets",98399,["m_Text"]],"target":"Başlangıç Becerisi"}
+{"id":["asset","resources.assets",98409,["m_Text"]],"target":"Saç Doygunluğu"}
+{"id":["asset","resources.assets",98440,["m_Text"]],"target":"Başlangıç Teçhizatı"}
+{"id":["asset","resources.assets",98490,["m_Text"]],"target":"Sonraki Seviyeye XP"}
+{"id":["asset","resources.assets",98496,["m_Text"]],"target":"Yere Bırak"}
+{"id":["asset","resources.assets",98504,["m_Text"]],"target":"Eşyayı Al"}
+{"id":["asset","resources.assets",98520,["m_Text"]],"target":"Yenileniyor..."}
+{"id":["asset","resources.assets",98523,["m_Text"]],"target":"Renk"}
+{"id":["asset","resources.assets",98530,["m_Text"]],"target":"Böl"}
+{"id":["asset","resources.assets",98531,["m_Text"]],"target":"Büyü Savunması"}
+{"id":["asset","resources.assets",98532,["m_Text"]],"target":"Görevler"}
+{"id":["asset","resources.assets",98563,["m_Text"]],"target":"Paneller Arasında Gezin"}
+{"id":["asset","resources.assets",98567,["m_Text"]],"target":"TUŞ"}
+{"id":["asset","resources.assets",98594,["m_Text"]],"target":"Nitelikler"}
+{"id":["asset","resources.assets",98598,["m_Text"]],"target":"Kutsal Hasar Direnci"}
+{"id":["asset","resources.assets",98625,["m_Text"]],"target":"2","retention":"Default count in the alternate item row."}
+{"id":["asset","resources.assets",98628,["m_Text"]],"target":"Beceri Kullanım Sayacı"}
+{"id":["asset","resources.assets",98633,["m_Text"]],"target":"*Onayladığında bu pencere tekrar açılmayacak."}
+{"id":["asset","resources.assets",98649,["m_text"]],"target":"Eşya Adı"}
+{"id":["asset","resources.assets",98678,["m_Text"]],"target":"Vücut Renk Tonu"}
+{"id":["asset","resources.assets",98680,["m_Text"]],"target":"1","retention":"Default attribute point counter."}
+{"id":["asset","resources.assets",98681,["m_Text"]],"target":"Saç Rengini Kilitle"}
+{"id":["asset","resources.assets",98684,["m_Text"]],"target":"Takma Ad Gir..."}
+{"id":["asset","resources.assets",98690,["m_Text"]],"target":"Başlangıç Becerisi Açıklaması"}
+{"id":["asset","resources.assets",98691,["m_Text"]],"target":"XXXX seni bir gruba davet etti."}
+{"id":["asset","resources.assets",98721,["m_Text"]],"target":"Oyun Kumandası Kontrolü"}
+{"id":["asset","resources.assets",98722,["m_Text"]],"target":"+0000","retention":"Default shadow resistance bonus retains its sign and digit width."}
+{"id":["asset","resources.assets",98731,["m_Text"]],"target":"+0000","retention":"Default attack power bonus retains its sign and digit width."}
+{"id":["asset","resources.assets",98740,["m_Text"]],"target":"+0000","retention":"Default maximum mana bonus retains its sign and digit width."}
+{"id":["asset","resources.assets",98742,["m_Text"]],"target":"Vazgeç"}
+{"id":["asset","resources.assets",98789,["m_Text"]],"target":"Harita Oturumu Adı"}
+{"id":["asset","resources.assets",98816,["m_Text"]],"target":"Renk Tonu"}
+{"id":["asset","resources.assets",98830,["m_text"]],"target":"Eşya Adı"}
+{"id":["asset","resources.assets",98858,["m_Text"]],"target":"Doygunluk"}
+{"id":["asset","resources.assets",98864,["m_Text"]],"target":"Tümü rastgele değiştirilsin mi?"}
+{"id":["asset","resources.assets",98871,["m_Text"]],"target":"2","retention":"Default count in this item prefab."}
+{"id":["asset","resources.assets",98884,["m_Text"]],"target":"0/48","retention":"Initial equipment inventory fraction."}
+{"id":["asset","resources.assets",98886,["m_Text"]],"target":"Haritadaki Konumun Adı"}
+{"id":["asset","resources.assets",98896,["m_Text"]],"target":"Sayfa ( 1 / 1 )"}
+{"id":["asset","resources.assets",98936,["m_Text"]],"target":"#Genel"}
+{"id":["asset","resources.assets",98945,["m_Text"]],"target":"Ruhunu Serbest Bırak"}
+{"id":["asset","resources.assets",98955,["m_Text"]],"target":"Al"}
+{"id":["asset","resources.assets",98970,["m_Text"]],"target":"Mgk. Power","retention":"Approved Magic Power abbreviation for this panel label."}
+{"id":["asset","resources.assets",98972,["m_Text"]],"target":"+0000","retention":"Default nature resistance bonus retains its sign and digit width."}
+{"id":["asset","resources.assets",98999,["m_Text"]],"target":"2","retention":"Default count in the dedicated item panel."}
+{"id":["asset","resources.assets",99016,["m_Text"]],"target":"Boş Yuva"}
+{"id":["asset","resources.assets",99065,["m_Text"]],"target":"K","retention":"Stock skill panel hotkey."}
+{"id":["asset","resources.assets",99081,["m_Text"]],"target":"Beceri Kullanım Sayacı"}
+{"id":["asset","resources.assets",99083,["m_Text"]],"target":"Vaktin henüz dolmadı, ufaklık..."}
+{"id":["asset","resources.assets",99089,["m_Text"]],"target":"+0000","retention":"Default holy resistance bonus retains its sign and digit width."}
+{"id":["asset","resources.assets",99109,["m_Text"]],"target":"Teçhizat Türü"}
+{"id":["asset","resources.assets",99121,["m_Text"]],"target":"Boş Yuva"}
+{"id":["asset","resources.assets",99126,["m_Text"]],"target":"Günlüğü Temizle"}
+{"id":["asset","resources.assets",99127,["m_Text"]],"target":"Teçhizat"}
+{"id":["asset","resources.assets",99132,["m_Text"]],"target":"Büyü Savunması"}
+{"id":["asset","resources.assets",99163,["m_text"]],"target":"Puan: 2"}
+{"id":["asset","resources.assets",99164,["m_Text"]],"target":"#Grup"}
+{"id":["asset","resources.assets",99179,["m_Text"]],"target":"9999 Taç"}
+{"id":["asset","resources.assets",99202,["m_Text"]],"target":"Ödüller:"}
+{"id":["asset","resources.assets",99203,["m_Text"]],"target":"Görev Eşyası:"}
+{"id":["asset","resources.assets",99208,["m_Text"]],"target":"İstatistikler"}
+{"id":["asset","resources.assets",99212,["m_Text"]],"target":"Yere Bırak"}
+{"id":["asset","resources.assets",99224,["m_Text"]],"target":"Kutsal Hasar Direnci"}
+{"id":["asset","resources.assets",99232,["m_Text"]],"target":"Ağız"}
+{"id":["asset","resources.assets",99246,["m_Text"]],"target":"Fiz. Kritik %"}
+{"id":["asset","resources.assets",99281,["m_Text"]],"target":"Çevrimiçi Oyun Uyarısı"}
+{"id":["asset","resources.assets",99287,["m_Text"]],"target":"Hata Bildirimi"}
+{"id":["asset","resources.assets",99297,["m_Text"]],"target":"Vücut Kontrastı"}
+{"id":["asset","resources.assets",99299,["m_Text"]],"target":"Boş Yuva"}
+{"id":["asset","resources.assets",99302,["m_text"]],"target":"Frankie","retention":"Approved name of the chapel shopkeeper."}
+{"id":["asset","resources.assets",99306,["m_Text"]],"target":"ATLYSS - Sürüm 0.0.0a"}
+{"id":["asset","resources.assets",99324,["m_Text"]],"target":"+0000","retention":"Default shadow resistance bonus in the alternate stat cell."}
+{"id":["asset","resources.assets",99325,["m_Text"]],"target":"Savunma"}
+{"id":["asset","resources.assets",99330,["m_Text"]],"target":"+0000","retention":"Default attack power bonus in the alternate stat cell."}
+{"id":["asset","resources.assets",99334,["m_Text"]],"target":"Grupta"}
+{"id":["asset","resources.assets",99386,["m_Text"]],"target":"+0000","retention":"Default maximum mana bonus in the alternate stat cell."}
+{"id":["asset","resources.assets",99398,["m_Text"]],"target":"Sayfa ( 0 / 0 )"}
+{"id":["asset","resources.assets",99399,["m_Text"]],"target":"Görünümü Değiştir"}
+{"id":["asset","resources.assets",99415,["m_Text"]],"target":"Boş Yuva"}
+{"id":["asset","resources.assets",99444,["m_Text"]],"target":"Dirilik"}
+{"id":["asset","resources.assets",99453,["m_Text"]],"target":"Saç Parlaklığı"}
+{"id":["asset","resources.assets",99456,["m_Text"]],"target":"Karakteri Sil"}
+{"id":["asset","resources.assets",99462,["m_text"]],"target":"9999","retention":"Default item price."}
+{"id":["asset","resources.assets",99464,["m_Text"]],"target":"Meslek"}
+{"id":["asset","resources.assets",99472,["m_Text"]],"target":"I","retention":"Roman numeral identifying the first preset."}
+{"id":["asset","resources.assets",99489,["m_Text"]],"target":"Tamamlanan Görevler: 0"}
+{"id":["asset","resources.assets",99491,["m_Text"]],"target":"Mesaj Gir..."}
+{"id":["asset","resources.assets",99511,["m_Text"]],"target":"Şifre Gir..."}
+{"id":["asset","resources.assets",99545,["m_Text"]],"target":"Varlık Ad Etiketi"}
+{"id":["asset","resources.assets",99560,["m_Text"]],"target":"Göğüs"}
+{"id":["asset","resources.assets",99596,["m_Text"]],"target":"Diğer Kontrast Ayarları"}
+{"id":["asset","resources.assets",99610,["m_Text"]],"target":"120000x","retention":"Default currency count with its stock suffix."}

@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Žádné místnosti nenalezeny."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Nepodařilo se vytvořit místnost – {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Právě hraješ. K místnosti se můžeš připojit po návratu do hlavní nabídky."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Připojení k místnosti čeká. Vyber postavu a připoj se!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Spojení navázáno! (Zrušíš stisknutím CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Spojení navázáno! (Zrušíš tlačítkem Back Button)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Nelze se připojit – místnost už neexistuje."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Nelze se připojit – místnost je plná."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Nelze se připojit – neočekávaná chyba."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Nelze se připojit – přístup odepřen."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Nelze se připojit – příliš mnoho pokusů o připojení."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Spojení ukončeno."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Teď máš stav AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Stav AFK je zrušen."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" tě zve do družiny."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Pevná značka hostitele před zobrazeným jménem."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Zavedená značka nepřítomnosti za jmenovkou."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Úr-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Úr-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Postava je mrtvá"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Dovednost se ještě obnovuje"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Chybí dovednost"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Dovednost se ještě obnovuje"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Nedostatek many"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Nedostatek výdrže"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Seslání selhalo"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Zdraví je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mana je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Výdrž je na maximu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Nedostatek potřebných předmětů"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Nedostatek potřebných předmětů"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Nemáš nasazený štít"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Štít nelze použít"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Štít nelze použít"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Stav už působí"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Návrat tu nelze použít"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Přerušeno"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Postava je mrtvá"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Ještě není připraveno"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Vyčerpání"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Právě probíhá jiná akce"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Zbraň byla vyražena"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Inventář výbavy je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Právě probíhá jiná akce"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Zbraň byla vyražena"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Sundáno: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Chybí iluzorní kameny"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Sundáno: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Nasazeno: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"NAVÍJET"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ZRUŠIT"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"OŽIVIT"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERAKCE"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERAKCE"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"DRŽET"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERAKCE"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"PŘEMÍSTIT SE"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"PŘEMÍSTIT SE"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"OTEVŘÍT"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"SEBRAT"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Nemáš příslušný úkol"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Inventář výbavy je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Inventář výbavy je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Inventář spotřebních předmětů je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Inventář předmětů ke směně je plný"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Nedostatečné množství: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Získáno: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Sebráno: {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Spotřební předmět ještě nelze použít"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Postava je mrtvá"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Jen v bezpečné zóně"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Tady nelze použít"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Nízká úroveň (vyžaduje Úr-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Nesprávné povolání"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Získáno: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Úlovek unikl"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP vypnuto."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP zapnuto."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"V režimu pro jednoho není PvP dostupné"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Tady nelze hrát PvP"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"V aréně nelze měnit stav PvP"}

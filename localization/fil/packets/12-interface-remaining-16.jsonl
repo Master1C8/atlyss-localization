@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"Enok","retention":"Enok is the pinned character name."}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"Tono ng Kulay"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Numeric health counter."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"Alisin"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"Password ng Pampublikong Lobby"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"Pagpili ng Tauhan"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"Mga Natitirang Punto"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"KEY","retention":"Technical quick item key marker."}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"Kulay"}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"Panlaban sa Apoy"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"Mga Katangian"}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"Bakanteng Slot"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*Kapag kinumpirma mo, hindi na muling lalabas ang window na ito."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"Noth","retention":"Noth is the pinned realm name."}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"Paglalarawan ng Kasanayan"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(Mangangalakal)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"Liwanag ng Katawan"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"Mga Katangian"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"Mga Setting"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"Pumili ng misyon."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"Pangalan ng Mapa"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"Kagamitan"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"Pangalan ng Lugar sa Mapa"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"Tandaan na maaaring mag-iba ang karanasan sa pakikisalamuha online sa bawat pampublikong lobby.\n\nBilang host, puwede mong paalisin o i-ban ang mga nakakonektang kalaro kung kailangan. Buksan ang Console ng Host mula sa menu ng Escape at pumili ng nakakonektang kalaro sa listahan. Nasa ibaba ng listahan ang mga pindutan para magpaalis o mag-ban. Makikita ang mga ID ng koneksyon sa tabi ng mga pangalan ng tauhan sa Console ng Host.\n\nPuwede mo ring patahimikin ang ibang kalaro. Buksan ang tab ng mga Kalaro gamit ang [O] (default na key), piliin ang kalaro sa listahan, at pindutin ang \"Patahimikin\".\n\nMagsaya!"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"Pagpili ng Misyon"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"Paglalarawan ng Kasanayan"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"Tindi ng Kulay ng Katawan"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"Gawing sapalaran ang lahat?"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"Mga Kalaro"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"Lugar sa Mapa"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"Iba pa"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Two-digit quick slot stock quantity."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"Everlost","retention":"Everlost is the proper name of the displayed place."}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"I-type ang pangalan ng tauhan para kumpirmahin."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"Pumili ng Kalaro"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"Paglalarawan ng Bagay"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"Loodia","retention":"Loodia is the pinned realm name."}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"Liwanag ng Katawan"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"Halaga"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"Tanggapin"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"Tindi ng Kulay"}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Literal keyboard binding P."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"Dualos","retention":"Dualos is the pinned realm name."}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"Pampubliko"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"Mga Kaibigan"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"Pribado"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Signed numeric physical critical counter."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"Sumali sa Pangkat"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"Mga Magagamit na Punto"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"Dami"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"Iba pa"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Numeric action-slot cooldown display."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"Pagpili ng Tauhan"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"Gawing Simetriko ang Katawan"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"Pangalan"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[Pagkabihira ng Bagay]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"Pangalan ng Lugar sa Mapa"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"Pinakamataas na Buhay"}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@Globalnametag","retention":"Example of an @-prefixed player-generated global handle."}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Numeric item quantity."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"Tindi ng Kulay ng Katawan"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"Unang Kasanayan"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"Kulay"}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"I-type ang pangalan ng tauhan para kumpirmahin."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"Isuot"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"Paglilinis"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"Bumili ng Bagay"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"Mga Hanapbuhay"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"Panimulang Kagamitan"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Stock Roman numeral I."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"Lakas"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Stock two-digit quick slot counter."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"Pangalan ng Misyon"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"Pumili ng misyon."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"Bagay para sa Misyon 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"Iba pa"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"Mga Magagamit na Punto"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"Kinakailangang Klase"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"Ruka","retention":"Ruka is the pinned character name."}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"Halaga"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"Liwanag ng Buhok"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"Pinakamataas na Buhay"}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"Iba pa"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Signed numeric magic critical counter."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"KEY","retention":"Technical action slot key marker."}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"Dibdib"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"I-save at lumabas sa laro?"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"Pumili ng Opsyon"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"Depensa"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"12 AM","retention":"Stock 12-hour time format."}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"Katawan"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"Tiyan"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"Tono ng Kulay ng Katawan"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"Pagpapalit ng Hitsura"}

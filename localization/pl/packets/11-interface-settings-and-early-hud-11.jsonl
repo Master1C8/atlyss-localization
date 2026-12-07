@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"The action slot retains its numeric health cost preview."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Magical critical chance preview remains the stock zero."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Lewo"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Lewo"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Maximum mana keeps the exact HUD preview."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Okno czatu"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Filtrowanie tekstur"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Retains the exact mind stat preview."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Położenie kamery w osi X"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Położenie kamery w osi X"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Exact count preview in this party quest tracker binding."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Głośność głosów\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Health cost sample stays at the original numeric value in this slot."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Mysz i klawiatura"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Kontroler"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Mysz i klawiatura"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Kontroler"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Ukryj interfejs gry"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Ukryj interfejs gry"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Wyświetl znacznik [HOST] przy postaci gospodarza"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Jasność"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Exact preview of current mana in this HUD element."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Komunikaty gry"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Retains exact stock ammunition quantity preview in this slot."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Keeps numerical preview in the dexterity counter."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Keeps numerical preview in the range counter."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Przetwarzanie końcowe"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Wróć"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Keeps the stock critical chance sample in this specific field."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Exact numeric placeholder in the unnamed text field."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Keeps the physical defense stat's stock sample."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Czułość kamery"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Wybierz opcję"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Wybierz opcję"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Keeps the magical defense stat's original sample value."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Układ kontrolera"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Układ kontrolera"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Attribute point notification retains its original preview."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Wróć"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"This action slot retains its original ammo quantity preview."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"The stats panel preserves the maximum mana preview."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"The nature resistance readout retains the stock sample."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Namierzanie"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"W oknie"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Pełny ekran (bez ramek)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Pełny ekran"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"W oknie"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Pełny ekran (bez ramek)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Pełny ekran"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Pole widzenia"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Pole widzenia"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"Zakładka statystyk"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"The statistics panel keeps its numeric maximum stamina preview."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Pokaż etykietę nazwy własnej postaci"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Mysz i klawiatura"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Otwórz menu zakładek"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Otwórz menu zakładek"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"Ukryj ikony nad głowami NPC"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"Ukryj ikony nad głowami NPC"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Exact preview in the fire resistance counter."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Exact original preview for the ammo count in this action slot."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"Włącz wstrząsy ekranu"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"Włącz wstrząsy ekranu"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Gra"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Gra"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Exact vertical camera slider preview in this prefab."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Powrót\nSzybkie pole przedmiotu"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Resetuj"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"The original stamina count preview is kept at this action slot."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"The original mana count preview is kept at this action slot."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Ukryj śledzenie zadań"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Ukryj śledzenie zadań"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Przywróć domyślne klawisze"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Przywróć domyślne klawisze"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Nazwa klasy"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Exact sample for the earth resistance readout."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Exact sample for the movement speed stat."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Szybkie pola przedmiotów użytkowych"}

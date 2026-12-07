@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Бачу, у нас свіжа кров."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Хочеш загартуватися й пізнати шлях відваги — звертайся до мене."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Є що сказати — кажи зараз."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Уже нічого."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Хочу дещо дізнатися..."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Є завдання?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Швидко кажи, що тобі треба."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Роботи багато."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Кажи."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Уже нічого."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хочу дещо дізнатися..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Є завдання?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Так?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"У мене є відповідь."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Жодне питання не лишиться без відповіді."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Послухаймо."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Власне..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хто ти?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Що це за клас — Воїн?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Парирування?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Опір стихіям?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Я Енок, захисник-воїн. Я — лють світла. Я влаштую пітьмі пекло."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Бачу, цей світ для тебе новий. Ти тут запізно: скверна вже охопила його."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Моя сила дає міць і живучість душам, що прагнуть довести свою гідність."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Я відчуваю в тобі іскру рішучості. Піддасися страху — зазнаєш поразки."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"До побачення."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Ще одне..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Заблукала душа може опанувати лють Воїна, коли доведе, що їй до снаги цей шлях."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Воїн може шматувати плоть ворогів і знесилювати їх кровотечею."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Воїн може нищити ворогів довкола: зблизька — ударом об землю, здаля — смертоносним ударом."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Щоб опанувати мистецтво бою, потрібна цілковита зосередженість."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Якщо це тобі до снаги, повертайся. Я тебе навчу."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"До побачення."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Зрозуміло. А ще..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Є справи, які не можуть чекати."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Побачимо, чи це тобі до снаги."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Сьогодні гарний день для кровопролиття."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Час зібратися з силами."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Бувай!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Дещо інше..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"У ближньому бою без парирування не обійтися."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Щоб парирувати удар, постав блок незадовго до того, як ворог почне атаку."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Успішне парирування не витрачає витривалості."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Це діє, якщо ворог приблизно рівний тобі за силою."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Якщо ж ворог, з яким ти б’єшся, набагато сильніший за тебе,"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"ти не встоїш і швидко втратиш витривалість."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Пильно стеж за ворогами. З добрим планом ти легко з ними впораєшся."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Бувай!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Дещо інше..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"У бою з ворогами зважай на їхній опір і вразливість до стихій."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Багато чудовиськ, що блукають цим світом, пов’язані з різними стихіями."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"За певних обставин ці чудовиська здатні змінювати стихію, з якою пов’язані."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Хоч би якою стихією вони володіли, до іншої вони будуть вразливіші."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Вогонь вразливіший до Води, а Вода — до Природи й Землі."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Земля вразливіша до Природи, а Природа — до Вогню."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Святість і Тінь водночас сильні й вразливі одна проти одної."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Запам’ятати все це вдасться не одразу. Знаю, ти зумієш пристосуватися."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Гаразд."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Хай почнеться кровопролиття."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"Час настав."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Ці завдання даються тобі дедалі краще, заблукала душе."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"Добре спрацьовано, заблукала душе."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"Полювання завершено."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"Вдало зіграно."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ого! Приємно бачити тут нове обличчя!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Здоровенькі були! Щось не пригадую тебе в наших краях."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Привіт, сонце, заходь!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"Як добре, що до мене завітало нове обличчя!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Я Саллі! Вітаю у своїй крамниці!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"У мене є дещо на продаж, та я й сама купую! Натрапиш на щось блискуче — неси сюди!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Моїх колег теж по всій землі порозкидало! Як зустрінеш когось, скажи, що це я тебе прислала."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Як чимось зможу допомогти, тільки скажи!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Ясно, дякую!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Є завдання?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Погляну, що в тебе є."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Аякже, сонце!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Та невже! Як же приємно тебе бачити!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Та невже! Як же приємно тебе бачити!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Привітики! Чим тобі допомогти?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Що для тебе зробити?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Уже нічого..."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"А що це за створіння?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Є завдання?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Хочу поторгувати!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"О, звісно! Що в дорогу знадобиться? Купуєш, продаєш?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"О, звісно! Що в дорогу знадобиться? Купуєш, продаєш?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"У мене є все, що тобі треба!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"У торгівлі нудних днів не буває!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"О? Є для мене щось блискуче?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"До побачення!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Є завдання?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Як матимеш що виміняти, заходь іще!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Як матимеш що виміняти, заходь іще!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Завжди приємно! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Бережися, сонце!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Я тут від смеркання до світанку!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Бережи себе, чуєш?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Та це Спайк, мій домашній мімік! Він не кусається."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Він такий приязний, хоч і клопоту з ним повно! Без нього все було б геть не так."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Знаєш, Спайк може потримати твої речі, якщо тобі заважко їх нести. Здорово, еге ж?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"А може, й є!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Здається, маю дещо для тебе!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Є кілька справ, які треба залагодити!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"До побачення."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Поторгуймо!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Красно дякую!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"З тобою завжди приємно мати справу!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Ще щось, сонце?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"Оце так!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"Блищить!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"Оце я розумію, угода!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Домовилися!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Вибач, сонце, тут за таке багато не дадуть."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Я цього не візьму. Може, хтось інший візьме."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"Тут таке мало чого варте."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Гм, боюся, з цією угодою я тобі не допоможу."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"Бачу, хочеться довести справу до кінця!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Ну, покажи їм!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Гарна угода!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"Ого, та в тебе чудово виходить!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Оце скритність!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Ще одна справа з плечей, викреслюємо!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"І жодної подряпини, сонце! От це мені до вподоби!"}

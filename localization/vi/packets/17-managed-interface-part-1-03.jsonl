@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"TỐI ĐA"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Kết nối mạng chưa được khởi tạo"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Dấu giữ chỗ thứ nhất khi thông tin phòng chưa có."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Dấu giữ chỗ thứ hai khi thông tin phòng chưa có."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Dấu giữ chỗ thứ ba khi thông tin phòng chưa có."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} người chơi"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Đã bật tiếng của "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Đã tắt tiếng của "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Bạn không phải trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Không tìm thấy người chơi"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Người chơi đã ở trong một nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Bạn chưa vào nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Bạn chưa vào nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Bạn không phải trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Chưa chọn người chơi"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Không tìm thấy người chơi"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Người chơi này không thuộc nhóm của bạn"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Bạn chưa vào nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Đang hồi chiêu"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Làm mới danh sách"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Tắt / Bật tiếng người chơi"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Mời vào nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Chuyển quyền trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Dịch chuyển đến trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Rời nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Chủ phòng"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Độ trễ: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Ký hiệu PvE đi sau tên chế độ phòng."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Ký hiệu PvP đi sau tên chế độ phòng."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Giao lưu)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Ký hiệu RP đi sau tên chế độ phòng nhập vai."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Bạn chưa vào nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Đang hồi chiêu"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Bạn đang ở trong hầm ngục"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Không tìm thấy trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Bạn là trưởng nhóm"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Đang ở cùng phiên bản đồ"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Trưởng nhóm đang tải bản đồ"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Cần hoàn thành nhiệm vụ mở đầu"}

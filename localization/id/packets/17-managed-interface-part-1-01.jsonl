@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv-{0}","retention":"Shared compact level format."}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"MAKS"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Belum Diatur"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"Shift Kiri"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"Shift Kanan"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"Ctrl Kiri"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"Ctrl Kanan"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Atas"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Bawah"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Kiri"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Kanan"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Physical keyboard key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"Enter Numpad"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Physical controller button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Physical controller button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"Tekan Stik Kiri"}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"Tekan Stik Kanan"}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Waktu koneksi habis."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Waktumu belum habis, si kecil..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Dunia ini telah hancur dan membutuhkan bantuanmu."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Kumohon, pinjamkan jiwa dan kekuatanmu..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Instans "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" dimuat."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" kosong. Instans ditutup."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Kamu mendapat kunci dungeon."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Sebuah kunci dungeon lenyap..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Berkas karakter dihapus..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Galat profil ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), berkas simpanan cadangan digunakan."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Galat profil ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), berkas simpanan cadangan tidak ditemukan. Berkas dihapus."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Ini Titik Sumber Daya Profesi. Untuk memanfaatkannya, kamu perlu alat sekali pakai yang bisa dibeli dari pedagang."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Efek diterima: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Efek diterapkan kembali: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Efek dihapus: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Titik Perjalanan Portal Dunia diselaraskan."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Titik Perjalanan "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" diselaraskan!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Belum Ada Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Keahlian Tidak Bisa Dilepas di Sini"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Empty action-slot state marker."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Unbound action-slot state marker."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Unavailable action-slot state marker."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Action-slot marker."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Selamat datang di ATLYSS (versi: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Gunakan Air Mata (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Meleset"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Hancur"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Ditahan"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Kritis!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Meleset"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Diserap"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Tangkisan"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Kebal"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Ditahan"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Standard FPS counter and format."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0}ms","retention":"Standard latency metric and format."}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Composes two localized day/night display fields."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"AKTIF"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(lv-{2})</color>","retention":"Composes localized profession display fields with compact level and closing markup."}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"MAKS"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Zona {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Party member placeholder punctuation."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Belum Ada Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Barang Habis"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Empty portal label marker."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Masuk Dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Masuk Dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Masuk Dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Transmutasi ke Kekuatan (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Transmutasi ke Kekuatan (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Transmutasi ke Ketangkasan (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Transmutasi ke Ketangkasan (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Pakai Batu Aliran (Gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Transmutasi ke Pikiran (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Acak Ulang Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Beri Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Barang ini belum diberi Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Tidak Bisa Diberi Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Barang ini tidak bisa diberi Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Composes dynamic enchantment fields with spacing."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Composes enchantment requirement counts and item label."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Tidak Bisa Diberi Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Masukkan barang untuk diberi Pesona Sihir"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Senjata Tidak Bisa Ditransmutasi"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Batu Perkasa tidak cukup"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Batu Kelincahan tidak cukup"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Batu Aliran tidak cukup"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Senjata "}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":" milikmu kini memakai Kekuatan!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Senjata "}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":" milikmu kini memakai Ketangkasan!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Senjata "}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":" milikmu kini memakai Pikiran!"}

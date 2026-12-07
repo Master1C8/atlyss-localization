@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Мрежата още не е готова"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Placeholder for the first lobby field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Placeholder for the second lobby field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Placeholder for the third lobby field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} играчи"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Спря заглушаването на "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Заглуши "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Само водачът на групата може да го направи"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Няма такъв играч"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Този играч вече е в група"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Не си в група"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Не си в група"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Само водачът на групата може да го направи"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Няма избран играч"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Няма такъв играч"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Този играч не е в твоята група"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Не си в група"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Изчакай презареждането"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Обнови списъка"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Заглуши / Спри заглушаването"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Покани в групата"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Предай водачеството"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Пренеси се при водача"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Напусни групата"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Домакин на лобито"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Пинг: {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"The display retains the established abbreviation for player versus environment."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"The display retains the established abbreviation for player versus player."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (за общуване)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (ролева игра)"}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Не си в група"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Изчакай презареждането"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"В момента си в подземие"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Няма водач на групата"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Ти водиш групата"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Вече сте в една и съща инстанция"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Картата на водача още се зарежда"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Нужна е въвеждащата задача"}

@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Úgy látom, friss vér érkezett."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ha meg akarsz edződni, és megismernéd a vitézség útját, fordulj hozzám."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ha mondani akarsz valamit, most mondd."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Azt szeretném tudni…"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Mondd, mi járatban vagy. Gyorsan."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Sok a tennivaló."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Beszélj."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Azt szeretném tudni…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Igen?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Tudok rá választ."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Egy kérdés sem marad válasz nélkül."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Halljuk a kérdést."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Igazából…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ki vagy te?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Mi az a Harcos?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Hárítás?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Ellenállások?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Enok vagyok, a Harcos őrző. Én vagyok a fény dühe, én szabadítom rá a poklot a sötétségre."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Úgy veszem, új vagy ebben a világban. Későn érkeztél, mostanra megrontották."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"A hatalmam erőt és életerőt ad azoknak a lelkeknek, akiket az vezérel, hogy bizonyítsák, méltók rá."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Érzem benned az elszántság szikráját. Ha engedsz a félelemnek, elbuksz."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Még valamit…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Az elveszett lélek magáévá teheti a Harcos hevét, ha bebizonyította, hogy elég erős."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"A Harcos felhasíthatja ellenfelei húsát. A vérveszteség legyengíti őket."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Elsöpörheti a körülötte álló ellenséget: közelről egy dobbantással, távolról egy halálos csapással."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Rendkívüli összpontosítás kell ahhoz, hogy elsajátítsd a harc művészetét."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Ha megvan benned, ami ehhez kell, térj vissza, és megtanítalak rá."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Értem. Másról is kérdeznék…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Van egy ügy, amit el kell intézni."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Lássuk, megállod-e a helyed."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Ma szép nap van a vérontásra."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Ideje összeszedned az erődet."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Valami más…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"A közelharcban létfontosságú, hogy hárítsd az ellenfeleid támadásait."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"A hárításhoz közvetlenül azelőtt kezdj blokkolni, hogy megindítanák a támadást."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"A sikeres hárítás egyáltalán nem fogyaszt állóképességet."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Ez csak akkor működik, ha az ellenfeleid nagyjából olyan erősek, mint te."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Ha egy nálad jóval erősebb ellenféllel csapsz össze,"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"megtántorodsz, és gyorsan elfogy az állóképességed."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Figyeld jól az ellenségeidet. Ha ésszel harcolsz, nincs esélyük."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Valami más…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Harc közben figyelned kell az elemi ellenállásokra és gyengeségekre."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"E világ szörnyei közül sok kötődik valamelyik elemhez."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Bizonyos esetekben ezek a szörnyek meg is tudják változtatni, melyik elemhez kötődnek."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Bármelyik elem erejét birtokolják, lesz egy másik, amellyel szemben gyengébbek."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"A tűz gyenge a vízzel szemben, a víz pedig a természettel és a földdel szemben."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"A föld gyenge a természettel szemben, a természet pedig a tűzzel szemben."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"A szent és az árny elem egyszerre erős és gyenge egymással szemben."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Eltarthat egy ideig, mire ezt megjegyzed. Tudom, hogy idővel belejössz."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Rendben."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Kezdődjék a vérontás."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"Eljött az idő."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Egyre jobban boldogulsz ezekkel a feladatokkal, elveszett lélek."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"Szép munka, elveszett lélek."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"Véget ért a vadászat."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"Szép húzás."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Nocsak! Jó új arcot látni errefelé!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Szevasz! Azt hiszem, még nem láttalak erre."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Szia, aranyom, gyere csak be!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"Jó, hogy új arc is betér hozzám!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Sally vagyok! Üdv a boltomban!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Akad itt ez-az eladó, de veszek is ám! Ha találsz valami csillogót, hozd csak ide!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"A vidéken még sok más kollégám is akad. Ha találkozol velük, mondd, hogy én küldtelek!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Szólj, ha bármiben segíthetek!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Észben tartom, kösz!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Megnézem, mid van."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Hát persze, aranyom!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Nocsak, nocsak! De jó látni téged!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Nocsak, nocsak! De jó látni téged!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Szia! Miben segíthetek?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Mit tehetek érted?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hagyd csak…"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Miféle lény ez?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Kereskedni szeretnék!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Ó, hogyne! Mi legyen az útra? Veszel vagy eladsz?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ó, hogyne! Mi legyen az útra? Veszel vagy eladsz?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Nálam aztán van, ami kell!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Az üzletben sose unalmas az élet!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Ó? Hoztál nekem valami csillogót?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Van küldetésed?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Ha van mit elcserélned, nézz be megint!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Ha van mit elcserélned, nézz be megint!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Öröm volt, mint mindig! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Vigyázz magadra, aranyom!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Szürkülettől hajnalig itt leszek!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Vigyázz magadra, hallod?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Ő Spike, a házi mimikem! Nem harap."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Egész barátságos, csak néha az agyamra megy! Nélküle már semmi se lenne ugyanolyan."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Tudod, Spike megőrzi a holmijaidat, ha már túl sokat cipelsz. Hát nem remek?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Most, hogy mondod, talán van is!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Azt hiszem, akad számodra valami!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Akad egy-két dolog, amit el kéne intézni!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Kereskedjünk!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Nagyon köszi!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"Mindig öröm veled üzletelni!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Még valamit, aranyom?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"Hát ez aztán valami!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"Csillog ám!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"Ez aztán az üzlet!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Áll az alku!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Bocsi, aranyom, ez itt nem sokat ér."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Ezt nem tudom átvenni. Keress valaki mást, hátha neki kell."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"Ez itt nem valami értékes."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Hm, attól tartok, ebből most nem lesz üzlet."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"Kíváncsi vagyok, hogy boldogulsz!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Mutasd meg nekik!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Jó üzlet!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"Hát ezt aztán ügyesen csináltad!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Micsoda lopakodás!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Újabb feladat kész, kihúzhatjuk!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"Egy darabban jöttél vissza, aranyom, ennek örülök!"}

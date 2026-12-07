@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Већ користиш ову боју"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Употреба је могућа само у безбедној зони"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Потребна класа – "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Већ имаш поткласу"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Не можеш да ставиш опрему – низак ниво"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Не можеш да ставиш опрему – погрешна класа"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Радња је у току"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Потребно је: "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" (налазиште)"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Под водом"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Захтева: {1}, нив. {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Празно налазиште"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Још није спремно"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Већ знаш ову вештину"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Већ знаш ову вештину"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Здравље је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Мана је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Издржљивост је на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Здравље и мана су на максимуму"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Достигнут је највиши ниво"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Већ делује јаче стање"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Ниједан поен вештине није потрошен"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Ниједан поен особине није потрошен"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Соба је затворена: "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Веза је прекинута."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" — соба је успешно покренута!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Искључен је канал #Опште.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Укључен је канал #Опште.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Искључен је канал #Дружина.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Укључен је канал #Дружина.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Искључен је канал #Област.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Укључен је канал #Област.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Добро дошли у ATLYSS (верзија: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Општи разговор је искључен."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Разговор дружине је искључен."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Разговор области је искључен."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Унеси текст... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#Опште... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#Дружина... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#Област... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Веза ID {0} је одбијена – кључ верзије није послат."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Веза ID {0} је одбијена – приступ је забрањен."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Веза ID {0} је одбијена – погрешна лозинка."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' није важећа команда."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Неважећи аргумент."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Команде: \n/shutdown - гаси сервер. Додај број за одбројавање. (нпр. /shutdown 5)\n/cancelsd - отказује гашење док је одбројавање у току.\n/starthost - покреће сервер. Сервер мора претходно да буде угашен.\n/kick - избацује повезаног клијента (_gamepadIsDetected). Унеси ID везе као број. (нпр. /kick 2)\n/ban - избацује клијента и забрањује приступ серверу с његове адресе. (нпр. /ban 2)\n/clearbanlist - брише списак забрана сачуван у подешавањима домаћина.\n/clients - приказује све повезане клијенте (_gamepadIsDetected) и њихове ID-ове веза.\n/maplist - приказује све учитане инстанце мапа на серверу.\n/clear - брише дневник конзоле."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Гашење сервера је већ у току."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Гашење сервера није у току."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Сервер већ ради."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Нема повезаних клијената (_gamepadIsDetected)."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Домаћина не можеш да избациш!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"connectionID {0} не постоји."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Нема повезаних клијената (_gamepadIsDetected)."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Домаћину не можеш да забраниш приступ!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"connectionID {0} не постоји."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Нема клијената на списку забрана."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Нема повезаних клијената (_gamepadIsDetected)."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Број повезаних клијената (_gamepadIsDetected): {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Нема учитаних инстанци мапа."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Број учитаних инстанци мапа: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Списак забрана је обрисан."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Забрањен је приступ за connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Избачена је веза connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Образац: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Повезивање"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Interface uses the connID identifier and caller-provided name and status."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Домаћина не можеш да избациш!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Домаћину не можеш да забраниш приступ!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Лозинка: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Без лозинке"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Соба за пријатеље (само по позиву)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Steamworks соба"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Порт: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Везе: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Steam соба ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") је покренута..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Унеси „/help“ за списак команди конзоле."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Знакови '<' и '>' нису дозвољени у серверским порукама."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Соба без назива"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Особе у соби: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Пинг: {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Соба је сакривена. Освежавам списак..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Списак сакривених соба је обрисан..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Сакривене собе: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam није покренут."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Угости собу"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Јавне собе су видљиве свима и свако може да им се придружи."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Соби за пријатеље можеш да се придружиш по позиву или са списка пријатеља на Steam-у."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Приватној соби можеш да се придружиш само ако те домаћин позове."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam није покренут."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Претрага је у току..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Унеси лозинку"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Соба је пуна"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Заштићена лозинком"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Придружи се (пријатељи)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Друга верзија"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Неважеће"}

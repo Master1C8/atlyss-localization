@@ -1,0 +1,95 @@
+{"id": ["display-overlay", "unassigned-class-name", "level0", 2251, ["_emptyClassName"]], "target": "Nieuweling"}
+{"id": ["display-overlay", "equipment-slot-name", "level1", 17588, ["_equipSlot_tag"]], "target": "Beenbescherming"}
+{"id": ["display-overlay", "equipment-slot-name", "level1", 19033, ["_equipSlot_tag"]], "target": "Helm", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "equipment-slot-name", "level1", 19574, ["_equipSlot_tag"]], "target": "Borststuk"}
+{"id": ["display-overlay", "equipment-slot-name", "level1", 21008, ["_equipSlot_tag"]], "target": "Mantel"}
+{"id": ["display-overlay", "class-name", "resources.assets", 88729, ["_className"]], "target": "Krijger"}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88729, ["_playerClassTiers", 0, "_classTierName"]], "target": "Berserker", "retention": "Established Dutch name for this warrior specialization."}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88729, ["_playerClassTiers", 1, "_classTierName"]], "target": "Paladijn"}
+{"id": ["display-overlay", "class-name", "resources.assets", 88730, ["_className"]], "target": "Mysticus"}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88730, ["_playerClassTiers", 0, "_classTierName"]], "target": "Magiër"}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88730, ["_playerClassTiers", 1, "_classTierName"]], "target": "Bisschop"}
+{"id": ["display-overlay", "class-name", "resources.assets", 88731, ["_className"]], "target": "Bandiet"}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88731, ["_playerClassTiers", 0, "_classTierName"]], "target": "Schelm"}
+{"id": ["display-overlay", "class-tier-name", "resources.assets", 88731, ["_playerClassTiers", 1, "_classTierName"]], "target": "Ingenieur"}
+{"id": ["display-overlay", "element-name", "resources.assets", 88732, ["_elementName"]], "target": "Vuur"}
+{"id": ["display-overlay", "element-name", "resources.assets", 88733, ["_elementName"]], "target": "Water", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "element-name", "resources.assets", 88734, ["_elementName"]], "target": "Natuur"}
+{"id": ["display-overlay", "element-name", "resources.assets", 88735, ["_elementName"]], "target": "Aarde"}
+{"id": ["display-overlay", "element-name", "resources.assets", 88736, ["_elementName"]], "target": "Heilig"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89274, ["_creepName"]], "target": "Heer Zuulneruda"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89275, ["_creepName"]], "target": "Heer Kaluuz"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89276, ["_creepName"]], "target": "Kolos"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89277, ["_creepName"]], "target": "Valdur", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89279, ["_creepName"]], "target": "Galius", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89280, ["_creepName"]], "target": "Slijmdiva"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89281, ["_creepName"]], "target": "Agnis", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89282, ["_creepName"]], "target": "Alshar", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89283, ["_creepName"]], "target": "Stezza", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89284, ["_creepName"]], "target": "Karbonkel"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89285, ["_creepName"]], "target": "Nagrath", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89286, ["_creepName"]], "target": "Sirius", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89287, ["_creepName"]], "target": "Doodsridder"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89288, ["_creepName"]], "target": "Schimmelwezen"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89289, ["_creepName"]], "target": "Klopgeest"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89290, ["_creepName"]], "target": "Kleine geest"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89291, ["_creepName"]], "target": "Geest"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89292, ["_creepName"]], "target": "Golem", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89293, ["_creepName"]], "target": "Monoliet"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89294, ["_creepName"]], "target": "Halfgolem"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89295, ["_creepName"]], "target": "Klamkull", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89296, ["_creepName"]], "target": "Mandragora", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89297, ["_creepName"]], "target": "Zondewortel"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89298, ["_creepName"]], "target": "Rokkamek", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89299, ["_creepName"]], "target": "Mechazwijn"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89300, ["_creepName"]], "target": "Kanonzwijn"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89301, ["_creepName"]], "target": "Razend zwijn"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89302, ["_creepName"]], "target": "Kruole", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89303, ["_creepName"]], "target": "Oorlogszwijn"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89304, ["_creepName"]], "target": "Toverzwijn"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89305, ["_creepName"]], "target": "Gahool", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89306, ["_creepName"]], "target": "Blauw zwammetje"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89307, ["_creepName"]], "target": "Rood zwammetje"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89308, ["_creepName"]], "target": "Waterzwam"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89309, ["_creepName"]], "target": "Windzwam"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89310, ["_creepName"]], "target": "Kleine golem"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89311, ["_creepName"]], "target": "Muil"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89312, ["_creepName"]], "target": "Vuuradem"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89313, ["_creepName"]], "target": "Schrokbek"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89314, ["_creepName"]], "target": "Slijm"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89315, ["_creepName"]], "target": "Helslib"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89316, ["_creepName"]], "target": "Teerbroed"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89317, ["_creepName"]], "target": "Dikkerd"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89318, ["_creepName"]], "target": "Slijmpje"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89319, ["_creepName"]], "target": "Doodsgel"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89320, ["_creepName"]], "target": "Dolkin", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89321, ["_creepName"]], "target": "Kwelhout"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89322, ["_creepName"]], "target": "Schorskolos"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89323, ["_creepName"]], "target": "Doodhout"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89324, ["_creepName"]], "target": "Oefenpop voor nieuwelingen"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89325, ["_creepName"]], "target": "Oefenpop voor klassen"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89326, ["_creepName"]], "target": "Elite-oefenpop"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89327, ["_creepName"]], "target": "Vout", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89328, ["_creepName"]], "target": "Vultia", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89329, ["_creepName"]], "target": "Kleine dwaalgeest"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89330, ["_creepName"]], "target": "Miasma", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89331, ["_creepName"]], "target": "Grote dwaalgeest"}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89332, ["_creepName"]], "target": "Nograd", "retention": "Preserves the stock proper name."}
+{"id": ["display-overlay", "creep-name", "resources.assets", 89333, ["_creepName"]], "target": "Toxine"}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89339, ["_nameTag"]], "target": "Ammagon", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89354, ["_nameTag"]], "target": "Angela", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89355, ["_nameTag"]], "target": "Trip", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89369, ["_nameTag"]], "target": "Enok", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89370, ["_nameTag"]], "target": "Nesh", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89371, ["_nameTag"]], "target": "Tesh", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89374, ["_nameTag"]], "target": "Cotoo", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89375, ["_nameTag"]], "target": "Rikko", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89378, ["_nameTag"]], "target": "Waanzinnig standbeeld"}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89383, ["_nameTag"]], "target": "Ruka", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89408, ["_nameTag"]], "target": "Sally", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89411, ["_nameTag"]], "target": "Craig", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89413, ["_nameTag"]], "target": "Frankie", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89415, ["_nameTag"]], "target": "Skrit", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89420, ["_nameTag"]], "target": "Spike", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89421, ["_nameTag"]], "target": "Torta", "retention": "Preserves the approved glossary spelling."}
+{"id": ["display-overlay", "dialogue-speaker-name", "resources.assets", 89423, ["_nameTag"]], "target": "Spiegel der illusies"}

@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Már ezt a festéket használod"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Csak biztonságos zónában használható"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Szükséges kaszt – "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Már van alkasztod"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Nem vehető fel – túl alacsony szint"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Nem vehető fel – másik kasztba tartozik"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Foglalt"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Szükséges: "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" lelőhely"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Víz alatt"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Szükséges: {0}. szint, {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Kimerült lelőhely"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Még nem áll készen"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Már megtanultad a képességet"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Már megtanultad a képességet"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Az életerőpontok már a maximumon vannak"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"A mana már a maximumon van"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Az állóképesség már a maximumon van"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Az életerőpontok és a mana már a maximumon vannak"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Már elérted a maximális szintet"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Már erősebb hatás alatt állsz"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Még nem költöttél képességpontot"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Még nem költöttél tulajdonságpontot"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"A kiszolgálás leállt: "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"A kapcsolat megszakadt."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" elindult!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>A #Globális csatorna kikapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>A #Globális csatorna bekapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>A #Csapat csatorna kikapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>A #Csapat csatorna bekapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>A #Zóna csatorna kikapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>A #Zóna csatorna bekapcsolva.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Üdv az ATLYSS világában! (verzió: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"A globális csevegés ki van kapcsolva."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"A csapatcsevegés ki van kapcsolva."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"A zónacsevegés ki van kapcsolva."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Írj üzenetet... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"#Globális csevegés... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"#Csapatcsevegés... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"#Zóna csevegés... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Kapcsolat bontva ({0}) – nem küldött verziókulcsot."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Kapcsolat bontva ({0}) – kitiltott kliens."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Kapcsolat bontva ({0}) – hibás jelszó."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' érvénytelen parancs."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Érvénytelen argumentum."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Parancsok: \n/shutdown – leállítja a szervert. A visszaszámláláshoz adj meg egy számot. (pl. /shutdown 5)\n/cancelsd – megszakítja a szerver folyamatban lévő leállítási visszaszámlálását. Csak futó visszaszámlálásnál használható.\n/starthost – elindítja a szervert. Csak leállított szerverpéldány esetén használható.\n/kick – eltávolít egy _gamepadIsDetected klienst. Add meg a kapcsolat azonosítószámát. (pl. /kick 2)\n/ban – úgy működik, mint a kick, de a kliens címéről érkező újabb csatlakozásokat is letiltja. (pl. /ban 2)\n/clearbanlist – törli a házigazda beállítási profiljában mentett tiltólistát.\n/clients – felsorolja a szerverhez kapcsolódó (_gamepadIsDetected) klienseket az azonosítójukkal együtt.\n/maplist – felsorolja a szerver összes betöltött pályapéldányát.\n/clear – törli a konzolnaplót."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"A szerver leállítása már folyamatban van."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"A szerver leállítása nincs folyamatban."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"A szerver már fut."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Nincs _gamepadIsDetected kliens."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"A házigazda nem távolítható el!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"Nincs ilyen connectionID: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Nincs _gamepadIsDetected kliens."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"A házigazda nem tiltható ki!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"Nincs ilyen connectionID: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"A tiltólistán nincs kliens."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Nincs _gamepadIsDetected kliens."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"{0} _gamepadIsDetected kliens található."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Nincs betöltött pályapéldány."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"{0} pályapéldány található."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"A tiltólista törölve."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Kapcsolat kitiltva, connectionID: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Kapcsolat eltávolítva, connectionID: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Minta: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Csatlakozás"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Host-console row retains the technical identifier and all three fields."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"A házigazda nem távolítható el!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"A házigazda nem tiltható ki!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Jelszó: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Nincs jelszó"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Baráti előszoba (csak meghívóval)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Steamworks-előszoba"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Port: {0} (TCP)","retention":"Host-console port field uses the same technical label and TCP protocol name."}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Kapcsolatok: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Steam-előszoba ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") előkészítve..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"A konzolparancsok listájához írd be: '/help'."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"A '<' és a '>' nem használható szerverüzenetben."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Névtelen előszoba"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Játékosok: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Ping: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Az előszoba elrejtve. Találatok frissítése..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Az elrejtett előszobák gyorsítótára törölve..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Elrejtett előszobák: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"A Steam még nincs előkészítve."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Előszoba indítása házigazdaként"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"A nyilvános előszobák megjelennek a listán, és bárki csatlakozhat hozzájuk."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"A baráti előszobákhoz meghívóval vagy a Steam barátlistájáról lehet csatlakozni."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"A privát előszobába csak a házigazda meghívójával lehet belépni."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"A Steam még nincs előkészítve."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Keresés..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Írd be a jelszót"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Az előszoba megtelt"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Jelszóval védett"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Csatlakozás (barát)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Eltérő verzió"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Érvénytelen"}

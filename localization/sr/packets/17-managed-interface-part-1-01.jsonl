@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Нив. {0}"}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Није додељено"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Left Shift abbreviation in the key binding display."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Right Shift abbreviation in the key binding display."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Left Ctrl key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Right Ctrl key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Горе"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Доле"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Лево"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Десно"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Identifies the physical tilde key in key bindings."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Abbreviation identifying Enter on the numeric keypad."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Controller button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Controller button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Identifies the left stick press in the controller binding display."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Identifies the right stick press in the controller binding display."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Истекло је време за успостављање везе."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Твоје време још није прошло, мало моје..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Овај свет је сломљен и потребна му је твоја помоћ."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Преклињем те, подари ми своју душу и снагу..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Инстанца "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" је учитана."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" је празна. Инстанца се затвара."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Добијаш кључ тамнице."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Кључ тамнице ишчезава..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Датотека лика је обрисана..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Грешка профила ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), учитава се резервна датотека."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Грешка профила ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), резервна датотека није пронађена. Датотека је обрисана."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Ово је налазиште сировина за занат. За прикупљање ти треба потрошни алат, који можеш да купиш код трговаца."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Примењено стање: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Поново примењено стање: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Уклоњено стање: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Путна тачка светског портала је усклађена."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Усклађена је путна тачка: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":"!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Нема додељене вештине"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Одавде не можеш да уклониш додељену вештину"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Placeholder for an empty action binding."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Placeholder for an unavailable action binding."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Dash displayed where the action binding has no label."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Action binding marker displayed by the action bar."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Добро дошли у ATLYSS (верзија: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Употреби сузу (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Промашај"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Блок пробијен"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Критичан ударац!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Промашај"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Упијено"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Парирање"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Имунитет"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Блок"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Standard performance counter label already used in the locale."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"ПИНГ {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"The time and period are provided by the caller with a space between them."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"АКТИВНО"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(нив. {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Област: {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Temporary party data placeholder remains three periods."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Нема додељеног предмета"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Предмета више нема"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Empty waypoint display placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Уђи у тамницу (нив. {0}–{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Уђи у тамницу (нив. {0}–{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Уђи у тамницу (нив. {0}–{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Преиначи на Снагу (бесплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Преиначи на Снагу (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Преиначи на Спретност (бесплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Преиначи на Спретност (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Употреби Камен тока (бесплатно)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Преиначи на Ум (×{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Понови зачаравање"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Зачарај предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Овај предмет још није зачаран"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Зачаравање није могуће"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Овај предмет не може да се зачара"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Components are provided by the caller and joined with a single space."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Item cost display retains the numeric separator and following item label."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Зачаравање није могуће"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Стави предмет за зачаравање"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Преинака оружја није могућа"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Нема довољно Каменова моћи"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Нема довољно Каменова окретности"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Нема довољно Каменова тока"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Твоје оружје ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":") сада наноси штету на основу Снаге!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Твоје оружје ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":") сада наноси штету на основу Спретности!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Твоје оружје ("}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":") сада наноси штету на основу Ума!"}

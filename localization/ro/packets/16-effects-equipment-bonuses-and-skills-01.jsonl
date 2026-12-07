@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Deblochează și îmbunătățește atacurile încărcate și din săritură cu armele bazate pe Dexteritate.</color>\n\nPentru un atac încărcat, $CHARGEATKINPUT.\n\nÎn plus, mărește daunele armelor bazate pe Dexteritate cu <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Deblochează atacurile încărcate cu armele bazate pe Minte.</color>\n\nPentru un atac încărcat, $CHARGEATKINPUT.\n\nÎn plus, mărește daunele armelor bazate pe Minte cu <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Deblochează și îmbunătățește atacurile încărcate și din săritură cu armele bazate pe Forță.</color>\n\nPentru un atac încărcat, $CHARGEATKINPUT.\n\nÎn plus, mărește daunele armelor bazate pe Forță cu <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Lovește de până la patru ori țintele din imediata apropiere, din fața celui care lansează abilitatea. Fiecare lovitură provoacă $DMG daune. Nu poate fi evitată."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Provoacă țintele din apropiere. Duce la maximum amenințarea pe care o reprezinți pentru ele și le scade apărarea."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Trage un evantai de proiectile și provoacă de două ori \n$DMG daune."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Trage un proiectil țintit care străpunge țintele și provoacă $DMG daune. Nu poate fi evitat."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Lansează simultan trei proiectile de foc care provoacă $DMG daune de foc. Primele două zboară înainte, iar al treilea se rotește în jurul tău."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Lansează mai multe ace de gheață, fiecare provocând $DMG daune de apă. Aplică un efect magic care încetinește țintele."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Înalță din pământ un șir de nouă țepi, fiecare provocând $DMG daune de pământ. La impact, poate provoca sângerare."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Ridică în fața ta trei coloane de apă înghețată, fiecare provocând $DMG daune de apă."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Trimite înainte o glifă de magie a vântului care aruncă țintele mult înapoi la impact. Provoacă $DMG daune de natură."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Invocă un bolovan uriaș și îl izbește de pământ, aruncând țintele înapoi. Provoacă $DMG daune de pământ."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Îți reface instantaneu $DMG puncte de sănătate, ție și aliaților din apropiere."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Îți reface <color=yellow>50</color> de puncte de mană pe seama sănătății."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Îți reface instantaneu toată rezistența pe seama manei."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Anulează respingerea puternică provocată de atacurile de nivel mai mic sau de cel mult două niveluri peste cel al Războinicului. <color=yellow>Nu se aplică la capcane și pericole de mediu.</color>\n\nReduce cu <color=yellow>50%</color> costul în rezistență la blocarea atacurilor.\n\nÎn plus, oferă o șansă de <color=yellow>45%</color> ca un blocaj reușit să nu consume rezistență."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Războinicul se avântă și lovește puternic țintele din imediata apropiere, provocându-le câte $DMG daune. \n\nȚine apăsat $DASHINPUT pentru a încărca atacul, apoi eliberează comanda când e complet încărcat. <color=yellow>Nu poți încărca în timp ce blochezi, ataci sau lansezi alte abilități.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Războinicul poate întoarce daunele unei lovituri corp la corp împotriva țintei dacă reușește s-o pareze.\n\nÎn plus, mărește cu <color=yellow>40%</color> intervalul de parare și durata dezechilibrării țintei după parare."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Provoacă $DMG daune țintelor din apropiere, apoi le face să sângereze."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Războinicul își aruncă arma ca pe un bumerang, provocând constant $DMG daune cât timp arma se lovește de ținte."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Lovește mortal țintele din imediata apropiere și provoacă $DMG daune. Țintele care nu sunt de elită și care au sănătatea la <color=yellow>30% sau mai puțin</color> mor pe loc. \n\nÎn plus, reface sănătatea Războinicului cu <color=yellow>15%</color> din daunele provocate."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Războinicul și aliații din apropiere sunt cuprinși de furie, care <color=lime>le mărește temporar toate atributele de putere.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Provoacă $DMG daune țintelor din imediata apropiere și le amețește."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Izbește pământul și eliberează o undă de șoc care provoacă $DMG daune țintelor."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Lovește pământul cu piciorul și provoacă $DMG daune țintelor din apropiere."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Îi dă Paladinului grație și ritm al minții, sporindu-i puterea magică și apărarea magică cu <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Creează sub Paladin un izvor sacru care rănește țintele apropiate și reface treptat câte $DMG puncte de sănătate Paladinului și aliaților din apropiere. Generează multă amenințare."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Însemnează Paladinul cu o pecete sacră, astfel încât următorul atac corp la corp să provoace încă $DMG daune țintelor din imediata apropiere."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Deblochează teleportarea rapidă dintr-un loc în altul. Apasă de două ori $DASHINPUT pentru a te teleporta."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Mărește viteza de regenerare a manei cu <color=yellow>36%</color> și mana maximă cu <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Creează o sursă de magie arcană explozivă care provoacă $DMG daune țintelor atinse."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Lansează un proiectil magic care explodează la impact și lovește de până la patru ori, provocând câte $DMG daune mari la fiecare lovitură."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Invocă o gheară arcană cu rază scurtă, care sfâșie țintele de două ori și provoacă $DMG daune la fiecare lovitură."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Lansează o suliță arcană scurtă care străpunge țintele și provoacă $DMG daune. Imobilizează țintele din imediata apropiere."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Îți oferă ție și aliaților din apropiere o binecuvântare mistică."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Eliberează în jurul tău un inel de energie magică ce provoacă $DMG daune. Aruncă înapoi țintele lovite."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Creează în jurul tău un scut magic care absoarbe daunele."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Îți reface $DMG puncte de sănătate, ție și țintelor prietenoase din apropiere."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Invocă un nor exploziv de magie a umbrei, care provoacă $DMG daune de umbră. Orbește țintele lovite și le scade precizia."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Înspăimântă țintele din jur care nu sunt de elită, făcându-le să fugă fără țintă pentru scurt timp."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Îți mărește ție și aliaților din apropiere viteza de lansare a abilităților și grăbește refolosirea lor."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Dezlănțuie pentru o vreme o furtună de cioburi de gheață care îngheață țintele din zonă și le provoacă $DMG daune de apă."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Dezlănțuie un con larg de magie a focului, care provoacă $DMG daune de foc, apoi dă foc țintelor atinse din zonă."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Invocă o glifă care stârnește un vârtej de magie a umbrei. Lovește țintele din zonă de până la trei ori și provoacă $DMG daune de umbră."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Invocă un familiar de luptă care urmează Magul, atacă aceleași ținte și provoacă daune magice în intervalul $DMG. <color=yellow>\n\nCât timp familiarul este prezent pe teren, mana maximă a Magului scade cu costul invocării.</color> Folosește din nou abilitatea pentru a-l trimite înapoi."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Te binecuvântează pe tine și aliații din apropiere. Mărește cu 5% bonusul de experiență și sporește rezistența la sacru și bonusul de vindecare."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Te înconjoară pe tine și aliații din jur cu o barieră de lumină care pedepsește țintele care vă lovesc."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Lansează o rază sacră. Vindecă aliații pe lângă care trece și provoacă încontinuu câte $DMG daune sacre țintelor lovite."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Înlătură efectele negative de pe tine și de pe aliații din jur."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Plantează pe țintele din jur câte o bombă sacră cu întârziere, care provoacă $DMG daune sacre și le reduce rezistența la sacru."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Lansează o glifă sacră care îți reface $DMG puncte de sănătate, ție și aliaților din jur, apoi vă vindecă treptat."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Învie toți aliații doborâți de pe o rază mare și le reface toată sănătatea."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Te ocrotește pe tine și aliații din apropiere, mărindu-vă rezistența la umbră și apărarea magică."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Deblochează <color=yellow>săritura triplă, săritura cu țâșnire și ricoșeul.</color>\n\nApasă de două ori $DASHINPUT pentru săritura cu țâșnire și ține apăsat pentru ricoșeu."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Oferă un bonus de <color=yellow>15%</color> la evitare și mărește viteza inițială de deplasare și viteza de țâșnire."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Plasează o capcană explozivă care se declanșează când se apropie o țintă și provoacă $DMG daune."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Pune o capcană în jurul tău, care provoacă încontinuu $DMG daune țintelor din zonă."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Îți oferă ție și aliaților din apropiere o binecuvântare care vă sporește energia și îndemânarea."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Izbește țintele din apropiere, provocând $DMG daune. Le otrăvește."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Ridică o ceață în care dispari. Cât timp durează invizibilitatea, te vindeci pentru scurt timp."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Jefuiește țintele din imediata apropiere și le provoacă $DMG daune. Inamicii loviți sunt jefuiți și amețiți, iar la impact scapă monede. Inamicii deja jefuiți nu mai scapă monede."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Trage un proiectil uns cu venin, care provoacă $DMG daune. Otrăvește țintele."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Trage un proiectil în aer, care împrăștie o ploaie de schije în zona de dedesubt. \n\nProvoacă încontinuu $DMG daune țintelor din zonă."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Aplică binecuvântarea „Lansare liberă”. Următoarea abilitate compatibilă se lansează instantaneu, fără să consume mană, sănătate sau rezistență. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Îți garantează o șansă de 100% de lovitură critică la următorul atac."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Îți mărește viteza de deplasare și, în plus, îți sporește evitarea."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Te întoarce în Sanctuar și deschide un portal înapoi spre locul de unde ai plecat. <color=lime>Se poate folosi doar în afara Sanctuarului.</color>\n\nPentru întoarcere, apasă $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Aplică un efect care reface treptat sănătatea."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Învie un aliat doborât."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Aruncă o piatră care provoacă $DMG daune și generează multă amenințare."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Trage un proiectil care pune lipitori de groază pe ținta lovită. Pe măsură ce o rănesc, lipitorile te vindecă."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Îți oferă o binecuvântare care îți dă imunitate la respingere și parează automat atacurile primite."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Agilitate"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Mărește evitarea cu $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Întărire"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Mărește apărarea cu $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regenerare"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Reface $BASEPOWER puncte de sănătate $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Înțelepciune"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Mărește apărarea magică cu $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Farmec rău"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Reduce toate atributele de putere cu $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Arsură"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH daune de foc $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Frig"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Scade viteza de deplasare cu $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Fragilitate"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Reduce apărarea cu $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Rană adâncă"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER daune de sângerare $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Otravă"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH daune de natură $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fizic"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Magic","retention":"Romanian uses the same category label in masculine singular."}

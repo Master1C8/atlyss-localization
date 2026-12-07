@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"ประตูมิตินี้แผ่พลังชั่วร้ายออกมา! มันไม่เหมือนประตูมิติบานไหนที่คุณเคยเห็นมาก่อน"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"คุณจะเลือกชะตาแบบใด?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"ยกเลิก"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"คุณจะเลือกชะตาแบบใด?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"ยกเลิก"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"สวัสดี วิญญาณหลงทาง"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"โลกนี้ยังมีอีกหลายสิ่งที่เจ้ายังไม่เคยเห็น แต่ตอนนี้ยังเข้าไปถึงไม่ได้"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"ระหว่างที่ยังตามหาเหล่าผู้พิทักษ์ไม่พบ จงนำใบแลกประสบการณ์มาให้รูปสลัก แล้วเจ้าจะได้รับรางวัล"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"ลาก่อน"}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"เจ้ามีใบแลกประสบการณ์หรือไม่? หากมี ก็จะเปิดเส้นทางใหม่ให้เจ้าได้..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"ลาก่อน"}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"ขอให้วาฬเวหานำโชคมาให้เจ้า..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"รับข้อเสนอนี้ไม่ได้"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"แหมมม...! ดูซิว่าใครมานี่...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"เพื่อนใหม่จากโลกอื่นเหรอ?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...อย่างนั้นเอง! เออ เข้าท่าดีนี่!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ruka เอง ยอดฝีมือด้านขุดแร่!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"ก็เหมือนกันนั่นแหละ มาจากดินแดนอื่นที่ไกลลิบโน่น แต่! ตอนนี้ตั้งหลักได้แล้ว พร้อมโชว์ฝีมือเต็มที่!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"คิดว่าจะขุดแร่ให้กระจุยไหวไหม เจ้าหนู?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"ลาก่อน"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์สร้างของไหม?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"มีอะไรขายบ้าง?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"ขุดแร่ยังไง?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"หวัดดี! มีอะไรให้ช่วยทำหรือ?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"ดีจังที่เจอ! ให้ช่วยอะไรไหม?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"วันไหน ๆ ก็เหมาะจะขุดแร่!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"เฮ้ ๆ! ได้เวลาสร้างของหรือยัง?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"ลาก่อน"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"ขุดแร่ยังไง?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"มีเควสต์สร้างของไหม?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"มาซื้อขายกัน!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"ได้เลย นี่ไง รายการมาแล้ว!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"มาซื้อขายกัน!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"แหมมม อีเต้อที่นี่ราคาดีกว่าที่อื่น รับรองหาที่ไหนไม่ได้!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"ถ้ามีโลหะแท่ง เราก็เอามาทำอุปกรณ์ได้!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"โอ้! ซื้อขายกันได้เลย!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"ลาก่อน"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์สร้างของไหม?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"อ้า! จริง ๆ ง่ายจะตาย!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"ก่อนอื่นต้องมีอีเต้อ ซื้อที่นี่ได้เลย ลดให้เยอะกว่าที่อื่นอีก!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"พอมีแล้วก็ไปหาแหล่งแร่! มันจะเป็นประกายวิบ ๆ ดูสว่างสะดุดตา"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"เดินไปหาแหล่งแร่แล้วใช้อีเต้อ! จากนั้นก็จะเริ่มลงมือทุบ จำไว้ด้วยว่าอีเต้อเป็นไอเทมใช้แล้วหมดไป!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"ดูเลเวลของแหล่งแร่ด้วย! ยิ่งเลเวลขุดแร่ของคุณสูงกว่าแหล่งแร่มากเท่าไร ก็จะยิ่งได้ค่าประสบการณ์น้อยลงเท่านั้น"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"จะขุดไปเรื่อย ๆ จนแร่ตรงนั้นหมดเกลี้ยง ไม่ต้องห่วง เดี๋ยวผ่านไปสักพักก็มีขึ้นมาใหม่!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...หลัก ๆ ก็แค่นี้! น่าสนใจไหม? น่าเบื่อเหรอ? ว่าเจ๋งดีออก!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"มีอะไรอีกไหม เจ้าหนู?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์สร้างของไหม?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"มาซื้อขายกัน!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"แจ่มเลย! ขอบใจนะ เจ้าหนู!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"แลกได้ไม่เลว ตกลง!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"ขอบใจมาก ๆ เลย!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"ม่าย ไม่รับล่ะ"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"มาลงมือทำกัน!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"ทำได้อยู่แล้ว!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"ถือว่าเรียบร้อย!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"ได้เลย! ดี๊ดี!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"สวัสดี สหาย..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"สนใจซื้อขายไหม? (หวังว่าจะมีของกินมาบ้างนะ หิวจะตายแล้ว...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"ไว้คราวหน้า"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์ไหม?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"ได้สิ มาซื้อขายกัน"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"สวัสดี สหาย สนใจซื้อขายไหม?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์ไหม?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"มาซื้อขายกัน!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"เอาล่ะ วันนี้มีเมนูอะไร?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"มีเควสต์ไหม?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"จริงสิ พอจะมีงานให้ช่วยอยู่งานหนึ่ง"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"มาซื้อขายกัน"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"อืม ขอบใจมาก!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"แลกได้ดีเลย"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"อืม อือฮึ"}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"รับไว้ไม่ได้"}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"ไม่สนใจ โทษที"}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"เอาล่ะ โชคดีนะ"}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"ขอให้โชคดีสุด ๆ ไปเลย"}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"เยี่ยมเลย..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"ดีเลย ขอบใจ"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"หวัดดี เพื่อน อยากตกปลาหรือ?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"ชื่อ Torta นะ มีของตกปลาครบเท่าที่ต้องใช้เลย"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"ตกปลาอะไรได้ก็เอามาได้เลย เรามาแลกของกันได้! ว่าไง เพื่อน?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"ขอแลกของด้วย"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"วันนี้เหมาะกับตกปลาดี ว่าไหม?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"มีคันเบ็ดหรือยัง เพื่อน?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"หาอะไรดื่มแล้วไปตกปลากัน!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"วันไหน ๆ ก็เป็นวันดี ไม่มีวันแย่หรอก"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"คันไม้คันมืออยากตกปลาหรือ?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"ขอแลกของด้วย"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"ของที่มีอยู่ก็พวกนี้!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"คันเบ็ดลดราคางาม ๆ เลย!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"ดีใจที่ได้ยิน! มีของมาให้เลือกเลย"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"ตกได้อะไรดี ๆ บ้างไหม?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"แล้วเจอกัน"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"ขอบใจที่มาอุดหนุนนะ เพื่อน!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"ขอบใจ!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"ตกลงแล้วก็ตามนั้น!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"สนุกดีนะ เพื่อน"}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"โทษที ของแบบนี้ไม่รับนะ"}

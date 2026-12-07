@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"AZAMİ"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Ağ başlatılmadı"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Fallback for a missing lobby status."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Fallback for a missing lobby information field."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Fallback for a missing lobby list value."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} Oyuncu"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Susturma kaldırıldı: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Susturuldu: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Grup lideri değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Oyuncu bulunamadı"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Oyuncu zaten bir grupta"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Bir grupta değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Bir grupta değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Grup lideri değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Oyuncu seçilmedi"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Oyuncu bulunamadı"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Oyuncu grubunda değil"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Bir grupta değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Bekleme süresi dolmadı"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Listeyi Yenile"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Oyuncuyu Sustur / Susturmayı Kaldır"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Gruba Davet Et"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Liderliği Devret"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Lidere Işınlan"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Gruptan Ayrıl"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Lobi Sahibi"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Gecikme: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Stock standardized player-versus-environment lobby badge."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Stock standardized player-versus-player lobby badge."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Sosyal)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Stock standardized roleplay lobby badge."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Bir grupta değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Bekleme süresi dolmadı"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Şu anda bir zindandasın"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Grup lideri bulunamadı"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Grup lideri sensin"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Aynı harita oturumundasınız"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Lider henüz yükleme ekranında"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Giriş görevi gerekli"}

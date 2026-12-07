@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv-{0}","retention":"Keeps the stock level display convention and numeric placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"MAX","retention":"Compact uppercase maximum indicator is usable in Polish."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Nieprzypisany"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Exact physical left Shift key abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Exact physical right Shift key abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Exact physical left Control key abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Exact physical right Control key abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Up","retention":"Physical Up key label at this compiled key mapping."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Down","retention":"Physical Down key label at this compiled key mapping."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Left","retention":"Physical Left key label at this compiled key mapping."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Right","retention":"Physical Right key label at this compiled key mapping."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Exact physical tilde key label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Exact physical keypad Enter abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Exact physical controller Select button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Exact physical controller Start button label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Exact physical left stick press abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Exact physical right stick press abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Przekroczono limit czasu połączenia."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Twój czas jeszcze się nie skończył, maleństwo..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Ten świat się roztrzaskał i potrzebuje twojej pomocy."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Proszę cię o twoją duszę i twoją siłę..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Instancja "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":": wczytano."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" jest pusta. Wyładowywanie instancji."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Otrzymujesz klucz do lochu."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Klucz do lochu znika..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"Usunięto plik postaci..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Błąd profilu ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"), używam kopii zapasowej zapisu."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Błąd profilu ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"), brak kopii zapasowej zapisu. Plik usunięto."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"To złoże zasobów profesji. Potrzebujesz do niego narzędzia, które zużywa się przy użyciu. Kupisz je u sprzedawców."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Nowy efekt: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Odnowiono efekt: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Usunięto efekt: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Dostrojono znacznik podróży Portalu świata."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Dostrojono znacznik podróży: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":"!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Nie przypisano umiejętności"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Tutaj nie można usunąć umiejętności z pola"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Literal action slot marker for this branch."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Literal action slot marker in the second branch."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Literal action slot marker in the third branch."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Literal marker for the bound action state."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Witaj w ATLYSS (wersja: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Użyj łzy (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Pudło"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Przełamano blok"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Blok"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Trafienie krytyczne!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Pudło"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Pochłonięcie"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Parowanie"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Niewrażliwość"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Blok"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} PD"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Preserves the standard FPS abbreviation, value binding and newline."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"PING {0}ms","retention":"Preserves the conventional ping label, latency value binding and unit."}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Both generated time fields retain their stock order and separator."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"WŁ."}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(lv-{2})</color>","retention":"Preserves exact presentation of the profession and level bindings, including the closing color tag."}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"PD {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"MAX","retention":"Compact maximum-level caption is familiar in Polish."}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Obszar: {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"The stock ellipsis is the waiting placeholder in this party display."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Nie przypisano przedmiotu"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Brak przedmiotu"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Stock dash marks an unavailable world portal entry."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Wejdź do lochu (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Wejdź do lochu (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Wejdź do lochu (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Transmutuj na siłę (za darmo)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Transmutuj na siłę (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Transmutuj na zręczność (za darmo)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Transmutuj na zręczność (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Użyj kamienia przepływu (za darmo)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Transmutuj na umysł (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Wylosuj zaklęcie ponownie"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Zaklnij przedmiot"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Ten przedmiot nie ma zaklęcia"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Nie można zakląć"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Tego przedmiotu nie można zakląć"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Preserves the currency cost display's two stock parameter slots and separator."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Preserves stock current and required cost parameters, divider and material slot."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Nie można zakląć"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Umieść tu przedmiot do zaklinania"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Nie można transmutować broni"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Za mało kamieni potęgi"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Za mało kamieni zwinności"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Za mało kamieni przepływu"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Twoja broń „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":"” zadaje teraz obrażenia zależne od siły!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Twoja broń „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":"” zadaje teraz obrażenia zależne od zręczności!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Twoja broń „"}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":"” zadaje teraz obrażenia zależne od umysłu!"}

@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Екипировка (раздел {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Консумативи (раздел {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Стоки за размяна (раздел {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Консумативи"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Стоки за размяна"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Том за клас)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Свитък на умение)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (завършена)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (в ход)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Задачата не е завършена"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Завърши задачата"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Избери задача"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Задачата е заключена"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Задачата не е завършена"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Списъкът със задачи е пълен"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Приеми задачата"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Задачата е заключена"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"Опит {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Консумативи"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Стоки за размяна"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Продадени предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Купи предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Купи няколко броя"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Тук не се изкупуват предмети."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Тук не се изкупуват предмети."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Без стойност"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Тук не изкупуват този предмет."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Няма достатъчно "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"A hyphen marks the absent merchant field value."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Консумативи"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Стоки за размяна"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Продадени предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Илюзия: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Обликът не може да се промени"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Default quantity field value."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Изоставена задача: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Облик"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Хвърли предмета"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Раздели купчината"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Продай няколко броя"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Продай предмета"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Постави за омагьосване"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Прибери в хранилището"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Хвърли предмета"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Заключи оръжието"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Покажи / Скрий"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Свали облика"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Свали екипировката"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Подреди предметите"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Консумативи"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Стоки за размяна"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Екипировка"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Облик"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Показатели"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Твърде скъпо"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Запази и излез"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS – вер. "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Файлът на героя е запазен..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Файлът на героя е запазен..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Списък със задачи ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Завършени задачи: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Завършени задачи: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (нив.-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Задачата е заключена."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} опит"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"The reward quantity and currency label are joined by a space."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"The hyphen is the stock placeholder for the empty quest display."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(нив.-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(нив.-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Том за клас)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Свитък на умение)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Празен слот"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Страница ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Страница ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Книга с общи умения"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" — книга с умения"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" — книга с умения"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Общи умения"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" — умения"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" — умения"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Базов показател:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (макс. здраве)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (макс. мана)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (макс. издръжливост)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (мощ на атаката)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (мощ от сръчност)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (магическа мощ)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (защита)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (магическа защита)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (физ. крит. удар %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (маг. крит. удар %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (избягване %)"}

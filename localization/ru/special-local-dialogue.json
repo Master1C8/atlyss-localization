@@ -1,0 +1,1855 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "cases": [
+    {
+      "file": "level11",
+      "pathId": 5355,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level11",
+            5355,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Only the worthy souls who are blessed with the powers of the mystic guardian may pass.",
+          "targetText": "Пройти могут только достойные души, благословлённые силой Хранительницы-мистика."
+        }
+      ]
+    },
+    {
+      "file": "level11",
+      "pathId": 5766,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level11",
+            5766,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level11",
+            5766,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "level11",
+      "pathId": 5767,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level11",
+            5767,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level11",
+            5767,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "level14",
+      "pathId": 2024,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level14",
+            2024,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The divine guardian watches us all, providing knowledge and life to the weary.",
+          "targetText": "Божественная хранительница присматривает за всеми нами, даруя знания и жизнь тем, кто ослаб."
+        }
+      ]
+    },
+    {
+      "file": "level15",
+      "pathId": 5234,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level15",
+            5234,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "To face the one who brands the strongest weapon of them all, one must defeat all three trials.",
+          "targetText": "Чтобы встретиться с тем, кто владеет сильнейшим оружием, нужно пройти все три испытания."
+        }
+      ]
+    },
+    {
+      "file": "level15",
+      "pathId": 5492,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level15",
+            5492,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level15",
+            5492,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "level16",
+      "pathId": 1659,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level16",
+            1659,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "It's too lovely here for me to leave. I'll be staying here.",
+          "targetText": "Здесь так хорошо, что уходить не хочется. Я останусь."
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1659,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Did you open the portal leading here?",
+          "targetText": "Это благодаря тебе открылся портал сюда?"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1659,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Blessed day, Angela has not forgotten us!",
+          "targetText": "Благословенный день! Анджела нас не забыла!"
+        }
+      ]
+    },
+    {
+      "file": "level16",
+      "pathId": 1677,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level16",
+            1677,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Oh? I thought i'd never see anyone new here.",
+          "targetText": "О? Казалось, новых лиц здесь уже никогда не будет."
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1677,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "It seems the portal is opened here now... thank goodness!",
+          "targetText": "Похоже, портал сюда теперь открыт. Какое облегчение!"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1677,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Please rest here before going back out, and be careful!",
+          "targetText": "Пожалуйста, отдохни здесь перед уходом. И будь осторожнее!"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1677,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "How is Sanctum? I hope things are okay there.",
+          "targetText": "Как там Санктум? Надеюсь, всё хорошо."
+        }
+      ]
+    },
+    {
+      "file": "level16",
+      "pathId": 1680,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level16",
+            1680,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Some say the Wall of the Stars can speak within your mind.",
+          "targetText": "Говорят, Стена звёзд может говорить прямо у тебя в голове."
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1680,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "It's good to know we're not stranded here anymore...",
+          "targetText": "Как хорошо, что мы больше здесь не заперты…"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1680,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "We're so fortunate to have been stuck here rather than somewhere dangerous...",
+          "targetText": "Нам повезло застрять здесь, а не в каком-нибудь опасном месте…"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1680,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Hello, traveler.",
+          "targetText": "Приветствую."
+        }
+      ]
+    },
+    {
+      "file": "level16",
+      "pathId": 1693,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level16",
+            1693,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level16",
+            1693,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "level18",
+      "pathId": 2105,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level18",
+            2105,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "ENTER WITH CAUTION, DEADLY CREATURES AHEAD",
+          "targetText": "ВХОДИТЕ С ОСТОРОЖНОСТЬЮ. ВПЕРЕДИ СМЕРТЕЛЬНО ОПАСНЫЕ СУЩЕСТВА"
+        }
+      ]
+    },
+    {
+      "file": "level18",
+      "pathId": 2185,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level18",
+            2185,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Looking to rest? The Wall of the Stars is this way!",
+          "targetText": "Хочешь отдохнуть? Стена звёзд в той стороне!"
+        }
+      ]
+    },
+    {
+      "file": "level18",
+      "pathId": 2338,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Heya, traveller! Welcome to our refuge.",
+          "targetText": "Привет! Добро пожаловать в наше убежище."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The portal nearby will take you to the Wall of the Stars, a place where anyone friendly is welcome.",
+          "targetText": "Портал рядом ведёт к Стене звёзд. Там рады всякому, кто приходит с миром."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Back in the old times, it was a place that was off limits to commoners of this world. Only the most divine could step foot in such a place.",
+          "targetText": "В старые времена простым жителям этого мира туда было нельзя. Ступить туда могли лишь самые святые."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Times have changed after the shattering, of course... We must maintain our respects wherever the journey goes.",
+          "targetText": "После Раскола времена, конечно, изменились… Нужно вести себя почтительно, куда бы нас ни завёл путь."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...By the way, you're not planning to go to Redwoud, are you? Nobody comes back from there.",
+          "targetText": "…Кстати, ты ведь не собираешься в Редвуд? Оттуда никто не возвращается."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The autumn look of the place is not of season, but of some evil wizardry... It didn't look that way before the shattering.",
+          "targetText": "Там всё выглядит по-осеннему, но дело не во времени года. Это злое колдовство… До Раскола там всё выглядело иначе."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              6,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Beyond the other gate lies a giant tree that leads to the deep forest of Everlost. The place is quite dangerous, too.",
+          "targetText": "За другими воротами стоит гигантское дерево. Оно ведёт в чащу Эверлоста. Там тоже опасно."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2338,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              7,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Be careful out there, traveller.",
+          "targetText": "Будь осторожнее в пути."
+        }
+      ]
+    },
+    {
+      "file": "level18",
+      "pathId": 2339,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level18",
+            2339,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'd suggest that you turn back, traveller!",
+          "targetText": "Советую повернуть назад!"
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2339,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The place ahead is a friggin nightmare! I'm not sure how anyone can withstand that damn noise that fills your head being in there.",
+          "targetText": "Дальше творится кошмар! Там такой чёртов шум в голове, не представляю, как его можно вынести."
+        },
+        {
+          "id": [
+            "asset",
+            "level18",
+            2339,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If you do decide to enter, be careful and stay alert!",
+          "targetText": "Если всё-таки решишь войти, будь осторожнее и не теряй бдительности!"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 12888,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            12888,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "For when a determined soul dies in this world, they will be brought back here to be given another chance.",
+          "targetText": "Когда решительная душа гибнет в этом мире, она возвращается сюда и получает ещё один шанс."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13011,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13011,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Strength defeats the weak! It's a known fact that Fighters have the upper hand.",
+          "targetText": "Сильные одолевают слабых! Всем известно, что воины всегда берут верх."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13011,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Have you witnessed the strategy of Cyclone? It's my life long goal to learn it myself!",
+          "targetText": "Доводилось видеть, как применяют «Вихрь»? Освоить его — цель всей моей жизни!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13011,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Enok is the guardian I worship. His determination and valor resonates with me.",
+          "targetText": "Энок — хранитель, которому я поклоняюсь. Мне близки его решимость и отвага."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13035,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13035,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Sigh...",
+          "targetText": "Эх…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13035,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I hope to see the world safe again. It doesn't seem like that'll happen.",
+          "targetText": "Хочется снова увидеть мир безопасным. Похоже, этому не бывать."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13035,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I've witnessed the Shattering. I used to live in the Effold Terrace.",
+          "targetText": "Раскол случился на моих глазах. Тогда мой дом был на Террасе Эффолд."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13035,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Do you think the Sky Whale still watches us?",
+          "targetText": "Как думаешь, Небесный кит всё ещё присматривает за нами?"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13036,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13036,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "This is the Sanctum Lake. We tend to relax here when times are rough.",
+          "targetText": "Это озеро Санктума. Когда наступают трудные времена, мы отдыхаем здесь."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13036,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The water is so pure! We're so fortunate to have it.",
+          "targetText": "Вода такая чистая! Нам повезло, что она у нас есть."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13036,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Also, did you know you can breathe underwater? It's a blessing from Angela.",
+          "targetText": "Кстати, под водой можно дышать. Это благословение Анджелы."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13037,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13037,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Angela's writing is so divine!",
+          "targetText": "Труды Анджелы просто божественны!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13037,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I've been practicing Fluxbolt. I can only get it to appear a few times...",
+          "targetText": "Я упражняюсь в «Снаряде потока». Пока он получается лишь изредка…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13037,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Imbue is a very powerful spell, too. It feels like Angela is with me.",
+          "targetText": "«Наполнение» тоже очень сильное заклинание. Такое чувство, будто Анджела рядом со мной."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13038,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13038,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'm sorry, I'm quite busy.",
+          "targetText": "Извини, сейчас у меня много дел."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13038,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...",
+          "targetText": "..."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13038,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'm trying to study something.",
+          "targetText": "Пытаюсь тут кое-что изучить."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13039,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13039,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Greetings. I see you have come to this world in peace.",
+          "targetText": "Приветствую. Вижу, ты здесь с миром."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13039,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I don't know about you, but I've got so much studying to catch up on!",
+          "targetText": "Не знаю, как у тебя, а мне ещё столько всего надо наверстать в учёбе!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13039,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "By the way, my colleague thinks you look cute.",
+          "targetText": "Кстати, кое-кто из моих коллег считает, что ты мило выглядишь."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13040,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13040,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hail, lost soul. Does this place entice you?",
+          "targetText": "Приветствую, заблудшая душа. Тебя влечёт это место?"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13040,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I always feel at home being in this tower...",
+          "targetText": "В этой башне я всегда чувствую себя как дома…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13040,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "By the way, my colleague seems to like you.",
+          "targetText": "Кстати, похоже, ты кое-кому из моих коллег нравишься."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13044,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13044,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "These two don't know what it takes to be truly agile. If only they knew...",
+          "targetText": "Эти двое понятия не имеют, что такое настоящая ловкость. Вот бы им понять…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13044,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Nothing beats the power of wit and speed. Fighters and Mystics don't stand a chance against Bandits.",
+          "targetText": "Ничто не сравнится со смекалкой и быстротой. У воинов и мистиков против разбойников нет шансов."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13044,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "By the way, have you spoken to Sally? She's remarkable.",
+          "targetText": "Кстати, доводилось говорить с Салли? Она замечательная."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13044,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...Why you ask? Well, not like she has to do with being a Bandit. I'm just saying.",
+          "targetText": "…Почему спрашиваю? Да это никак не связано с разбойниками. Просто к слову пришлось."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13062,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13062,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "It is quite clear that the way of the Mystic is far more superior than the others.",
+          "targetText": "Ясно же, что путь мистика намного лучше остальных."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13062,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Spellcasting is the better option, there are no exceptions!",
+          "targetText": "Нет ничего лучше заклинаний, и точка!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13062,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Angela knows best, and she's the one that knows more than the others.",
+          "targetText": "Анджела знает лучше всех. Никому с ней не сравниться."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13141,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13141,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Heya, welcome to the Barracks!",
+          "targetText": "Привет! Добро пожаловать в Казармы!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13141,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "You've met Enok, correct? He is the Fighter Guardian.",
+          "targetText": "Вы с Эноком уже знакомы, верно? Он Хранитель-воин."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13141,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "My strength communes with Enok's powers!",
+          "targetText": "Моя сила отзывается на силу Энока!"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13142,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13142,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hi there!",
+          "targetText": "Привет!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13142,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I see you're not from this world. We're natives here. Lost souls are always welcome.",
+          "targetText": "Вижу, ты из другого мира. Мы родились здесь. Заблудшим душам всегда рады."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13142,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "As long as you assist us in this dire time, you're free to rest here!",
+          "targetText": "Пока ты помогаешь нам в это трудное время, можешь здесь отдыхать!"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13143,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13143,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Welcome to the Barracks, adventurer.",
+          "targetText": "Добро пожаловать в Казармы."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13143,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Master Enok knows of your presence. Don't disappoint him.",
+          "targetText": "Наставник Энок уже знает, что ты здесь. Не разочаруй его."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13144,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13144,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "We try to keep Sanctum stocked with all the essentials.",
+          "targetText": "Мы стараемся снабжать Санктум всем необходимым."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13144,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Err... how many bunbags do we have left? I lost count...",
+          "targetText": "Эм… сколько у нас осталось банбэгов? Считать придётся заново…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13144,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hmm... I should talk to Sally just to make sure we have everything in case if the portals go out.",
+          "targetText": "Хм… надо поговорить с Салли и убедиться, что у нас всего хватит, если порталы погаснут."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13145,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13145,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "It's a good day to be a Fighter!",
+          "targetText": "Хороший день, чтобы быть воином!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13145,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I feel like I could take on dozens of slimes at once!",
+          "targetText": "Думаю, мне по силам уложить десятки слизней разом!"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13145,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...And between you and me, I can't wait to kick this guys ass, too!",
+          "targetText": "…И между нами, руки чешутся ещё и этому парню зад надрать!"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13146,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13146,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "This is the gate that leads outside Sanctum.",
+          "targetText": "Эти ворота ведут за пределы Санктума."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13146,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The portal will open for your soul as long as you're tasked by Angela. If you haven't spoken to her, she's in the tower.",
+          "targetText": "Портал пропустит тебя, если есть поручение от Анджелы. Поговорить с ней можно в башне."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13146,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "It's quite dangerous out there. Be armed and ready if you leave.",
+          "targetText": "Снаружи опасно. Соберёшься выходить — возьми оружие и будь начеку."
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13158,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13158,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Following the way of the Bandit is more than being a brute. There's more finesse behind it.",
+          "targetText": "На пути разбойника грубой силы мало. Тут нужна сноровка."
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13158,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "This guy has got his head in the clouds, thinking he has a chance against the creatures out there...",
+          "targetText": "Этот парень витает в облаках, если думает, что у него есть шанс против тварей снаружи…"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13158,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hmm... I wonder what's for dinner...",
+          "targetText": "Хм… интересно, что на ужин…"
+        }
+      ]
+    },
+    {
+      "file": "level4",
+      "pathId": 13170,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level4",
+            13170,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level4",
+            13170,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "level6",
+      "pathId": 1829,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level6",
+            1829,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "^^ Sanctum Catacombs ^^\n->-> Tuul Valley ->->\n<-<- Effold Terrace <-<-",
+          "targetText": "^^ Катакомбы Санктума ^^\n->-> Долина Туул ->->\n<-<- Терраса Эффолд <-<-"
+        }
+      ]
+    },
+    {
+      "file": "level6",
+      "pathId": 1888,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level6",
+            1888,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "BEWARE",
+          "targetText": "ОСТОРОЖНО"
+        }
+      ]
+    },
+    {
+      "file": "level8",
+      "pathId": 3929,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level8",
+            3929,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "This place is the first testament to the newfound souls of this world, as they must face their own twisted kind.",
+          "targetText": "Для душ, недавно явившихся в этот мир, это первое испытание. Здесь они встретятся с себе подобными, которых исказило безумие."
+        }
+      ]
+    },
+    {
+      "file": "level8",
+      "pathId": 3989,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level8",
+            3989,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The souls who have given up on their task will fall into the state of madness and decay, residing here as their eternal punishment.",
+          "targetText": "Души, отказавшиеся от своего дела, впадут в безумие и начнут разлагаться. В наказание они останутся здесь навеки."
+        }
+      ]
+    },
+    {
+      "file": "level8",
+      "pathId": 4118,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level8",
+            4118,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "My physical self may be gone, but my spirit will always be with you.",
+          "targetText": "Моего тела больше нет, но дух мой навсегда останется с тобой."
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4118,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "HM Owen",
+          "targetText": "HM Owen",
+          "retentionReason": "Signature on a memorial. Preserve the original initials and name style."
+        }
+      ]
+    },
+    {
+      "file": "level8",
+      "pathId": 4178,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hm? Oh, hello.",
+          "targetText": "М? О, привет."
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'm just here to pay my respects to the fallen.",
+          "targetText": "Я здесь, чтобы почтить память павших."
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Did you know that you can revive fallen friends?",
+          "targetText": "Знаешь, что павших друзей можно воскресить?"
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If their souls are exposed after death, you can interact with it to revive them.",
+          "targetText": "Если после гибели видна душа, можно взаимодействовать с ней и воскресить друга."
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Reviving is a pretty lengthy process, and you can't move without interrupting it.",
+          "targetText": "Воскрешение занимает время. Движение его прерывает."
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4178,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If you got a Soul Pearl, you can instantly revive your friends without much hassle.",
+          "targetText": "Жемчужина души позволяет воскресить друга мгновенно."
+        }
+      ]
+    },
+    {
+      "file": "level8",
+      "pathId": 4341,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "level8",
+            4341,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "level8",
+            4341,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "pathId": 104733,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            104733,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            104733,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "file": "resources.assets",
+      "pathId": 108037,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            108037,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Where to?",
+          "targetText": "Куда отправимся?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            108037,
+            [
+              "_localDialogBranch",
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    }
+  ]
+}

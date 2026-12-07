@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"멀리"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"탭 메뉴"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"취소"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"이름표 설정"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"확인 / 점프"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"점프"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"공격(길게 누르기)\nUI 선택 +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"스킬 구성 전환\n스킬 슬롯"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"매우 가까이"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"가까이"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"멀리"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"매우 멀리"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"카메라 초기화"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"켜기 / 끄기"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"빠른 슬롯 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"퀘스트 탭"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"화면 설정"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"게임 내 UI 설정"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"카메라 Y 위치"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"게임 중 연결 종료 단축키(Ctrl + F12) 유지"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"미니맵 숨기기"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"오디오 설정"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"화면 모드"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"막기"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"화면 해상도"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Keep the exact stock numeric default for the horizontal camera position counter."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Keep the exact stock numeric default for the field-of-view counter."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"아날로그 스틱 감지"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"카메라 축소\n아이템 빠른 슬롯"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","level0",2380,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"오디오"}
+{"id":["asset","level0",2384,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","level0",2394,["m_Text"]],"target":"스킬 포인트 알림 패널 숨기기"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"텍스처 필터링"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"스킬 슬롯 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"대시"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Keep the exact stock numeric default for the camera smoothing counter."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"입력 설정"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"채팅창 설정"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"스킬 슬롯 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"막기(길게 누르기)\nUI 선택 -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"끄기"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"2배 멀티샘플링"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"4배 멀티샘플링"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"8배 멀티샘플링"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"스킬 슬롯 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"옆걸음 키 길게 누르기"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"핑 표시 숨기기 <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"입력 유형"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Keep the exact stock numeric default for the vertical camera position counter."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"상호작용\n스킬 슬롯"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"이동\n무기 넣기(누르기)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"후처리"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"카메라 감도"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"비트크러시 셰이더 사용"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"마법 부여 발광 효과 끄기"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"초기화"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","level0",2531,["m_Text"]],"target":"초기화"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"귀환\n아이템 빠른 슬롯"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"마우스 및 키보드"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"대상 고정"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"카메라 움직임 완화"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"능력치 탭"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"능력치 포인트 알림 패널 숨기기"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"빠른 슬롯 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"카메라 조작"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"빠른 슬롯 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"적용"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"음악 음량"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"음악 음소거"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"초기화"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"커서 모양"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"비등방성 필터링"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"채팅 글자 서서히 숨기기"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"아래"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"스킬 / 아이템 슬롯 선택(길게 누르기)\nUI 탐색"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"호스트 콘솔"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","level0",2633,["m_Text"]],"target":"키 지정"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"게임 알림 글자 서서히 숨기기"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"텍스처 품질"}

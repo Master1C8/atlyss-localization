@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Портал зрачи злом силом! Није налик ниједном порталу који знаш."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Куда те води судбина?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Одустани"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Куда те води судбина?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Одустани"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Поздрав, залутала душо."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Много тога на овом свету тек треба видети, али засад се до тога не може доћи."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Док се чувари не пронађу, донеси ми Обвезницу искуства и наградићу те."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиђења."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Имаш ли Обвезницу искуства? Ако је имаш, могу ти отворити нов пут..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиђења."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Нека ти Небески кит донесе срећу..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Не могу да прихватим ову понуду."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Па-а-ази...! Шта то имамо овде...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Још неко из неког другог света?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Ма немој! Е, то ми се свиђа!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ја сам Рука, прва лига у рударству!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"И мене је, као и тебе, пут довео из друге земље, ДАЛЕКО одавде. Ал’ ево! Сад знам шта је шта и могу да покажем шта умем!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"А да покажеш мало руди ко је газда, а?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиђења."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Задаци за израду?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Има ли шта на продају?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Како се копа руда?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Здраво! Треба ли ти нешто од мене?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Баш ми је драго што те видим! Треба ли помоћ?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Сваки дан је добар за копање!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Еј, еј! Хоћемо ли нешто да правимо?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиђења."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Како се копа руда?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Задаци за израду?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Хајде да тргујемо!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Важи, ево списка, спискића!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хајде да тргујемо!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Па-а-ази, нигде ти крампови неће бити јефтинији него код мене!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Ако имаш полуге, можемо да направимо опрему!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Уу, може трампа!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиђења."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Задаци за израду?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"А! Па, стварно је просто као пасуљ!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Прво ти треба крамп. Можеш да га купиш код мене — дајем бољи попуст!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Кад набавиш крамп, нађи лежиште руде! Видећеш како се сија и светлуца."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Приђи том лежишту и употреби крамп! Онда ћеш да удараш све у шеснаест. Крамп је потрошни предмет, упамти!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Обрати пажњу и на ниво лежишта! Што ти је ниво рударства виши у односу на лежиште, добијаћеш мање искуства."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Копаћеш док из лежишта не извучеш сву руду. Без бриге, та се чудеса временом обнове!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...И то ти је то! Занимљиво? Без везе? Мени је супер!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Треба ли још нешто, а?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Задаци за израду?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Хајде да тргујемо!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Одлично! Хвала ти!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Добра трампа, прихватам!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Много, много хвала!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Ма јок, нећу то."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Направићемо ми то!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Можеш ти то!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Рачунај да је готово!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"Е тако! Баш лепо!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Е, здраво..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Хоћеш да тргујемо? (Надам се да имаш нешто за јело, умирем од глади...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Други пут."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задатака?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Може, хајде да тргујемо."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Е, здраво. Хоћеш да тргујемо?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задатака?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Хајде да тргујемо!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Добро, шта је на јеловнику?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задатака?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Заправо, можда имам нешто на уму."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хајде да тргујемо."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Хм, хвала ти пуно!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Добра трампа."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Ммм, мхм."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Не могу то да узмем."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Не занима ме, жао ми је."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"У реду, срећно."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Много среће ти желим."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Сјајно..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Лепо, хвала."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Здраво! Хоћеш мало на пецање?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Зовем се Торта. Имам све што ти треба за пецање."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Кад год прикупиш рибу, донеси је мени па да тргујемо! Шта кажеш, а?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Хоћу да тргујем."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Леп дан за пецање, а?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Имаш ли штап за пецање?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Узми нешто да попијеш, па идемо на пецање!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"За пецање је сваки дан добар. Лошег нема."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Је л’ те вуче на пецање?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Хоћу да тргујем."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ево шта имам!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Дајем добар попуст на штапове за пецање!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Драго ми је! Све имам на лагеру."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Има ли шта добро у улову?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Видимо се."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Хвала на трговини!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Хвала ти!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"Договор је договор!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Лепо нам је било, нема шта."}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Жао ми је, то не примам."}

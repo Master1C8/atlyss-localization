@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} – zabito: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} – zabito: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} – zabito: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} – pokus o sdílení úkolu {quest} se nezdařil, protože ho už máš splněný.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} – pokus o sdílení úkolu {quest} se nezdařil, protože na něm už pracuješ.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} – pokus o sdílení úkolu {quest} se nezdařil, protože nesplňuješ požadavky.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} s tebou sdílí úkol {quest}.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Přepnout zobrazení karet\n[{stats}] Otevřít vlastnosti\n[{skills}] Otevřít dovednosti"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Přepnout zobrazení karet\n[Left Shoulder Button] Předchozí karta\n[Right Shoulder Button] Další karta"}
+{"id":"level-up-menu-tutorials/3","target":"Ve Svatyni teď můžeš od Angely, Sally nebo Enoka získat Knihu povolání."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Otevřít inventář\nPodržením tlačítka interakce budeš automaticky sbírat předměty v okolí."}
+{"id":"auto-pickup-tutorials/2","target":"Podržením [X] budeš automaticky sbírat předměty v okolí."}
+{"id":"crown-count/1","target":"{amount:n0} koruna"}
+{"id":"crown-count/2","target":"{amount:n0} koruny"}
+{"id":"crown-count/3","target":"{amount:n0} korun"}
+{"id":"lobby-result-count/1","target":"Nalezené místnosti: {count}"}
+{"id":"lobby-result-count/2","target":"Nalezené místnosti: {count}"}
+{"id":"colossus-branch-pools/1","target":"Přece si nenechá všechnu zábavu pro sebe!"}
+{"id":"colossus-branch-pools/2","target":"Zdá se, že potřebuje naši pomoc, bratře."}
+{"id":"colossus-branch-pools/3","target":"Je silný, co? Sami jsme ho vyrobili!"}
+{"id":"colossus-branch-pools/4","target":"Přišli jsme vám zkazit zábavu!"}
+{"id":"colossus-branch-pools/5","target":"Náš výtvor potřebuje trochu pomoct, bratře..."}
+{"id":"colossus-branch-pools/6","target":"Jak milé, nějací dobrodruzi bojují s naším výtvorem!"}
+{"id":"colossus-branch-pools/7","target":"Tak jste tu zas, co?"}
+{"id":"colossus-branch-pools/8","target":"Už jsou tu zase, bratře."}
+{"id":"colossus-branch-pools/9","target":"Myslíte si, že máte ještě šanci?"}
+{"id":"colossus-branch-pools/10","target":"Rádi vás zase potrápíme!"}
+{"id":"colossus-branch-pools/11","target":"Jak ubohé!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Doba obnovení: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Spotřeba many: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Spotřeba zdraví: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Spotřeba výdrže: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Doba sesílání: {seconds} s.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Okamžité seslání.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>podrž [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>podrž [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Vyžaduje štít.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Vyžaduje zbraň na blízko.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Vyžaduje těžkou zbraň na blízko.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Vyžaduje zbraň na dálku.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Vyžaduje těžkou zbraň na dálku.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Vyžaduje magickou zbraň.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Vyžaduje těžkou magickou zbraň.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (šance {chance} %)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>v intervalu {rate} s</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Trvá {duration} s</color>."}
+{"id":"steam-lobby-join-status/1","target":"Připojování..."}
+{"id":"steam-lobby-join-status/2","target":"Pokus o duchovní spojení..."}
+{"id":"steam-lobby-join-status/3","target":"Čekám na signál..."}
+{"id":"steam-lobby-join-status/4","target":"Napřed kážeme... nebo kešujeme?"}
+{"id":"steam-lobby-join-status/5","target":"Hledám cestu dovnitř..."}
+{"id":"steam-lobby-join-status/6","target":"Držím palce..."}
+{"id":"steam-lobby-join-status/7","target":"Jsem v očekávání..."}
+{"id":"steam-lobby-join-status/8","target":"Ještě vydržím..."}
+{"id":"steam-lobby-join-status/9","target":"Modlím se..."}
+{"id":"steam-lobby-join-status/10","target":"Vyčkávám..."}
+{"id":"steam-lobby-join-status/11","target":"Doufám..."}
+{"id":"steam-lobby-join-status/12","target":"Nějak to zvládám..."}
+{"id":"steam-lobby-join-status/13","target":" (Zruš pomocí CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (Zruš pomocí Back Button)"}
+{"id":"generated-network-notices/1","target":"Dveře jsou zamčené. Potřebuješ klíč od podzemí."}
+{"id":"generated-network-notices/2","target":"Cítíš, jak se ti vracejí všechny síly."}
+{"id":"generated-network-notices/3","target":"Máš na kontě vyřazení: {player}."}
+{"id":"generated-network-notices/4","target":"Do chatu družiny můžeš psát, jen když jsi v družině."}
+{"id":"generated-network-notices/5","target":"V této místnosti je zapnutý režim streamování."}
+{"id":"generated-network-notices/6","target":"Připojení: {player}."}
+{"id":"generated-network-notices/7","target":"Vypnutí serveru bylo zrušeno."}
+{"id":"generated-network-notices/8","target":"Zákaz vstupu na server: {player}."}
+{"id":"generated-network-notices/9","target":"Vykázání ze serveru: {player}."}
+{"id":"generated-network-notices/10","target":"Server se brzy vypne (nastavený čas: {count})."}
+{"id":"generated-network-notices/11","target":"Vypnutí serveru za {seconds} s..."}
+{"id":"generated-network-notices/12","target":"Vypnutí serveru za {seconds} s..."}
+{"id":"generated-network-notices/13","target":"Odpojení ze serveru: {player}."}
+{"id":"generated-network-notices/14","target":"Spojení s osobou, které byla odeslána pozvánka, se přerušilo."}
+{"id":"generated-network-notices/15","target":"{player} – tvá pozvánka byla odmítnuta."}
+{"id":"generated-network-notices/16","target":"Cítíš účinky odpočinku..."}
+{"id":"generated-network-notices/17","target":"Účinek odpočinku vyprchal."}
+{"id":"generated-network-notices/18","target":"Hráče se nepodařilo najít."}
+{"id":"generated-network-notices/19","target":"{player} už je v družině."}
+{"id":"generated-network-notices/20","target":"{player} teď nemá čas."}
+{"id":"generated-network-notices/21","target":"{player} teď nemá čas."}
+{"id":"generated-network-notices/22","target":"Odesílám pozvánku pro {player}..."}
+{"id":"generated-network-notices/23","target":"Předáváš vedení družiny: {player}."}
+{"id":"generated-network-notices/24","target":"Teď vedeš družinu."}
+{"id":"generated-network-notices/25","target":"{player} se tě pokouší oživit."}
+{"id":"generated-network-notices/26","target":"Vzhled helmy se rozplyne."}
+{"id":"generated-network-notices/27","target":"Vzhled hrudní zbroje se rozplyne."}
+{"id":"generated-network-notices/28","target":"Vzhled kalhot se rozplyne."}
+{"id":"generated-network-notices/29","target":"Vzhled pláště se rozplyne."}
+{"id":"generated-network-notices/30","target":"Vzhled štítu se rozplyne."}
+{"id":"generated-network-notices/31","target":"Dveře jsou zamčené. Potřebuješ klíč od podzemí."}
+{"id":"generated-network-notices/32","target":"Sebráno: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Chybí potřebné množství: {cost}."}
+{"id":"generated-network-notices/34","target":"Zakoupeno: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Předmět {item} zmizí."}
+{"id":"generated-network-notices/36","target":"Odhozeno: {amount} × {currency}."}
+{"id":"generated-network-notices/37","target":"Prodáno: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Odhozeno: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Získané body vlastností. (+{count})"}
+{"id":"generated-network-notices/40","target":"Získané zkušenosti. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} dosahuje úrovně {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Máš úroveň {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Získané body vlastností. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} dosahuje úrovně {level} v profesi {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Úroveň profese {profession} stoupla na {level}!</color>"}
+{"id":"generated-network-notices/46","target":"Zkušenosti v profesi {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"Nové povolání pro {player}: {class}!"}
+{"id":"generated-network-notices/48","target":"Postup na nové specializované povolání pro {player}: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Tvé nové povolání: {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Tvé nové specializované povolání: {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"[{modifier}] {item}"}
+{"id":"gear-modifier-display/2","target":"[{modifier}] {item}"}
+{"id":"gear-modifier-display/3","target":"Aktuální očarování: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Získáváš očarování: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Osvojená dovednost: {skill}"}
+{"id":"vanity-cost/1","target":"Nedostatečné množství: {item}"}
+{"id":"creep-nameplate/1","target":"[{modifier}] {creep}"}

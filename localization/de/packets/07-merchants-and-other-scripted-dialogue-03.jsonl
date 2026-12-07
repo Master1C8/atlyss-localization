@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm? Oh, hallo. Was gibt's?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ich bin Vivian, Angelas Schülerin."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ich hab mich aufs Verzaubern von Waffen und Rüstungen spezialisiert."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Wenn du ein bisschen Geld hast, kann ich dir wahrscheinlich helfen. Frag einfach nett."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Alsooo ... was soll's sein? Willst du meine Dienste in Anspruch nehmen?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Vielleicht später."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Aber klar!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm, ja?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ja? Was gibt's?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ähm, soll ich dir was verzaubern?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hey! Erschreck mich nicht so. Mann."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Schon gut."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Es geht um was anderes..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Verzaubere meine Sachen!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Gut. Hoffentlich hast du genug Geld."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Meine Dienste sind nicht billig. Überleg's dir gut."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hm? Ach ja, das geht."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Hoffentlich hast du was Neues zum Verzaubern..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Ooookay, legen wir los."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Bis dann!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Ähm, ja?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Bitte keine dummen Fragen..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Geht's ums Verzaubern?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Okay, ich höre."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Schon gut."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Du bist süß!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Schülerin?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Verzaubern?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Waffenskalierung?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Okay, Verzaubern geht so."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Du gibst mir ein Stück Ausrüstung. Eine Waffe oder ein Rüstungsteil ist in Ordnung."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Je nach Ausrüstung kostet das Kronen. Für seltene Gegenstände brauchst du beim Verzaubern zusätzlich Tauschgegenstände."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Achte aber darauf, dass die Ausrüstung nicht als exotisch gilt. So was kann ich nicht verzaubern."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Verzaubern ist eine heikle Sache. Es ist fast unmöglich, sich gezielt eine Verzauberung auszusuchen."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Deshalb bekommst du jedes Mal eine zufällige Verzauberung."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Ich hoffe, du hast alles verstanden. Ich will dir das ungern noch mal erklären."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Danke, bis dann!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Ich möchte was verzaubern."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Uff, halt die Klappe..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Ja, das ist keine Frage."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Sicher? Wenn ich dir vors Gesicht trete, sagst du das vielleicht nicht mehr."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Weißt du, manches sollte man einfach für sich behalten."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Behalt's für dich, ja?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Ja, ich bin Angelas Schülerin. Ich gehöre zu den Mystikern und lerne bei ihr."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Ich hab mich aufs Verzaubern verlegt, statt weiter Angriffsmagie zu studieren."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Find ich entspannter. Es bringt auch ordentlich Geld, wenn's gut läuft."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Ich hab Respekt vor Angela. Ohne sie wär ich nicht hier. Du solltest sie auch respektieren."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Richtig. Wenn du eine Waffe, die du ausrüsten kannst, in den Verzauberungsplatz legst, kannst du ändern, mit welchem Attribut ihr Schaden skaliert."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Je nachdem, was du vorhast, brauchst du dafür bestimmte Steine."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Für Stärke brauchst du Steine der Macht."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Für Geschick brauchst du Steine der Wendigkeit."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Und für Geist brauchst du Fluxsteine. Kapiert? Jedenfalls..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Wenn die Waffe von Haus aus schon mit dem richtigen Attribut skaliert, kostet das keine Steine. Cool, oder?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Du kannst die Steine überall in der Welt finden oder im Handel kaufen."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Die Steine sind teuer, also knöpf ich dir dafür nichts extra ab. Also ... gern geschehen."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Wie oft wollen wir das noch machen?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Du kriegst, was du kriegst."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Sieht gar nicht so schlecht aus, schätze ich."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Tja, manchmal entscheiden die Würfel."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Hm, damit hab ich nicht gerechnet."}

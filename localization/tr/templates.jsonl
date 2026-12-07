@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Öldürülen {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Öldürülen {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Öldürülen {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender}, {quest} görevini seninle paylaşmayı denedi ama bu görevi zaten tamamladın.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender}, {quest} görevini seninle paylaşmayı denedi ama bu görev zaten sende.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender}, {quest} görevini seninle paylaşmayı denedi ama görevin şartlarını karşılamıyorsun.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender}, {quest} görevini seninle paylaştı.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Sekmeli menüleri aç/kapat\n[{stats}] Nitelik menüsü kısayolu\n[{skills}] Beceri menüsü kısayolu"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Sekmeli menüleri aç/kapat\n[Left Shoulder Button] Önceki menü sekmesi\n[Right Shoulder Button] Sonraki menü sekmesi"}
+{"id":"level-up-menu-tutorials/3","target":"Artık Sığınak’ta Angela, Sally veya Enok’tan bir Sınıf Kitabı alabilirsin."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Envanter menüsü kısayolu\nYakındaki eşyaları otomatik toplamak için etkileşim tuşunu basılı tutabilirsin."}
+{"id":"auto-pickup-tutorials/2","target":"Yakındaki eşyaları otomatik toplamak için [X] tuşunu basılı tutabilirsin."}
+{"id":"crown-count/1","target":"{amount:n0} Taç"}
+{"id":"crown-count/2","target":"{amount:n0} Taç"}
+{"id":"crown-count/3","target":"{amount:n0} Taç"}
+{"id":"lobby-result-count/1","target":"{count} lobi bulundu."}
+{"id":"lobby-result-count/2","target":"{count} lobi bulundu."}
+{"id":"colossus-branch-pools/1","target":"Eğlencenin hepsi ona kalmasın, değil mi?"}
+{"id":"colossus-branch-pools/2","target":"Görünüşe bakılırsa yardımımıza ihtiyacı var, kardeşim."}
+{"id":"colossus-branch-pools/3","target":"Güçlü, değil mi? Onu kendi ellerimizle yaptık!"}
+{"id":"colossus-branch-pools/4","target":"Eğlenceyi bozmaya geldik!"}
+{"id":"colossus-branch-pools/5","target":"Yapıtımızın biraz yardıma ihtiyacı var, kardeşim..."}
+{"id":"colossus-branch-pools/6","target":"Ne güzel, maceracılar yapıtımızla dövüşüyor!"}
+{"id":"colossus-branch-pools/7","target":"Yine mi geldiniz, ha?"}
+{"id":"colossus-branch-pools/8","target":"Yine geldiler, kardeşim."}
+{"id":"colossus-branch-pools/9","target":"Bir şansınız daha var mı sanıyorsunuz?"}
+{"id":"colossus-branch-pools/10","target":"Size bir kez daha acı çektirmekten memnun oluruz!"}
+{"id":"colossus-branch-pools/11","target":"Ne acınası!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Bekleme süresi: {seconds} sn.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>{mana} Mana harcar.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>{health} Can harcar.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>{stamina} Dayanıklılık harcar.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Kullanım süresi: {seconds} sn.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Anında kullanılır.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>Basılı tut: [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>Basılı tut: [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Kalkan gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Yakın dövüş silahı gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Ağır yakın dövüş silahı gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Menzilli silah gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Ağır menzilli silah gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Büyü silahı gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Ağır büyü silahı gerekir.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (%{chance} olasılık)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>{rate} saniyede bir</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>{duration} saniye sürer</color>."}
+{"id":"steam-lobby-join-status/1","target":"Bağlanıyor..."}
+{"id":"steam-lobby-join-status/2","target":"Manevi temas kurulmaya çalışılıyor..."}
+{"id":"steam-lobby-join-status/3","target":"Sinyal bekleniyor..."}
+{"id":"steam-lobby-join-status/4","target":"Vaaz veriliyor... yoksa önbelleğe mi alınıyor?"}
+{"id":"steam-lobby-join-status/5","target":"İçeri girmenin bir yolu aranıyor..."}
+{"id":"steam-lobby-join-status/6","target":"Şansımız yaver gider umarım..."}
+{"id":"steam-lobby-join-status/7","target":"Heyecanla bekleniyor..."}
+{"id":"steam-lobby-join-status/8","target":"Dayanılıyor..."}
+{"id":"steam-lobby-join-status/9","target":"Dua ediliyor..."}
+{"id":"steam-lobby-join-status/10","target":"Bekleniyor..."}
+{"id":"steam-lobby-join-status/11","target":"Umut ediliyor..."}
+{"id":"steam-lobby-join-status/12","target":"İdare ediliyor..."}
+{"id":"steam-lobby-join-status/13","target":" (İptal: CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (İptal: Back Button)"}
+{"id":"generated-network-notices/1","target":"Kapı kilitli. Zindan Anahtarı gerekiyor."}
+{"id":"generated-network-notices/2","target":"Kendini baştan aşağı yenilenmiş hissediyorsun."}
+{"id":"generated-network-notices/3","target":"{player} adlı oyuncuyu alt ettin."}
+{"id":"generated-network-notices/4","target":"Grup sohbetine mesaj göndermek için bir grupta olmalısın."}
+{"id":"generated-network-notices/5","target":"Bu lobide Yayın Modu açık."}
+{"id":"generated-network-notices/6","target":"{player} bağlandı."}
+{"id":"generated-network-notices/7","target":"Sunucuyu kapatma işlemi iptal edildi."}
+{"id":"generated-network-notices/8","target":"{player} artık sunucudan yasaklı."}
+{"id":"generated-network-notices/9","target":"{player} sunucudan atıldı."}
+{"id":"generated-network-notices/10","target":"Sunucu yakında kapanacak (Ayarlanan süre: {count})."}
+{"id":"generated-network-notices/11","target":"Sunucu {seconds} saniye içinde kapanacak..."}
+{"id":"generated-network-notices/12","target":"Sunucu {seconds} saniye içinde kapanacak..."}
+{"id":"generated-network-notices/13","target":"{player} adlı oyuncunun sunucuyla bağlantısı kesildi."}
+{"id":"generated-network-notices/14","target":"Davet edilen oyuncuyla bağlantı kesildi."}
+{"id":"generated-network-notices/15","target":"{player} davetini reddetti."}
+{"id":"generated-network-notices/16","target":"Kendini dinlenmiş hissediyorsun..."}
+{"id":"generated-network-notices/17","target":"Artık dinlenmiş durumda değilsin."}
+{"id":"generated-network-notices/18","target":"Oyuncu bulunamadı."}
+{"id":"generated-network-notices/19","target":"{player} zaten bir grupta."}
+{"id":"generated-network-notices/20","target":"{player} şu anda meşgul."}
+{"id":"generated-network-notices/21","target":"{player} şu anda meşgul."}
+{"id":"generated-network-notices/22","target":"{player} davet ediliyor..."}
+{"id":"generated-network-notices/23","target":"Grup liderliğini {player} adlı oyuncuya devrettin."}
+{"id":"generated-network-notices/24","target":"Artık grubun lideri sensin."}
+{"id":"generated-network-notices/25","target":"{player} seni diriltmeye çalışıyor."}
+{"id":"generated-network-notices/26","target":"Başlık yuvasındaki görünüm yok oldu."}
+{"id":"generated-network-notices/27","target":"Göğüslük yuvasındaki görünüm yok oldu."}
+{"id":"generated-network-notices/28","target":"Pantolon yuvasındaki görünüm yok oldu."}
+{"id":"generated-network-notices/29","target":"Pelerin yuvasındaki görünüm yok oldu."}
+{"id":"generated-network-notices/30","target":"Kalkan yuvasındaki görünüm yok oldu."}
+{"id":"generated-network-notices/31","target":"Kapı kilitli. Zindan Anahtarı gerekiyor."}
+{"id":"generated-network-notices/32","target":"Alındı: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Yetersiz: {cost}."}
+{"id":"generated-network-notices/34","target":"Satın alındı: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"{item} yok oldu."}
+{"id":"generated-network-notices/36","target":"Yere bırakıldı: {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Satıldı: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Yere bırakıldı: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Nitelik Puanı kazandın. (+{count})"}
+{"id":"generated-network-notices/40","target":"Deneyim kazandın. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player}, {level}. seviyeye ulaştı."}
+{"id":"generated-network-notices/42","target":"<color=yellow>{level}. seviyeye ulaştın!</color>"}
+{"id":"generated-network-notices/43","target":"Nitelik Puanı kazandın. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player}, {profession} mesleğinde {level}. seviyeye ulaştı."}
+{"id":"generated-network-notices/45","target":"<color=yellow>{profession} mesleğinde {level}. seviyeye ulaştın!</color>"}
+{"id":"generated-network-notices/46","target":"{profession} deneyimi kazandın. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} artık {class} sınıfında!"}
+{"id":"generated-network-notices/48","target":"{player}, {subclass} alt sınıfına geçti!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Artık {class} sınıfındasın!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>{subclass} alt sınıfına geçtin!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/2","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/3","target":"Mevcut efsun: {modifier}"}
+{"id":"gear-modifier-display/4","target":"{modifier} efsununu kazandın!"}
+{"id":"skill-scroll-learning/1","target":"Öğrenilen beceri: {skill}"}
+{"id":"vanity-cost/1","target":"Yetersiz: {item}"}
+{"id":"creep-nameplate/1","target":"{creep} ({modifier})"}

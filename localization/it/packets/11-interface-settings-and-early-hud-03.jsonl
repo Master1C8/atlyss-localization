@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Volume ambiente\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Schermo"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Sincronizzazione verticale"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Disattiva lo smembramento dei nemici"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Annulla / Scatta\nSlot abilità"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Disattiva indumenti intimi"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Rinfodera / Sfodera l’arma"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Mostra i contatori di ricarica negli slot azione"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Host) Consenti Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Richiamo"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Slot abilità 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Slot abilità 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Comandi"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Impostazioni del cursore"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Movimento"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Cursore hardware"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Slot abilità 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Media"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Bassa"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Molto bassa"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Nascondi contatore FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Movimento laterale mentre attacchi e ti muovi"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Volume voce\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilineare (uniforme)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Slot rapido 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Nome della sottozona"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Messaggi di gioco"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Abilità legata all’anima"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Finestra della chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Messaggio dell’evento"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Nome abilità"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Luminosità (varie)"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Stock initial target-range value."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Punto di raccolta (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Torna"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"In attesa di chi guida il gruppo..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock profession level placeholder, including its exact level notation."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Critico magico"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Modifica"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Coda"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Stock current/maximum experience counter sample."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Stock connected peer-count placeholder."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Obiettivo della missione:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Stock HUD level placeholder at this origin."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Luminosità"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral for the second slot indicator."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Parte inferiore"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Literal value separator adjacent to the active gauge."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Stock party-quest count in parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Danni / Statistiche base"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock Nature resistance counter placeholder."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Incanta oggetto"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Saturazione (varie)"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Lobby di ATLYSS"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Tonalità dei capelli"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Stock health-cost sample in this action slot."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Nome classe"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock example of the current player level."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Le lobby pubbliche sono visibili a chiunque voglia entrare."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Stock ammunition count in this action slot."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 unità di valuta"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Spegni il server (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Applica"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Livello richiesto"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral for the fifth slot indicator."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Stock health-cost placeholder for a separate action slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Stock ammunition-count placeholder for a separate action slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Nome classe"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock unmodified Vitality counter placeholder."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock magic-critical counter placeholder."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Nome abilità"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Annulla"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock maximum mana placeholder."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Applica"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Stock count for this party quest indicator."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Annulla"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Torna"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Luminosità"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock Holy resistance counter placeholder."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Stock mana-cost placeholder in this action slot."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Console dell’host"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Modifica"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock item count before runtime population."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Literal gauge separator at this separate origin."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Stock sample level for this separate HUD field."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock Vigore cost placeholder for this action slot."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Stock party quest count for this separate slot."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock maximum health value placeholder."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Tonalità dei capelli"}

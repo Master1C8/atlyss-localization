@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 95412, ["m_Text"]], "target": "ซื้อ"}
+{"id": ["asset", "resources.assets", 95433, ["m_Text"]], "target": "ช่องว่าง"}
+{"id": ["asset", "resources.assets", 95515, ["m_Text"]], "target": "หู"}
+{"id": ["asset", "resources.assets", 95520, ["m_Text"]], "target": "ย้อมสี"}
+{"id": ["asset", "resources.assets", 95527, ["m_Text"]], "target": "ล้างทั้งหมด"}
+{"id": ["asset", "resources.assets", 95530, ["m_Text"]], "target": "ชื่อเป้าหมาย"}
+{"id": ["asset", "resources.assets", 95540, ["m_Text"]], "target": "อื่น ๆ"}
+{"id": ["asset", "resources.assets", 95541, ["m_Text"]], "target": "ค้นหาชื่อห้อง..."}
+{"id": ["asset", "resources.assets", 95553, ["m_Text"]], "target": "Noth", "retention": "Approved lobby region name."}
+{"id": ["asset", "resources.assets", 95560, ["m_Text"]], "target": "ทรงผม"}
+{"id": ["asset", "resources.assets", 95579, ["m_Text"]], "target": "ปุ่ม"}
+{"id": ["asset", "resources.assets", 95632, ["m_Text"]], "target": "เชิญเข้าห้อง"}
+{"id": ["asset", "resources.assets", 95662, ["m_Text"]], "target": "2", "retention": "Initial item stack quantity."}
+{"id": ["asset", "resources.assets", 95697, ["m_Text"]], "target": "คำอธิบายสกิลเริ่มต้น"}
+{"id": ["asset", "resources.assets", 95732, ["m_Text"]], "target": "ความสว่างของลำตัว"}
+{"id": ["asset", "resources.assets", 95747, ["m_Text"]], "target": "เปิดห้อง"}
+{"id": ["asset", "resources.assets", 95797, ["m_Text"]], "target": "2.5", "retention": "Initial action slot cooldown value."}
+{"id": ["asset", "resources.assets", 95810, ["m_Text"]], "target": "แสดง / ซ่อน"}
+{"id": ["asset", "resources.assets", 95817, ["m_Text"]], "target": "สี"}
+{"id": ["asset", "resources.assets", 95822, ["m_Text"]], "target": "ค่าสถานะ"}
+{"id": ["asset", "resources.assets", 95830, ["m_Text"]], "target": "เลื่อนระหว่างแผง"}
+{"id": ["asset", "resources.assets", 95833, ["m_Text"]], "target": "แชร์เควสต์"}
+{"id": ["asset", "resources.assets", 95839, ["m_Text"]], "target": "ไอเทมแลกเปลี่ยน x00"}
+{"id": ["asset", "resources.assets", 95847, ["m_Text"]], "target": "ปุ่ม"}
+{"id": ["asset", "resources.assets", 95864, ["m_Text"]], "target": "ใช้หินกระแสเวท (x00)"}
+{"id": ["asset", "resources.assets", 95876, ["m_Text"]], "target": "2", "retention": "Initial target defense value."}
+{"id": ["asset", "resources.assets", 95919, ["m_Text"]], "target": "ความคืบหน้าเควสต์: 0/5"}
+{"id": ["asset", "resources.assets", 95941, ["m_Text"]], "target": "ผู้เล่นคนเดียว"}
+{"id": ["asset", "resources.assets", 95956, ["m_Text"]], "target": "ปรับลำตัวแบบสมมาตร"}
+{"id": ["asset", "resources.assets", 95967, ["m_Text"]], "target": "+0000", "retention": "Initial water resistance modifier with stock sign."}
+{"id": ["asset", "resources.assets", 95969, ["m_Text"]], "target": "รายการเลือกเควสต์"}
+{"id": ["asset", "resources.assets", 95999, ["m_Text"]], "target": "อุปกรณ์"}
+{"id": ["asset", "resources.assets", 96004, ["m_Text"]], "target": "?ms", "retention": "Stock unknown ping value with latency unit."}
+{"id": ["asset", "resources.assets", 96023, ["m_Text"]], "target": "2", "retention": "Initial item stack quantity in this copy."}
+{"id": ["asset", "resources.assets", 96024, ["m_Text"]], "target": "2", "retention": "Initial item stack quantity in this separate copy."}
+{"id": ["asset", "resources.assets", 96058, ["m_Text"]], "target": "แต้ม"}
+{"id": ["asset", "resources.assets", 96067, ["m_Text"]], "target": "ความคล่องมือ"}
+{"id": ["asset", "resources.assets", 96090, ["m_Text"]], "target": "คุณลักษณะ"}
+{"id": ["asset", "resources.assets", 96097, ["m_Text"]], "target": "สี"}
+{"id": ["asset", "resources.assets", 96108, ["m_Text"]], "target": "0/48", "retention": "Initial consumable count and capacity."}
+{"id": ["asset", "resources.assets", 96113, ["m_Text"]], "target": "ปุ่ม"}
+{"id": ["asset", "resources.assets", 96127, ["m_Text"]], "target": "พลังโจมตีสายคล่องมือ"}
+{"id": ["asset", "resources.assets", 96156, ["m_Text"]], "target": "ชื่อ"}
+{"id": ["asset", "resources.assets", 96171, ["m_Text"]], "target": "พลังชีวิตสูงสุด"}
+{"id": ["asset", "resources.assets", 96215, ["m_Text"]], "target": "สุ่มสินค้าใหม่"}
+{"id": ["asset", "resources.assets", 96234, ["m_Text"]], "target": "Q", "retention": "Default keyboard key for quick weapon swap."}
+{"id": ["asset", "resources.assets", 96247, ["m_Text"]], "target": "- ขายไอเทม -"}
+{"id": ["asset", "resources.assets", 96248, ["m_Text"]], "target": "ใช้"}
+{"id": ["asset", "resources.assets", 96262, ["m_Text"]], "target": "ผู้เชื่อมต่อ"}
+{"id": ["asset", "resources.assets", 96264, ["m_Text"]], "target": "บันทึกแล้วออกจากเกมไหม?"}
+{"id": ["asset", "resources.assets", 96283, ["m_Text"]], "target": "ความอิ่มสีผม"}
+{"id": ["asset", "resources.assets", 96294, ["m_Text"]], "target": "ความอิ่มสีลำตัว"}
+{"id": ["asset", "resources.assets", 96299, ["m_Text"]], "target": "กรอกชื่อเล่น..."}
+{"id": ["asset", "resources.assets", 96314, ["m_Text"]], "target": "การหลบหลีก"}
+{"id": ["asset", "resources.assets", 96332, ["m_Text"]], "target": "ลำตัว"}
+{"id": ["asset", "resources.assets", 96359, ["m_Text"]], "target": "ประเภทห้อง"}
+{"id": ["asset", "resources.assets", 96388, ["m_Text"]], "target": "หน้าท้อง"}
+{"id": ["asset", "resources.assets", 96390, ["m_Text"]], "target": "ต้านทานธรรมชาติ"}
+{"id": ["asset", "resources.assets", 96431, ["m_Text"]], "target": "ชื่อเล่น"}
+{"id": ["asset", "resources.assets", 96433, ["m_Text"]], "target": "ความสว่างของลำตัว"}
+{"id": ["asset", "resources.assets", 96441, ["m_Text"]], "target": "ความทรหด"}
+{"id": ["asset", "resources.assets", 96480, ["m_Text"]], "target": "ชื่อเล่น"}
+{"id": ["asset", "resources.assets", 96492, ["m_Text"]], "target": "ขาย"}
+{"id": ["asset", "resources.assets", 96561, ["m_Text"]], "target": "ชื่อเซิร์ฟเวอร์"}
+{"id": ["asset", "resources.assets", 96573, ["m_Text"]], "target": "ความอิ่มสีลำตัว"}
+{"id": ["asset", "resources.assets", 96601, ["m_Text"]], "target": "ผู้เล่นคนเดียว"}
+{"id": ["asset", "resources.assets", 96608, ["m_Text"]], "target": "ปรับลำตัวแบบสมมาตร"}
+{"id": ["asset", "resources.assets", 96655, ["m_Text"]], "target": "ทรงผม"}
+{"id": ["asset", "resources.assets", 96717, ["m_Text"]], "target": "กรอกข้อความ..."}
+{"id": ["asset", "resources.assets", 96723, ["m_Text"]], "target": "เผ่าของตัวละคร"}
+{"id": ["asset", "resources.assets", 96731, ["m_Text"]], "target": "อื่น ๆ"}
+{"id": ["asset", "resources.assets", 96752, ["m_Text"]], "target": "999", "retention": "Initial current health value."}
+{"id": ["asset", "resources.assets", 96770, ["m_Text"]], "target": "ตัวนับคูลดาวน์"}
+{"id": ["asset", "resources.assets", 96776, ["m_Text"]], "target": "ยืนยัน"}
+{"id": ["asset", "resources.assets", 96793, ["m_Text"]], "target": "แสดง / ซ่อน"}
+{"id": ["asset", "resources.assets", 96846, ["m_Text"]], "target": "แชร์เควสต์"}
+{"id": ["asset", "resources.assets", 96875, ["m_Text"]], "target": "คอนทราสต์"}
+{"id": ["asset", "resources.assets", 96902, ["m_Text"]], "target": "เชิญเข้าห้อง"}
+{"id": ["asset", "resources.assets", 96933, ["m_Text"]], "target": "2", "retention": "Initial item stack quantity on the last panel."}
+{"id": ["asset", "resources.assets", 96951, ["m_Text"]], "target": "ความอิ่มสีลำตัว"}
+{"id": ["asset", "resources.assets", 96955, ["m_Text"]], "target": "[ระดับความหายาก]"}
+{"id": ["asset", "resources.assets", 96957, ["m_Text"]], "target": "ปาก"}
+{"id": ["asset", "resources.assets", 96987, ["m_Text"]], "target": "หน้าท้อง"}
+{"id": ["asset", "resources.assets", 96989, ["m_Text"]], "target": "VI", "retention": "Roman numeral marking the sixth option."}
+{"id": ["asset", "resources.assets", 97013, ["m_Text"]], "target": "อื่น ๆ"}
+{"id": ["asset", "resources.assets", 97036, ["m_Text"]], "target": "ตา"}
+{"id": ["asset", "resources.assets", 97038, ["m_Text"]], "target": "แต้ม"}
+{"id": ["asset", "resources.assets", 97042, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ใกล้เคียง"}
+{"id": ["asset", "resources.assets", 97042, ["m_Options", "m_Options", 2, "m_Text"]], "target": "ทั่วโลก"}
+{"id": ["asset", "resources.assets", 97065, ["m_Text"]], "target": "ค้นหาห้อง"}
+{"id": ["asset", "resources.assets", 97069, ["m_Text"]], "target": "ใกล้เคียง"}
+{"id": ["asset", "resources.assets", 97089, ["m_Text"]], "target": "#พื้นที่"}
+{"id": ["asset", "resources.assets", 97094, ["m_text"]], "target": "(ผู้ค้า)"}
+{"id": ["asset", "resources.assets", 97108, ["m_Text"]], "target": "x999", "retention": "Initial illusion stone count with stock prefix."}
+{"id": ["asset", "resources.assets", 97117, ["m_Text"]], "target": "ชื่อพื้นที่บนแผนที่"}

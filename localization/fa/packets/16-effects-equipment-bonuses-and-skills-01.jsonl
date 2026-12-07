@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>حمله‌های شارژی و پرشیِ سلاح‌های وابسته به چالاکی را باز می‌کند و بهبود می‌دهد.</color>\n\nبرای حملهٔ شارژی، $CHARGEATKINPUT.\n\nهمچنین آسیب سلاح‌های وابسته به چالاکی را <color=yellow>40%</color> بالا می‌برد."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>حملهٔ شارژی را برای سلاح‌های وابسته به ذهن باز می‌کند.</color>\n\nبرای حملهٔ شارژی، $CHARGEATKINPUT.\n\nهمچنین آسیب سلاح‌های وابسته به ذهن را <color=yellow>40%</color> بالا می‌برد."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>حمله‌های شارژی و پرشیِ سلاح‌های وابسته به قدرت را باز می‌کند و بهبود می‌دهد.</color>\n\nبرای حملهٔ شارژی، $CHARGEATKINPUT.\n\nهمچنین آسیب سلاح‌های وابسته به قدرت را <color=yellow>40%</color> بالا می‌برد."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"به هدف‌های نزدیکِ روبه‌روی اجراکننده تا چهار بار ضربه می‌زند و هر بار $DMG آسیب می‌رساند. نمی‌توان از آن جاخالی داد."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"هدف‌های اطراف را تحریک می‌کند، تهدید را برایشان به حداکثر می‌رساند و دفاعشان را کم می‌کند."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"چند پرتابه را به‌صورت پراکنده شلیک می‌کند و \nدو بار $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"تیری متمرکز و رخنه‌کننده می‌زند که از هدف‌ها می‌گذرد و $DMG آسیب می‌رساند. نمی‌توان از آن جاخالی داد."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"سه پرتابهٔ آتشین همزمان پرتاب می‌کند که $DMG آسیب آتش می‌رسانند. دو تای اول به جلو می‌روند و سومی دور اجراکننده می‌چرخد."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"چندین سوزن یخی پرتاب می‌کند که هرکدام $DMG آسیب آب می‌رسانند. اثری جادویی ایجاد می‌کند که هدف‌ها را کند می‌کند."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"از سطح زمین یک ردیف نه‌تایی تیغهٔ سنگی بالا می‌آورد که هرکدام $DMG آسیب زمین می‌رسانند. ضربه ممکن است خون‌ریزی ایجاد کند."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"سه ستون آبِ به‌شدت سرد روبه‌روی اجراکننده برپا می‌کند که هرکدام $DMG آسیب آب می‌رسانند."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"نقش جادویی باد را به جلوی اجراکننده می‌فرستد و هدف‌هایی را که به آن می‌خورند به‌شدت پس می‌راند. $DMG آسیب طبیعت می‌رساند."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"تخته‌سنگ عظیمی فرا می‌خواند و به زمین می‌کوبد تا هدف‌ها را پس براند. $DMG آسیب زمین می‌رساند."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"فوراً $DMG از سلامتی اجراکننده و هم‌پیمانان نزدیک را بازیابی می‌کند."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"به بهای سلامتیِ اجراکننده، <color=yellow>50</color> مانا به او برمی‌گرداند."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"تمام بنیهٔ اجراکننده را فوراً به بهای مانا بازمی‌گرداند."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"پس‌رانش شدیدِ حمله‌های ورودی را عملاً خنثی می‌کند، به‌شرط اینکه سطح حمله پایین‌تر از سطح جنگجو یا حداکثر دو سطح بالاتر باشد. <color=yellow>شامل تله‌ها و موانع خطرناک نمی‌شود.</color>\n\nهزینهٔ بنیهٔ دفاع در برابر حمله را <color=yellow>50%</color> کاهش می‌دهد.\n\nهمچنین در دفاع موفق با احتمال <color=yellow>45%</color> بنیه‌ای خرج نمی‌شود."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"جنگجو جهشی می‌زند و ضربه‌ای سنگین به هدف‌های نزدیک می‌کوبد. هر هدف $DMG آسیب می‌بیند. \n\nبرای شارژ، $DASHINPUT را نگه دارید و بعد از شارژ کامل رها کنید. <color=yellow>هنگام دفاع، حمله یا اجرای مهارت دیگر نمی‌توان شارژ کرد.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"جنگجو می‌تواند پس از دفع موفق ضربه، آسیب تن‌به‌تن را به هدف برگرداند.\n\nهمچنین فرصت دفع ضربه و مدت تلوتلو خوردن هدف بر اثر دفع را <color=yellow>40%</color> افزایش می‌دهد."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"به هدف‌های نزدیک $DMG آسیب می‌رساند و سپس آن‌ها را دچار خون‌ریزی می‌کند."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"جنگجو سلاحش را مثل بومرنگ پرتاب می‌کند و در برخورد با هدف‌ها پیوسته $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"ضربه‌ای مرگبار به هدف‌های نزدیک می‌زند و $DMG آسیب می‌رساند. هدف‌های غیرنخبه با سلامتی <color=yellow>30% یا کمتر</color> فوراً کشته می‌شوند. \n\nهمچنین <color=yellow>15%</color> از آسیب به سلامتی جنگجو برمی‌گردد."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"جنگجو و هم‌پیمانان نزدیکش را به خشم می‌آورد و <color=lime>همهٔ شاخص‌های توانشان را موقتاً بالا می‌برد.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"به هدف‌های نزدیک $DMG آسیب می‌رساند و آن‌ها را گیج می‌کند."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"با کوبیدن بر زمین موج ضربه‌ای می‌فرستد که به هدف‌ها $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"پا بر زمین می‌کوبد و به هدف‌های نزدیک $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"به شوالیهٔ مقدس ظرافت و آهنگ ذهن می‌بخشد و توان و دفاع جادویی او را افزایش می‌دهد، به میزان <color=yellow>35 واحد.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"چشمه‌ای مقدس زیر پای شوالیهٔ مقدس پدید می‌آورد که در طول زمان به دشمنان نزدیک $DMG آسیب می‌رساند و به همان میزان اجراکننده و هم‌پیمانان نزدیک را درمان می‌کند. تهدید زیادی ایجاد می‌کند."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"مهری مقدس به شوالیهٔ مقدس می‌دهد تا حملهٔ تن‌به‌تن بعدی به هدف‌های نزدیک $DMG آسیب بیشتر برساند."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"توان جابه‌جایی فوری از نقطه‌ای به نقطهٔ دیگر را باز می‌کند. برای چشم‌برهم‌زدن، $DASHINPUT را سریع دو بار بزنید."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"سرعت بازیابی مانا را <color=yellow>36%</color> و حداکثر مانا را <color=yellow>100</color> واحد بالا می‌برد."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"منبعی از جادوی انفجاری پدید می‌آورد که به هدف‌های گرفتار $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"پرتابه‌ای جادویی می‌فرستد که با برخورد منفجر می‌شود و تا چهار ضربه می‌زند. هر ضربه $DMG آسیب سنگین می‌رساند."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"چنگالی جادویی و کوتاه‌برد فرامی‌خواند که دو بار هدف‌ها را می‌خراشد و هر بار $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"نیزه‌ای جادویی، کوتاه و رخنه‌کننده می‌فرستد که $DMG آسیب می‌رساند. هدف‌های نزدیک را در بند می‌اندازد."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"به اجراکننده و هم‌پیمانان نزدیک برکتی رازآمیز می‌بخشد."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"حلقه‌ای از انرژی جادویی دور اجراکننده می‌پراکند که $DMG آسیب می‌رساند و هدف‌های برخوردکرده را پس می‌راند."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"سپری جادویی دور اجراکننده پدید می‌آورد که آسیب را جذب می‌کند."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"$DMG از سلامتی اجراکننده و هدف‌های خودیِ نزدیک را بازیابی می‌کند."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"ابری انفجاری از جادوی سایه فرامی‌خواند که $DMG آسیب سایه می‌رساند. هدف‌هایی را که به آن برخورد کنند کور می‌کند و دقت ضربه‌شان را پایین می‌آورد."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"ترس به دل هدف‌های غیرنخبهٔ نزدیک در محدوده می‌اندازد تا مدتی کوتاه بی‌هدف پراکنده شوند."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"به اجراکننده و هم‌پیمانان نزدیک برکتی می‌دهد که اجرای مهارت و آماده شدن دوبارهٔ آن را سریع‌تر می‌کند."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"برای مدتی توفانی از خرده‌یخ را از آسمان جاری می‌کند. هدف‌های درون محدوده یخ می‌زنند و $DMG آسیب آب می‌بینند."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"مخروط پهنی از جادوی آتش فرامی‌خواند که $DMG آسیب آتش می‌رساند و سپس هر هدف آسیب‌دیده در محدوده را به آتش می‌کشد."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"نقشی فرامی‌خواند که گردابی از جادوی سایه پدید می‌آورد. به هدف‌های درون محدوده تا سه ضربهٔ $DMG آسیب سایه می‌زند."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"همدمی جادویی و تهاجمی احضار می‌کند که به دنبال جادوگر می‌رود و به هدف‌هایی که جادوگر به آن‌ها حمله می‌کند، در بازهٔ $DMG آسیب جادویی می‌زند. <color=yellow>\n\nتا زمانی که همدم جادویی در میدان حاضر است، حداکثر مانای اجراکننده به اندازهٔ هزینهٔ مانا کم می‌شود.</color> با اجرای دوبارهٔ مهارت می‌توان همدم را مرخص کرد."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"به اجراکننده و هم‌پیمانان نزدیک برکت می‌دهد و پاداش تجربه‌شان را 5% بالا می‌برد. مقاومت در برابر آسیب مقدس و پاداش درمانشان نیز بیشتر می‌شود."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"حصاری از نور دور اجراکننده و هم‌پیمانان اطراف می‌کشد که به مهاجمانشان ضربه می‌زند."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"پرتوی مقدس می‌فرستد که هم‌پیمانان را در مسیرش درمان می‌کند و به هدف‌های برخوردکرده پیوسته $DMG آسیب مقدس می‌رساند."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"اثرهای تضعیف‌کنندهٔ اجراکننده و هم‌پیمانان اطراف را می‌زداید."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"بمبی مقدس و زمان‌دار بر هدف‌های اطراف می‌گذارد که $DMG آسیب مقدس می‌رساند و مقاومتشان در برابر آسیب مقدس را کاهش می‌دهد."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"نقشی مقدس می‌فرستد که اجراکننده و هم‌پیمانان اطرافش را به اندازهٔ $DMG درمان می‌کند و به آن‌ها اثر درمان تدریجی می‌دهد."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"تمام هم‌پیمانان مردهٔ نزدیک را در محدوده‌ای وسیع با سلامتی کامل زنده می‌کند."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"روی اجراکننده و هم‌پیمانان نزدیک محافظی می‌گذارد که مقاومت در برابر سایه و دفاع جادویی‌شان را بالا می‌برد."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"توان <color=yellow>پرش سه‌گانه، پرش جهشی و جستن از زمین را باز می‌کند.</color>\n\nبرای پرش جهشی، $DASHINPUT را سریع دو بار بزنید و برای جستن نگهش دارید."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"پاداش <color=yellow>15%</color> به فرزی می‌دهد و سرعت حرکت اولیه و سرعت جهش را نیز بالا می‌برد."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"تله‌ای انفجاری می‌گذارد که با نزدیک شدن هدف‌ها فعال می‌شود و $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"دور اجراکننده تله می‌گذارد که به هدف‌های درون محدوده پیوسته $DMG آسیب می‌رساند."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"برکتی نیروزا و افزایندهٔ چالاکی به اجراکننده و هم‌پیمانان نزدیک می‌دهد."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"به هدف‌های نزدیک $DMG آسیب می‌رساند و مسمومشان می‌کند."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"مهی برمی‌انگیزد که اجراکننده را ناپدید می‌کند و تا مدت کوتاهی در زمان نامرئی بودن درمانش می‌کند."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"به هدف‌های نزدیک دستبرد می‌زند و $DMG آسیب می‌رساند. دشمنانی که ضربه بخورند گیج و غارت می‌شوند و پول می‌اندازند. دشمنی که پیش‌تر غارت شده دوباره پول نمی‌اندازد."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"پرتابه‌ای زهرآلود شلیک می‌کند که $DMG آسیب می‌رساند و هدف را مسموم می‌کند."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"پرتابه‌ای به هوا می‌زند و ترکش‌ها را در محدوده‌ای از زیر آن می‌باراند. \n\nبه هدف‌های درون محدوده پیوسته $DMG آسیب می‌رساند."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"برکت اجرای آزاد را می‌دهد. مهارت بعدی که مشمول اثر باشد، آنی و بدون مصرف مانا، سلامتی یا بنیه اجرا می‌شود. اقلام لازم همچنان مصرف می‌شوند. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"برکتی می‌دهد که احتمال ضربهٔ بحرانی حملهٔ بعدی را به 100% می‌رساند."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"برکتی برای افزایش سرعت حرکت می‌دهد و فرزی را هم بیشتر می‌کند."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"شما را به پناهگاه برمی‌گرداند و درگاهی می‌سازد تا به محل اجرای مهارت برگردید. <color=lime>فقط بیرون پناهگاه قابل اجرا است.</color>\n\nبرای بازگشت، $RECALLINPUT را بزنید."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"اثری شفابخش می‌دهد که سلامتی را به‌تدریج بازیابی می‌کند."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"هم‌پیمانی ازپادرآمده را زنده می‌کند."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"سنگی پرتاب می‌کند که $DMG آسیب می‌رساند و تهدید زیادی ایجاد می‌کند."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"پرتابه‌ای مکنده می‌فرستد که روی هدف زالوهای غریبی پدید می‌آورد. زالوها با آسیب زدن، اجراکننده را درمان می‌کنند."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"برکتی می‌دهد که در برابر پس‌رانش مصون می‌کند و حمله‌های ورودیِ قابل‌دفع را خودکار دفع می‌کند."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"فرزی"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"فرزی را $STAT_EVASION بالا می‌برد."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"تقویت"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"دفاع را $STAT_DEFENSE بالا می‌برد."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"بازیابی"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"$BASEPOWER سلامتی $RATE بازیابی می‌کند"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"خرد"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"دفاع جادویی را $STAT_MAGICDEFENSE بالا می‌برد."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"طلسم بلا"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"همهٔ شاخص‌های توان را $STAT_ATTACKPOWER کم می‌کند."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"سوختن"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب آتش $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"سرما"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"سرعت حرکت را $MOVSPEED کم می‌کند."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"شکنندگی"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"دفاع را $STAT_DEFENSE کم می‌کند."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"زخم شکافته"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER آسیب خون‌ریزی $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"زهر"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب طبیعت $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"فیزیکی"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"جادویی"}

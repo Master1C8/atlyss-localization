@@ -1,0 +1,96 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100663693, 175], "target": "Niv. {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663695, 189], "target": "MAX", "retention": "Keeps the compact maximum readout, also used in Dutch."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2388], "target": "Niet toegewezen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2509], "target": "LShift"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2520], "target": "RShift"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2531], "target": "LCtrl", "retention": "Localized key display keeps the standard left Ctrl abbreviation."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2542], "target": "RCtrl", "retention": "Localized key display keeps the standard right Ctrl abbreviation."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2553], "target": "Omhoog"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2564], "target": "Omlaag"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2575], "target": "Links"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2586], "target": "Rechts"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2784], "target": "Tilde", "retention": "Tilde is the Dutch name for this key."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2934], "target": "NumEnter"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2990], "target": "Select", "retention": "Preserves the label of the controller’s Select button."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 2998], "target": "Start", "retention": "Preserves the label of the controller’s Start button."}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 3006], "target": "L-stick indrukken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663927, 3014], "target": "R-stick indrukken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100664498, 96], "target": "Time-out bij de verbinding."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664504, 165], "target": "Jouw tijd is nog niet voorbij, kleintje..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664504, 423], "target": "Deze wereld is gebroken en heeft je hulp nodig."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664504, 665], "target": "Ik smeek je om je ziel en om je kracht..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664515, 37], "target": "Gebiedssessie "}
+{"id": ["managed", "Assembly-CSharp.dll", 100664515, 48], "target": " geladen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664528, 252], "target": " is leeg. Gebiedssessie wordt afgesloten."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664657, 126], "target": "Je hebt een kerkersleutel gekregen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664657, 141], "target": "Een kerkersleutel verdwijnt..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664741, 715], "target": "Personagebestand verwijderd..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664753, 324], "target": "Profielfout ("}
+{"id": ["managed", "Assembly-CSharp.dll", 100664753, 335], "target": "), reservebestand wordt geladen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664753, 382], "target": "Profielfout ("}
+{"id": ["managed", "Assembly-CSharp.dll", 100664753, 393], "target": "), geen reservebestand gevonden. Bestand verwijderd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664899, 66], "target": "Hier kun je grondstoffen verzamelen voor een beroep. Je hebt verbruiksgereedschap nodig. Dat kun je bij handelaren kopen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100664987, 450], "target": "Toestand gekregen: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100664989, 432], "target": "Toestand vernieuwd: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100664992, 184], "target": "Toestand verwijderd: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665153, 116], "target": "Afgestemd op het reisbaken van het Wereldportaal."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665153, 136], "target": "<color=yellow>Op reisbaken "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665153, 152], "target": " afgestemd!</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665211, 92], "target": "Geen vaardigheid toegewezen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665212, 18], "target": "Je kunt de vaardigheid hier niet verwijderen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665220, 1545], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665220, 1561], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665220, 1577], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665220, 2385], "target": "*", "retention": "Keeps the action slot’s stock asterisk marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665239, 239], "target": "\n<color=#a7fc00>Welkom bij ATLYSS (versie: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665243, 161], "target": "Traan gebruiken (x{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 535], "target": "Mis"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 562], "target": "     Gebroken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 618], "target": "   Geblokkeerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 674], "target": "Kritiek!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 711], "target": "Mis"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 755], "target": "Geabsorbeerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 782], "target": "Gepareerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 835], "target": "Immuun"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 859], "target": "   Geblokkeerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665262, 965], "target": "               +{0} XP"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665270, 82], "target": "FPS {0}\n", "retention": "Uses the standard FPS abbreviation, variable and final line break."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665270, 104], "target": "PING {0} ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665277, 24], "target": "{0} {1}", "retention": "Preserves both supplied values and their separator."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665281, 83], "target": "GEREED"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665282, 218], "target": "{0} {1} (niv. {2})</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665292, 70], "target": "XP {0} / {1} ({2}%)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665292, 233], "target": "MAX", "retention": "Keeps the compact maximum readout, also used in Dutch."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665297, 207], "target": "- {0}-zone -"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665310, 280], "target": "...", "retention": "Keeps the party entry's pending ellipsis marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665349, 106], "target": "Geen voorwerp toegewezen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665349, 131], "target": "Voorwerp op"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665397, 244], "target": "-", "retention": "Keeps the slot's empty dash marker."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665464, 708], "target": "Kerker betreden (LV {0}-{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665464, 799], "target": "Kerker betreden (LV {0}-{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665464, 890], "target": "Kerker betreden (LV {0}-{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 899], "target": "Omzetten naar Kracht (gratis)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 917], "target": "Omzetten naar Kracht (x{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 948], "target": "Omzetten naar Behendigheid (gratis)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 966], "target": "Omzetten naar Behendigheid (x{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 997], "target": "Stroomsteen toepassen (gratis)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1015], "target": "Omzetten naar Geest (x{0})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1313], "target": "Nieuwe betovering loten"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1359], "target": "Voorwerp betoveren"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1375], "target": "Dit voorwerp is nog niet betoverd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1426], "target": "Betoveren niet mogelijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1442], "target": "Dit voorwerp kan niet worden betoverd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1822], "target": "{0} {1}", "retention": "Preserves both supplied values and their separator."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 2060], "target": "{0}/{1} {2}", "retention": "Keeps current, required and item values in the stock count layout."}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 2234], "target": "Betoveren niet mogelijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 2441], "target": "Plaats een voorwerp om het te betoveren"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 155], "target": "Wapen omzetten niet mogelijk"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 278], "target": "Te weinig Machtsstenen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 294], "target": "Te weinig Lenigheidsstenen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 310], "target": "Te weinig Stroomstenen"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 351], "target": "Schade met je "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 367], "target": " hangt nu af van Kracht!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 394], "target": "Schade met je "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 410], "target": " hangt nu af van Behendigheid!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 437], "target": "Schade met je "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665479, 453], "target": " hangt nu af van Geest!"}

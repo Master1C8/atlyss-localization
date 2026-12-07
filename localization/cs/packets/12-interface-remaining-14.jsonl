@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Očarovatelka)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Portál světa"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Šířka"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Název rasy"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Obměna nabídky"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Množství"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Koupit předmět"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"KLÁVESA"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Odezva"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Odstín"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Výběr hráče"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Textura těla"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Hráči"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Strana ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"V místnosti je 0 hráčů"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Stock cooldown display sample."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Výběr úkolu"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Mysl"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Soubor s uloženou hrou"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 korun"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Vzácnost]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Jméno na Steamu"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Odměny:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Odstín doplňků"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Odstín"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 ZK"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Šířka hlavy"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Hrudník"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Stock displayed currency balance."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Síla útoku"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Množství"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Sytost"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Mag. krit. šance %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Tělo"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Paže"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Rozdělit"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Čeká se na družinu"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Použít Kámen moci (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Odstín doplňků"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Šířka"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Zadej zprávu serveru..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Stock cooldown display sample."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Odstín"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Úhyb"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Tvá postava zemřela."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Everlost","retention":"Official area name."}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 hráčů"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Říše místnosti"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Aktuální očarování: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"Official realm name."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Strana ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Odolnost vůči přírodě"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Úložiště předmětů"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Použít slzu (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Nerozdělené body"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Stock cooldown display sample."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Stock attribute point quantity."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Počítej s tím, že chování ostatních při veřejné hře po síti se může místnost od místnosti lišit.\n\nPři hostování můžeš podle potřeby připojené hráče vyhodit nebo jim zakázat přístup. V nabídce po stisku klávesy Esc otevři Konzoli hostitele a vyber ze seznamu někoho z připojených. Pod seznamem jsou tlačítka pro vyhození a zákaz přístupu. V Konzoli hostitele jsou ID připojení uvedena vedle jmen postav.\n\nOstatní hráče můžeš také ztlumit. Ve hře otevři kartu Hráči klávesou [O] (výchozí ovládání), vyber někoho ze seznamu a stiskni „Ztlumit“.\n\nDobře se bav!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Portál světa"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Odstín doplňků"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Vlastnosti"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Stock quantity indicator for Illusion Stones."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Stock cooldown display sample in seconds."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Official realm name."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Použít Kámen hbitosti (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Název obchodu"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Samotář)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Prodej barviv)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Smazat postavu"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Informace"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Přezdívka"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Množství"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Počáteční výbava"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Soubor s uloženou hrou"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Ovládání klávesnicí a myší"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 korun"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Kontrast doplňků"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Odměny:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Akční dovednost"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Odstín"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Podmínka použití spotřebního předmětu"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Zadej heslo..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Text dialogu"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Odezva"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Strana ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Sytost"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Síla"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"V místnosti je 0 hráčů"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Uvolnit duši"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Mag. krit. šance %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Možnosti"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Připojit se"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Název rasy"}

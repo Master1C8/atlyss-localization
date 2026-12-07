@@ -1,0 +1,97 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100666379, 64], "target": "Deze kleurstof is al aangebracht"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 18], "target": "Alleen te gebruiken in een veilige zone"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 113], "target": "Vereiste klasse - "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 163], "target": "Je hebt al een subklasse"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 32], "target": "Niveau te laag voor deze uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 123], "target": "Ongeschikte klasse voor deze uitrusting"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 93], "target": "Bezig"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 168], "target": "Vindplaats voor "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 184], "target": " vereist"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 222], "target": "Onder water"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 371], "target": "Vereist niv. {0} voor {1}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 441], "target": "Lege vindplaats"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666419, 14], "target": "Nog niet klaar"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 59], "target": "Vaardigheid al geleerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 147], "target": "Vaardigheid al geleerd"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 73], "target": "Gezondheid al vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 139], "target": "Mana al vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 205], "target": "Uithoudingsvermogen al vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 281], "target": "Gezondheid en mana al vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 333], "target": "Maximaal niveau al bereikt"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 448], "target": "Er is al een sterker effect actief"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 557], "target": "Geen vaardigheidspunten besteed"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 642], "target": "Geen eigenschapspunten besteed"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666452, 19], "target": "Gestopt met hosten van "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666454, 19], "target": "Verbinding verbroken."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666459, 20], "target": " wordt nu gehost!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 9], "target": "<color=yellow>Chatkanaal #Global uitgeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 22], "target": "<color=yellow>Chatkanaal #Global ingeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 9], "target": "<color=#B2EC5D>Chatkanaal #Party uitgeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 22], "target": "<color=#B2EC5D>Chatkanaal #Party ingeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 9], "target": "<color=#FF8A90>Chatkanaal #Zone uitgeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 22], "target": "<color=#FF8A90>Chatkanaal #Zone ingeschakeld.</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666481, 115], "target": "\n<color=#a7fc00>Welkom bij ATLYSS (versie: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 455], "target": "Algemene chat is uitgeschakeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 475], "target": "Groepschat is uitgeschakeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 495], "target": "Gebiedschat is uitgeschakeld."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 390], "target": "Voer tekst in... (/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 713], "target": "#Global-chat... (>/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 807], "target": "#Party-chat... (/g, >/p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 919], "target": "#Zone-chat... (/g, /p, >/z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 42], "target": "verbinding met ID {0} verbroken - geen versiesleutel verstuurd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 139], "target": "verbinding met ID {0} verbroken - verbannen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 326], "target": "verbinding met ID {0} verbroken - onjuist wachtwoord."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 27], "target": "' is geen geldige opdracht."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 38], "target": "Ongeldig argument."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 57], "target": "Opdrachten: \n/shutdown - sluit de server af. Voeg een getal toe om af te tellen. (bijv. /shutdown 5)\n/cancelsd - stopt het aftellen naar de afsluiting. Er moet een aftelling lopen.\n/starthost - start de server. De server moet afgesloten zijn.\n/kick - verwijdert een _gamepadIsDetected-client. Geef het verbindings-ID op. (bijv. /kick 2)\n/ban - werkt als /kick, maar blokkeert ook het adres van de client voor deze server. (bijv. /ban 2)\n/clearbanlist - wist de lijst met blokkades uit het hostprofiel.\n/clients - toont alle _gamepadIsDetected-clients op de server met hun verbindings-ID's.\n/maplist - toont alle geladen gebiedssessies op de server.\n/clear - wist het consolelogboek."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 122], "target": "De server wordt al afgesloten."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 172], "target": "De server wordt momenteel niet afgesloten."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 233], "target": "De server draait al."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 333], "target": "Er zijn geen _gamepadIsDetected-clients."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 414], "target": "Je kunt de host niet verwijderen!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 457], "target": "connectionID {0} bestaat niet."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 586], "target": "Er zijn geen _gamepadIsDetected-clients."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 667], "target": "Je kunt de host niet verbannen!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 710], "target": "connectionID {0} bestaat niet."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 798], "target": "Er staan geen verbannen clients op de lijst."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 851], "target": "Er zijn geen _gamepadIsDetected-clients."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 868], "target": "{0} _gamepadIsDetected-clients gevonden."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1029], "target": "Er zijn geen gebiedssessies geladen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1046], "target": "{0} gebiedssessies gevonden."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666594, 31], "target": "Lijst met blokkades gewist."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666595, 130], "target": "connectionID {0} verbannen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666596, 52], "target": "connectionID {0} verwijderd."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666606, 102], "target": "{0} [Patroon: {1}]"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 0], "target": "Verbinding maken"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 69], "target": "[connID: {0}] {1} {2}", "retention": "Retains the console identifier and the layout of connection details."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666618, 41], "target": "Je kunt de host niet verwijderen!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666619, 41], "target": "Je kunt de host niet verbannen!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 55], "target": "Wachtwoord: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 89], "target": "Geen wachtwoord"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 123], "target": "Vriendenlobby (op uitnodiging)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 151], "target": "Steamworks-lobby"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 169], "target": "Poort: {0} (TCP)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 211], "target": "Verbindingen: {0} / {1}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 13], "target": "Steam-lobby ("}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 29], "target": ") gestart..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 45], "target": "Typ '/help' voor een lijst met consoleopdrachten."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666628, 51], "target": "'<' en '>' zijn niet toegestaan in serverberichten."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 24], "target": "Lobby zonder naam"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 59], "target": "Spelers: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 116], "target": "Ping: {0} ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666640, 5], "target": "Lobby verborgen. Zoekresultaten vernieuwen..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666651, 26], "target": "Cache met verborgen lobby's gewist..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666652, 108], "target": "Verborgen lobby's: {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 27], "target": "Steam is nog niet gestart."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 45], "target": "Lobby hosten"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 93], "target": "Iedereen kan openbare lobby's zien en eraan meedoen."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 111], "target": "Je kunt meedoen aan vriendenlobby's met een uitnodiging of via je Steam-vriendenlijst."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 129], "target": "Je kunt alleen meedoen aan privélobby's met een uitnodiging van de host."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 30], "target": "Steam is nog niet gestart."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 285], "target": "Zoeken..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666665, 35], "target": "Voer het wachtwoord in"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 475], "target": "Lobby vol"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 585], "target": "Met wachtwoord"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 620], "target": "Meedoen (vriend)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 664], "target": "Andere versie"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 693], "target": "Ongeldig"}

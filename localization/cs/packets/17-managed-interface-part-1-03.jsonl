@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"Zkratka maxima na počítadle statistiky."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Síť ještě není připravená"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Zástupná pomlčka v seznamu hráčů pro první prázdný údaj."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Zástupná pomlčka v seznamu hráčů pro druhý prázdný údaj."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Zástupná pomlčka v seznamu hráčů pro třetí prázdný údaj."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"Počet hráčů: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Ztišení zrušeno: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Ztišeno: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Nevedeš družinu"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Hráče se nepodařilo najít"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Tento hráč už je v družině"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Nejsi v družině"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Nejsi v družině"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Nevedeš družinu"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Vyber hráče"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Hráče se nepodařilo najít"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Tento hráč není ve tvé družině"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Nejsi v družině"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Přenos ještě není znovu dostupný"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Obnovit seznam"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Ztišit hráče / zrušit ztišení"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Pozvat do družiny"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Předat vedení"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Přenést se za vedoucím družiny"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Opustit družinu"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Hostitel místnosti"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Odezva: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Zavedená zkratka režimu PvE u názvu říše."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Zavedená zkratka režimu PvP u názvu říše."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Společenská)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Zavedená zkratka režimu hraní rolí u názvu říše."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Nejsi v družině"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Přenos ještě není znovu dostupný"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Právě jsi v podzemí"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Nepodařilo se najít osobu v čele družiny"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Vedeš družinu"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Jste ve stejné instanci oblasti"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"U osoby v čele družiny ještě probíhá načítání"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Vyžaduje úvodní úkol"}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Numeric health counter on this action slot."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Initial magic critical hit readout."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Αριστερά"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Αριστερά"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Numeric maximum mana example."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Συνομιλία"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Φιλτράρισμα υφών"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Initial mind stat readout."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Θέση κάμερας στον άξονα X"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Θέση κάμερας στον άξονα X"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Parenthesized shared quest count on this party row."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Ένταση φωνής\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Numeric health counter on another action slot."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Χειριστήριο"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Χειριστήριο"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Απόκρυψη διεπαφής παιχνιδιού"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Απόκρυψη διεπαφής παιχνιδιού"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Εμφάνιση της σήμανσης [HOST] στον χαρακτήρα που φιλοξενεί το παιχνίδι"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Numeric current mana example."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Μηνύματα παιχνιδιού"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Numeric ammunition counter on this action slot."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Initial dexterity stat readout."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Initial range readout on this skill."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Μετεπεξεργασία"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Initial physical critical hit readout."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Numeric initialization value carried by the unnamed text field."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Initial defense stat readout."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Ευαισθησία κάμερας"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Διάλεξε επιλογή"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Διάλεξε επιλογή"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Initial magic defense stat readout."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Διάταξη χειριστηρίου"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Διάταξη χειριστηρίου"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Numeric stand-in for the attribute point notice count."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Numeric ammunition counter on another action slot."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Initial maximum mana readout in the stats panel."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Numeric nature resistance example."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Κλείδωμα στόχου"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"Παράθυρο"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Πλήρης οθόνη (χωρίς περίγραμμα)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Πλήρης οθόνη"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"Παράθυρο"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Πλήρης οθόνη (χωρίς περίγραμμα)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Πλήρης οθόνη"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Οπτικό πεδίο"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Οπτικό πεδίο"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"Καρτέλα στατιστικών"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Initial maximum stamina readout."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Εμφάνιση ετικέτας ονόματος του χαρακτήρα σου"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Άνοιγμα μενού Tab"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Άνοιγμα μενού Tab"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"Απόκρυψη εικονιδίων πάνω από NPC"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"Απόκρυψη εικονιδίων πάνω από NPC"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Numeric fire resistance example."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Numeric ammunition counter on a third action slot."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"Ενεργοποίηση δόνησης οθόνης"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"Ενεργοποίηση δόνησης οθόνης"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Παιχνίδι"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Παιχνίδι"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Numeric vertical camera position example."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Επιστροφή\nΓρήγορη θέση αντικειμένου"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Numeric stamina counter on this action slot."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Numeric mana counter on this action slot."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Απόκρυψη παρακολούθησης αποστολών"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Απόκρυψη παρακολούθησης αποστολών"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Επαναφορά συντομεύσεων"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Επαναφορά συντομεύσεων"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Όνομα κλάσης"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Numeric earth resistance example."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Initial movement speed stat readout."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Γρήγορες θέσεις αναλωσίμων"}

@@ -1,0 +1,95 @@
+{"id":["display-overlay","unassigned-class-name","level0",2251,["_emptyClassName"]],"target":"Novic"}
+{"id":["display-overlay","equipment-slot-name","level1",17588,["_equipSlot_tag"]],"target":"Kalhoty"}
+{"id":["display-overlay","equipment-slot-name","level1",19033,["_equipSlot_tag"]],"target":"Přilba"}
+{"id":["display-overlay","equipment-slot-name","level1",19574,["_equipSlot_tag"]],"target":"Hrudní zbroj"}
+{"id":["display-overlay","equipment-slot-name","level1",21008,["_equipSlot_tag"]],"target":"Plášť"}
+{"id":["display-overlay","class-name","resources.assets",88729,["_className"]],"target":"Válečník"}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",0,"_classTierName"]],"target":"Berserk"}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",1,"_classTierName"]],"target":"Paladin","retention":"Approved Czech specialization name matches stock."}
+{"id":["display-overlay","class-name","resources.assets",88730,["_className"]],"target":"Mystik"}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",0,"_classTierName"]],"target":"Mág"}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",1,"_classTierName"]],"target":"Biskup"}
+{"id":["display-overlay","class-name","resources.assets",88731,["_className"]],"target":"Lapka"}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",0,"_classTierName"]],"target":"Darebák"}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",1,"_classTierName"]],"target":"Inženýr"}
+{"id":["display-overlay","element-name","resources.assets",88732,["_elementName"]],"target":"Oheň"}
+{"id":["display-overlay","element-name","resources.assets",88733,["_elementName"]],"target":"Voda"}
+{"id":["display-overlay","element-name","resources.assets",88734,["_elementName"]],"target":"Příroda"}
+{"id":["display-overlay","element-name","resources.assets",88735,["_elementName"]],"target":"Země"}
+{"id":["display-overlay","element-name","resources.assets",88736,["_elementName"]],"target":"Posvátno"}
+{"id":["display-overlay","creep-name","resources.assets",89274,["_creepName"]],"target":"Lord Zuulneruda","retention":"Approved boss name and title."}
+{"id":["display-overlay","creep-name","resources.assets",89275,["_creepName"]],"target":"Lord Kaluuz","retention":"Approved boss name and title."}
+{"id":["display-overlay","creep-name","resources.assets",89276,["_creepName"]],"target":"Kolos"}
+{"id":["display-overlay","creep-name","resources.assets",89277,["_creepName"]],"target":"Valdur","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89279,["_creepName"]],"target":"Galius","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89280,["_creepName"]],"target":"Slizová diva"}
+{"id":["display-overlay","creep-name","resources.assets",89281,["_creepName"]],"target":"Agnis","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89282,["_creepName"]],"target":"Alshar","retention":"Character proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89283,["_creepName"]],"target":"Stezza","retention":"Character proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89284,["_creepName"]],"target":"Karbunkl"}
+{"id":["display-overlay","creep-name","resources.assets",89285,["_creepName"]],"target":"Nagrath","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89286,["_creepName"]],"target":"Sirius","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89287,["_creepName"]],"target":"Rytíř smrti"}
+{"id":["display-overlay","creep-name","resources.assets",89288,["_creepName"]],"target":"Houbovec"}
+{"id":["display-overlay","creep-name","resources.assets",89289,["_creepName"]],"target":"Poltergeist","retention":"Established Czech borrowing for a noisy ghost."}
+{"id":["display-overlay","creep-name","resources.assets",89290,["_creepName"]],"target":"Přízráček"}
+{"id":["display-overlay","creep-name","resources.assets",89291,["_creepName"]],"target":"Přízrak"}
+{"id":["display-overlay","creep-name","resources.assets",89292,["_creepName"]],"target":"Golem","retention":"Approved creature name is the same in Czech."}
+{"id":["display-overlay","creep-name","resources.assets",89293,["_creepName"]],"target":"Monolit"}
+{"id":["display-overlay","creep-name","resources.assets",89294,["_creepName"]],"target":"Půlgolem"}
+{"id":["display-overlay","creep-name","resources.assets",89295,["_creepName"]],"target":"Klamkull","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89296,["_creepName"]],"target":"Mandragora","retention":"Established Czech creature name for the mandrake."}
+{"id":["display-overlay","creep-name","resources.assets",89297,["_creepName"]],"target":"Hříšný kořen"}
+{"id":["display-overlay","creep-name","resources.assets",89298,["_creepName"]],"target":"Rokkamek","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89299,["_creepName"]],"target":"Mechokanec"}
+{"id":["display-overlay","creep-name","resources.assets",89300,["_creepName"]],"target":"Dělokanec"}
+{"id":["display-overlay","creep-name","resources.assets",89301,["_creepName"]],"target":"Zuřivý kanec"}
+{"id":["display-overlay","creep-name","resources.assets",89302,["_creepName"]],"target":"Kruole","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89303,["_creepName"]],"target":"Válečný kanec"}
+{"id":["display-overlay","creep-name","resources.assets",89304,["_creepName"]],"target":"Čarokanec"}
+{"id":["display-overlay","creep-name","resources.assets",89305,["_creepName"]],"target":"Gahool","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89306,["_creepName"]],"target":"Modrý houbík"}
+{"id":["display-overlay","creep-name","resources.assets",89307,["_creepName"]],"target":"Červený houbík"}
+{"id":["display-overlay","creep-name","resources.assets",89308,["_creepName"]],"target":"Vodní houbák"}
+{"id":["display-overlay","creep-name","resources.assets",89309,["_creepName"]],"target":"Vichrový houbák"}
+{"id":["display-overlay","creep-name","resources.assets",89310,["_creepName"]],"target":"Malý golem"}
+{"id":["display-overlay","creep-name","resources.assets",89311,["_creepName"]],"target":"Tlama"}
+{"id":["display-overlay","creep-name","resources.assets",89312,["_creepName"]],"target":"Ohnivý dech"}
+{"id":["display-overlay","creep-name","resources.assets",89313,["_creepName"]],"target":"Chřtán"}
+{"id":["display-overlay","creep-name","resources.assets",89314,["_creepName"]],"target":"Sliz"}
+{"id":["display-overlay","creep-name","resources.assets",89315,["_creepName"]],"target":"Peklosliz"}
+{"id":["display-overlay","creep-name","resources.assets",89316,["_creepName"]],"target":"Zplozenec dehtu"}
+{"id":["display-overlay","creep-name","resources.assets",89317,["_creepName"]],"target":"Obrňák"}
+{"id":["display-overlay","creep-name","resources.assets",89318,["_creepName"]],"target":"Slizoun"}
+{"id":["display-overlay","creep-name","resources.assets",89319,["_creepName"]],"target":"Smrtisliz"}
+{"id":["display-overlay","creep-name","resources.assets",89320,["_creepName"]],"target":"Dolkin","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89321,["_creepName"]],"target":"Zmarodřev"}
+{"id":["display-overlay","creep-name","resources.assets",89322,["_creepName"]],"target":"Obrňokmen"}
+{"id":["display-overlay","creep-name","resources.assets",89323,["_creepName"]],"target":"Mrtvostrom"}
+{"id":["display-overlay","creep-name","resources.assets",89324,["_creepName"]],"target":"Cvičný panák pro novice"}
+{"id":["display-overlay","creep-name","resources.assets",89325,["_creepName"]],"target":"Cvičný panák pro hlavní povolání"}
+{"id":["display-overlay","creep-name","resources.assets",89326,["_creepName"]],"target":"Elitní cvičný panák"}
+{"id":["display-overlay","creep-name","resources.assets",89327,["_creepName"]],"target":"Vout","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89328,["_creepName"]],"target":"Vultia","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89329,["_creepName"]],"target":"Menší bludička"}
+{"id":["display-overlay","creep-name","resources.assets",89330,["_creepName"]],"target":"Miazma"}
+{"id":["display-overlay","creep-name","resources.assets",89331,["_creepName"]],"target":"Větší bludička"}
+{"id":["display-overlay","creep-name","resources.assets",89332,["_creepName"]],"target":"Nograd","retention":"Creature proper name."}
+{"id":["display-overlay","creep-name","resources.assets",89333,["_creepName"]],"target":"Toxin","retention":"Czech term for poison and the creature epithet."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89339,["_nameTag"]],"target":"Ammagon","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89354,["_nameTag"]],"target":"Angela","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89355,["_nameTag"]],"target":"Trip","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89369,["_nameTag"]],"target":"Enok","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89370,["_nameTag"]],"target":"Nesh","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89371,["_nameTag"]],"target":"Tesh","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89374,["_nameTag"]],"target":"Cotoo","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89375,["_nameTag"]],"target":"Rikko","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89378,["_nameTag"]],"target":"Šílená socha"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89383,["_nameTag"]],"target":"Ruka","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89408,["_nameTag"]],"target":"Sally","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89411,["_nameTag"]],"target":"Craig","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89413,["_nameTag"]],"target":"Frankie","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89415,["_nameTag"]],"target":"Skrit","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89420,["_nameTag"]],"target":"Spike","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89421,["_nameTag"]],"target":"Torta","retention":"Official NPC name."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89423,["_nameTag"]],"target":"Zrcadlo iluzí"}

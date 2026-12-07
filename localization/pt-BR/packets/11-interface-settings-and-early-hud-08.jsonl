@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",94854,["m_Text"]],"retention":"Numeric player level example.","target":"22"}
+{"id":["asset","resources.assets",94866,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94867,["m_Text"]],"retention":"Numeric target level example.","target":"99"}
+{"id":["asset","resources.assets",94872,["m_Text"]],"target":"Console do anfitrião"}
+{"id":["asset","resources.assets",94899,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",94987,["m_Text"]],"target":"Configurações do cursor"}
+{"id":["asset","resources.assets",95031,["m_Text"]],"retention":"Initial unspent attribute point count.","target":"0"}
+{"id":["asset","resources.assets",95060,["m_Text"]],"retention":"Initial inventory item count.","target":"0"}
+{"id":["asset","resources.assets",95085,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",95087,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",95088,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",95099,["m_Text"]],"retention":"Separator between adjacent meter values.","target":"/"}
+{"id":["asset","resources.assets",95134,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",95135,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",95145,["m_Text"]],"target":"Redefinir atalhos"}
+{"id":["asset","resources.assets",95148,["m_Text"]],"retention":"Player level number on this label.","target":"22"}
+{"id":["asset","resources.assets",95161,["m_Text"]],"target":"Matiz do cabelo"}
+{"id":["asset","resources.assets",95184,["m_Text"]],"target":"Cauda"}
+{"id":["asset","resources.assets",95189,["m_Text"]],"target":"Esmaecer texto do registro do jogo"}
+{"id":["asset","resources.assets",95202,["m_Text"]],"target":"Controle da câmera"}
+{"id":["asset","resources.assets",95207,["m_Text"]],"retention":"Stamina amount sample.","target":"12"}
+{"id":["asset","resources.assets",95221,["m_Text"]],"retention":"Party quest count with its parentheses.","target":"(0)"}
+{"id":["asset","resources.assets",95231,["m_Text"]],"retention":"Mana amount sample.","target":"12"}
+{"id":["asset","resources.assets",95269,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",95270,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",95271,["m_Text"]],"target":"0 de moeda"}
+{"id":["asset","resources.assets",95301,["m_Text"]],"target":"Retorno\nAtalho de item"}
+{"id":["asset","resources.assets",95302,["m_Text"]],"target":"Retorno\nAtalho de item"}
+{"id":["asset","resources.assets",95316,["m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",95317,["m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",95327,["m_Text"]],"target":"Abrir menu de abas"}
+{"id":["asset","resources.assets",95378,["m_Text"]],"retention":"Initial maximum health value.","target":"0"}
+{"id":["asset","resources.assets",95389,["m_Text"]],"retention":"Example Dungeon Key count.","target":"99"}
+{"id":["asset","resources.assets",95407,["m_Text"]],"target":"Encantar item"}
+{"id":["asset","resources.assets",95464,["m_Text"]],"retention":"Initial count in this item label.","target":"0"}
+{"id":["asset","resources.assets",95468,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",95567,["m_Text"]],"target":"Fixar alvo"}
+{"id":["asset","resources.assets",95568,["m_Text"]],"target":"Fixar alvo"}
+{"id":["asset","resources.assets",95570,["m_Text"]],"target":"Suavização da câmera"}
+{"id":["asset","resources.assets",95571,["m_Text"]],"target":"Suavização da câmera"}
+{"id":["asset","resources.assets",95586,["m_Text"]],"target":"Aba Atributos"}
+{"id":["asset","resources.assets",95587,["m_Text"]],"target":"Aba Atributos"}
+{"id":["asset","resources.assets",95610,["m_Text"]],"target":"Aguardando quem lidera o grupo..."}
+{"id":["asset","resources.assets",95627,["m_Text"]],"target":"Ocultar aviso de pontos de atributo"}
+{"id":["asset","resources.assets",95628,["m_Text"]],"target":"Ocultar aviso de pontos de atributo"}
+{"id":["asset","resources.assets",95679,["m_Text"]],"retention":"Initial experience number.","target":"0"}
+{"id":["asset","resources.assets",95698,["m_Text"]],"target":"Console do anfitrião"}
+{"id":["asset","resources.assets",95730,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",95739,["m_Text"]],"retention":"Sample local player level.","target":"22"}
+{"id":["asset","resources.assets",95757,["m_Text"]],"retention":"Initial attack stat.","target":"0"}
+{"id":["asset","resources.assets",95765,["m_Text"]],"target":"Atalho de item 4"}
+{"id":["asset","resources.assets",95766,["m_Text"]],"target":"Atalho de item 4"}
+{"id":["asset","resources.assets",95773,["m_Text"]],"target":"Cauda"}
+{"id":["asset","resources.assets",95791,["m_Text"]],"target":"Controle da câmera"}
+{"id":["asset","resources.assets",95792,["m_Text"]],"target":"Controle da câmera"}
+{"id":["asset","resources.assets",95800,["m_Text"]],"target":"Atalho de item 3"}
+{"id":["asset","resources.assets",95801,["m_Text"]],"target":"Atalho de item 3"}
+{"id":["asset","resources.assets",95816,["m_Text"]],"target":"Mover de lado ao lançar habilidades ofensivas"}
+{"id":["asset","resources.assets",95837,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",95840,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",95843,["m_Text"]],"target":"Ação"}
+{"id":["asset","resources.assets",95874,["m_Text"]],"target":"Ativar PvP quando disponível"}
+{"id":["asset","resources.assets",95920,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",95921,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",95944,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",95945,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",95996,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",96001,["m_Text"]],"target":"Bilinear (suave)"}
+{"id":["asset","resources.assets",96026,["m_Text"]],"target":"Ocultar ícones dos indicadores numéricos"}
+{"id":["asset","resources.assets",96039,["m_Text"]],"target":"Saturação de outros elementos"}
+{"id":["asset","resources.assets",96059,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","resources.assets",96060,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","resources.assets",96071,["m_Text"]],"retention":"Numeric stamina value on this action slot.","target":"12"}
+{"id":["asset","resources.assets",96083,["m_Text"]],"retention":"Roman numeral for the second entry.","target":"II"}
+{"id":["asset","resources.assets",96088,["m_Text"]],"retention":"Numeric mana value on this action slot.","target":"12"}
+{"id":["asset","resources.assets",96125,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",96126,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",96139,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",96167,["m_Text"]],"target":"Volume da música"}
+{"id":["asset","resources.assets",96168,["m_Text"]],"target":"Volume da música"}
+{"id":["asset","resources.assets",96181,["m_Text"]],"target":"Silenciar música"}
+{"id":["asset","resources.assets",96182,["m_Text"]],"target":"Silenciar música"}
+{"id":["asset","resources.assets",96190,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",96191,["m_Text"]],"target":"Matiz do cabelo"}
+{"id":["asset","resources.assets",96205,["m_Text"]],"retention":"Initial magic power number.","target":"0"}
+{"id":["asset","resources.assets",96217,["m_Text"]],"retention":"Current level display number.","target":"99"}
+{"id":["asset","resources.assets",96228,["m_Text"]],"target":"Ocultar interface do jogo"}
+{"id":["asset","resources.assets",96229,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",96230,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",96239,["m_Text"]],"target":"Modo de cursor por hardware"}
+{"id":["asset","resources.assets",96252,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse e teclado"}
+{"id":["asset","resources.assets",96252,["m_Options","m_Options",1,"m_Text"]],"target":"Controle"}
+{"id":["asset","resources.assets",96270,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",96271,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",96274,["m_Text"]],"target":"0 de moeda"}

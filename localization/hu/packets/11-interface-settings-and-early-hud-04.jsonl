@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"A támadás kijelzőjének eredeti számértéke."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Képesség neve"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Egyéb elemek telítettsége"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Ezen az állóképesség-művelethelyen ez az eredeti szám."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Vissza"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Atlyss Lobby","retention":"The level1 InputField points directly to this Text as m_TextComponent. MainMenuManager saves the editable value as _serverName and SteamLobby advertises it under the name key. Restore the exact serialized default and keep profile-seeded and player-entered values literal."}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"A képességpont-értesítőpanel eredeti számlálóértéke."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Egyéb elemek fényereje"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Ezen a manát kijelző művelethelyen ez az eredeti szám."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Vissza"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Távoli"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Ennek a játékosszint-jelzőnek az eredeti értéke."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"A második manaszámláló eredeti számjegyei."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Vissza"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"A mágikus erő kijelzőjének eredeti értéke."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"A rendelkezésre álló képességpontok eredeti kijelzett száma."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"A harmadik manaszámláló eredeti számjegyei."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"A játékos aktuális szintjének eredeti kijelzett száma."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Alsó"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Farok"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"A kiosztható tulajdonságpontok eredeti kijelzett száma."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Kamera irányítása"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Képesség neve"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Ennek az állóképesség-számlálónak az eredeti értéke."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Az itt látható csapatküldetésszám eredeti zárójeles értéke."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Az első életerő-művelethely eredeti számlálója."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"A víz elleni ellenállás kijelzőjének eredeti értéke."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Az ügyesség számlálójának eredeti értéke."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"A következő életerő-művelethely eredeti számlálója."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Vissza"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Ennél az életerő-művelethelynél az eredeti darabszám."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Az aktuális mana kijelzőjének eredeti értéke."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Itt a lőszer eredeti kijelzett darabszáma."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"A fizikai kritikus találat mutatójának eredeti száma."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"A védelem kijelzőjének eredeti értéke."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"A tulajdonságpont-értesítőpanel eredeti számlálóértéke."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Ennek a lőszerszámlálónak a megadott eredeti értéke."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"A tűz elleni ellenállás kijelzőjének eredeti értéke."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Az itteni lőszerhely eredeti darabszáma."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"A mozgási sebesség eredeti kijelzett értéke."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"A mana számlálójának eredeti értéke."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"A mágikus védelem eredeti kijelzett értéke."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"A maximális mana eredeti kijelzett értéke."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"A maximális állóképesség eredeti kijelzett értéke."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"A föld elleni ellenállás kijelzőjének eredeti értéke."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Az erő tulajdonság kijelzőjének eredeti értéke."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Az állóképesség számlálójának eredeti értéke."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"A csapatküldetések ennél a számlálónál megadott zárójeles értéke."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Képesség neve"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Az elme tulajdonság kijelzőjének eredeti értéke."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"A tapasztalatszámláló eredeti értéke."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Az ezen a művelethelyen jelzett lőszerek eredeti száma."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Mégse"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"A maximális életerő eredeti kijelzett értéke."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"A második fokozat római száma a felületelemen."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Ezen az állóképesség-helyen a készlet eredeti kijelzett száma."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Ennél az állóképesség-helynél a készlet eredeti kijelzett száma."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Fényerő"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Az aktuális életerő eredeti kijelzett értéke."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Az életerőhöz tartozó itteni hely eredeti darabszáma."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Az állóképességhez tartozó itteni hely eredeti darabszáma."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Az életerő számlálójának eredeti értéke."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"A kijelölt célpont szintjelzőjének eredeti értéke."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"A játékos szintjét mutató itteni jelző eredeti értéke."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Vissza"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Az ezen a művelethelyen jelzett manakészlet eredeti száma."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Házigazda konzolja"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"A kazamatakulcs tesztszámlálójának eredeti értéke."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"A szintszámláló eredeti értéke."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Az itteni játékosszint-számláló eredeti értéke."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"A kitérés kijelzőjének eredeti értéke."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Az árnyék elleni ellenállás kijelzőjének eredeti értéke."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Az itteni manahely eredeti számlálóértéke."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"A váltóhelyet jelölő második római szám."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Képességpont-értesítőpanel elrejtése"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Ezen a felületen a játékosszint eredeti kijelzett értéke."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Távoli"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Távoli"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"A csapatküldetések ezen a helyen kijelzett zárójeles száma."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Ezen a távolságjelzőn a felület eredeti számértéke."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Egyéb elemek telítettsége"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Lapfüles menü"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Lapfüles menü"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Mégse"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Mégse"}

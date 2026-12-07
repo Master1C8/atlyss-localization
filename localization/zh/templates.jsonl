@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"已击败{creep}： ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"已击败{creep}： ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"已击败{creep}：({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender}想与你分享任务「{quest}」，但你已完成该任务。</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender}想与你分享任务「{quest}」，但你已接取该任务。</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender}想与你分享任务「{quest}」，但你尚未满足接取条件。</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender}与你分享了任务「{quest}」。</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] 打开或关闭标签菜单\n[{stats}] 打开属性菜单\n[{skills}] 打开技能菜单"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] 打开或关闭标签菜单\n[Left Shoulder Button] 上一个标签页\n[Right Shoulder Button] 下一个标签页"}
+{"id":"level-up-menu-tutorials/3","target":"你现在可以在圣所找安吉拉、莎莉或埃诺克领取职业典籍了。"}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] 打开背包\n按住互动键即可自动拾取附近的物品。"}
+{"id":"auto-pickup-tutorials/2","target":"按住 [X] 即可自动拾取附近的物品。"}
+{"id":"crown-count/1","target":"{amount:n0} 克朗"}
+{"id":"crown-count/2","target":"{amount:n0} 克朗"}
+{"id":"crown-count/3","target":"{amount:n0} 克朗"}
+{"id":"lobby-result-count/1","target":"找到 {count} 个大厅。"}
+{"id":"lobby-result-count/2","target":"找到 {count} 个大厅。"}
+{"id":"colossus-branch-pools/1","target":"可不能让他把乐子都占了！"}
+{"id":"colossus-branch-pools/2","target":"兄弟，看来他得让咱俩帮一把。"}
+{"id":"colossus-branch-pools/3","target":"他挺厉害吧？那可是我们亲手造的！"}
+{"id":"colossus-branch-pools/4","target":"我们来砸场子啦！"}
+{"id":"colossus-branch-pools/5","target":"兄弟，咱们得去帮帮咱们的构装体……"}
+{"id":"colossus-branch-pools/6","target":"哟，有冒险者在跟咱们造的家伙打呢！"}
+{"id":"colossus-branch-pools/7","target":"还想再来一回，嗯？"}
+{"id":"colossus-branch-pools/8","target":"兄弟，他们又回来了。"}
+{"id":"colossus-branch-pools/9","target":"你们还以为自己有机会？"}
+{"id":"colossus-branch-pools/10","target":"我们很乐意再让你们吃一回苦头！"}
+{"id":"colossus-branch-pools/11","target":"真可怜！"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>冷却时间 {seconds} 秒。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>消耗 {mana} 点法力。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>消耗 {health} 点生命值。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>消耗 {stamina} 点耐力。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>施放时间 {seconds} 秒。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>瞬间施放。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>按住 [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>按住 [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>需要盾牌。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>需要近战武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>需要重型近战武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>需要远程武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>需要重型远程武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>需要魔法武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>需要重型魔法武器。</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% 概率)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>每 {rate} 秒</color>。"}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>持续 {duration} 秒</color>。"}
+{"id":"steam-lobby-join-status/1","target":"正在连接……"}
+{"id":"steam-lobby-join-status/2","target":"正在尝试通灵……"}
+{"id":"steam-lobby-join-status/3","target":"正在等待信号……"}
+{"id":"steam-lobby-join-status/4","target":"正在布道……还是在预载来着？"}
+{"id":"steam-lobby-join-status/5","target":"正在寻找入口……"}
+{"id":"steam-lobby-join-status/6","target":"祈求好运……"}
+{"id":"steam-lobby-join-status/7","target":"满怀期待……"}
+{"id":"steam-lobby-join-status/8","target":"再撑一会儿……"}
+{"id":"steam-lobby-join-status/9","target":"正在祈祷……"}
+{"id":"steam-lobby-join-status/10","target":"还在等……"}
+{"id":"steam-lobby-join-status/11","target":"但愿能成……"}
+{"id":"steam-lobby-join-status/12","target":"正在处理……"}
+{"id":"steam-lobby-join-status/13","target":" （按 CTRL + F12 取消）"}
+{"id":"steam-lobby-join-status/14","target":" （按 Back Button 取消）"}
+{"id":"generated-network-notices/1","target":"门锁上了，需要地下城钥匙。"}
+{"id":"generated-network-notices/2","target":"你感觉已经完全恢复了。"}
+{"id":"generated-network-notices/3","target":"你击败了{player}。"}
+{"id":"generated-network-notices/4","target":"加入队伍后才能发送队伍消息。"}
+{"id":"generated-network-notices/5","target":"此大厅已开启直播模式。"}
+{"id":"generated-network-notices/6","target":"{player}已连接。"}
+{"id":"generated-network-notices/7","target":"服务器关闭操作已取消。"}
+{"id":"generated-network-notices/8","target":"{player}已被服务器封禁。"}
+{"id":"generated-network-notices/9","target":"{player}已被踢出服务器。"}
+{"id":"generated-network-notices/10","target":"服务器即将关闭（设定倒计时：{count}）。"}
+{"id":"generated-network-notices/11","target":"服务器将在 {seconds} 秒后关闭……"}
+{"id":"generated-network-notices/12","target":"服务器将在 {seconds} 秒后关闭……"}
+{"id":"generated-network-notices/13","target":"{player}已断开与服务器的连接。"}
+{"id":"generated-network-notices/14","target":"与受邀玩家的连接已断开。"}
+{"id":"generated-network-notices/15","target":"{player}拒绝了你的邀请。"}
+{"id":"generated-network-notices/16","target":"休息让你恢复了精神……"}
+{"id":"generated-network-notices/17","target":"你的休息增益已消失。"}
+{"id":"generated-network-notices/18","target":"找不到该玩家。"}
+{"id":"generated-network-notices/19","target":"{player}已在队伍中。"}
+{"id":"generated-network-notices/20","target":"{player}目前正忙。"}
+{"id":"generated-network-notices/21","target":"{player}目前正忙。"}
+{"id":"generated-network-notices/22","target":"正在邀请{player}……"}
+{"id":"generated-network-notices/23","target":"你把队长一职交给了{player}。"}
+{"id":"generated-network-notices/24","target":"你现在是队长了。"}
+{"id":"generated-network-notices/25","target":"{player}正在尝试复活你。"}
+{"id":"generated-network-notices/26","target":"头盔栏位的装备外观已消散。"}
+{"id":"generated-network-notices/27","target":"胸甲栏位的装备外观已消散。"}
+{"id":"generated-network-notices/28","target":"护腿栏位的装备外观已消散。"}
+{"id":"generated-network-notices/29","target":"披风栏位的装备外观已消散。"}
+{"id":"generated-network-notices/30","target":"盾牌栏位的装备外观已消散。"}
+{"id":"generated-network-notices/31","target":"门锁上了，需要地下城钥匙。"}
+{"id":"generated-network-notices/32","target":"拾取了{currency}。 (+{amount})"}
+{"id":"generated-network-notices/33","target":"{cost}不足。"}
+{"id":"generated-network-notices/34","target":"买下了{item} (x{quantity})。"}
+{"id":"generated-network-notices/35","target":"{item}消失了。"}
+{"id":"generated-network-notices/36","target":"丢弃了 {amount} {currency}。"}
+{"id":"generated-network-notices/37","target":"卖出了{item} (x{quantity})。"}
+{"id":"generated-network-notices/38","target":"丢弃了{item}。 (-{quantity})"}
+{"id":"generated-network-notices/39","target":"获得属性点。 (+{count})"}
+{"id":"generated-network-notices/40","target":"获得经验值。 (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player}升到了 {level} 级。"}
+{"id":"generated-network-notices/42","target":"<color=yellow>你升到了 {level} 级！</color>"}
+{"id":"generated-network-notices/43","target":"获得属性点。 (+{count})"}
+{"id":"generated-network-notices/44","target":"{player}的{profession}升到了 {level} 级。"}
+{"id":"generated-network-notices/45","target":"<color=yellow>你的{profession}升到了 {level} 级！</color>"}
+{"id":"generated-network-notices/46","target":"获得{profession}经验值。 (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player}成为了{class}！"}
+{"id":"generated-network-notices/48","target":"{player}进阶为{subclass}！"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>你现在是{class}了！</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>你已进阶为{subclass}！</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"当前附魔：{modifier}"}
+{"id":"gear-modifier-display/4","target":"你获得了「{modifier}」附魔！"}
+{"id":"skill-scroll-learning/1","target":"学会了技能：{skill}"}
+{"id":"vanity-cost/1","target":"{item}不足。"}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}

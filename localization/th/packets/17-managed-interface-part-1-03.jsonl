@@ -1,0 +1,39 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100665855, 153], "target": "เต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 485], "target": "เครือข่ายยังไม่พร้อมใช้งาน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 501], "target": "-", "retention": "เครื่องหมายค่าเครือข่ายยังไม่พร้อมในช่องแรก"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 517], "target": "-", "retention": "เครื่องหมายค่าเครือข่ายยังไม่พร้อมในช่องที่สอง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 533], "target": "-", "retention": "เครื่องหมายค่าเครือข่ายยังไม่พร้อมในช่องที่สาม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665886, 616], "target": "ผู้เล่น {0} / {1} คน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 74], "target": "เปิดเสียง "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665888, 233], "target": "ปิดเสียง "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 63], "target": "คุณไม่ใช่หัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 98], "target": "ไม่พบผู้เล่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665889, 137], "target": "ผู้เล่นอยู่ในปาร์ตี้แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665890, 22], "target": "ยังไม่ได้อยู่ในปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 22], "target": "ยังไม่ได้อยู่ในปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 65], "target": "คุณไม่ใช่หัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 94], "target": "ยังไม่ได้เลือกผู้เล่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 131], "target": "ไม่พบผู้เล่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665891, 170], "target": "ผู้เล่นไม่ได้อยู่ในปาร์ตี้ของคุณ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 31], "target": "ยังไม่ได้อยู่ในปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665892, 59], "target": "ยังติดคูลดาวน์"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 120], "target": "อัปเดตรายชื่อ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 158], "target": "ปิดเสียง / เปิดเสียงผู้เล่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 196], "target": "ชวนเข้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 234], "target": "โอนตำแหน่งหัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 272], "target": "เคลื่อนย้ายไปหาหัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665898, 310], "target": "ออกจากปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 18], "target": "โฮสต์ของห้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665902, 46], "target": "ปิง: {0}ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 57], "target": "{0} (PvE)", "retention": "ป้ายพร้อมตัวย่อประเภทห้อง PvE ซึ่งใช้ในรายการเดียวกัน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 95], "target": "{0} (PvP)", "retention": "ป้ายพร้อมตัวย่อประเภทห้อง PvP ซึ่งใช้ในรายการเดียวกัน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 133], "target": "{0} (สังสรรค์)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665903, 171], "target": "{0} (RP)", "retention": "ป้ายพร้อมตัวย่อประเภทห้องสวมบทบาท RP"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 60], "target": "ยังไม่ได้อยู่ในปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 89], "target": "ยังติดคูลดาวน์"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 119], "target": "อยู่ในดันเจียน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 160], "target": "ไม่พบหัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 195], "target": "คุณเป็นหัวหน้าปาร์ตี้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 240], "target": "อยู่ในอินสแตนซ์แผนที่เดียวกัน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 270], "target": "หัวหน้าปาร์ตี้กำลังโหลด"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665904, 356], "target": "ต้องผ่านเควสต์แนะนำก่อน"}

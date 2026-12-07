@@ -1,0 +1,95 @@
+{"id":["asset","level1",17310,["m_Text"]],"target":"몸"}
+{"id":["asset","level1",17330,["m_Text"]],"target":"머리카락 채도"}
+{"id":["asset","level1",17339,["m_Text"]],"target":"비밀번호 입력..."}
+{"id":["asset","level1",17369,["m_Text"]],"target":"24/24","retention":"Keep the stock trade item count and limit as supplied for this field."}
+{"id":["asset","level1",17380,["m_Text"]],"target":"몸 좌우 대칭"}
+{"id":["asset","level1",17388,["m_Text"]],"target":"싱글플레이"}
+{"id":["asset","level1",17391,["m_Text"]],"target":"버리기"}
+{"id":["asset","level1",17392,["m_Text"]],"target":"다음 레벨까지 필요한 경험치"}
+{"id":["asset","level1",17399,["m_Text"]],"target":"설정됨"}
+{"id":["asset","level1",17428,["m_Text"]],"target":"0/48","retention":"Keep the stock consumable inventory capacity example as supplied for this field."}
+{"id":["asset","level1",17434,["m_Text"]],"target":"패널 이동"}
+{"id":["asset","level1",17437,["m_Text"]],"target":"머리카락"}
+{"id":["asset","level1",17440,["m_Text"]],"target":"비밀번호"}
+{"id":["asset","level1",17441,["m_Text"]],"target":"장비"}
+{"id":["asset","level1",17455,["m_Text"]],"target":"포기"}
+{"id":["asset","level1",17468,["m_Text"]],"target":"로비 서버군"}
+{"id":["asset","level1",17469,["m_Text"]],"target":"플레이어 차단"}
+{"id":["asset","level1",17475,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Keep the stock experience readout and percentage precision as supplied for this field."}
+{"id":["asset","level1",17487,["m_Text"]],"target":"서버 이름"}
+{"id":["asset","level1",17523,["m_Text"]],"target":"2","retention":"Keep the stock first item count sample as supplied for this field."}
+{"id":["asset","level1",17534,["m_Text"]],"target":"아이템 종류"}
+{"id":["asset","level1",17539,["m_Text"]],"target":"최대 기력"}
+{"id":["asset","level1",17551,["m_Text"]],"target":"빈 슬롯"}
+{"id":["asset","level1",17573,["m_Text"]],"target":"대상 이름"}
+{"id":["asset","level1",17581,["m_Text"]],"target":"노스"}
+{"id":["asset","level1",17584,["m_Text"]],"target":"KEY","retention":"Keep the stock stock key placeholder in this action slot as supplied for this field."}
+{"id":["asset","level1",17594,["m_Text"]],"target":"로비에 초대"}
+{"id":["asset","level1",17649,["m_Text"]],"target":"표시 / 숨기기"}
+{"id":["asset","level1",17657,["m_Text"]],"target":"교환 아이템 x00"}
+{"id":["asset","level1",17659,["m_Text"]],"target":"KEY","retention":"Keep the stock stock key placeholder in the second action slot as supplied for this field."}
+{"id":["asset","level1",17666,["m_Text"]],"target":"플럭스의 돌 적용 (x00)"}
+{"id":["asset","level1",17668,["m_Text"]],"target":"2","retention":"Keep the stock target defense sample as supplied for this field."}
+{"id":["asset","level1",17698,["m_Text"]],"target":"+0000","retention":"Keep the stock signed water resistance sample as supplied for this field."}
+{"id":["asset","level1",17731,["m_Text"]],"target":"머리"}
+{"id":["asset","level1",17736,["m_Text"]],"target":"KEY","retention":"Keep the stock stock key placeholder on Recall as supplied for this field."}
+{"id":["asset","level1",17742,["m_Text"]],"target":"손재주 위력"}
+{"id":["asset","level1",17751,["m_Text"]],"target":"이름"}
+{"id":["asset","level1",17752,["m_Text"]],"target":"귀"}
+{"id":["asset","level1",17769,["m_Text"]],"target":"판매 목록 갱신"}
+{"id":["asset","level1",17771,["m_Text"]],"target":"Q","retention":"Keep the stock literal weapon swap key as supplied for this field."}
+{"id":["asset","level1",17778,["m_Text"]],"target":"접속 플레이어"}
+{"id":["asset","level1",17790,["m_Text"]],"target":"회피"}
+{"id":["asset","level1",17796,["m_Text"]],"target":"캐릭터 생성"}
+{"id":["asset","level1",17802,["m_Text"]],"target":"로비 유형"}
+{"id":["asset","level1",17812,["m_Text"]],"target":"자연 저항"}
+{"id":["asset","level1",17828,["m_Text"]],"target":"닉네임"}
+{"id":["asset","level1",17831,["m_Text"]],"target":"판매"}
+{"id":["asset","level1",17900,["m_Text"]],"target":"999","retention":"Keep the stock current health counter sample as supplied for this field."}
+{"id":["asset","level1",17926,["m_Text"]],"target":"퀘스트 공유"}
+{"id":["asset","level1",17927,["m_Text"]],"target":"초기 스킬 설명"}
+{"id":["asset","level1",17930,["m_Text"]],"target":"대비"}
+{"id":["asset","level1",17946,["m_Text"]],"target":"2","retention":"Keep the stock second item count sample as supplied for this field."}
+{"id":["asset","level1",17954,["m_Text"]],"target":"입"}
+{"id":["asset","level1",17970,["m_Text"]],"target":"VI","retention":"Keep the stock Roman numeral on the sixth-slot image as supplied for this field."}
+{"id":["asset","level1",17973,["m_Text"]],"target":"색상"}
+{"id":["asset","level1",17984,["m_Text"]],"target":"눈"}
+{"id":["asset","level1",17985,["m_Text"]],"target":"포인트"}
+{"id":["asset","level1",17992,["m_Text"]],"target":"가까운 지역"}
+{"id":["asset","level1",17999,["m_Text"]],"target":"로비 검색"}
+{"id":["asset","level1",18023,["m_Options","m_Options",0,"m_Text"]],"target":"가까운 지역"}
+{"id":["asset","level1",18023,["m_Options","m_Options",2,"m_Text"]],"target":"전 세계"}
+{"id":["asset","level1",18035,["m_Text"]],"target":"x999","retention":"Keep the stock vanity stone count sample as supplied for this field."}
+{"id":["asset","level1",18055,["m_Text"]],"target":"몸  텍스처"}
+{"id":["asset","level1",18057,["m_Text"]],"target":"호스트"}
+{"id":["asset","level1",18058,["m_Text"]],"target":"재사용 대기시간"}
+{"id":["asset","level1",18061,["m_Text"]],"target":"플레이어 내보내기"}
+{"id":["asset","level1",18102,["m_Text"]],"target":"아이템 받기"}
+{"id":["asset","level1",18108,["m_Text"]],"target":"어둠 저항"}
+{"id":["asset","level1",18114,["m_Text"]],"target":"P","retention":"Keep the stock literal stats window key as supplied for this field."}
+{"id":["asset","level1",18144,["m_Text"]],"target":"지도상 위치 이름"}
+{"id":["asset","level1",18147,["m_Text"]],"target":"몸 채도"}
+{"id":["asset","level1",18149,["m_Text"]],"target":"닉네임 입력..."}
+{"id":["asset","level1",18159,["m_Text"]],"target":"사용"}
+{"id":["asset","level1",18163,["m_Text"]],"target":"- 던전 이름 -"}
+{"id":["asset","level1",18172,["m_Text"]],"target":"저장하고 게임을 종료할까요?"}
+{"id":["asset","level1",18180,["m_Text"]],"target":"팔"}
+{"id":["asset","level1",18206,["m_Text"]],"target":"0/48","retention":"Keep the stock gear inventory capacity example as supplied for this field."}
+{"id":["asset","level1",18214,["m_Text"]],"target":"머리 너비"}
+{"id":["asset","level1",18230,["m_Text"]],"target":"I","retention":"Keep the stock Roman numeral on the main slot label as supplied for this field."}
+{"id":["asset","level1",18248,["m_Text"]],"target":"서버 이름"}
+{"id":["asset","level1",18258,["m_Text"]],"target":"옵션 선택"}
+{"id":["asset","level1",18271,["m_Text"]],"target":"몸 대비"}
+{"id":["asset","level1",18286,["m_Text"]],"target":"노스"}
+{"id":["asset","level1",18289,["m_Text"]],"target":"다시 표시하지 않기"}
+{"id":["asset","level1",18299,["m_Text"]],"target":"눈물 사용 (x00)"}
+{"id":["asset","level1",18310,["m_Text"]],"target":"<< 이전"}
+{"id":["asset","level1",18314,["m_Text"]],"target":"퀘스트"}
+{"id":["asset","level1",18317,["m_Text"]],"target":"2","retention":"Keep the stock target magic defense sample as supplied for this field."}
+{"id":["asset","level1",18319,["m_Text"]],"target":"가이아 (PvE)"}
+{"id":["asset","level1",18322,["m_Text"]],"target":"회피율 %"}
+{"id":["asset","level1",18324,["m_Text"]],"target":"배"}
+{"id":["asset","level1",18350,["m_Text"]],"target":"물리 치명타"}
+{"id":["asset","level1",18355,["m_Text"]],"target":"대비"}
+{"id":["asset","level1",18360,["m_Text"]],"target":"색조"}
+{"id":["asset","level1",18367,["m_Text"]],"target":"+0000","retention":"Keep the stock signed magic power sample as supplied for this field."}

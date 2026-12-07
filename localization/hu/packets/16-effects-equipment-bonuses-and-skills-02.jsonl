@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Méreg"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Kereszt</color>: <color=yellow>+5,8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Pajzscsapás</color>: <color=yellow>+4,2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>pengék</color>: <color=yellow>+1,8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Gyilkos döfés</color>: <color=yellow>+4,2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>katarok</color>: <color=yellow>+1,3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Áramláskarom</color>: <color=yellow>+2,7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>jogarok</color>: <color=yellow>+1,3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Dobbantás</color>: <color=yellow>+3,5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>óriáspengék</color>: <color=yellow>+2,7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Fizetésnap</color>: <color=yellow>+5,4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>íjak</color>: <color=yellow>+1,8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Restora</color>: <color=yellow>+3,8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Ha a Kivégzéssel eltalálsz egy célpontot, életerőpontokat visszatöltő áldást kapsz."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Kivégzés</color>: <color=yellow>+8,5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>óriáspengék</color>: <color=yellow>+3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Mérgező lövés</color>: <color=yellow>+6,2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>íjak</color>: <color=yellow>+2,4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Áramláslövedék</color>: <color=yellow>+4,9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Sebzésbónusz, <color=yellow>harangok</color>: <color=yellow>+8,2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Kivégzés</color>: <color=yellow>+4,3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Képességerő, <color=yellow>Mérgező lövés</color>: <color=yellow>+2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Kísértetpor"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Láthatatlanná tesz. Támadáskor megszűnik."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provokáció"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Nő a fenyegetés. Védelemcsökkenés: $STAT_DEFENSE. Támadóerő-csökkenés: $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalin"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"A teljes állóképesség helyreállt."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Vérár"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"$APPLY_HEALTH vérzéssebzést okoz $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Düh"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Ennyivel növeli az összes erőmutatót: $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Pajzscsapás"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Kábulat."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Lökéshullám"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Kábulat."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Dobbantás"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Mozgásisebesség-csökkenés: $MOVSPEED. Védelemcsökkenés: $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"A kereszt villanása"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Ennyivel csökkenti a mágikus védelmet: $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Áramláslándzsa"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Kábulat."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Átitatás"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Mágikuserő-növekedés: $STAT_MAGICPOWER. Mágikusvédelem-növekedés: $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nóva"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Kábulat."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prizma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Legfeljebb $ABSORB sebzést nyel el."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Sötét felhő"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Vakság. A találati pontosság ennyivel csökkent: $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Félelem"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Rémület. Az irányítás elveszett."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Sietség"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Felgyorsítja a képességek aktiválását és újratöltését."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Approved name shared by the fire spell and its burning condition."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Lángolás. $APPLY_HEALTH tűzsebzést okoz $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Pusztulás"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"$APPLY_HEALTH árnyéksebzést okoz $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Teremtés"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Ennyivel csökkenti a szent ellenállást: $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Approved name shared by the holy healing spell and its condition."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"$BASEPOWER életerőpontot állít helyre $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Árnyékoltalom"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Árnyékellenállás-növekedés: $STAT_RESISTSHADOW. Mágikusvédelem-növekedés: $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Ördögsulyom"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"$BASEPOWER természetsebzést okoz $RATE Ennyivel csökkenti a mozgási sebességet: $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Ravasz pecsétgyűrű"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Kitérésnövekedés: $STAT_EVASION. Kritikus találati esély növekedése: $STAT_CRITRATE. Ügyességi erő növekedése: $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Gyilkos döfés"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Védelemcsökkenés: $STAT_DEFENSE. Mozgásisebesség-csökkenés: $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Ködfátyol"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Láthatatlanná tesz, és $BASEPOWER életerőpontot állít helyre $RATE Támadáskor a hatás megszűnik."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Fizetésnap"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Egy Bandita elkábított és kirabolt. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Mérgező lövés"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH természetsebzést okoz $RATE Ennyivel csökkenti a védelmet: $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Sörétes puska"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Harang"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Varázskönyv"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Fegyvertelen"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Óriáspenge"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Buzogány"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Szálfegyver"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Áldás"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Átok"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Készenlét"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"A következő alkalmas képesség azonnal aktiválódik, és nem kerül manába, életerőpontba vagy állóképességbe. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Belső összpontosítás"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"A következő alkalmas támadás biztosan kritikus találatot ér el."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Lépéselőny"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Mozgásisebesség-növekedés: $MOVSPEED. Kitérésnövekedés: $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Regenerálódás"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"$BASEPOWER életerőpontot állít helyre $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Szívó pióca"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH életerőszívó sebzést okoz $RATE"}

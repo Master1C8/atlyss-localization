@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 19529, ["m_Text"]], "target": "ATLYSS - バージョン 0.0.0a"}
+{"id": ["asset", "level1", 19536, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "level1", 19560, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "level1", 19634, ["m_Text"]], "target": "アイテム保管庫"}
+{"id": ["asset", "level1", 19641, ["m_Text"]], "target": "ガイア"}
+{"id": ["asset", "level1", 19653, ["m_Text"]], "target": "F4", "retention": "Default key for the fourth quick item slot."}
+{"id": ["asset", "level1", 19673, ["m_Text"]], "target": "完了したクエスト：0"}
+{"id": ["asset", "level1", 19686, ["m_Text"]], "target": "ゲームを終了"}
+{"id": ["asset", "level1", 19715, ["m_Text"]], "target": "種族"}
+{"id": ["asset", "level1", 19724, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for dexterity power."}
+{"id": ["asset", "level1", 19742, ["m_Text"]], "target": "概要"}
+{"id": ["asset", "level1", 19746, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "level1", 19766, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "level1", 19773, ["m_Text"]], "target": "アイテムの付呪"}
+{"id": ["asset", "level1", 19783, ["m_Text"]], "target": "ゲームパッドを検出しました。\n操作方法を選んでください。"}
+{"id": ["asset", "level1", 19798, ["m_Text"]], "target": "分ける"}
+{"id": ["asset", "level1", 19822, ["m_Text"]], "target": "9999", "retention": "Numeric default for this currency counter."}
+{"id": ["asset", "level1", 19846, ["m_Text"]], "target": "未使用ポイント"}
+{"id": ["asset", "level1", 19848, ["m_Text"]], "target": "クエストを受ける"}
+{"id": ["asset", "level1", 19855, ["m_Text"]], "target": "クエストログ：0 / 5"}
+{"id": ["asset", "level1", 19865, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "level1", 19870, ["m_Text"]], "target": "その他の部位のコントラスト"}
+{"id": ["asset", "level1", 19882, ["m_Text"]], "target": "2", "retention": "Numeric default for this item quantity."}
+{"id": ["asset", "level1", 19884, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "level1", 19895, ["m_Text"]], "target": "外す"}
+{"id": ["asset", "level1", 19897, ["m_Text"]], "target": "公開ロビーのパスワード"}
+{"id": ["asset", "level1", 19938, ["m_Text"]], "target": "スキルの説明"}
+{"id": ["asset", "level1", 19956, ["m_Text"]], "target": "マップ名"}
+{"id": ["asset", "level1", 19957, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "level1", 19963, ["m_Text"]], "target": "公開ロビーでの交流には、ロビーごとに違いがあることにご注意ください。\n\nホストは必要に応じて、接続中のプレイヤーを退出させたり、BANしたりできます。Escメニューからホストコンソールを開き、一覧でプレイヤーを選んでください。一覧の下に退出とBANのボタンがあります。ホストコンソールでは、キャラクター名の横に接続IDが表示されます。\n\nほかのプレイヤーをミュートすることもできます。ゲーム内でプレイヤー一覧タブ [O]（初期設定）を開き、一覧で対象を選んで「ミュート」を押してください。\n\nそれでは、お楽しみください！"}
+{"id": ["asset", "level1", 19995, ["m_Text"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "level1", 20009, ["m_Text"]], "target": "00", "retention": "Numeric quantity sample for this quick item slot."}
+{"id": ["asset", "level1", 20018, ["m_Text"]], "target": "プレイヤーを選択"}
+{"id": ["asset", "level1", 20019, ["m_Text"]], "target": "ルーディア"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 0, "m_Text"]], "target": "公開"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 1, "m_Text"]], "target": "フレンド"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 2, "m_Text"]], "target": "非公開"}
+{"id": ["asset", "level1", 20042, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for physical critical chance."}
+{"id": ["asset", "level1", 20045, ["m_Text"]], "target": "パーティーに参加"}
+{"id": ["asset", "level1", 20086, ["m_Text"]], "target": "最大体力"}
+{"id": ["asset", "level1", 20113, ["m_Text"]], "target": "整理"}
+{"id": ["asset", "level1", 20123, ["m_Text"]], "target": "ポイントをリセット"}
+{"id": ["asset", "level1", 20161, ["m_Text"]], "target": "00", "retention": "Numeric quantity sample for this separate quick item slot."}
+{"id": ["asset", "level1", 20168, ["m_Text"]], "target": "クエストを選んでください。"}
+{"id": ["asset", "level1", 20172, ["m_Text"]], "target": "使用可能なポイント"}
+{"id": ["asset", "level1", 20194, ["m_Text"]], "target": "売却額"}
+{"id": ["asset", "level1", 20195, ["m_Text"]], "target": "髪の明るさ"}
+{"id": ["asset", "level1", 20198, ["m_Text"]], "target": "最大体力"}
+{"id": ["asset", "level1", 20206, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this action slot."}
+{"id": ["asset", "level1", 20212, ["m_Text"]], "target": "胸"}
+{"id": ["asset", "level1", 20215, ["m_Text"]], "target": "キャラクター選択"}
+{"id": ["asset", "level1", 20221, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "level1", 20222, ["m_Text"]], "target": "防御力"}
+{"id": ["asset", "level1", 20225, ["m_Text"]], "target": "午前0時"}
+{"id": ["asset", "level1", 20228, ["m_Text"]], "target": "体"}
+{"id": ["asset", "level1", 20245, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the equipment bag."}
+{"id": ["asset", "level1", 20253, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "level1", 20258, ["m_Text"]], "target": "操作ガイド"}
+{"id": ["asset", "level1", 20261, ["m_Text"]], "target": "*設定メニューでも変更できます。\n*確定すると、この案内は再表示されません。"}
+{"id": ["asset", "level1", 20267, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "level1", 20274, ["m_Text"]], "target": "装備の説明"}
+{"id": ["asset", "level1", 20284, ["m_Text"]], "target": "筋力"}
+{"id": ["asset", "level1", 20289, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this separate action slot."}
+{"id": ["asset", "level1", 20300, ["m_Text"]], "target": "攻撃威力"}
+{"id": ["asset", "level1", 20302, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for magic defense."}
+{"id": ["asset", "level1", 20304, ["m_Text"]], "target": "初期装備"}
+{"id": ["asset", "level1", 20305, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "level1", 20322, ["m_Text"]], "target": "外見を変更"}
+{"id": ["asset", "level1", 20331, ["m_Text"]], "target": "初期スキル"}
+{"id": ["asset", "level1", 20338, ["m_Text"]], "target": "ミュート"}
+{"id": ["asset", "level1", 20339, ["m_Text"]], "target": "- 受けられるクエストがありません -"}
+{"id": ["asset", "level1", 20343, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "level1", 20347, ["m_Text"]], "target": "目標アイテム："}
+{"id": ["asset", "level1", 20355, ["m_Text"]], "target": "*確定すると、この画面は再表示されません。"}
+{"id": ["asset", "level1", 20362, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for this additional action slot."}
+{"id": ["asset", "level1", 20380, ["m_Text"]], "target": "剛力の石を使う (x00)"}
+{"id": ["asset", "level1", 20383, ["m_Text"]], "target": "マップのインスタンス名"}
+{"id": ["asset", "level1", 20390, ["m_Text"]], "target": "ダメージの参照能力値：筋力"}
+{"id": ["asset", "level1", 20391, ["m_Text"]], "target": "高さ"}
+{"id": ["asset", "level1", 20403, ["m_Text"]], "target": "1", "retention": "Numeric default for the attribute point counter."}
+{"id": ["asset", "level1", 20407, ["m_Text"]], "target": "体の色相"}
+{"id": ["asset", "level1", 20415, ["m_Text"]], "target": "XXXXさんからパーティーへの招待が届きました。"}
+{"id": ["asset", "level1", 20420, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "level1", 20421, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum stamina."}
+{"id": ["asset", "level1", 20427, ["m_Text"]], "target": "確認のため、キャラクター名を入力してください。"}
+{"id": ["asset", "level1", 20437, ["m_Text"]], "target": "次へ >>"}
+{"id": ["asset", "level1", 20443, ["m_Text"]], "target": "スキル"}
+{"id": ["asset", "level1", 20457, ["m_Text"]], "target": "アイテム名"}
+{"id": ["asset", "level1", 20461, ["m_Text"]], "target": "パーティー参加中"}
+{"id": ["asset", "level1", 20464, ["m_Text"]], "target": "ゲームパッド"}
+{"id": ["asset", "level1", 20466, ["m_Text"]], "target": "すべてランダムに変更しますか？"}
+{"id": ["asset", "level1", 20478, ["m_Text"]], "target": "参加"}
+{"id": ["asset", "level1", 20485, ["m_Text"]], "target": "装備を比較 [F]"}
+{"id": ["asset", "level1", 20488, ["m_Text"]], "target": "K", "retention": "Default key shown for the skill point action."}
+{"id": ["asset", "level1", 20491, ["m_Text"]], "target": "了解"}

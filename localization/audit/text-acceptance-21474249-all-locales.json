@@ -1,0 +1,204 @@
+{
+  "build": 21474249,
+  "status": "text accepted",
+  "verifiedAt": "2026-12-03T09:56:55.842468+00:00",
+  "localeCount": 30,
+  "openTextFindings": 0,
+  "sourceInventorySha": "714aa059e233fd0b1ea6967cdbe8af2f7101b647a8c5d6c4462bfffc5fb3b1d0",
+  "approvedLocaleCatalogSha": "d427443950b1b055c08523c6ba14467774caf14a401430cb742a124254c5552a",
+  "locales": {
+    "ar": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "bg": {
+      "wave": 5,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "cs": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "de": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "el": {
+      "wave": 5,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "es": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "es-419": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "fa": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "fil": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "fr": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "he": {
+      "wave": 5,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "hi": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "hu": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "id": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "it": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "ja": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "ko": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "nl": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "pl": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "pt-BR": {
+      "wave": 1,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "ro": {
+      "wave": 4,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "ru": {
+      "sourceOccurrences": 6380,
+      "openTextFindings": 0,
+      "record": "Russian editorial acceptance"
+    },
+    "sr": {
+      "wave": 5,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "sw": {
+      "wave": 5,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "th": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "tr": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "uk": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "vi": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "zh": {
+      "wave": 2,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    },
+    "zh-TW": {
+      "wave": 3,
+      "units": 6367,
+      "templates": 125,
+      "openTextFindings": 0
+    }
+  },
+  "evidence": {
+    "localization/audit/text-acceptance-21474249-wave-1.json": "110efa6f514f99ef27d85c6d0ccd43a37d2d02d8c75404806a6991a0b9ed9743",
+    "localization/audit/text-acceptance-21474249-wave-2.json": "5494d297f275e20dbd6cf6252ab146c2992e1f5bae2b2f1ad57b6879f7251762",
+    "localization/audit/text-acceptance-21474249-wave-3.json": "edf90d66892e9e41adf0f876b714fcafd24baa968a2b9c730c2b6ba227e743d9",
+    "localization/audit/text-acceptance-21474249-wave-4.json": "eb811ef90c3b00a4c0b4539d603ecc0e1d434ff8a104eb4827cb7e276f0927d2",
+    "localization/audit/text-acceptance-21474249-wave-5.json": "d437b10ed7f8166fd9984e5803241f1fc2bd755c93f5ddc4ffa89b0f7daae313",
+    "localization/audit/ru/editorial-acceptance-build-21474249.json": "8633ec3724f169ea143182a7cff119ed8a5168d0c9b55d0ce80fd3ecd7d4ea3b",
+    "localization/audit/independent-review-21474249-wave-2.json": "c0bf8df760569d42ce76c977d2122ed69e9dab9342412f1dae8934cb4b50d6e6",
+    "localization/audit/independent-review-21474249-wave-3.json": "c189c0e259e2b8bd6fb0be228b768159159d6ea3d9de2dd1384b6bf097235311",
+    "localization/audit/independent-review-21474249-wave-4.json": "61f1028a839e5aea1b44dc70a3d4c372da305272f6a086dc642f508867ee3b9f",
+    "localization/audit/independent-review-21474249-waves-2-4-usage-checkpoint.json": "fd4cb288713a464897fe2c4d731a21b9ce5d2057795e9783e447207c01119649"
+  },
+  "runtime": "unrun",
+  "visual": "unrun"
+}

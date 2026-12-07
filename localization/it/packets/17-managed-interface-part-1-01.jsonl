@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100663693,175],"target":"Lv-{0}","retention":"Retain the level format and position of the profession level parameter."}
+{"id":["managed","Assembly-CSharp.dll",100663695,189],"target":"MAX","retention":"Retain the conventional MAX marker on the profession experience bar."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2388],"target":"Nessun tasto"}
+{"id":["managed","Assembly-CSharp.dll",100663927,2509],"target":"LSh","retention":"Retain the converted binding name for left Shift."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2520],"target":"RSh","retention":"Retain the converted binding name for right Shift."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2531],"target":"LCtrl","retention":"Retain the converted binding name for left Ctrl."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2542],"target":"RCtrl","retention":"Retain the converted binding name for right Ctrl."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2553],"target":"Up","retention":"Retain the stock Up key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2564],"target":"Down","retention":"Retain the stock Down key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2575],"target":"Left","retention":"Retain the stock Left key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2586],"target":"Right","retention":"Retain the stock Right key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2784],"target":"Tilde","retention":"Retain the stock Tilde key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2934],"target":"KPEn","retention":"Retain the stock keypad Enter label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2990],"target":"Select","retention":"Retain the stock Select gamepad key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,2998],"target":"Start","retention":"Retain the stock Start gamepad key name."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3006],"target":"LPress","retention":"Retain the left stick press binding label."}
+{"id":["managed","Assembly-CSharp.dll",100663927,3014],"target":"RPress","retention":"Retain the right stick press binding label."}
+{"id":["managed","Assembly-CSharp.dll",100664498,96],"target":"Tempo di connessione scaduto."}
+{"id":["managed","Assembly-CSharp.dll",100664504,165],"target":"Il tuo tempo non è ancora finito, piccola anima..."}
+{"id":["managed","Assembly-CSharp.dll",100664504,423],"target":"Questo mondo è infranto e ha bisogno del tuo aiuto."}
+{"id":["managed","Assembly-CSharp.dll",100664504,665],"target":"Invoco la tua anima e la tua forza..."}
+{"id":["managed","Assembly-CSharp.dll",100664515,37],"target":"Istanza "}
+{"id":["managed","Assembly-CSharp.dll",100664515,48],"target":" caricata."}
+{"id":["managed","Assembly-CSharp.dll",100664528,252],"target":" è vuota. Scaricamento dell’istanza."}
+{"id":["managed","Assembly-CSharp.dll",100664657,126],"target":"Hai ricevuto una chiave del dungeon."}
+{"id":["managed","Assembly-CSharp.dll",100664657,141],"target":"Una chiave del dungeon svanisce..."}
+{"id":["managed","Assembly-CSharp.dll",100664741,715],"target":"File del personaggio eliminato..."}
+{"id":["managed","Assembly-CSharp.dll",100664753,324],"target":"Errore del profilo ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,335],"target":"). Verrà usata la copia di riserva."}
+{"id":["managed","Assembly-CSharp.dll",100664753,382],"target":"Errore del profilo ("}
+{"id":["managed","Assembly-CSharp.dll",100664753,393],"target":"). Nessuna copia di riserva trovata. File eliminato."}
+{"id":["managed","Assembly-CSharp.dll",100664899,66],"target":"Questo è un punto di raccolta per le professioni. Per usarlo ti serve un attrezzo consumabile, che puoi comprare dai mercanti."}
+{"id":["managed","Assembly-CSharp.dll",100664987,450],"target":"Effetto ricevuto: "}
+{"id":["managed","Assembly-CSharp.dll",100664989,432],"target":"Effetto riapplicato: "}
+{"id":["managed","Assembly-CSharp.dll",100664992,184],"target":"Effetto rimosso: "}
+{"id":["managed","Assembly-CSharp.dll",100665153,116],"target":"Punto di viaggio del Portale del mondo sintonizzato."}
+{"id":["managed","Assembly-CSharp.dll",100665153,136],"target":"<color=yellow>Punto di viaggio "}
+{"id":["managed","Assembly-CSharp.dll",100665153,152],"target":" sintonizzato!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665211,92],"target":"Nessuna abilità assegnata"}
+{"id":["managed","Assembly-CSharp.dll",100665212,18],"target":"Non puoi rimuovere l’abilità qui"}
+{"id":["managed","Assembly-CSharp.dll",100665220,1545],"target":"-","retention":"Retain the exact empty quick-slot marker at the first origin."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1561],"target":"-","retention":"Retain the exact empty quick-slot marker at the second origin."}
+{"id":["managed","Assembly-CSharp.dll",100665220,1577],"target":"-","retention":"Retain the exact empty quick-slot marker at the third origin."}
+{"id":["managed","Assembly-CSharp.dll",100665220,2385],"target":"*","retention":"Retain the stock asterisk binding marker."}
+{"id":["managed","Assembly-CSharp.dll",100665239,239],"target":"\n<color=#a7fc00>Ti diamo il benvenuto in ATLYSS (versione: "}
+{"id":["managed","Assembly-CSharp.dll",100665243,161],"target":"Usa Lacrima (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665262,535],"target":"Mancato"}
+{"id":["managed","Assembly-CSharp.dll",100665262,562],"target":"     Guardia spezzata"}
+{"id":["managed","Assembly-CSharp.dll",100665262,618],"target":"   Guardia"}
+{"id":["managed","Assembly-CSharp.dll",100665262,674],"target":"Critico!"}
+{"id":["managed","Assembly-CSharp.dll",100665262,711],"target":"Mancato"}
+{"id":["managed","Assembly-CSharp.dll",100665262,755],"target":"Assorbito"}
+{"id":["managed","Assembly-CSharp.dll",100665262,782],"target":"Parata"}
+{"id":["managed","Assembly-CSharp.dll",100665262,835],"target":"Immunità"}
+{"id":["managed","Assembly-CSharp.dll",100665262,859],"target":"   Guardia"}
+{"id":["managed","Assembly-CSharp.dll",100665262,965],"target":"               +{0} PE"}
+{"id":["managed","Assembly-CSharp.dll",100665270,82],"target":"FPS {0}\n","retention":"Retain the FPS abbreviation and newline in the frame-rate counter."}
+{"id":["managed","Assembly-CSharp.dll",100665270,104],"target":"LATENZA {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665277,24],"target":"{0} {1}","retention":"Retain the order and separator in the day/night clock format."}
+{"id":["managed","Assembly-CSharp.dll",100665281,83],"target":"ATTIVO"}
+{"id":["managed","Assembly-CSharp.dll",100665282,218],"target":"{0} {1}(lv-{2})</color>","retention":"Retain the full profession-cell format with dynamic name, level and trailing tag."}
+{"id":["managed","Assembly-CSharp.dll",100665292,70],"target":"PE {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665292,233],"target":"MAX","retention":"Retain the conventional MAX marker on the character experience bar."}
+{"id":["managed","Assembly-CSharp.dll",100665297,207],"target":"- Zona {0} -"}
+{"id":["managed","Assembly-CSharp.dll",100665310,280],"target":"...","retention":"Retain the three-dot stock pending party value."}
+{"id":["managed","Assembly-CSharp.dll",100665349,106],"target":"Nessun oggetto assegnato"}
+{"id":["managed","Assembly-CSharp.dll",100665349,131],"target":"Oggetto esaurito"}
+{"id":["managed","Assembly-CSharp.dll",100665397,244],"target":"-","retention":"Retain the dash used for the unresolved waypoint display."}
+{"id":["managed","Assembly-CSharp.dll",100665464,708],"target":"Entra nel dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,799],"target":"Entra nel dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665464,890],"target":"Entra nel dungeon (LV {0}-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,899],"target":"Trasmuta: Forza (gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,917],"target":"Trasmuta: Forza (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,948],"target":"Trasmuta: Destrezza (gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,966],"target":"Trasmuta: Destrezza (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,997],"target":"Applica Pietra del flusso (gratis)"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1015],"target":"Trasmuta: Mente (x{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1313],"target":"Cambia incantamento a sorte"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1359],"target":"Incanta oggetto"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1375],"target":"Nessun incantamento su questo oggetto"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1426],"target":"Impossibile incantare"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1442],"target":"Questo oggetto non si può incantare"}
+{"id":["managed","Assembly-CSharp.dll",100665477,1822],"target":"{0} {1}","retention":"Retain the original two-argument price label format."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2060],"target":"{0}/{1} {2}","retention":"Retain the exact current/required count and item label format."}
+{"id":["managed","Assembly-CSharp.dll",100665477,2234],"target":"Impossibile incantare"}
+{"id":["managed","Assembly-CSharp.dll",100665477,2441],"target":"Inserisci un oggetto da incantare"}
+{"id":["managed","Assembly-CSharp.dll",100665479,155],"target":"Impossibile trasmutare l’arma"}
+{"id":["managed","Assembly-CSharp.dll",100665479,278],"target":"Non hai abbastanza pietre della possanza"}
+{"id":["managed","Assembly-CSharp.dll",100665479,294],"target":"Non hai abbastanza pietre dell’agilità"}
+{"id":["managed","Assembly-CSharp.dll",100665479,310],"target":"Non hai abbastanza pietre del flusso"}
+{"id":["managed","Assembly-CSharp.dll",100665479,351],"target":"Ora i danni di «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,367],"target":"» dipendono dalla Forza!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,394],"target":"Ora i danni di «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,410],"target":"» dipendono dalla Destrezza!"}
+{"id":["managed","Assembly-CSharp.dll",100665479,437],"target":"Ora i danni di «"}
+{"id":["managed","Assembly-CSharp.dll",100665479,453],"target":"» dipendono dalla Mente!"}

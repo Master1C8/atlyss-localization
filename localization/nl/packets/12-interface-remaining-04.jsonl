@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 19529, ["m_Text"]], "target": "ATLYSS - Versie 0.0.0a"}
+{"id": ["asset", "level1", 19536, ["m_Text"]], "target": "Kerker betreden (LVX-XX)"}
+{"id": ["asset", "level1", 19560, ["m_Text"]], "target": "Kerker betreden (LVX-XX)"}
+{"id": ["asset", "level1", 19634, ["m_Text"]], "target": "Voorwerpenopslag"}
+{"id": ["asset", "level1", 19641, ["m_Text"]], "target": "Gaia", "retention": "Preserves the approved lobby region name."}
+{"id": ["asset", "level1", 19653, ["m_Text"]], "target": "F4", "retention": "Preserves the displayed action binding."}
+{"id": ["asset", "level1", 19673, ["m_Text"]], "target": "Afgeronde opdrachten: 0"}
+{"id": ["asset", "level1", 19686, ["m_Text"]], "target": "Spel afsluiten"}
+{"id": ["asset", "level1", 19715, ["m_Text"]], "target": "Volk"}
+{"id": ["asset", "level1", 19724, ["m_Text"]], "target": "+0000", "retention": "Preserves the signed stat preview and zero padding."}
+{"id": ["asset", "level1", 19742, ["m_Text"]], "target": "Samenvatting"}
+{"id": ["asset", "level1", 19746, ["m_Text"]], "target": "Haarcontrast"}
+{"id": ["asset", "level1", 19766, ["m_Text"]], "target": "Aantal"}
+{"id": ["asset", "level1", 19773, ["m_Text"]], "target": "Betoveren"}
+{"id": ["asset", "level1", 19783, ["m_Text"]], "target": "Gamepad gedetecteerd.\nKies een type bediening."}
+{"id": ["asset", "level1", 19798, ["m_Text"]], "target": "Splitsen"}
+{"id": ["asset", "level1", 19822, ["m_Text"]], "target": "9999", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "level1", 19846, ["m_Text"]], "target": "Ongebruikte punten"}
+{"id": ["asset", "level1", 19848, ["m_Text"]], "target": "Opdracht aannemen"}
+{"id": ["asset", "level1", 19855, ["m_Text"]], "target": "Opdrachtenlogboek: 0 / 5"}
+{"id": ["asset", "level1", 19865, ["m_Text"]], "target": "Bijnaam"}
+{"id": ["asset", "level1", 19870, ["m_Text"]], "target": "Contrast overige delen"}
+{"id": ["asset", "level1", 19882, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "level1", 19884, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "level1", 19895, ["m_Text"]], "target": "Verwijderen"}
+{"id": ["asset", "level1", 19897, ["m_Text"]], "target": "Wachtwoord voor openbare lobby"}
+{"id": ["asset", "level1", 19938, ["m_Text"]], "target": "Beschrijving van vaardigheid"}
+{"id": ["asset", "level1", 19956, ["m_Text"]], "target": "Kaartnaam"}
+{"id": ["asset", "level1", 19957, ["m_Text"]], "target": "Naam van kaartlocatie"}
+{"id": ["asset", "level1", 19963, ["m_Text"]], "target": "Wat je in openbare online lobby’s meemaakt, kan per lobby verschillen.\n\nAls host kun je zo nodig verbonden spelers verwijderen of bannen. Open daarvoor de Hostconsole in het menu onder Esc en kies een verbonden speler uit de lijst. De knoppen om spelers te verwijderen of te bannen staan onder die lijst. In de Hostconsole staan de verbindings-ID’s naast de personagenamen.\n\nJe kunt ook andere spelers dempen. Open in het spel het tabblad Spelers met [O] (standaardtoets), selecteer iemand in de lijst en druk op de knop ‘Dempen’.\n\nVeel plezier!"}
+{"id": ["asset", "level1", 19995, ["m_Text"]], "target": "Spelers"}
+{"id": ["asset", "level1", 20009, ["m_Text"]], "target": "00", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "level1", 20018, ["m_Text"]], "target": "Speler kiezen"}
+{"id": ["asset", "level1", 20019, ["m_Text"]], "target": "Loodia", "retention": "Preserves the approved lobby region name."}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Openbaar"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Vrienden"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Privé"}
+{"id": ["asset", "level1", 20042, ["m_Text"]], "target": "+0000", "retention": "Preserves the signed stat preview and zero padding."}
+{"id": ["asset", "level1", 20045, ["m_Text"]], "target": "Aansluiten bij groep"}
+{"id": ["asset", "level1", 20086, ["m_Text"]], "target": "Max. gezondheid"}
+{"id": ["asset", "level1", 20113, ["m_Text"]], "target": "Opruimen"}
+{"id": ["asset", "level1", 20123, ["m_Text"]], "target": "Punten herstellen"}
+{"id": ["asset", "level1", 20161, ["m_Text"]], "target": "00", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "level1", 20168, ["m_Text"]], "target": "Kies een opdracht."}
+{"id": ["asset", "level1", 20172, ["m_Text"]], "target": "Beschikbare punten"}
+{"id": ["asset", "level1", 20194, ["m_Text"]], "target": "Waarde"}
+{"id": ["asset", "level1", 20195, ["m_Text"]], "target": "Haarhelderheid"}
+{"id": ["asset", "level1", 20198, ["m_Text"]], "target": "Max. gezondheid"}
+{"id": ["asset", "level1", 20206, ["m_Text"]], "target": "TOETS"}
+{"id": ["asset", "level1", 20212, ["m_Text"]], "target": "Borst"}
+{"id": ["asset", "level1", 20215, ["m_Text"]], "target": "Personage kiezen"}
+{"id": ["asset", "level1", 20221, ["m_Text"]], "target": "Overig"}
+{"id": ["asset", "level1", 20222, ["m_Text"]], "target": "Verdediging"}
+{"id": ["asset", "level1", 20225, ["m_Text"]], "target": "00:00"}
+{"id": ["asset", "level1", 20228, ["m_Text"]], "target": "Lichaam"}
+{"id": ["asset", "level1", 20245, ["m_Text"]], "target": "24/24", "retention": "Preserves the stock gear count and capacity."}
+{"id": ["asset", "level1", 20253, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "level1", 20258, ["m_Text"]], "target": "Contextmelding"}
+{"id": ["asset", "level1", 20261, ["m_Text"]], "target": "*Je kunt dit ook in het instellingenmenu wijzigen.\n*Na bevestiging verschijnt deze melding niet meer."}
+{"id": ["asset", "level1", 20267, ["m_Text"]], "target": "Uitrusting"}
+{"id": ["asset", "level1", 20274, ["m_Text"]], "target": "Beschrijving van uitrusting"}
+{"id": ["asset", "level1", 20284, ["m_Text"]], "target": "Kracht"}
+{"id": ["asset", "level1", 20289, ["m_Text"]], "target": "TOETS"}
+{"id": ["asset", "level1", 20300, ["m_Text"]], "target": "Aanvalskracht"}
+{"id": ["asset", "level1", 20302, ["m_Text"]], "target": "+0000", "retention": "Preserves the signed stat preview and zero padding."}
+{"id": ["asset", "level1", 20304, ["m_Text"]], "target": "Beginuitrusting"}
+{"id": ["asset", "level1", 20305, ["m_Text"]], "target": "Leeg vak"}
+{"id": ["asset", "level1", 20322, ["m_Text"]], "target": "Uiterlijk wijzigen"}
+{"id": ["asset", "level1", 20331, ["m_Text"]], "target": "Beginvaardigheid"}
+{"id": ["asset", "level1", 20338, ["m_Text"]], "target": "Dempen"}
+{"id": ["asset", "level1", 20339, ["m_Text"]], "target": "- Geen opdrachten beschikbaar -"}
+{"id": ["asset", "level1", 20343, ["m_Text"]], "target": "Eigenschappen"}
+{"id": ["asset", "level1", 20347, ["m_Text"]], "target": "Opdrachtvoorwerp:"}
+{"id": ["asset", "level1", 20355, ["m_Text"]], "target": "*Na bevestiging verschijnt dit venster niet meer."}
+{"id": ["asset", "level1", 20362, ["m_Text"]], "target": "TOETS"}
+{"id": ["asset", "level1", 20380, ["m_Text"]], "target": "Machtssteen toepassen (x00)"}
+{"id": ["asset", "level1", 20383, ["m_Text"]], "target": "Naam van kaartinstantie"}
+{"id": ["asset", "level1", 20390, ["m_Text"]], "target": "Schadebepalende eigenschap: Kracht"}
+{"id": ["asset", "level1", 20391, ["m_Text"]], "target": "Hoogte"}
+{"id": ["asset", "level1", 20403, ["m_Text"]], "target": "1", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "level1", 20407, ["m_Text"]], "target": "Lichaamstint"}
+{"id": ["asset", "level1", 20415, ["m_Text"]], "target": "XXXX heeft je uitgenodigd voor een groep."}
+{"id": ["asset", "level1", 20420, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "level1", 20421, ["m_Text"]], "target": "+0000", "retention": "Preserves the signed stat preview and zero padding."}
+{"id": ["asset", "level1", 20427, ["m_Text"]], "target": "Typ ter bevestiging de naam van het personage."}
+{"id": ["asset", "level1", 20437, ["m_Text"]], "target": "Volgende >>"}
+{"id": ["asset", "level1", 20443, ["m_Text"]], "target": "Vaardigheden"}
+{"id": ["asset", "level1", 20457, ["m_Text"]], "target": "Naam van voorwerp"}
+{"id": ["asset", "level1", 20461, ["m_Text"]], "target": "In groep"}
+{"id": ["asset", "level1", 20464, ["m_Text"]], "target": "Bediening met gamepad"}
+{"id": ["asset", "level1", 20466, ["m_Text"]], "target": "Alles willekeurig instellen?"}
+{"id": ["asset", "level1", 20478, ["m_Text"]], "target": "Deelnemen"}
+{"id": ["asset", "level1", 20485, ["m_Text"]], "target": "Uitrusting vergelijken [F]"}
+{"id": ["asset", "level1", 20488, ["m_Text"]], "target": "K", "retention": "Preserves the displayed skill binding."}
+{"id": ["asset", "level1", 20491, ["m_Text"]], "target": "Begrepen"}

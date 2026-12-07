@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Se caută..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Nu s-a găsit nimeni."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Slot liber"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Nv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Nv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Nv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}m","retention":"The duration badge uses the same compact notation for minutes."}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}s","retention":"The duration badge uses the same compact notation for seconds."}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Aspectul se poate schimba)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Aspectul nu se poate schimba)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Obiect nevalid"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Inventar plin"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Obiectul nu poate fi pus în depozit"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Depozit plin"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"GRATUIT"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Abilitate pasivă"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Abilitate activă"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Abilitate de sprijin"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Cost în puncte: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Abilitate neînvățată"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Abilitate legată de suflet"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Abilitate pasivă"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Abilitatea nu poate fi atribuită aici"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Keeps the pending entry ellipsis."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Gazdă"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Keeps the latency placeholder and unit."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Pagina ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Joc individual"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Intră în joc"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Găzduiește jocul (public)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Găzduiește jocul (prieteni)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Găzduiește jocul (privat)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Conectare la sesiune"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"Fișierul {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Creează un personaj"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Alege un personaj"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Pentru ștergere, introdu numele corect al personajului."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Căutarea sesiunii a fost anulată."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Profilul de setări a fost salvat..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Apasă o tastă"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Neatribuit"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Retains the refresh-rate unit and its leading space."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Keeps the display-only join between the two equipment values."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Compară echipamentul ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Compară echipamentul "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Nv-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Clasă: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> Durează <color=yellow>{0} s.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>La echipare: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>La echipare: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>La echipare: mărește puterea efectului {0} cu {1}%.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>La echipare: prelungește efectul {0} cu {1} s.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>La echipare: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Coif (armură)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Armură de trunchi (armură)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Pantaloni (armură)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Pelerină (armură)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Accesoriu (armură)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Echipament misterios"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Necunoscut]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Preserves the unidentified equipment marker."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"N-ai cum să vezi ce e până nu cumperi."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} (Armă bazată pe {1})"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Atributul determinant al armei: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> Daune {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Daune de bază</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> Daune {2}"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Scut (mâna secundară)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"The item tooltip only joins two dynamic display values."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>({2} bucata)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Obiect misterios"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Necunoscut]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"N-ai cum să vezi ce e până nu cumperi."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Standalone opening tag for the following tooltip span."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"Reface {0} puncte de sănătate."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"Reface {0} puncte de mană."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"Reface {0} puncte de rezistență."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Primești {0} EXP la folosire."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Only the dynamic name and its square brackets are displayed."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Consumabil"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Obiect de schimb"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Abilitate pasivă"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Abilitate activă"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Abilitate de sprijin"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"Abilitate bazată pe {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} puncte de mană"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} puncte de sănătate"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} puncte de rezistență"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"The tooltip joins a quantity and its dynamic label with one space."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Lansare instantanee"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"Lansare în {0} s"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"Reîncărcare: {0} s"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>Se anulează la impact.</color>"}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",94191,["m_Text"]],"target":"Contraste de outros elementos"}
+{"id":["asset","resources.assets",94192,["m_Text"]],"target":"Pegar item"}
+{"id":["asset","resources.assets",94224,["m_Text"]],"target":"Sala com senha"}
+{"id":["asset","resources.assets",94244,["m_Text"]],"retention":"Numeric item quantity example.","target":"2"}
+{"id":["asset","resources.assets",94250,["m_Text"]],"target":"Confirmar"}
+{"id":["asset","resources.assets",94255,["m_Text"]],"target":"Entrar no grupo"}
+{"id":["asset","resources.assets",94290,["m_Text"]],"target":"Cor"}
+{"id":["asset","resources.assets",94299,["m_Text"]],"target":"Mensagem do dia"}
+{"id":["asset","resources.assets",94313,["m_Text"]],"target":"Boca"}
+{"id":["asset","resources.assets",94316,["m_Text"]],"target":"Pública"}
+{"id":["asset","resources.assets",94330,["m_Text"]],"target":"Aguardando o grupo"}
+{"id":["asset","resources.assets",94334,["m_Text"]],"target":"- Nome da masmorra -"}
+{"id":["asset","resources.assets",94336,["m_Text"]],"target":"Redefinir aparência"}
+{"id":["asset","resources.assets",94356,["m_Text"]],"retention":"Approved proper name in this realm option.","target":"Gaia"}
+{"id":["asset","resources.assets",94359,["m_Text"]],"target":"Controle por teclado e mouse"}
+{"id":["asset","resources.assets",94387,["m_Text"]],"target":"Nome da raça"}
+{"id":["asset","resources.assets",94426,["m_Text"]],"target":"Configurações"}
+{"id":["asset","resources.assets",94430,["m_Text"]],"target":"Cabeça"}
+{"id":["asset","resources.assets",94448,["m_text"]],"target":"(Apostador)"}
+{"id":["asset","resources.assets",94469,["m_Text"]],"target":"<< Anterior"}
+{"id":["asset","resources.assets",94474,["m_Text"]],"target":"Quantidade"}
+{"id":["asset","resources.assets",94489,["m_Text"]],"target":"Selecionar opção"}
+{"id":["asset","resources.assets",94492,["m_Text"]],"target":"Criar personagem"}
+{"id":["asset","resources.assets",94498,["m_Text"]],"target":"Missões"}
+{"id":["asset","resources.assets",94499,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",94502,["m_Text"]],"target":"Teleportar"}
+{"id":["asset","resources.assets",94513,["m_Text"]],"retention":"Signed Dexterity power example.","target":"+0000"}
+{"id":["asset","resources.assets",94536,["m_Text"]],"retention":"Numeric refresh timer format.","target":"00:00"}
+{"id":["asset","resources.assets",94538,["m_Text"]],"retention":"Approved realm name and standard PvE label.","target":"Gaia (PvE)"}
+{"id":["asset","resources.assets",94543,["m_Text"]],"target":"Esquiva %"}
+{"id":["asset","resources.assets",94608,["m_Text"]],"target":"Abandonar"}
+{"id":["asset","resources.assets",94627,["m_Text"]],"retention":"Physical first quick-item shortcut.","target":"F1"}
+{"id":["asset","resources.assets",94631,["m_Text"]],"target":"Digite a senha..."}
+{"id":["asset","resources.assets",94641,["m_Text"]],"retention":"Eighth Roman-numeral slot.","target":"VIII"}
+{"id":["asset","resources.assets",94650,["m_Text"]],"retention":"Exact stock build/version text.","target":"112025.aX"}
+{"id":["asset","resources.assets",94667,["m_Text"]],"retention":"Numeric item quantity on this slot.","target":"2"}
+{"id":["asset","resources.assets",94673,["m_Text"]],"target":"Multijogador"}
+{"id":["asset","resources.assets",94688,["m_Text"]],"target":"Barriga"}
+{"id":["asset","resources.assets",94690,["m_Text"]],"retention":"Experience progress number and percent.","target":"0 / 0 (0.0%)"}
+{"id":["asset","resources.assets",94704,["m_Text"]],"target":"Orelhas"}
+{"id":["asset","resources.assets",94715,["m_Text"]],"target":"Comprar uma unidade"}
+{"id":["asset","resources.assets",94740,["m_Text"]],"retention":"Third Roman-numeral slot.","target":"III"}
+{"id":["asset","resources.assets",94744,["m_Text"]],"retention":"Trade item capacity example.","target":"24/24"}
+{"id":["asset","resources.assets",94752,["m_Text"]],"target":"Equipamento"}
+{"id":["asset","resources.assets",94760,["m_Text"]],"retention":"Numeric quantity sample for another item.","target":"2"}
+{"id":["asset","resources.assets",94775,["m_Text"]],"target":"Caixa de dica genérica"}
+{"id":["asset","resources.assets",94780,["m_Text"]],"target":"Comprar"}
+{"id":["asset","resources.assets",94800,["m_Text"]],"target":"Matiz"}
+{"id":["asset","resources.assets",94842,["m_Text"]],"target":"Mente"}
+{"id":["asset","resources.assets",94857,["m_Text"]],"retention":"Seventh Roman-numeral slot.","target":"VII"}
+{"id":["asset","resources.assets",94862,["m_Text"]],"target":"Largar"}
+{"id":["asset","resources.assets",94868,["m_Text"]],"target":"XP para próximo nível"}
+{"id":["asset","resources.assets",94895,["m_Text"]],"target":"ATIVO"}
+{"id":["asset","resources.assets",94903,["m_Text"]],"target":"Nome do local no mapa"}
+{"id":["asset","resources.assets",94906,["m_Text"]],"target":"Espaço vazio"}
+{"id":["asset","resources.assets",94914,["m_Text"]],"target":"Orelhas"}
+{"id":["asset","resources.assets",94926,["m_Text"]],"target":"Contraste do cabelo"}
+{"id":["asset","resources.assets",94929,["m_Text"]],"target":"Poder de Ataque"}
+{"id":["asset","resources.assets",94930,["m_Text"]],"target":"Cancelar seleção"}
+{"id":["asset","resources.assets",94941,["m_Text"]],"retention":"Numeric example in the third item quantity display.","target":"2"}
+{"id":["asset","resources.assets",94989,["m_Text"]],"retention":"Consumables capacity example.","target":"0/48"}
+{"id":["asset","resources.assets",94993,["m_Text"]],"target":"Nível"}
+{"id":["asset","resources.assets",95022,["m_Text"]],"target":"Cabelo"}
+{"id":["asset","resources.assets",95034,["m_Text"]],"target":"Senha"}
+{"id":["asset","resources.assets",95042,["m_Text"]],"target":"Equipamento"}
+{"id":["asset","resources.assets",95064,["m_Text"]],"target":"Contraste do cabelo"}
+{"id":["asset","resources.assets",95076,["m_Text"]],"target":"Corpo"}
+{"id":["asset","resources.assets",95079,["m_Text"]],"target":"Entrar na masmorra (NVX-XX)"}
+{"id":["asset","resources.assets",95084,["m_Text"]],"target":"Usar"}
+{"id":["asset","resources.assets",95092,["m_text"]],"target":"(Troca de insígnias, NV12-18)"}
+{"id":["asset","resources.assets",95096,["m_Text"]],"target":"Abandonar"}
+{"id":["asset","resources.assets",95133,["m_Text"]],"target":"Cabeça"}
+{"id":["asset","resources.assets",95149,["m_Text"]],"target":"Reino da sala"}
+{"id":["asset","resources.assets",95152,["m_Text"]],"retention":"Approved realm name on the realm button.","target":"Loodia"}
+{"id":["asset","resources.assets",95153,["m_Text"]],"target":"Banir jogador"}
+{"id":["asset","resources.assets",95165,["m_Text"]],"retention":"Second experience number and percent sample.","target":"0 / 0 (0.0%)"}
+{"id":["asset","resources.assets",95220,["m_Text"]],"retention":"Roman numeral for the first equipment set.","target":"I"}
+{"id":["asset","resources.assets",95223,["m_Text"]],"target":"Nome do servidor"}
+{"id":["asset","resources.assets",95232,["m_Text"]],"target":"Raça do personagem"}
+{"id":["asset","resources.assets",95241,["m_Text"]],"target":"Outros"}
+{"id":["asset","resources.assets",95244,["m_Text"]],"target":"Configurações"}
+{"id":["asset","resources.assets",95248,["m_Text"]],"retention":"Physical third quick-item shortcut.","target":"F3"}
+{"id":["asset","resources.assets",95284,["m_Text"]],"target":"Saturação do cabelo"}
+{"id":["asset","resources.assets",95297,["m_Text"]],"retention":"Consumable inventory capacity example.","target":"24/24"}
+{"id":["asset","resources.assets",95308,["m_Text"]],"target":"Confirmar"}
+{"id":["asset","resources.assets",95337,["m_Text"]],"target":"Sala com mods"}
+{"id":["asset","resources.assets",95344,["m_Text"]],"target":"Mineração"}
+{"id":["asset","resources.assets",95348,["m_Text"]],"retention":"Quantity example in the final item slot.","target":"2"}
+{"id":["asset","resources.assets",95351,["m_Text"]],"target":"Cabeça"}
+{"id":["asset","resources.assets",95358,["m_Text"]],"target":"Espaço vazio"}
+{"id":["asset","resources.assets",95362,["m_Text"]],"target":"Apelido"}
+{"id":["asset","resources.assets",95371,["m_Text"]],"target":"Criação de personagem"}
+{"id":["asset","resources.assets",95390,["m_Text"]],"target":"Tipo de item"}
+{"id":["asset","resources.assets",95402,["m_Text"]],"target":"Estamina máxima"}
+{"id":["asset","resources.assets",95411,["m_Text"]],"target":"Quantidade"}

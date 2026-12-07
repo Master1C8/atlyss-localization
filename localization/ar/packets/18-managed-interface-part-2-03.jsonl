@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"لم يُعثر على ردهات."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"تعذّر إنشاء الردهة - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"اللعب جارٍ الآن. للانضمام إلى ردهة، يلزم الرجوع إلى القائمة الرئيسية."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"الردهة في قائمة الانتظار... يلزم اختيار شخصية للانضمام!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"نجح الاتصال! (للإلغاء: CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"نجح الاتصال! (للإلغاء: زرّ الرجوع)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"يتعذّر الانضمام - الردهة لم تعد موجودة."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"يتعذّر الانضمام - الردهة ممتلئة."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"يتعذّر الانضمام - خطأ غير متوقّع."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"يتعذّر الانضمام - رُفض الطلب."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"يتعذّر الانضمام - محاولات انضمام كثيرة جدا."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"انقطع الاتصال."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"فُعّل غيابك المؤقّت."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"أُلغي غيابك المؤقّت."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" — دعوة لك للانضمام إلى مجموعة."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Stock host badge literal includes its joining space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (غياب مؤقّت)"}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(مستوى-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(مستوى-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"ماتت شخصيتك"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"إعادة الاستخدام غير متاحة بعد"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"لا مهارة"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"إعادة الاستخدام غير متاحة بعد"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"المانا غير كافية"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"التحمّل غير كافٍ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"أخفق الإلقاء"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"الصحة ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"المانا ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"التحمّل ممتلئ"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"كمية الغرض غير كافية"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"كمية الغرض غير كافية"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"لم يُجهّز ترس"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"الترس غير صالح للاستعمال"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"الترس غير صالح للاستعمال"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"الحالة سارية بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"تتعذّر العودة من هنا"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"انقطع الإلقاء"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"ماتت شخصيتك"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"غير جاهز"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"إعياء"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"مشغول"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"نزع السلاح"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"حقيبة العتاد ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"مشغول"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"نزع السلاح"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"أُزيل من التجهيز: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"أحجار الأوهام غير كافية"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"أُزيل من التجهيز: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"جُهّز: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"لفّ خيط الصيد"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"إلغاء"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"إحياء"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"تفاعل"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"تفاعل"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"ضغط مطوّل"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"تفاعل"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"انتقال آني"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"انتقال آني"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"فتح"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"التقاط"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"المهمة غير مقبولة"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"حقيبة العتاد ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"حقيبة العتاد ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"حقيبة المستهلكات ممتلئة"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"امتلأت حقيبة «أغراض للمبادلة»"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"الكمية غير كافية من: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"حصلت على: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"التقطت {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"إعادة استعمال المستهلك غير متاحة بعد"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"ماتت شخصيتك"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"في المناطق الآمنة فقط"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"يتعذّر الاستعمال هنا"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"المستوى منخفض (المطلوب: المستوى {0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"الفئة غير مناسبة"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"حصلت على "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"أفلت الصيد"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"أُوقفت حالة مواجهة اللاعبين."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"فُعّلت حالة مواجهة اللاعبين."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"تتعذّر مواجهة اللاعبين في اللعب الفردي"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"تتعذّر مواجهة اللاعبين هنا"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"يتعذّر تبديل حالة مواجهة اللاعبين في الحلبة"}

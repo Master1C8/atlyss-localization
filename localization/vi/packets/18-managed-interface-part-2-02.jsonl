@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Đang dùng thuốc nhuộm này"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Chỉ dùng được trong Khu An Toàn"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Nghề yêu cầu - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Đã chọn nghề nhánh"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Không thể trang bị - Cấp quá thấp"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Không thể trang bị - Sai nghề"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Đang bận"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Cần đến điểm thu thập của nghề "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" để dùng"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Đang chìm dưới nước"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Cần nghề {1} cấp {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Điểm thu thập đã cạn"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Đã học kỹ năng này"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Đã học kỹ năng này"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Đã đầy Máu"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Đã đầy Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Đã đầy Thể lực"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Đã đầy Máu và Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Đã đạt cấp tối đa"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Đang có hiệu ứng mạnh hơn"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Chưa dùng điểm kỹ năng"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Chưa dùng điểm thuộc tính"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Đã đóng phòng "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Đã ngắt kết nối."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" đã được mở thành công!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Đã tắt kênh chat #ToànCục.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Đã bật kênh chat #ToànCục.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Đã tắt kênh chat #Nhóm.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Đã bật kênh chat #Nhóm.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Đã tắt kênh chat #KhuVực.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Đã bật kênh chat #KhuVực.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Chào mừng đến với ATLYSS (phiên bản: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Chat toàn cục đang tắt."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Chat nhóm đang tắt."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Chat khu vực đang tắt."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Nhập nội dung... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Chat #ToànCục... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Chat #Nhóm... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Chat #KhuVực... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Đã đuổi kết nối ID {0} - chưa gửi khóa phiên bản."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Đã đuổi kết nối ID {0} - thuộc danh sách cấm."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Đã đuổi kết nối ID {0} - sai mật khẩu."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' là lệnh không hợp lệ."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Đối số không hợp lệ."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Các lệnh: \n/shutdown - tắt máy chủ. Thêm một số để đếm ngược. (ví dụ: /shutdown 5)\n/cancelsd - hủy đếm ngược tắt máy chủ. Phải có đếm ngược đang chạy.\n/starthost - khởi động máy chủ. Máy chủ phải ở trạng thái đã tắt.\n/kick - đuổi một máy khách _gamepadIsDetected. Cần nhập số ID kết nối. (ví dụ: /kick 2)\n/ban - giống lệnh đuổi, đồng thời cấm địa chỉ của máy khách kết nối với máy chủ. (ví dụ: /ban 2)\n/clearbanlist - xóa danh sách cấm trong hồ sơ cài đặt chủ phòng.\n/clients - liệt kê tất cả máy khách _gamepadIsDetected và ID kết nối của chúng.\n/maplist - liệt kê mọi phiên bản đồ đã tải trên máy chủ.\n/clear - xóa nhật ký bảng điều khiển."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Máy chủ đang trong quá trình tắt."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Máy chủ hiện không trong quá trình tắt."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Máy chủ đang chạy."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Không có máy khách _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Không thể đuổi chủ phòng!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"Không tồn tại connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Không có máy khách _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Không thể cấm chủ phòng!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"Không tồn tại connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Danh sách cấm không có máy khách nào."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Không có máy khách _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Tìm thấy {0} máy khách _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Chưa tải phiên bản đồ nào."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Tìm thấy {0} phiên bản đồ."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Đã xóa danh sách cấm."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Đã cấm connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Đã đuổi connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Mẫu: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Đang kết nối"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Nhãn kỹ thuật connID và các trường dữ liệu hiện tại của dòng máy khách."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Không thể đuổi chủ phòng!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Không thể cấm chủ phòng!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Mật khẩu: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Không có mật khẩu"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Phòng bạn bè (Chỉ qua lời mời)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Phòng Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Cổng: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Kết nối: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Phòng Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") đã được khởi tạo..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Nhập '/help' để xem danh sách lệnh của bảng điều khiển."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Không được dùng '<' và '>' trong tin nhắn máy chủ."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Phòng chưa có tên"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Người chơi: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Độ trễ: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Đã ẩn phòng. Đang tìm lại..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Đã xóa bộ nhớ đệm phòng bị ẩn..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Phòng bị ẩn: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam chưa được khởi tạo."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Mở phòng"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Phòng công khai hiện trong danh sách để bất kỳ ai cũng có thể vào."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Có thể vào phòng bạn bè qua lời mời hoặc danh sách bạn bè trên Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Chỉ vào được phòng riêng tư khi chủ phòng mời."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam chưa được khởi tạo."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Đang tìm..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Nhập mật khẩu"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Phòng đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Có mật khẩu"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Vào phòng (Bạn bè)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Khác phiên bản"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Không hợp lệ"}

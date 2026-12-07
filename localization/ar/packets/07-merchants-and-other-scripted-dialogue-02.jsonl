@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"تنبعث من البوابة قوة شريرة! لا تشبه أي بوابة مرّت عليك من قبل."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"ما المصير الذي ينتظرك؟"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"إلغاء"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"ما المصير الذي ينتظرك؟"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلغاء"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"تحياتي، يا روح تائهة."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"لا يزال في هذا العالم الكثير مما لم يُرَ بعد، لكن لا سبيل إلى بلوغه الآن."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"إلى أن نعثر على الحراس، سأكافئك مقابل سند خبرة."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"وداعا."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"هل بحوزتك سند خبرة؟ يمكنني أن أفتح لك سبيلا جديدا في مقابله..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"وداعا."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"ليجلب لك حوت السماء الحظ..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"لا يمكنني قبول هذا العرض."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"هااا...! ما هذا الذي أمامنا...؟!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"وجه جديد من عالم آخر بعيد؟"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"... حقا؟ هذا كلام له وزن! وأنا أعرف وزن الصخر!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"أنا روكا! ما حدا بيضاهيني بالتعدين!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"أنا مثلك، جئت من أرض بعيدة، بعيدة جدا. لكنني تأقلمت، وهلق رح تبان شطارتي!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"يا ترى مين رح تكون له الكلمة، أنت ولا هالخامات؟"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"وداعا."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"مهام الصنع؟"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"هل لديك شيء للبيع؟"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"كيف أستخرج الخام؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"أهلا! بدّك شي من عندي؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"يا هلا! في شي فيني ساعدك فيه؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"كل يوم حلو للتعدين!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"هيه هيه! حان وقت الصنع؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"وداعا."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"كيف أستخرج الخام؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"مهام الصنع؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"لنتاجر!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"تمام، هاي القائمة، قائمة القوائم!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"لنتاجر!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"يعنييي، عندي عرض على معاول التعدين ما له مثيل بمكان ثاني!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"إذا معك سبائك، منقدر نصنع منها عتاد!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"أوه! عندي استعداد نتاجر!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"وداعا."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"مهام الصنع؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"آه! الموضوع أسهل بكثير مما يخطر ببالك!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"أول شي بدك معول تعدين. المعول موجود عندي للبيع... الحسومات عندي أحسن!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"بعد المعول يجي دور العثور على مكمن خام! بيبرق وبيتألّق ولمعته واضحة."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"أول شي الاقتراب من هالمكمن، وبعدها يبلّش الضرب باستعمال معولك! والمعول غرض يُستهلك، هالشي مهم!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"مستوى المكمن مهم كمان! كل ما ارتفع مستواك في التعدين مقارنة بمستواه، قلّت حصيلتك من الخبرة."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"التعدين بيستمر لحد ما ينفد الخام من المكمن. وما في داعي للقلق، مع الوقت هالأشياء بترجع!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"... وهيك هاي كل القصة! ممتعة؟ مملّة؟ أنا بقول حلوة!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"في شي تاني؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"مهام الصنع؟"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"لنتاجر!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"رائع! كل الشكر!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"صفقة منيحة، بقبل فيها!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"شكرا شكرا!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"نأأ، ما بقبل هالشي."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"رح ننجح!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"هالموضوع بقدرتك!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"كأنها خلصت!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"تمام! حلو حلو!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"أهلا بك..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"هل هناك رغبة في التبادل؟ (أتمنى أن يكون معك شيء يؤكل، فأنا أتضوّر جوعا...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"في وقت آخر."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"هل لديك أي مهام؟"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"بكل تأكيد، لنتاجر."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"أهلا بك. هل نتاجر؟"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"هل لديك أي مهام؟"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"لنتاجر!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"حسنا، ما الموجود على القائمة؟"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"هل لديك أي مهام؟"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"في الواقع قد تكون لديّ فكرة."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"لنتاجر."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"هم، شكرا جزيلا!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"صفقة جيدة."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"مم، همم."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"لا أستطيع قبوله."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"لست مهتما، المعذرة."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"حسنا، حظا طيبا."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"أتمنى لك كل التوفيق."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"رائع..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"جميل، شكرا."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"أهلا وسهلا! في بالك صيد سمك؟"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"اسمي تورتا. عندي كل شي يلزمك للصيد."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"أي سمكة تقع بسنّارتك أقدر أبادلها عندي! شو رأيك؟"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"سأتاجر."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"يوم حلو لصيد السمك، صح؟"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"معك سنّارة صيد؟"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"شي نشربه، وبعدين عالصيد!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"دايما يومنا حلو، ما في يوم سيّئ."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"نفسك في صيد السمك؟"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"سأتاجر."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"هاي بضاعتي!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"عندي خصم حلو على سنّارات الصيد!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"هالخبر بيفرّح! البضاعة عندي."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"في صيدة حلوة اليوم؟"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"إلى اللقاء."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"شكرا على الصفقة!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"شكرا لك!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"اتفقنا، والاتفاق اتفاق!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"يا حلو هالأوقات."}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"المعذرة، ما بقبل هالشي."}

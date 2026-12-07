@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Không tìm thấy phòng."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Không tạo được phòng - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Bạn đang ở trong trò chơi. Hãy trở về menu chính để vào phòng."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Đang chờ vào phòng... Chọn nhân vật để tham gia!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Kết nối thành công! (CTRL + F12 để hủy)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Kết nối thành công! (Nút Back để hủy)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Không thể vào - Phòng không còn tồn tại."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Không thể vào - Phòng đã đầy."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Không thể vào - Lỗi ngoài dự kiến."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Không thể vào - Yêu cầu bị từ chối."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Không thể vào - Đã thử vào quá nhiều lần."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Đã ngắt kết nối."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Bạn đã chuyển sang trạng thái AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Bạn đã thoát trạng thái AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" đã mời bạn vào nhóm."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"The host-name renderer prefixes the host nickname in multiplayer, and four settings labels identify this prefix as [HOST]. The proposed fragment restores that label with its trailing separator. The assembled form is ‘[HOST] Linh <color=yellow>(Lv-8)</color> (AFK)’ when the matching level and AFK state are present."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Nhãn trạng thái AFK được ghép sau bảng tên."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(cấp {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(cấp {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Bạn đã chết"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Đang hồi chiêu"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Không có kỹ năng"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Đang hồi chiêu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Không đủ Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Không đủ Thể lực"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Thi triển thất bại"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Đã đầy Máu"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Đã đầy Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Đã đầy Thể lực"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Không đủ vật phẩm"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Không đủ vật phẩm"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Chưa trang bị khiên"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Không dùng được khiên"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Không dùng được khiên"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Đã có hiệu ứng này"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Không thể hồi quy ở đây"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Bị gián đoạn"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Bạn đã chết"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Chưa sẵn sàng"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Kiệt sức"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Đang bận"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Đã bị tước vũ khí"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Túi trang bị đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Đang bận"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Đã bị tước vũ khí"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Đã tháo "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Không đủ Đá Ảo Ảnh"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Đã tháo "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Đã trang bị "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"THU DÂY"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"HỦY"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"HỒI SINH"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"TƯƠNG TÁC"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"TƯƠNG TÁC"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"GIỮ"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"TƯƠNG TÁC"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"DỊCH CHUYỂN"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"DỊCH CHUYỂN"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"MỞ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"NHẶT"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Chưa nhận nhiệm vụ"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Túi trang bị đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Túi trang bị đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Túi vật phẩm tiêu hao đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Túi vật phẩm trao đổi đã đầy"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Không đủ "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Bạn nhận được: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Đã nhặt {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Vật phẩm tiêu hao đang hồi chiêu"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Bạn đã chết"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Chỉ dùng trong Khu An Toàn"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Không thể dùng ở đây"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Cấp quá thấp (Cần cấp {0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Sai nghề"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Thu được "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Tuột mất rồi"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"Đã tắt cờ PvP."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"Đã bật cờ PvP."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"Không thể PvP trong chế độ chơi đơn"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"Không thể PvP ở đây"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Không thể bật hoặc tắt PvP trong Đấu Trường"}

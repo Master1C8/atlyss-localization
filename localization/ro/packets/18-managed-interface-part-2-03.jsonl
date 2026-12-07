@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Nu s-a găsit nicio sesiune."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Crearea sesiunii a eșuat - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Ești deja în joc. Revino în meniul principal ca să intri într-o sesiune."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Sesiune în așteptare... Alege un personaj ca să intri!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Conexiune reușită! (CTRL + F12 pentru anulare)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Conexiune reușită! (butonul Back pentru anulare)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Nu poți intra - sesiunea nu mai există."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Nu poți intra - sesiunea este plină."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Nu poți intra - eroare neașteptată."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Nu poți intra - acces refuzat."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Nu poți intra - prea multe încercări."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Te-ai deconectat."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Acum ești AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Nu mai ești AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" te-a invitat în grup."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"The four display settings quote the exact stock HOST marker. Preserve the trailing space before the nickname."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Retains the standard AFK nameplate tag and its stock separator."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Nv-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Nv-{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Ai murit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Încă în reîncărcare"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Nicio abilitate"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Încă în reîncărcare"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Mană insuficientă"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Rezistență insuficientă"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Lansare eșuată"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Sănătate la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mană la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Rezistență la maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Cantitate insuficientă"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Cantitate insuficientă"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Nu ai scut echipat"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Scutul nu poate fi folosit"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Scutul nu poate fi folosit"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Efectul e deja activ"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Nu poți folosi Întoarcere aici"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Lansare întreruptă"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Ai murit"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Încă indisponibil"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Oboseală"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Acțiune în desfășurare"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Nu poți folosi arma"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Inventarul de echipament e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Acțiune în desfășurare"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Nu poți folosi arma"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Ai scos: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Nu ai destule Pietre ale iluziilor"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Ai scos: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Ai echipat: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"MULINEAZĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ANULEAZĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"ÎNVIE"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERACȚIONEAZĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERACȚIONEAZĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"ȚINE APĂSAT"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERACȚIONEAZĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"TELEPORTEAZĂ-TE"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"TELEPORTEAZĂ-TE"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"DESCHIDE"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"RIDICĂ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Nu ai misiunea"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Inventarul de echipament e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Inventarul de echipament e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Inventarul de consumabile e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Inventarul de obiecte de schimb e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Nu ai destule resurse: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Ai obținut: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Ai ridicat {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Consumabilul e în reîncărcare"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Ai murit"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Doar într-o zonă sigură"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Nu se poate folosi aici"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Nivel prea mic (necesar: nv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Clasă necompatibilă"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Ai obținut: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"A scăpat"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP dezactivat."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP activat."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"PvP nu e disponibil în jocul individual"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"PvP nu e disponibil aici"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Nu poți schimba starea PvP în arenă"}

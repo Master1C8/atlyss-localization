@@ -1,0 +1,90 @@
+{"id":["asset","resources.assets",106960,["m_Text"]],"retention":"Current and maximum value separator.","target":"/"}
+{"id":["asset","resources.assets",106977,["m_Text"]],"retention":"Initial attribute points in the allocation UI.","target":"0"}
+{"id":["asset","resources.assets",107091,["m_Text"]],"retention":"Second Roman-numeral slot marker.","target":"II"}
+{"id":["asset","resources.assets",107093,["m_Text"]],"retention":"Mana amount sample.","target":"12"}
+{"id":["asset","resources.assets",107114,["m_Text"]],"target":"Console do anfitrião"}
+{"id":["asset","resources.assets",107119,["m_Text"]],"retention":"Stamina amount sample.","target":"12"}
+{"id":["asset","resources.assets",107189,["m_Text"]],"retention":"Player level example.","target":"22"}
+{"id":["asset","resources.assets",107190,["m_Text"]],"target":"Ativar efeito de redução de bits"}
+{"id":["asset","resources.assets",107193,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",107195,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",107219,["m_Text"]],"target":"Movimentar\nEmbainhar arma (pressionar)"}
+{"id":["asset","resources.assets",107247,["m_Text"]],"target":"Desativar brilho de encantamento"}
+{"id":["asset","resources.assets",107276,["m_Text"]],"retention":"Dungeon Key counter example.","target":"99"}
+{"id":["asset","resources.assets",107284,["m_Text"]],"target":"Espaço de habilidade 6"}
+{"id":["asset","resources.assets",107285,["m_Text"]],"target":"Espaço de habilidade 6"}
+{"id":["asset","resources.assets",107380,["m_Text"]],"target":"Controles"}
+{"id":["asset","resources.assets",107381,["m_Text"]],"target":"Controles"}
+{"id":["asset","resources.assets",107400,["m_Text"]],"target":"Interagir\nEspaço de habilidade"}
+{"id":["asset","resources.assets",107476,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",107519,["m_Text"]],"target":"Configurações do cursor"}
+{"id":["asset","resources.assets",107520,["m_Text"]],"target":"Configurações do cursor"}
+{"id":["asset","resources.assets",107564,["m_Text"]],"target":"Movimentação"}
+{"id":["asset","resources.assets",107565,["m_Text"]],"target":"Movimentação"}
+{"id":["asset","resources.assets",107567,["m_Text"]],"retention":"Initial experience value.","target":"0"}
+{"id":["asset","resources.assets",107602,["m_Text"]],"target":"Investida"}
+{"id":["asset","resources.assets",107614,["m_Text"]],"target":"Matiz do cabelo"}
+{"id":["asset","resources.assets",107617,["m_Text"]],"target":"Modo de cursor por hardware"}
+{"id":["asset","resources.assets",107618,["m_Text"]],"target":"Modo de cursor por hardware"}
+{"id":["asset","resources.assets",107626,["m_Text"]],"target":"Redefinir"}
+{"id":["asset","resources.assets",107675,["m_Text"]],"target":"Espaço de habilidade 3"}
+{"id":["asset","resources.assets",107676,["m_Text"]],"target":"Espaço de habilidade 3"}
+{"id":["asset","resources.assets",107726,["m_Text"]],"retention":"Initial level display value.","target":"0"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",1,"m_Text"]],"target":"Média"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",2,"m_Text"]],"target":"Baixa"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",3,"m_Text"]],"target":"Muito baixa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",1,"m_Text"]],"target":"Média"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",2,"m_Text"]],"target":"Baixa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",3,"m_Text"]],"target":"Muito baixa"}
+{"id":["asset","resources.assets",107769,["m_Text"]],"target":"Informações de dano / atributo base"}
+{"id":["asset","resources.assets",107797,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",107798,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",107813,["m_Text"]],"target":"Espaço de habilidade 4"}
+{"id":["asset","resources.assets",107833,["m_Text"]],"retention":"Numeric level in this HUD label.","target":"22"}
+{"id":["asset","resources.assets",107851,["m_Text"]],"target":"Cauda"}
+{"id":["asset","resources.assets",107892,["m_Text"]],"target":"Aparência do cursor"}
+{"id":["asset","resources.assets",107895,["m_Text"]],"target":"Ocultar contador de FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107896,["m_Text"]],"target":"Ocultar contador de FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107903,["m_Text"]],"target":"Filtragem anisotrópica"}
+{"id":["asset","resources.assets",107915,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",107925,["m_Text"]],"retention":"Initial evasion stat.","target":"0"}
+{"id":["asset","resources.assets",107932,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",107964,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",107980,["m_Text"]],"retention":"Shadow resistance sample.","target":"99"}
+{"id":["asset","resources.assets",108056,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108078,["m_Text"]],"retention":"Numeric mana amount in the action slot.","target":"12"}
+{"id":["asset","resources.assets",108088,["m_Text"]],"target":"Nível exigido"}
+{"id":["asset","resources.assets",108092,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108102,["m_Text"]],"retention":"Numeric stamina amount in the action slot.","target":"12"}
+{"id":["asset","resources.assets",108122,["m_Text"]],"target":"Mover de lado ao atacar em movimento"}
+{"id":["asset","resources.assets",108123,["m_Text"]],"target":"Mover de lado ao atacar em movimento"}
+{"id":["asset","resources.assets",108142,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",108156,["m_Text"]],"retention":"Initial Dexterity display.","target":"0"}
+{"id":["asset","resources.assets",108243,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108244,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108268,["m_Text"]],"retention":"Initial magic power display.","target":"0"}
+{"id":["asset","resources.assets",108368,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",108382,["m_Text"]],"retention":"Second slot Roman numeral in this display.","target":"II"}
+{"id":["asset","resources.assets",108396,["m_Text"]],"target":"Volume da voz\n"}
+{"id":["asset","resources.assets",108397,["m_Text"]],"target":"Volume da voz\n"}
+{"id":["asset","resources.assets",108419,["m_Text"]],"target":"Segurar tecla de movimento lateral"}
+{"id":["asset","resources.assets",108445,["m_Text"]],"target":"Bloquear (segurar)\nSeleção na interface -"}
+{"id":["asset","resources.assets",108476,["m_text"]],"target":"Mensagem do acionador"}
+{"id":["asset","resources.assets",108497,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108498,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",108514,["m_Text"]],"target":"Crítico mág."}
+{"id":["asset","resources.assets",108539,["m_Text"]],"retention":"Skill point notification numeric sample.","target":"99"}
+{"id":["asset","resources.assets",108555,["m_Text"]],"target":"Espaço de habilidade 5"}
+{"id":["asset","resources.assets",108560,["m_Text"]],"target":"Bilinear (suave)"}
+{"id":["asset","resources.assets",108561,["m_Text"]],"target":"Bilinear (suave)"}
+{"id":["asset","resources.assets",108563,["m_Text"]],"target":"Exibir recarga nos espaços de ação"}
+{"id":["asset","resources.assets",108572,["m_Text"]],"target":"Canais de áudio"}
+{"id":["asset","resources.assets",108628,["m_Text"]],"target":"Atalho de item 2"}
+{"id":["asset","resources.assets",108629,["m_Text"]],"target":"Atalho de item 2"}
+{"id":["asset","resources.assets",108632,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",108645,["m_Text"]],"target":"Matiz do cabelo"}
+{"id":["asset","resources.assets",108660,["m_Text"]],"target":"Espaço de habilidade 2"}
+{"id":["asset","resources.assets",108672,["m_Text"]],"retention":"Roman numeral for the alternate set.","target":"II"}
+{"id":["asset","resources.assets",108701,["m_Text"]],"target":"Configurações de controles"}

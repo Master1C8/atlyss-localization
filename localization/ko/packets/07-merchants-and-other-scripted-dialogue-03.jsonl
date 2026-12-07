@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"응? 아, 안녕. 무슨 일이야?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"난 비비안이야. 앤절라의 제자지."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"무기랑 방어구에 마법을 부여하는 게 내 전문이야."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"돈이 좀 있으면 도와줄 수도 있어. 예의 바르게 부탁하면 말이야."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"그래서어... 어쩔래? 내 솜씨 좀 빌려 볼래?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"나중에."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"당연하지!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"음, 왜?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"응? 무슨 일이야?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"음, 마법 부여할 거라도 있어?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"야! 그렇게 놀라게 하지 좀 마. 어휴."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니야."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"물어볼 게 있는데..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"내 장비에 마법을 부여해 줘!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"좋아, 돈은 있길 바라."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"내가 싸게 해 주는 편은 아니니까 잘 생각해."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"응? 아, 맞다. 그것도 할 수 있지."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"이번엔 마법 부여할 새 장비였으면 좋겠는데..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"그으래, 해 보자."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"또 봐!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"음, 왜?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"제발 어처구니없는 질문은 하지 말고..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"마법 부여 얘기야?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"그래, 듣고 있어."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니야."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"너 귀엽다!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"제자라고?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"마법 부여가 뭐야?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"무기 피해 적용 능력치가 뭐야?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"좋아, 마법 부여가 어떻게 되는지 알려 줄게."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"장비 하나를 내게 주면 돼. 무기든 방어구든 괜찮아."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"장비에 따라 크라운이 들어. 희귀 아이템에 마법을 부여하려면 교환 아이템도 필요하고."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"다만 장비 자체가 이색 등급이면 안 돼. 그런 건 마법을 부여할 수 없거든."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"마법 부여는 섬세한 작업이라 원하는 마법을 골라 넣기는 거의 불가능해."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"그래서 매번 무작위로 마법이 부여돼."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"다 알아들었으면 좋겠네. 또 처음부터 설명하긴 싫거든."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"고마워, 또 봐!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"마법을 부여할 게 있어."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"으, 입 좀 다물어..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"그래, 그건 질문이 아니잖아."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"진심이야? 내가 네 얼굴을 걷어차고 나면 그런 말 못 할 텐데."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"가끔은 입 밖에 안 내는 게 나은 말도 있거든."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"그냥 속으로만 생각해, 친구."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"맞아, 난 앤절라의 제자야. 앤절라 밑에서 배우는 신비술사지."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"공격 마법 쪽에서 벗어나 마법 부여를 더 공부하고 있어."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"이쪽이 더 마음 편하거든. 일이 잘 풀리면 돈도 꽤 되고."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"난 앤절라를 존경해. 그분이 아니었으면 지금의 나도 없었겠지. 너도 그분을 존중해 줘."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"그래. 장착할 수 있는 무기를 마법 부여 슬롯에 넣으면 그 무기의 피해에 적용되는 능력치를 바꿀 수 있어."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"어떤 능력치로 바꾸느냐에 따라 필요한 돌이 달라."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"힘으로 바꾸려면 완력의 돌이 필요해."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"손재주는 민첩의 돌이 필요하고."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"마지막으로 정신은 플럭스의 돌이 필요해. 알겠지? 아무튼..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"무기에 원래 적용되는 능력치로 바꾸는 거라면 돌은 안 들어. 괜찮지?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"돌은 세계 곳곳에서 찾을 수 있어. 상인한테 사도 되고."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"돌이 비싸니까 내가 거기에 비용을 더 얹진 않을게. 뭐... 고맙게 생각하라고."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"이거 이제 몇 번째야?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"나온 건 나온 거야."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"뭐, 그렇게 나빠 보이진 않네."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"어차피 주사위 굴리기나 마찬가지니까."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"음, 이렇게 나올 줄은 몰랐네."}

@@ -1,0 +1,97 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100666379, 64], "target": "この染料はすでに使用中です"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 18], "target": "安全地帯でのみ使用できます"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 113], "target": "必要なクラス： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 163], "target": "すでにサブクラスが設定されています"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 32], "target": "レベルが足りないため装備できません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 123], "target": "クラスが合わないため装備できません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 93], "target": "別の操作中です"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 168], "target": "この道具には "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 184], "target": " の採集地点が必要です"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 222], "target": "水中では使えません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 371], "target": "必要：Lv.{0}の{1}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 441], "target": "採集できるものがありません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666419, 14], "target": "まだ使えません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 59], "target": "このスキルは習得済みです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 147], "target": "このスキルは習得済みです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 73], "target": "体力が満タンです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 139], "target": "マナが満タンです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 205], "target": "スタミナが満タンです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 281], "target": "体力とマナが満タンです"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 333], "target": "最大レベルに達しています"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 448], "target": "より強い状態効果がかかっています"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 557], "target": "スキルポイントを使っていません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 642], "target": "能力値ポイントを使っていません"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666452, 19], "target": "ホストを終了： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666454, 19], "target": "切断されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666459, 20], "target": " のホストを開始しました！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 9], "target": "<color=yellow>#Global チャットを無効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 22], "target": "<color=yellow>#Global チャットを有効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 9], "target": "<color=#B2EC5D>#Party チャットを無効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 22], "target": "<color=#B2EC5D>#Party チャットを有効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 9], "target": "<color=#FF8A90>#Zone チャットを無効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 22], "target": "<color=#FF8A90>#Zone チャットを有効にしました。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666481, 115], "target": "\n<color=#a7fc00>ATLYSSへようこそ (バージョン： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 455], "target": "グローバルチャットは無効です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 475], "target": "パーティーチャットは無効です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 495], "target": "エリアチャットは無効です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 390], "target": "テキストを入力… (/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 713], "target": "#Global チャット… (>/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 807], "target": "#Party チャット… (/g, >/p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 919], "target": "#Zone チャット… (/g, /p, >/z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 42], "target": "接続ID {0}を切断しました。バージョンキーが送信されていません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 139], "target": "接続ID {0}を切断しました。接続禁止になっています。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 326], "target": "接続ID {0}を切断しました。パスワードが違います。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 27], "target": "' は無効なコマンドです。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 38], "target": "引数が無効です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 57], "target": "コマンド一覧： \n/shutdown - サーバーを停止します。秒数を指定するとカウントダウンします。(例： /shutdown 5)\n/cancelsd - 進行中のサーバー停止カウントダウンを取り消します。実行にはカウントダウンの開始が必要です。\n/starthost - サーバーを起動します。停止中のみ実行できます。\n/kick - _gamepadIsDetected クライアントを切断します。引数に接続ID番号を指定してください。(例： /kick 2)\n/ban - クライアントを切断し、さらにそのアドレスからの接続を禁止します。(例： /ban 2)\n/clearbanlist - ホスト設定に保存された接続禁止リストを消去します。\n/clients - サーバーの _gamepadIsDetected クライアントを接続IDとともにすべて表示します。\n/maplist - サーバーで読み込み済みの全マップインスタンスを表示します。\n/clear - コンソールのログを消去します。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 122], "target": "サーバーはすでに停止処理中です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 172], "target": "サーバーは停止処理中ではありません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 233], "target": "サーバーはすでに稼働しています。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 333], "target": "_gamepadIsDetected クライアントがいません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 414], "target": "ホストは切断できません！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 457], "target": "接続ID {0}は存在しません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 586], "target": "_gamepadIsDetected クライアントがいません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 667], "target": "ホストの接続は禁止できません！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 710], "target": "接続ID {0}は存在しません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 798], "target": "接続禁止リストにクライアントがいません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 851], "target": "_gamepadIsDetected クライアントがいません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 868], "target": "_gamepadIsDetected クライアントが{0}件見つかりました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1029], "target": "読み込み済みのマップインスタンスがありません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1046], "target": "マップインスタンスが{0}件見つかりました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666594, 31], "target": "接続禁止リストを消去しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666595, 130], "target": "接続ID {0}からの接続を禁止しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666596, 52], "target": "接続ID {0}を切断しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666606, 102], "target": "{0} [パターン：{1}]"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 0], "target": "接続中"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 69], "target": "[connID: {0}] {1} {2}", "retention": "The abbreviated connection identifier and caller-provided fields retain the stock console format."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666618, 41], "target": "ホストは切断できません！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666619, 41], "target": "ホストの接続は禁止できません！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 55], "target": "パスワード： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 89], "target": "パスワードなし"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 123], "target": "フレンドロビー (招待制)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 151], "target": "Steamworksロビー"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 169], "target": "ポート：{0} (TCP)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 211], "target": "接続数：{0} / {1}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 13], "target": "Steamロビー ("}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 29], "target": ") を初期化しました…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 45], "target": "コンソールコマンドの一覧は '/help' で表示できます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666628, 51], "target": "サーバーメッセージに '<' と '>' は使えません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 24], "target": "無題のロビー"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 59], "target": "プレイヤー： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 116], "target": "通信遅延：{0}ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666640, 5], "target": "ロビーを非表示にしました。検索を更新しています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666651, 26], "target": "非表示ロビーのキャッシュを消去しました…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666652, 108], "target": "非表示ロビー：{0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 27], "target": "Steamが初期化されていません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 45], "target": "ロビーをホスト"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 93], "target": "公開ロビーは一覧に表示され、誰でも参加できます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 111], "target": "フレンドロビーには、招待またはSteamのフレンドリストから参加できます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 129], "target": "非公開ロビーには、ホストからの招待でのみ参加できます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 30], "target": "Steamが初期化されていません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 285], "target": "検索中…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666665, 35], "target": "パスワードを入力"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 475], "target": "ロビーが満員です"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 585], "target": "パスワードあり"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 620], "target": "参加 (フレンド)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 664], "target": "バージョンが違います"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 693], "target": "無効"}

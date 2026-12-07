@@ -1,0 +1,119 @@
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Vennél festéket?"}
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Vennél festéket?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Találkoztunk már?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Megint itt? Vennél festéket?"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Rengeteg szín közül válogathatsz, nálam mind megvan!"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89355,["_shopkeepResponses",0]],"target":"Köszönöm!"}
+{"id":["asset","resources.assets",89355,["_shopkeepRejections",0]],"target":"Inkább nem veszek."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Neked adom ezeket a kincseket, ha nálad van, amire vágyom…"}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Mind a tiéd lesz, ha elhozod, amire vágyom…"}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Igeeeen…"}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Igen, igen, igen! Nálad van, ami nekem kell? Cserébe odaadom, ami neked kell."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Mindegy."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Szia, vándor! Frankie vagyok."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Akad nálam pár érdekes portéka. Megnézed őket?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Majd máskor…"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Nem veszélyes itt?"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Persze, vásárolok."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Szeretnél venni valamit?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hé, ne törődj velem! Szellemek ide vagy oda, én itt árulok!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Mit keresel?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Szia! Van nálam pár eladó holmi."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Most nem."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Nem veszélyes itt?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Rendben, vásárolok."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Vannak eladó képességtekercseim!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Tankolj fel zsemlecsuprokból, jó?"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Hehe, vicces, hogy pont ezt kérdezed…"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Nem kell aggódni. Nekem nem olyan fenyegetőek azok az élőholtak."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Bár… amik a katakombákban vannak odébb, azok egy kicsit ijesztőek. Van ott pár kincs, amit meg lehet szerezni, tudod…"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Ha be tudnék jutni úgy, hogy nem ölnek meg, egész jó üzletet csinálhatnék."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Vigyázz, ha valaha úgy döntesz, hogy bemész."}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",0]],"target":"Nagyon köszönöm, vándor!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",1]],"target":"Szép, szép kis pénz!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",2]],"target":"Nem rossz választás, mi?"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",3]],"target":"Úgy látszik, nem is olyan rossz itt kinn."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",0]],"target":"Nem megy, bocsi!"}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",1]],"target":"Ilyen üzletbe nem megyek bele."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",2]],"target":"Én ilyesmit nem keresek."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hehe, ugyan mi van itt?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Talán egy vevőt lát Skrit?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Á… igen, igen, igen, Skrit üdvözöl…"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Úgy érzed, melléd áll a szerencse? Nem úgy mennek a dolgok, ahogy szeretnéd?"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Skrit némi pénzt szívesen elfogad, hogy talán előnyhöz juss az utadon…"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Skrit jól ismeri a balszerencsét, de mindig a pénz beszél. A csillogó érme billenti a mérleget."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ha van mit bedobnod, csak szólj Skritnek, hehe…"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Á, inkább megyek. Viszlát!"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Belevágok."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Skritnél akad pár szép, csillogó holmi…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Skrit szerint úgy érzed, rád mosolygott a szerencse…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Billentsük meg a mérleget…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hehe, készen állsz játszani a szerencséddel?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Talán később."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Szerencsejáték?"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Rendben, vágjunk bele."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Hehe… Skritnél van a portéka."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Skritnek tetszik a döntésed! Chk'Chk'Chk…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Lássuk, hová esik a golyó…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Sok szép, csillogó holmi van itt…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Nekem ennyi volt…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Eh? Lehet, hogy Skrit elfelejtette mondani."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Adj Skritnek egy kis pénzt, és talán kapsz érte valami jót…"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Ahhoz viszont semmi közöd, honnan szerzi Skrit a portékát! Maradjon köztünk!"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Ingyen is újrasorsolhatod Skrit kínálatát! Csak akkor látod, mi az, ha megveszed."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Ahogy erősödsz az utadon, Skrit egyre jobb portékát kínál. Jegyezd meg jól!"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Rendben, viszlát."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Játszom."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",0]],"target":"Hm…"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",1]],"target":"Próbára tetted a szerencsédet, mi?"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",2]],"target":"Á, mi ez? Ehehe…"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",3]],"target":"Skrit szerint áll az alku."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",0]],"target":"Skritnek nem kell a holmid."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",1]],"target":"Hááát, nem!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",2]],"target":"Ez itt nem csillogó érme!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",3]],"target":"Te vásárolsz Skrittől, Skrit nem vásárol tőled!"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Bark Bark! (Tárgyakat, tárgyakat!!)"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Hagyd csak…"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (Csak ennyi?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Bark Bark! (Tárgyakat, tárgyakat!!)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Roo, Roo, Roo! (Épp ideje! Hol a holmi?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Rooh, Bark!! (Hoztál nekem valamit?)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát!"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Grrr... (Csak ennyi?)"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Üdvözöllek. Úgy sejtem, felkeltettem az érdeklődésedet."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Én vagyok az Illúziótükör, Angela alkotása. Csak én hallom a hangomat, és az, aki hozzám szól."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Hozz nekem illúzióköveket, és végleg megváltoztathatom a külsődet. Azt azonban tartsd észben, hogy más faj alakját nem veheted fel."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Illúziókövek?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"A felszerelés külseje?"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",3,"_selectionCaption"]],"target":"Belenézek a tükörbe."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ó, igen. Megihletett valami, hogy új külsőt válassz?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Úgy látom, megjött az ihlet…"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Készen állsz új külsőt ölteni?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Illúziókövek?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"A felszerelés külseje?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Belenézek a tükörbe."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Kezdjük?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Mit képzeltél el?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Milyen külsőt szeretnél?"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Lássunk hozzá."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Viszlát."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Az illúziókövekből merítem az erőmet, vagyis inkább ezekkel teszem, amit kérsz tőlem."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Fizetőeszköznek nem igazán számítanak. A csereáruk közé soroljuk őket."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Borsos áron vehetsz illúziókövet, vagy találhatsz egyet odakint a világban."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Minden megjelenésváltás egy illúziókőbe kerül."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Értem. Másról is kérdeznék…"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"A felszerelésed külsejét nélkülem is megváltoztathatod."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Illúziókövekre viszont szükséged lesz hozzá."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Nyisd meg a Tárgyak lapot, majd a lapfüles menü jobb felső sarkában nyomd meg a felszerelés külsejét megnyitó gombot. Így éred el a külsőhöz tartozó rekeszeket."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"A fegyvereken és a gyűrűkön kívül bárminek megváltoztathatod a külsejét."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Csak olyan felszerelésrekeszben írhatod felül a külsőt, amelyben már viselsz valamit."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"A nálad magasabb szintű felszerelés külsejét nem tudod alkalmazni. Tartsd ezt észben."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Gondolom, ennek hallatán sok ötleted támadt, igaz?"}

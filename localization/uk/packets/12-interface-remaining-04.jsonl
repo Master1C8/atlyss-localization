@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - версія 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Увійти в підземелля (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Увійти в підземелля (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Сховище предметів"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Ґая"}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"The stock input key label must match the keyboard."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Завдань виконано: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Вийти з гри"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Раса"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Короткий опис"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Контрастність волосся"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Кількість"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Зачарування предмета"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Виявлено геймпад.\nВибери спосіб керування."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Розділити"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Невитрачені очки"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Прийняти завдання"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Журнал завдань: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Псевдонім"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Контрастність деталей"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Відтінок"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Вилучити"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Пароль відкритого лобі"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Опис уміння"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Назва мапи"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Назва місцевості"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Зважай, що досвід мережевої гри у відкритих лобі може різнитися.\n\nЯкщо ти хост, то за потреби можеш вигнати або заблокувати учасників. Для цього відкрий консоль хоста в меню Esc і вибери учасника зі списку. Кнопки для цих дій розташовані під списком. У консолі хоста ідентифікатор підключення показано біля імені персонажа.\n\nТакож можна приглушити інших гравців. У грі відкрий вкладку «Гравці» клавішею [O] (стандартна прив’язка), вибери гравця зі списку й натисни «Приглушити».\n\nГарної гри!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Гравці"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Вибрати гравця"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Лудія"}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Відкрите"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Для друзів"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Приватне"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Долучитися до групи"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Макс. здоров’я"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Очищення"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Скинути очки"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Вибери завдання."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Доступні очки"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Вартість"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Яскравість волосся"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Макс. здоров’я"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"КЛАВІША"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Груди"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Вибрати персонажа"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Інше"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Захист"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"00:00"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Тіло"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Насиченість"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Контекстна підказка"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Спосіб керування можна змінити й у меню налаштувань.\n*Після підтвердження ця підказка більше не з’явиться."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Спорядження"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Опис спорядження"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Сила"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"КЛАВІША"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Потужність атаки"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Початкове спорядження"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Порожня комірка"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Змінити зовнішність"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Початкове вміння"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Приглушити"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Немає доступних завдань -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Характеристики"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Предмет для завдання:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Після підтвердження це вікно більше не з’явиться."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"КЛАВІША"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Застосувати камінь могутності (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Назва копії мапи"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Характеристика шкоди: сила"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Висота"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Відтінок тіла"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"Запрошення до групи від XXXX."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Насиченість"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"The stock numeric UI preview is language-neutral."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Введи ім’я персонажа для підтвердження."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Далі >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Уміння"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Назва предмета"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"У групі"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Керування геймпадом"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Визначити всю зовнішність випадково?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Долучитися"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Порівняти спорядження [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"The stock input key label must match the keyboard."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Зрозуміло"}

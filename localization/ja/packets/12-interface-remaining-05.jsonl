@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 20492, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for fire resistance."}
+{"id": ["asset", "level1", 20502, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "level1", 20525, ["m_Text"]], "target": "オンラインプレイの注意事項"}
+{"id": ["asset", "level1", 20543, ["m_Text"]], "target": "配信モード（チャットを無効化）"}
+{"id": ["asset", "level1", 20572, ["m_Text"]], "target": "マップインスタンス"}
+{"id": ["asset", "level1", 20591, ["m_Text"]], "target": "F1", "retention": "Default key for the first quick item slot."}
+{"id": ["asset", "level1", 20592, ["m_Text"]], "target": "IV", "retention": "Roman numeral used in this rank marker image label."}
+{"id": ["asset", "level1", 20605, ["m_Text"]], "target": "精神"}
+{"id": ["asset", "level1", 20609, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for evasion."}
+{"id": ["asset", "level1", 20616, ["m_Text"]], "target": "声の高さ"}
+{"id": ["asset", "level1", 20631, ["m_Text"]], "target": "現在の付呪：???"}
+{"id": ["asset", "level1", 20639, ["m_Text"]], "target": "0 FPS\n通信遅延 0"}
+{"id": ["asset", "level1", 20646, ["m_Text"]], "target": "112025.aX", "retention": "Stock version string sample, including its suffix."}
+{"id": ["asset", "level1", 20662, ["m_Text"]], "target": "クエスト目標一覧"}
+{"id":["asset","level1",20674,["m_Text"]],"target":"#Global","retention":"Matches the Global channel marker in the /g entry prompt."}
+{"id": ["asset", "level1", 20688, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "level1", 20693, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "level1", 20695, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "level1", 20708, ["m_Text"]], "target": "付与されるスキル効果："}
+{"id": ["asset", "level1", 20727, ["m_Text"]], "target": "I", "retention": "Roman numeral on the first rank marker image."}
+{"id": ["asset", "level1", 20745, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the consumable bag."}
+{"id": ["asset", "level1", 20750, ["m_Text"]], "target": "F3", "retention": "Default key for the third quick item slot."}
+{"id": ["asset", "level1", 20770, ["m_Text"]], "target": "承諾"}
+{"id": ["asset", "level1", 20785, ["m_Text"]], "target": "0/48", "retention": "Numeric sample for trade-item inventory capacity."}
+{"id": ["asset", "level1", 20801, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "level1", 20812, ["m_Text"]], "target": "採掘"}
+{"id": ["asset", "level1", 20832, ["m_Text"]], "target": "染色"}
+{"id": ["asset", "level1", 20840, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "level1", 20850, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "level1", 20867, ["m_Text"]], "target": "16", "retention": "Numeric default for the maximum number of players."}
+{"id": ["asset", "level1", 20890, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "level1", 20903, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "level1", 20910, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "level1", 20914, ["m_Text"]], "target": "+", "retention": "Add-to-party icon glyph."}
+{"id": ["asset", "level1", 20923, ["m_Text"]], "target": "2.5", "retention": "Numeric sample for this action-slot cooldown."}
+{"id": ["asset", "level1", 20924, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "level1", 20926, ["m_Text"]], "target": "チュートリアル"}
+{"id": ["asset", "level1", 20942, ["m_Text"]], "target": "体の明るさ"}
+{"id": ["asset", "level1", 20951, ["m_Text"]], "target": "店名"}
+{"id": ["asset", "level1", 20952, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for earth resistance."}
+{"id": ["asset", "level1", 20983, ["m_Text"]], "target": "幅"}
+{"id": ["asset", "level1", 20984, ["m_Text"]], "target": "クエスト進捗：0/5"}
+{"id": ["asset", "level1", 20998, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "level1", 21000, ["m_Text"]], "target": "エバーロスト"}
+{"id": ["asset", "level1", 21019, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "level1", 21039, ["m_Text"]], "target": "ルーディア"}
+{"id": ["asset", "level1", 21096, ["m_Text"]], "target": "使用可能なポイント"}
+{"id": ["asset", "level1", 21112, ["m_Text"]], "target": "ロビーのホスト"}
+{"id": ["asset", "level1", 21129, ["m_Text"]], "target": "すべて消去"}
+{"id": ["asset", "level1", 21142, ["m_Text"]], "target": "ロビー名で検索…"}
+{"id": ["asset", "level1", 21143, ["m_Text"]], "target": "チャットを入力…"}
+{"id": ["asset", "level1", 21148, ["m_Text"]], "target": "最大プレイヤー数"}
+{"id": ["asset", "level1", 21157, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "level1", 21172, ["m_Text"]], "target": "会話テキスト"}
+{"id": ["asset", "level1", 21179, ["m_Text"]], "target": "生活技能"}
+{"id":["asset","level1",21187,["m_Text"]],"target":"#Zone","retention":"Matches the Zone channel activity marker used beside /z."}
+{"id": ["asset", "level1", 21196, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "level11", 5003, ["m_text"]], "target": "(LV15-20のバッジ商人)"}
+{"id": ["asset", "level11", 5004, ["m_text"]], "target": "(LV20-25のバッジ商人)"}
+{"id": ["asset", "level11", 5005, ["m_text"]], "target": "コトゥー"}
+{"id": ["asset", "level11", 5006, ["m_text"]], "target": "リッコ"}
+{"id": ["asset", "level15", 4908, ["m_text"]], "target": "(孤独なる者)"}
+{"id": ["asset", "level15", 4909, ["m_text"]], "target": "アンマゴン"}
+{"id": ["asset", "level16", 1562, ["m_text"]], "target": "(商人)"}
+{"id": ["asset", "level16", 1563, ["m_text"]], "target": "(染料商)"}
+{"id": ["asset", "level16", 1564, ["m_text"]], "target": "トリップ"}
+{"id": ["asset", "level16", 1565, ["m_text"]], "target": "クレイグ"}
+{"id": ["asset", "level17", 5444, ["m_text"]], "target": "2", "retention": "Visible number on this teleporter text marker."}
+{"id": ["asset", "level17", 5445, ["m_text"]], "target": "3", "retention": "Checkpoint teleporter label for destination three."}
+{"id": ["asset", "level17", 5446, ["m_text"]], "target": "2", "retention": "Checkpoint teleporter label for destination two."}
+{"id": ["asset", "level17", 5447, ["m_text"]], "target": "1", "retention": "Checkpoint teleporter label for destination one."}
+{"id": ["asset", "level17", 5448, ["m_text"]], "target": "1", "retention": "Visible number on the first teleporter text marker."}
+{"id": ["asset", "level17", 5449, ["m_text"]], "target": "3", "retention": "Visible number on the third teleporter text marker."}
+{"id": ["asset", "level4", 12489, ["m_text"]], "target": "(付呪師)"}
+{"id": ["asset", "level4", 12490, ["m_text"]], "target": "(アイテム保管庫)"}
+{"id": ["asset", "level4", 12491, ["m_text"]], "target": "(賭博師)"}
+{"id": ["asset", "level4", 12492, ["m_text"]], "target": "スパイク"}
+{"id": ["asset", "level4", 12493, ["m_text"]], "target": "ヴィヴィアン"}
+{"id": ["asset", "level4", 12494, ["m_text"]], "target": "(釣り人)"}
+{"id": ["asset", "level4", 12495, ["m_text"]], "target": "スクリット"}
+{"id": ["asset", "level4", 12496, ["m_text"]], "target": "トルタ"}
+{"id": ["asset", "level4", 12497, ["m_text"]], "target": "エノク"}
+{"id": ["asset", "level4", 12498, ["m_text"]], "target": "(染料商)"}
+{"id": ["asset", "level4", 12499, ["m_text"]], "target": "トリップ"}
+{"id": ["asset", "level4", 12500, ["m_text"]], "target": "(鉱石職人)"}
+{"id": ["asset", "level4", 12501, ["m_text"]], "target": "サリー"}
+{"id": ["asset", "level4", 12502, ["m_text"]], "target": "(戦士の守護者)"}
+{"id": ["asset", "level4", 12503, ["m_text"]], "target": "アンジェラ・フラックス"}
+{"id": ["asset", "level4", 12504, ["m_text"]], "target": "(大商人)"}
+{"id": ["asset", "level4", 12505, ["m_text"]], "target": "ルカ"}
+{"id": ["asset", "level4", 12506, ["m_text"]], "target": "(神秘の守護者)"}
+{"id": ["asset", "level8", 3872, ["m_text"]], "target": "テシュ"}
+{"id": ["asset", "level8", 3873, ["m_text"]], "target": "(LV12-18のバッジ商人)"}
+{"id": ["asset", "level8", 3874, ["m_text"]], "target": "(LV6-12のバッジ商人)"}
+{"id": ["asset", "level8", 3875, ["m_text"]], "target": "ズーラ"}

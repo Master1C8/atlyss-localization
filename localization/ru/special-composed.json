@@ -1,0 +1,2597 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceGlossarySemanticSha256": "9c85c6d8e6226ff2e587947f04aaef7ccfe998d64cf3e078888526275e0f561c",
+  "localeGlossarySha256": "b119315c2f30e80533c08938764489f286b7b5f815d90802f33dc5913d82f3d0",
+  "cases": [
+    {
+      "id": "creep-requirement-counter",
+      "binding": "Format the entire visible line in the tracker and progress note. Resolve the localized creep label by stable source identity. Keep selected branch, dynamic counts, and completion color.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665320,
+              540
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665320,
+              660
+            ]
+          ],
+          "targetTemplate": "{creep} — убито: ({current} / {required})",
+          "parameters": [
+            "creep",
+            "current",
+            "required"
+          ],
+          "sourceValues": [
+            "s slain: ",
+            "{0}{1} ({2} / {3})</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665320,
+              564
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665320,
+              660
+            ]
+          ],
+          "targetTemplate": "{creep} — убито: ({current} / {required})",
+          "parameters": [
+            "creep",
+            "current",
+            "required"
+          ],
+          "sourceValues": [
+            " slain: ",
+            "{0}{1} ({2} / {3})</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667503,
+              246
+            ]
+          ],
+          "targetTemplate": "{creep} — убито: ({current} / {required})",
+          "parameters": [
+            "creep",
+            "current",
+            "required"
+          ],
+          "sourceValues": [
+            "{0} slain: ({1} / {2})"
+          ]
+        }
+      ],
+      "positiveScenario": "For a one-creep requirement show the translated name and correct 0/1 then 1/1. A multi-creep requirement uses the same neutral sentence and changes only counts and stock completion color.",
+      "negativeScenario": "No English s suffix or mutation of lookup key. Reaching the count for a different creep cannot advance the requirement.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "party-quest-share",
+      "binding": "Render these four alternatives where New_ChatMessage receives the built-in result. Keep sender nickname exact, resolve the displayed title from the transmitted quest key, and keep colors and branch order.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              110
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              142
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              154
+            ]
+          ],
+          "targetTemplate": "<color=red>{sender} пытается поделиться заданием «{quest}», но у тебя оно уже выполнено.</color>",
+          "parameters": [
+            "sender",
+            "quest"
+          ],
+          "sourceValues": [
+            "<color=red>",
+            " attempted to share ",
+            ", but you have already completed it.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              199
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              231
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              243
+            ]
+          ],
+          "targetTemplate": "<color=red>{sender} пытается поделиться заданием «{quest}», но оно уже у тебя.</color>",
+          "parameters": [
+            "sender",
+            "quest"
+          ],
+          "sourceValues": [
+            "<color=red>",
+            " attempted to share ",
+            ", but you are on this quest.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              288
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              320
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              332
+            ]
+          ],
+          "targetTemplate": "<color=red>{sender} пытается поделиться заданием «{quest}», но ты не соответствуешь требованиям.</color>",
+          "parameters": [
+            "sender",
+            "quest"
+          ],
+          "sourceValues": [
+            "<color=red>",
+            " attempted to share ",
+            ", but you do not meet the requirements.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              368
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              400
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667520,
+              412
+            ]
+          ],
+          "targetTemplate": "<color=cyan>{sender} делится с тобой заданием «{quest}».</color>",
+          "parameters": [
+            "sender",
+            "quest"
+          ],
+          "sourceValues": [
+            "<color=cyan>",
+            " shared ",
+            " to you.</color>"
+          ]
+        }
+      ],
+      "positiveScenario": "An eligible player sees the translated cyan message and receives the same quest.",
+      "negativeScenario": "Each of the three red branches retains its distinct reason and never calls Accept_Quest.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "level-up-menu-tutorials",
+      "binding": "Preserve the three tutorial tags and the level check. Bracketed keyboard inputs are actual converted bindings. Gamepad help uses the same named physical controls as stock.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              0
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              14
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              56
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              98
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              140
+            ]
+          ],
+          "targetTemplate": "[{tabs}] Открыть или закрыть меню вкладок\n[{stats}] Меню характеристик\n[{skills}] Меню умений",
+          "parameters": [
+            "tabs",
+            "stats",
+            "skills"
+          ],
+          "sourceValues": [
+            "tut_levelUp",
+            "[",
+            "] Toggle Tab Menus\n[",
+            "] Stat Menu Hotkey\n[",
+            "] Skill Menu Hotkey"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              166
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              172
+            ]
+          ],
+          "targetTemplate": "[Start] Открыть или закрыть меню вкладок\n[LB] Предыдущая вкладка\n[RB] Следующая вкладка",
+          "parameters": [],
+          "sourceValues": [
+            "tut_levelUp_gpad",
+            "[Start] Toggle Tab Menus\n[Left Shoulder Button] Previous Tab Menu\n[Right Shoulder Button] Next Tab Menu"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              200
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667636,
+              206
+            ]
+          ],
+          "targetTemplate": "Теперь в Санктуме можно получить том класса у Анджелы, Салли или Энока.",
+          "parameters": [],
+          "sourceValues": [
+            "tut_levelUp10",
+            "You can now recieve a Class Tome from Angela, Sally, or Enok in Sanctum."
+          ]
+        }
+      ],
+      "positiveScenario": "A changed keyboard binding appears in brackets. Gamepad substitutions name its physical controls. Level 10 displays the correct reminder.",
+      "negativeScenario": "A player below level 10 never receives the class-tome reminder. A saved tutorial tag never changes when the locale changes.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "auto-pickup-tutorials",
+      "binding": "Keep tut_pickup and tut_pickup_gpad and retain the keyboard/menu binding substitution. The keyboard action is holding Interact. The gamepad action is holding X.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667188,
+              0
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667188,
+              6
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667188,
+              42
+            ]
+          ],
+          "targetTemplate": "[{inventory}] Меню инвентаря\nУдерживай клавишу взаимодействия, чтобы автоматически подбирать предметы поблизости.",
+          "parameters": [
+            "inventory"
+          ],
+          "sourceValues": [
+            "tut_pickup",
+            "[",
+            "] Inventory Menu Hotkey\nYou can hold the interact key to auto pick up items that are nearby."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667188,
+              67
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667188,
+              73
+            ]
+          ],
+          "targetTemplate": "Удерживай [X], чтобы автоматически подбирать предметы поблизости.",
+          "parameters": [],
+          "sourceValues": [
+            "tut_pickup_gpad",
+            "You can hold [X] to auto pick up items that are nearby."
+          ]
+        }
+      ],
+      "positiveScenario": "The message names the rebound inventory shortcut on keyboard and X on gamepad.",
+      "negativeScenario": "A change to the translated text cannot trigger an already completed tutorial.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "crown-count",
+      "binding": "Select the Russian grammatical branch locally from the integer currency amount and preserve the numeric n0 formatting and amount. This replaces the two English singular/plural captions while keeping their original origin IDs.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666344,
+              34
+            ]
+          ],
+          "targetTemplate": "{amount:n0} крона",
+          "parameters": [
+            "amount"
+          ],
+          "sourceValues": [
+            "{0:n0} Crown"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666344,
+              63
+            ]
+          ],
+          "targetTemplate": "{amount:n0} кроны",
+          "parameters": [
+            "amount"
+          ],
+          "sourceValues": [
+            "{0:n0} Crowns"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666344,
+              63
+            ]
+          ],
+          "targetTemplate": "{amount:n0} крон",
+          "parameters": [
+            "amount"
+          ],
+          "sourceValues": [
+            "{0:n0} Crowns"
+          ]
+        }
+      ],
+      "positiveScenario": "1, 21 and 101 take крона; 2, 3, 4 and 22 take кроны; 0, 5, 11, 12, 14 and 25 take крон.",
+      "negativeScenario": "The amount, actual inventory changes and pile thresholds must match stock at 50, 100 and 200.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "lobby-result-count",
+      "binding": "Use the measured lobby count and the invariant Russian noun at the local display only. Keep the separate zero-result branch and Steam filters.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666660,
+              104
+            ]
+          ],
+          "targetTemplate": "Найдено {count} лобби.",
+          "parameters": [
+            "count"
+          ],
+          "sourceValues": [
+            "{0} lobby found."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666660,
+              143
+            ]
+          ],
+          "targetTemplate": "Найдено {count} лобби.",
+          "parameters": [
+            "count"
+          ],
+          "sourceValues": [
+            "{0} lobbies found."
+          ]
+        }
+      ],
+      "positiveScenario": "Counts 1, 2, 11, and 21 all retain the same natural invariant noun.",
+      "negativeScenario": "A zero-count search continues to use the game's independent no-result branch. Filters and lobby protocol properties remain exact.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "colossus-branch-pools",
+      "binding": "Reuse all eleven existing lines at the same managed origins. The first random draw has six lines and the later draw has five. Retain the first/repeat selection state and each array position.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              596
+            ]
+          ],
+          "targetTemplate": "Нельзя же всё веселье оставлять ему одному!",
+          "parameters": [],
+          "sourceValues": [
+            "He can't have all the fun, you know!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              604
+            ]
+          ],
+          "targetTemplate": "Похоже, ему нужна наша помощь, брат.",
+          "parameters": [],
+          "sourceValues": [
+            "It seems that he needs our assistance, brother."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              612
+            ]
+          ],
+          "targetTemplate": "Силён, правда? Мы сами его создали!",
+          "parameters": [],
+          "sourceValues": [
+            "Strong, isn't he? We made him ourselves!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              620
+            ]
+          ],
+          "targetTemplate": "А мы пришли испортить вам праздник!",
+          "parameters": [],
+          "sourceValues": [
+            "We're here to crash the party!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              628
+            ]
+          ],
+          "targetTemplate": "Нашему созданию нужна помощь, брат…",
+          "parameters": [],
+          "sourceValues": [
+            "Our construct needs some help, brother..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              636
+            ]
+          ],
+          "targetTemplate": "Как мило! Искатели приключений сражаются с нашим творением!",
+          "parameters": [],
+          "sourceValues": [
+            "How nice, there's adventurers fighting our creation!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              738
+            ]
+          ],
+          "targetTemplate": "Что, ещё захотелось?",
+          "parameters": [],
+          "sourceValues": [
+            "Back for more, eh?"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              746
+            ]
+          ],
+          "targetTemplate": "Снова они, брат.",
+          "parameters": [],
+          "sourceValues": [
+            "They're back again, brother."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              754
+            ]
+          ],
+          "targetTemplate": "Думаете, у вас появился ещё один шанс?",
+          "parameters": [],
+          "sourceValues": [
+            "You think you have another chance?"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              762
+            ]
+          ],
+          "targetTemplate": "С радостью снова заставим вас страдать!",
+          "parameters": [],
+          "sourceValues": [
+            "We'll be happy to make you suffer again!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100663581,
+              770
+            ]
+          ],
+          "targetTemplate": "Жалкое зрелище!",
+          "parameters": [],
+          "sourceValues": [
+            "How pitiful!"
+          ]
+        }
+      ],
+      "positiveScenario": "For every valid index, the selected Russian line matches the stock variant and is displayed at the arrival of the original trigger message.",
+      "negativeScenario": "A repeat variant cannot enter the first-arrival pool. Never evaluate display text as a progression token.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "skill-tooltip-input-and-cost-macros",
+      "binding": "Keep parser keys from the stock skill-description macros. Bind numbers from the same skill properties and controls from their actual input alternatives. Expand all dynamic values before rendering. Keep the 0.12-second cast-time branch threshold, punctuation boundaries, rich text, and inventory conditions.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              214
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              219
+            ]
+          ],
+          "targetTemplate": "<color=yellow>{power}</color>",
+          "parameters": [
+            "power"
+          ],
+          "sourceValues": [
+            "$SKP",
+            "<color=yellow>{0}</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              247
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              252
+            ]
+          ],
+          "targetTemplate": "<color=yellow>({minimum} - {maximum})</color>",
+          "parameters": [
+            "minimum",
+            "maximum"
+          ],
+          "sourceValues": [
+            "$DMG",
+            "<color=yellow>({0} - {1})</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              293
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              298
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Перезарядка: {seconds} сек.</color>",
+          "parameters": [
+            "seconds"
+          ],
+          "sourceValues": [
+            "$COOLDWN",
+            "<color=yellow>{0} sec cooldown.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              336
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              341
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Затраты маны: {mana}.</color>",
+          "parameters": [
+            "mana"
+          ],
+          "sourceValues": [
+            "$MANACOST",
+            "<color=yellow>Costs {0} Mana.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              379
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              384
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Затраты здоровья: {health}.</color>",
+          "parameters": [
+            "health"
+          ],
+          "sourceValues": [
+            "$HEALTHCOST",
+            "<color=yellow>Costs {0} Health.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              422
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              427
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Затраты выносливости: {stamina}.</color>",
+          "parameters": [
+            "stamina"
+          ],
+          "sourceValues": [
+            "$STAMINACOST",
+            "<color=yellow>Costs {0} Stamina.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              488
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              493
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Время применения: {seconds} сек.</color>",
+          "parameters": [
+            "seconds"
+          ],
+          "sourceValues": [
+            "$CASTTIME",
+            "<color=yellow>{0} sec cast time.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              533
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              538
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Применяется мгновенно.</color>",
+          "parameters": [],
+          "sourceValues": [
+            "$CASTTIME",
+            "<color=yellow>instant cast time.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              564
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              569
+            ]
+          ],
+          "targetTemplate": "<color=yellow>[Крестовина влево]</color>",
+          "parameters": [],
+          "sourceValues": [
+            "$RECALLINPUT",
+            "<color=yellow>[Dpad Left]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              581
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              586
+            ]
+          ],
+          "targetTemplate": "<color=yellow>удерживай [LB + RT]</color>",
+          "parameters": [],
+          "sourceValues": [
+            "$CHARGEATKINPUT",
+            "<color=yellow>hold [Left Shoulder Button + Right Trigger]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              598
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              603
+            ]
+          ],
+          "targetTemplate": "<color=yellow>[B]</color>",
+          "parameters": [],
+          "sourceValues": [
+            "$DASHINPUT",
+            "<color=yellow>[B]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              620
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              625
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              661
+            ]
+          ],
+          "targetTemplate": "<color=yellow>[{binding}]</color>",
+          "parameters": [
+            "binding"
+          ],
+          "sourceValues": [
+            "$RECALLINPUT",
+            "<color=yellow>[",
+            "]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              678
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              683
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              719
+            ]
+          ],
+          "targetTemplate": "<color=yellow>удерживай [{binding}]</color>",
+          "parameters": [
+            "binding"
+          ],
+          "sourceValues": [
+            "$CHARGEATKINPUT",
+            "<color=yellow>hold [",
+            "]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              736
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              741
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              777
+            ]
+          ],
+          "targetTemplate": "<color=yellow>[{binding}]</color>",
+          "parameters": [
+            "binding"
+          ],
+          "sourceValues": [
+            "$DASHINPUT",
+            "<color=yellow>[",
+            "]</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              807
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужен щит.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a shield.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              869
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно оружие ближнего боя.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a melee weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              883
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно тяжёлое оружие ближнего боя.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a heavy melee weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              897
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно оружие дальнего боя.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a ranged weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              911
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно тяжёлое оружие дальнего боя.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a heavy ranged weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              925
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно магическое оружие.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a magic weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              939
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Нужно тяжёлое магическое оружие.</color>",
+          "parameters": [],
+          "sourceValues": [
+            " <color=yellow>Requires a heavy magic weapon.</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              1009
+            ]
+          ],
+          "targetTemplate": "\n\n<color=cyan>{condition} — ({group}) (шанс: {chance}%)</color>",
+          "parameters": [
+            "condition",
+            "group",
+            "chance"
+          ],
+          "sourceValues": [
+            "\n\n<color=cyan>{0} - ({1}) ({2}% Chance)</color>"
+          ],
+          "parameterBindings": {
+            "group": "Use the localized _conditionGroupTag of the current condition."
+          }
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              1077
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              1094
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666249,
+              1116
+            ]
+          ],
+          "targetTemplate": "\n\n<color=cyan>{condition} — ({group})</color>\n",
+          "parameters": [
+            "condition",
+            "group"
+          ],
+          "sourceValues": [
+            "\n\n<color=cyan>",
+            " - (",
+            ")</color>\n"
+          ],
+          "parameterBindings": {
+            "group": "Use the localized _conditionGroupTag of the current condition."
+          }
+        }
+      ],
+      "positiveScenario": "Expand the same two damage values and cast/cooldown times as stock. Show B for dash on the gamepad, and the current bound key on keyboard. Show the correct cost resource and weapon requirement.",
+      "negativeScenario": "A missing macro key, an added whitespace inside a key, or a skill condition whose chance changes cannot pass. A required item still follows its own check.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "condition-tooltip-repeat-and-duration",
+      "binding": "Keep the complete set of numeric macros and their zero-width duration marker. Pin exact value formats and preserve yellow rich-text coverage for the bounds. A separate stock branch appends elapsed duration when applicable.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665193,
+              1243
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665193,
+              1248
+            ]
+          ],
+          "targetTemplate": "",
+          "parameters": [],
+          "sourceValues": [
+            "$DURATION",
+            ""
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665193,
+              1260
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665193,
+              1265
+            ]
+          ],
+          "targetTemplate": "<color=yellow>раз в {rate} с</color>.",
+          "parameters": [
+            "rate"
+          ],
+          "sourceValues": [
+            "$RATE",
+            "<color=yellow>every {0} sec</color>."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665193,
+              1299
+            ]
+          ],
+          "targetTemplate": " <color=yellow>Длительность: {duration} с</color>.",
+          "parameters": [
+            "duration"
+          ],
+          "sourceValues": [
+            " <color=yellow>Lasts for {0} sec</color>."
+          ]
+        }
+      ],
+      "positiveScenario": "The rendered condition text includes the unchanged repeat and duration values in their original positions.",
+      "negativeScenario": "An instant effect must not acquire a duration clause. The protected $DURATION macro still expands to nothing at its marker site.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "steam-lobby-join-status",
+      "binding": "Keep the original twelve equiprobable status slots and both control suffixes. The religious vocabulary pairs with the caching joke. Use the same slot index and controls as in stock.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              35
+            ]
+          ],
+          "targetTemplate": "Подключаемся...",
+          "parameters": [],
+          "sourceValues": [
+            "Connecting..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              43
+            ]
+          ],
+          "targetTemplate": "Пробуем выйти на связь...",
+          "parameters": [],
+          "sourceValues": [
+            "Attempting to commune..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              51
+            ]
+          ],
+          "targetTemplate": "Ждём сигнала...",
+          "parameters": [],
+          "sourceValues": [
+            "Waiting for a signal..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              59
+            ]
+          ],
+          "targetTemplate": "Проповедуем... или предзагружаем?",
+          "parameters": [],
+          "sourceValues": [
+            "Preaching... or was it pre-caching?"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              67
+            ]
+          ],
+          "targetTemplate": "Ищем вход...",
+          "parameters": [],
+          "sourceValues": [
+            "Finding a way in..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              75
+            ]
+          ],
+          "targetTemplate": "Держим кулачки...",
+          "parameters": [],
+          "sourceValues": [
+            "Fingers crossed..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              83
+            ]
+          ],
+          "targetTemplate": "Предвкушаем...",
+          "parameters": [],
+          "sourceValues": [
+            "Anticipating..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              91
+            ]
+          ],
+          "targetTemplate": "Пока держимся...",
+          "parameters": [],
+          "sourceValues": [
+            "Holding out..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              99
+            ]
+          ],
+          "targetTemplate": "Молимся...",
+          "parameters": [],
+          "sourceValues": [
+            "Praying..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              108
+            ]
+          ],
+          "targetTemplate": "Ожидаем...",
+          "parameters": [],
+          "sourceValues": [
+            "Awaiting..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              117
+            ]
+          ],
+          "targetTemplate": "Надеемся...",
+          "parameters": [],
+          "sourceValues": [
+            "Hoping..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              126
+            ]
+          ],
+          "targetTemplate": "Справляемся...",
+          "parameters": [],
+          "sourceValues": [
+            "Managing..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              163
+            ]
+          ],
+          "targetTemplate": " (CTRL + F12 — отмена)",
+          "parameters": [],
+          "sourceValues": [
+            " (CTRL + F12 Cancels)"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666717,
+              196
+            ]
+          ],
+          "targetTemplate": " (Back — отмена)",
+          "parameters": [],
+          "sourceValues": [
+            " (Back Button Cancels)"
+          ]
+        }
+      ],
+      "positiveScenario": "Both keyboard and controller suffixes match their actual cancel actions after every random slot.",
+      "negativeScenario": "A message can neither take a different action nor disable the cancel prompt.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "generated-network-notices",
+      "binding": "Render complete templates only at identified game-authored emitters or receiver paths with equivalent provenance. Preserve arbitrary player chat and custom host messages. Preserve RPC signatures, network and save keys, dynamic nicknames and original filters. For unmarked server broadcasts, a separately identified emitter can present its generated wording only after confirming the original length/markup gate. Receiver substring matching cannot distinguish customized host text; require origin-aware routing before treating mixed-server support as verified.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100664616,
+              217
+            ]
+          ],
+          "targetTemplate": "Дверь заперта. Нужен ключ от подземелья.",
+          "parameters": [],
+          "sourceValues": [
+            "The door is locked. It requires a Dungeon Key."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100664997,
+              96
+            ]
+          ],
+          "targetTemplate": "Силы полностью восстановлены.",
+          "parameters": [],
+          "sourceValues": [
+            "You feel completely revitalized."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665018,
+              41
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665018,
+              57
+            ]
+          ],
+          "targetTemplate": "Твой фраг: «{player}».",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            "You fragged ",
+            "."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666508,
+              406
+            ]
+          ],
+          "targetTemplate": "Чтобы писать в чат группы, нужно состоять в группе.",
+          "parameters": [],
+          "sourceValues": [
+            "You must be in a party to send party chat messages."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666508,
+              460
+            ]
+          ],
+          "targetTemplate": "В этом лобби включён режим трансляции.",
+          "parameters": [],
+          "sourceValues": [
+            "Stream Mode is enabled in this lobby."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666567,
+              880
+            ]
+          ],
+          "targetTemplate": "Новое подключение: {player}.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " connected."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666593,
+              189
+            ]
+          ],
+          "targetTemplate": "Выключение сервера отменено.",
+          "parameters": [],
+          "sourceValues": [
+            "Server shutdown cancelled."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666595,
+              11
+            ]
+          ],
+          "targetTemplate": "Доступ к серверу закрыт: {player}.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " is banned from the server."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666596,
+              11
+            ]
+          ],
+          "targetTemplate": "Принудительное отключение от сервера: {player}.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " was kicked from the server."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666602,
+              66
+            ]
+          ],
+          "targetTemplate": "Сервер скоро выключится. До выключения: {count} с.",
+          "parameters": [
+            "count"
+          ],
+          "sourceValues": [
+            "The server will be shutting down soon (Set Timer: {0})."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666602,
+              150
+            ]
+          ],
+          "targetTemplate": "До выключения сервера: {seconds} сек...",
+          "parameters": [
+            "seconds"
+          ],
+          "sourceValues": [
+            "Server shut down in {0} seconds..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666602,
+              195
+            ]
+          ],
+          "targetTemplate": "До выключения сервера: {seconds} сек...",
+          "parameters": [
+            "seconds"
+          ],
+          "sourceValues": [
+            "Server shut down in {0} seconds..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666633,
+              51
+            ]
+          ],
+          "targetTemplate": "Отключение от сервера: {player}.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " disconnected from the server."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666769,
+              31
+            ]
+          ],
+          "targetTemplate": "Связь с приглашённым игроком потеряна.",
+          "parameters": [],
+          "sourceValues": [
+            "Lost connection with invited player."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666769,
+              111
+            ]
+          ],
+          "targetTemplate": "Твоё приглашение отклонено. Ответ от «{player}».",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " declined your invite."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666782,
+              176
+            ]
+          ],
+          "targetTemplate": "Ты чувствуешь прилив сил после отдыха...",
+          "parameters": [],
+          "sourceValues": [
+            "You're feeling rested..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666783,
+              19
+            ]
+          ],
+          "targetTemplate": "Эффект отдыха закончился.",
+          "parameters": [],
+          "sourceValues": [
+            "You're no longer rested."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              14
+            ]
+          ],
+          "targetTemplate": "Игрок не найден.",
+          "parameters": [],
+          "sourceValues": [
+            "Player not found."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              50
+            ]
+          ],
+          "targetTemplate": "{player} уже состоит в группе.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " is already in a party."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              86
+            ]
+          ],
+          "targetTemplate": "«{player}» сейчас не может принять приглашение.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " is currently busy."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              122
+            ]
+          ],
+          "targetTemplate": "«{player}» сейчас не может принять приглашение.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " is currently busy."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              158
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666838,
+              169
+            ]
+          ],
+          "targetTemplate": "Отправка приглашения: {player}...",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            "Inviting ",
+            "..."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666844,
+              96
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666844,
+              107
+            ]
+          ],
+          "targetTemplate": "Лидерство в группе передано: {player}.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            "You gave ",
+            " party leadership."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666844,
+              128
+            ]
+          ],
+          "targetTemplate": "Теперь ты руководишь группой.",
+          "parameters": [],
+          "sourceValues": [
+            "You are now the party leader."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666949,
+              55
+            ]
+          ],
+          "targetTemplate": "{player} пытается тебя воскресить.",
+          "parameters": [
+            "player"
+          ],
+          "sourceValues": [
+            " is attempting to revive you."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667147,
+              168
+            ]
+          ],
+          "targetTemplate": "Иллюзорный облик в слоте шлема рассеивается.",
+          "parameters": [],
+          "sourceValues": [
+            "The Vanity in the Helmet Slot dissipates."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667147,
+              222
+            ]
+          ],
+          "targetTemplate": "Иллюзорный облик в слоте нагрудника рассеивается.",
+          "parameters": [],
+          "sourceValues": [
+            "The Vanity in the Chestpiece Slot dissipates."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667147,
+              273
+            ]
+          ],
+          "targetTemplate": "Иллюзорный облик в слоте поножей рассеивается.",
+          "parameters": [],
+          "sourceValues": [
+            "The Vanity in the Leggings Slot dissipates."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667147,
+              321
+            ]
+          ],
+          "targetTemplate": "Иллюзорный облик в слоте плаща рассеивается.",
+          "parameters": [],
+          "sourceValues": [
+            "The Vanity in the Cape Slot dissipates."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667147,
+              369
+            ]
+          ],
+          "targetTemplate": "Иллюзорный облик в слоте щита рассеивается.",
+          "parameters": [],
+          "sourceValues": [
+            "The Vanity in the Shield Slot dissipates."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667196,
+              56
+            ]
+          ],
+          "targetTemplate": "Дверь заперта. Нужен ключ от подземелья.",
+          "parameters": [],
+          "sourceValues": [
+            "The door is locked. It requires a Dungeon Key."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667224,
+              83
+            ]
+          ],
+          "targetTemplate": "Подобрано: {currency} (+{amount}).",
+          "parameters": [
+            "currency",
+            "amount"
+          ],
+          "sourceValues": [
+            "Picked up {0}. (+{1})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667240,
+              197
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667240,
+              203
+            ]
+          ],
+          "targetTemplate": "Не хватает {cost}.",
+          "parameters": [
+            "cost"
+          ],
+          "sourceValues": [
+            "Not enough ",
+            "."
+          ],
+          "parameterBindings": {
+            "cost": "Use missingPurchaseCost wording from managed-ui-text.json and preserve the stock host/client branch."
+          }
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667240,
+              298
+            ]
+          ],
+          "targetTemplate": "Куплено: {item} (x{quantity}).",
+          "parameters": [
+            "item",
+            "quantity"
+          ],
+          "sourceValues": [
+            "Purchased {0} (x{1})."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667257,
+              28
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667257,
+              44
+            ]
+          ],
+          "targetTemplate": "Предмет «{item}» исчезает.",
+          "parameters": [
+            "item"
+          ],
+          "sourceValues": [
+            "The ",
+            " vanishes."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667269,
+              102
+            ]
+          ],
+          "targetTemplate": "Выброшено: {amount} {currency}.",
+          "parameters": [
+            "amount",
+            "currency"
+          ],
+          "sourceValues": [
+            "Dropped {0} {1}."
+          ],
+          "parameterBindings": {
+            "currency": "Use crownCountNoun wording from managed-ui-text.json for the amount carried by this exact notice."
+          }
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667273,
+              105
+            ]
+          ],
+          "targetTemplate": "Продано: {item} (x{quantity}).",
+          "parameters": [
+            "item",
+            "quantity"
+          ],
+          "sourceValues": [
+            "Sold {0} (x{1})."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667277,
+              381
+            ]
+          ],
+          "targetTemplate": "Выброшено: {item} (−{quantity}).",
+          "parameters": [
+            "item",
+            "quantity"
+          ],
+          "sourceValues": [
+            "Dropped {0}. (-{1})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667604,
+              165
+            ]
+          ],
+          "targetTemplate": "Получено очков характеристик: +{count}.",
+          "parameters": [
+            "count"
+          ],
+          "sourceValues": [
+            "Obtained Attribute Points. (+{0})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667614,
+              114
+            ]
+          ],
+          "targetTemplate": "Получено опыта: +{amount}.",
+          "parameters": [
+            "amount"
+          ],
+          "sourceValues": [
+            "Gained experience. (+{0})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667615,
+              101
+            ]
+          ],
+          "targetTemplate": "{player} достигает уровня {level}.",
+          "parameters": [
+            "player",
+            "level"
+          ],
+          "sourceValues": [
+            "{0} leveled up to {1}."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667615,
+              144
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Твой уровень повышен до {level}!</color>",
+          "parameters": [
+            "level"
+          ],
+          "sourceValues": [
+            "<color=yellow>You are now level {0}!</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667615,
+              176
+            ]
+          ],
+          "targetTemplate": "Получено очков характеристик: +{count}.",
+          "parameters": [
+            "count"
+          ],
+          "sourceValues": [
+            "Obtained Attribute Points. (+{0})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667660,
+              368
+            ]
+          ],
+          "targetTemplate": "{player} повышает уровень профессии «{profession}» до {level}.",
+          "parameters": [
+            "player",
+            "profession",
+            "level"
+          ],
+          "sourceValues": [
+            "{0} leveled {1} to {2}."
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667660,
+              413
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Профессия «{profession}»: новый уровень {level}!</color>",
+          "parameters": [
+            "profession",
+            "level"
+          ],
+          "sourceValues": [
+            "<color=yellow>You leveled {0} to {1}!</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667660,
+              515
+            ]
+          ],
+          "targetTemplate": "Опыт профессии «{profession}»: +{amount}.",
+          "parameters": [
+            "profession",
+            "amount"
+          ],
+          "sourceValues": [
+            "Gained {0} experience. (+{1})"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667670,
+              59
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667670,
+              65
+            ]
+          ],
+          "targetTemplate": "{player} получает класс «{class}»!",
+          "parameters": [
+            "player",
+            "class"
+          ],
+          "sourceValues": [
+            " became a ",
+            "!"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667672,
+              54
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667672,
+              79
+            ]
+          ],
+          "targetTemplate": "{player} получает подкласс «{subclass}»!",
+          "parameters": [
+            "player",
+            "subclass"
+          ],
+          "sourceValues": [
+            " advanced to a ",
+            "!"
+          ]
+        }
+      ],
+      "positiveScenario": "A stock typed generated message displays the appropriate Russian variant with original nickname, quantity or count and markup; equivalent arbitrary player or host text is left exact.",
+      "negativeScenario": "Untrusted chat cannot masquerade as a built-in notice. Item and class aliases change only display output. Preserve both existing server countdown branches and special host display filtering.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "local-class-selection-notices",
+      "binding": "Preserve the canonical class and tier lookup and use the Russian display alias. Keep the original positive and requirement branches.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667595,
+              64
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667595,
+              75
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Твой класс — «{class}»!</color>",
+          "parameters": [
+            "class"
+          ],
+          "sourceValues": [
+            "<color=yellow>You are now a ",
+            "!</color>"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667596,
+              46
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100667596,
+              71
+            ]
+          ],
+          "targetTemplate": "<color=yellow>Твой подкласс — «{subclass}»!</color>",
+          "parameters": [
+            "subclass"
+          ],
+          "sourceValues": [
+            "<color=yellow>You've advanced to a ",
+            "!</color>"
+          ]
+        }
+      ],
+      "positiveScenario": "A change to the same class or subclass displays its Russian label and retains the yellow emphasis.",
+      "negativeScenario": "A class name read from the saved profile remains the same key and cannot bypass a required level or class.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "gear-modifier-display",
+      "binding": "Resolve base gear and modifier by their original keys at the renderer. Join localized display labels in the same order in inventory, drops and tooltips. Keep exact stock buyback and loot composite keys.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666234,
+              64
+            ]
+          ],
+          "sourceValues": [
+            " "
+          ],
+          "targetTemplate": "{item} — {modifier}",
+          "parameters": [
+            "item",
+            "modifier"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666345,
+              208
+            ]
+          ],
+          "sourceValues": [
+            " "
+          ],
+          "targetTemplate": "{item} — {modifier}",
+          "parameters": [
+            "item",
+            "modifier"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665477,
+              1329
+            ]
+          ],
+          "sourceValues": [
+            "Current enchantment: "
+          ],
+          "targetTemplate": "Текущее зачарование: {modifier}",
+          "parameters": [
+            "modifier"
+          ]
+        },
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665478,
+              533
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665478,
+              544
+            ]
+          ],
+          "sourceValues": [
+            "You got the ",
+            " enchantment!"
+          ],
+          "targetTemplate": "Получено зачарование «{modifier}»!",
+          "parameters": [
+            "modifier"
+          ]
+        }
+      ],
+      "positiveScenario": "A modified item displays its Russian base and modifier. The unmodified item shows the base only.",
+      "negativeScenario": "A displayed dash, changed stock space, or Russian modifier label cannot appear in a shop composite key.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "skill-scroll-learning",
+      "binding": "Use the localized skill from the preserved scroll-to-skill pointer, including external reference 2 for the five shared assets. Keep the existing learned checks and quest events.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100666426,
+              163
+            ]
+          ],
+          "sourceValues": [
+            "Learned Skill: "
+          ],
+          "targetTemplate": "Изучено умение «{skill}».",
+          "parameters": [
+            "skill"
+          ]
+        }
+      ],
+      "positiveScenario": "Learning Crya displays Криа in the message, scroll description, and general skillbook.",
+      "negativeScenario": "A translated label cannot be looked up as a stock skill key, and the already learnt check retains its original branch.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "vanity-cost",
+      "binding": "Compose the complete vanity-mirror error with the localized display name of the item referenced by _transmogCurrency. Keep the original availability check, item reference and branch.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665639,
+              14
+            ],
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100665639,
+              39
+            ]
+          ],
+          "sourceValues": [
+            "Not enough ",
+            "s"
+          ],
+          "targetTemplate": "Не хватает предмета «{item}».",
+          "parameters": [
+            "item"
+          ]
+        }
+      ],
+      "positiveScenario": "With insufficient currency, the mirror displays the complete Russian error with the localized currency name.",
+      "negativeScenario": "With sufficient currency, the error is absent. The English suffix and the Russian label cannot enter the currency lookup.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    },
+    {
+      "id": "creep-nameplate",
+      "binding": "At TargetInfoDisplayManager, read the local creep-name overlay for _scriptCreep or its original _creepNameID and the modifier-name overlay for the resolved synchronized _statModifierID. Keep the server-generated name and its separator unchanged. With no modifier use the base label alone. If the client cannot resolve the stock identity or a nonzero modifier, retain the received display value instead of dropping information or splitting arbitrary text.",
+      "variants": [
+        {
+          "sourceIds": [
+            [
+              "managed",
+              "Assembly-CSharp.dll",
+              100664038,
+              36
+            ]
+          ],
+          "sourceValues": [
+            " "
+          ],
+          "targetTemplate": "{creep} — {modifier}",
+          "parameters": [
+            "creep",
+            "modifier"
+          ]
+        }
+      ],
+      "positiveScenario": "A base Rageboar uses its Russian name alone. A modified Rageboar adds the Russian modifier label, with no change to the network name or IDs.",
+      "negativeScenario": "A missing nonzero modifier alias cannot remove the modifier from the visible name or mutate the synchronized fields.",
+      "editorialStatus": "draft-reviewed",
+      "implementationStatus": "pending",
+      "runtimeStatus": "not-run"
+    }
+  ]
+}

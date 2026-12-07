@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"The stat counter uses an uppercase maximum marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"A hálózati kapcsolat még nincs előkészítve"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"First empty player-list field retains its dash marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Second empty player-list field retains its dash marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Third empty player-list field retains its dash marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} játékos"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Némítás feloldva: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Némítva: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Nem te vezeted a csapatot"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"A játékos nem található"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"A játékos már tagja egy csapatnak"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Nem vagy csapatban"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Nem vagy csapatban"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Nem te vezeted a csapatot"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Nincs kijelölt játékos"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"A játékos nem található"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"A játékos nincs a csapatodban"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Nem vagy csapatban"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Még töltődik"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Lista frissítése"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Játékos némítása / némítás feloldása"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Meghívás a csapatba"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Csapatvezetés átadása"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Teleportálás a csapatvezetőhöz"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Kilépés a csapatból"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Az előszoba házigazdája"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Ping: {0} ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Shared PvE realm-type abbreviation after the supplied realm label."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Shared PvP realm-type abbreviation after the supplied realm label."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Társas)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Shared roleplay realm-type abbreviation after the supplied realm label."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Nem vagy csapatban"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Még töltődik"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Jelenleg kazamatában vagy"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"A csapatvezető nem található"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Te vezeted a csapatot"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Már ugyanabban a pályapéldányban vagytok"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"A csapatvezetőnél még tart a betöltés"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"A bevezető küldetés szükséges"}

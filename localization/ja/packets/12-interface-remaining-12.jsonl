@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 98345, ["m_text"]], "target": "サリー"}
+{"id": ["asset", "resources.assets", 98363, ["m_Text"]], "target": "2", "retention": "Numeric default for this item quantity."}
+{"id": ["asset", "resources.assets", 98372, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 98399, ["m_Text"]], "target": "初期スキル"}
+{"id": ["asset", "resources.assets", 98409, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 98440, ["m_Text"]], "target": "初期装備"}
+{"id": ["asset", "resources.assets", 98490, ["m_Text"]], "target": "次のレベルまでの経験値"}
+{"id": ["asset", "resources.assets", 98496, ["m_Text"]], "target": "捨てる"}
+{"id": ["asset", "resources.assets", 98504, ["m_Text"]], "target": "アイテムを取る"}
+{"id": ["asset", "resources.assets", 98520, ["m_Text"]], "target": "更新中…"}
+{"id": ["asset", "resources.assets", 98523, ["m_Text"]], "target": "色"}
+{"id": ["asset", "resources.assets", 98530, ["m_Text"]], "target": "分ける"}
+{"id": ["asset", "resources.assets", 98531, ["m_Text"]], "target": "魔法防御力"}
+{"id": ["asset", "resources.assets", 98532, ["m_Text"]], "target": "クエスト"}
+{"id": ["asset", "resources.assets", 98563, ["m_Text"]], "target": "パネル間を移動"}
+{"id": ["asset", "resources.assets", 98567, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the action slot."}
+{"id": ["asset", "resources.assets", 98594, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 98598, ["m_Text"]], "target": "聖耐性"}
+{"id": ["asset", "resources.assets", 98625, ["m_Text"]], "target": "2", "retention": "Numeric default for this separate item quantity."}
+{"id": ["asset", "resources.assets", 98628, ["m_Text"]], "target": "詠唱時間表示"}
+{"id": ["asset", "resources.assets", 98633, ["m_Text"]], "target": "*確定すると、この画面は再表示されません。"}
+{"id": ["asset", "resources.assets", 98649, ["m_text"]], "target": "アイテム名"}
+{"id": ["asset", "resources.assets", 98678, ["m_Text"]], "target": "体の色相"}
+{"id": ["asset", "resources.assets", 98680, ["m_Text"]], "target": "1", "retention": "Numeric default for the attribute point counter."}
+{"id": ["asset", "resources.assets", 98681, ["m_Text"]], "target": "髪の色を固定"}
+{"id": ["asset", "resources.assets", 98684, ["m_Text"]], "target": "ニックネームを入力…"}
+{"id": ["asset", "resources.assets", 98690, ["m_Text"]], "target": "初期スキルの説明"}
+{"id": ["asset", "resources.assets", 98691, ["m_Text"]], "target": "XXXXさんからパーティーへの招待が届きました。"}
+{"id": ["asset", "resources.assets", 98721, ["m_Text"]], "target": "ゲームパッド"}
+{"id": ["asset", "resources.assets", 98722, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for shadow resistance."}
+{"id": ["asset", "resources.assets", 98731, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for attack power."}
+{"id": ["asset", "resources.assets", 98740, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for maximum mana."}
+{"id": ["asset", "resources.assets", 98742, ["m_Text"]], "target": "放棄"}
+{"id": ["asset", "resources.assets", 98789, ["m_Text"]], "target": "マップのインスタンス名"}
+{"id": ["asset", "resources.assets", 98816, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 98830, ["m_text"]], "target": "アイテム名"}
+{"id": ["asset", "resources.assets", 98858, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 98864, ["m_Text"]], "target": "すべてランダムに変更しますか？"}
+{"id": ["asset", "resources.assets", 98871, ["m_Text"]], "target": "2", "retention": "Numeric default for this additional item quantity."}
+{"id": ["asset", "resources.assets", 98884, ["m_Text"]], "target": "0/48", "retention": "Numeric sample for equipment inventory capacity."}
+{"id": ["asset", "resources.assets", 98886, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "resources.assets", 98896, ["m_Text"]], "target": "ページ ( 1 / 1 )"}
+{"id":["asset","resources.assets",98936,["m_Text"]],"target":"#Global","retention":"Matches the Global channel label in the enabled and disabled notices."}
+{"id": ["asset", "resources.assets", 98945, ["m_Text"]], "target": "魂を解き放つ"}
+{"id": ["asset", "resources.assets", 98955, ["m_Text"]], "target": "取る"}
+{"id": ["asset", "resources.assets", 98970, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "resources.assets", 98972, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for nature resistance."}
+{"id": ["asset", "resources.assets", 98999, ["m_Text"]], "target": "2", "retention": "Numeric default for this further item quantity."}
+{"id": ["asset", "resources.assets", 99016, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 99065, ["m_Text"]], "target": "K", "retention": "Default key for the skill point action."}
+{"id": ["asset", "resources.assets", 99081, ["m_Text"]], "target": "詠唱時間表示"}
+{"id": ["asset", "resources.assets", 99083, ["m_Text"]], "target": "小さき者よ、まだ終わりではありません…"}
+{"id": ["asset", "resources.assets", 99089, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for holy resistance."}
+{"id": ["asset", "resources.assets", 99109, ["m_Text"]], "target": "装備の種類"}
+{"id": ["asset", "resources.assets", 99121, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 99126, ["m_Text"]], "target": "ログを消去"}
+{"id": ["asset", "resources.assets", 99127, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 99132, ["m_Text"]], "target": "魔法防御力"}
+{"id": ["asset", "resources.assets", 99163, ["m_text"]], "target": "ポイント：2"}
+{"id":["asset","resources.assets",99164,["m_Text"]],"target":"#Party","retention":"Matches the Party channel label shown while entering chat."}
+{"id": ["asset", "resources.assets", 99179, ["m_Text"]], "target": "9999クラウン"}
+{"id": ["asset", "resources.assets", 99202, ["m_Text"]], "target": "報酬："}
+{"id": ["asset", "resources.assets", 99203, ["m_Text"]], "target": "目標アイテム："}
+{"id": ["asset", "resources.assets", 99208, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 99212, ["m_Text"]], "target": "捨てる"}
+{"id": ["asset", "resources.assets", 99224, ["m_Text"]], "target": "聖耐性"}
+{"id": ["asset", "resources.assets", 99232, ["m_Text"]], "target": "口"}
+{"id": ["asset", "resources.assets", 99246, ["m_Text"]], "target": "物理クリティカル率"}
+{"id": ["asset", "resources.assets", 99281, ["m_Text"]], "target": "オンラインプレイの注意事項"}
+{"id": ["asset", "resources.assets", 99287, ["m_Text"]], "target": "エラーメッセージ"}
+{"id": ["asset", "resources.assets", 99297, ["m_Text"]], "target": "体のコントラスト"}
+{"id": ["asset", "resources.assets", 99299, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 99302, ["m_text"]], "target": "フランキー"}
+{"id": ["asset", "resources.assets", 99306, ["m_Text"]], "target": "ATLYSS - バージョン 0.0.0a"}
+{"id": ["asset", "resources.assets", 99324, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for this separate shadow resistance field."}
+{"id": ["asset", "resources.assets", 99325, ["m_Text"]], "target": "防御力"}
+{"id": ["asset", "resources.assets", 99330, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for this separate attack power field."}
+{"id": ["asset", "resources.assets", 99334, ["m_Text"]], "target": "パーティー参加中"}
+{"id": ["asset", "resources.assets", 99386, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for this separate maximum mana field."}
+{"id": ["asset", "resources.assets", 99398, ["m_Text"]], "target": "ページ ( 0 / 0 )"}
+{"id": ["asset", "resources.assets", 99399, ["m_Text"]], "target": "外見を変更"}
+{"id": ["asset", "resources.assets", 99415, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 99444, ["m_Text"]], "target": "生命力"}
+{"id": ["asset", "resources.assets", 99453, ["m_Text"]], "target": "髪の明るさ"}
+{"id": ["asset", "resources.assets", 99456, ["m_Text"]], "target": "キャラクターを削除"}
+{"id": ["asset", "resources.assets", 99462, ["m_text"]], "target": "9999", "retention": "Numeric price sample on the selected item."}
+{"id": ["asset", "resources.assets", 99464, ["m_Text"]], "target": "生活技能"}
+{"id": ["asset", "resources.assets", 99472, ["m_Text"]], "target": "I", "retention": "Roman numeral in this selector label."}
+{"id": ["asset", "resources.assets", 99489, ["m_Text"]], "target": "完了したクエスト：0"}
+{"id": ["asset", "resources.assets", 99491, ["m_Text"]], "target": "メッセージを入力…"}
+{"id": ["asset", "resources.assets", 99511, ["m_Text"]], "target": "パスワードを入力…"}
+{"id": ["asset", "resources.assets", 99545, ["m_Text"]], "target": "対象名"}
+{"id": ["asset", "resources.assets", 99560, ["m_Text"]], "target": "胸"}
+{"id": ["asset", "resources.assets", 99596, ["m_Text"]], "target": "その他の部位のコントラスト"}
+{"id": ["asset", "resources.assets", 99610, ["m_Text"]], "target": "120000x", "retention": "Numeric sample for the currency display."}

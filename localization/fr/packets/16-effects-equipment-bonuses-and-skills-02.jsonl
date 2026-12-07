@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Poison","retention":"French effect category retains the stock spelling."}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Croix</color> de <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Coup de bouclier</color> de <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Lames</color> de <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Piqûre mortelle</color> de <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Katars</color> de <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Griffe de flux</color> de <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Sceptres</color> de <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Piétinement</color> de <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Grandes lames</color> de <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Jour de paie</color> de <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Arcs</color> de <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Restora</color> de <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Confère un bienfait de régénération des PV quand Exécution touche une cible."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance d’<color=yellow>Exécution</color> de <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Grandes lames</color> de <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Tir venimeux</color> de <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Arcs</color> de <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Trait de flux</color> de <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Augmente le bonus aux dégâts des <color=yellow>Cloches</color> de <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance d’<color=yellow>Exécution</color> de <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Augmente la puissance de <color=yellow>Tir venimeux</color> de <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Poudre spectrale"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Te rend invisible. Attaquer dissipe l’effet."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provocation"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Augmente la menace et réduit la défense de $STAT_DEFENSE et la puissance d’attaque de $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrénaline"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Rétablit toute ton endurance."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Hémorragie"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Le saignement inflige $APPLY_HEALTH dégâts $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Rage","retention":"French name of the status effect."}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Augmente toutes les statistiques de puissance de $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Coup de bouclier"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Étourdissement."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Onde de choc"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Étourdissement."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Piétinement"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Réduit la vitesse de déplacement de $MOVSPEED. Réduit la défense de $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Éclair de la Croix"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Réduit la défense magique de $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Lance de flux"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Étourdissement."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Imprégnation"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Augmente la puissance magique de $STAT_MAGICPOWER et la défense magique de $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"French name of this burst effect."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Étourdissement."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisme"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Absorbe jusqu’à $ABSORB dégâts."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Nuage sombre"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Aveuglement. Réduit la précision de $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Terreur"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Terreur. Perte de contrôle."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Hâte"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Accélère l’incantation et la recharge des compétences."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Glossary-approved spell and effect name."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Immolation. Inflige $APPLY_HEALTH dégâts de feu $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Ruine"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH dégâts d’ombre $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Genèse"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Réduit la résistance au sacré de $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Glossary-approved spell and effect name."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Rend $BASEPOWER PV $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Protection de l’ombre"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Augmente la résistance à l’ombre de $STAT_RESISTSHADOW et la défense magique de $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Chausse-trapes"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Inflige $BASEPOWER dégâts de nature $RATE Réduit la vitesse de déplacement de $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Sceau sournois"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Augmente l’esquive de $STAT_EVASION, les chances de coup critique de $STAT_CRITRATE et la puissance de dextérité de $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Piqûre mortelle"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Réduit la défense de $STAT_DEFENSE. Réduit la vitesse de déplacement de $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Voile de brume"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Rend invisible et rend $BASEPOWER PV $RATE Attaquer dissipe l’effet."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Jour de paie"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Étourdissement et vol d’argent par la classe Bandit. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Tir venimeux"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH dégâts de nature $RATE Réduit la défense de $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Fusil de chasse"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Cloche"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Grimoire"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"À mains nues"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Grande lame"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Masse"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Arme d’hast"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Bienfait"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Malédiction"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Incantation libre"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"La prochaine compétence compatible se lance instantanément sans coûter de mana, de PV ni d’endurance. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Concentration intérieure"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Garantit un coup critique à la prochaine attaque compatible."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Coup d’avance"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Augmente la vitesse de déplacement de $MOVSPEED et l’esquive de $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Récupération"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Rend $BASEPOWER PV $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Sangsue drainante"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH dégâts drainants $RATE"}

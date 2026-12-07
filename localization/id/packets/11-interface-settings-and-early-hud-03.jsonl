@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Volume Suara Lingkungan\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Tampilan"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Sinkronisasi Vertikal"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Nonaktifkan Efek Tubuh Musuh Hancur"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Batal / Melesat\nSlot Keahlian"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Nonaktifkan Pakaian Dalam"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Sarungkan / Hunus Senjata"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Tampilkan Hitung Mundur Jeda Pakai pada Slot Aksi"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Host) Izinkan Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Pulang"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Slot Keahlian 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Slot Keahlian 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Kontrol"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Pengaturan Kursor"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Gerakan"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Mode Kursor Perangkat Keras"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Slot Keahlian 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Tinggi"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Sedang"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Rendah"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Sangat Rendah"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opsi A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Sembunyikan Penghitung FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Gerak Menyamping Saat Bergerak dan Menyerang"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Volume Suara Karakter\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Atur Tombol"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Bilinear (Halus)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Slot Cepat 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Nama Subadegan"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Umpan Notifikasi Gim"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Keahlian Terikat Jiwa"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Kotak Obrolan"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Pesan Pemicu"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Nama Keahlian"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Kecerahan Lainnya"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"The range starts at the stock numeric zero."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Titik Sumber Daya (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Kembali"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Menunggu Pemimpin Regu..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock abbreviated level data uses the lv-1 notation."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Kritis Sihir"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Ubah"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Ekor"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Experience counter preserves both sample numbers and separator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Fixed sample number for the connected peer counter."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Tujuan Misi:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Fixed player-level preview number."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Kecerahan"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral for this interface indicator."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Bawah"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Slash separates the paired values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count remains numeric."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Label Info Daya Rusak / Atribut Dasar"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock nature resistance sample number."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Beri Pesona Sihir"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Saturasi Lainnya"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"Default lobby name entered into the field, also usable as the shared session name."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Rona Rambut"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Stock health slot preview number."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Nama Kelas"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock current level preview number."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Lobi publik akan diumumkan agar siapa saja bisa bergabung."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Stock ammunition quantity preview number."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 Koin"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Tutup Host (20 dtk)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Terapkan"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Persyaratan Level"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral for this interface indicator."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Stock health slot preview number in this slot."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Stock ammunition preview number in this slot."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Nama Kelas"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock Vitality value preview."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock magic critical value preview."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Nama Keahlian"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Batal"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock maximum Mana value preview."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Terapkan"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this view."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Batal"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Kembali"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Kecerahan"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock holy resistance sample number."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Stock Mana slot preview number."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Konsol Host"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Ubah"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock item count preview."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Slash separates the paired values in this view."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Fixed player level preview in this view."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock Stamina slot preview number."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Parenthesized party quest count in this view."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock maximum Health preview."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Rona Rambut"}

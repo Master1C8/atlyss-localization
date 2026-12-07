@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Głośność otoczenia\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Ekran"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Synchronizacja pionowa"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Wyłącz efekt rozrywania potworów na kawałki"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Anuluj / zryw\nPole umiejętności"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Wyłącz bieliznę"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Schowaj broń / dobądź broni"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Pokaż liczniki czasu odnowienia przy akcjach"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Gospodarz) Zezwól na Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Powrót"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Pole umiejętności 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Pole umiejętności 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Sterowanie"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Ustawienia kursora"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Ruch"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Tryb kursora sprzętowego"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Pole umiejętności 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Wysoka"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Średnia"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Niska"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Bardzo niska"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Ukryj licznik klatek <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Ruch bokiem przy ataku i poruszaniu się"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Głośność głosów\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Przypisanie klawisza"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Dwuliniowe (gładkie)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Szybkie pole 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Nazwa podobszaru"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Komunikaty gry"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Umiejętność związana z duszą"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Okno czatu"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Komunikat zdarzenia"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Jasność detali"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Exact preview of the zero-based range counter."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Złoże zasobów (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Oczekiwanie na osobę prowadzącą drużynę..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Keeps the level label's stock numerical preview format."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Traf. kryt. mag."}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Zmień"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Ogon"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"The experience progress sample preserves both numbers and their divider."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Exact preview value in the peer-count display."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Cel zadania:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Fixed sample level shown in the player level counter."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral distinguishes the second configuration."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Dół"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Literal separator between two resource values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Parenthesized zero is a party quest count preview."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Obrażenia / statystyka bazowa"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Exact preview of the nature resistance value."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Zaklnij przedmiot"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Nasycenie detali"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Atlyss Lobby","retention":"Exact default lobby name typed into the name field."}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Odcień włosów"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Fixed sample health cost for this action slot."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Nazwa klasy"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Fixed sample of current character level in this card."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Publiczne poczekalnie będą widoczne dla każdego, kto zechce dołączyć."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Exact sample ammunition quantity in this action slot."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 jednostek waluty"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Zamknij serwer (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Zastosuj"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Wymagany poziom"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral labels the fifth selection slot."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"This action-slot health preview remains twelve."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"This action-slot ammunition preview remains twelve."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Nazwa klasy"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Exact vitality counter initialization sample."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric magical critical chance sample."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Sample maximum mana capacity shown as 99."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Zastosuj"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Stock parenthesized party quest count in this tracker field."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Fixed preview value in holy resistance."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric sample mana cost in this action slot."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Konsola gospodarza"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Zmień"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Item count starts from the retained numeric preview."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Separator in the paired current and maximum readout."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Retains the displayed level sample in this player level field."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"This stamina cost placeholder is the exact numeric sample."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Retains the party quest counter's zero and parentheses."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Exact sample value for maximum health."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Odcień włosów"}

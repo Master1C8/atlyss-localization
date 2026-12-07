@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 99615, ["m_Text"]], "target": "Behendigheidskracht"}
+{"id": ["asset", "resources.assets", 99616, ["m_Text"]], "target": "2.5", "retention": "Preserves the stock decimal cooldown preview."}
+{"id": ["asset", "resources.assets", 99633, ["m_Text"]], "target": "Lichaam"}
+{"id": ["asset", "resources.assets", 99634, ["m_Text"]], "target": "Spel afsluiten"}
+{"id": ["asset", "resources.assets", 99636, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99645, ["m_Text"]], "target": "Ogen"}
+{"id": ["asset", "resources.assets", 99656, ["m_Text"]], "target": "250 XP"}
+{"id": ["asset", "resources.assets", 99658, ["m_Text"]], "target": "Haarkleur vastzetten"}
+{"id": ["asset", "resources.assets", 99671, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "resources.assets", 99677, ["m_Text"]], "target": "Lichaamstint"}
+{"id": ["asset", "resources.assets", 99683, ["m_Text"]], "target": "TOETS"}
+{"id": ["asset", "resources.assets", 99718, ["m_Text"]], "target": "Dempen"}
+{"id": ["asset", "resources.assets", 99719, ["m_Text"]], "target": "Bevestigen"}
+{"id": ["asset", "resources.assets", 99724, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 99736, ["m_Text"]], "target": "Type uitrusting"}
+{"id": ["asset", "resources.assets", 99762, ["m_Text"]], "target": "Personage verwijderen"}
+{"id": ["asset", "resources.assets", 99763, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99781, ["m_Text"]], "target": "Samenvatting"}
+{"id": ["asset", "resources.assets", 99786, ["m_Text"]], "target": "Pagina ( 0 / 0 )"}
+{"id": ["asset", "resources.assets", 99822, ["m_Text"]], "target": "F", "retention": "Preserves the displayed input binding."}
+{"id": ["asset", "resources.assets", 99824, ["m_Text"]], "target": "Haarkleur vastzetten"}
+{"id": ["asset", "resources.assets", 99838, ["m_Text"]], "target": "Tekst invoeren..."}
+{"id": ["asset", "resources.assets", 99853, ["m_Text"]], "target": "Behendigheid"}
+{"id": ["asset", "resources.assets", 99857, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99860, ["m_Text"]], "target": "Aantal"}
+{"id": ["asset", "resources.assets", 99878, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 99901, ["m_Text"]], "target": "Naam van kaartlocatie"}
+{"id": ["asset", "resources.assets", 99921, ["m_Text"]], "target": "F2", "retention": "Preserves the displayed input binding."}
+{"id": ["asset", "resources.assets", 99935, ["m_Text"]], "target": "Volk"}
+{"id": ["asset", "resources.assets", 99997, ["m_Text"]], "target": "Bew.snelh. %"}
+{"id": ["asset", "resources.assets", 99998, ["m_Text"]], "target": "Gamepad gedetecteerd.\nKies een type bediening."}
+{"id": ["asset", "resources.assets", 100025, ["m_text"]], "target": "Torta", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "resources.assets", 100040, ["m_Text"]], "target": "Klasse"}
+{"id": ["asset", "resources.assets", 100051, ["m_Text"]], "target": "9999", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 100052, ["m_Text"]], "target": "Hoofdbreedte"}
+{"id": ["asset", "resources.assets", 100053, ["m_Text"]], "target": "Singleplayer", "retention": "Established Dutch mode label."}
+{"id": ["asset", "resources.assets", 100058, ["m_Text"]], "target": "Lichaamscontrast"}
+{"id": ["asset", "resources.assets", 100063, ["m_Text"]], "target": "- Geen opdrachten beschikbaar -"}
+{"id": ["asset", "resources.assets", 100089, ["m_Text"]], "target": "Personage verwijderen"}
+{"id": ["asset", "resources.assets", 100090, ["m_Text"]], "target": "Statistieken"}
+{"id": ["asset", "resources.assets", 100125, ["m_Text"]], "target": "Winkelnaam"}
+{"id": ["asset", "resources.assets", 100133, ["m_Text"]], "target": "Fys. krit. treffer"}
+{"id": ["asset", "resources.assets", 100138, ["m_Text"]], "target": "Opdrachtenlogboek: 0 / 5"}
+{"id": ["asset", "resources.assets", 100144, ["m_Text"]], "target": "Machtssteen toepassen (x00)"}
+{"id": ["asset", "resources.assets", 100146, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 100191, ["m_Text"]], "target": "Hoogte"}
+{"id": ["asset", "resources.assets", 100196, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 100222, ["m_Text"]], "target": "Naam van kaartlocatie"}
+{"id": ["asset", "resources.assets", 100239, ["m_Text"]], "target": "Splitsen"}
+{"id": ["asset", "resources.assets", 100254, ["m_Text"]], "target": "Host", "retention": "Standard Dutch multiplayer label for the lobby host."}
+{"id": ["asset", "resources.assets", 100268, ["m_Text"]], "target": "Wachtwoord voor lobby"}
+{"id": ["asset", "resources.assets", 100290, ["m_Text"]], "target": "Uitlegvenster"}
+{"id": ["asset", "resources.assets", 100298, ["m_Text"]], "target": "Personage verwijderen"}
+{"id": ["asset", "resources.assets", 100301, ["m_Text"]], "target": "Weigeren"}
+{"id": ["asset", "resources.assets", 100326, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 100328, ["m_Text"]], "target": "Ongebruikte punten"}
+{"id": ["asset", "resources.assets", 100347, ["m_Text"]], "target": "Beloningen:"}
+{"id": ["asset", "resources.assets", 100351, ["m_Text"]], "target": "Spel afsluiten"}
+{"id": ["asset", "resources.assets", 100389, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 100406, ["m_Text"]], "target": "Kaartnaam"}
+{"id": ["asset", "resources.assets", 100407, ["m_Text"]], "target": "Kleurstof"}
+{"id": ["asset", "resources.assets", 100430, ["m_Text"]], "target": "Opdracht kiezen"}
+{"id": ["asset", "resources.assets", 100435, ["m_Text"]], "target": "Schaduwweerstand"}
+{"id": ["asset", "resources.assets", 100436, ["m_Text"]], "target": "Geestvaardigheid"}
+{"id": ["asset", "resources.assets", 100452, ["m_Text"]], "target": "9999 kronen"}
+{"id": ["asset", "resources.assets", 100456, ["m_Text"]], "target": "Verborgen lobby’s: 0"}
+{"id": ["asset", "resources.assets", 100462, ["m_Text"]], "target": "Mond"}
+{"id": ["asset", "resources.assets", 100476, ["m_Text"]], "target": "00", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 100483, ["m_Text"]], "target": "Multiplayer", "retention": "Established Dutch mode label."}
+{"id": ["asset", "resources.assets", 100516, ["m_Text"]], "target": "Overig"}
+{"id": ["asset", "resources.assets", 100519, ["m_Text"]], "target": "Aardweerstand"}
+{"id": ["asset", "resources.assets", 100524, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 100535, ["m_Text"]], "target": "Bijnaam"}
+{"id": ["asset", "resources.assets", 100570, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 100572, ["m_text"]], "target": "(Voorwerpenopslag)"}
+{"id": ["asset", "resources.assets", 100576, ["m_Text"]], "target": "Breedte"}
+{"id": ["asset", "resources.assets", 100621, ["m_text"]], "target": "(Ertsbewerking)"}
+{"id": ["asset", "resources.assets", 100638, ["m_Text"]], "target": "Bestand 0"}
+{"id": ["asset", "resources.assets", 100639, ["m_Text"]], "target": "Contrast overige delen"}
+{"id": ["asset", "resources.assets", 100669, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "resources.assets", 100690, ["m_Text"]], "target": "- Zonetype -"}
+{"id": ["asset", "resources.assets", 100695, ["m_Text"]], "target": "Type voorwerp"}
+{"id": ["asset", "resources.assets", 100698, ["m_text"]], "target": "(Krijgswachter)"}
+{"id": ["asset", "resources.assets", 100711, ["m_Text"]], "target": "30", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 100746, ["m_Text"]], "target": "Beschrijving van volk"}
+{"id": ["asset", "resources.assets", 100748, ["m_Text"]], "target": "Logboek van hostconsole"}
+{"id": ["asset", "resources.assets", 100788, ["m_Text"]], "target": "Hoogte"}
+{"id": ["asset", "resources.assets", 100809, ["m_Text"]], "target": "Haarhelderheid"}
+{"id": ["asset", "resources.assets", 100815, ["m_Text"]], "target": "Ogen"}
+{"id": ["asset", "resources.assets", 100842, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 100864, ["m_Text"]], "target": "Lichaamstextuur"}
+{"id": ["asset", "resources.assets", 100887, ["m_Text"]], "target": "Contrast", "retention": "Standard Dutch term for this appearance control."}
+{"id": ["asset", "resources.assets", 100910, ["m_Text"]], "target": "Stemhoogte"}
+{"id": ["asset", "resources.assets", 100913, ["m_Text"]], "target": "250 XP"}
+{"id": ["asset", "resources.assets", 100915, ["m_Text"]], "target": "Geestvaardigheid"}

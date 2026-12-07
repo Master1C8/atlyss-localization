@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"On dirait qu’il y a du sang neuf."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Parle-moi si tu veux t’endurcir et apprendre la voie de la vaillance."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Si tu as quelque chose à dire, c’est le moment."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"J’aimerais savoir…"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Tu as des quêtes à me proposer ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Dis-moi ce qui t’amène. Vite."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Le travail ne manque pas."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Parle."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"J’aimerais savoir…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Tu as des quêtes à me proposer ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Oui ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"J’ai une réponse."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Aucune question ne restera sans réponse."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Je t’écoute."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"En fait…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Qui es-tu ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"C’est quoi, la classe Guerrier ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"La parade ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Les résistances ?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Je suis Enok, le Gardien guerrier. J’incarne la férocité de la lumière. Je déchaîne l’enfer contre les ténèbres."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Je vois que tu découvres ce monde. Ton arrivée est tardive, à une époque où le monde est rongé par la corruption."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Mes pouvoirs donnent force et vitalité aux âmes résolues à prouver leur valeur."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Je sens en toi une étincelle de détermination. Cède à la peur et tu échoueras."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"Autre chose…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Une âme perdue qui a fait preuve de suffisamment de force peut acquérir la férocité propre à la classe Guerrier."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"La classe Guerrier permet de lacérer la chair des ennemis et de les affaiblir en les faisant saigner."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Elle permet aussi de dévaster les ennemis alentour, d’une frappe au sol à courte portée ou d’un coup létal à distance."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Il faut une concentration à toute épreuve pour maîtriser l’art du combat."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Si tu as l’étoffe qu’il faut, reviens me voir et je pourrai t’enseigner."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Je vois. Sinon…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Il y a des affaires à régler."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Voyons si tu es à la hauteur."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"C’est un beau jour pour faire couler le sang."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Il est temps de rassembler tes forces."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"À plus !"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Autre chose…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"La parade est essentielle au corps à corps."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Pour parer une attaque, bloque juste avant que ton ennemi la lance."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Si la parade réussit, elle ne te coûtera pas d’endurance."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Il faut toutefois que l’ennemi soit à peu près de ta force pour que ça fonctionne."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"Si tu engages le combat contre un ennemi bien plus fort que toi,"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"ta garde cédera et ton endurance s’épuisera vite."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"Observe bien tes ennemis. Avec une stratégie, ils ne sont rien face à toi."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"À plus !"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Autre chose…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"En combat, surveille les résistances et les faiblesses élémentaires de tes ennemis."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Beaucoup de monstres qui rôdent dans ce monde sont liés à divers éléments."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Dans certaines circonstances, ces monstres peuvent changer d’affinité élémentaire."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Quel que soit leur élément, ils seront plus vulnérables à un autre."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Le feu est faible face à l’eau, et l’eau est faible face à la nature et à la terre."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"La terre est faible face à la nature, et la nature est faible face au feu."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Le sacré et l’ombre sont à la fois forts et faibles l’un contre l’autre."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Il te faudra peut-être du temps pour retenir tout ça. Je sais que tu sauras t’adapter."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"Accordé."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"Que le sang coule."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"L’heure est venue."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"Tu maîtrises de mieux en mieux ces tâches, âme perdue."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"Beau travail, âme perdue."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"La chasse est terminée."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"Bien joué."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Eh ben, tiens ! Ça fait plaisir de voir un nouveau visage dans le coin !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Salut ! Ton visage me dit rien."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Salut, mon chou ! Entre donc !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"Ça fait plaisir de voir une nouvelle tête passer !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Moi, c’est Sally ! Bienvenue dans ma boutique !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"J’ai deux ou trois trucs à vendre, mais j’achète aussi ! Si tu déniches un truc qui brille, apporte-le-moi !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"J’ai des collègues un peu partout dans le pays ! Si tu les croises, dis-leur que c’est moi qui t’envoie."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Dis-moi si t’as besoin de quelque chose !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"C’est noté, merci !"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Tu as des quêtes à me proposer ?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"Je vais voir ce que tu proposes."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Bien sûr, mon chou !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Eh ben, ça alors ! Quel plaisir de te voir !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Eh ben, ça alors ! Quel plaisir de te voir !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Salut ! Je peux faire quoi pour toi ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Qu’est-ce que je te sers ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Laisse tomber…"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"C’est quoi, cette créature ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Tu as des quêtes à me proposer ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Je veux faire affaire !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Ah mais bien sûr ! Qu’est-ce qu’il te faut pour la route ? T’achètes ou tu vends ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Ah mais bien sûr ! Qu’est-ce qu’il te faut pour la route ? T’achètes ou tu vends ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"J’ai la marchandise qu’il te faut !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"On s’ennuie jamais quand on tient boutique !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Oh ? T’as un truc qui brille pour moi ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Tu as des quêtes à me proposer ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Si t’as quelque chose à échanger, repasse !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Si t’as quelque chose à échanger, repasse !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Toujours un plaisir ! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Prends soin de toi, mon chou !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Je serai là du crépuscule à l’aube !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"Fais attention à toi, tu m’entends ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Mais c’est Spike, mon mimique de compagnie ! Il mord pas."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Il est plutôt sympa, mais qu’est-ce qu’il peut être pénible ! Sans lui, ça serait plus pareil."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Tu sais, Spike peut garder tes objets si t’en as trop sur toi. C’est pas génial, ça ?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Figure-toi que j’en ai peut-être, oui !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Je crois que j’ai un truc pour toi !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Y a quelques affaires à régler !"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Au revoir."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Faisons affaire !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"Merci bien !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"Toujours un plaisir de faire affaire !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"Autre chose, mon chou ?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"Eh ben, regarde-moi ça !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"Ça brille !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"Quelle affaire !"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"Marché conclu !"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"Désolée, mon chou, ça vaut pas grand-chose ici."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"Je peux pas te le prendre. Essaie de trouver quelqu’un d’autre."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"Ici, ça vaut pas bien cher."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"Hmm, j’ai bien peur de pas pouvoir t’aider pour cet échange."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"J’ai hâte de voir comment tu t’en sortiras !"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"Montre-leur de quel bois tu te chauffes !"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"Ça marche !"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"Eh ben, tu te débrouilles drôlement bien !"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"Tout en discrétion !"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"Et une tâche de plus qui saute de la liste !"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"Te voilà de retour sans une égratignure, mon chou ! Ça me plaît !"}

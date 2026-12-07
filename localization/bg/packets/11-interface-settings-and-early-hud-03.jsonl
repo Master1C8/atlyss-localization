@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Сила на околните звуци\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Екран"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Вертикална синхронизация"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Изключване на разкъсването на чудовищата на парчета"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Клавиш"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Отказ / Устрем\nСлот за умение"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Скриване на бельото"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Прибиране / Изваждане на оръжието"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Показване на оставащото време за възстановяване в слотовете за действия"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"Разрешаване на Unicode (за домакина)"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Завръщане"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Слот за умение 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Клавиш"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Слот за умение 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Управление"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Настройки на курсора"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Движение"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Хардуерен курсор"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Слот за умение 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Високо"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Средно"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Ниско"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Много ниско"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Вариант А"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Скриване на брояча на кадрите <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Странично движение при атака в движение"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Клавиш"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Сила на гласовете\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Клавиш"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Билинейно (гладко)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Бърз слот 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Име на подобластта"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Известия от играта"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Умение, свързано с душата"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Чат"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Съобщение при задействане"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Име на умението"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Яркост на допълнителния цвят"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"A displayed zero keeps the same numeral."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Находище (нив.-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Изчакване на водача на групата..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"нив.-1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Крит. магия"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Промяна"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Опашка"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"The initial counter keeps its numbers and separator."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"This displayed standalone value keeps the same numeral."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Цел на задачата:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Яркост"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"The Roman numeral remains II in Bulgarian."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Долна част"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"The interface separator remains a forward slash."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"The displayed zero and parentheses are retained."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Обозначение на щетите и основния показател"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Омагьосване на предмет"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Наситеност на допълнителния цвят"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Лоби на Atlyss"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Оттенък на косата"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Име на класа"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Публичните лобита се показват в списъка и всеки може да се присъедини."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 валута"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Спиране на сървъра (20 сек.)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Прилагане"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Изисквано ниво"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"The Roman numeral remains V in Bulgarian."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Име на класа"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"A displayed zero keeps the same numeral."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"A displayed zero keeps the same numeral."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Име на умението"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Отказ"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Прилагане"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"The displayed zero and parentheses are retained."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Отказ"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Назад"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Яркост"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Конзола на домакина"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Промяна"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"A displayed zero keeps the same numeral."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"The interface separator remains a forward slash."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"This displayed standalone value keeps the same numerals."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"The displayed zero and parentheses are retained."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"A displayed zero keeps the same numeral."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Оттенък на косата"}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Valor inicial del contador de salud en la ranura de este panel."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Valor inicial que muestra este indicador de crítico mágico."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"Opción A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Izquierda"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Izquierda"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Valor inicial del indicador de maná máximo de este panel."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Ventana de chat"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Filtrado de texturas"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Valor inicial del indicador de mente en este panel."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Posición horizontal de la cámara"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Posición horizontal de la cámara"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Valor inicial del indicador de misiones grupales de este panel."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Volumen de las voces\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Valor inicial del contador de salud en la ranura de acción."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse y teclado"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Control"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse y teclado"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Control"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Ocultar interfaz de juego"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Ocultar interfaz de juego"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Mostrar [HOST] sobre el personaje anfitrión"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Brillo"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Valor inicial de maná actual que muestra este indicador."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Mensajes del juego"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Valor inicial de munición en la ranura de esta interfaz."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Valor inicial de destreza en este panel."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Valor inicial del contador de distancia de esta interfaz."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Posprocesamiento"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Volver"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Valor inicial del indicador de crítico de este panel."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Valor numérico inicial de esta etiqueta sin nombre descriptivo."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Valor inicial de defensa que muestra este panel."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Sensibilidad de la cámara"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Seleccionar opción"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Seleccionar opción"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Valor inicial de defensa mágica en este panel."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Distribución de botones del control"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Distribución de botones del control"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Valor inicial del contador en el aviso de puntos de atributo."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Volver"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Valor inicial del contador de munición de esta ranura de acción."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Valor inicial de maná máximo que muestra este indicador."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Valor inicial de resistencia a la naturaleza mostrado en este panel."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Fijar objetivo"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"Ventana"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Pantalla completa (sin bordes)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Pantalla completa"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"Ventana"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Pantalla completa (sin bordes)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Pantalla completa"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Campo de visión"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Campo de visión"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"Pestaña Estadísticas"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Valor inicial del máximo de resistencia en este panel."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Mostrar el nombre de tu personaje"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Mouse y teclado"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Abrir menú de pestañas"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Abrir menú de pestañas"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"Ocultar iconos sobre los personajes no jugables"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"Ocultar iconos sobre los personajes no jugables"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Valor inicial del indicador de resistencia al fuego del panel."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Valor inicial de munición mostrado en esta ranura."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"Activar sacudida de pantalla"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"Activar sacudida de pantalla"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Juego"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Juego"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Valor inicial del indicador de posición vertical de la cámara."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Regreso\nRanura rápida de objeto"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Restablecer"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Valor inicial de resistencia de la ranura en esta interfaz."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Valor inicial de maná de la ranura en esta interfaz."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Ocultar seguimiento de misiones"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Ocultar seguimiento de misiones"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Restablecer asignaciones"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Restablecer asignaciones"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Nombre de la clase"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Valor inicial de resistencia a la tierra que muestra este panel."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Valor inicial de velocidad de movimiento que muestra este panel."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Ranuras rápidas de consumibles"}

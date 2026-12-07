@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Volumul sunetelor ambientale\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Afișare"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Sincronizare verticală"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Dezactivează efectul de dezmembrare a inamicilor"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Tastă asociată"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Anulează / Țâșnește\nSlot de abilitate"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Dezactivează lenjeria"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Pune arma la loc / Scoate arma"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Arată timpul de reîncărcare în sloturile de acțiune"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Gazdă) Permite Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Întoarcere"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Slot de abilitate 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Tastă asociată"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Slot de abilitate 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Comenzi"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Setări pentru cursor"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Deplasare"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Cursor hardware"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Slot de abilitate 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Ridicat"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Mediu"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Scăzut"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Foarte scăzut"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Opțiunea A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Ascunde contorul FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Deplasare laterală când ataci și te miști"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Tastă asociată"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Volumul vocilor\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Tastă asociată"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Biliniar (neted)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Slot rapid 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Numele subzonei"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Notificările jocului"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Abilitate legată de suflet"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Mesaj afișat la declanșare"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Numele abilității"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Luminozitatea detaliilor"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Valoarea inițială a razei rămâne 0."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Punct de colectare (niv. 0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Înapoi"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Se așteaptă persoana care conduce grupul..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"niv. 1"}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Critic magic"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Modifică"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Coadă"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Indicatorul numeric de experiență își păstrează cele două valori."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Contorul de participanți păstrează valoarea inițială."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Obiectivul misiunii:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Indicația numerică a nivelului rămâne 22."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Luminozitate"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Cifra romană de pe pictogramă rămâne II."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Partea de jos"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Separatorul de valori rămâne bara oblică."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Contorul misiunilor de grup păstrează parantezele și cifra."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Daune / Informații despre statistica de bază"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Valoarea inițială a rezistenței la Natură rămâne 99."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Vrăjește obiectul"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Saturația detaliilor"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Sesiune Atlyss"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Nuanța părului"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Valoarea din contorul de viață al slotului rămâne 12."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Numele clasei"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Valoarea inițială afișată pentru nivelul actual rămâne 99."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Sesiunile publice apar în listă și oricine poate intra."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Contorul de muniție păstrează valoarea inițială 12."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 monede"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Închide sesiunea găzduită (20 s)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Aplică"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Nivel necesar"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Cifra romană de pe pictogramă rămâne V."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Contorul de viață din această copie pornește de la 12."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Contorul de muniție din această copie pornește de la 12."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Numele clasei"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Indicatorul numeric al Vitalității rămâne 0."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Valoarea inițială a loviturilor critice magice rămâne 0."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Numele abilității"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Anulează"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Valoarea inițială a manei maxime rămâne 99."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Aplică"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Indicatorul pentru misiuni în această copie păstrează forma numerică."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Anulează"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Înapoi"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Luminozitate"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Valoarea inițială a rezistenței la Sacru rămâne 99."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Valoarea din contorul de mană al slotului rămâne 12."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Consola gazdei"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Modifică"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Contorul de obiecte își păstrează valoarea numerică inițială."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Bara oblică păstrează separatorul numeric din această copie."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Contorul de nivel din această copie păstrează cifra 22."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Valoarea inițială a Rezistenței din slot rămâne 12."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Această copie a contorului de grup păstrează cifra între paranteze."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Valoarea numerică inițială a vieții maxime rămâne 0."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Nuanța părului"}

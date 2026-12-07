@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} 처치: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} 처치: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} 처치: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} 님이 ‘{quest}’ 퀘스트를 공유하려 했지만 이미 완료한 퀘스트입니다.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} 님이 ‘{quest}’ 퀘스트를 공유하려 했지만 이미 진행 중인 퀘스트입니다.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} 님이 ‘{quest}’ 퀘스트를 공유하려 했지만 필요 조건을 충족하지 못했습니다.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} 님이 ‘{quest}’ 퀘스트를 공유했습니다.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] 탭 메뉴 열기/닫기\n[{stats}] 능력치 메뉴 단축키\n[{skills}] 스킬 메뉴 단축키"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] 탭 메뉴 열기/닫기\n[Left Shoulder Button] 이전 탭\n[Right Shoulder Button] 다음 탭"}
+{"id":"level-up-menu-tutorials/3","target":"이제 성소의 앤절라, 샐리, 에녹 중 한 명에게서 직업의 서를 받을 수 있습니다."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] 소지품 메뉴 단축키\n상호작용 키를 길게 누르면 주변 아이템을 자동으로 줍습니다."}
+{"id":"auto-pickup-tutorials/2","target":"[X]를 길게 누르면 주변 아이템을 자동으로 줍습니다."}
+{"id":"crown-count/1","target":"{amount:n0} 크라운"}
+{"id":"crown-count/2","target":"{amount:n0} 크라운"}
+{"id":"crown-count/3","target":"{amount:n0} 크라운"}
+{"id":"lobby-result-count/1","target":"로비 {count}개를 찾았습니다."}
+{"id":"lobby-result-count/2","target":"로비 {count}개를 찾았습니다."}
+{"id":"colossus-branch-pools/1","target":"저 녀석 혼자만 재미를 보게 둘 순 없잖아!"}
+{"id":"colossus-branch-pools/2","target":"우리 도움이 필요한 모양이군, 형제여."}
+{"id":"colossus-branch-pools/3","target":"강하지? 우리가 직접 만들었다고!"}
+{"id":"colossus-branch-pools/4","target":"우리도 이 잔치를 뒤엎으러 왔지!"}
+{"id":"colossus-branch-pools/5","target":"우리가 만든 녀석을 좀 도와줘야겠군, 형제여..."}
+{"id":"colossus-branch-pools/6","target":"이거 좋은데. 우리가 만든 녀석과 싸우는 모험가들이 있어!"}
+{"id":"colossus-branch-pools/7","target":"또 당하러 왔나?"}
+{"id":"colossus-branch-pools/8","target":"또 돌아왔군, 형제여."}
+{"id":"colossus-branch-pools/9","target":"또 한 번 기회가 있을 줄 알았나?"}
+{"id":"colossus-branch-pools/10","target":"기꺼이 또 고통을 안겨 주지!"}
+{"id":"colossus-branch-pools/11","target":"가엾기도 해라!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>재사용 대기시간 {seconds}초.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>마나 {mana} 소모.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>체력 {health} 소모.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>기력 {stamina} 소모.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>시전 시간 {seconds}초.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>즉시 시전.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>[Left Shoulder Button + Right Trigger] 길게 누르기</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>[{binding}] 길게 누르기</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>방패가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>근접 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>중량급 근접 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>원거리 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>중량급 원거리 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>마법 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>중량급 마법 무기가 필요합니다.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (확률 {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"(<color=yellow>{rate}초마다</color>)."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>{duration}초간 지속</color>."}
+{"id":"steam-lobby-join-status/1","target":"연결 중..."}
+{"id":"steam-lobby-join-status/2","target":"교감을 시도하는 중..."}
+{"id":"steam-lobby-join-status/3","target":"신호를 기다리는 중..."}
+{"id":"steam-lobby-join-status/4","target":"설교 중... 아니, 사전 로딩 중이던가?"}
+{"id":"steam-lobby-join-status/5","target":"들어갈 길을 찾는 중..."}
+{"id":"steam-lobby-join-status/6","target":"행운을 비는 중..."}
+{"id":"steam-lobby-join-status/7","target":"기대하는 중..."}
+{"id":"steam-lobby-join-status/8","target":"버티는 중..."}
+{"id":"steam-lobby-join-status/9","target":"기도하는 중..."}
+{"id":"steam-lobby-join-status/10","target":"대기 중..."}
+{"id":"steam-lobby-join-status/11","target":"희망을 품는 중..."}
+{"id":"steam-lobby-join-status/12","target":"어찌어찌 해내는 중..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12로 취소)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button으로 취소)"}
+{"id":"generated-network-notices/1","target":"문이 잠겨 있습니다. 던전 열쇠가 필요합니다."}
+{"id":"generated-network-notices/2","target":"기운이 완전히 돌아왔습니다."}
+{"id":"generated-network-notices/3","target":"처치한 플레이어: {player}."}
+{"id":"generated-network-notices/4","target":"파티에 가입해야 파티 채팅에 메시지를 보낼 수 있습니다."}
+{"id":"generated-network-notices/5","target":"이 로비에서는 방송 모드가 활성화되어 있습니다."}
+{"id":"generated-network-notices/6","target":"{player} 님이 접속했습니다."}
+{"id":"generated-network-notices/7","target":"서버 종료를 취소했습니다."}
+{"id":"generated-network-notices/8","target":"{player} 님은 서버 접속이 차단되었습니다."}
+{"id":"generated-network-notices/9","target":"{player} 님이 서버에서 내보내졌습니다."}
+{"id":"generated-network-notices/10","target":"곧 서버가 종료됩니다 (설정 시간: {count})."}
+{"id":"generated-network-notices/11","target":"{seconds}초 후 서버 종료..."}
+{"id":"generated-network-notices/12","target":"{seconds}초 후 서버 종료..."}
+{"id":"generated-network-notices/13","target":"{player} 님의 서버 연결이 끊겼습니다."}
+{"id":"generated-network-notices/14","target":"초대한 플레이어와의 연결이 끊겼습니다."}
+{"id":"generated-network-notices/15","target":"{player} 님이 초대를 거절했습니다."}
+{"id":"generated-network-notices/16","target":"푹 쉰 기분이 듭니다..."}
+{"id":"generated-network-notices/17","target":"휴식 효과가 끝났습니다."}
+{"id":"generated-network-notices/18","target":"플레이어를 찾을 수 없습니다."}
+{"id":"generated-network-notices/19","target":"{player} 님은 이미 파티에 속해 있습니다."}
+{"id":"generated-network-notices/20","target":"{player} 님은 지금 다른 일을 하는 중입니다."}
+{"id":"generated-network-notices/21","target":"{player} 님은 지금 다른 일을 하는 중입니다."}
+{"id":"generated-network-notices/22","target":"{player} 님을 초대하는 중..."}
+{"id":"generated-network-notices/23","target":"{player} 님에게 파티장 권한을 넘겼습니다."}
+{"id":"generated-network-notices/24","target":"이제 파티장이 되었습니다."}
+{"id":"generated-network-notices/25","target":"{player} 님이 부활시켜 주려 합니다."}
+{"id":"generated-network-notices/26","target":"투구 슬롯의 장비 외형이 사라집니다."}
+{"id":"generated-network-notices/27","target":"상의 슬롯의 장비 외형이 사라집니다."}
+{"id":"generated-network-notices/28","target":"하의 슬롯의 장비 외형이 사라집니다."}
+{"id":"generated-network-notices/29","target":"망토 슬롯의 장비 외형이 사라집니다."}
+{"id":"generated-network-notices/30","target":"방패 슬롯의 장비 외형이 사라집니다."}
+{"id":"generated-network-notices/31","target":"문이 잠겨 있습니다. 던전 열쇠가 필요합니다."}
+{"id":"generated-network-notices/32","target":"획득: {currency} (+{amount})"}
+{"id":"generated-network-notices/33","target":"부족: {cost}."}
+{"id":"generated-network-notices/34","target":"구매: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"사라진 아이템: {item}."}
+{"id":"generated-network-notices/36","target":"{amount} {currency} 버림."}
+{"id":"generated-network-notices/37","target":"판매: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"버린 아이템: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"능력치 포인트를 얻었습니다. (+{count})"}
+{"id":"generated-network-notices/40","target":"경험치를 얻었습니다. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} 님이 레벨 {level}에 도달했습니다."}
+{"id":"generated-network-notices/42","target":"<color=yellow>레벨 {level}에 도달했습니다!</color>"}
+{"id":"generated-network-notices/43","target":"능력치 포인트를 얻었습니다. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} 님의 {profession} 숙련도가 레벨 {level}에 도달했습니다."}
+{"id":"generated-network-notices/45","target":"<color=yellow>{profession} 숙련도가 레벨 {level}에 도달했습니다!</color>"}
+{"id":"generated-network-notices/46","target":"{profession} 경험치를 얻었습니다. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} 님이 새 직업을 얻었습니다: {class}!"}
+{"id":"generated-network-notices/48","target":"{player} 님이 전직했습니다: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>새 직업을 얻었습니다: {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>전직했습니다: {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} {item}"}
+{"id":"gear-modifier-display/3","target":"현재 마법 부여: {modifier}"}
+{"id":"gear-modifier-display/4","target":"부여된 마법: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"배운 스킬: {skill}"}
+{"id":"vanity-cost/1","target":"보유한 {item} 수량이 부족합니다."}
+{"id":"creep-nameplate/1","target":"{modifier} {creep}"}

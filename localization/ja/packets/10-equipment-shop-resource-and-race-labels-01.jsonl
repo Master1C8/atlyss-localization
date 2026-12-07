@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2251, ["_currencyName"]], "target": "クラウン"}
+{"id": ["asset", "level1", 16212, ["_menuCell_tag"]], "target": "オプション"}
+{"id": ["asset", "level1", 16454, ["_menuCell_tag"]], "target": "能力値"}
+{"id": ["asset", "level1", 17644, ["_equipSlot_altTag"]], "target": "メインハンド"}
+{"id": ["asset", "level1", 17901, ["_menuCell_tag"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "level1", 18301, ["_menuCell_tag"]], "target": "アイテム"}
+{"id": ["asset", "level1", 18503, ["_menuCell_tag"]], "target": "クエスト"}
+{"id": ["asset", "level1", 18899, ["_equipSlot_altTag"]], "target": "装飾品"}
+{"id": ["asset", "level1", 19944, ["_menuCell_tag"]], "target": "スキル"}
+{"id": ["asset", "level1", 20957, ["_equipSlot_altTag"]], "target": "オフハンド"}
+{"id": ["asset", "level1", 21068, ["_equipSlot_altTag"]], "target": "メインハンド（予備）"}
+{"id": ["asset", "level10", 1549, ["_resourceNodeTag"]], "target": "三日月の入り江"}
+{"id": ["asset", "level11", 5660, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level11", 5661, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level11", 5662, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level11", 5693, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level11", 5694, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level13", 1560, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level13", 1561, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level13", 1562, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level13", 1563, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level13", 1564, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level13", 1565, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "level14", 2197, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level14", 2198, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level14", 2200, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2201, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2202, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2203, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2204, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2205, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level14", 2206, ["_resourceNodeTag"]], "target": "サファイト鉱"}
+{"id": ["asset", "level4", 12846, ["_resourceNodeTag"]], "target": "聖域の湖"}
+{"id": ["asset", "level6", 2027, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level6", 2028, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level6", 2029, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level6", 2030, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level6", 2031, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level7", 1944, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "level7", 1945, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level7", 1946, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "level7", 1947, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level7", 1948, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "level8", 4224, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "level8", 4225, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level8", 4226, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "level8", 4227, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level8", 4228, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "level8", 4248, ["_resourceNodeTag"]], "target": "アークウッドの池"}
+{"id": ["asset", "level8", 4288, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "resources.assets", 89356, ["_shopName"]], "target": "染料商"}
+{"id": ["asset", "resources.assets", 89372, ["_shopName"]], "target": "ネシュの品ぞろえ"}
+{"id": ["asset", "resources.assets", 89373, ["_shopName"]], "target": "テシュの品ぞろえ"}
+{"id": ["asset", "resources.assets", 89376, ["_shopName"]], "target": "コトゥーの宝物"}
+{"id": ["asset", "resources.assets", 89377, ["_shopName"]], "target": "リッコの宝物"}
+{"id": ["asset", "resources.assets", 89379, ["_shopName"]], "target": "狂える石像の贈り物"}
+{"id": ["asset", "resources.assets", 89384, ["_shopName"]], "target": "ルカの炉"}
+{"id": ["asset", "resources.assets", 89409, ["_shopName"]], "target": "サリーの小さな店"}
+{"id": ["asset", "resources.assets", 89412, ["_shopName"]], "target": "クレイグのバザー"}
+{"id": ["asset", "resources.assets", 89414, ["_shopName"]], "target": "フランキーの雑貨"}
+{"id": ["asset", "resources.assets", 89419, ["_shopName"]], "target": "スクリットのシクリット市場"}
+{"id": ["asset", "resources.assets", 89422, ["_shopName"]], "target": "トルタの釣り小屋"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 2, "_emoteChatMessage"]], "target": "が挑発した。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 3, "_emoteChatMessage"]], "target": "が肩をすくめた。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 4, "_emoteChatMessage"]], "target": "が拍手した。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 5, "_emoteChatMessage"]], "target": "が少し考えた。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 6, "_emoteChatMessage"]], "target": "が考え込んだ。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 7, "_emoteChatMessage"]], "target": "が踊った。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 8, "_emoteChatMessage"]], "target": "が一方を指さした。"}
+{"id": ["asset", "resources.assets", 89432, ["_emoteCommandList", 9, "_emoteChatMessage"]], "target": "がうなずいた。"}
+{"id": ["asset", "resources.assets", 89439, ["_interactionTag"]], "target": "伐採"}
+{"id": ["asset", "resources.assets", 90493, ["_menuCell_tag"]], "target": "オプション"}
+{"id": ["asset", "resources.assets", 91357, ["_menuCell_tag"]], "target": "スキル"}
+{"id": ["asset", "resources.assets", 91430, ["_menuCell_tag"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 92458, ["_menuCell_tag"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 93252, ["_equipSlot_altTag"]], "target": "メインハンド"}
+{"id": ["asset", "resources.assets", 93947, ["_menuCell_tag"]], "target": "オプション"}
+{"id": ["asset", "resources.assets", 94403, ["_menuCell_tag"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "resources.assets", 94452, ["_menuCell_tag"]], "target": "アイテム"}
+{"id": ["asset", "resources.assets", 95439, ["_menuCell_tag"]], "target": "クエスト"}
+{"id": ["asset", "resources.assets", 95672, ["_menuCell_tag"]], "target": "アイテム"}
+{"id": ["asset", "resources.assets", 95779, ["_menuCell_tag"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "resources.assets", 95785, ["_equipSlot_altTag"]], "target": "メインハンド"}
+{"id": ["asset", "resources.assets", 96755, ["_menuCell_tag"]], "target": "プレイヤー一覧"}
+{"id": ["asset", "resources.assets", 96767, ["_equipSlot_altTag"]], "target": "メインハンド"}
+{"id": ["asset", "resources.assets", 96980, ["_resourceNodeTag"]], "target": "アンバー鉱"}
+{"id": ["asset", "resources.assets", 97991, ["_equipSlot_altTag"]], "target": "メインハンド"}
+{"id": ["asset", "resources.assets", 98088, ["_menuCell_tag"]], "target": "アイテム"}
+{"id": ["asset", "resources.assets", 98458, ["_menuCell_tag"]], "target": "クエスト"}
+{"id": ["asset", "resources.assets", 98802, ["_menuCell_tag"]], "target": "クエスト"}
+{"id": ["asset", "resources.assets", 99521, ["_equipSlot_altTag"]], "target": "メインハンド（予備）"}
+{"id": ["asset", "resources.assets", 99540, ["_resourceNodeTag"]], "target": "高密度鉱石"}
+{"id": ["asset", "resources.assets", 99541, ["_resourceNodeTag"]], "target": "重い石"}
+{"id": ["asset", "resources.assets", 99575, ["_menuCell_tag"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 99848, ["_equipSlot_altTag"]], "target": "オフハンド"}

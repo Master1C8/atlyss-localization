@@ -1,0 +1,29 @@
+{"id":["managed","Assembly-CSharp.dll",100667269,102],"target":"{0} {1} fallen gelassen."}
+{"id":["managed","Assembly-CSharp.dll",100667273,105],"target":"{0} verkauft (x{1})."}
+{"id":["managed","Assembly-CSharp.dll",100667277,381],"target":"{0} fallen gelassen. (-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667503,246],"target":"{0} besiegt: ({1} / {2})"}
+{"id":["managed","Assembly-CSharp.dll",100667520,142],"target":" wollte die Quest "}
+{"id":["managed","Assembly-CSharp.dll",100667520,154],"target":" mit dir teilen, aber du hast sie schon abgeschlossen.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,231],"target":" wollte die Quest "}
+{"id":["managed","Assembly-CSharp.dll",100667520,243],"target":" mit dir teilen, aber sie ist bei dir bereits aktiv.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,320],"target":" wollte die Quest "}
+{"id":["managed","Assembly-CSharp.dll",100667520,332],"target":" mit dir teilen, aber du erfüllst die Voraussetzungen nicht.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,400],"target":" hat die Quest "}
+{"id":["managed","Assembly-CSharp.dll",100667520,412],"target":" mit dir geteilt.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667595,64],"target":"<color=yellow>Deine neue Klasse: "}
+{"id":["managed","Assembly-CSharp.dll",100667596,46],"target":"<color=yellow>Deine neue Unterklasse: "}
+{"id":["managed","Assembly-CSharp.dll",100667604,165],"target":"Attributspunkte erhalten. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667614,114],"target":"Erfahrung erhalten. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667615,101],"target":"{0} hat Stufe {1} erreicht."}
+{"id":["managed","Assembly-CSharp.dll",100667615,144],"target":"<color=yellow>Du hast Stufe {0} erreicht!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667615,176],"target":"Attributspunkte erhalten. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667636,56],"target":"] Reitermenüs ein-/ausblenden\n["}
+{"id":["managed","Assembly-CSharp.dll",100667636,98],"target":"] Wertemenü öffnen\n["}
+{"id":["managed","Assembly-CSharp.dll",100667636,140],"target":"] Fertigkeitenmenü öffnen"}
+{"id":["managed","Assembly-CSharp.dll",100667636,172],"target":"[Start] Reitermenüs ein-/ausblenden\n[Linke Schultertaste] Vorheriger Reiter\n[Rechte Schultertaste] Nächster Reiter"}
+{"id":["managed","Assembly-CSharp.dll",100667636,206],"target":"Du kannst jetzt bei Angela, Sally oder Enok im Refugium ein Klassenbuch erhalten."}
+{"id":["managed","Assembly-CSharp.dll",100667660,368],"target":"{0} hat in „{1}“ Stufe {2} erreicht."}
+{"id":["managed","Assembly-CSharp.dll",100667660,413],"target":"<color=yellow>Du hast in „{0}“ Stufe {1} erreicht!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667660,515],"target":"Erfahrung in „{0}“ erhalten. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667670,59],"target":" wechselt in die Klasse "}
+{"id":["managed","Assembly-CSharp.dll",100667672,54],"target":" steigt auf in die Unterklasse "}

@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Keeps the attack value's exact zero sample."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Nasycenie detali"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Keeps the stamina cost sample for this action slot."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Atlyss Lobby","retention":"Keeps the default lobby caption consistent with the editable field's exact name."}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Exact preview for the available skill points notice."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Jasność detali"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Retains the numeric mana cost on this action slot."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Daleko"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Fixed display sample for this player level counter."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Keeps the numeric mana cost for this slot."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Exact preview for the magic power counter."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Exact preview for available skill points."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Mana cost sample remains twelve at this binding."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Opcja A"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Fixed preview of the current player level."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Dół"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Ogon"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Exact available attribute point sample."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Sterowanie kamerą"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Preview of stamina cost in this action slot."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Stock party quest counter shows the parenthesized zero."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Exact health cost sample on this action slot."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Retained water resistance sample."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Numeric initialization of the dexterity stat."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Retains health cost preview in this other action slot."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Exact twelve-point preview of this slot's health cost."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Exact preview of the current mana value."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"This slot uses the numeric ammo quantity preview."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Exact critical chance sample."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Exact defense value sample."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Retains the attribute point notice sample."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Exact ammunition count in the current slot preview."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Exact sample value shown for fire resistance."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"This slot's fixed ammo sample is twelve."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Movement speed caption preserves its initial zero."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Exact HUD mana counter initialization."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Magic defense caption uses its original numeric preview."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Exact sample for maximum mana in the statistics view."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Exact sample for maximum stamina."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Earth resistance keeps its preview value."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Strength stat keeps its numeric preview."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"HUD stamina count keeps its stock zero."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"This party quest counter keeps the stock punctuation and number."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Nazwa umiejętności"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Mind stat keeps its original numeric preview."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Experience counter keeps its numeric zero preview."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Fixed ammunition preview at this cast and skill slot."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Exact preview of maximum health on the HUD."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral for the second marker remains exact."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"This stamina preview preserves the stock numeric value."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Keeps the numeric stamina cost for this other action slot."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Jasność"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Exact preview of current health on the HUD."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Retains the stock health cost sample in this action slot."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Keeps the stock stamina cost sample for this slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Keeps the initial health count displayed on the HUD."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Keeps the numeric preview of the targeted entity's level."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Stock numeric value displayed in this player level caption."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Wróć"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"This action slot keeps its fixed numeric mana cost sample."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Konsola gospodarza"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Keeps the stock test preview for the dungeon key count."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Exact initial numeric sample of the level counter."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Initial player level sample remains twenty-two here."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Evasion caption keeps its fixed numeric zero sample."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Shadow resistance keeps its exact sample value."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Mana cost preview at this binding keeps the original value."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Exact Roman numeral denotes the alternate marker."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Ukryj powiadomienie o punktach umiejętności"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Stock player level prefab shows this exact sample."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Daleko"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Daleko"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Party quest prefab preserves the zero preview and its punctuation."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Stock value preview for the resource range field."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Nasycenie detali"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Menu zakładek"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Menu zakładek"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Anuluj"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Anuluj"}

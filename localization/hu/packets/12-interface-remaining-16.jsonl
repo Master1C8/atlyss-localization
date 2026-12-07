@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"Enok","retention":"Approved character name."}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"Árnyalat"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Current health numeric sample."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"Eltávolítás"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"Nyilvános előszoba jelszava"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"Karakterválasztás"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"El nem költött pontok"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"Szín"}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"Tűzellenállás"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"Tulajdonságok"}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"Üres hely"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*Ha megerősíted, ez az ablak többé nem jelenik meg."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"Noth","retention":"Approved lobby region name."}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"Képesség leírása"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(Kereskedő)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"Test fényereje"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"Tulajdonságok"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"Beállítások"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"Válassz küldetést."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"Térkép neve"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"Felszerelés"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"Helyszín neve"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"A többi játékossal való érintkezés élménye nyilvános többjátékos módban előszobánként eltérhet.\n\nHázigazdaként szükség esetén eltávolíthatod vagy kitilthatod a csatlakozott játékosokat. Az Esc menüben nyisd meg a Házigazda konzolját, és válassz ki valakit a csatlakozott játékosok listáján. Az eltávolítás és a kitiltás gombja a lista alatt található. A konzolon a kapcsolatazonosítók a karakternevek mellett jelennek meg.\n\nMás játékosokat el is némíthatsz. Játék közben nyisd meg a Játékosok fület az [O] billentyűvel (alapértelmezett), jelölj ki valakit a listán, majd válaszd a „Némítás” gombot.\n\nJó játékot!"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"Küldetés kiválasztása"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"Képesség leírása"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"Test telítettsége"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"Mindent véletlenszerűre állítasz?"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"Játékosok"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"Helyszín"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"Egyéb"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Quick-item quantity sample."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"Örökvesztett"}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"A megerősítéshez írd be a karakter nevét."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"Játékos kiválasztása"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"Tárgy leírása"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"Loodia","retention":"Approved lobby region name."}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"Test fényereje"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"Érték"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"Elfogadás"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"Telítettség"}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Default statistics shortcut shown as a key."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"Dualos","retention":"Approved lobby region name."}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"Nyilvános"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"Barátoknak"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"Privát"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Critical chance numeric sample."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"Csatlakozás a csapathoz"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"Elérhető pontok"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"Mennyiség"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"Egyéb"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Action-slot cooldown sample."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"Karakterválasztás"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"Test tükrözése"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"Név"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[Tárgyritkaság]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"Helyszín neve"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"Max. életerőpont"}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@Globalnametag","retention":"Sample global nametag retains its handle syntax."}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Item quantity numeric sample."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"Test telítettsége"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"Kezdőképesség"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"Szín"}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"A megerősítéshez írd be a karakter nevét."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"Felszerelés"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"Árukészlet rendezése"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"Tárgy vásárlása"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"Szakmák"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"Kezdőfelszerelés"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Roman numeral in the main title element."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"Erő"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Quick-item quantity sample."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"Küldetés neve"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"Válassz küldetést."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"Küldetéstárgy 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"Egyéb"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"Elérhető pontok"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"Szükséges kaszt"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"Ruka","retention":"Approved character name."}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"Érték"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"Haj fényereje"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"Max. életerőpont"}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"Egyéb"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Magic critical chance numeric sample."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"BILLENTYŰ"}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"Mellkas"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"Mented a játékot és kilépsz?"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"Beállítás kiválasztása"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"Védelem"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"Éjfél"}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"Test"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"Has"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"Test árnyalata"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"Külső átalakítása"}

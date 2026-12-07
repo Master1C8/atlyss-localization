@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"تجهیزات (زبانهٔ {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"مصرفی‌ها (زبانهٔ {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"اقلام مبادله‌ای (زبانهٔ {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"مصرفی‌ها"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"اقلام مبادله‌ای"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (lv-{1})</color>","retention":"Formatted name and level contain stock markup and no prose."}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (کتاب رده)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (طومار مهارت)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (انجام‌شده)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (در جریان)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"مأموریت ناتمام است"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"اتمام مأموریت"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"مأموریتی را انتخاب کنید"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"مأموریت قفل است"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"مأموریت ناتمام است"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"دفتر مأموریت‌ها پر است"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"پذیرش مأموریت"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"مأموریت قفل است"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"حداکثر"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"مصرفی‌ها"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"اقلام مبادله‌ای"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"اقلام فروخته‌شده"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"خرید قلم"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"خرید چند عدد"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"این فروشنده چیزی نمی‌خرد."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"این فروشنده چیزی نمی‌خرد."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"بی‌ارزش"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"این فروشنده این قلم را نمی‌خواهد."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"موجودی ناکافی: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Stock empty shop marker."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"مصرفی‌ها"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"اقلام مبادله‌ای"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"اقلام فروخته‌شده"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"توهم: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"تغییر ظاهر ممکن نیست"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Initial quantity for the numeric input."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"مأموریت ترک شد: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"ظاهر"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"انداختن قلم"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"تقسیم دسته"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"فروش چند عدد"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"فروش قلم"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"افسون‌گذاری قلم در جایگاه"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"گذاشتن در انبار"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"انداختن قلم"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"قفل سلاح"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"نمایش / پنهان"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"برداشتن ظاهر"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"برداشتن تجهیز"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"مرتب‌کردن اقلام"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"مصرفی‌ها"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"اقلام مبادله‌ای"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"تجهیزات"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"ظاهر"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"آمار"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"خیلی گران است"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"ذخیره و خروج"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - نسخهٔ "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"پروندهٔ شخصیت ذخیره شد..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"پروندهٔ شخصیت ذخیره شد..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"دفتر مأموریت‌ها ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"مأموریت‌های انجام‌شده: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"مأموریت‌های انجام‌شده: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (lv-{1})","retention":"Caller supplies the quest name and level."}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"مأموریت قفل است."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Caller supplies both reward display values."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Stock empty quest display marker."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(lv-{1})","retention":"Caller supplies the skill name and level on separate lines."}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>","retention":"Caller supplies the colored skill name and level on separate lines."}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(کتاب رده)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(طومار مهارت)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"جایگاه خالی"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"صفحه ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"صفحه ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"دفتر مهارت‌های عمومی"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" (دفتر مهارت‌ها)"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" (دفتر مهارت‌ها)"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"مهارت‌های عمومی"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" (مهارت‌ها)"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" (مهارت‌ها)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>شاخص پایه:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (حداکثر سلامتی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (حداکثر مانا)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (حداکثر بنیه)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (توان حمله)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (توان چالاکی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (توان جادویی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (دفاع)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (دفاع جادویی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (درصد ضربهٔ بحرانی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (درصد ضربهٔ بحرانی جادویی)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (درصد فرزی)"}

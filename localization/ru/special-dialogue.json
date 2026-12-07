@@ -1,0 +1,4713 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceGlossarySemanticSha256": "9c85c6d8e6226ff2e587947f04aaef7ccfe998d64cf3e078888526275e0f561c",
+  "localeGlossarySha256": "b119315c2f30e80533c08938764489f286b7b5f815d90802f33dc5913d82f3d0",
+  "cases": [
+    {
+      "id": "trip",
+      "objectPathId": 89355,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Want to buy some dye?",
+          "targetText": "Хочешь купить краситель?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Want to buy some dye?",
+          "targetText": "Хочешь купить краситель?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Have we met before?",
+          "targetText": "Мы уже встречались?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Hello again, looking to buy some dye?",
+          "targetText": "Снова привет! За красителем?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "So many dyes to choose, I got em' all!",
+          "targetText": "Столько красителей на выбор, у меня есть все!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Thanks!",
+          "targetText": "Спасибо!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89355,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "I don't buy.",
+          "targetText": "Я это не покупаю."
+        }
+      ]
+    },
+    {
+      "id": "nesh",
+      "objectPathId": 89370,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89370,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'll give these treasures if you have what I desire...",
+          "targetText": "Эти сокровища будут твоими, если у тебя есть то, что мне нужно…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89370,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        }
+      ]
+    },
+    {
+      "id": "tesh",
+      "objectPathId": 89371,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89371,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Bring me what I yearn for, and these will be yours...",
+          "targetText": "Принеси то, о чём я мечтаю, и всё это станет твоим…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89371,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        }
+      ]
+    },
+    {
+      "id": "cotoo",
+      "objectPathId": 89374,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89374,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Yeeeeeess.....",
+          "targetText": "Да-а-а-а-а…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89374,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        }
+      ]
+    },
+    {
+      "id": "rikko",
+      "objectPathId": 89375,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89375,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Yesyesyes! Have you got what I need? I will give you what you need in return.",
+          "targetText": "Да-да-да! Есть то, что мне нужно? Взамен дам то, что нужно тебе."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89375,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        }
+      ]
+    },
+    {
+      "id": "frankie",
+      "objectPathId": 89413,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Heya, traveler! I'm Frankie.",
+          "targetText": "Привет! Меня зовут Фрэнки."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I've got some interestin' goods for ya. Figure to check them out?",
+          "targetText": "У меня тут кое-какой занятный товар. Глянешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Another time...",
+          "targetText": "В другой раз…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Isn't it dangerous?",
+          "targetText": "А тут не опасно?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Sure, I'll buy.",
+          "targetText": "Ладно, куплю."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Lookin' to buy somethin'?",
+          "targetText": "Хочешь чего-нибудь купить?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Hey, don't mind me'! Ghosts or not, I'm here to sell!",
+          "targetText": "Да не обращай на меня внимания! Призраки или нет, а я тут торгую!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Whatcha lookin' for?",
+          "targetText": "Чего ищешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Heya! I got some things for sale.",
+          "targetText": "Привет! У меня тут кое-что на продажу."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Not now.",
+          "targetText": "Не сейчас."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Isn't it dangerous?",
+          "targetText": "А тут не опасно?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Alright, I'll buy.",
+          "targetText": "Ладно, куплю."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "I got some skill scrolls to sell!",
+          "targetText": "У меня есть свитки умений на продажу!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Stock up on some Bunpots, will ya?",
+          "targetText": "Запасись банпотами, ладно?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Heh, funny you'd ask me that...",
+          "targetText": "Хех, забавно, что ты спрашиваешь…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "No need to worry. Them undead creatures aren't all that menacing to me.",
+          "targetText": "Да не волнуйся. Эта нежить меня не особо пугает."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Though... the ones in the Catacombs ahead seem a lil' scary. There's some treasure in there to loot, y'know...",
+          "targetText": "Хотя… те, что дальше, в катакомбах, малость жуткие. Знаешь, там можно поживиться сокровищами…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If I could find some way to get in without gettin' murdered, I'd be makin' some good business.",
+          "targetText": "Вот бы туда пробраться и остаться в живых. Вот тогда бы торговля пошла!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Careful if ya ever consider going in there.",
+          "targetText": "Если всё-таки решишь туда сунуться, будь начеку."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Thank ya kindly, traveller!",
+          "targetText": "Спасибо тебе!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "Pretty, pretty coin!",
+          "targetText": "Монетки, красота!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "Not a bad choice, yeah?",
+          "targetText": "Неплохой выбор, а?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepResponses",
+              3
+            ]
+          ],
+          "sourceText": "Guess bein' out here ain't so bad.",
+          "targetText": "Выходит, тут не так уж и плохо."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "Can't do it, sorry!",
+          "targetText": "Не выйдет, извини!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepRejections",
+              1
+            ]
+          ],
+          "sourceText": "Not the business I'll take.",
+          "targetText": "Такую сделку я не приму."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89413,
+            [
+              "_shopkeepRejections",
+              2
+            ]
+          ],
+          "sourceText": "Not lookin' for this.",
+          "targetText": "Мне это не нужно."
+        }
+      ]
+    },
+    {
+      "id": "skrit",
+      "objectPathId": 89415,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Heh, what have we here?",
+          "targetText": "Хех, что тут у нас?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "A potential customer, Skrit sees?",
+          "targetText": "Уж не покупатель ли перед Скритом?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Ahh... yes yes yes, Skrit welcomes ya...",
+          "targetText": "А-а… да-да-да, Скрит тебе рад…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Thinkin' ya got some luck? Things not going the way ya want?",
+          "targetText": "Думаешь, тебе повезёт? Или всё идёт не так, как хочется?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Skrit welcomes some coin to give ya potential advantage to ya journey...",
+          "targetText": "Скриту можно дать немного монет. Авось в пути тебе что-нибудь пригодится…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Skrit knows his fair share of bad luck, but coin always talks. The shiny tilts the scale.",
+          "targetText": "Скриту тоже часто не везёт, зато у монет всегда есть вес. Блеск склоняет чашу весов."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If ya got some to throw in, speak to Skrit, heheh...",
+          "targetText": "Есть что подкинуть? Тогда поговори со Скритом. Хе-хе…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nah, seeya.",
+          "targetText": "Не, бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'll do it.",
+          "targetText": "Я в деле."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Skrit's got a few good shinies in store...",
+          "targetText": "У Скрита припасено несколько блестящих штучек…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Skrit thinks ya feelin' lucky...",
+          "targetText": "Скрит думает, тебе сегодня везёт…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Let's tilt the scales...",
+          "targetText": "Посмотрим, куда склонится чаша весов…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Heh, ya ready to gamble?",
+          "targetText": "Хех, сыграем?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Maybe later.",
+          "targetText": "Может, позже."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Gambling?",
+          "targetText": "Игра на удачу?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Alright, let's do it.",
+          "targetText": "Ладно, сыграем."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Heheh... Skrit's got the goods.",
+          "targetText": "Хе-хе… у Скрита всё на месте."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Skrit likes ya choice! Chk'Chk'Chk...",
+          "targetText": "Скриту нравится твой выбор! Чк-чк-чк…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Let's see where the ball drops...",
+          "targetText": "Посмотрим, куда упадёт шарик…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Many good shinies here...",
+          "targetText": "Сколько тут блестяшек…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'm done...",
+          "targetText": "На этом всё…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Ehh? Perhaps Skrit didn't realize to tell ya.",
+          "targetText": "А? Скрит, похоже, забыл тебе сказать."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Give some coin to Skrit, and ya may get somethin' good in return...",
+          "targetText": "Дай Скриту немного монет, и, глядишь, выпадет что-нибудь стоящее…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "It's none of ya business where Skrit gets the goods though! Keep it quiet!",
+          "targetText": "Где Скрит берёт товар, тебя не касается! Никому ни слова!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Ya can re-roll the stock Skrit offers as well, no charge! Ya just can't see it till' ya buy it.",
+          "targetText": "Список товаров Скрита можно обновить бесплатно! Что именно достанется, узнаешь после покупки."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Skrit serves better stock when ya get stronger in ya journey. Keep that in mind.",
+          "targetText": "Чем сильнее ты становишься, тем лучше товары у Скрита. Имей в виду."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Alright, seeya.",
+          "targetText": "Ладно, бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'll play.",
+          "targetText": "Сыграю."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Hm...",
+          "targetText": "Хм…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "Tried ya luck, eh?",
+          "targetText": "Ну что, довелось попытать удачу, а?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "Ah, what's this? Eheheh...",
+          "targetText": "А, что это? Хе-хе-хе…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepResponses",
+              3
+            ]
+          ],
+          "sourceText": "Skrit thinks this is a deal.",
+          "targetText": "Скрит согласен. По рукам."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "Skrit doesn't need ya stuff.",
+          "targetText": "Скриту твои вещи не нужны."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepRejections",
+              1
+            ]
+          ],
+          "sourceText": "Ehhh, nah!",
+          "targetText": "Э-э-э, нет!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepRejections",
+              2
+            ]
+          ],
+          "sourceText": "This isn't shiny coin!",
+          "targetText": "Это ж не блестящие монеты!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89415,
+            [
+              "_shopkeepRejections",
+              3
+            ]
+          ],
+          "sourceText": "You buy from Skrit, Skrit doesn't buy from ya!",
+          "targetText": "Ты покупаешь у Скрита. Скрит у тебя не покупает!"
+        }
+      ]
+    },
+    {
+      "id": "spike",
+      "objectPathId": 89420,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Bark Bark! (Items, Items!!)",
+          "targetText": "Гав-гав! (Товары, товары!!)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind...",
+          "targetText": "Неважно…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_introductionBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Grrr... (That's it?)",
+          "targetText": "Р-р-р… (И это всё?)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Bark Bark! (Items, Items!!)",
+          "targetText": "Гав-гав! (Товары, товары!!)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Roo, Roo, Roo! (About time! Where's the goods?)",
+          "targetText": "У-у-у! (Наконец-то! Где товары?)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Rooh, Bark!! (Got me anything?)",
+          "targetText": "У-у, гав!! (Что-нибудь для меня есть?)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89420,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Grrr... (That's it?)",
+          "targetText": "Р-р-р… (И это всё?)"
+        }
+      ]
+    },
+    {
+      "id": "mirror-of-illusion",
+      "objectPathId": 89423,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Greetings. I take it you may have some interest in me?",
+          "targetText": "Приветствую. Полагаю, тебя что-то привело ко мне?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I am the Mirror of Illusion, Angela's construct. My voice can only be heard between myself and the one who chooses to speak to me.",
+          "targetText": "Я — Зеркало иллюзий, творение Анджелы. Мой голос слышен только мне и тому, кто решит со мной поговорить."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Bring me Illusion Stones, and I can change your look permanently. Though, keep in mind that you cannot be in the form of another race.",
+          "targetText": "Принеси камни иллюзий, и я изменю твою внешность насовсем. Сменить расу при этом нельзя."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Illusion Stones?",
+          "targetText": "Камни иллюзий?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Equipment Vanity?",
+          "targetText": "Облик снаряжения?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              3,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Peer into the Mirror.",
+          "targetText": "Заглянуть в зеркало."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Ah, yes. Have you sprung inspiration for a new look?",
+          "targetText": "А, да. Появились идеи для нового облика?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "You seem inspired...",
+          "targetText": "Похоже, тебя осенило…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Are you ready to take on a new look?",
+          "targetText": "Хочешь примерить новый облик?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Illusion Stones?",
+          "targetText": "Камни иллюзий?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Equipment Vanity?",
+          "targetText": "Облик снаряжения?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              3,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Peer into the Mirror.",
+          "targetText": "Заглянуть в зеркало."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Shall we begin?",
+          "targetText": "Начнём?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "What is your vision?",
+          "targetText": "Что у тебя на уме?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "What is the look that you seek?",
+          "targetText": "Какой облик тебе нужен?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Let us commence.",
+          "targetText": "Приступим."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Illusion Stones are the main source of my power, or rather, my service.",
+          "targetText": "Камни иллюзий — главный источник моей силы. Точнее, благодаря им я могу тебе помочь."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "While not necessarily a currency, they are considered as a Trade Item.",
+          "targetText": "Это не совсем валюта. Они относятся к предметам для обмена."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Illusion Stones can be purchased for a high value, or be found from the outside world.",
+          "targetText": "Камни иллюзий можно купить за немалую цену или найти за пределами Санктума."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Each time you change your appearance, it will cost one Illusion Stone each.",
+          "targetText": "Каждое изменение внешности стоит один камень иллюзий."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              3,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I see, anyways...",
+          "targetText": "Ясно…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "My services are not needed to apply vanity to your gear.",
+          "targetText": "Облик снаряжения можно изменить и без моей помощи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "However, you will need Illusion Stones to do this task.",
+          "targetText": "Для этого понадобятся камни иллюзий."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Seek your inventory menu, and press the vanity button on the top right corner of the Tab Menu to access your vanity slots.",
+          "targetText": "Открой инвентарь и нажми кнопку облика в правом верхнем углу меню вкладок. Появятся ячейки облика."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "All but weapons and rings can be vanitized.",
+          "targetText": "Менять облик можно у любого снаряжения, кроме оружия и колец."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The equipment slot you wish to vanitize must have something equipped to override the look.",
+          "targetText": "Чтобы изменить облик ячейки, в ней уже должно быть надето снаряжение."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "You will not be able to transmogrify equipment that is higher level than you, so keep that in mind.",
+          "targetText": "Учти, тебе недоступен облик предмета, если его уровень выше твоего."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89423,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              6,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I take it you have many ideas with this new found knowledge, yes?",
+          "targetText": "Думаю, теперь у тебя немало идей, верно?"
+        }
+      ]
+    },
+    {
+      "id": "dungeon-portal",
+      "objectPathId": 89433,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89433,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The portal eminates an evil power! It's unlike any other portal you've seen before.",
+          "targetText": "От портала исходит злая сила! Таких порталов тебе ещё не доводилось видеть."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89433,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "What is your destiny?",
+          "targetText": "Какую судьбу ты выбираешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89433,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89433,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "What is your destiny?",
+          "targetText": "Какую судьбу ты выбираешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89433,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Cancel",
+          "targetText": "Отмена"
+        }
+      ]
+    },
+    {
+      "id": "mad-statue",
+      "objectPathId": 89378,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Greetings, lost soul.",
+          "targetText": "Приветствую, заблудшая душа."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Many things are yet to be seen in this world, but they currently cannot be approached.",
+          "targetText": "Многое в этом мире ещё предстоит увидеть, но пока путь туда закрыт."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Until the guardians can be found, provide me an Experience Bond, and I will reward you.",
+          "targetText": "Пока хранители не найдены, принеси мне жетон опыта, и я вознагражу тебя."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Do you hold an Experience Bond? If so, I can provide you a new path...",
+          "targetText": "У тебя есть жетон опыта? Если так, я могу указать тебе новый путь…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "May the Sky Whale bring luck upon you...",
+          "targetText": "Пусть Небесный кит пошлёт тебе удачу…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89378,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "I cannot accept this offer.",
+          "targetText": "Я не могу принять это предложение."
+        }
+      ]
+    },
+    {
+      "id": "ruka",
+      "objectPathId": 89383,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Weeell...! What do we have here...?!",
+          "targetText": "Та-а-ак…! Кто это у нас тут…?!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "A new fellow from another world beyond?",
+          "targetText": "Новое лицо из какого-то далёкого мира?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...Well is that so! Yeah, I can dig it!",
+          "targetText": "Вот как! А мне нравится!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'm Ruka, mining expert extrodanaire!",
+          "targetText": "Зови меня Рука. В горном деле мне равных нет!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Much like you too, I was from a different land, FAR from here. But! I've got my bearings, and now I'm here to show my skill!",
+          "targetText": "Мы с тобой из других краёв. Мои родные места ДАЛЕКО отсюда. Зато теперь я тут как дома и покажу, что умею!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Think you can show some ore who's boss, bucko?",
+          "targetText": "Ну что, покажешь руде, кто тут командует?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              5,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              5,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Craft Quests?",
+          "targetText": "Задания на изготовление?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              5,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Selling anything?",
+          "targetText": "Что продаёшь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              5,
+              "_dialogSelections",
+              3,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "How do I mine?",
+          "targetText": "Как добывать руду?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Hi there! Looking for my services?",
+          "targetText": "Привет! За помощью?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Good to see ya! Need some help?",
+          "targetText": "Радость-то какая! Чем помочь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "It's always a good day for mining!",
+          "targetText": "Для добычи руды любой день хорош!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Heyhey! Is it craftin' time?",
+          "targetText": "Эй-эй! Пора мастерить?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "How do I mine?",
+          "targetText": "Как добывать руду?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Craft Quests?",
+          "targetText": "Задания на изготовление?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              3,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Let's Trade!",
+          "targetText": "Давай торговать!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Alright, here's the listy list!",
+          "targetText": "Ладненько, вот тебе списочек!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "See ya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Let's Trade!",
+          "targetText": "Давай торговать!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Weeell, I do have a better deal for pickaxes you ain't gonna be getting anywhere else!",
+          "targetText": "Ну-у, таких выгодных цен на кирки, как у меня, ты больше нигде не найдёшь!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "If you got the ingots, then we can make some gear!",
+          "targetText": "Будут слитки — смастерим снаряжение!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Ooh! I'm down for a trade!",
+          "targetText": "О-о! Давай меняться!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Goodbye.",
+          "targetText": "До встречи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Craft Quests?",
+          "targetText": "Задания на изготовление?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Ah! Well, it's actually pretty dang easy!",
+          "targetText": "А! Да это проще простого!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "First, you'll need a pickaxe. You can buy one from me-- I got a better discount on them!!",
+          "targetText": "Для начала нужна кирка. Купи у меня, у меня они со скидкой!!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Once you got one, you'll need to find an ore node! They should glisty-glisten and look bright.",
+          "targetText": "Потом найди залежь руды! Её сразу видно: блестит-переливается."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Go up to that dang node, and use your pickaxe! Then you'll start smackin away. The pickaxe is a consumable item, remember that!",
+          "targetText": "Подойди к этой залежи и используй кирку! Тогда и начнёшь колотить. Запомни, кирка расходуется!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Pay attention to the level of the node too! The higher level your mining is compared to the node, the less experience you'll get.",
+          "targetText": "Смотри ещё и на уровень залежи! Чем сильнее твой навык горного дела превосходит уровень залежи, тем меньше получишь опыта."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "You'll keep mining until that node is fresh out of ore. Worry not, those dang things come back over time!",
+          "targetText": "Добыча идёт, пока в залежи есть руда. Не переживай, со временем руда снова появится!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              6,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "...And that's the jist of it! Interesting? Lame? I think it's neat!",
+          "targetText": "…Вот и вся премудрость! Интересно? Скучно? По-моему, здорово!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              7,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Anything else, bucko?",
+          "targetText": "Ещё что-нибудь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              7,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "See ya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              7,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Craft Quests?",
+          "targetText": "Задания на изготовление?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              7,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Let's Trade!",
+          "targetText": "Давай торговать!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Neato! Thanks, bucko!",
+          "targetText": "Здорово! Спасибо тебе!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "Not a bad trade, I'll take it!",
+          "targetText": "Неплохая сделка, беру!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "Thanks muchmuch!",
+          "targetText": "Спасибище!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "Naah, won't take it.",
+          "targetText": "Не-а, не возьму."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_questAcceptResponses",
+              0
+            ]
+          ],
+          "sourceText": "We gonna make it!",
+          "targetText": "У нас всё получится!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_questAcceptResponses",
+              1
+            ]
+          ],
+          "sourceText": "You got this!",
+          "targetText": "Ты справишься!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_questCompleteResponses",
+              0
+            ]
+          ],
+          "sourceText": "Consider it done!",
+          "targetText": "Считай, что уже сделано!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89383,
+            [
+              "_questCompleteResponses",
+              1
+            ]
+          ],
+          "sourceText": "Alright! Nicey nice!",
+          "targetText": "Ладненько! Красота!"
+        }
+      ]
+    },
+    {
+      "id": "craig",
+      "objectPathId": 89411,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hello my friend...",
+          "targetText": "Здравствуй…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Interested in trading? (Hopefully you got something edible, I'm starving...)",
+          "targetText": "Интересует обмен? (Хоть бы было что-нибудь съедобное, я так проголодался…)"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Some other time.",
+          "targetText": "В другой раз."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Got Quests?",
+          "targetText": "Есть задания?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Sure, let's trade.",
+          "targetText": "Давай поторгуем."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hello my friend. Want to trade?",
+          "targetText": "Рад тебя видеть. Хочешь поторговать?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "See ya.",
+          "targetText": "Бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Got Quests?",
+          "targetText": "Есть задания?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Let's trade!",
+          "targetText": "Давай поторгуем!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Okay, what's on the menu?",
+          "targetText": "Ладно, что у нас в меню?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "See ya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Got Quests?",
+          "targetText": "Есть задания?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I might have something in mind, actually.",
+          "targetText": "Вообще-то кое-что на примете есть."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "See ya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Let's trade.",
+          "targetText": "Давай поторгуем."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Hm, thanks much!",
+          "targetText": "Хм, большое спасибо!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "Good trade.",
+          "targetText": "Хорошая сделка."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "Mmm, mhm.",
+          "targetText": "М-м, угу."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "Can't take it.",
+          "targetText": "Не могу взять."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_shopkeepRejections",
+              1
+            ]
+          ],
+          "sourceText": "Not interested, sorry.",
+          "targetText": "Не интересует, извини."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_questAcceptResponses",
+              0
+            ]
+          ],
+          "sourceText": "Alright, good luck.",
+          "targetText": "Ладно, удачи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_questAcceptResponses",
+              1
+            ]
+          ],
+          "sourceText": "Best of luck to you.",
+          "targetText": "Пусть тебе повезёт."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_questCompleteResponses",
+              0
+            ]
+          ],
+          "sourceText": "Awesome...",
+          "targetText": "Здорово…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89411,
+            [
+              "_questCompleteResponses",
+              1
+            ]
+          ],
+          "sourceText": "Nice, thanks.",
+          "targetText": "Отлично, спасибо."
+        }
+      ]
+    },
+    {
+      "id": "torta",
+      "objectPathId": 89421,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hey there buddy, are you lookin' to fish?",
+          "targetText": "Эй, порыбачить хочешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The name's Torta. I got all the fishing goods you need.",
+          "targetText": "Я Торта. У меня есть всё для рыбалки."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "For any fish you collect, bring them to me, and we can trade! So, what do you think, bud?",
+          "targetText": "Как наловишь рыбы, приноси. Поторгуемся! Ну что скажешь?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya.",
+          "targetText": "Бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'll trade.",
+          "targetText": "Давай торговать."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "A fine day for fishing, yeah?",
+          "targetText": "Денёк для рыбалки что надо, а?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Got yourself a fishing rod, buddy?",
+          "targetText": "Ну что, удочка есть?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Grab a drink, and let's go fishing!",
+          "targetText": "Захвати чего-нибудь выпить, и пошли рыбачить!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "It's always a good day, never a bad one.",
+          "targetText": "Для рыбалки любой день хорош."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              4
+            ]
+          ],
+          "sourceText": "Itchin for fishin?",
+          "targetText": "Так и тянет на рыбалку?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya.",
+          "targetText": "Бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'll trade.",
+          "targetText": "Давай торговать."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Here's what I got!",
+          "targetText": "Вот что у меня есть!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Got a good discount on fishing rods!",
+          "targetText": "На удочки хорошая скидка!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Glad to hear! I got the goods.",
+          "targetText": "Приятно слышать! Товар на месте."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Caught anything good?",
+          "targetText": "Удалось поймать что-нибудь стоящее?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya.",
+          "targetText": "Бывай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "Thanks for the business, bud!",
+          "targetText": "Славно поторговали, спасибо!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "Thank you!",
+          "targetText": "Спасибо тебе!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "A deals a deal!",
+          "targetText": "Уговор дороже денег!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_shopkeepResponses",
+              3
+            ]
+          ],
+          "sourceText": "Good times, bud.",
+          "targetText": "Хорошо-то как."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89421,
+            [
+              "_shopkeepRejections",
+              0
+            ]
+          ],
+          "sourceText": "Sorry, I don't take this.",
+          "targetText": "Извини, такое я не беру."
+        }
+      ]
+    },
+    {
+      "id": "vivian",
+      "objectPathId": 89424,
+      "entries": [
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Hm? Oh hey. What's up?",
+          "targetText": "М? А, привет. Как дела?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I'm Vivian, Angela's apprentice.",
+          "targetText": "Я Вивиан, ученица Анджелы."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "My specality is enchanting weapons and armor.",
+          "targetText": "Занимаюсь зачарованием оружия и брони."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If you got some cash, I can probably help you out. Just ask nicely.",
+          "targetText": "Если есть деньги, наверное, смогу помочь. Только попроси как следует."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Sooo... what's it gonna be? You interested in my services?",
+          "targetText": "Та-ак… ну что, интересуют мои услуги?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Maybe later.",
+          "targetText": "Может, позже."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_introductionBranches",
+              0,
+              "dialogs",
+              4,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "You bet!",
+          "targetText": "Ещё бы!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Hm, yeah?",
+          "targetText": "Хм? Да?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Yeah? What's up?",
+          "targetText": "Да? Что такое?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Ehm, you need some enchanting done?",
+          "targetText": "Эм, нужно что-нибудь зачаровать?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Hey! Don't startle me like that. Geeze.",
+          "targetText": "Эй! Не пугай меня так. Ну и ну."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "About something...",
+          "targetText": "Есть разговор…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              0,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Enchant my stuff!",
+          "targetText": "Зачаруй мои вещи!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Alright, hope you got the funds.",
+          "targetText": "Ладно, надеюсь, деньги у тебя есть."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "My services aren't cheap, so think hard.",
+          "targetText": "Мои услуги недешёвые, хорошенько подумай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Hm? Oh right, we can do that.",
+          "targetText": "М? А, точно, можно."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "This better be something new for me to enchant...",
+          "targetText": "Надеюсь, мне хоть что-то новенькое зачаровывать…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_altInputs",
+              4
+            ]
+          ],
+          "sourceText": "Oookay, let's do it.",
+          "targetText": "Ла-адно, давай."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              1,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Seeya!",
+          "targetText": "Бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Uhm, yeah?",
+          "targetText": "Эм, да?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "No stupid questions, please...",
+          "targetText": "Только без глупых вопросов…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "Is it about enchanting?",
+          "targetText": "Это про зачарование?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "Okay, I'm listening.",
+          "targetText": "Ладно, слушаю."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Nevermind.",
+          "targetText": "Неважно."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "You're cute!",
+          "targetText": "Ты милая!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              2,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Apprentice?",
+          "targetText": "Ученица?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              3,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Enchanting?",
+          "targetText": "Зачарование?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              2,
+              "dialogs",
+              0,
+              "_dialogSelections",
+              4,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Weapon Scaling?",
+          "targetText": "От чего зависит урон оружия?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Okay, so this is how enchanting works.",
+          "targetText": "Ладно, вот как работает зачарование."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "You give me a piece of equipment. Weapons or armor can do.",
+          "targetText": "Даёшь мне предмет. Оружие или броню."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Depending on the equipment, it'll cost crowns. Rare items will additionally need trade items to enchant.",
+          "targetText": "Цена в кронах зависит от предмета. Для редких вещей ещё понадобятся предметы для обмена."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Make sure the equipment isn't formally exotic though, I can't enchant those.",
+          "targetText": "Только проверь, что у снаряжения нет экзотической редкости. Такое я зачаровать не могу."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Enchanting is a delicate process, and it's nearly impossible to choose which one you want.",
+          "targetText": "Зачарование — дело тонкое. Выбрать нужный эффект почти невозможно."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Because of that, you will get a random enchantment each time.",
+          "targetText": "Поэтому каждый раз зачарование будет случайным."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              6,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I hope you understood all that. I would rather not give you the run-down again.",
+          "targetText": "Надеюсь, всё понятно. Объяснять это заново мне неохота."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              6,
+              "_dialogSelections",
+              0,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "Thanks, seeya!",
+          "targetText": "Спасибо, бывай!"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              3,
+              "dialogs",
+              6,
+              "_dialogSelections",
+              1,
+              "_selectionCaption"
+            ]
+          ],
+          "sourceText": "I'll enchant something.",
+          "targetText": "Хочу кое-что зачаровать."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              4,
+              "dialogs",
+              0,
+              "_altInputs",
+              0
+            ]
+          ],
+          "sourceText": "Ugh, shut up...",
+          "targetText": "Ох, да заткнись…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              4,
+              "dialogs",
+              0,
+              "_altInputs",
+              1
+            ]
+          ],
+          "sourceText": "Yeah, that's not a question.",
+          "targetText": "Ага. Вопроса тут нет."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              4,
+              "dialogs",
+              0,
+              "_altInputs",
+              2
+            ]
+          ],
+          "sourceText": "You sure about that? You might not be saying that after I kick your face in.",
+          "targetText": "Уверенность-то откуда? Посмотрим, что скажешь, когда я тебе врежу."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              4,
+              "dialogs",
+              0,
+              "_altInputs",
+              3
+            ]
+          ],
+          "sourceText": "You know, some things are just better off being unsaid.",
+          "targetText": "Знаешь, некоторые вещи лучше держать при себе."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              4,
+              "dialogs",
+              0,
+              "_altInputs",
+              4
+            ]
+          ],
+          "sourceText": "Keep it to yourself, buddy.",
+          "targetText": "Оставь это при себе, ладно?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              5,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Yep, I'm Angela's apprentice. A Mystic, part of her studies.",
+          "targetText": "Да, я ученица Анджелы. Я мистик и следую её учению."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              5,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I've branched off to study more on enchanting rather than studying offensive magic.",
+          "targetText": "Я выбрала своё направление: теперь изучаю в основном зачарование, а не боевую магию."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              5,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I think it's more chill. It makes good cash too, when things go well anyways.",
+          "targetText": "Мне так спокойнее. Да и заработок неплохой, если всё идёт как надо."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              5,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "I respect Angela. If it weren't for her, I wouldn't be here. You should respect her too.",
+          "targetText": "Я уважаю Анджелу. Без неё меня бы здесь не было. И тебе стоит её уважать."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              0,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Right. So, if you put an equippable weapon into the enchanting slot, you can change the damage scale of it.",
+          "targetText": "Так. Если положишь оружие в ячейку зачарования, сможешь изменить характеристику, от которой зависит его урон."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              1,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Depending on what you wanna do, you're gonna need some stones to do this sort of thing.",
+          "targetText": "В зависимости от того, что тебе нужно, понадобятся разные камни."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              2,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "For Strength, you'll need Might Stones.",
+          "targetText": "Для Силы нужны камни мощи."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              3,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Dexterity will need Agility Stones.",
+          "targetText": "Для Ловкости — камни ловкости."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              4,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "Lastly, Mind requires Flux Stones. Got it? Anyways...",
+          "targetText": "Ну и для Разума — камни потока. Ясно? Так вот…"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              5,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "If the weapon is inherited to the scale you want, then it won't cost any stones. Cool, right?",
+          "targetText": "Если урон этого оружия изначально зависит от нужной характеристики, камни тратить не придётся. Классно, правда?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              6,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The stones can be found around the world, but they can also be sold from vendors too.",
+          "targetText": "Камни можно найти по всему миру или купить у торговцев."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_dialogBranches",
+              6,
+              "dialogs",
+              7,
+              "_dialogInput"
+            ]
+          ],
+          "sourceText": "The stones are pricy, so I won't cheap out on you and add more to the cost. So... you're welcome.",
+          "targetText": "Камни дорогие, так что сверху я ничего не возьму. Ну… не за что."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_shopkeepResponses",
+              0
+            ]
+          ],
+          "sourceText": "How many times are we gonna do this now?",
+          "targetText": "Сколько раз мы ещё будем это делать?"
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_shopkeepResponses",
+              1
+            ]
+          ],
+          "sourceText": "You get what you get.",
+          "targetText": "Что выпало, то выпало."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_shopkeepResponses",
+              2
+            ]
+          ],
+          "sourceText": "That doesn't look that bad, I guess.",
+          "targetText": "Выглядит вроде неплохо."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_shopkeepResponses",
+              3
+            ]
+          ],
+          "sourceText": "Roll of the dice, as they say.",
+          "targetText": "Тут уж как повезёт."
+        },
+        {
+          "id": [
+            "asset",
+            "resources.assets",
+            89424,
+            [
+              "_shopkeepResponses",
+              4
+            ]
+          ],
+          "sourceText": "Hm, didn't think it'd come out this way.",
+          "targetText": "Хм, думала, выйдет по-другому."
+        }
+      ]
+    }
+  ]
+}

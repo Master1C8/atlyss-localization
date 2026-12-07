@@ -1,0 +1,90 @@
+{"id": ["asset", "resources.assets", 106960, ["m_Text"]], "target": "/", "retention": "Preserves the separator in the composed value display."}
+{"id": ["asset", "resources.assets", 106977, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 107091, ["m_Text"]], "target": "II", "retention": "Preserves the stock roman numeral II shown with the selector."}
+{"id": ["asset", "resources.assets", 107093, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 107114, ["m_Text"]], "target": "Hostconsole"}
+{"id": ["asset", "resources.assets", 107119, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 107189, ["m_Text"]], "target": "22", "retention": "Retains the stock player-level display value."}
+{"id": ["asset", "resources.assets", 107190, ["m_Text"]], "target": "Bitcrush-shader inschakelen"}
+{"id": ["asset", "resources.assets", 107193, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 107195, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 107219, ["m_Text"]], "target": "Bewegen\nWapen opbergen (indrukken)"}
+{"id": ["asset", "resources.assets", 107247, ["m_Text"]], "target": "Gloed van betoveringen uitschakelen"}
+{"id": ["asset", "resources.assets", 107276, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 107284, ["m_Text"]], "target": "Vaardigheidsvak 6"}
+{"id": ["asset", "resources.assets", 107285, ["m_Text"]], "target": "Vaardigheidsvak 6"}
+{"id": ["asset", "resources.assets", 107380, ["m_Text"]], "target": "Bediening"}
+{"id": ["asset", "resources.assets", 107381, ["m_Text"]], "target": "Bediening"}
+{"id": ["asset", "resources.assets", 107400, ["m_Text"]], "target": "Interactie\nVaardigheidsvak"}
+{"id": ["asset", "resources.assets", 107476, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 107519, ["m_Text"]], "target": "Cursorinstellingen"}
+{"id": ["asset", "resources.assets", 107520, ["m_Text"]], "target": "Cursorinstellingen"}
+{"id": ["asset", "resources.assets", 107564, ["m_Text"]], "target": "Bewegen"}
+{"id": ["asset", "resources.assets", 107565, ["m_Text"]], "target": "Bewegen"}
+{"id": ["asset", "resources.assets", 107567, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 107602, ["m_Text"]], "target": "Sprintstoot"}
+{"id": ["asset", "resources.assets", 107614, ["m_Text"]], "target": "Haartint"}
+{"id": ["asset", "resources.assets", 107617, ["m_Text"]], "target": "Hardwarecursor"}
+{"id": ["asset", "resources.assets", 107618, ["m_Text"]], "target": "Hardwarecursor"}
+{"id": ["asset", "resources.assets", 107626, ["m_Text"]], "target": "Herstellen"}
+{"id": ["asset", "resources.assets", 107675, ["m_Text"]], "target": "Vaardigheidsvak 3"}
+{"id": ["asset", "resources.assets", 107676, ["m_Text"]], "target": "Vaardigheidsvak 3"}
+{"id": ["asset", "resources.assets", 107726, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 107732, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Hoog"}
+{"id": ["asset", "resources.assets", 107732, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gemiddeld"}
+{"id": ["asset", "resources.assets", 107732, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Laag"}
+{"id": ["asset", "resources.assets", 107732, ["m_Options", "m_Options", 3, "m_Text"]], "target": "Zeer laag"}
+{"id": ["asset", "resources.assets", 107733, ["m_Options", "m_Options", 0, "m_Text"]], "target": "Hoog"}
+{"id": ["asset", "resources.assets", 107733, ["m_Options", "m_Options", 1, "m_Text"]], "target": "Gemiddeld"}
+{"id": ["asset", "resources.assets", 107733, ["m_Options", "m_Options", 2, "m_Text"]], "target": "Laag"}
+{"id": ["asset", "resources.assets", 107733, ["m_Options", "m_Options", 3, "m_Text"]], "target": "Zeer laag"}
+{"id": ["asset", "resources.assets", 107769, ["m_Text"]], "target": "Schade / basiseigenschap"}
+{"id": ["asset", "resources.assets", 107797, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "resources.assets", 107798, ["m_Text"]], "target": "Optie A"}
+{"id": ["asset", "resources.assets", 107813, ["m_Text"]], "target": "Vaardigheidsvak 4"}
+{"id": ["asset", "resources.assets", 107833, ["m_Text"]], "target": "22", "retention": "Retains the stock player-level display value."}
+{"id": ["asset", "resources.assets", 107851, ["m_Text"]], "target": "Staart"}
+{"id": ["asset", "resources.assets", 107892, ["m_Text"]], "target": "Cursorafbeelding"}
+{"id": ["asset", "resources.assets", 107895, ["m_Text"]], "target": "Beeldsnelheid verbergen <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "resources.assets", 107896, ["m_Text"]], "target": "Beeldsnelheid verbergen <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "resources.assets", 107903, ["m_Text"]], "target": "Anisotrope filtering"}
+{"id": ["asset", "resources.assets", 107915, ["m_Text"]], "target": "Naam van vaardigheid"}
+{"id": ["asset", "resources.assets", 107925, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 107932, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 107964, ["m_Text"]], "target": "Helderheid"}
+{"id": ["asset", "resources.assets", 107980, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 108056, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108078, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 108088, ["m_Text"]], "target": "Vereist niveau"}
+{"id": ["asset", "resources.assets", 108092, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108102, ["m_Text"]], "target": "12", "retention": "Retains the stock numeric action-slot readout."}
+{"id": ["asset", "resources.assets", 108122, ["m_Text"]], "target": "Zijwaarts bewegen bij aanvallen en bewegen"}
+{"id": ["asset", "resources.assets", 108123, ["m_Text"]], "target": "Zijwaarts bewegen bij aanvallen en bewegen"}
+{"id": ["asset", "resources.assets", 108142, ["m_Text"]], "target": "Aanpassen"}
+{"id": ["asset", "resources.assets", 108156, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 108243, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108244, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108268, ["m_Text"]], "target": "0", "retention": "Retains the initial numeric readout of zero."}
+{"id": ["asset", "resources.assets", 108368, ["m_Text"]], "target": "Helderheid"}
+{"id": ["asset", "resources.assets", 108382, ["m_Text"]], "target": "II", "retention": "Preserves the stock roman numeral II shown with the selector."}
+{"id": ["asset", "resources.assets", 108396, ["m_Text"]], "target": "Stemvolume\n"}
+{"id": ["asset", "resources.assets", 108397, ["m_Text"]], "target": "Stemvolume\n"}
+{"id": ["asset", "resources.assets", 108419, ["m_Text"]], "target": "Toets voor zijwaarts bewegen vasthouden"}
+{"id": ["asset", "resources.assets", 108445, ["m_Text"]], "target": "Blokkeren (vasthouden)\nUI-selectie -"}
+{"id": ["asset", "resources.assets", 108476, ["m_text"]], "target": "Activeringsmelding"}
+{"id": ["asset", "resources.assets", 108497, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108498, ["m_Text"]], "target": "Toetstoewijzing"}
+{"id": ["asset", "resources.assets", 108514, ["m_Text"]], "target": "Mag. krit. treffer"}
+{"id": ["asset", "resources.assets", 108539, ["m_Text"]], "target": "99", "retention": "Retains the stock numeric panel readout."}
+{"id": ["asset", "resources.assets", 108555, ["m_Text"]], "target": "Vaardigheidsvak 5"}
+{"id": ["asset", "resources.assets", 108560, ["m_Text"]], "target": "Bilineair (vloeiend)"}
+{"id": ["asset", "resources.assets", 108561, ["m_Text"]], "target": "Bilineair (vloeiend)"}
+{"id": ["asset", "resources.assets", 108563, ["m_Text"]], "target": "Afkoeltijd op actievakken tonen"}
+{"id": ["asset", "resources.assets", 108572, ["m_Text"]], "target": "Audiokanalen"}
+{"id": ["asset", "resources.assets", 108628, ["m_Text"]], "target": "Snelvak 2"}
+{"id": ["asset", "resources.assets", 108629, ["m_Text"]], "target": "Snelvak 2"}
+{"id": ["asset", "resources.assets", 108632, ["m_Text"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 108645, ["m_Text"]], "target": "Haartint"}
+{"id": ["asset", "resources.assets", 108660, ["m_Text"]], "target": "Vaardigheidsvak 2"}
+{"id": ["asset", "resources.assets", 108672, ["m_Text"]], "target": "II", "retention": "Preserves the stock roman numeral II shown with the selector."}
+{"id": ["asset", "resources.assets", 108701, ["m_Text"]], "target": "Bedieningsinstellingen"}

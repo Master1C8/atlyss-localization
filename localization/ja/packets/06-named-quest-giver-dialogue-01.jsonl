@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"新入りか。"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"己を鍛え、勇気ある戦い方を学びたいなら、俺に声をかけろ。"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"用があるなら今のうちに言え。"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"やっぱりいいです。"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"聞きたいことが…"}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"クエストはありますか？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"用件を言え。手短にな。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"やることは山ほどある。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"言ってみろ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"やっぱりいいです。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"聞きたいことが…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"クエストはありますか？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"何だ？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"答えてやろう。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"どんな問いにも答えはある。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"聞かせてみろ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"実は…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"あなたは誰ですか？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"ファイターとは？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"パリィとは？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"耐性とは？"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"俺はエノク、戦士の守護者だ。光の猛威を体現し、闇に地獄を見せる者だ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"来たばかりか。この世界はもう穢れに侵されている。来るのが遅かったな。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"己の価値を証明しようとする魂に、俺の力は強さと活力を授ける。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"お前の中に、決意の火が見える。恐れに屈すれば、そこで終わりだ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"それでは。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"もう一つ…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"己の強さを証明した迷える魂は、ファイターの猛々しさを身につけられる。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"ファイターは敵の肉を裂き、血を流させて弱らせる。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"至近距離では踏みつけ、離れた相手には致命の一撃を放ち、周囲の敵をなぎ倒す。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"戦いの技を極めるには、並外れた集中力がいる。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"その器があるなら、俺のもとへ戻ってこい。教えてやる。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"それでは。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"なるほど。ところで…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"片づけねばならん仕事がある。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"任せられるか見てみよう。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"今日は血を流すにはいい日だ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"力を蓄えるときだ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"それじゃ、また！"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"別のことを…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"近接戦闘では、敵の攻撃をパリィすることが肝心だ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"パリィするには、敵が攻撃を繰り出す直前にガードしろ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"パリィに成功すれば、スタミナは消費しない。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"ただし、相手の強さがある程度お前と釣り合っていなければ、これは通用しない。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"自分よりはるかに強い敵と当たったら、"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"踏ん張りがきかず、あっという間にスタミナが尽きるぞ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"敵をよく見ろ。策さえ練れば、恐れるに足らん。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"それじゃ、また！"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"別のことを…"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"敵と戦うなら、属性耐性と弱点を意識しろ。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"この世界をうろつく怪物の多くは、それぞれ何らかの属性を宿している。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"状況によっては、宿す属性を変える怪物もいる。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"どんな属性を宿していても、別の属性には弱い。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"火は水に弱く、水は自然と土に弱い。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"土は自然に、自然は火に弱い。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"聖と闇は、互いに相手の弱点を突けると同時に、相手の属性に弱い。"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"覚えるには時間がかかるだろうが、お前なら対応できるはずだ。"}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"よし、任せた。"}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"血を流すときだ。"}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"今だ。"}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"こういう仕事にも慣れてきたな、迷える魂よ。"}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"よくやった、迷える魂よ。"}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"狩りは終わったな。"}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"見事だ。"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"おやおや！ このあたりじゃ見ない顔だね。よく来たね！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"やあ！ このへんで会うのは初めてだね。"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"ねえ、あんた、入っておいで！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"新しいお客さんが来てくれてうれしいよ！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"あたしはサリー！ うちの店へようこそ！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"売り物はいろいろあるし、買い取りもやってるよ！ ピカピカしたものを見つけたら持ってきな！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"この世界のあちこちに商売仲間がいるよ！ 会ったら、サリーの紹介だって言いな。"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"何か手伝えることがあれば言っておくれ！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"分かりました、ありがとう！"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"クエストはありますか？"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"品ぞろえを見せてください。"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"いいとも、任せな！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"おやまあ！ あんたに会えてうれしいよ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"おやまあ！ あんたに会えてうれしいよ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"やあ！ 今日はどんな用だい？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"何か入用かい？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"やっぱりいいです…"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"その生き物は？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"クエストはありますか？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"取引したいです！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"ああ、もちろんさ！ 旅支度だね。買うかい、売るかい？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"ああ、もちろんさ！ 旅支度だね。買うかい、売るかい？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"欲しい品ならそろってるよ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"商売ってのは毎日飽きないね！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"おや？ 何かピカピカしたものを持ってきたのかい？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"さようなら！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"クエストはありますか？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"取引するものがあったら、また寄っておくれ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"取引するものがあったら、また寄っておくれ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"いつ来てくれてもうれしいよ！ "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"気をつけてね！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"日暮れから夜明けまでここにいるよ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"無茶するんじゃないよ、いいね？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"ああ、そいつはあたしのペットのミミック、スパイクさ！ かみつかないよ。"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"人懐っこいんだけど、手がかかってねえ！ でも、あの子がいないと寂しくなるよ。"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"荷物が多すぎるときは、スパイクがアイテムを預かってくれるんだよ。すごいだろ？"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"そういえば、あったかもね！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"あんたに頼みたいことがあったはずだよ！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"片づけなきゃいけないことがいくつかあってね！"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"それでは。"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"取引しましょう！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"どうもありがとね！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"あんたとの取引はいつも楽しいよ！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"ほかに何かあるかい？"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"こりゃたいしたもんだ！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"ピカピカだね！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"いい取引だね！"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"取引成立だ！"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"悪いね、うちじゃそれにたいした値はつかないよ。"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"引き取れないね。ほかに買ってくれる人を探してみな。"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"うちじゃ、これはあまり値がつかないね。"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"うーん、悪いけどその取引はできないね。"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"最後まで頼んだよ！"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"いっちょやってきな！"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"いいね！"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"おやまあ、やるじゃないか！"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"見事な忍びっぷりだね！"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"これでまた頼みごとが一つ片づいたよ！"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"無事に帰ったね。それが何よりさ！"}

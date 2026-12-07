@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Zehir"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Haç</color> becerisinin gücünü <color=yellow>%5,8 artırır.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Kalkan Darbesi</color> becerisinin gücünü <color=yellow>%4,2 artırır.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Kılıçların</color> hasar bonusunu <color=yellow>%1,8 artırır.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Ölümcül Saplama</color> becerisinin gücünü <color=yellow>%4,2 artırır.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Katarların</color> hasar bonusunu <color=yellow>%1,3 artırır.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Akış Pençesi</color> becerisinin gücünü <color=yellow>%2,7 artırır.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Asaların</color> hasar bonusunu <color=yellow>%1,3</color> artırır."}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Yeri Ez</color> becerisinin gücünü <color=yellow>%3,5 artırır.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Büyük Kılıçların</color> hasar bonusunu <color=yellow>%2,7 artırır.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Maaş Günü</color> becerisinin gücünü <color=yellow>%5,4 artırır.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Yayların</color> hasar bonusunu <color=yellow>%1,8 artırır.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Restora</color> becerisinin gücünü <color=yellow>%3,8 artırır.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"İnfaz ile bir hedefi vurduğunda can yenileme nimeti kazanırsın."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>İnfaz</color> becerisinin gücünü <color=yellow>%8,5 artırır.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Büyük Kılıçların</color> hasar bonusunu <color=yellow>%3 artırır.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Zehirli Atış</color> becerisinin gücünü <color=yellow>%6,2 artırır.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Yayların</color> hasar bonusunu <color=yellow>%2,4 artırır.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Akış Mermisi</color> becerisinin gücünü <color=yellow>%4,9</color> artırır."}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>Çanların</color> hasar bonusunu <color=yellow>%8,2 artırır.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>İnfaz</color> becerisinin gücünü <color=yellow>%4,3 artırır.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>Zehirli Atış</color> becerisinin gücünü <color=yellow>%2 artırır.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Tayf Tozu"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Görünmez kılar. Saldırınca etki sona erer."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Kışkırtma"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Tehdidi artırır, savunmayı $STAT_DEFENSE ve saldırı gücünü $STAT_ATTACKPOWER düşürür."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalin"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Dayanıklılık tamamen yenilendi."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Kan Fışkırması"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"$APPLY_HEALTH kanama hasarı verir, $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Öfke"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Tüm güç değerlerini $STAT_ATTACKPOWER artırır."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Kalkan Darbesi"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Sersemlik."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Şok Dalgası"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Sersemlik."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Yeri Ez"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Hareket hızını $MOVSPEED, savunmayı $STAT_DEFENSE azaltır."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Haç Parıltısı"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Büyü savunmasını $STAT_MAGICDEFENSE düşürür."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Akış Mızrağı"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Sersemlik."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Güç Aşılama"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Büyü gücünü $STAT_MAGICPOWER, büyü savunmasını $STAT_MAGICDEFENSE artırır."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"Condition shares the coined Nova spell name."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Sersemlik."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prizma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"$ABSORB hasara kadar emer."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Kara Bulut"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Körlük. İsabet oranı $ACCURACY düştü."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Korku"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Korku. Hareketler kontrol edilemez."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Hızlandırma"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Beceri kullanma hızını artırır ve bekleme sürelerinin daha hızlı dolmasını sağlar."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Condition shares the approved Molta spell name."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Tutuşma. $APPLY_HEALTH ateş hasarı verir, $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Yıkım"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"$APPLY_HEALTH gölge hasarı verir, $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Yaratılış"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Kutsal hasar direncini $STAT_RESISTHOLY düşürür."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Condition shares the approved Healos spell name."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"$BASEPOWER can yeniler, $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Gölge Koruması"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Gölge hasarı direncini $STAT_RESISTSHADOW, büyü savunmasını $STAT_MAGICDEFENSE artırır."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Dikenli Tuzak"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"$BASEPOWER doğa hasarı verir, $RATE Hareket hızını $MOVSPEED azaltır."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Sinsi Mühür"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Kaçınmayı $STAT_EVASION, kritik vuruş olasılığını $STAT_CRITRATE, Maharet Gücünü $STAT_DEXPOWER artırır."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Ölümcül Saplama"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Savunmayı $STAT_DEFENSE, hareket hızını $MOVSPEED azaltır."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Sis Perdesi"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Görünmez kılar ve $BASEPOWER can yeniler, $RATE Saldırınca etki sona erer."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Maaş Günü"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Bir Haydut tarafından sersemletildi ve soyuldu. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Zehirli Atış"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH doğa hasarı verir, $RATE Savunmayı $STAT_DEFENSE düşürür."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Saçma Tüfeği"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Çan"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Büyü Kitabı"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Silahsız"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Büyük Kılıç"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Topuz"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Uzun Saplı Silah"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Nimet"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Lanet"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Hızlanma"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Etkinin uygulanabildiği bir sonraki beceri mana, can veya dayanıklılık harcamadan anında kullanılır. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"İçsel Odak"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Etkinin uygulanabildiği bir sonraki saldırı kesinlikle kritik vurur."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Bir Adım Önde"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Hareket hızını $MOVSPEED, kaçınmayı $STAT_EVASION artırır."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Toparlanma"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"$BASEPOWER can yeniler, $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Emici Sülük"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH emme hasarı verir, $RATE"}

@@ -1,0 +1,1131 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "entries": [
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89334,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Reviling more Rageboars",
+      "targetText": "Яростные кабаны: новая охота"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89334,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ammagon.",
+      "targetText": "Вернись к Аммагону."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89335,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Reviling the Rageboars",
+      "targetText": "Охота на яростных кабанов"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89335,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ammagon.",
+      "targetText": "Вернись к Аммагону."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89336,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Facing Foes",
+      "targetText": "Лицом к лицу с врагами"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89336,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ammagon.",
+      "targetText": "Вернись к Аммагону."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89337,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Gatling Galius",
+      "targetText": "Галиус-пулемётчик"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89337,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ammagon.",
+      "targetText": "Вернись к Аммагону."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89338,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "The Gall of Galius",
+      "targetText": "Наглость Галиуса"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89338,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ammagon.",
+      "targetText": "Вернись к Аммагону."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89342,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Wicked Wizboars",
+      "targetText": "Зловредные кабаны-маги"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89342,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89347,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Nulversa Magica",
+      "targetText": "Нульверса Магика"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89347,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89348,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "The Glyphik Booklet",
+      "targetText": "Книжица глифов"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89348,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89350,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Cleaning Terrace",
+      "targetText": "Зачистка Террасы"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89350,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89351,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Diva Must Die",
+      "targetText": "Дива должна умереть"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89351,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89352,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Ancient Beings",
+      "targetText": "Древние создания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89352,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Angela.",
+      "targetText": "Вернись к Анджеле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89357,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Night Spirits",
+      "targetText": "Ночные духи"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89357,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89358,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Ridding Slimes",
+      "targetText": "Избавление от слизней"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89358,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89363,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Purging the Grove",
+      "targetText": "Зачистка рощи"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89363,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89364,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "The Colossus",
+      "targetText": "Колосс"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89364,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89365,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Cleansing the Grove",
+      "targetText": "Очищение рощи"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89365,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89366,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Nulversa Viscera",
+      "targetText": "Нульверса Висцера"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89366,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89368,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Huntin' Hogs",
+      "targetText": "Охота на кабанов"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89368,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Enok.",
+      "targetText": "Вернись к Эноку."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89380,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Dense Ingots",
+      "targetText": "Слитки плотной руды"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89380,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ruka.",
+      "targetText": "Вернись к Руке."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89381,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Amberite Ingots",
+      "targetText": "Слитки амберита"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89381,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ruka.",
+      "targetText": "Вернись к Руке."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89382,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Sapphite Ingots",
+      "targetText": "Слитки сапфита"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89382,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Ruka.",
+      "targetText": "Вернись к Руке."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89385,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Ghostly Goods",
+      "targetText": "Призрачный товар"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89385,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89386,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Summore' Spectral Powder!",
+      "targetText": "Ещё призрачного порошка!"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89386,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89389,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Golem Chestpiece",
+      "targetText": "Куём нагрудник голема"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89389,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89390,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Summore' Golem Chestpieces",
+      "targetText": "Ещё нагрудники голема"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89390,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89392,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' More Ragespears",
+      "targetText": "Куём ещё копья ярости"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89392,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89393,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Ragespear",
+      "targetText": "Куём копьё ярости"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89393,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89394,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Monolith Chestpiece",
+      "targetText": "Куём нагрудник Монолита"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89394,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89395,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Summore' Monolith Chestpieces",
+      "targetText": "Ещё нагрудники Монолита"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89395,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89396,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Firebreath Blade",
+      "targetText": "Куём клинок огненного дыхания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89396,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89397,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Nulversa, Greenversa!",
+      "targetText": "Нульверса, Зеленверса!"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89397,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89398,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Summore' Firebreath Blades",
+      "targetText": "Ещё клинки огненного дыхания"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89398,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89399,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' More Follycannons",
+      "targetText": "Делаем ещё пушки безумия"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89399,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89400,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Follycannon",
+      "targetText": "Делаем пушку безумия"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89400,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89402,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' More Mekspears",
+      "targetText": "Куём ещё мехокопья"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89402,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89403,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Mekspear",
+      "targetText": "Куём мехокопьё"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89403,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89404,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' More Vile Blades",
+      "targetText": "Куём ещё мерзкие клинки"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89404,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89405,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' More Wizwands",
+      "targetText": "Делаем ещё чародейские жезлы"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89405,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89406,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Vile Blade",
+      "targetText": "Куём мерзкий клинок"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89406,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89407,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Makin' a Wizwand",
+      "targetText": "Делаем чародейский жезл"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89407,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Sally.",
+      "targetText": "Вернись к Салли."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89410,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Up and Over It",
+      "targetText": "Выше и дальше"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89410,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Craig.",
+      "targetText": "Вернись к Крейгу."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89425,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Killing Tomb",
+      "targetText": "Смерть в гробнице"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89425,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Zuula.",
+      "targetText": "Вернись к Зууле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89427,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Eradicating the Undead",
+      "targetText": "Истребление нежити"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89427,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Zuula.",
+      "targetText": "Вернись к Зууле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89428,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "Purging the Undead",
+      "targetText": "Очищение от нежити"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89428,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Zuula.",
+      "targetText": "Вернись к Зууле."
+    },
+    {
+      "id": [
+        "display-overlay",
+        "quest-title",
+        "resources.assets",
+        89430,
+        [
+          "_questName"
+        ]
+      ],
+      "sourceText": "The Voice of Zuulneruda",
+      "targetText": "Голос Зууленруды"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89430,
+        [
+          "_questCompleteReturnMessage"
+        ]
+      ],
+      "sourceText": "Return to Zuula.",
+      "targetText": "Вернись к Зууле."
+    }
+  ]
+}

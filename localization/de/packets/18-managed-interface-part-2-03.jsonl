@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Keine Lobbys gefunden."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Lobby konnte nicht erstellt werden: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Du bist gerade im Spiel. Starte neu und kehre zum Hauptmenü zurück, um einer Lobby beizutreten."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Lobby vorgemerkt... Wähle eine Figur, um beizutreten!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Verbindung hergestellt! (Abbrechen mit CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Verbindung hergestellt! (Abbrechen mit der Back-Taste)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Beitritt nicht möglich: Die Lobby existiert nicht mehr."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Beitritt nicht möglich: Die Lobby ist voll."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Beitritt nicht möglich: Unerwarteter Fehler."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Beitritt nicht möglich: Zugriff verweigert."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Beitritt nicht möglich: Zu viele Beitrittsversuche."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Verbindung getrennt."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Du bist jetzt AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Du bist nicht mehr AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" hat dich in eine Gruppe eingeladen."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"'[HOST] ' is also the German UI label or stock identifier for <Handle_ClientParameters>g__Handle_NameTagDisplay|81_0 at Assembly-CSharp.dll:100666776."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"' (AFK)' is also the German UI label or stock identifier for <Handle_ClientParameters>g__Handle_NameTagDisplay|81_0 at Assembly-CSharp.dll:100666776."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"'{0}{1} <color=yellow>(Lv-{2})</color>{3}' is also the German UI label or stock identifier for <Handle_ClientParameters>g__Handle_NameTagDisplay|81_0 at Assembly-CSharp.dll:100666776."}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"'{0}{1} <color=yellow>(Lv-{2})</color>{3}' is also the German UI label or stock identifier for <Handle_ClientParameters>g__Handle_NameTagDisplay|81_0 at Assembly-CSharp.dll:100666776."}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Du bist tot"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Klingt noch ab"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Keine Fertigkeit"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Klingt noch ab"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Nicht genug Mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Nicht genug Ausdauer"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"Verpufft"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"Leben bereits voll"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mana bereits voll"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Ausdauer bereits voll"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Nicht genug von diesem Gegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Nicht genug von diesem Gegenstand"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Kein Schild ausgerüstet"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Schild nicht verwendbar"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Schild nicht verwendbar"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Zustand bereits aktiv"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Rückkehr hier nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Unterbrochen"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Du bist tot"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Noch nicht bereit"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Erschöpft"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Beschäftigt"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Entwaffnet"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Ausrüstungsinventar voll"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Beschäftigt"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Entwaffnet"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Abgelegt: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Nicht genug Illusionssteine"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Abgelegt: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Ausgerüstet: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"EINHOLEN"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ABBRECHEN"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"WIEDERBELEBEN"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERAGIEREN"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERAGIEREN"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"HALTEN"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERAGIEREN"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"TELEPORTIEREN"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"TELEPORTIEREN"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"ÖFFNEN"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"AUFHEBEN"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Quest nicht aktiv"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Ausrüstungsinventar voll"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Ausrüstungsinventar voll"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Inventar für Verbrauchsgegenstände voll"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Inventar für Tauschgegenstände voll"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Nicht ausreichend: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Erhalten: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"{0} aufgehoben. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Verbrauchsgegenstand klingt noch ab"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Du bist tot"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Nur in einer Sicheren Zone"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Hier nicht verwendbar"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Stufe zu niedrig (erfordert Lv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Falsche Klasse"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Erhalten: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"Entwischt"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"Nicht mehr für PvP markiert."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"Für PvP markiert."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"PvP im Einzelspielermodus nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"PvP hier nicht möglich"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"PvP kann in der Arena nicht umgeschaltet werden"}

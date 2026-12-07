@@ -1,0 +1,29 @@
+{"id":["managed","Assembly-CSharp.dll",100667269,102],"target":"{0} {1} 버림."}
+{"id":["managed","Assembly-CSharp.dll",100667273,105],"target":"판매: {0} (x{1})."}
+{"id":["managed","Assembly-CSharp.dll",100667277,381],"target":"버린 아이템: {0}. (-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667503,246],"target":"{0} 처치: ({1} / {2})"}
+{"id":["managed","Assembly-CSharp.dll",100667520,142],"target":" 님의 퀘스트 공유 시도: "}
+{"id":["managed","Assembly-CSharp.dll",100667520,154],"target":", 하지만 이미 완료한 퀘스트입니다.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,231],"target":" 님의 퀘스트 공유 시도: "}
+{"id":["managed","Assembly-CSharp.dll",100667520,243],"target":", 하지만 이미 진행 중인 퀘스트입니다.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,320],"target":" 님의 퀘스트 공유 시도: "}
+{"id":["managed","Assembly-CSharp.dll",100667520,332],"target":", 하지만 필요 조건을 충족하지 못했습니다.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667520,400],"target":" 님이 공유한 퀘스트: "}
+{"id":["managed","Assembly-CSharp.dll",100667520,412],"target":".</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667595,64],"target":"<color=yellow>새 직업을 얻었습니다: "}
+{"id":["managed","Assembly-CSharp.dll",100667596,46],"target":"<color=yellow>전직했습니다: "}
+{"id":["managed","Assembly-CSharp.dll",100667604,165],"target":"능력치 포인트를 얻었습니다. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667614,114],"target":"경험치를 얻었습니다. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667615,101],"target":"{0} 님이 레벨 {1}에 도달했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100667615,144],"target":"<color=yellow>레벨 {0}에 도달했습니다!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667615,176],"target":"능력치 포인트를 얻었습니다. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667636,56],"target":"] 탭 메뉴 열기/닫기\n["}
+{"id":["managed","Assembly-CSharp.dll",100667636,98],"target":"] 능력치 메뉴 단축키\n["}
+{"id":["managed","Assembly-CSharp.dll",100667636,140],"target":"] 스킬 메뉴 단축키"}
+{"id":["managed","Assembly-CSharp.dll",100667636,172],"target":"[Start] 탭 메뉴 열기/닫기\n[Left Shoulder Button] 이전 탭\n[Right Shoulder Button] 다음 탭"}
+{"id":["managed","Assembly-CSharp.dll",100667636,206],"target":"이제 성소의 앤절라, 샐리, 에녹 중 한 명에게서 직업의 서를 받을 수 있습니다."}
+{"id":["managed","Assembly-CSharp.dll",100667660,368],"target":"{0} 님의 {1} 숙련도가 레벨 {2}에 도달했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100667660,413],"target":"<color=yellow>{0} 숙련도가 레벨 {1}에 도달했습니다!</color>"}
+{"id":["managed","Assembly-CSharp.dll",100667660,515],"target":"{0} 경험치를 얻었습니다. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667670,59],"target":" 님이 새 직업을 얻었습니다: "}
+{"id":["managed","Assembly-CSharp.dll",100667672,54],"target":" 님이 전직했습니다: "}

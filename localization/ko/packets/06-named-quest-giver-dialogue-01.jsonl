@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"새 얼굴이 왔군."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"몸을 단련하고 용맹의 길을 찾고 싶다면 내게 말을 걸어라."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"할 말이 있다면 지금 하는 게 좋을 거다."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아닙니다."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"궁금한 게 있습니다..."}
+{"id":["asset","resources.assets",89369,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"맡길 퀘스트가 있습니까?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"용건을 말해라. 신속하게."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"할 일이 많다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"말해라."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아닙니다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"궁금한 게 있습니다..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"맡길 퀘스트가 있습니까?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"그래?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"답해 주겠다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"아무 질문도 그냥 넘기지 않는다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"들어 보지."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"실은..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"누구십니까?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"전사가 뭡니까?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"패링이란?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",1,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"저항이란?"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"나는 전사 수호자 에녹이다. 빛의 맹렬함 그 자체이며, 어둠에 지옥을 안겨 주는 자지."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"이 세계에는 처음인 모양이군. 늦게 왔다. 세상이 이미 타락한 뒤에 말이지."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"내 힘은 자격을 증명하려는 영혼에게 힘과 활력을 불어넣는다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"네 안에서 의지의 불꽃이 느껴진다. 공포에 굴복하면 실패할 거다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계십시오."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",2,"dialogs",3,"_dialogSelections",1,"_selectionCaption"]],"target":"또 하나 있습니다..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"충분히 강하다는 걸 증명한 길 잃은 영혼은 전사의 맹렬함을 갖출 수 있다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"전사는 적의 살점을 찢어 피를 흘리게 하고, 그 힘을 약화시킨다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"전사는 가까이서는 발을 굴러 적을 쓸어버리고, 멀리서는 치명적인 일격을 날린다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"전투의 기술을 완전히 익히려면 최고의 집중력이 필요하다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"그럴 자질이 있다면 내게 돌아와라. 가르쳐 주마."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계십시오."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",3,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"그렇군요. 그럼..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"처리해야 할 일이 있다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"이 임무를 감당할 수 있는지 보자."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"오늘은 피를 보기 좋은 날이다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"힘을 기를 때다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"또 뵙겠습니다!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"다른 것도 있습니다..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"근접 전투에서는 적의 공격을 패링하는 것이 필수다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"패링하려면 적이 공격하기 직전에 막아라."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"패링에 성공하면 기력은 전혀 소모되지 않는다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"다만 적이 너와 비슷한 정도로 강해야 이 효과를 볼 수 있다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",4,"_dialogInput"]],"target":"만약 싸우는 적이 너보다 훨씬 강하다면"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",5,"_dialogInput"]],"target":"버티지 못하고 기력을 금세 잃을 거다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogInput"]],"target":"적을 잘 살펴라. 전략을 세우면 아무것도 아니다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"또 뵙겠습니다!"}
+{"id":["asset","resources.assets",89369,["_dialogBranches",5,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"다른 것도 있습니다..."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"적과 싸울 때는 속성 저항과 약점을 파악해야 한다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"이 세계를 떠도는 괴물들은 저마다 다른 속성에 묶여 있는 경우가 많다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"일부 상황에서는 괴물이 자기 속성을 바꾸기도 한다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"어떤 속성의 힘을 지녔든 다른 속성에는 더 약하다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"불은 물에 약하고, 물은 자연과 대지에 약하다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"대지는 자연에 약하고, 자연은 불에 약하다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"신성과 어둠 속성은 서로에게 강한 동시에 약하다."}
+{"id":["asset","resources.assets",89369,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"외우는 데 시간이 좀 걸릴 거다. 너라면 적응할 수 있다."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",0]],"target":"허락한다."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",1]],"target":"이제 피를 볼 시간이다."}
+{"id":["asset","resources.assets",89369,["_questAcceptResponses",2]],"target":"지금이 때다."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",0]],"target":"이런 임무에도 점점 익숙해지는군, 길 잃은 영혼아."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",1]],"target":"잘했다, 길 잃은 영혼아."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",2]],"target":"사냥은 끝났다."}
+{"id":["asset","resources.assets",89369,["_questCompleteResponses",3]],"target":"솜씨가 좋군."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"어머나! 이 근처에서 새 얼굴을 보니 반갑네!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"안녕! 이 근처에선 처음 보는 것 같은데?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"안녕, 귀염둥이. 들어와!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",0,"_altInputs",3]],"target":"새 손님이 들러 주니 좋네!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"난 샐리야! 내 가게에 잘 왔어!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"팔 물건도 이것저것 있지만 사기도 해! 반짝이는 거 찾으면 들고 와!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"내 동료들도 이 땅 곳곳에 흩어져 있어! 만나거든 내가 보냈다고 해."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"필요한 거 있으면 말해 줘!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"알겠어요, 고마워요!"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"맡길 퀘스트가 있나요?"}
+{"id":["asset","resources.assets",89408,["_introductionBranches",0,"dialogs",4,"_dialogSelections",2,"_selectionCaption"]],"target":"뭐가 있는지 볼게요."}
+{"id":["asset","resources.assets",89408,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"물론이지, 귀염둥이!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"아니, 이게 누구야! 만나서 반갑네!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"아니, 이게 누구야! 만나서 반갑네!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"안녕! 뭐 도와줄까?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"뭘 해 줄까?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"아무것도 아니에요..."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"저 녀석은 뭐예요?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"맡길 퀘스트가 있나요?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"거래하고 싶어요!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"아, 그럼 당연하지! 여행길에 뭐가 필요해? 살 거야, 팔 거야?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"아, 그럼 당연하지! 여행길에 뭐가 필요해? 살 거야, 팔 거야?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"필요한 물건은 여기 다 있어!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"장사는 하루도 심심할 틈이 없다니까!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"어? 나한테 줄 반짝이는 거라도 있어?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"맡길 퀘스트가 있나요?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"거래할 게 생기면 또 들러!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"거래할 게 생기면 또 들러!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"언제나 반가워! "}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"잘 가, 귀염둥이!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"해 질 때부터 날 밝을 때까지 여기 있을게!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",2,"dialogs",0,"_altInputs",4]],"target":"몸조심해, 알았지?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"아, 저건 내 애완 미믹 스파이크야! 물지 않아."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"귀찮게 굴 때도 있지만 아주 붙임성 좋은 녀석이야! 없으면 너무 허전할걸."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"짐이 너무 많으면 스파이크가 물건을 맡아 줄 수 있어. 제법이지?"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"마침 하나 있을지도 모르겠네!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"너한테 맡길 만한 일이 있는 것 같아!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"처리해야 할 일이 좀 있어!"}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"안녕히 계세요."}
+{"id":["asset","resources.assets",89408,["_dialogBranches",4,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"거래해요!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",0]],"target":"정말 고마워!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",1]],"target":"언제나 기분 좋은 거래라니까!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",2]],"target":"더 필요한 거 있어, 귀염둥이?"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",3]],"target":"이거 굉장한데!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",4]],"target":"반짝반짝한데!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",5]],"target":"제법 괜찮은 거래네!"}
+{"id":["asset","resources.assets",89408,["_shopkeepResponses",6]],"target":"거래 성립!"}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",0]],"target":"미안, 귀염둥이. 여기선 이 물건에 돈을 많이 쳐 줄 수 없어."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",1]],"target":"이건 못 받겠어. 사 줄 다른 사람을 찾아봐야겠는데."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",2]],"target":"여기서는 이 물건에 값을 별로 못 매겨."}
+{"id":["asset","resources.assets",89408,["_shopkeepRejections",3]],"target":"음, 미안하지만 이번 거래는 어려울 것 같아."}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",0]],"target":"끝까지 해 볼 참이구나!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",1]],"target":"가서 혼쭐을 내 줘!"}
+{"id":["asset","resources.assets",89408,["_questAcceptResponses",2]],"target":"잘됐네!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",0]],"target":"어머나, 솜씨 좋은데!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",1]],"target":"감쪽같았어!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",2]],"target":"할 일 하나 더 끝! 목록에서 빼자고!"}
+{"id":["asset","resources.assets",89408,["_questCompleteResponses",3]],"target":"다친 데 없이 돌아왔네, 귀염둥이. 아주 좋아!"}

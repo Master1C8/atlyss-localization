@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"에녹"}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"색조"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Preserve the stock current health sample in this field."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"제거"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"공개 로비 비밀번호"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"캐릭터 선택"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"남은 포인트"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"KEY","retention":"Preserve the stock quick-slot binding sentinel in this field."}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"색상"}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"불 저항"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"능력치"}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"빈 슬롯"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*확인하면 이 창은 다시 표시되지 않습니다."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"노스"}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"스킬 설명"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(상인)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"몸 밝기"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"능력치"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"설정"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"퀘스트를 선택하세요."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"지도 이름"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"장비"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"지도상 위치 이름"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"공개 멀티플레이에서는 로비마다 다른 사람들과의 플레이 경험이 다를 수 있습니다.\n\n호스트는 필요할 때 접속한 플레이어를 내보내거나 차단할 수 있습니다. Esc 메뉴에서 호스트 콘솔을 열고 목록에서 접속한 플레이어를 선택하세요. 목록 아래에 내보내기와 차단 버튼이 있습니다. 호스트 콘솔에서 각 캐릭터 이름 옆에 접속 ID가 표시됩니다.\n\n다른 플레이어를 음소거할 수도 있습니다. 게임에서 [O] 키(기본 설정)로 플레이어 목록 탭을 열고 목록에서 플레이어를 선택한 뒤 \"음소거\" 버튼을 누르세요.\n\n즐겁게 플레이하세요!"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"퀘스트 선택"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"스킬 설명"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"몸 채도"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"모든 항목을 무작위로 바꿀까요?"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"플레이어 목록"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"지도상 위치"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"기타 요소"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Preserve the stock zero-padded quick-slot count sample in this field."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"에버로스트"}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"삭제하려면 캐릭터 이름을 입력하세요."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"플레이어 선택"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"아이템 설명"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"루디아"}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"몸 밝기"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"판매가"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"수락"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"채도"}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Preserve the stock fixed stat-window key in this field."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"듀알로스"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"공개"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"친구"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"비공개"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Preserve the stock signed physical critical sample in this field."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"파티 참가"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"사용 가능한 포인트"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"수량"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"지정 키 표시"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"기타 요소"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Preserve the stock action-slot cooldown sample in this field."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"캐릭터 선택"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"몸 좌우 대칭"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"이름"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[아이템 등급]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"지도상 위치 이름"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"최대 체력"}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@Globalnametag","retention":"Preserve the stock global account name specimen with fixed @ prefix in this field."}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Preserve the stock item quantity sample in this field."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"몸 채도"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"시작 스킬"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"색상"}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"삭제하려면 캐릭터 이름을 입력하세요."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"장착"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"정리"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"아이템 구매"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"전문 기술"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"시작 장비"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Preserve the stock first Roman numeral marker in this field."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"힘"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Preserve the stock zero-padded quick-slot count sample in this field."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"퀘스트 이름"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"퀘스트를 선택하세요."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"퀘스트 아이템 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"기타 요소"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"사용 가능한 포인트"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"요구 직업"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"루카"}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"판매가"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"머리카락 밝기"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"최대 체력"}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"기타 요소"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Preserve the stock signed magic critical sample in this field."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"KEY","retention":"Preserve the stock generic action-slot key sentinel in this field."}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"가슴"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"저장하고 게임을 종료할까요?"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"옵션 선택"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"방어력"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"오전 12시"}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"몸"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"배"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"몸 색조"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"외형 전이"}

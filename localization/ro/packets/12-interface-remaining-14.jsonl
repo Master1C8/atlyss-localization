@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Vrăjitoare)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Portalul lumii"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Lățime"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Numele rasei"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Curățare"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Cantitate"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Cumpără obiectul"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"TASTĂ"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Latență"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Nuanță"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Alege un participant"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Textura corpului"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Participanți"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Pagina ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"Participanți în sesiune: 0"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Mostra timpului de reîncărcare păstrează punctul zecimal din afișaj."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Alegerea misiunii"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Minte"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Fișier de salvare"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 coroane"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Raritate]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Nume pe Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Recompense:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Nuanța detaliilor"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Nuanță"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 EXP","retention":"Mostra recompensei de experiență este numerică, cu sigla EXP."}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Lățimea capului"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Piept"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Valoarea demonstrativă a contorului de monedă este numerică."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Putere de atac"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Cantitate"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Saturație"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Critic magic %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Corp"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Contrast","retention":"Reglajul de contrast poartă în română același cuvânt."}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Brațe"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Împarte"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Se așteaptă grupul"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Aplică Piatra tăriei (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Nuanța detaliilor"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Lățime"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Introdu mesajul serverului..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Valoarea de exemplu a temporizatorului rămâne în formatul afișat."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Nuanță"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Eschivă"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Ai murit."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Everlost","retention":"Toponimul Everlost se păstrează."}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 participanți"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Regiunea sesiunii"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Vrăjirea actuală: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"Denumirea regiunii Dualos se păstrează."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Pagina ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Rezistență la natură"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Depozit de obiecte"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Folosește lacrima (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Puncte necheltuite"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Durata demonstrativă păstrează punctul zecimal afișat aici."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Valoarea demonstrativă este un singur punct numeric."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Experiența jocului în rețea poate varia de la o sesiune publică la alta.\n\nCa gazdă, poți exclude participanții conectați sau le poți interzice accesul la nevoie. Deschide Consola gazdei din meniul Esc și selectează un client conectat din listă. Butoanele pentru excludere și interzicerea accesului se află sub listă. În Consola gazdei, identificatorii conexiunilor apar lângă numele personajelor clienților.\n\nPoți și să amuțești alți participanți. Deschide fila Participanți cu [O] (tasta implicită) în joc, selectează un participant din listă și apasă „Amuțește”.\n\nDistracție plăcută!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Portalul lumii"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Nuanța detaliilor"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Atribute"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Numărul demonstrativ de pietre păstrează prefixul de cantitate și cifrele."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Temporizatorul de exemplu se afișează numai cu cifre."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Denumirea regiunii Noth nu se traduce."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Aplică Piatra agilității (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Numele prăvăliei"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Singuraticul)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Vopsele)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Șterge personajul"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Informații"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Poreclă"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Cantitate"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Echipament inițial"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Fișier de salvare"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Control cu tastatura și mouse-ul"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 coroane"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Contrastul detaliilor"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Recompense:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Abilitate de acțiune"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Nuanță"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Condiție de utilizare a consumabilului"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Contrast","retention":"Numele reglajului are aceeași scriere în această copie românească."}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Introdu parola..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Textul ferestrei de dialog"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Latență"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Pagina ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Saturație"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Forță"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"Participanți în sesiune: 0"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Eliberează sufletul"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Critic magic %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Opțiuni"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Intră"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Numele rasei"}

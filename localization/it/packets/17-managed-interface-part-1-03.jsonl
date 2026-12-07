@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"Retain the conventional MAX marker in this stat display."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Connessione di rete non inizializzata"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Retain the first unavailable participant-field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Retain the second unavailable participant-field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Retain the third unavailable participant-field marker."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} persone"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Hai riattivato l’audio di "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Hai silenziato "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Non sei a capo del gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Impossibile trovare questa persona"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Questa persona fa già parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Non fai parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Non fai parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Non sei a capo del gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Seleziona una persona"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Impossibile trovare questa persona"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Questa persona non è nel tuo gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Non fai parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Ricarica in corso"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Aggiorna elenco"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Silenzia / Riattiva audio"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Invita nel gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Cedi la guida del gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Teletrasportati da chi guida il gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Lascia il gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Host della lobby"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Latenza: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Retain the invariant PvE classification beside the realm parameter."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Retain the invariant PvP classification beside the realm parameter."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Sociale)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Retain the invariant roleplay realm classification beside the realm parameter."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Non fai parte di un gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Ricarica in corso"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Ti trovi in un dungeon"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Impossibile trovare chi guida il gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Sei a capo del gruppo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Siete nella stessa istanza della mappa"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Chi guida il gruppo è ancora in fase di caricamento."}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Richiede la missione introduttiva"}

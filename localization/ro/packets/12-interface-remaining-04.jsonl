@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Versiunea 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Intră în temniță (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Intră în temniță (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Depozit de obiecte"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Approved region name."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Input key for the quick item slot."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Misiuni încheiate: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Ieși din joc"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Rasă"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Stock signed dexterity power value."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Rezumat"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Contrastul părului"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Cantitate"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Vrăjirea obiectului"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Controler detectat.\nAlege un tip de control."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Împarte"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Stock numeric currency counter."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Puncte necheltuite"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Acceptă misiunea"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Jurnal de misiuni: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Poreclă"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Contrastul detaliilor"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Stock item quantity."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Nuanță"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Elimină"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Parola sesiunii publice"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Descrierea abilității"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Numele hărții"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Numele locului de pe hartă"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Interacțiunile din sesiunile publice pot varia de la o sesiune la alta.\n\nDacă găzduiești sesiunea, poți exclude un participant sau îi poți interzice accesul. Deschide Consola gazdei din meniul Escape și selectează o persoană din lista de conexiuni. Butoanele pentru excludere și interzicerea accesului se află sub listă. În Consola gazdei, ID-urile conexiunilor apar lângă numele personajelor.\n\nPoți și să amuțești alți participanți. În timpul jocului, deschide fila Participanți cu [O] (tasta implicită), selectează un nume din listă și apasă butonul „Amuțește”.\n\nDistracție plăcută!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Participanți"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Stock initial quick item quantity."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Alege un participant"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Approved region name."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Publică"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Prieteni"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privată"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Stock signed critical hit value."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Intră în grup"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Sănătate maximă"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Curățare"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Resetează punctele"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Stock initial quick item quantity in duplicate slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Alege o misiune."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Puncte disponibile"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Valoare"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Luminozitatea părului"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Sănătate maximă"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TASTĂ"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Piept"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Alegerea personajului"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Altele"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Apărare"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"Stock time-of-day format."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Corp"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Stock full equipment count."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturație"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Indicație de acțiune"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Poți schimba această opțiune și din meniul de setări.\n*Mesajul nu va mai apărea după confirmare."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Echipament"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Descrierea echipamentului"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Forță"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TASTĂ"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Putere de atac"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Stock signed magic defense value."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Echipament inițial"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Slot liber"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Schimbă înfățișarea"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Abilitate inițială"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Amuțește"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Nicio misiune disponibilă -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Atribute"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Obiect de misiune:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*După confirmare, fereastra nu se va mai deschide."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TASTĂ"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Aplică piatra tăriei (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Numele instanței hărții"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Atributul determinant al armei: Forță"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Înălțime"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Stock unspent attribute point count."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Nuanța corpului"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX te invită într-un grup."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturație"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Stock signed maximum stamina value."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Scrie numele personajului pentru a confirma."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Înainte >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Abilități"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Numele obiectului"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"În grup"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Control cu controlerul"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Confirmi alegerea la întâmplare a tuturor opțiunilor?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Intră"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Compară echipamentul [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Input key for the skill point panel."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Am înțeles"}

@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MÁX"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Rede ainda não iniciada"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"retention":"First empty player list placeholder.","target":"-"}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"retention":"Second empty player list placeholder.","target":"-"}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"retention":"Third empty player list placeholder.","target":"-"}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} jogadores"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Você voltou a ouvir "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Você silenciou "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Você não lidera o grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Pessoa não encontrada"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Essa pessoa já está em um grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Você não está em um grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Você não está em um grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Você não lidera o grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Selecione alguém da lista"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Pessoa não encontrada"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Essa pessoa não faz parte do seu grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Você não está em um grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Em recarga"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Atualizar lista"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Silenciar / Reativar som"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Convidar para o grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Transferir liderança"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Teleportar para quem lidera"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Sair do grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Anfitrião da sala"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Latência: {0}ms"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"retention":"The realm display uses the established PvE tag.","target":"{0} (PvE)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"retention":"The realm display uses the established PvP tag.","target":"{0} (PvP)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"retention":"Social is also the standard Portuguese descriptor.","target":"{0} (Social)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"retention":"The realm display uses the established RP tag.","target":"{0} (RP)"}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Você não está em um grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Em recarga"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Você está em uma masmorra"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Não foi possível localizar quem lidera o grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Você lidera o grupo"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Na mesma instância do mapa"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Quem lidera o grupo ainda está carregando"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Requer a missão introdutória"}

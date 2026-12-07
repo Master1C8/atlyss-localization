@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>손재주 기반 무기의 충전 공격과 점프 공격을 해금하고 강화합니다.</color>\n\n충전 공격 조작법: $CHARGEATKINPUT.\n\n손재주 기반 무기의 피해량이 추가로 <color=yellow>40%</color> 증가합니다."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>정신 기반 무기의 충전 공격을 해금합니다.</color>\n\n충전 공격 조작법: $CHARGEATKINPUT.\n\n정신 기반 무기의 피해량이 추가로 <color=yellow>40%</color> 증가합니다."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>힘 기반 무기의 충전 공격과 점프 공격을 해금하고 강화합니다.</color>\n\n충전 공격 조작법: $CHARGEATKINPUT.\n\n힘 기반 무기의 피해량이 추가로 <color=yellow>40%</color> 증가합니다."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"시전자 앞의 가까운 대상을 연속으로 타격해 최대 4회, 타격당 $DMG의 피해를 줍니다. 회피할 수 없습니다."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"주변 대상을 도발해 위협 수준을 최대로 높이고 방어력을 낮춥니다."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"투사체를 넓게 퍼지도록 발사해 \n$DMG의 피해를 두 번 줍니다."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"한 점에 집중해 대상을 꿰뚫는 투사체를 발사하여 $DMG의 피해를 줍니다. 회피할 수 없습니다."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"한 번에 불꽃 탄환 세 발을 발사해 불 피해를 $DMG만큼 줍니다. 처음 두 발은 앞으로 날아가고 세 번째 탄환은 시전자 주위를 맴돕니다."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"얼음 바늘을 여러 개 발사해 바늘마다 물 피해를 $DMG만큼 줍니다. 대상은 마법 효과에 걸려 느려집니다."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"지면을 솟구치게 해 돌기둥 아홉 개를 한 줄로 세웁니다. 기둥마다 대지 피해를 $DMG만큼 주며, 맞은 대상은 출혈 상태에 걸릴 수 있습니다."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"시전자 앞에 얼음처럼 차가운 물기둥 세 개를 만들어 각각 물 피해를 $DMG만큼 줍니다."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"시전자 앞에 바람 마법 문양을 날려 맞은 대상을 크게 밀쳐 냅니다. 자연 피해를 $DMG만큼 줍니다."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"거대한 바위를 소환해 땅에 내리꽂아 대상을 밀쳐 냅니다. 대지 피해를 $DMG만큼 줍니다."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"시전자와 주변 아군의 체력을 즉시 $DMG만큼 회복시킵니다."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"시전자의 체력을 소모해 마나를 <color=yellow>50</color> 회복합니다."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"마나를 소모해 시전자의 기력을 즉시 모두 회복합니다."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"전사보다 레벨이 최대 2 높은 적까지, 그 공격에 의한 강한 밀쳐내기를 무효화합니다. <color=yellow>함정과 위험 지형에는 적용되지 않습니다.</color>\n\n공격을 막을 때 소모되는 기력이 <color=yellow>50%</color> 감소합니다.\n\n막기에 성공하면 <color=yellow>45%</color>의 확률로 기력을 소모하지 않습니다."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"전사가 돌진해 근처 대상을 강하게 타격합니다. 대상마다 $DMG의 피해를 줍니다. \n\n$DASHINPUT 입력을 길게 눌러 충전한 뒤 충전이 끝나면 놓으세요. <color=yellow>막기, 공격, 다른 스킬 시전 중에는 충전할 수 없습니다.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"전사가 패링에 성공하면 근접 피해를 공격한 대상에게 되돌려 줍니다.\n\n패링 가능 시간과 대상이 패링으로 경직되는 시간이 각각 <color=yellow>40%</color> 늘어납니다."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"주변 대상에게 $DMG의 피해를 주고 출혈 상태에 빠뜨립니다."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"전사가 무기를 부메랑처럼 던집니다. 무기에 닿는 대상은 계속해서 $DMG의 피해를 받습니다."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"가까운 대상을 치명적으로 타격해 $DMG의 피해를 줍니다. 정예가 아닌 대상의 체력이 <color=yellow>30% 이하</color>라면 즉사합니다. \n\n전사는 준 피해의 <color=yellow>15%</color>만큼 체력을 회복합니다."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"전사와 주변 아군을 격노하게 만들어 <color=lime>모든 위력 수치를 일시적으로 높입니다.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"가까운 대상에게 $DMG의 피해를 주고 기절시킵니다."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"땅을 내리쳐 충격파를 일으켜 대상에게 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"발로 땅을 굴러 주변 대상에게 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"성기사에게 정신의 은총과 율동을 부여해 마법 위력과 마법 방어력을 <color=yellow>35</color>만큼 높입니다."}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"성기사 발밑에 신성한 샘을 만듭니다. 시간에 걸쳐 주변 대상에게 $DMG만큼 피해를 주고 시전자와 주변 아군의 체력을 그만큼 회복시킵니다. 위협 수준을 크게 높입니다."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"성기사에게 신성한 인장을 부여합니다. 다음 근접 공격이 가까운 대상에게 $DMG의 추가 피해를 줍니다."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"한 지점에서 다른 지점으로 순식간에 이동할 수 있게 됩니다. $DASHINPUT 입력을 두 번 연달아 누르면 점멸합니다."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"마나 재생 속도가 <color=yellow>36%</color> 증가하고 최대 마나가 <color=yellow>100</color> 늘어납니다."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"폭발하는 비전 마력을 구현해 휘말린 대상에게 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"명중 시 폭발하는 마법 투사체를 발사합니다. 최대 네 번 명중하며 타격당 $DMG의 큰 피해를 줍니다."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"짧게 뻗는 비전의 발톱을 불러내 대상을 두 번 베고, 벨 때마다 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"가까운 대상을 꿰뚫는 비전의 창을 시전해 $DMG의 피해를 줍니다. 근처 대상을 속박합니다."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"시전자와 주변 아군에게 신비한 강화 효과를 부여합니다."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"시전자 주위로 마력을 고리 모양으로 방출해 $DMG의 피해를 줍니다. 맞은 대상은 뒤로 밀려납니다."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"시전자 주위에 피해를 흡수하는 마법 보호막을 만듭니다."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"시전자와 주변 아군의 체력을 $DMG만큼 회복합니다."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"어둠 마법 구름을 터뜨려 어둠 피해를 $DMG만큼 줍니다. 맞은 대상은 실명에 걸려 명중률이 감소합니다."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"일정 범위 안의 정예가 아닌 대상에게 공포를 심어 잠시 갈피를 잡지 못하고 흩어지게 합니다."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"시전자와 주변 아군에게 스킬 시전 속도를 높이고 재사용 대기시간을 줄이는 강화 효과를 부여합니다."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"일정 시간 하늘에서 얼음 파편 폭풍을 불러내 범위 안의 대상을 얼리고 물 피해를 $DMG만큼 줍니다."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"넓은 부채꼴 범위에 불 마법을 일으켜 불 피해를 $DMG만큼 가한 뒤, 범위 내에 맞은 대상에게 불을 붙입니다."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"문양을 불러내 어둠 마법의 소용돌이를 일으킵니다. 범위 안의 대상에게 최대 세 번, 타격당 $DMG의 어둠 피해를 줍니다."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"마구스를 따라다니는 공격형 사역마를 소환합니다. 사역마는 마구스가 공격하는 대상을 공격해 $DMG 범위의 마법 피해를 줍니다. <color=yellow>\n\n사역마가 필드에 있는 동안 시전자의 최대 마나가 소모 마나만큼 줄어듭니다.</color> 스킬을 다시 시전하면 소환을 해제합니다."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"시전자와 주변 아군을 축복합니다. 경험치 획득량이 5% 늘어나고 신성 저항과 치유 보너스가 높아집니다."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"시전자와 주변 아군에게 빛의 방벽을 씌워 이들을 공격한 대상에게 응징을 가합니다."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"신성한 광선을 쏴 지나가는 경로의 아군을 치유하고, 적중하는 대상에게 지속적으로 신성 피해를 $DMG만큼 줍니다."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"시전자와 주변 아군에게 걸린 약화 효과를 제거합니다."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"주변 대상에게 시한 신성 폭탄을 붙여 신성 피해를 $DMG만큼 주고 신성 저항을 낮춥니다."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"신성한 문양을 시전해 시전자와 주변 아군의 체력을 $DMG만큼 회복시키고 지속 치유 효과를 부여합니다."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"넓은 범위 안의 쓰러진 아군을 모두 부활시키고 체력을 전부 회복시킵니다."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"시전자와 주변 아군에게 방호 효과를 부여해 어둠 저항과 마법 방어력을 높입니다."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"<color=yellow>삼단 점프, 대시 점프, 튀어 오르기</color>를 할 수 있게 됩니다.\n\n$DASHINPUT 입력을 두 번 연달아 누르면 대시 점프하고, 길게 누르면 튀어 오릅니다."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"회피율에 <color=yellow>15%</color>의 보너스를 부여하며, 움직이기 시작할 때의 이동 속도와 대시 속도도 높입니다."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"대상이 가까이 오면 폭발하는 함정을 설치해 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"시전자 주위에 함정을 깔아 범위 안의 대상에게 지속적으로 $DMG의 피해를 줍니다."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"시전자와 주변 아군에게 활력을 불어넣고 손재주를 북돋는 강화 효과를 부여합니다."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"주변 대상을 찔러 $DMG의 피해를 주고 중독시킵니다."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"안개를 일으켜 시전자가 모습을 감추고 은신 중 잠시 체력을 회복합니다."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"근처 대상을 습격해 $DMG의 피해를 줍니다. 맞은 몬스터를 털어 기절시키고 돈을 떨어뜨리게 합니다. 이미 털린 몬스터는 다시 돈을 떨어뜨리지 않습니다."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"독을 바른 투사체를 발사해 $DMG의 피해를 주고 중독시킵니다."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"투사체를 공중으로 쏴 아래의 일정 범위에 파편 비를 내립니다. \n\n범위 안의 대상에게 지속적으로 $DMG의 피해를 줍니다."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"즉시 시전 강화 효과를 부여합니다. 다음 스킬은 마나, 체력, 기력을 소모하지 않고 즉시 시전됩니다. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"다음 공격의 치명타 확률을 100%로 만드는 강화 효과를 부여합니다."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"이동 속도와 회피율을 높이는 강화 효과를 부여합니다."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"플레이어를 성소로 귀환시킵니다. 성소에 귀환 전 위치로 되돌아갈 수 있는 차원문이 생깁니다. <color=lime>성소 밖에서만 시전할 수 있습니다.</color>\n\n귀환하려면 $RECALLINPUT 입력을 누르세요."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"시간에 걸쳐 체력을 되찾는 치유 효과를 부여합니다."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"쓰러진 아군을 되살립니다."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"돌을 던져 $DMG의 피해를 주고 위협 수준을 크게 높입니다."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"생명력을 빨아들이는 투사체를 발사합니다. 적중한 대상에게 기괴한 거머리가 생기며, 거머리가 피해를 줄 때마다 시전자의 체력이 회복됩니다."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"강화 효과를 부여해 밀쳐내기를 무효화하고 들어오는 공격을 자동으로 패링합니다."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"민첩"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"회피율이 $STAT_EVASION만큼 증가합니다."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"방어 강화"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"방어력이 $STAT_DEFENSE만큼 증가합니다."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"재생"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"체력을 $BASEPOWER만큼 회복 $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"지혜"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"마법 방어력이 $STAT_MAGICDEFENSE만큼 증가합니다."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"주박"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"모든 위력 수치가 $STAT_ATTACKPOWER만큼 감소합니다."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"화상"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"불 피해 $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"냉기"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"이동 속도가 $MOVSPEED만큼 감소합니다."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"취약"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"방어력이 $STAT_DEFENSE만큼 감소합니다."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"열상"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"출혈 피해 $BASEPOWER $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"독"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"자연 피해 $APPLY_HEALTH $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"물리"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"마법"}

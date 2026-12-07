@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",91144,["m_Text"]],"target":"鎖定髮色"}
+{"id":["asset","resources.assets",91153,["m_Text"]],"target":"傳送門提示文字"}
+{"id":["asset","resources.assets",91163,["m_Text"]],"target":"0/48","retention":"Numeric consumable capacity sample."}
+{"id":["asset","resources.assets",91184,["m_Text"]],"target":"出售物品"}
+{"id":["asset","resources.assets",91196,["m_Text"]],"target":"F4","retention":"Literal F4 quickslot key."}
+{"id":["asset","resources.assets",91198,["m_Text"]],"target":"頭部"}
+{"id":["asset","resources.assets",91218,["m_Text"]],"target":"房間主持人"}
+{"id":["asset","resources.assets",91244,["m_Text"]],"target":"變更外觀"}
+{"id":["asset","resources.assets",91252,["m_Text"]],"target":"00:00","retention":"Stock shop-reset clock sample."}
+{"id":["asset","resources.assets",91253,["m_Text"]],"target":"更新中……"}
+{"id":["asset","resources.assets",91257,["m_Text"]],"target":"靈巧威力"}
+{"id":["asset","resources.assets",91309,["m_Text"]],"target":"玩家人數上限"}
+{"id":["asset","resources.assets",91312,["m_Text"]],"target":"傳送"}
+{"id":["asset","resources.assets",91316,["m_Text"]],"target":"I","retention":"Roman numeral indexing the legacy UI label."}
+{"id":["asset","resources.assets",91356,["m_Text"]],"target":"交易物品 x00"}
+{"id":["asset","resources.assets",91384,["m_Text"]],"target":"裝備物品名稱"}
+{"id":["asset","resources.assets",91405,["m_Text"]],"target":"塑形"}
+{"id":["asset","resources.assets",91411,["m_Text"]],"target":"技能點"}
+{"id":["asset","resources.assets",91413,["m_Text"]],"target":"聲音音高"}
+{"id":["asset","resources.assets",91417,["m_Text"]],"target":"VIII","retention":"Roman numeral indexing the eighth image slot."}
+{"id":["asset","resources.assets",91428,["m_Text"]],"target":"選項"}
+{"id":["asset","resources.assets",91434,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Numeric experience fraction and percentage display sample."}
+{"id":["asset","resources.assets",91440,["m_Text"]],"target":"延遲：0ms"}
+{"id":["asset","resources.assets",91455,["m_Text"]],"target":"眼睛"}
+{"id":["asset","resources.assets",91466,["m_Text"]],"target":"鎖定髮色"}
+{"id":["asset","resources.assets",91478,["m_Text"]],"target":"購買一件物品"}
+{"id":["asset","resources.assets",91480,["m_Text"]],"target":"法力上限"}
+{"id":["asset","resources.assets",91483,["m_Text"]],"target":"丟棄物品"}
+{"id":["asset","resources.assets",91542,["m_Text"]],"target":"移動速度 %"}
+{"id":["asset","resources.assets",91557,["m_Text"]],"target":"對比"}
+{"id":["asset","resources.assets",91562,["m_Text"]],"target":"離開遊戲"}
+{"id":["asset","resources.assets",91572,["m_Text"]],"target":"職業"}
+{"id":["asset","resources.assets",91573,["m_Text"]],"target":"靈巧"}
+{"id":["asset","resources.assets",91577,["m_Text"]],"target":"16","retention":"Numeric maximum-player cap sample."}
+{"id":["asset","resources.assets",91623,["m_Text"]],"target":"取消選擇"}
+{"id":["asset","resources.assets",91650,["m_Text"]],"target":"身體對比"}
+{"id":["asset","resources.assets",91651,["m_Text"]],"target":"購買"}
+{"id":["asset","resources.assets",91683,["m_Text"]],"target":"物品"}
+{"id":["asset","resources.assets",91713,["m_Text"]],"target":"x999","retention":"Illusion stone quantity sample including prefix."}
+{"id":["asset","resources.assets",91718,["m_Text"]],"target":"切換任務追蹤"}
+{"id":["asset","resources.assets",91761,["m_Text"]],"target":"房間名稱"}
+{"id":["asset","resources.assets",91768,["m_Text"]],"target":"耳朵"}
+{"id":["asset","resources.assets",91803,["m_Text"]],"target":"單人遊戲"}
+{"id":["asset","resources.assets",91816,["m_Text"]],"target":"#Party","retention":"Exact channel identifier on the chat tab, shared with the #Party chat notices and active-channel prompt."}
+{"id":["asset","resources.assets",91823,["m_Text"]],"target":"2","retention":"Numeric item quantity sample."}
+{"id":["asset","resources.assets",91825,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Numeric experience fraction and percentage in this HUD instance."}
+{"id":["asset","resources.assets",91829,["m_Text"]],"target":"裝備"}
+{"id":["asset","resources.assets",91833,["m_Text"]],"target":"頭髮"}
+{"id":["asset","resources.assets",91850,["m_Text"]],"target":"+0000","retention":"Signed numeric evasion sample."}
+{"id":["asset","resources.assets",91858,["m_Text"]],"target":"偵測到遊戲控制器。\n請選擇操作方式。"}
+{"id":["asset","resources.assets",91859,["m_Text"]],"target":"進入地城（LVX-XX）"}
+{"id":["asset","resources.assets",91873,["m_Text"]],"target":"對比"}
+{"id":["asset","resources.assets",91875,["m_Text"]],"target":"身體"}
+{"id":["asset","resources.assets",91903,["m_Text"]],"target":"接受"}
+{"id":["asset","resources.assets",91945,["m_Text"]],"target":"頭部寬度"}
+{"id":["asset","resources.assets",91949,["m_Text"]],"target":"身體對比"}
+{"id":["asset","resources.assets",91968,["m_Text"]],"target":"暱稱"}
+{"id":["asset","resources.assets",91977,["m_Text"]],"target":"耐力上限"}
+{"id":["asset","resources.assets",91993,["m_Text"]],"target":"未分配點數"}
+{"id":["asset","resources.assets",92028,["m_Text"]],"target":"延遲：120ms "}
+{"id":["asset","resources.assets",92032,["m_Text"]],"target":"水抗性"}
+{"id":["asset","resources.assets",92074,["m_Text"]],"target":"物品說明"}
+{"id":["asset","resources.assets",92097,["m_Text"]],"target":"髮色飽和度"}
+{"id":["asset","resources.assets",92110,["m_Options","m_Options",0,"m_Text"]],"target":"公開"}
+{"id":["asset","resources.assets",92110,["m_Options","m_Options",1,"m_Text"]],"target":"好友"}
+{"id":["asset","resources.assets",92110,["m_Options","m_Options",2,"m_Text"]],"target":"私人"}
+{"id":["asset","resources.assets",92124,["m_Text"]],"target":"屬性"}
+{"id":["asset","resources.assets",92125,["m_Text"]],"target":"存檔"}
+{"id":["asset","resources.assets",92146,["m_Text"]],"target":"手臂"}
+{"id":["asset","resources.assets",92147,["m_Text"]],"target":"Dualos","retention":"Glossary preserves lobby-region name Dualos."}
+{"id":["asset","resources.assets",92166,["m_Text"]],"target":"物理暴擊率 %"}
+{"id":["asset","resources.assets",92170,["m_Text"]],"target":"輸入 @暱稱……"}
+{"id":["asset","resources.assets",92185,["m_Text"]],"target":"身體"}
+{"id":["asset","resources.assets",92218,["m_Text"]],"target":"通用提示框"}
+{"id":["asset","resources.assets",92223,["m_Text"]],"target":"頭髮"}
+{"id":["asset","resources.assets",92253,["m_Text"]],"target":"對比"}
+{"id":["asset","resources.assets",92261,["m_Text"]],"target":"出售"}
+{"id":["asset","resources.assets",92272,["m_Text"]],"target":"傷害轉化：力量"}
+{"id":["asset","resources.assets",92282,["m_Text"]],"target":"法力上限"}
+{"id":["asset","resources.assets",92297,["m_Text"]],"target":"其他"}
+{"id":["asset","resources.assets",92304,["m_Text"]],"target":"髮色亮度"}
+{"id":["asset","resources.assets",92327,["m_Text"]],"target":"種族名稱"}
+{"id":["asset","resources.assets",92365,["m_Text"]],"target":"防禦"}
+{"id":["asset","resources.assets",92368,["m_Text"]],"target":"+0000","retention":"Signed numeric maximum-stamina sample."}
+{"id":["asset","resources.assets",92370,["m_Text"]],"target":"隱藏房間：0"}
+{"id":["asset","resources.assets",92376,["m_Text"]],"target":"+0000","retention":"Signed numeric maximum-health sample."}
+{"id":["asset","resources.assets",92380,["m_Text"]],"target":"切換任務追蹤"}
+{"id":["asset","resources.assets",92385,["m_Text"]],"target":"魔法防禦"}
+{"id":["asset","resources.assets",92386,["m_Text"]],"target":"身體紋樣"}
+{"id":["asset","resources.assets",92394,["m_Text"]],"target":"胸部"}
+{"id":["asset","resources.assets",92401,["m_Text"]],"target":"對比"}
+{"id":["asset","resources.assets",92426,["m_Text"]],"target":"塑形"}
+{"id":["asset","resources.assets",92433,["m_Text"]],"target":"技能點"}
+{"id":["asset","resources.assets",92445,["m_Text"]],"target":"身體對比"}
+{"id":["asset","resources.assets",92468,["m_Text"]],"target":"選項"}

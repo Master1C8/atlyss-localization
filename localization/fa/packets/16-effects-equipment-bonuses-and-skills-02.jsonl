@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"سمی"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>صلیب</color> به میزان <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>کوبش سپر</color> به میزان <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>تیغه‌ها</color> به میزان <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>ضربهٔ نوک‌تیز مرگبار</color> به میزان <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>کاتارها</color> به میزان <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>چنگال جریان</color> به میزان <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>عصاهای سلطنتی</color> به میزان <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>پای‌کوبی</color> به میزان <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>تیغه‌های بزرگ</color> به میزان <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>روز دستمزد</color> به میزان <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>کمان‌ها</color> به میزان <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>رستورا</color> به میزان <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"وقتی ضربهٔ نهایی به هدف بخورد، برکت بازیابی سلامتی می‌گیرید."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>ضربهٔ نهایی</color> به میزان <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>تیغه‌های بزرگ</color> به میزان <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>تیر زهرآگین</color> به میزان <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>کمان‌ها</color> به میزان <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>پرتابهٔ جریان</color> به میزان <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"افزایش پاداش آسیب با <color=yellow>ناقوس‌ها</color> به میزان <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>ضربهٔ نهایی</color> به میزان <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"افزایش توان مهارت <color=yellow>تیر زهرآگین</color> به میزان <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"گرد شبح‌گون"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"ناپدید می‌کند. با حمله از بین می‌رود."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"تحریک"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"تهدید بالا می‌رود، دفاع $STAT_DEFENSE و توان حمله $STAT_ATTACKPOWER کم می‌شود."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"آدرنالین"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"تمام بنیه بازیابی شد."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"فوران خون"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب خون‌ریزی $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"خشم"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"همهٔ شاخص‌های توان را $STAT_ATTACKPOWER بالا می‌برد."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"کوبش سپر"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"گیجی."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"موج ضربه"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"گیجی."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"پای‌کوبی"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"سرعت حرکت را $MOVSPEED و دفاع را $STAT_DEFENSE کم می‌کند."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"درخشش صلیب"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"دفاع Mgk. را $STAT_MAGICDEFENSE کم می‌کند."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"نیزهٔ جریان"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"گیجی."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"آکندن"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"توان جادویی را $STAT_MAGICPOWER و دفاع جادویی را $STAT_MAGICDEFENSE بالا می‌برد."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"اختر نو"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"گیجی."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"منشور"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"تا $ABSORB آسیب جذب می‌کند."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"ابر تاریک"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"کوری. دقت ضربه $ACCURACY کم می‌شود."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"هراس"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"هراس. کنترل از دست می‌رود."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"شتاب"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"اجرای مهارت و آماده شدن دوبارهٔ آن را سریع‌تر می‌کند."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"مولتا"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"آتش‌گرفتن. $APPLY_HEALTH آسیب آتش $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"ویرانی"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب سایه $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"آفرینش"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"مقاومت در برابر آسیب مقدس را $STAT_RESISTHOLY کم می‌کند."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"هیلوس"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"$BASEPOWER سلامتی $RATE بازیابی می‌کند"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"محافظ سایه"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"مقاومت در برابر سایه را $STAT_RESISTSHADOW و دفاع جادویی را $STAT_MAGICDEFENSE بالا می‌برد."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"خارهای زمینی"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"$BASEPOWER آسیب طبیعت $RATE می‌رساند. سرعت حرکت را $MOVSPEED کم می‌کند."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"انگشتر مُهر فریب"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"فرزی $STAT_EVASION و احتمال ضربهٔ بحرانی $STAT_CRITRATE بالا می‌رود. توان چالاکی هم $STAT_DEXPOWER بالا می‌رود."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"ضربهٔ نوک‌تیز مرگبار"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"دفاع را $STAT_DEFENSE کم می‌کند. سرعت حرکت را $MOVSPEED کم می‌کند."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"پردهٔ مه"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"نامرئی می‌کند و $BASEPOWER سلامتی $RATE بازیابی می‌کند. حمله اثر را از بین می‌برد."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"روز دستمزد"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"بر اثر دستبرد راهزن گیج شده است. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"تیر زهرآگین"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب طبیعت $RATE. دفاع را $STAT_DEFENSE کم می‌کند."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"تفنگ ساچمه‌ای"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"ناقوس"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"کتاب طلسم"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"بی‌سلاح"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"تیغهٔ بزرگ"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"گرز"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"سلاح دسته‌بلند"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"برکت"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"نفرین"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"آمادگی"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"مهارت بعدی که مشمول اثر باشد، آنی و بدون مصرف مانا، سلامتی یا بنیه اجرا می‌شود. اقلام لازم همچنان مصرف می‌شوند. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"تمرکز درونی"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"حملهٔ بعدی که مشمول اثر باشد، حتماً ضربهٔ بحرانی می‌زند."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"یک گام جلوتر"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"سرعت حرکت را $MOVSPEED و فرزی را $STAT_EVASION بالا می‌برد."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"بازیابی"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"$BASEPOWER سلامتی $RATE بازیابی می‌کند"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"زالوی مکنده"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH آسیب مکش $RATE"}

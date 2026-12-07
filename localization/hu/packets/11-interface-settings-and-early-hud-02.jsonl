@@ -1,0 +1,95 @@
+{"id":["asset","level0",2651,["m_Text"]],"target":"Fel "}
+{"id":["asset","level0",2666,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2669,["m_Text"]],"target":"Oldalazás / célzás módja"}
+{"id":["asset","level0",2679,["m_Text"]],"target":"Látótávolság"}
+{"id":["asset","level0",2681,["m_Text"]],"target":"2.8","retention":"Ponttal írt eredeti induló érték a Text_02 mezőben."}
+{"id":["asset","level0",2684,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2686,["m_Text"]],"target":"Oldalazás elővett fegyverrel"}
+{"id":["asset","level0",2687,["m_Text"]],"target":"Az értékek melletti ikonok elrejtése"}
+{"id":["asset","level0",2693,["m_Text"]],"target":"Leülés"}
+{"id":["asset","level0",2696,["m_Text"]],"target":"PvP-jelzés bekapcsolása, amikor elérhető"}
+{"id":["asset","level0",2700,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2702,["m_Text"]],"target":"PvP-jelzés be- és kikapcsolása"}
+{"id":["asset","level0",2703,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2709,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2726,["m_Text"]],"target":"Játék némítása"}
+{"id":["asset","level0",2738,["m_Text"]],"target":"A jelen lévő játékosok számának elrejtése"}
+{"id":["asset","level0",2739,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2752,["m_Text"]],"target":"Művelet"}
+{"id":["asset","level0",2753,["m_Text"]],"target":"Oldalazás támadó képesség használata közben"}
+{"id":["asset","level0",2761,["m_Text"]],"target":"Hálózati játék beállításai"}
+{"id":["asset","level0",2769,["m_Text"]],"target":"Billentyűkiosztás visszaállítása"}
+{"id":["asset","level0",2773,["m_Text"]],"target":"Hangcsatornák"}
+{"id":["asset","level0",2775,["m_Options","m_Options",0,"m_Text"]],"target":"Bilineáris (sima)"}
+{"id":["asset","level0",2775,["m_Options","m_Options",1,"m_Text"]],"target":"Legközelebbi minta (pixeles)"}
+{"id":["asset","level0",2780,["m_Text"]],"target":"Balra"}
+{"id":["asset","level0",2782,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2788,["m_Text"]],"target":"Kamera X-helyzete"}
+{"id":["asset","level0",2793,["m_Options","m_Options",0,"m_Text"]],"target":"Egér és billentyűzet"}
+{"id":["asset","level0",2793,["m_Options","m_Options",1,"m_Text"]],"target":"Kontroller"}
+{"id":["asset","level0",2795,["m_Text"]],"target":"Játékfelület elrejtése"}
+{"id":["asset","level0",2798,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2802,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2815,["m_Text"]],"target":"Válassz egy lehetőséget"}
+{"id":["asset","level0",2816,["m_Text"]],"target":"Kontrollerkiosztás"}
+{"id":["asset","level0",2829,["m_Options","m_Options",0,"m_Text"]],"target":"Ablakos"}
+{"id":["asset","level0",2829,["m_Options","m_Options",1,"m_Text"]],"target":"Teljes képernyő (keret nélkül)"}
+{"id":["asset","level0",2829,["m_Options","m_Options",2,"m_Text"]],"target":"Teljes képernyő"}
+{"id":["asset","level0",2831,["m_Text"]],"target":"Látómező"}
+{"id":["asset","level0",2835,["m_Text"]],"target":"Lapfüles menü megnyitása"}
+{"id":["asset","level0",2837,["m_Text"]],"target":"NPC-k feje feletti ikonok elrejtése"}
+{"id":["asset","level0",2841,["m_Text"]],"target":"Képernyőrázkódás bekapcsolása"}
+{"id":["asset","level0",2842,["m_Text"]],"target":"Játék"}
+{"id":["asset","level0",2846,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2849,["m_Text"]],"target":"Küldetéskövető elrejtése"}
+{"id":["asset","level0",2851,["m_Text"]],"target":"Billentyűkiosztás visszaállítása"}
+{"id":["asset","level0",2853,["m_Text"]],"target":"Fogyóeszközök gyorshelyei"}
+{"id":["asset","level0",2855,["m_Text"]],"target":"Felszerelésváltás"}
+{"id":["asset","level0",2856,["m_Text"]],"target":"Oldalazás"}
+{"id":["asset","level0",2858,["m_Text"]],"target":"Akadálymentesítési beállítások"}
+{"id":["asset","level0",2862,["m_Text"]],"target":"Képességek fül"}
+{"id":["asset","level0",2864,["m_Text"]],"target":"Kamera igazítása\nCélpont rögzítése (lenyomva)"}
+{"id":["asset","level0",2875,["m_Text"]],"target":"Víz alatti torzítás bekapcsolása"}
+{"id":["asset","level0",2876,["m_Text"]],"target":"Kihívó testrészmozgások kikapcsolása"}
+{"id":["asset","level0",2883,["m_Text"]],"target":"Felület hangereje"}
+{"id":["asset","level0",2889,["m_Text"]],"target":"Fő hangerő"}
+{"id":["asset","level0",2898,["m_Text"]],"target":"Tárgyak fül"}
+{"id":["asset","level0",2902,["m_Text"]],"target":"Kamera Y-tengelyének megfordítása"}
+{"id":["asset","level0",2904,["m_Text"]],"target":"Csevegés megnyitása"}
+{"id":["asset","level0",2908,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2920,["m_Text"]],"target":"Kamera megjelenítési beállításai"}
+{"id":["asset","level0",2923,["m_Text"]],"target":"Lexikon megnyitása"}
+{"id":["asset","level0",2924,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2927,["m_Text"]],"target":"Leülés\nTárgy gyorshelye"}
+{"id":["asset","level0",2929,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2930,["m_Text"]],"target":"[HOST] jelzés megjelenítése a házigazda karakterén"}
+{"id":["asset","level0",2931,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2932,["m_Text"]],"target":"Kamera közelítése\nTárgy gyorshelye"}
+{"id":["asset","level0",2933,["m_Text"]],"target":"Felület"}
+{"id":["asset","level0",2940,["m_Text"]],"target":"Kikapcsolva"}
+{"id":["asset","level0",2942,["m_Text"]],"target":"Feltöltött támadás"}
+{"id":["asset","level0",2947,["m_Text"]],"target":"Élsimítás"}
+{"id":["asset","level0",2948,["m_Text"]],"target":"Saját karakter névcímkéjének megjelenítése"}
+{"id":["asset","level0",2953,["m_Text"]],"target":"Játék hangereje"}
+{"id":["asset","level0",2958,["m_Text"]],"target":"Támadás"}
+{"id":["asset","level0",2963,["m_Text"]],"target":"Betöltés..."}
+{"id":["asset","level0",2969,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2970,["m_Options","m_Options",0,"m_Text"]],"target":"Oldalazógomb nyomva tartása"}
+{"id":["asset","level0",2970,["m_Options","m_Options",1,"m_Text"]],"target":"Oldalazás kapcsológombbal"}
+{"id":["asset","level0",2974,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","level0",2977,["m_Text"]],"target":"Játékosok fül"}
+{"id":["asset","level0",2982,["m_Text"]],"target":"Interakció"}
+{"id":["asset","level0",2984,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2987,["m_Text"]],"target":"Oldalazás"}
+{"id":["asset","level0",2993,["m_Text"]],"target":"A lehetőség"}
+{"id":["asset","level0",2995,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",2997,["m_Text"]],"target":"Visszaállítás"}
+{"id":["asset","level0",2998,["m_Text"]],"target":"Kamera X-tengelyének megfordítása"}
+{"id":["asset","level0",3000,["m_Text"]],"target":"Globális névcímkék megjelenítése <color=cyan>(@XX)</color>"}
+{"id":["asset","level0",3002,["m_Text"]],"target":"Magas"}
+{"id":["asset","level0",3015,["m_Text"]],"target":"Ablakos"}
+{"id":["asset","level0",3020,["m_Text"]],"target":"Jobbra"}
+{"id":["asset","level0",3024,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",3029,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",3034,["m_Text"]],"target":"Billentyűparancs"}
+{"id":["asset","level0",3038,["m_Text"]],"target":"A lehetőség"}

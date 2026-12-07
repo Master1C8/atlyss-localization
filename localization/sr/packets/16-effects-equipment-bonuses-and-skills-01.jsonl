@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Откључава и побољшава пуњене нападе и нападе из скока оружјем које зависи од Спретности.</color>\n\nЗа пуњени напад: $CHARGEATKINPUT.\n\nТакво оружје наноси и <color=yellow>40%</color> више штете."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Откључава пуњене нападе оружјем које зависи од Ума.</color>\n\nЗа пуњени напад: $CHARGEATKINPUT.\n\nТакво оружје наноси и <color=yellow>40%</color> више штете."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Откључава и побољшава пуњене нападе и нападе из скока оружјем које зависи од Снаге.</color>\n\nЗа пуњени напад: $CHARGEATKINPUT.\n\nТакво оружје наноси и <color=yellow>40%</color> више штете."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Погађа блиске мете испред тебе до четири пута, наносећи $DMG штете сваким ударцем. Не може се избећи."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Провоцира околне мете, подиже претњу до максимума и смањује им одбрану."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Испаљује сноп пројектила и двапут наноси \n$DMG штете."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Испаљује усмерени хитац који пролази кроз мете и наноси $DMG штете. Не може се избећи."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Одједном испаљује три ватрена пројектила који наносе $DMG штете од Ватре. Прва два лете напред, а трећи кружи око тебе."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Испаљује више ледених игала, од којих свака наноси $DMG штете од Воде. Изазива магијско стање које успорава мете."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Из тла се подиже низ од девет шиљака. Сваки наноси $DMG штете од Земље. Погодак може изазвати крварење."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Пред тобом се издижу три стуба ледене воде. Сваки наноси $DMG штете од Воде."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Избацује знак магије ветра испред тебе. Снажно одбацује погођене мете и наноси $DMG штете од Природе."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Призива огромну стену која удара о тло и одбацује мете. Наноси $DMG штете од Земље."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Одмах обнавља $DMG здравља теби и оближњим савезницима."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Обнавља ти <color=yellow>50</color> мане по цену здравља."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Одмах ти обнавља сву издржљивост по цену мане."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Уклања снажно одбацивање од напада чији је ниво нижи, исти или највише два нивоа изнад Ратниковог. <color=yellow>Не важи за замке и опасности из окружења.</color>\n\nБлокирање напада троши <color=yellow>50%</color> мање издржљивости.\n\nУз то, при успешном блоку постоји <color=yellow>45%</color> шансе да се издржљивост уопште не потроши."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Ратник креће у налет и задаје снажан ударац оближњим метама. Свака трпи $DMG штете. \n\nДржи $DASHINPUT да напуниш напад, па пусти кад се напуни до краја. <color=yellow>Пуњење није могуће током блокирања, напада или употребе других вештина.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Кад успешно парираш блиски напад, штета се враћа нападачу.\n\nВреме у ком можеш да парираш и затетураност мете после парирања трају <color=yellow>40%</color> дуже."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Наноси $DMG штете оближњим метама, па изазива крварење."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Ратник баца оружје попут бумеранга. Све док се судара с метама, наноси им $DMG штете."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Задаје смртоносан ударац оближњим метама и наноси $DMG штете. Мете које нису елитне и имају <color=yellow>30% здравља или мање</color> одмах гину. \n\nРатник уз то обнавља здравље у износу од <color=yellow>15%</color> нанете штете."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Ратника и оближње савезнике обузима бес, који им <color=lime>привремено повећава све видове моћи.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Наноси $DMG штете оближњим метама и ошамућује их."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Удара о тло и ствара ударни талас који метама наноси $DMG штете."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Удар о тло наноси $DMG штете оближњим метама."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Паладину даје спокој и склад ума, повећавајући магијску моћ и магијску одбрану за <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Под Паладином отвара свети извор који оближњим метама постепено наноси штету, а Паладину и оближњим савезницима постепено обнавља здравље за по $DMG. Ствара велику претњу."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Даје Паладину свети печат. Следећи блиски напад наноси оближњим метама додатних $DMG штете."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Откључава брзу телепортацију. Притисни $DASHINPUT двапут да се телепортујеш."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Убрзава обнављање мане за <color=yellow>36%</color> и повећава највећу количину мане за <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Ствара извор експлозивне тајне магије који захваћеним метама наноси $DMG штете."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Испаљује магијски пројектил који експлодира при удару. Погађа до четири пута и сваки пут наноси велику штету од $DMG."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Призива канџу од тајне магије која двапут сече мете на кратком домету. Сваки рез наноси $DMG штете."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Испаљује кратко пробојно копље од тајне магије које наноси $DMG штете. Спутава оближње мете."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Теби и оближњим савезницима даје мистични благослов."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Око тебе се шири прстен магијске енергије. Наноси $DMG штете, а погођене мете одбацује."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Око тебе ствара магијски штит који упија штету."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Обнавља $DMG здравља теби и оближњим савезницима."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Призива облак магије Сенке који се распрсне и нанесе $DMG штете од Сенке. Погођене мете ослепе и слабије погађају."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Утерује страх оближњим метама које нису елитне, па се накратко разбегну без циља."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Теби и оближњим савезницима даје благослов који убрзава извођење и опоравак вештина."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Неко време призива олују ледених крхотина с неба. Мете у захваћеној области се смрзавају и трпе $DMG штете од Воде."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Призива широки млаз ватрене магије. Мете у захваћеној области трпе $DMG штете од Ватре и потом се запале."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Призива знак из ког се развија вртлог магије Сенке. У захваћеној области погађа до три пута и наноси $DMG штете од Сенке."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Призива борбеног магијског пратиоца који прати Мага и напада исте мете. Магијска штета му је у распону $DMG. <color=yellow>\n\nДок је пратилац призван, највећа количина твоје мане умањена је за цену призивања.</color> Поново употреби вештину да га отпустиш."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Благосиља тебе и оближње савезнике. Добијате 5% више искуства, већу отпорност на Светост и јаче лечење."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Теби и оближњим савезницима даје светлосни штит. Мете које вас погоде трпе његов ударац."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Баца свети зрак који лечи савезнике кроз које прође. Погођеним метама непрекидно наноси по $DMG штете од Светости."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Уклања штетна стања с тебе и оближњих савезника."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Поставља свету бомбу с одбројавањем на околне мете. Наноси им $DMG штете од Светости и смањује отпорност на њу."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Призива свети знак који теби и оближњим савезницима одмах обнавља $DMG здравља, па наставља постепено да вас лечи."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Оживљава све погинуле савезнике у великом подручју око тебе и потпуно им обнавља здравље."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Теби и оближњим савезницима даје заштиту која повећава отпорност на Сенку и магијску одбрану."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Откључава <color=yellow>троструки скок, скок из налета и одскок.</color>\n\nПритисни $DASHINPUT двапут за скок из налета, а задржи за одскок."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Повећава избегавање за <color=yellow>15%</color> и убрзава почетно кретање и налет."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Поставља експлозивну замку која се активира кад јој се мете приближе и наноси $DMG штете."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Око тебе поставља замку која непрекидно наноси по $DMG штете метама у захваћеној области."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Теби и оближњим савезницима даје окрепљујући благослов који повећава спретност."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Убада оближње мете и наноси $DMG штете. Изазива тровање."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Призива маглу која те сакрива и накратко лечи док те други не виде."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Пљачка оближње мете и наноси $DMG штете. Погођена створења се ошамуте и испуштају новац. Створења која су већ опљачкана не испуштају новац поново."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Испаљује пројектил премазан отровом који наноси $DMG штете. Изазива тровање."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Испаљује пројектил увис. Крхотине се сруче на подручје испод њега. \n\nМетама у тој области непрекидно наносе по $DMG штете."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Даје благослов „Тренутна примена“. Следећу вештину на коју благослов делује изводиш тренутно, без трошења мане, здравља или издржљивости. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Даје ти благослов који обезбеђује 100% шансе за критичан ударац при следећем нападу."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Даје благослов који убрзава кретање и повећава избегавање."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Враћа те у Светилиште и оставља портал до места с ког је чаролија бачена. <color=lime>Повратак можеш да употребиш само изван Светилишта.</color>\n\nЗа Повратак притисни $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Даје стање лечења које постепено обнавља здравље."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Оживљава палог савезника."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Баца камен који наноси $DMG штете и ствара велику претњу."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Испаљује пројектил који на погођеној мети призива језиве пијавице. Оне те лече док наносе штету."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Даје благослов који ти даје имунитет на одбацивање и аутоматски парира само надолазеће нападе који се могу парирати."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Окретност"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Повећава избегавање за $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Утврђење"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Повећава одбрану за $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Обнављање"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Обнавља $BASEPOWER здравља $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Мудрост"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Повећава магијску одбрану за $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Урок"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Смањује све видове моћи за $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Горење"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH штете од Ватре $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Хладноћа"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Успорава кретање за $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Кртост"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Смањује одбрану за $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Посекотина"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER штете од крварења $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Отров"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH штете од Природе $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Физичко"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Магијско"}

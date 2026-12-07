@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Enchanteresse)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Portail du monde"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Largeur"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Nom de l’espèce"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Nettoyage"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Quantité"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Acheter l’objet"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"TOUCHE"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Ping","retention":"Common French game-network latency label."}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Teinte"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Sélectionner une personne"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Texture du corps"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Participants"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Page ( 1 / 1 )","retention":"French page label and stock list page sample."}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"0 personne dans le salon"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Cooldown sample on this slot."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Choix de quête"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Esprit"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Fichier de sauvegarde"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 couronnes"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Rareté]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Nom Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Récompenses :"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Teinte (divers)"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Teinte"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 XP"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Largeur de la tête"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Torse"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Stock currency counter sample."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Puissance d’attaque"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Quantité"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Saturation","retention":"French color adjustment label."}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Crit. mag. %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Corps"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Bras"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Diviser"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"En attente du groupe"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Appliquer une pierre de puissance (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Teinte (divers)"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Largeur"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Saisis un message serveur…"}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Cooldown counter sample in this field."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Teinte"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Esquive"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Tu as perdu la vie."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Everlost","retention":"Proper name of the deep forest area."}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 personnes"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Royaume du salon"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Enchantement actuel : ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Dualos","retention":"Glossary realm name in this control."}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Page ( 0 / 0 )","retention":"French page label and stock slot page sample."}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Résist. nature"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Stockage d’objets"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Utiliser la larme (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Points à dépenser"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Cooldown counter sample in the next field."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Attribute point counter sample."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Les interactions en ligne peuvent varier d’un salon public à l’autre.\n\nSi tu héberges un salon, tu peux expulser ou bannir des personnes au besoin. Ouvre la Console de l’hôte dans le menu Échap, puis sélectionne un client dans la liste. Les boutons d’expulsion et de bannissement se trouvent sous la liste. Les ID de connexion apparaissent à côté des noms de personnage dans cette console.\n\nTu peux aussi mettre d’autres personnes en sourdine. En jeu, ouvre l’onglet Participants avec [O] (touche par défaut), sélectionne la personne souhaitée dans la liste, puis appuie sur le bouton de mise en sourdine.\n\nAmuse-toi bien !"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Portail du monde"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Teinte (divers)"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Attributs"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Appearance stone counter sample."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Original cooldown counter value."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Noth","retention":"Glossary realm name in this label."}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Appliquer une pierre d’agilité (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Nom de la boutique"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Le Solitaire)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Vente de teintures)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Supprimer le personnage"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Info","retention":"French short information label for this field."}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Pseudo"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Quantité"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Équipement de départ"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Fichier de sauvegarde"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Clavier et souris"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 couronnes"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Contraste (divers)"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Récompenses :"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Compétence active"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Teinte"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Condition d’utilisation du consommable"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Contraste"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Saisis le mot de passe…"}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Texte de la boîte de dialogue"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Ping","retention":"Conventional French latency label in this lobby column."}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Page ( 1 / 1 )","retention":"French page label with unchanged pagination sample in this list."}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Saturation","retention":"French wording for this color adjustment."}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Force"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"0 personne dans le salon"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Libérer l’âme"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Crit. mag. %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Options","retention":"French header in this panel."}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Rejoindre"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Nom de l’espèce"}

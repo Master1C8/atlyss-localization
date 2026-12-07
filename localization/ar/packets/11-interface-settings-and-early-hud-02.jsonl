@@ -1,0 +1,95 @@
+{"id":["asset","level0",2651,["m_Text"]],"target":"أعلى "}
+{"id":["asset","level0",2666,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2669,["m_Text"]],"target":"وضع التحرك الجانبي / التصويب"}
+{"id":["asset","level0",2679,["m_Text"]],"target":"مسافة الرسم"}
+{"id":["asset","level0",2681,["m_Text"]],"target":"2.8","retention":"Serialized numeric value on the settings control, kept in the stock decimal notation."}
+{"id":["asset","level0",2684,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2686,["m_Text"]],"target":"التحرّك جانبيا أثناء حمل السلاح"}
+{"id":["asset","level0",2687,["m_Text"]],"target":"إخفاء أيقونات الأرقام"}
+{"id":["asset","level0",2693,["m_Text"]],"target":"جلوس"}
+{"id":["asset","level0",2696,["m_Text"]],"target":"تفعيل حالة مواجهة اللاعبين عند إتاحتها"}
+{"id":["asset","level0",2700,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2702,["m_Text"]],"target":"تبديل حالة مواجهة اللاعبين"}
+{"id":["asset","level0",2703,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2709,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2726,["m_Text"]],"target":"كتم صوت التطبيق"}
+{"id":["asset","level0",2738,["m_Text"]],"target":"إخفاء عدّاد اللاعبين في النسخة الحالية من المنطقة"}
+{"id":["asset","level0",2739,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2752,["m_Text"]],"target":"الإجراء"}
+{"id":["asset","level0",2753,["m_Text"]],"target":"التحرّك جانبيا عند إلقاء المهارات الهجومية"}
+{"id":["asset","level0",2761,["m_Text"]],"target":"إعدادات اللعب عبر الشبكة"}
+{"id":["asset","level0",2769,["m_Text"]],"target":"إعادة ضبط تعيين المفاتيح"}
+{"id":["asset","level0",2773,["m_Text"]],"target":"قنوات الصوت"}
+{"id":["asset","level0",2775,["m_Options","m_Options",0,"m_Text"]],"target":"ترشيح ثنائي الخطية (ناعم)"}
+{"id":["asset","level0",2775,["m_Options","m_Options",1,"m_Text"]],"target":"أقرب عيّنة (حادّ البكسلات)"}
+{"id":["asset","level0",2780,["m_Text"]],"target":"يسار"}
+{"id":["asset","level0",2782,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2788,["m_Text"]],"target":"موضع الكاميرا على محور X"}
+{"id":["asset","level0",2793,["m_Options","m_Options",0,"m_Text"]],"target":"الفأرة ولوحة المفاتيح"}
+{"id":["asset","level0",2793,["m_Options","m_Options",1,"m_Text"]],"target":"وحدة تحكّم"}
+{"id":["asset","level0",2795,["m_Text"]],"target":"إخفاء واجهة اللعب"}
+{"id":["asset","level0",2798,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2802,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2815,["m_Text"]],"target":"اختيار خيار"}
+{"id":["asset","level0",2816,["m_Text"]],"target":"توزيع أزرار وحدة التحكّم"}
+{"id":["asset","level0",2829,["m_Options","m_Options",0,"m_Text"]],"target":"نافذة"}
+{"id":["asset","level0",2829,["m_Options","m_Options",1,"m_Text"]],"target":"ملء الشاشة (بلا حدود)"}
+{"id":["asset","level0",2829,["m_Options","m_Options",2,"m_Text"]],"target":"ملء الشاشة"}
+{"id":["asset","level0",2831,["m_Text"]],"target":"مجال الرؤية"}
+{"id":["asset","level0",2835,["m_Text"]],"target":"فتح قائمة التبويبات"}
+{"id":["asset","level0",2837,["m_Text"]],"target":"إخفاء الأيقونات فوق رؤوس الشخصيات غير القابلة للعب"}
+{"id":["asset","level0",2841,["m_Text"]],"target":"تفعيل اهتزاز الشاشة"}
+{"id":["asset","level0",2842,["m_Text"]],"target":"اللعب"}
+{"id":["asset","level0",2846,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2849,["m_Text"]],"target":"إخفاء متتبّع المهام"}
+{"id":["asset","level0",2851,["m_Text"]],"target":"إعادة ضبط تعيين المفاتيح"}
+{"id":["asset","level0",2853,["m_Text"]],"target":"خانات المستهلكات السريعة"}
+{"id":["asset","level0",2855,["m_Text"]],"target":"تبديل التجهيز"}
+{"id":["asset","level0",2856,["m_Text"]],"target":"التحرّك جانبيا"}
+{"id":["asset","level0",2858,["m_Text"]],"target":"إعدادات تسهيل الاستخدام"}
+{"id":["asset","level0",2862,["m_Text"]],"target":"تبويب المهارات"}
+{"id":["asset","level0",2864,["m_Text"]],"target":"إعادة ضبط موضع الكاميرا\nتثبيت التصويب (ضغطة)"}
+{"id":["asset","level0",2875,["m_Text"]],"target":"تفعيل مؤثّر تشوّه الصورة تحت الماء"}
+{"id":["asset","level0",2876,["m_Text"]],"target":"تعطيل حركة العظام الإيحائية"}
+{"id":["asset","level0",2883,["m_Text"]],"target":"مستوى صوت الواجهة"}
+{"id":["asset","level0",2889,["m_Text"]],"target":"مستوى الصوت العام"}
+{"id":["asset","level0",2898,["m_Text"]],"target":"تبويب الأغراض"}
+{"id":["asset","level0",2902,["m_Text"]],"target":"عكس المحور الرأسي للكاميرا"}
+{"id":["asset","level0",2904,["m_Text"]],"target":"فتح الدردشة"}
+{"id":["asset","level0",2908,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2920,["m_Text"]],"target":"إعدادات عرض الكاميرا"}
+{"id":["asset","level0",2923,["m_Text"]],"target":"فتح المعجم"}
+{"id":["asset","level0",2924,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2927,["m_Text"]],"target":"جلوس\nخانة أغراض سريعة"}
+{"id":["asset","level0",2929,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2930,["m_Text"]],"target":"عرض وسم [HOST] على شخصية المضيف"}
+{"id":["asset","level0",2931,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2932,["m_Text"]],"target":"تقريب الكاميرا\nخانة أغراض سريعة"}
+{"id":["asset","level0",2933,["m_Text"]],"target":"الواجهة"}
+{"id":["asset","level0",2940,["m_Text"]],"target":"معطّل"}
+{"id":["asset","level0",2942,["m_Text"]],"target":"هجوم مشحون"}
+{"id":["asset","level0",2947,["m_Text"]],"target":"تنعيم الحواف"}
+{"id":["asset","level0",2948,["m_Text"]],"target":"عرض لافتة اسم شخصيتك"}
+{"id":["asset","level0",2953,["m_Text"]],"target":"مستوى صوت اللعبة"}
+{"id":["asset","level0",2958,["m_Text"]],"target":"هجوم"}
+{"id":["asset","level0",2963,["m_Text"]],"target":"جارٍ التحميل..."}
+{"id":["asset","level0",2969,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2970,["m_Options","m_Options",0,"m_Text"]],"target":"الضغط المطوّل على مفتاح التحرك جانبيا"}
+{"id":["asset","level0",2970,["m_Options","m_Options",1,"m_Text"]],"target":"ضغطة للتبديل إلى التحرّك الجانبي"}
+{"id":["asset","level0",2974,["m_Text"]],"target":"إعادة ضبط"}
+{"id":["asset","level0",2977,["m_Text"]],"target":"تبويب اللاعبين"}
+{"id":["asset","level0",2982,["m_Text"]],"target":"تفاعل"}
+{"id":["asset","level0",2984,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2987,["m_Text"]],"target":"تحرّك جانبي"}
+{"id":["asset","level0",2993,["m_Text"]],"target":"الخيار أ"}
+{"id":["asset","level0",2995,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",2997,["m_Text"]],"target":"إعادة ضبط"}
+{"id":["asset","level0",2998,["m_Text"]],"target":"عكس المحور الأفقي للكاميرا"}
+{"id":["asset","level0",3000,["m_Text"]],"target":"عرض وسوم الأسماء العامة <color=cyan>(@XX)</color>"}
+{"id":["asset","level0",3002,["m_Text"]],"target":"عالية"}
+{"id":["asset","level0",3015,["m_Text"]],"target":"نافذة"}
+{"id":["asset","level0",3020,["m_Text"]],"target":"يمين"}
+{"id":["asset","level0",3024,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",3029,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",3034,["m_Text"]],"target":"اختصار مفتاح"}
+{"id":["asset","level0",3038,["m_Text"]],"target":"الخيار أ"}

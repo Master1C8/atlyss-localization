@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Мрежа није покренута"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Empty network information placeholder in the player list."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Empty player-list status placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Empty connection details placeholder."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} особа у соби"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Укључен звук за: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Искључен звук за: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Дружину води неко други"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Особа није пронађена"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Особа је већ у дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Ниси у дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Ниси у дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Дружину води неко други"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Изабери особу"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Особа није пронађена"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Та особа није у твојој дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Ниси у дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Сачекај пре поновне телепортације."}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Освежи списак"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Искључи / укључи звук за особу"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Позови у дружину"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Предај вођство"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Телепортуј се до вође"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Напусти дружину"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Домаћин собе"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Пинг: {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Player-generated room name plus the established PvE mode abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Player-generated room name plus the established PvP mode abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Дружење)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Player-generated room name plus the established RP mode abbreviation."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Ниси у дружини"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Сачекај пре поновне телепортације."}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Тренутно си у тамници"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Вођа дружине није пронађен"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"Ти водиш дружину"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Већ си у истој инстанци мапе као вођа дружине"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Вођа се још учитава"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Потребно је завршити уводни задатак"}

@@ -1,0 +1,95 @@
+{"id":["display-overlay","unassigned-class-name","level0",2251,["_emptyClassName"]],"target":"Neuling"}
+{"id":["display-overlay","equipment-slot-name","level1",17588,["_equipSlot_tag"]],"target":"Beinkleid"}
+{"id":["display-overlay","equipment-slot-name","level1",19033,["_equipSlot_tag"]],"target":"Helm","retention":"'Helm' is also the German UI label or stock identifier for _equipSlot_tag at level1:19033."}
+{"id":["display-overlay","equipment-slot-name","level1",19574,["_equipSlot_tag"]],"target":"Brustschutz"}
+{"id":["display-overlay","equipment-slot-name","level1",21008,["_equipSlot_tag"]],"target":"Umhang"}
+{"id":["display-overlay","class-name","resources.assets",88729,["_className"]],"target":"Krieger"}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",0,"_classTierName"]],"target":"Berserker","retention":"'Berserker' is also the German UI label or stock identifier for  at resources.assets:88729."}
+{"id":["display-overlay","class-tier-name","resources.assets",88729,["_playerClassTiers",1,"_classTierName"]],"target":"Paladin","retention":"'Paladin' is also the German UI label or stock identifier for  at resources.assets:88729."}
+{"id":["display-overlay","class-name","resources.assets",88730,["_className"]],"target":"Mystiker"}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",0,"_classTierName"]],"target":"Magus","retention":"'Magus' is also the German UI label or stock identifier for  at resources.assets:88730."}
+{"id":["display-overlay","class-tier-name","resources.assets",88730,["_playerClassTiers",1,"_classTierName"]],"target":"Bischof"}
+{"id":["display-overlay","class-name","resources.assets",88731,["_className"]],"target":"Bandit","retention":"'Bandit' is also the German UI label or stock identifier for  at resources.assets:88731."}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",0,"_classTierName"]],"target":"Schurke"}
+{"id":["display-overlay","class-tier-name","resources.assets",88731,["_playerClassTiers",1,"_classTierName"]],"target":"Ingenieur"}
+{"id":["display-overlay","element-name","resources.assets",88732,["_elementName"]],"target":"Feuer"}
+{"id":["display-overlay","element-name","resources.assets",88733,["_elementName"]],"target":"Wasser"}
+{"id":["display-overlay","element-name","resources.assets",88734,["_elementName"]],"target":"Natur"}
+{"id":["display-overlay","element-name","resources.assets",88735,["_elementName"]],"target":"Erde"}
+{"id":["display-overlay","element-name","resources.assets",88736,["_elementName"]],"target":"Heilig"}
+{"id":["display-overlay","creep-name","resources.assets",89274,["_creepName"]],"target":"Lord Zuulneruda","retention":"'Lord Zuulneruda' is also the German UI label or stock identifier for _creepName at resources.assets:89274."}
+{"id":["display-overlay","creep-name","resources.assets",89275,["_creepName"]],"target":"Lord Kaluuz","retention":"'Lord Kaluuz' is also the German UI label or stock identifier for _creepName at resources.assets:89275."}
+{"id":["display-overlay","creep-name","resources.assets",89276,["_creepName"]],"target":"Koloss"}
+{"id":["display-overlay","creep-name","resources.assets",89277,["_creepName"]],"target":"Valdur","retention":"'Valdur' is also the German UI label or stock identifier for _creepName at resources.assets:89277."}
+{"id":["display-overlay","creep-name","resources.assets",89279,["_creepName"]],"target":"Galius","retention":"'Galius' is also the German UI label or stock identifier for _creepName at resources.assets:89279."}
+{"id":["display-overlay","creep-name","resources.assets",89280,["_creepName"]],"target":"Schleimdiva"}
+{"id":["display-overlay","creep-name","resources.assets",89281,["_creepName"]],"target":"Agnis","retention":"'Agnis' is also the German UI label or stock identifier for _creepName at resources.assets:89281."}
+{"id":["display-overlay","creep-name","resources.assets",89282,["_creepName"]],"target":"Alshar","retention":"'Alshar' is also the German UI label or stock identifier for _creepName at resources.assets:89282."}
+{"id":["display-overlay","creep-name","resources.assets",89283,["_creepName"]],"target":"Stezza","retention":"'Stezza' is also the German UI label or stock identifier for _creepName at resources.assets:89283."}
+{"id":["display-overlay","creep-name","resources.assets",89284,["_creepName"]],"target":"Karbunkel"}
+{"id":["display-overlay","creep-name","resources.assets",89285,["_creepName"]],"target":"Nagrath","retention":"'Nagrath' is also the German UI label or stock identifier for _creepName at resources.assets:89285."}
+{"id":["display-overlay","creep-name","resources.assets",89286,["_creepName"]],"target":"Sirius","retention":"'Sirius' is also the German UI label or stock identifier for _creepName at resources.assets:89286."}
+{"id":["display-overlay","creep-name","resources.assets",89287,["_creepName"]],"target":"Todesritter"}
+{"id":["display-overlay","creep-name","resources.assets",89288,["_creepName"]],"target":"Pilzwesen"}
+{"id":["display-overlay","creep-name","resources.assets",89289,["_creepName"]],"target":"Poltergeist","retention":"'Poltergeist' is also the German UI label or stock identifier for _creepName at resources.assets:89289."}
+{"id":["display-overlay","creep-name","resources.assets",89290,["_creepName"]],"target":"Minigeist"}
+{"id":["display-overlay","creep-name","resources.assets",89291,["_creepName"]],"target":"Geist","retention":"'Geist' is also the German UI label or stock identifier for _creepName at resources.assets:89291."}
+{"id":["display-overlay","creep-name","resources.assets",89292,["_creepName"]],"target":"Golem","retention":"'Golem' is also the German UI label or stock identifier for _creepName at resources.assets:89292."}
+{"id":["display-overlay","creep-name","resources.assets",89293,["_creepName"]],"target":"Monolith","retention":"'Monolith' is also the German UI label or stock identifier for _creepName at resources.assets:89293."}
+{"id":["display-overlay","creep-name","resources.assets",89294,["_creepName"]],"target":"Halbgolem"}
+{"id":["display-overlay","creep-name","resources.assets",89295,["_creepName"]],"target":"Klamkull","retention":"'Klamkull' is also the German UI label or stock identifier for _creepName at resources.assets:89295."}
+{"id":["display-overlay","creep-name","resources.assets",89296,["_creepName"]],"target":"Mandragora","retention":"'Mandragora' is also the German UI label or stock identifier for _creepName at resources.assets:89296."}
+{"id":["display-overlay","creep-name","resources.assets",89297,["_creepName"]],"target":"Sündenwurzel"}
+{"id":["display-overlay","creep-name","resources.assets",89298,["_creepName"]],"target":"Rokkamek","retention":"'Rokkamek' is also the German UI label or stock identifier for _creepName at resources.assets:89298."}
+{"id":["display-overlay","creep-name","resources.assets",89299,["_creepName"]],"target":"Mechkeiler"}
+{"id":["display-overlay","creep-name","resources.assets",89300,["_creepName"]],"target":"Knallkeiler"}
+{"id":["display-overlay","creep-name","resources.assets",89301,["_creepName"]],"target":"Wutkeiler"}
+{"id":["display-overlay","creep-name","resources.assets",89302,["_creepName"]],"target":"Kruole","retention":"'Kruole' is also the German UI label or stock identifier for _creepName at resources.assets:89302."}
+{"id":["display-overlay","creep-name","resources.assets",89303,["_creepName"]],"target":"Kriegskeiler"}
+{"id":["display-overlay","creep-name","resources.assets",89304,["_creepName"]],"target":"Zauberkeiler"}
+{"id":["display-overlay","creep-name","resources.assets",89305,["_creepName"]],"target":"Gahool","retention":"'Gahool' is also the German UI label or stock identifier for _creepName at resources.assets:89305."}
+{"id":["display-overlay","creep-name","resources.assets",89306,["_creepName"]],"target":"Blauer Minipilz"}
+{"id":["display-overlay","creep-name","resources.assets",89307,["_creepName"]],"target":"Roter Minipilz"}
+{"id":["display-overlay","creep-name","resources.assets",89308,["_creepName"]],"target":"Wasserriesenpilz"}
+{"id":["display-overlay","creep-name","resources.assets",89309,["_creepName"]],"target":"Sturmriesenpilz"}
+{"id":["display-overlay","creep-name","resources.assets",89310,["_creepName"]],"target":"Minigolem"}
+{"id":["display-overlay","creep-name","resources.assets",89311,["_creepName"]],"target":"Maul"}
+{"id":["display-overlay","creep-name","resources.assets",89312,["_creepName"]],"target":"Feueratem"}
+{"id":["display-overlay","creep-name","resources.assets",89313,["_creepName"]],"target":"Schlund"}
+{"id":["display-overlay","creep-name","resources.assets",89314,["_creepName"]],"target":"Schleim"}
+{"id":["display-overlay","creep-name","resources.assets",89315,["_creepName"]],"target":"Höllenschlamm"}
+{"id":["display-overlay","creep-name","resources.assets",89316,["_creepName"]],"target":"Teerbrut"}
+{"id":["display-overlay","creep-name","resources.assets",89317,["_creepName"]],"target":"Dicker Brocken"}
+{"id":["display-overlay","creep-name","resources.assets",89318,["_creepName"]],"target":"Schleimling"}
+{"id":["display-overlay","creep-name","resources.assets",89319,["_creepName"]],"target":"Totengallert"}
+{"id":["display-overlay","creep-name","resources.assets",89320,["_creepName"]],"target":"Dolkin","retention":"'Dolkin' is also the German UI label or stock identifier for _creepName at resources.assets:89320."}
+{"id":["display-overlay","creep-name","resources.assets",89321,["_creepName"]],"target":"Siechholz"}
+{"id":["display-overlay","creep-name","resources.assets",89322,["_creepName"]],"target":"Borkenriese"}
+{"id":["display-overlay","creep-name","resources.assets",89323,["_creepName"]],"target":"Faulholz"}
+{"id":["display-overlay","creep-name","resources.assets",89324,["_creepName"]],"target":"Übungspuppe für Neulinge"}
+{"id":["display-overlay","creep-name","resources.assets",89325,["_creepName"]],"target":"Klassen-Übungspuppe"}
+{"id":["display-overlay","creep-name","resources.assets",89326,["_creepName"]],"target":"Elite-Übungspuppe"}
+{"id":["display-overlay","creep-name","resources.assets",89327,["_creepName"]],"target":"Vout","retention":"'Vout' is also the German UI label or stock identifier for _creepName at resources.assets:89327."}
+{"id":["display-overlay","creep-name","resources.assets",89328,["_creepName"]],"target":"Vultia","retention":"'Vultia' is also the German UI label or stock identifier for _creepName at resources.assets:89328."}
+{"id":["display-overlay","creep-name","resources.assets",89329,["_creepName"]],"target":"Kleines Irrlicht"}
+{"id":["display-overlay","creep-name","resources.assets",89330,["_creepName"]],"target":"Miasma","retention":"'Miasma' is also the German UI label or stock identifier for _creepName at resources.assets:89330."}
+{"id":["display-overlay","creep-name","resources.assets",89331,["_creepName"]],"target":"Großes Irrlicht"}
+{"id":["display-overlay","creep-name","resources.assets",89332,["_creepName"]],"target":"Nograd","retention":"'Nograd' is also the German UI label or stock identifier for _creepName at resources.assets:89332."}
+{"id":["display-overlay","creep-name","resources.assets",89333,["_creepName"]],"target":"Toxin","retention":"'Toxin' is also the German UI label or stock identifier for _creepName at resources.assets:89333."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89339,["_nameTag"]],"target":"Ammagon","retention":"'Ammagon' is also the German UI label or stock identifier for  at resources.assets:89339."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89354,["_nameTag"]],"target":"Angela","retention":"'Angela' is also the German UI label or stock identifier for  at resources.assets:89354."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89355,["_nameTag"]],"target":"Trip","retention":"'Trip' is also the German UI label or stock identifier for  at resources.assets:89355."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89369,["_nameTag"]],"target":"Enok","retention":"'Enok' is also the German UI label or stock identifier for  at resources.assets:89369."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89370,["_nameTag"]],"target":"Nesh","retention":"'Nesh' is also the German UI label or stock identifier for  at resources.assets:89370."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89371,["_nameTag"]],"target":"Tesh","retention":"'Tesh' is also the German UI label or stock identifier for  at resources.assets:89371."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89374,["_nameTag"]],"target":"Cotoo","retention":"'Cotoo' is also the German UI label or stock identifier for  at resources.assets:89374."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89375,["_nameTag"]],"target":"Rikko","retention":"'Rikko' is also the German UI label or stock identifier for  at resources.assets:89375."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89378,["_nameTag"]],"target":"Wahnsinnige Statue"}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89383,["_nameTag"]],"target":"Ruka","retention":"'Ruka' is also the German UI label or stock identifier for  at resources.assets:89383."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89408,["_nameTag"]],"target":"Sally","retention":"'Sally' is also the German UI label or stock identifier for  at resources.assets:89408."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89411,["_nameTag"]],"target":"Craig","retention":"'Craig' is also the German UI label or stock identifier for  at resources.assets:89411."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89413,["_nameTag"]],"target":"Frankie","retention":"'Frankie' is also the German UI label or stock identifier for  at resources.assets:89413."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89415,["_nameTag"]],"target":"Skrit","retention":"'Skrit' is also the German UI label or stock identifier for  at resources.assets:89415."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89420,["_nameTag"]],"target":"Spike","retention":"'Spike' is also the German UI label or stock identifier for  at resources.assets:89420."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89421,["_nameTag"]],"target":"Torta","retention":"'Torta' is also the German UI label or stock identifier for  at resources.assets:89421."}
+{"id":["display-overlay","dialogue-speaker-name","resources.assets",89423,["_nameTag"]],"target":"Spiegel der Illusion"}

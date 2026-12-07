@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Pewarna Ini Sudah Dipakai"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Hanya bisa dipakai di Zona Aman"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Kelas yang Diperlukan - "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Sudah Memiliki Subkelas"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Tidak Bisa Dipakai - Level Terlalu Rendah"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Tidak Bisa Dipakai - Kelas Tidak Sesuai"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Sibuk"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Perlu titik sumber daya untuk "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" agar alat ini bisa dipakai"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Terendam"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Perlu Lv-{0} {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Titik Sumber Daya Kosong"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Belum Siap"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Keahlian Sudah Dipelajari"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Keahlian Sudah Dipelajari"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Kesehatan Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Mana Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Stamina Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Kesehatan dan Mana Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Level Sudah Maksimal"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Efek yang Lebih Kuat Aktif"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Belum Ada Poin Keahlian yang Dipakai"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Belum Ada Poin Atribut yang Dipakai"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Berhenti menjadi host "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"Koneksi terputus."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" berhasil dibuka!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Kanal Obrolan #Umum dinonaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Kanal Obrolan #Umum diaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Kanal Obrolan #Regu dinonaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Kanal Obrolan #Regu diaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Kanal Obrolan #Zona dinonaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Kanal Obrolan #Zona diaktifkan.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Selamat datang di ATLYSS (versi: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Obrolan umum dinonaktifkan."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Obrolan regu dinonaktifkan."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Obrolan zona dinonaktifkan."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Masukkan teks... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Obrolan #Umum... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Obrolan #Regu... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Obrolan #Zona... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"Koneksi ID {0} diputus - kunci versi tidak dikirim."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"Koneksi ID {0} diputus - akses diblokir."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"Koneksi ID {0} diputus - kata sandi salah."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' bukan perintah yang valid."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Argumen tidak valid."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Perintah: \n/shutdown - menghentikan server. Tambahkan angka untuk memulai hitung mundur. (mis. /shutdown 5)\n/cancelsd - membatalkan hitung mundur penghentian server yang sedang berjalan. Hitung mundur harus aktif.\n/starthost - memulai server. Instans server harus dalam keadaan berhenti.\n/kick - mengeluarkan klien _gamepadIsDetected. Masukkan nomor ID koneksi. (mis. /kick 2)\n/ban - seperti kick, tetapi juga memblokir alamat klien agar tidak bisa terhubung kembali. (mis. /ban 2)\n/clearbanlist - mengosongkan daftar blokir yang tersimpan di profil pengaturan host.\n/clients - menampilkan semua klien _gamepadIsDetected ke server beserta ID koneksinya.\n/maplist - menampilkan semua instans peta yang dimuat di server.\n/clear - mengosongkan log konsol."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Server sedang dalam proses penghentian."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Server sedang tidak dalam proses penghentian."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Server sudah berjalan."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Tidak ada klien _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Host tidak bisa dikeluarkan!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"connectionID {0} tidak ditemukan."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Tidak ada klien _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Host tidak bisa diblokir!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"connectionID {0} tidak ditemukan."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Daftar blokir klien kosong."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Tidak ada klien _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Ditemukan {0} klien _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Tidak ada instans peta yang dimuat."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Ditemukan {0} instans peta."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Daftar blokir dikosongkan."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"connectionID {0} diblokir."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"connectionID {0} dikeluarkan."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Pola: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"Menghubungkan"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"Stock connection ID label and caller-provided peer fields."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Host tidak bisa dikeluarkan!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Host tidak bisa diblokir!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Kata sandi: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Tanpa kata sandi"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Lobi Teman (Hanya Undangan)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Lobi Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Port: {0} (TCP)","retention":"Standard TCP port label and protocol indicator."}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"Koneksi: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Lobi Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") siap..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Ketik '/help' untuk melihat daftar perintah konsol."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Tanda '<' dan '>' tidak boleh dipakai dalam pesan server."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Lobi Tanpa Nama"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Pemain: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Ping: {0}ms","retention":"Standard ping format in milliseconds."}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Lobi disembunyikan. Memperbarui pencarian..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Cache lobi tersembunyi dikosongkan..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Lobi Tersembunyi: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam belum siap."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Buat Lobi"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Lobi publik ditampilkan agar siapa saja bisa bergabung."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"Lobi teman bisa diakses lewat undangan atau daftar teman Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"Lobi privat hanya bisa diakses dengan undangan dari host."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam belum siap."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Mencari..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Masukkan kata sandi"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Lobi Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"Perlu Kata Sandi"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Gabung (Teman)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Versi Berbeda"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Tidak Valid"}

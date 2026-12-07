@@ -1,0 +1,104 @@
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Het portaal straalt een duistere kracht uit! Zo'n portaal heb je nog nooit gezien."}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Wat is je bestemming?"}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Wat is je bestemming?"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Annuleren"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Gegroet, verdwaalde ziel."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Er valt nog veel te ontdekken in deze wereld, maar voorlopig kun je er niet bij."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Breng me een ervaringsbon zolang de wachters onvindbaar zijn. Ik zal je belonen."}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Heb je een ervaringsbon? Daarmee kan ik een nieuw pad voor je openen..."}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Vaarwel."}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepResponses", 0]], "target": "Moge de Hemelwalvis je geluk brengen..."}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepRejections", 0]], "target": "Ik kan dit aanbod niet aannemen."}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Zoo...! Wat hebben we hier nou...?!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Nieuw hier, uit een verre wereld?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "...Is dat zo! Daar graaf ik graag wat dieper in!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Ik ben Ruka, dé expert in mijnbouw!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "Net als jij kom ik uit een ander land, VER hiervandaan. Maar! Ik weet hier intussen de weg en laat graag zien wat ik kan!"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "Denk je dat je dat erts wel de baas bent, maat?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot ziens."}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 1, "_selectionCaption"]], "target": "Maakopdrachten?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 2, "_selectionCaption"]], "target": "Verkoop je iets?"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 3, "_selectionCaption"]], "target": "Hoe win ik erts?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Hoi! Kan ik iets voor je doen?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Leuk je te zien! Hulp nodig?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Het is altijd een mooie dag om erts te winnen!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "Hé, hé! Tijd om iets te maken?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot ziens."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Hoe win ik erts?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Maakopdrachten?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "Laten we ruilen!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "Goed, hier is het lijstje!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Laten we ruilen!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "Nouuu, zulke goedkope pikhouwelen vind je nergens anders!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "Als jij de staven hebt, kunnen we uitrusting maken!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "Oeh, ik wil wel ruilen!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot ziens."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Maakopdrachten?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "Ah! Het is eigenlijk hartstikke makkelijk!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "Eerst heb je een pikhouweel nodig. Koop er eentje bij mij-- ik geef je extra korting!!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "Zodra je er een hebt, moet je een ertsader zoeken! Die herken je aan het felle geglinster."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "Loop op die ertsader af en gebruik je pikhouweel! Dan begin je te hakken. Onthoud dat je het pikhouweel verbruikt!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "Let ook op het niveau van de ertsader! Hoe hoger je mijnbouwniveau boven dat van de ertsader ligt, hoe minder ervaring je krijgt."}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "Je blijft hakken tot de ader helemaal leeg is. Geen zorgen, na een tijdje zit er weer erts in!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "...En dat is zowat alles! Interessant? Saai? Ik vind het hartstikke leuk!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogInput"]], "target": "Nog iets, maat?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later!"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 1, "_selectionCaption"]], "target": "Maakopdrachten?"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 2, "_selectionCaption"]], "target": "Laten we ruilen!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 0]], "target": "Mooi! Bedankt, maat!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 1]], "target": "Geen slechte ruil. Ik neem het aan!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 2]], "target": "Heel, heel erg bedankt!"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepRejections", 0]], "target": "Nee hoor, dat hoef ik niet."}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 0]], "target": "Dat gaan we maken!"}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 1]], "target": "Dat lukt je wel!"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 0]], "target": "Komt voor elkaar!"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 1]], "target": "Oké! Helemaal mooi!"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Hé, fijn je te zien..."}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Wil je ruilen? (Ik hoop dat je iets eetbaars hebt, ik verga van de honger...)"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "Een andere keer."}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 1, "_selectionCaption"]], "target": "Heb je opdrachten?"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 2, "_selectionCaption"]], "target": "Goed, laten we ruilen."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Hé, fijn je te zien. Wil je ruilen?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Heb je opdrachten?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Laten we ruilen!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "Goed, wat staat er op het menu?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Heb je opdrachten?"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "Ik heb misschien wel iets in gedachten."}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later!"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Laten we ruilen."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 0]], "target": "Hm, hartelijk dank!"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 1]], "target": "Goeie ruil."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 2]], "target": "Mmm, hm-hm."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 0]], "target": "Dat kan ik niet aannemen."}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 1]], "target": "Geen interesse, helaas."}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 0]], "target": "Goed, succes."}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 1]], "target": "Ik wens je veel succes."}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 0]], "target": "Geweldig..."}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 1]], "target": "Mooi, bedankt."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Hé maat, wil je vissen?"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Ik heet Torta. Ik heb alles wat je nodig hebt om te vissen."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Breng je vangst maar bij mij, dan kunnen we ruilen! Wat zeg je ervan, maat?"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later."}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 1, "_selectionCaption"]], "target": "Ik wil wel ruilen."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Mooi visweertje, hè?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Heb je al een hengel, maat?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Pak wat te drinken, dan gaan we vissen!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "Elke dag is een goeie dag."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 4]], "target": "Al zin om te vissen?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Ik wil wel ruilen."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "Kijk, dit heb ik allemaal!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "Ik geef flinke korting op hengels!"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "Mooi zo! Ik heb wat je zoekt."}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "Nog wat moois gevangen?"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later."}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 0]], "target": "Bedankt voor de handel, maat!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 1]], "target": "Bedankt!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 2]], "target": "Afspraak is afspraak!"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 3]], "target": "Gezellig, maat."}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepRejections", 0]], "target": "Dat neem ik helaas niet aan."}

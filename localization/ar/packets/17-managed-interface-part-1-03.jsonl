@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"الحدّ الأقصى"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"لم تُهيّأ الشبكة"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Empty player-list field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Second empty player-list field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Third empty player-list field before network initialization."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"عدد اللاعبين: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"أُلغي كتم: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"تمّ كتم: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"قيادة المجموعة مطلوبة"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"لم يُعثر على اللاعب"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"اللاعب ضمن مجموعة بالفعل"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"لست ضمن مجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"لست ضمن مجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"قيادة المجموعة مطلوبة"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"لم يُحدّد أيّ لاعب"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"لم يُعثر على اللاعب"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"اللاعب ليس ضمن مجموعتك"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"لست ضمن مجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"إعادة الاستخدام غير متاحة بعد"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"تحديث القائمة"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"كتم اللاعب / إلغاء كتمه"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"دعوة إلى المجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"نقل القيادة"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"الانتقال إلى القائد"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"مغادرة المجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"مضيف الردهة"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"زمن الاستجابة: {0} مللي ثانية"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (مواجهة البيئة)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (مواجهة اللاعبين)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (اجتماعي)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (تقمّص الأدوار)"}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"لست ضمن مجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"إعادة الاستخدام غير متاحة بعد"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"شخصيتك داخل سرداب حاليا"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"لم يُعثر على قائد المجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"أنت من يقود المجموعة"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"شخصيتك في نسخة الخريطة نفسها"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"جارٍ تحميل موقع القائد"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"يتطلّب إكمال المهمة التمهيدية"}

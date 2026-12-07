@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Numeric health count on the action slot."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Numeric magic-critical default."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"Opsyon A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"Kaliwa"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"Kaliwa"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Numeric maximum mana default."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"Chat"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"Pag-filter ng Texture"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Numeric Mind default."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"Posisyong X ng Kamera"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"Posisyong X ng Kamera"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Parenthesized party mission count."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"Lakas ng Boses\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Numeric health count on this slot."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse at Keyboard"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"Kontroler"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"Mouse at Keyboard"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"Kontroler"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"Itago ang UI ng Laro"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"Itago ang UI ng Laro"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"Ipakita ang [HOST] sa Tauhan ng Host"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"Liwanag"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Numeric current mana default."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"Mga Abiso ng Laro"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Numeric ammunition quantity on this slot."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Numeric Dexterity default."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Numeric attack range default."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"Post-processing ng Larawan"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Numeric critical chance default."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Numeric stat readout in serialized HUD."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"Kanselahin"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Numeric defense default."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"Sensitibidad ng Kamera"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"Pumili ng Opsyon"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"Pumili ng Opsyon"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Numeric magic defense default."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"Ayos ng mga Button ng Kontroler"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"Ayos ng mga Button ng Kontroler"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Numeric pending attribute point notice count."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"Bumalik"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Numeric ammunition quantity on this slot."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Numeric maximum mana in the compact HUD."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Numeric Nature resistance default."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"Ituon sa Target"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"Nasa Window"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"Buong Screen (Walang Gilid)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"Buong Screen"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"Nasa Window"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"Buong Screen (Walang Gilid)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"Buong Screen"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"Saklaw ng Tanaw"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"Saklaw ng Tanaw"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"Tab ng mga Katangian"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Numeric maximum stamina default."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"Ipakita ang Pangalan sa Itaas ng Sariling Tauhan"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"Mouse at Keyboard"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"Buksan ang Menu ng mga Tab"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"Buksan ang Menu ng mga Tab"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"Itago ang mga Icon sa Itaas ng Ulo ng NPC"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"Itago ang mga Icon sa Itaas ng Ulo ng NPC"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Numeric Fire resistance default."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Numeric ammunition quantity in this slot."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"I-on ang Pagyanig ng Screen"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"I-on ang Pagyanig ng Screen"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"Laro"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"Laro"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Numeric camera vertical-position readout."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"Pagbalik\nMabilisang Slot ng Bagay"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"Ibalik sa Dati"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Numeric stamina count on the action slot."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Numeric mana count on the action slot."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"Nakatalagang Key"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"Itago ang Tagasubaybay ng Misyon"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"Itago ang Tagasubaybay ng Misyon"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"Ibalik ang mga Nakatalagang Key"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"Ibalik ang mga Nakatalagang Key"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"Pangalan ng Kasanayan"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"Pangalan ng Klase"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Numeric Earth resistance default."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Numeric move-speed default."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"Mabilisang mga Slot ng Nauubos na Bagay"}

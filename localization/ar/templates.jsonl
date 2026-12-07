@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"عدد القتلى من {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"عدد القتلى من {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"عدد القتلى من {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>محاولة مشاركة المهمة «{quest}» من {sender}، لكنك أتممتها من قبل.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>محاولة مشاركة المهمة «{quest}» من {sender}، لكن المهمة جارية لديك.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>محاولة مشاركة المهمة «{quest}» من {sender}، لكن شروطها غير مستوفاة لديك.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>تمت مشاركة المهمة «{quest}» معك من قِبل {sender}.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] إظهار قوائم التبويبات أو إخفاؤها\n[{stats}] اختصار قائمة السمات\n[{skills}] اختصار قائمة المهارات"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] إظهار قوائم التبويبات أو إخفاؤها\n[Left Shoulder Button] التبويب السابق\n[Right Shoulder Button] التبويب التالي"}
+{"id":"level-up-menu-tutorials/3","target":"يمكنك الآن الحصول على كتاب فئة من أنجيلا أو سالي أو إينوك في الملاذ."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] اختصار قائمة الحقيبة\nيمكن التقاط الأغراض القريبة تلقائيا بإبقاء زر التفاعل مضغوطا."}
+{"id":"auto-pickup-tutorials/2","target":"يمكن التقاط الأغراض القريبة تلقائيا بإبقاء زر [X] مضغوطا."}
+{"id":"crown-count/1","target":"التيجان: {amount:n0}"}
+{"id":"crown-count/2","target":"التيجان: {amount:n0}"}
+{"id":"crown-count/3","target":"التيجان: {amount:n0}"}
+{"id":"lobby-result-count/1","target":"عدد الردهات التي عُثر عليها: {count}"}
+{"id":"lobby-result-count/2","target":"عدد الردهات التي عُثر عليها: {count}"}
+{"id":"colossus-branch-pools/1","target":"لا يعقل أن يستأثر بكل المتعة!"}
+{"id":"colossus-branch-pools/2","target":"يبدو أنه بحاجة إلى عوننا يا أخي."}
+{"id":"colossus-branch-pools/3","target":"قوي، أليس كذلك؟ صنعناه بأنفسنا!"}
+{"id":"colossus-branch-pools/4","target":"جئنا لنفسد عليكم الحفلة!"}
+{"id":"colossus-branch-pools/5","target":"صنيعتنا بحاجة إلى بعض العون يا أخي..."}
+{"id":"colossus-branch-pools/6","target":"يا للروعة، ثمة مغامرون يقاتلون صنيعتنا!"}
+{"id":"colossus-branch-pools/7","target":"عدتم طلبا للمزيد، أليس كذلك؟"}
+{"id":"colossus-branch-pools/8","target":"ها قد عادوا مجددا يا أخي."}
+{"id":"colossus-branch-pools/9","target":"أتظنون أن لكم فرصة أخرى؟"}
+{"id":"colossus-branch-pools/10","target":"يسرنا أن نعذبكم من جديد!"}
+{"id":"colossus-branch-pools/11","target":"يا لكم من مثيرين للشفقة!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>مدة إعادة الاستخدام بالثواني: {seconds}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>الكلفة من المانا: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>الكلفة من الصحة: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>الكلفة من التحمل: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>مدة الإلقاء بالثواني: {seconds}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>الإلقاء فوري.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>إبقاء [Left Shoulder Button + Right Trigger] مضغوطين</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>إبقاء [{binding}] مضغوطا</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>يلزم ترس.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>يلزم سلاح اشتباك.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>يلزم سلاح اشتباك ثقيل.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>يلزم سلاح بعيد المدى.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>يلزم سلاح بعيد المدى ثقيل.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>يلزم سلاح سحري.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>يلزم سلاح سحري ثقيل.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (الاحتمال: {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>كل {rate} ث</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>مدة الاستمرار: {duration} ث</color>."}
+{"id":"steam-lobby-join-status/1","target":"جارٍ الاتصال..."}
+{"id":"steam-lobby-join-status/2","target":"محاولة للتواصل مع العالم الآخر..."}
+{"id":"steam-lobby-join-status/3","target":"في انتظار إشارة..."}
+{"id":"steam-lobby-join-status/4","target":"موعظة تمهيدية... أم كان المقصود تخزينا تمهيديا في الذاكرة المؤقتة؟"}
+{"id":"steam-lobby-join-status/5","target":"نبحث عن سبيل للدخول..."}
+{"id":"steam-lobby-join-status/6","target":"عسى أن يحالفنا الحظ..."}
+{"id":"steam-lobby-join-status/7","target":"في ترقب..."}
+{"id":"steam-lobby-join-status/8","target":"نواصل الصمود..."}
+{"id":"steam-lobby-join-status/9","target":"نرفع الدعاء..."}
+{"id":"steam-lobby-join-status/10","target":"في الانتظار..."}
+{"id":"steam-lobby-join-status/11","target":"يحدونا الأمل..."}
+{"id":"steam-lobby-join-status/12","target":"ندبّر الأمور..."}
+{"id":"steam-lobby-join-status/13","target":" (الإلغاء عبر CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (الإلغاء عبر Back Button)"}
+{"id":"generated-network-notices/1","target":"الباب موصد. يلزم مفتاح سرداب."}
+{"id":"generated-network-notices/2","target":"استعدت نشاطك بالكامل."}
+{"id":"generated-network-notices/3","target":"قضيت على {player}."}
+{"id":"generated-network-notices/4","target":"إرسال رسائل دردشة المجموعة يتطلب الانضمام إلى مجموعة."}
+{"id":"generated-network-notices/5","target":"وضع البث مفعّل في هذه الردهة."}
+{"id":"generated-network-notices/6","target":"اتصال جديد: {player}."}
+{"id":"generated-network-notices/7","target":"أُلغي إغلاق الخادم."}
+{"id":"generated-network-notices/8","target":"تم حظر {player} من الخادم."}
+{"id":"generated-network-notices/9","target":"تم طرد {player} من الخادم."}
+{"id":"generated-network-notices/10","target":"سيُغلق الخادم قريبا (المؤقت المضبوط: {count})."}
+{"id":"generated-network-notices/11","target":"الوقت المتبقي حتى إغلاق الخادم: {seconds} ث..."}
+{"id":"generated-network-notices/12","target":"الوقت المتبقي حتى إغلاق الخادم: {seconds} ث..."}
+{"id":"generated-network-notices/13","target":"انقطع اتصال {player} بالخادم."}
+{"id":"generated-network-notices/14","target":"انقطع الاتصال بالشخص الذي تلقى الدعوة."}
+{"id":"generated-network-notices/15","target":"رُفضت دعوتك من {player}."}
+{"id":"generated-network-notices/16","target":"حلّ عليك أثر الراحة..."}
+{"id":"generated-network-notices/17","target":"زال أثر الراحة."}
+{"id":"generated-network-notices/18","target":"تعذر العثور على اللاعب المطلوب."}
+{"id":"generated-network-notices/19","target":"{player} ضمن مجموعة بالفعل."}
+{"id":"generated-network-notices/20","target":"{player} — في حالة انشغال حاليا."}
+{"id":"generated-network-notices/21","target":"{player} — في حالة انشغال حاليا."}
+{"id":"generated-network-notices/22","target":"جارٍ إرسال دعوة إلى {player}..."}
+{"id":"generated-network-notices/23","target":"منحت قيادة المجموعة إلى {player}."}
+{"id":"generated-network-notices/24","target":"آلت إليك قيادة المجموعة."}
+{"id":"generated-network-notices/25","target":"محاولة لإحيائك من {player}."}
+{"id":"generated-network-notices/26","target":"تلاشى مظهر العتاد في خانة الخوذة."}
+{"id":"generated-network-notices/27","target":"تلاشى مظهر العتاد في خانة الصدرية."}
+{"id":"generated-network-notices/28","target":"تلاشى مظهر العتاد في خانة السروال."}
+{"id":"generated-network-notices/29","target":"تلاشى مظهر العتاد في خانة الرداء."}
+{"id":"generated-network-notices/30","target":"تلاشى مظهر العتاد في خانة الترس."}
+{"id":"generated-network-notices/31","target":"الباب موصد. يلزم مفتاح سرداب."}
+{"id":"generated-network-notices/32","target":"تم التقاط {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"لا يكفي ما لديك من «{cost}»."}
+{"id":"generated-network-notices/34","target":"تم شراء {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"اختفى الغرض «{item}»."}
+{"id":"generated-network-notices/36","target":"تم إسقاط {currency} (الكمية: {amount})."}
+{"id":"generated-network-notices/37","target":"تم بيع {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"تم إسقاط {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"تم اكتساب نقاط سمات. (+{count})"}
+{"id":"generated-network-notices/40","target":"تم اكتساب خبرة. (+{amount})"}
+{"id":"generated-network-notices/41","target":"ارتفع مستوى {player} إلى {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>أصبح مستواك {level}!</color>"}
+{"id":"generated-network-notices/43","target":"تم اكتساب نقاط سمات. (+{count})"}
+{"id":"generated-network-notices/44","target":"ارتفع مستوى {player} في مهنة {profession} إلى {level}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>ارتفع مستواك في مهنة {profession} إلى {level}!</color>"}
+{"id":"generated-network-notices/46","target":"تم اكتساب خبرة في مهنة {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"أصبحت فئة {player} هي «{class}»!"}
+{"id":"generated-network-notices/48","target":"أصبح تخصص {player} هو «{subclass}»!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>فئتك الآن «{class}»!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>أصبح تخصصك «{subclass}»!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/2","target":"{item} ({modifier})"}
+{"id":"gear-modifier-display/3","target":"التسحير الحالي: {modifier}"}
+{"id":"gear-modifier-display/4","target":"اكتسب العتاد تسحير «{modifier}»!"}
+{"id":"skill-scroll-learning/1","target":"تم تعلّم المهارة: {skill}"}
+{"id":"vanity-cost/1","target":"الكمية المتاحة من «{item}» غير كافية."}
+{"id":"creep-nameplate/1","target":"{creep} ({modifier})"}

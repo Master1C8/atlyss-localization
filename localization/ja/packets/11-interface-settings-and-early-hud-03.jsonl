@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 3039, ["m_Text"]], "target": "環境音の音量\n"}
+{"id": ["asset", "level0", 3041, ["m_Text"]], "target": "画面"}
+{"id": ["asset", "level0", 3050, ["m_Text"]], "target": "垂直同期"}
+{"id": ["asset", "level0", 3051, ["m_Text"]], "target": "敵が四散する演出を無効にする"}
+{"id": ["asset", "level0", 3053, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 3056, ["m_Text"]], "target": "キャンセル / ダッシュ\nスキルスロット"}
+{"id": ["asset", "level0", 3070, ["m_Text"]], "target": "下着を非表示"}
+{"id": ["asset", "level0", 3072, ["m_Text"]], "target": "武器をしまう / 構える"}
+{"id": ["asset", "level0", 3074, ["m_Text"]], "target": "アクションスロットに再使用までの時間を表示"}
+{"id": ["asset", "level0", 3081, ["m_Text"]], "target": "（ホスト時）Unicodeを許可"}
+{"id": ["asset", "level0", 3085, ["m_Text"]], "target": "帰還"}
+{"id": ["asset", "level0", 3089, ["m_Text"]], "target": "スキルスロット1"}
+{"id": ["asset", "level0", 3097, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 3112, ["m_Text"]], "target": "スキルスロット6"}
+{"id": ["asset", "level0", 3120, ["m_Text"]], "target": "操作"}
+{"id": ["asset", "level0", 3125, ["m_Text"]], "target": "カーソル設定"}
+{"id": ["asset", "level0", 3126, ["m_Text"]], "target": "移動"}
+{"id": ["asset", "level0", 3129, ["m_Text"]], "target": "ハードウェアカーソル"}
+{"id": ["asset", "level0", 3132, ["m_Text"]], "target": "スキルスロット3"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 0, "m_Text"]], "target": "高"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 1, "m_Text"]], "target": "中"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 2, "m_Text"]], "target": "低"}
+{"id": ["asset", "level0", 3133, ["m_Options", "m_Options", 3, "m_Text"]], "target": "最低"}
+{"id": ["asset", "level0", 3137, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "level0", 3141, ["m_Text"]], "target": "フレームレート表示を非表示 <color=cyan>(FPS XX)</color>"}
+{"id": ["asset", "level0", 3155, ["m_Text"]], "target": "攻撃中の移動を横移動にする"}
+{"id": ["asset", "level0", 3160, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 3169, ["m_Text"]], "target": "ボイスの音量\n"}
+{"id": ["asset", "level0", 3176, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "level0", 3180, ["m_Text"]], "target": "バイリニア（なめらか）"}
+{"id": ["asset", "level0", 3183, ["m_Text"]], "target": "クイックスロット2"}
+{"id": ["asset", "level1", 15978, ["m_text"]], "target": "エリア名"}
+{"id": ["asset", "level1", 15979, ["m_text"]], "target": "ゲームログ"}
+{"id": ["asset", "level1", 15980, ["m_text"]], "target": "魂に結びついたスキル"}
+{"id": ["asset", "level1", 15981, ["m_text"]], "target": "チャット欄"}
+{"id": ["asset", "level1", 15982, ["m_text"]], "target": "イベントメッセージ"}
+{"id": ["asset", "level1", 15983, ["m_text"]], "target": "スキル名"}
+{"id": ["asset", "level1", 16033, ["m_Text"]], "target": "その他の部位の明るさ"}
+{"id": ["asset", "level1", 16038, ["m_Text"]], "target": "0", "retention": "Default numeric range display."}
+{"id": ["asset", "level1", 16066, ["m_Text"]], "target": "採集地点（Lv.0）"}
+{"id": ["asset", "level1", 16078, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "level1", 16079, ["m_Text"]], "target": "パーティーリーダーを待っています…"}
+{"id": ["asset", "level1", 16081, ["m_Text"]], "target": "Lv.1"}
+{"id": ["asset", "level1", 16094, ["m_Text"]], "target": "魔法クリティカル率"}
+{"id": ["asset", "level1", 16102, ["m_Text"]], "target": "変更"}
+{"id": ["asset", "level1", 16123, ["m_Text"]], "target": "尻尾"}
+{"id": ["asset", "level1", 16125, ["m_Text"]], "target": "0 / 99", "retention": "Default current-to-required experience values and separator."}
+{"id": ["asset", "level1", 16128, ["m_Text"]], "target": "5", "retention": "Default numeric peer count."}
+{"id": ["asset", "level1", 16129, ["m_Text"]], "target": "クエスト目標："}
+{"id": ["asset", "level1", 16134, ["m_Text"]], "target": "22", "retention": "Default numeric player level in the interface."}
+{"id": ["asset", "level1", 16143, ["m_Text"]], "target": "明るさ"}
+{"id": ["asset", "level1", 16147, ["m_Text"]], "target": "II", "retention": "Roman numeral displayed on the second slot image."}
+{"id": ["asset", "level1", 16158, ["m_Text"]], "target": "下部"}
+{"id": ["asset", "level1", 16178, ["m_Text"]], "target": "/", "retention": "Stock separator between the paired numeric values."}
+{"id": ["asset", "level1", 16193, ["m_Text"]], "target": "(0)", "retention": "Default parenthesized party quest count."}
+{"id": ["asset", "level1", 16211, ["m_Text"]], "target": "ダメージ / 基本能力値の情報"}
+{"id": ["asset", "level1", 16217, ["m_Text"]], "target": "99", "retention": "Default numeric nature resistance counter."}
+{"id": ["asset", "level1", 16218, ["m_Text"]], "target": "アイテムを付呪"}
+{"id": ["asset", "level1", 16220, ["m_Text"]], "target": "その他の部位の彩度"}
+{"id": ["asset", "level1", 16227, ["m_Text"]], "target": "ATLYSSのロビー"}
+{"id": ["asset", "level1", 16228, ["m_Text"]], "target": "髪の色相"}
+{"id": ["asset", "level1", 16229, ["m_Text"]], "target": "12", "retention": "Default health-related quantity in this action slot."}
+{"id": ["asset", "level1", 16237, ["m_Text"]], "target": "クラス名"}
+{"id": ["asset", "level1", 16240, ["m_Text"]], "target": "99", "retention": "Default current-level number in the player display."}
+{"id": ["asset", "level1", 16248, ["m_Text"]], "target": "※公開ロビーは一覧に表示され、誰でも参加できます。"}
+{"id": ["asset", "level1", 16250, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "level1", 16257, ["m_Text"]], "target": "0 通貨"}
+{"id": ["asset", "level1", 16264, ["m_Text"]], "target": "ホストを終了（20秒）"}
+{"id": ["asset", "level1", 16270, ["m_Text"]], "target": "適用"}
+{"id": ["asset", "level1", 16273, ["m_Text"]], "target": "必要レベル"}
+{"id": ["asset", "level1", 16274, ["m_Text"]], "target": "V", "retention": "Roman numeral displayed on the fifth slot image."}
+{"id": ["asset", "level1", 16301, ["m_Text"]], "target": "12", "retention": "Default health-related quantity in this action slot."}
+{"id": ["asset", "level1", 16325, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "level1", 16390, ["m_Text"]], "target": "クラス名"}
+{"id": ["asset", "level1", 16432, ["m_Text"]], "target": "0", "retention": "Default numeric vitality counter."}
+{"id": ["asset", "level1", 16509, ["m_Text"]], "target": "0", "retention": "Default numeric magic-critical counter."}
+{"id": ["asset", "level1", 16597, ["m_Text"]], "target": "スキル名"}
+{"id": ["asset", "level1", 16798, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "level1", 16846, ["m_Text"]], "target": "99", "retention": "Default maximum mana number."}
+{"id": ["asset", "level1", 16852, ["m_Text"]], "target": "適用"}
+{"id": ["asset", "level1", 16924, ["m_Text"]], "target": "(0)", "retention": "Default parenthesized party quest count."}
+{"id": ["asset", "level1", 17066, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "level1", 17253, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "level1", 17260, ["m_Text"]], "target": "明るさ"}
+{"id": ["asset", "level1", 17282, ["m_Text"]], "target": "99", "retention": "Default numeric holy resistance counter."}
+{"id": ["asset", "level1", 17283, ["m_Text"]], "target": "12", "retention": "Default mana-related quantity in this action slot."}
+{"id": ["asset", "level1", 17394, ["m_Text"]], "target": "ホストコンソール"}
+{"id": ["asset", "level1", 17412, ["m_Text"]], "target": "変更"}
+{"id": ["asset", "level1", 17445, ["m_Text"]], "target": "0", "retention": "Default numeric item count."}
+{"id": ["asset", "level1", 17456, ["m_Text"]], "target": "/", "retention": "Stock separator between the paired numeric values."}
+{"id": ["asset", "level1", 17467, ["m_Text"]], "target": "22", "retention": "Default numeric player level in the interface."}
+{"id": ["asset", "level1", 17481, ["m_Text"]], "target": "12", "retention": "Default stamina-related quantity in this action slot."}
+{"id": ["asset", "level1", 17486, ["m_Text"]], "target": "(0)", "retention": "Default parenthesized party quest count."}
+{"id": ["asset", "level1", 17531, ["m_Text"]], "target": "0", "retention": "Default numeric maximum health."}
+{"id": ["asset", "level1", 17619, ["m_Text"]], "target": "髪の色相"}

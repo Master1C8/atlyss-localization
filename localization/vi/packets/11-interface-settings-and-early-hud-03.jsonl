@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"Âm lượng môi trường\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"Hiển thị"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"Đồng bộ dọc"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"Tắt hiệu ứng vỡ vụn của quái"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"Hủy / Lướt\nÔ kỹ năng"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"Tắt đồ lót"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"Cất / Rút vũ khí"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"Hiện bộ đếm hồi chiêu trên ô thao tác"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(Khi làm chủ phòng) Cho phép Unicode"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"Hồi quy"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"Ô kỹ năng 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"Ô kỹ năng 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"Điều khiển"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"Cài đặt con trỏ"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"Di chuyển"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"Chế độ con trỏ phần cứng"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"Ô kỹ năng 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"Cao"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"Trung bình"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"Thấp"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"Rất thấp"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"Tùy chọn A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"Ẩn bộ đếm FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"Di chuyển ngang khi vừa tấn công vừa di chuyển"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"Âm lượng giọng nói\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"Phím gán"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"Song tuyến tính (mịn)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"Ô nhanh 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"Tên phân khu"}
+{"id":["asset","level1",15979,["m_text"]],"target":"Thông báo hệ thống"}
+{"id":["asset","level1",15980,["m_text"]],"target":"Kỹ năng gắn với linh hồn"}
+{"id":["asset","level1",15981,["m_text"]],"target":"Khung chat"}
+{"id":["asset","level1",15982,["m_text"]],"target":"Thông báo kích hoạt"}
+{"id":["asset","level1",15983,["m_text"]],"target":"Tên kỹ năng"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"Độ sáng các mục khác"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"Điểm tài nguyên (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"Quay lại"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"Đang chờ trưởng nhóm..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock short level label and value."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"Chí mạng phép"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"Chỉnh sửa"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"Đuôi"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Stock current and maximum counter values."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Stock HUD value."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"Mục tiêu nhiệm vụ:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Stock HUD value."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"Độ sáng"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral identifying this rank."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"Dưới"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Separator between the adjacent values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Stock bracketed count."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"Nhãn thông tin sát thương / chỉ số cơ bản"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"Phù phép vật phẩm"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"Độ bão hòa các mục khác"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"Phòng ATLYSS"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"Sắc tóc"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"Tên lớp nhân vật"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*Phòng công khai sẽ xuất hiện trong danh sách để ai cũng có thể tham gia."}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 tiền"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"Đóng phòng (20 giây)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"Áp dụng"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"Cấp yêu cầu"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral identifying this rank."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"Tên lớp nhân vật"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"Tên kỹ năng"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"Hủy"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"Áp dụng"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Stock bracketed count."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"Hủy"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"Quay lại"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"Độ sáng"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Stock HUD value."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"Bảng điều khiển chủ phòng"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"Chỉnh sửa"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Separator between the adjacent values."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Stock HUD value."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Stock HUD value."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Stock bracketed count."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Stock zero for this HUD field."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"Sắc tóc"}

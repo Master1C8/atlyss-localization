@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Lason"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Krus</color> nang <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Hampas ng Kalasag</color> nang <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Talim</color> nang <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Nakamamatay na Sikwat</color> nang <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Katar</color> nang <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Kuko ng Agos</color> nang <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Setro</color> nang <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Pagyapak</color> nang <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Malaking Talim</color> nang <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Araw ng Suweldo</color> nang <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Busog</color> nang <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Restora</color> nang <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Nagkakaroon ka ng pagpapalang nagpapanumbalik ng Buhay kapag matagumpay mong natamaan ang isang target gamit ang Pagbitay."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Pagbitay</color> nang <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Malaking Talim</color> nang <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Putok na May Kamandag</color> nang <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Busog</color> nang <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Putok ng Agos</color> nang <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Dinadagdagan ang bonus sa pinsala ng <color=yellow>mga Kampana</color> nang <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Pagbitay</color> nang <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Pinatataas ang bisa ng <color=yellow>Putok na May Kamandag</color> nang <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Pulbos ng Multo"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Naglalaho ka. Nawawala ang bisa kapag umatake ka."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Pang-uudyok"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Tumaas ang Banta. Bumaba nang $STAT_DEFENSE ang Depensa at nang $STAT_ATTACKPOWER ang Lakas ng Atake."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalina"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Ganap na naibalik ang Tibay."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Bulusok ng Dugo"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Nagdudulot ng $APPLY_HEALTH pinsala mula sa pagdurugo $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Poot"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Dinadagdagan nang $STAT_ATTACKPOWER ang lahat ng estadistika ng kapangyarihan."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Hampas ng Kalasag"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Tuliro."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Alon ng Dagok"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Tuliro."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Pagyapak"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Binabawasan nang $MOVSPEED ang Bilis ng Galaw. Binabawasan nang $STAT_DEFENSE ang Depensa."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Kislap ng Krus"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Binabawasan nang $STAT_MAGICDEFENSE ang Depensa sa Mahika."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Sibat ng Agos"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Tuliro."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Mahiwagang Pagpapala"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Dinadagdagan nang $STAT_MAGICPOWER ang Lakas-Mahika at nang $STAT_MAGICDEFENSE ang Depensa sa Mahika."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Pagsiklab"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Tuliro."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Sumasalo ng hanggang $ABSORB pinsala."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Madilim na Ulap"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Nabulag. Nabawasan nang $ACCURACY ang katumpakan ng atake."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Sindak"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Nasindak. Walang kontrol sa pagkilos."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Pagpapabilis"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Pinabibilis ang paggamit ng mga kasanayan at pinaiikli ang paghihintay bago magamit muli ang mga ito."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Molta is the approved spell name and labels its condition here."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Nilalamon ng apoy. $APPLY_HEALTH pinsala ng elementong Apoy $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Paggunaw"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Nagdudulot ng $APPLY_HEALTH pinsala ng elementong Anino $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Paglikha"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Binabawasan nang $STAT_RESISTHOLY ang Panlaban sa Banal."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Healos is the approved spell name and labels its healing condition here."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Nagpapanumbalik ng $BASEPOWER Buhay $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Pananggalang sa Anino"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Dinadagdagan nang $STAT_RESISTSHADOW ang Panlaban sa Anino at nang $STAT_MAGICDEFENSE ang Depensa sa Mahika."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Mga Pantusok"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Nagdudulot ng $BASEPOWER pinsala ng elementong Kalikasan $RATE Binabawasan nang $MOVSPEED ang Bilis ng Galaw."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Tusong Singsing na Pantatak"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Dinadagdagan nang $STAT_EVASION ang Pag-ilag. Dinadagdagan nang $STAT_CRITRATE ang tsansa ng kritikal na tama. Dinadagdagan nang $STAT_DEXPOWER ang Bisa ng Kahusayan."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Nakamamatay na Sikwat"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Binabawasan nang $STAT_DEFENSE ang Depensa. Binabawasan nang $MOVSPEED ang Bilis ng Galaw."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Tabing ng Hamog"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Ikinukubli ka at nagpapanumbalik ng $BASEPOWER Buhay $RATE Mawawala ang bisa kapag umatake ka."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Araw ng Suweldo"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Pinatuliro at ninakawan ng Tulisan. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Putok na May Kamandag"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH pinsala ng elementong Kalikasan $RATE Binabawasan nang $STAT_DEFENSE ang Depensa."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Shotgun","retention":"Shotgun is the glossary’s weapon class."}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Kampana"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Aklat"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Walang Sandata"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Malaking Talim"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Pamalo"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Sandatang Mahaba ang Hawakan"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Pagpapala"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Sumpa"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Libreng Paggamit"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Agad at libre ang susunod na angkop na paggamit ng kasanayan. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Konsentrasyon"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Tiyak na kritikal na tama ang susunod na angkop na atake."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Isang Hakbang sa Unahan"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Dinadagdagan nang $MOVSPEED ang Bilis ng Galaw at nang $STAT_EVASION ang Pag-ilag."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Pagpapagaling"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Nagpapanumbalik ng $BASEPOWER Buhay $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Lintang Sumisipsip"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH pinsala mula sa pagsipsip $RATE"}

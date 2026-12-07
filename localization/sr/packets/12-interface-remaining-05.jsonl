@@ -1,0 +1,95 @@
+{"id":["asset","level1",20492,["m_Text"]],"target":"+0000","retention":"Stock numeric display default for fire resistance."}
+{"id":["asset","level1",20502,["m_Text"]],"target":"Надимак"}
+{"id":["asset","level1",20525,["m_Text"]],"target":"Напомена о мрежној игри"}
+{"id":["asset","level1",20543,["m_Text"]],"target":"Режим за стримовање (искључи чет)"}
+{"id":["asset","level1",20572,["m_Text"]],"target":"Инстанце мапа"}
+{"id":["asset","level1",20591,["m_Text"]],"target":"F1","retention":"Stock literal marker for the default item quickslot key."}
+{"id":["asset","level1",20592,["m_Text"]],"target":"IV","retention":"Stock literal marker for this selector."}
+{"id":["asset","level1",20605,["m_Text"]],"target":"Ум"}
+{"id":["asset","level1",20609,["m_Text"]],"target":"+0000","retention":"Stock numeric display default for evasion."}
+{"id":["asset","level1",20616,["m_Text"]],"target":"Висина гласа"}
+{"id":["asset","level1",20631,["m_Text"]],"target":"Тренутно зачаравање: ???"}
+{"id":["asset","level1",20639,["m_Text"]],"target":"0 FPS\nКашњење 0"}
+{"id":["asset","level1",20646,["m_Text"]],"target":"112025.aX","retention":"Stock literal marker for the stock version display."}
+{"id":["asset","level1",20662,["m_Text"]],"target":"Списак захтева задатка"}
+{"id":["asset","level1",20674,["m_Text"]],"target":"#Глобално"}
+{"id":["asset","level1",20688,["m_Text"]],"target":"Подешавања"}
+{"id":["asset","level1",20693,["m_Text"]],"target":"Контраст косе"}
+{"id":["asset","level1",20695,["m_Text"]],"target":"Назив области на мапи"}
+{"id":["asset","level1",20708,["m_Text"]],"target":"Примењена стања вештине:"}
+{"id":["asset","level1",20727,["m_Text"]],"target":"I","retention":"Stock literal marker for this selector."}
+{"id":["asset","level1",20745,["m_Text"]],"target":"24/24","retention":"Stock numeric display default for the consumable inventory tally."}
+{"id":["asset","level1",20750,["m_Text"]],"target":"F3","retention":"Stock literal marker for the default item quickslot key."}
+{"id":["asset","level1",20770,["m_Text"]],"target":"Прихвати"}
+{"id":["asset","level1",20785,["m_Text"]],"target":"0/48","retention":"Stock numeric display default for the trade inventory capacity."}
+{"id":["asset","level1",20801,["m_Text"]],"target":"Маг. моћ"}
+{"id":["asset","level1",20812,["m_Text"]],"target":"Рударство"}
+{"id":["asset","level1",20832,["m_Text"]],"target":"Боја"}
+{"id":["asset","level1",20840,["m_Text"]],"target":"Коса"}
+{"id":["asset","level1",20850,["m_Text"]],"target":"Опреми"}
+{"id":["asset","level1",20867,["m_Text"]],"target":"16","retention":"Stock numeric display default for the maximum player tally."}
+{"id":["asset","level1",20890,["m_Text"]],"target":"Празно место"}
+{"id":["asset","level1",20903,["m_Text"]],"target":"Подешавања"}
+{"id":["asset","level1",20910,["m_Text"]],"target":"Особине лика"}
+{"id":["asset","level1",20914,["m_Text"]],"target":"+","retention":"Stock literal marker for the add-to-party icon."}
+{"id":["asset","level1",20923,["m_Text"]],"target":"2.5","retention":"Stock numeric display default for the action slot cooldown."}
+{"id":["asset","level1",20924,["m_Text"]],"target":"Нијанса осталог"}
+{"id":["asset","level1",20926,["m_Text"]],"target":"Панел упутства"}
+{"id":["asset","level1",20942,["m_Text"]],"target":"Осветљеност тела"}
+{"id":["asset","level1",20951,["m_Text"]],"target":"Назив радње"}
+{"id":["asset","level1",20952,["m_Text"]],"target":"+0000","retention":"Stock numeric display default for earth resistance."}
+{"id":["asset","level1",20983,["m_Text"]],"target":"Ширина"}
+{"id":["asset","level1",20984,["m_Text"]],"target":"Напредак задатка: 0/5"}
+{"id":["asset","level1",20998,["m_Text"]],"target":"Нијанса"}
+{"id":["asset","level1",21000,["m_Text"]],"target":"Вечита беспућа"}
+{"id":["asset","level1",21019,["m_Text"]],"target":"Маг. моћ"}
+{"id":["asset","level1",21039,["m_Text"]],"target":"Лудија"}
+{"id":["asset","level1",21096,["m_Text"]],"target":"Доступни поени"}
+{"id":["asset","level1",21112,["m_Text"]],"target":"Домаћин собе"}
+{"id":["asset","level1",21129,["m_Text"]],"target":"Очисти све"}
+{"id":["asset","level1",21142,["m_Text"]],"target":"Претражи по називу собе..."}
+{"id":["asset","level1",21143,["m_Text"]],"target":"Пиши у чету..."}
+{"id":["asset","level1",21148,["m_Text"]],"target":"Највише играча"}
+{"id":["asset","level1",21157,["m_Text"]],"target":"Контраст"}
+{"id":["asset","level1",21172,["m_Text"]],"target":"Текст дијалога"}
+{"id":["asset","level1",21179,["m_Text"]],"target":"Занати"}
+{"id":["asset","level1",21187,["m_Text"]],"target":"#Област"}
+{"id":["asset","level1",21196,["m_Text"]],"target":"Засићеност"}
+{"id":["asset","level11",5003,["m_text"]],"target":"(Значке за нивое 15–20)"}
+{"id":["asset","level11",5004,["m_text"]],"target":"(Значке за нивое 20–25)"}
+{"id":["asset","level11",5005,["m_text"]],"target":"Куту"}
+{"id":["asset","level11",5006,["m_text"]],"target":"Рико"}
+{"id":["asset","level15",4908,["m_text"]],"target":"(Самотњак)"}
+{"id":["asset","level15",4909,["m_text"]],"target":"Амагон"}
+{"id":["asset","level16",1562,["m_text"]],"target":"(Трговина)"}
+{"id":["asset","level16",1563,["m_text"]],"target":"(Продаја боја)"}
+{"id":["asset","level16",1564,["m_text"]],"target":"Трип"}
+{"id":["asset","level16",1565,["m_text"]],"target":"Крејг"}
+{"id":["asset","level17",5444,["m_text"]],"target":"2","retention":"Stock literal marker for the in-world numbered label."}
+{"id":["asset","level17",5445,["m_text"]],"target":"3","retention":"Stock literal marker for checkpoint teleporter 3."}
+{"id":["asset","level17",5446,["m_text"]],"target":"2","retention":"Stock literal marker for checkpoint teleporter 2."}
+{"id":["asset","level17",5447,["m_text"]],"target":"1","retention":"Stock literal marker for checkpoint teleporter 1."}
+{"id":["asset","level17",5448,["m_text"]],"target":"1","retention":"Stock literal marker for the in-world numbered label."}
+{"id":["asset","level17",5449,["m_text"]],"target":"3","retention":"Stock literal marker for the in-world numbered label."}
+{"id":["asset","level4",12489,["m_text"]],"target":"(Чаробница за опрему)"}
+{"id":["asset","level4",12490,["m_text"]],"target":"(Складиште предмета)"}
+{"id":["asset","level4",12491,["m_text"]],"target":"(Коцкар)"}
+{"id":["asset","level4",12492,["m_text"]],"target":"Спајк"}
+{"id":["asset","level4",12493,["m_text"]],"target":"Вивијан"}
+{"id":["asset","level4",12494,["m_text"]],"target":"(Рибар)"}
+{"id":["asset","level4",12495,["m_text"]],"target":"Скрит"}
+{"id":["asset","level4",12496,["m_text"]],"target":"Торта"}
+{"id":["asset","level4",12497,["m_text"]],"target":"Енок"}
+{"id":["asset","level4",12498,["m_text"]],"target":"(Продаја боја)"}
+{"id":["asset","level4",12499,["m_text"]],"target":"Трип"}
+{"id":["asset","level4",12500,["m_text"]],"target":"(Обрада руде)"}
+{"id":["asset","level4",12501,["m_text"]],"target":"Сали"}
+{"id":["asset","level4",12502,["m_text"]],"target":"(Чувар ратника)"}
+{"id":["asset","level4",12503,["m_text"]],"target":"Анђела Флакс"}
+{"id":["asset","level4",12504,["m_text"]],"target":"(Главна трговкиња)"}
+{"id":["asset","level4",12505,["m_text"]],"target":"Рука"}
+{"id":["asset","level4",12506,["m_text"]],"target":"(Чуварка мистика)"}
+{"id":["asset","level8",3872,["m_text"]],"target":"Теш"}
+{"id":["asset","level8",3873,["m_text"]],"target":"(Значке за нивое 12–18)"}
+{"id":["asset","level8",3874,["m_text"]],"target":"(Значке за нивое 6–12)"}
+{"id":["asset","level8",3875,["m_text"]],"target":"Зуула"}

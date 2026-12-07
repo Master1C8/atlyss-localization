@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89886,["m_Text"]],"target":"Ajustes de etiquetas de nombre"}
+{"id":["asset","resources.assets",89887,["m_Text"]],"target":"Ajustes de etiquetas de nombre"}
+{"id":["asset","resources.assets",89893,["m_Text"]],"target":"Punto de recursos (lv-0)"}
+{"id":["asset","resources.assets",89900,["m_Text"]],"target":"Confirmar / Saltar"}
+{"id":["asset","resources.assets",89901,["m_Text"]],"target":"Confirmar / Saltar"}
+{"id":["asset","resources.assets",89906,["m_Text"]],"target":"Saltar"}
+{"id":["asset","resources.assets",89907,["m_Text"]],"target":"Saltar"}
+{"id":["asset","resources.assets",89949,["m_Text"]],"target":"Esperando a quien lidera el grupo..."}
+{"id":["asset","resources.assets",89954,["m_Text"]],"target":"lv-1","retention":"Stock level-display sample assigned to the profession tag."}
+{"id":["asset","resources.assets",89958,["m_Text"]],"target":"Opción A"}
+{"id":["asset","resources.assets",89977,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90001,["m_Text"]],"target":"Crítico mág."}
+{"id":["asset","resources.assets",90016,["m_Text"]],"target":"0","retention":"Initial numeric value of the defense field."}
+{"id":["asset","resources.assets",90019,["m_Text"]],"target":"Atacar (mantener)\nSelección de interfaz +"}
+{"id":["asset","resources.assets",90020,["m_Text"]],"target":"Atacar (mantener)\nSelección de interfaz +"}
+{"id":["asset","resources.assets",90045,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",90051,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90052,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90082,["m_Text"]],"target":"0","retention":"Initial numeric critical field value."}
+{"id":["asset","resources.assets",90093,["m_text"]],"target":"Nombre de la zona secundaria"}
+{"id":["asset","resources.assets",90137,["m_Text"]],"target":"Cola"}
+{"id":["asset","resources.assets",90144,["m_Text"]],"target":"0 / 99","retention":"Experience display retains both values and the separator."}
+{"id":["asset","resources.assets",90145,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",90148,["m_Text"]],"target":"Cambiar configuración\nRanura de habilidad"}
+{"id":["asset","resources.assets",90149,["m_Text"]],"target":"Cambiar configuración\nRanura de habilidad"}
+{"id":["asset","resources.assets",90152,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90157,["m_Text"]],"target":"5","retention":"Numeric peer counter in this UI instance."}
+{"id":["asset","resources.assets",90158,["m_Text"]],"target":"Objetivo de misión:"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",0,"m_Text"]],"target":"Muy cerca"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",1,"m_Text"]],"target":"Cerca"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",2,"m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",90174,["m_Options","m_Options",3,"m_Text"]],"target":"Muy lejos"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",0,"m_Text"]],"target":"Muy cerca"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",1,"m_Text"]],"target":"Cerca"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",2,"m_Text"]],"target":"Lejos"}
+{"id":["asset","resources.assets",90175,["m_Options","m_Options",3,"m_Text"]],"target":"Muy lejos"}
+{"id":["asset","resources.assets",90180,["m_Text"]],"target":"22","retention":"Numeric player-level value in this HUD instance."}
+{"id":["asset","resources.assets",90196,["m_Text"]],"target":"Ajustes de vista de la cámara"}
+{"id":["asset","resources.assets",90202,["m_Text"]],"target":"99","retention":"Current-level display's numeric sample."}
+{"id":["asset","resources.assets",90207,["m_Text"]],"target":"Brillo"}
+{"id":["asset","resources.assets",90232,["m_Text"]],"target":"Restablecer cámara"}
+{"id":["asset","resources.assets",90233,["m_Text"]],"target":"Restablecer cámara"}
+{"id":["asset","resources.assets",90235,["m_Text"]],"target":"II","retention":"Action-slot Roman numeral."}
+{"id":["asset","resources.assets",90273,["m_Text"]],"target":"Brillo de rasgos"}
+{"id":["asset","resources.assets",90279,["m_Text"]],"target":"Activar / Desactivar"}
+{"id":["asset","resources.assets",90280,["m_Text"]],"target":"Activar / Desactivar"}
+{"id":["asset","resources.assets",90294,["m_Text"]],"target":"99","retention":"Fire-resistance field's numeric sample."}
+{"id":["asset","resources.assets",90301,["m_Text"]],"target":"Envainar / Desenvainar arma"}
+{"id":["asset","resources.assets",90327,["m_Text"]],"target":"Acceso rápido 1"}
+{"id":["asset","resources.assets",90328,["m_Text"]],"target":"Acceso rápido 1"}
+{"id":["asset","resources.assets",90361,["m_Text"]],"target":"Ajustes de accesibilidad"}
+{"id":["asset","resources.assets",90363,["m_Text"]],"target":"/","retention":"Literal slash used to divide values."}
+{"id":["asset","resources.assets",90370,["m_Text"]],"target":"Esperando a quien lidera el grupo..."}
+{"id":["asset","resources.assets",90392,["m_Text"]],"target":"Ajustes del cuadro de chat"}
+{"id":["asset","resources.assets",90410,["m_Text"]],"target":"(0)","retention":"Parenthesized party-quest count."}
+{"id":["asset","resources.assets",90436,["m_Text"]],"target":"Silenciar aplicación"}
+{"id":["asset","resources.assets",90437,["m_text"]],"target":"Avisos del juego"}
+{"id":["asset","resources.assets",90464,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90465,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90473,["m_Text"]],"target":"Información de daño / atributo base"}
+{"id":["asset","resources.assets",90526,["m_Text"]],"target":"99","retention":"Nature-resistance number in this HUD instance."}
+{"id":["asset","resources.assets",90528,["m_Text"]],"target":"Encantar objeto"}
+{"id":["asset","resources.assets",90546,["m_Text"]],"target":"Pestaña Misiones"}
+{"id":["asset","resources.assets",90547,["m_Text"]],"target":"Pestaña Misiones"}
+{"id":["asset","resources.assets",90562,["m_Text"]],"target":"Sala de ATLYSS"}
+{"id":["asset","resources.assets",90563,["m_Text"]],"target":"Tono del pelo"}
+{"id":["asset","resources.assets",90569,["m_Text"]],"target":"12","retention":"Numeric health value displayed in this slot."}
+{"id":["asset","resources.assets",90591,["m_Text"]],"target":"Nombre de clase"}
+{"id":["asset","resources.assets",90595,["m_Text"]],"target":"Objetivo de misión:"}
+{"id":["asset","resources.assets",90602,["m_Text"]],"target":"99","retention":"Numeric current level on the player panel."}
+{"id":["asset","resources.assets",90618,["m_Text"]],"target":"0","retention":"Initial movement speed figure."}
+{"id":["asset","resources.assets",90621,["m_Text"]],"target":"Ajustes de pantalla"}
+{"id":["asset","resources.assets",90622,["m_Text"]],"target":"Ajustes de pantalla"}
+{"id":["asset","resources.assets",90640,["m_Text"]],"target":"*Las salas públicas se mostrarán para que cualquiera pueda entrar."}
+{"id":["asset","resources.assets",90652,["m_Text"]],"target":"Ajustes de la interfaz de juego"}
+{"id":["asset","resources.assets",90653,["m_Text"]],"target":"Ajustes de la interfaz de juego"}
+{"id":["asset","resources.assets",90660,["m_Text"]],"target":"12","retention":"Ammo value sample for this action slot."}
+{"id":["asset","resources.assets",90674,["m_Text"]],"target":"Activar sombreador de distorsión bajo el agua"}
+{"id":["asset","resources.assets",90696,["m_Text"]],"target":"0 de moneda"}
+{"id":["asset","resources.assets",90698,["m_Text"]],"target":"Desactivar el movimiento insinuante de los huesos"}
+{"id":["asset","resources.assets",90703,["m_Text"]],"target":"99","retention":"Numeric holy-resistance sample in this HUD instance."}
+{"id":["asset","resources.assets",90715,["m_Text"]],"target":"0","retention":"Initial displayed vitality value."}
+{"id":["asset","resources.assets",90723,["m_Text"]],"target":"Posición Y de la cámara"}
+{"id":["asset","resources.assets",90724,["m_Text"]],"target":"Posición Y de la cámara"}
+{"id":["asset","resources.assets",90732,["m_Text"]],"target":"Cerrar servidor (20 s)"}
+{"id":["asset","resources.assets",90737,["m_Text"]],"target":"Volver"}
+{"id":["asset","resources.assets",90766,["m_Text"]],"target":"Aplicar"}
+{"id":["asset","resources.assets",90775,["m_Text"]],"target":"Nivel requerido"}
+{"id":["asset","resources.assets",90777,["m_Text"]],"target":"V","retention":"Roman numeral identifying the associated slot."}
+{"id":["asset","resources.assets",90786,["m_Text"]],"target":"Tecla asignada"}
+{"id":["asset","resources.assets",90836,["m_Text"]],"target":"Mantener activo el atajo de desconexión (Ctrl + F12) durante la partida"}
+{"id":["asset","resources.assets",90837,["m_Text"]],"target":"Mantener activo el atajo de desconexión (Ctrl + F12) durante la partida"}
+{"id":["asset","resources.assets",90843,["m_Text"]],"target":"Cancelar / Impulso\nRanura de habilidad"}
+{"id":["asset","resources.assets",90870,["m_Text"]],"target":"12","retention":"Health quantity sample for the associated action slot."}
+{"id":["asset","resources.assets",90894,["m_Text"]],"target":"Saturación de rasgos"}

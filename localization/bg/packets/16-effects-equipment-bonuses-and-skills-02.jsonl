@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Отрова"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Кръст</color> с <color=yellow>5,8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Удар с щит</color> с <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>остриета</color> с <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Смъртоносно пробождане</color> с <color=yellow>4,2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>катари</color> с <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Нокът на потока</color> с <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите със <color=yellow>скиптри</color> с <color=yellow>1,3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Тропот</color> с <color=yellow>3,5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>големи остриета</color> с <color=yellow>2,7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Ден за заплата</color> с <color=yellow>5,4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>лъкове</color> с <color=yellow>1,8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Рестора</color> с <color=yellow>3,8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Получаваш благословия за възстановяване на здраве, когато поразиш цел с „Екзекуция“."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Екзекуция</color> с <color=yellow>8,5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>големи остриета</color> с <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Отровен изстрел</color> с <color=yellow>6,2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>лъкове</color> с <color=yellow>2,4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Снаряд на потока</color> с <color=yellow>4,9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Увеличава бонуса към щетите с <color=yellow>камбани</color> с <color=yellow>8,2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Екзекуция</color> с <color=yellow>4,3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Увеличава мощта на умението <color=yellow>Отровен изстрел</color> с <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Призрачен прах"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Дава невидимост. Ефектът отпада при атака."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Провокация"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Повишава заплахата, като намалява защитата с $STAT_DEFENSE и мощта на атаката с $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Адреналин"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Издръжливостта е напълно възстановена."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Кървав изблик"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Нанася $APPLY_HEALTH щети от кървене $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Ярост"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Повишава всички показатели за мощ с $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Удар с щит"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Зашеметяване."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Ударна вълна"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Зашеметяване."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Тропот"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Намалява скоростта на движение с $MOVSPEED. Намалява защитата с $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Проблясък на кръста"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Намалява магическата защита с $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Копие на потока"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Зашеметяване."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Пропиване"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Увеличава магическата мощ с $STAT_MAGICPOWER и магическата защита с $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Нова"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Зашеметяване."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Призма"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Поглъща до $ABSORB щети."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Мрачен облак"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Заслепява. Намалява точността с $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Страх"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Страх. Губиш контрол."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Ускорение"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Ускорява изпълнението на уменията и намалява времето до повторната им употреба."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Молта"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Обгаряне. $APPLY_HEALTH щети от Огън $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Гибел"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Нанася $APPLY_HEALTH щети от Сянка $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Сътворение"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Намалява устойчивостта на святост с $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Хийлос"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Възстановява $BASEPOWER здраве $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Защита от Сянка"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Повишава устойчивостта на Сянка с $STAT_RESISTSHADOW и магическата защита с $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Капан с шипове"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Нанася $BASEPOWER щети от Природа $RATE Намалява скоростта на движение с $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Пръстен-печат на коварството"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Повишава шанса за избягване на атаки с $STAT_EVASION. Повишава шанса за критичен удар с $STAT_CRITRATE. Повишава мощта от сръчност с $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Смъртоносно пробождане"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Намалява защитата с $STAT_DEFENSE. Намалява скоростта на движение с $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Воал от мъгла"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Дава невидимост и възстановява $BASEPOWER здраве $RATE При атака ефектът отпада."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Ден за заплата"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Разбойник те зашемети и ограби. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Отровен изстрел"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH щети от Природа $RATE Намалява защитата с $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Пушка с дробини"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Камбана"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Боен том"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Без оръжие"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Голямо острие"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Боздуган"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Оръжие с дълга дръжка"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Благословия"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Проклятие"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Готовност"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Следващото подходящо умение се изпълнява мигновено и без разход. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Вътрешна съсредоточеност"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Гарантиран критичен удар при следващата подходяща атака."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Преднина"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Увеличава скоростта на движение с $MOVSPEED и шанса за избягване на атаки с $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Възстановяване"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Възстановява $BASEPOWER здраве $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Изсмукваща пиявица"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Нанася $APPLY_HEALTH щети чрез изсмукване на жизнена сила $RATE"}

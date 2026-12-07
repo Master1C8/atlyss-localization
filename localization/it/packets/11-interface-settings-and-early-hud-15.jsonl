@@ -1,0 +1,90 @@
+{"id":["asset","resources.assets",106960,["m_Text"]],"target":"/","retention":"Retain the stock numeral or symbol for gauge separation."}
+{"id":["asset","resources.assets",106977,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for attribute-point count."}
+{"id":["asset","resources.assets",107091,["m_Text"]],"target":"II","retention":"Retain the stock numeral or symbol for the first action-slot marker."}
+{"id":["asset","resources.assets",107093,["m_Text"]],"target":"12","retention":"Retain the stock numeral or symbol for the first slot’s mana cost."}
+{"id":["asset","resources.assets",107114,["m_Text"]],"target":"Console dell’host"}
+{"id":["asset","resources.assets",107119,["m_Text"]],"target":"12","retention":"Retain the stock numeral or symbol for the first slot’s Vigore cost."}
+{"id":["asset","resources.assets",107189,["m_Text"]],"target":"22","retention":"Retain the stock numeral or symbol for character level in the first widget."}
+{"id":["asset","resources.assets",107190,["m_Text"]],"target":"Attiva shader Bitcrush"}
+{"id":["asset","resources.assets",107193,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",107195,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",107219,["m_Text"]],"target":"Movimento\nRinfodera arma (premi)"}
+{"id":["asset","resources.assets",107247,["m_Text"]],"target":"Disattiva il bagliore dell’incantamento"}
+{"id":["asset","resources.assets",107276,["m_Text"]],"target":"99","retention":"Retain the stock numeral or symbol for dungeon key count."}
+{"id":["asset","resources.assets",107284,["m_Text"]],"target":"Slot abilità 6"}
+{"id":["asset","resources.assets",107285,["m_Text"]],"target":"Slot abilità 6"}
+{"id":["asset","resources.assets",107380,["m_Text"]],"target":"Comandi"}
+{"id":["asset","resources.assets",107381,["m_Text"]],"target":"Comandi"}
+{"id":["asset","resources.assets",107400,["m_Text"]],"target":"Interagisci\nSlot abilità"}
+{"id":["asset","resources.assets",107476,["m_Text"]],"target":"Annulla"}
+{"id":["asset","resources.assets",107519,["m_Text"]],"target":"Impostazioni del cursore"}
+{"id":["asset","resources.assets",107520,["m_Text"]],"target":"Impostazioni del cursore"}
+{"id":["asset","resources.assets",107564,["m_Text"]],"target":"Movimento"}
+{"id":["asset","resources.assets",107565,["m_Text"]],"target":"Movimento"}
+{"id":["asset","resources.assets",107567,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for experience."}
+{"id":["asset","resources.assets",107602,["m_Text"]],"target":"Scatto"}
+{"id":["asset","resources.assets",107614,["m_Text"]],"target":"Tonalità dei capelli"}
+{"id":["asset","resources.assets",107617,["m_Text"]],"target":"Cursore hardware"}
+{"id":["asset","resources.assets",107618,["m_Text"]],"target":"Cursore hardware"}
+{"id":["asset","resources.assets",107626,["m_Text"]],"target":"Ripristina"}
+{"id":["asset","resources.assets",107675,["m_Text"]],"target":"Slot abilità 3"}
+{"id":["asset","resources.assets",107676,["m_Text"]],"target":"Slot abilità 3"}
+{"id":["asset","resources.assets",107726,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for level counter."}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",1,"m_Text"]],"target":"Media"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",2,"m_Text"]],"target":"Bassa"}
+{"id":["asset","resources.assets",107732,["m_Options","m_Options",3,"m_Text"]],"target":"Molto bassa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",0,"m_Text"]],"target":"Alta"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",1,"m_Text"]],"target":"Media"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",2,"m_Text"]],"target":"Bassa"}
+{"id":["asset","resources.assets",107733,["m_Options","m_Options",3,"m_Text"]],"target":"Molto bassa"}
+{"id":["asset","resources.assets",107769,["m_Text"]],"target":"Danni / Statistiche base"}
+{"id":["asset","resources.assets",107797,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","resources.assets",107798,["m_Text"]],"target":"Opzione A"}
+{"id":["asset","resources.assets",107813,["m_Text"]],"target":"Slot abilità 4"}
+{"id":["asset","resources.assets",107833,["m_Text"]],"target":"22","retention":"Retain the stock numeral or symbol for character level in the second widget."}
+{"id":["asset","resources.assets",107851,["m_Text"]],"target":"Coda"}
+{"id":["asset","resources.assets",107892,["m_Text"]],"target":"Aspetto del cursore"}
+{"id":["asset","resources.assets",107895,["m_Text"]],"target":"Nascondi contatore FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107896,["m_Text"]],"target":"Nascondi contatore FPS <color=cyan>(FPS XX)</color>"}
+{"id":["asset","resources.assets",107903,["m_Text"]],"target":"Filtro anisotropico"}
+{"id":["asset","resources.assets",107915,["m_Text"]],"target":"Nome abilità"}
+{"id":["asset","resources.assets",107925,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for evasion."}
+{"id":["asset","resources.assets",107932,["m_Text"]],"target":"Annulla"}
+{"id":["asset","resources.assets",107964,["m_Text"]],"target":"Luminosità"}
+{"id":["asset","resources.assets",107980,["m_Text"]],"target":"99","retention":"Retain the stock numeral or symbol for Shadow resistance."}
+{"id":["asset","resources.assets",108056,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108078,["m_Text"]],"target":"12","retention":"Retain the stock numeral or symbol for the second slot’s mana cost."}
+{"id":["asset","resources.assets",108088,["m_Text"]],"target":"Livello richiesto"}
+{"id":["asset","resources.assets",108092,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108102,["m_Text"]],"target":"12","retention":"Retain the stock numeral or symbol for the second slot’s Vigore cost."}
+{"id":["asset","resources.assets",108122,["m_Text"]],"target":"Movimento laterale mentre attacchi e ti muovi"}
+{"id":["asset","resources.assets",108123,["m_Text"]],"target":"Movimento laterale mentre attacchi e ti muovi"}
+{"id":["asset","resources.assets",108142,["m_Text"]],"target":"Modifica"}
+{"id":["asset","resources.assets",108156,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for Dexterity."}
+{"id":["asset","resources.assets",108243,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108244,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108268,["m_Text"]],"target":"0","retention":"Retain the stock numeral or symbol for magic power."}
+{"id":["asset","resources.assets",108368,["m_Text"]],"target":"Luminosità"}
+{"id":["asset","resources.assets",108382,["m_Text"]],"target":"II","retention":"Retain the stock numeral or symbol for the second action-slot marker."}
+{"id":["asset","resources.assets",108396,["m_Text"]],"target":"Volume voce\n"}
+{"id":["asset","resources.assets",108397,["m_Text"]],"target":"Volume voce\n"}
+{"id":["asset","resources.assets",108419,["m_Text"]],"target":"Tieni premuto il tasto di movimento laterale"}
+{"id":["asset","resources.assets",108445,["m_Text"]],"target":"Alza la guardia (tieni premuto)\nSelezione UI -"}
+{"id":["asset","resources.assets",108476,["m_text"]],"target":"Messaggio dell’evento"}
+{"id":["asset","resources.assets",108497,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108498,["m_Text"]],"target":"Assegnazione tasto"}
+{"id":["asset","resources.assets",108514,["m_Text"]],"target":"Critico magico"}
+{"id":["asset","resources.assets",108539,["m_Text"]],"target":"99","retention":"Retain the stock numeral or symbol for skill point notice."}
+{"id":["asset","resources.assets",108555,["m_Text"]],"target":"Slot abilità 5"}
+{"id":["asset","resources.assets",108560,["m_Text"]],"target":"Bilineare (uniforme)"}
+{"id":["asset","resources.assets",108561,["m_Text"]],"target":"Bilineare (uniforme)"}
+{"id":["asset","resources.assets",108563,["m_Text"]],"target":"Mostra i contatori di ricarica negli slot azione"}
+{"id":["asset","resources.assets",108572,["m_Text"]],"target":"Canali audio"}
+{"id":["asset","resources.assets",108628,["m_Text"]],"target":"Slot rapido 2"}
+{"id":["asset","resources.assets",108629,["m_Text"]],"target":"Slot rapido 2"}
+{"id":["asset","resources.assets",108632,["m_Text"]],"target":"Annulla"}
+{"id":["asset","resources.assets",108645,["m_Text"]],"target":"Tonalità dei capelli"}
+{"id":["asset","resources.assets",108660,["m_Text"]],"target":"Slot abilità 2"}
+{"id":["asset","resources.assets",108672,["m_Text"]],"target":"II","retention":"Retain the stock numeral or symbol for the alternate slot indicator."}
+{"id":["asset","resources.assets",108701,["m_Text"]],"target":"Impostazioni comandi"}

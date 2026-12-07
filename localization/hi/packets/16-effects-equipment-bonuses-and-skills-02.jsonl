@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"विष"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>क्रॉस</color> की कौशल शक्ति में बढ़त: <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>ढाल प्रहार</color> की कौशल शक्ति में बढ़त: <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>धार वाले हथियारों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>जानलेवा वार</color> की कौशल शक्ति में बढ़त: <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>कटारों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>प्रवाह-पंजा</color> की कौशल शक्ति में बढ़त: <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>राजदंडों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>पटकनी</color> की कौशल शक्ति में बढ़त: <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>विशाल धार वाले हथियारों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>लूट का दिन</color> की कौशल शक्ति में बढ़त: <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>धनुषों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>रेस्टोरा</color> की कौशल शक्ति में बढ़त: <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"अंतिम वार किसी लक्ष्य को लगने पर स्वास्थ्य लौटाने वाला वरदान मिलता है।"}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>अंतिम वार</color> की कौशल शक्ति में बढ़त: <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>विशाल धार वाले हथियारों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>विषैला निशाना</color> की कौशल शक्ति में बढ़त: <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>धनुषों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>प्रवाह-बाण</color> की कौशल शक्ति में बढ़त: <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"<color=yellow>घंटों</color> की क्षति में अतिरिक्त बढ़त: <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>अंतिम वार</color> की कौशल शक्ति में बढ़त: <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"<color=yellow>विषैला निशाना</color> की कौशल शक्ति में बढ़त: <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"प्रेत-चूर्ण"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"नज़रों से ओझल। हमला करते ही असर ख़त्म।"}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"ललकार"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"ख़तरा बढ़ाता है, रक्षा $STAT_DEFENSE और हमले की शक्ति $STAT_ATTACKPOWER घटाता है।"}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"एड्रेनलिन"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"सारा दमखम लौट आया।"}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"ख़ून की धार"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"ख़ून बहने से $APPLY_HEALTH क्षति $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"प्रचंड क्रोध"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"सभी शक्ति आँकड़े $STAT_ATTACKPOWER बढ़ाता है।"}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"ढाल प्रहार"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"सुन्न।"}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"आघात तरंग"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"सुन्न।"}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"पटकनी"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"चलने की रफ़्तार $MOVSPEED घटाता है। रक्षा $STAT_DEFENSE घटाता है।"}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"क्रॉस की चमक"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"जादुई रक्षा $STAT_MAGICDEFENSE घटाता है।"}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"प्रवाह-भाला"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"सुन्न।"}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"शक्ति-संचार"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"जादुई शक्ति $STAT_MAGICPOWER और जादुई रक्षा $STAT_MAGICDEFENSE बढ़ाता है।"}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"नोवा"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"सुन्न।"}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"प्रिज़्म"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"$ABSORB तक की क्षति सोखता है।"}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"काला बादल"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"दृष्टि चली गई। वार की सटीकता $ACCURACY घटी।"}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"भय"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"भय। नियंत्रण संभव नहीं।"}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"तेज़ी"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"कौशल चलाने और दोबारा चलाने के लिए तैयार होने की रफ़्तार बढ़ाता है।"}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"मोल्टा"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"आग लगी है। $APPLY_HEALTH अग्नि क्षति $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"विनाश"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"$APPLY_HEALTH छाया क्षति पहुँचाता है $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"जेनेसिस"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"पवित्र प्रतिरोध $STAT_RESISTHOLY घटाता है।"}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"हीलॉस"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"$BASEPOWER स्वास्थ्य लौटाता है $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"छाया से रक्षा"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"छाया प्रतिरोध $STAT_RESISTSHADOW और जादुई रक्षा $STAT_MAGICDEFENSE बढ़ाता है।"}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"काँटों का जाल"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"$BASEPOWER प्रकृति क्षति पहुँचाता है $RATE चलने की रफ़्तार $MOVSPEED घटाता है।"}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"छल की मोहर"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"बचाव $STAT_EVASION बढ़ता है। क्रिटिकल वार की संभावना $STAT_CRITRATE बढ़ती है। दक्षता की शक्ति $STAT_DEXPOWER बढ़ाता है।"}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"जानलेवा वार"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"रक्षा $STAT_DEFENSE घटाता है। चलने की रफ़्तार $MOVSPEED घटाता है।"}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"धुंध का परदा"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"ओझल करता है और $BASEPOWER स्वास्थ्य लौटाता है $RATE हमला करने पर असर ख़त्म हो जाएगा।"}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"लूट का दिन"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"लुटेरे ने सुन्न कर लूट लिया। $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"विषैला निशाना"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH प्रकृति क्षति $RATE रक्षा $STAT_DEFENSE घटाता है।"}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"छर्रा-बंदूक"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"घंटा"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"मंत्रग्रंथ"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"निहत्था"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"विशाल धार"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"गदा"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"लंबे दंड का हथियार"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"वरदान"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"अभिशाप"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"तत्परता"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"अगला उपयुक्त कौशल बिना किसी ख़र्च के तुरंत चलेगा। $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"अंतर ध्यान"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"अगला उपयुक्त वार क्रिटिकल होना तय है।"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"एक क़दम आगे"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"चलने की रफ़्तार $MOVSPEED और बचाव $STAT_EVASION बढ़ाता है।"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"स्वास्थ्य लाभ"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"$BASEPOWER स्वास्थ्य लौटाता है $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"चूसक जोंक"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"जीवन सोखकर $APPLY_HEALTH क्षति $RATE"}

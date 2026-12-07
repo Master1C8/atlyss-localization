@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Echipament (fila {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Consumabile (fila {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Obiecte de schimb (fila {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Consumabile"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Obiecte de schimb"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Carte de clasă)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Sul de abilitate)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (Încheiată)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (În desfășurare)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Misiune neîndeplinită"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Încheie misiunea"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Alege o misiune"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Misiune blocată"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Misiune neîndeplinită"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Jurnalul de misiuni e plin"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Acceptă misiunea"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Misiune blocată"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"EXP {0} / {1} ({2}%)","retention":"The quest selector’s experience strip uses the shared abbreviation and numeric layout."}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"MAX","retention":"Fits the quest panel’s experience cap."}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Consumabile"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Obiecte de schimb"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Obiecte vândute"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Cumpără obiectul"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Cumpără mai multe bucăți"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Aici nu se cumpără obiecte."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Aici nu se cumpără obiecte."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Fără valoare"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Aici nu se cumpără obiectul ăsta."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Nu ai destule resurse: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Empty shop value indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Consumabile"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Obiecte de schimb"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Obiecte vândute"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Iluzie: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Aspectul nu poate fi schimbat"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Initial quantity stays at one."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Misiune abandonată: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Aspect"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Aruncă obiectul"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Împarte teancul"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Vinde mai multe bucăți"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Vinde obiectul"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Pune obiectul la vrăjit"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Pune în depozit"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Aruncă obiectul"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Blochează arma"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Arată / Ascunde"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Elimină aspectul"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Scoate echipamentul"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Sortează obiectele"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Consumabile"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Obiecte de schimb"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Echipament"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Aspect"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Statistici"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Prea scump"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Salvează și ieși"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - vers. "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Fișierul personajului a fost salvat..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Fișierul personajului a fost salvat..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Jurnal de misiuni ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Misiuni încheiate: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Misiuni încheiate: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (nv-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Misiune blocată."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} EXP"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Joins the quest reward amount and label without stock prose."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Marker for the cleared quest-detail field."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(nv-{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(nv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Carte de clasă)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Sul de abilitate)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Slot liber"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Pagina ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Pagina ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Carte de abilități generale"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" — Carte de abilități"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" — Carte de abilități"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Abilități generale"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" — Abilități"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" — Abilități"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Valoare de bază:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (Sănătate maximă)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (Mană maximă)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (Rezistență maximă)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (Putere de atac)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (Putere bazată pe Dexteritate)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (Putere magică)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (Apărare)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (Apărare magică)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (Critic fizic %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (Critic magic %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (Evitare %)"}

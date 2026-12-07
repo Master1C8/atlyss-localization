@@ -1,0 +1,546 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "entries": [
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89334,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>The Rageboars are still flowing in droves.</color> I can tell they are in constant pain, crying out to be put out of their misery. I desire for them to be put to rest once more.\n\n<color=yellow>Slay 20 more Rageboars.</color> Be advised that going deep in the Fortress can get you killed if you're not careful.\n",
+      "targetText": "<color=cyan>Яростные кабаны всё ещё идут целыми стадами.</color> Вижу, как они мучаются. Они кричат, будто молят о смерти. Хочу снова дать им покой.\n\n<color=yellow>Убей ещё 20 яростных кабанов.</color> Берегись: в глубине крепости легко погибнуть по неосторожности.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89335,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>The Rageboars are vicious creatures... Be mindful of them, as they are much stronger than any ordinary Mekboar.</color> It saddens me to see fellow Boarus become such vile creatures.\n\n<color=cyan>Entering the Bularr Fortress grounds, it's overrun with the damn things.</color> There's no telling how painful and traumatic the process of becoming a Rageboar is, but it's best to leave these questions unanswered.\n\n<color=yellow>Slay 20 Rageboars.</color> Be advised that going deep in the Fortress can get you killed if you're not careful.\n",
+      "targetText": "<color=cyan>Яростные кабаны — свирепые твари… Берегись их: любой из них куда сильнее обычного мехокабана.</color> Горько видеть, во что превратились мои собратья-боарусы.\n\n<color=cyan>Подступы к крепости Буларр кишат этими проклятыми тварями.</color> Страшно представить, сколько боли приходится пережить, чтобы стать яростным кабаном. Лучше оставить этот вопрос без ответа.\n\n<color=yellow>Убей 20 яростных кабанов.</color> Берегись: в глубине крепости легко погибнуть по неосторожности.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89336,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "These Mekboar aren't what they used to be. I can't even recognize them other than the remaining fur coats and the flesh they have. <color=cyan>They are mechanical, reconstructed abominations that must be put out of their misery.</color>\n\nWe must purge what remains of this valley, from top to bottom. All of these Mekboar must be eradicated...\n\n<color=yellow>Bring me 15 Rageboar Heads, 12 Boomboar Heads, and 3 Warboar Heads.</color> I will reward you for your efforts.\n",
+      "targetText": "Эти мехокабаны уже не те, что прежде. От прежнего облика остались лишь шерсть да плоть. <color=cyan>Их перестроили в механических чудовищ. Надо избавить их от мучений.</color>\n\nНадо очистить всё, что осталось от долины, от края до края. Всех этих мехокабанов нужно истребить…\n\n<color=yellow>Принеси 15 голов яростных кабанов, 12 голов громокабанов и 3 головы боевых кабанов.</color> Я вознагражу тебя за труды.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89337,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "If you're looking to help me, there's somewhat of a tall order I'd ask of you. It's not something I could do with my own abilities, and the last thing I would want is to be mutilated and transformed into a Mekboar.\n\n<color=cyan>Since the shattering of the world, the Bularr Fortress has gone through a bit of a... \"makeover\". It is now a temple for the witches' sick creation.</color>\n\n<color=yellow>Inside, there are three rooms of which that contain some of the most fierce Mekboars in the valley.</color>\n\n<color=cyan>In the deepest chamber dwells the strongest Mekboar one could ever face. The only thing left of his dignity, is his name: \"Galius\".</color>\n\nGalius was a kind, pure, softspoken ruler of the Boarus kingdom, but now he is a twisted manifestation of filth and hatred.\n\n<color=yellow>Enter the Bularr Fortress, and put an end to Galius.</color> Return to me once you have. Have faith in yourself, the guardians of Sanctum are watching you closely.\n",
+      "targetText": "Если хочешь мне помочь, у меня есть непростое поручение. Сам я с ним не справлюсь, а меньше всего мне хочется, чтобы меня изувечили и превратили в мехокабана.\n\n<color=cyan>После Раскола крепость Буларр, скажем так, слегка преобразилась. Теперь это храм уродливого творения ведьм.</color>\n\n<color=yellow>Внутри три зала. В них обитают одни из самых свирепых мехокабанов долины.</color>\n\n<color=cyan>В самом дальнем зале живёт сильнейший из них. От его достоинства осталось лишь имя — Галиус.</color>\n\nНекогда Галиус был добрым, чистым душой и тихим правителем боарусов. Теперь он — порождение грязи и ненависти.\n\n<color=yellow>Войди в крепость Буларр и покончи с Галиусом.</color> Потом возвращайся ко мне. Верь в себя: хранители Санктума внимательно следят за тобой.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89338,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Hm? How is that possible? Galius is still among us, even after his demise? What kind of trickery is this?</color>\n\nI think overtaking this fortress might be a taller order, friend. Whatever that damn witch did to my people might not be able to rest eternally... I will find a way to make this place surrender.\n\nThe vengeance within me is a flame that will never extinguish. <color=yellow>Help me slay that filthy beast again, and I will reward you.</color>",
+      "targetText": "<color=cyan>М? Как такое возможно? Галиус всё ещё среди нас, даже после гибели? Что за уловка?</color>\n\nПохоже, взять эту крепость будет труднее, чем я думал. После того, что проклятая ведьма сделала с моим народом, нам, возможно, уже не обрести вечного покоя… Я найду способ заставить крепость сдаться.\n\nЖажда мести горит во мне неугасимым пламенем. <color=yellow>Помоги мне снова убить эту мерзкую тварь, и я тебя вознагражу.</color>"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89342,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Ah... I have something you tell you, little one... Something has been bothering me, and I'd like for you to help me if you could.\n\n<color=cyan>You see, the Mekboars in Tuul Valley are more than just spearheaded creatures. Deeper in the valley is the Tuul Enclave.</color> Going there may be familiar to you, as it is overrun with the powers of my own...\n\n...Why is that? O-oh, well... it's because the creatures have copied my studies! <color=cyan>Before the shattering of the world, the Enclave was an outpost for Mystics to learn their powers.</color> The Mekboars took over, learned my powers, and became Wizboars.\n\n<color=yellow>For any Wizboar you find, slay 18 of them and bring me 10 of their scepters...</color> Please be careful!\n",
+      "targetText": "Ах… Мне нужно кое-что тебе рассказать, дитя… Одно дело не даёт мне покоя. Если можешь, помоги мне.\n\n<color=cyan>Видишь ли, мехокабаны в Долине Туул умеют не только орудовать копьями. В глубине долины есть Анклав Туул.</color> Там многое может показаться тебе знакомым: повсюду следы силы, которой владею и я…\n\n…Почему? О-о, дело в том, что эти создания переняли мои знания! <color=cyan>До Раскола анклав служил заставой, где мистики учились владеть силой.</color> Мехокабаны захватили его, освоили мои приёмы и стали кабанами-магами.\n\n<color=yellow>Убей 18 кабанов-магов и принеси мне 10 их скипетров…</color> Пожалуйста, будь осторожнее!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89347,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Ah, It's quite nice to see you again, little one... I have been watching your growth in this world, and it's a sight to behold.\n\nYou may find this an odd quest, <color=cyan>but I am looking for a way to further assist you in battle...</color> <color=yellow>In the hardest Crescent Grove, there is a magical cloak that I can imbue my powers to.</color>\n\nYes, much like a blank canvas, there are many possibilties. <color=yellow>Bring me a Nulversa Cape, 5 Flux Stones, and 8 Fluxferns...</color> \n\nDoing this task, I can make the cape hone more potent magical power...\n",
+      "targetText": "Ах, как приятно снова видеть тебя, дитя… Я наблюдаю за твоими успехами в этом мире и не могу нарадоваться.\n\nПоручение может показаться странным, <color=cyan>но я ищу способ лучше помочь тебе в бою…</color> <color=yellow>В самой трудной Полулунной роще можно найти волшебный плащ, в который я могу вложить свою силу.</color>\n\nДа, он словно чистый холст: возможности безграничны. <color=yellow>Принеси мне плащ Нульверсы, 5 камней потока и 8 папоротников потока…</color>\n\nТогда я смогу наделить плащ более мощной магической силой…\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89348,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "While many of my books and knick-knacks are secure here in Sanctum, there is one lost that held quite dear to me, little one...\n\n<color=cyan>Of course, an important booklet to me is torn to pieces, scattered about this broken world. It is called the Glyphik Booklet, and it grants the holder the great benefits of magic power!</color>\n\nMuch like the Sigils, I can sense where the missing pages could be found... <color=yellow>You can find them in Luvora Garden, Tuul Enclave, the Hard Crescent Grove, and the Bularr Fortress. I'm not certain who holds these pages, but I know creatures within those locales have them.</color>\n\n<color=cyan>If you find all the pages, bring them back to me, and I will grant you the Glyphik Booklet for your own keeping...</color> It will be a token of my gratitude.\n\nSafe travels...\n",
+      "targetText": "Многие мои книги и безделушки в безопасности здесь, в Санктуме. Но одна вещь пропала, и она была мне особенно дорога, дитя…\n\n<color=cyan>Моя драгоценная книжица разорвана. Её страницы разлетелись по этому расколотому миру. Называется она Книжица глифов и дарует владельцу великую магическую силу!</color>\n\nСледы пропавших страниц я чувствую так же, как следы печатей… <color=yellow>Ищи их в Саду Лувора, Анклаве Туул, трудной Полулунной роще и крепости Буларр. Не знаю, у кого именно они, но страницы точно у местных созданий.</color>\n\n<color=cyan>Если соберёшь все страницы, принеси их мне. Книжица глифов тогда останется у тебя…</color> В знак моей благодарности.\n\nДоброго пути…\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89350,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Hmph, those nasty Slimeks don't seem to quit. <color=cyan>The Effold Terrace</color> could benefit by some immediate cleanup... \n\nPerhaps you could do me a favor and show them a little force of your skill? <color=yellow>Slay 15 Slimeks and their Slime Diva,</color> then return to me when you can...\n",
+      "targetText": "Хм, эти противные слизняки никак не уймутся. <color=cyan>Террасу Эффолд</color> пора бы привести в порядок…\n\nМожет, окажешь мне услугу и покажешь им, на что способно твоё умение? <color=yellow>Убей 15 слизняков и их Диву слизней,</color> а затем возвращайся, как сможешь…\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89351,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Slimes ambushed you in the Catacombs? Well then... <color=cyan>It seems that we have a Slime Diva in our midst!</color>\n\nWith the sigil from the Catacombs restored by your lovely soul, <color=yellow>the portal leading to the Effold Terrace should be open to you now.</color>\n\nOh yes! Of course... for every sigil we restore, portals tied to them will re-open! <i>This is your destiny, little one!</i>\n\n<color=cyan>The portal to the Effold Terrace can be found near the forked road in the Outer Sanctum.</color> From what I see in the Terrace, it's infested with filthy Slimeks! Unlike ordinary slimes, they are matured and much stronger...\n\n<color=yellow>Slay 15 Slimeks and defeat their queen who dwells deep in the Terrace... We must put an end to her maddness! Once you have done this, return to me safely...</color>\n",
+      "targetText": "Тебя атаковали слизни в катакомбах? Вот как… <color=cyan>Похоже, среди них появилась Дива слизней!</color>\n\nТвоя прекрасная душа восстановила печать в катакомбах, <color=yellow>и теперь портал на Террасу Эффолд должен быть открыт для тебя.</color>\n\nАх да, конечно… С каждой восстановленной печатью вновь открываются связанные с ней порталы! <i>Такова твоя судьба, дитя!</i>\n\n<color=cyan>Портал на Террасу Эффолд находится у развилки в Окрестностях Санктума.</color> Судя по тому, что я вижу, терраса кишит мерзкими слизняками! Это взрослые слизни, куда сильнее обыкновенных…\n\n<color=yellow>Убей 15 слизняков и одолей их королеву, которая обитает в глубине террасы… Нужно положить конец её безумию! Когда справишься, возвращайся благополучно…</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89352,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "It's concerning, little one. <color=cyan>There are droves of ancient Golems roaming around Crescent Keep,</color> and they are quite hostile... \n\nThe Golems were once peaceful constructs that fended off monsters, but now they have turned to aid them instead. <color=cyan>I can only assume that the shattering of the world caused this, and the gems held in their heads drove them into madness...</color> Either way, I must study this matter. \n\n<color=yellow>Defeat 15 Golems small and large, and collect 15 of their gems.</color> A reward for your troubles will be in order...",
+      "targetText": "Это тревожит меня, дитя. <color=cyan>По Полулунной цитадели бродят толпы древних големов,</color> и настроены они враждебно…\n\nРаньше големы были мирными созданиями и защищали нас от чудовищ. Теперь они помогают чудовищам. <color=cyan>Полагаю, всё началось с Раскола, а камни в головах големов довели их до безумия…</color> Как бы то ни было, мне нужно разобраться.\n\n<color=yellow>Победи по 15 малых и больших големов и собери 15 камней големов.</color> Я вознагражу тебя за труды…"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89357,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>During the night,</color> the Wisps from the Catacombs nearby disturb the Outer Sanctum. Some Greater Wisps may also be found deeper within the Catacombs itself.\n\n<color=yellow>Eradicate 8 Lesser Wisps and 5 Greater Wisps.</color>\nBe careful, because <color=cyan>Wisps can curse you.</color> Come back to me once the undead blood is on your hands.",
+      "targetText": "<color=cyan>По ночам</color> огоньки из ближайших катакомб тревожат Окрестности Санктума. Высших огоньков можно встретить и в глубине самих катакомб.\n\n<color=yellow>Уничтожь 8 малых огоньков и 5 высших огоньков.</color>\nБерегись: <color=cyan>огоньки могут проклясть тебя.</color> Возвращайся, когда твои руки будут в крови нежити."
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89358,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "The Slimes are quite the nuisance outside Sanctum. Fending them off would help us greatly from any further complications.\n\n<color=cyan>Slimes are commonly found during the daytime.</color> <color=yellow>Gather 5 Slime Cores, 5 Slime Ears and kill 12 Slimes.</color> The cores and the ears of the slimes will make good glue for my broken weapons. Now go, lost one.\n",
+      "targetText": "Слизни доставляют немало хлопот за пределами Санктума. Если отогнать их, мы избежим многих бед.\n\n<color=cyan>Слизни обычно появляются днём.</color> <color=yellow>Собери 5 ядер слизней, 5 ушей слизней и убей 12 слизней.</color> Из ядер и ушей выйдет хороший клей для моего сломанного оружия. Ступай, заблудшая душа.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89363,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV15-20) Crescent Grove Quest]</color>\n<color=cyan>The Crescent Grove is a malice to this world.</color> The creatures that swarm within the grove are not up to snuff to our standards, lost one. Silence them, and put their corrupted minds to rest.\n\n<color=yellow>Destroy 20 Deadwoods, 10 Carbuncles, 10 Red and Blue Minchrooms, and 15 Monoliths.</color> Return to me at once when your task is completed.\n",
+      "targetText": "<color=yellow>[(Ур. 15-20) Задание Полулунной рощи]</color>\n<color=cyan>Полулунная роща — язва на теле этого мира.</color> Твари, что там кишат, по нашим меркам никуда не годятся, заблудшая душа. Заставь их умолкнуть и дай покой их осквернённому разуму.\n\n<color=yellow>Уничтожь 20 сухостоев, 10 карбункулов, по 10 красных и синих минчрумов и 15 монолитов.</color> Как только выполнишь задание, сразу возвращайся.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89364,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV15-20) Crescent Grove Quest]</color>\nI see that you have aligned yourself well against the foes in Crescent Keep. Good work, lost one. <color=cyan>It is time now to take a step further beyond the Keep, to the Crescent Grove.</color> What you will witness there is a foul swarm of dark magics, with many of our fallen kind from ages past embracing the corruption.\n\nThere are two brothers, whom I was once familiar with. They are now wicked Carbuncles, meeting the same fate the others have. <color=cyan>The brothers created a golem, one that is capable of tearing the world asunder.</color> We must put an end to their cowardice. <color=yellow>Destroy the Colossus, then return to me.</color>\n\n<color=yellow>If you haven't done so, speak to Angela. She can guide you to the Crescent Grove.</color>\n",
+      "targetText": "<color=yellow>[(Ур. 15-20) Задание Полулунной рощи]</color>\nВижу, ты хорошо справляешься с врагами в Полулунной цитадели. Хорошая работа, заблудшая душа. <color=cyan>Пора идти дальше, за цитадель, в Полулунную рощу.</color> Там всё пропитано гнусной тёмной магией. Многие из наших собратьев, павших в давние времена, отдались скверне.\n\nДвух братьев я когда-то знал лично. Теперь они злобные карбункулы: их постигла та же участь, что и остальных. <color=cyan>Братья создали голема, способного разорвать мир на части.</color> Надо положить конец их трусости. <color=yellow>Уничтожь Колосса и возвращайся ко мне.</color>\n\n<color=yellow>Если ещё не довелось поговорить с Анджелой, сделай это. Она укажет путь в Полулунную рощу.</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89365,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV20-25) Crescent Grove Quest]</color>\n<color=cyan>The Crescent Grove is retaliating our force, lost one. The creatures within are stronger and far more deadlier.</color> I am greatly disappointed in the Oathkin who have succumbed to this corruption... They must be punished.\n\n<color=yellow>Destroy 20 Barknaughts, 10 Death Knights, 10 Aqua and Gale Muchrooms, and 15 Demigolems.</color> Return to me at once when your task is completed.\n",
+      "targetText": "<color=yellow>[(Ур. 20-25) Задание Полулунной рощи]</color>\n<color=cyan>Полулунная роща даёт нам отпор, заблудшая душа. Твари там стали сильнее и куда опаснее.</color> Я глубоко разочарован в Клятвенных, которые поддались скверне… Они должны быть наказаны.\n\n<color=yellow>Уничтожь 20 корорыцарей, 10 рыцарей смерти, по 10 водяных и вихревых мачрумов и 15 полуголемов.</color> Как только выполнишь задание, сразу возвращайся.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89366,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>There is a cloak hidden in the hardest Crescent Grove that you can find, lost one.</color>\n\nSeek it, and I can form it into a much stronger, valiant piece. It will resemble the blood of our foes, so that they will tremble when they watch you approach them.\n\n<color=yellow>Gather a Nulversa Cape, 5 Might Stones, and 8 Burnroses.</color> I will then begin the ritual, and you will leave here with more power.\n",
+      "targetText": "<color=cyan>В самой трудной Полулунной роще спрятан плащ, заблудшая душа.</color>\n\nРазыщи его, и я сделаю из него более крепкое облачение, достойное храбреца. Оно будет цвета крови наших врагов. Пусть дрожат, когда увидят, что ты идёшь к ним.\n\n<color=yellow>Собери плащ Нульверсы, 5 камней мощи и 8 огнероз.</color> Тогда я начну обряд, и ты уйдёшь отсюда с новой силой.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89368,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "You're looking more tough, lost one. Why don't we try something a little more challenging?\n\n<color=cyan>There is a portal leading to the Tuul Valley, in the Outer Sanctum.</color> There you will witness the valley swarming with pitiful creatures known as Mekboars. They brand devastating weapons on their heads, looking to pick a fight with anyone who treads on their turf.\n\nThe Mekboars are a threat to us-- more than the slimes, at the very least. The less we dwindle their numbers, the more will come to outnumber our force. \n\n<color=yellow>Display your skill by slaying 20 Mekboars and gather 8 of their spears.</color>\n\nReturn to me when you have done your duty.\n",
+      "targetText": "Вижу, сил у тебя прибавилось, заблудшая душа. Почему бы не взяться за что-нибудь посложнее?\n\n<color=cyan>В Окрестностях Санктума есть портал в Долину Туул.</color> В долине полно жалких созданий, которых зовут мехокабанами. Они носят на головах грозное оружие и норовят затеять драку с любым, кто ступит на их землю.\n\nМехокабаны нам угрожают, и куда серьёзнее слизней. Чем меньше мы проредим их ряды, тем больше будет их численный перевес.\n\n<color=yellow>Покажи своё мастерство: убей 20 мехокабанов и собери 8 их копий.</color>\n\nКогда исполнишь долг, возвращайся ко мне.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89380,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "If you'd like to make some Dense Ingots, let's make the dang thangs! <color=yellow>Bring me over 5 Dense Ore and 3 pieces of Coal!</color>\n\n\n<color=cyan>You can find some Dense Ore in Arcwood Pass, on the road that leads to the Sanctum Catacombs! Both the hefty and dense stones have em!</color>\n",
+      "targetText": "Хочешь слитки плотной руды? Так давай их выплавим! <color=yellow>Принеси мне 5 кусков плотной руды и 3 куска угля!</color>\n\n\n<color=cyan>Плотная руда есть на перевале Арквуд, на дороге к Катакомбам Санктума! Ищи её и в увесистых, и в плотных камнях!</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89381,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "If you'd like to make some Amberite Ingots, let's make the dang thangs! <color=yellow>Bring me over 5 Amberite Ore and 3 Copper Clusters!</color>\n\n\n<color=cyan>You can find some Amberite Ore in Tuul Valley, just watch out for those wild Mekboars that wander around there!</color>\n",
+      "targetText": "Хочешь слитки амберита? Так давай их выплавим! <color=yellow>Принеси мне 5 кусков амберитовой руды и 3 сростка меди!</color>\n\n\n<color=cyan>Амберитовая руда есть в Долине Туул. Смотри в оба: там бродят дикие мехокабаны!</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89382,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "If you'd like to make some Sapphite Ingots, let's make the dang thangs! <color=yellow>Bring me over 5 Sapphite Ore, 5 Copper Clusters, and 3 Iron Clusters!</color>\n\n\n<color=cyan>You can find some Sapphite Ore in the Tuul Enclave. Be very careful, bucko!! There's a lot of dangerous monsters there!</color>\n",
+      "targetText": "Хочешь слитки сапфита? Так давай их выплавим! <color=yellow>Принеси мне 5 кусков сапфитовой руды, 5 сростков меди и 3 сростка железа!</color>\n\n\n<color=cyan>Сапфитовая руда есть в Анклаве Туул. Будь там как можно осторожнее!! В анклаве полно опасных чудовищ!</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89385,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Y'know, I could use somethin' of your help, if ya don't mind! <color=cyan>If you're up to it, I'll let you in on a secret too-- but keep it on the hush hush!</color>\n\nI'm lookin' for a special combination of ghostly goods, <color=cyan>the type that can be mixed into a fine lil' powder that makes you invisible!</color> \n\nIf ya could, <color=yellow>fetch me some Ghostdusts from them undead fellas, and a handful of those weird lil' collars the Geists wear from the Catacombs!</color>\n\nCome back when ya got a good amount of em', ya hear?\n\n<color=cyan>Oh! Make sure ya speak to Angela before ya head on over' there! She can open the way into the Catacombs real easy!</color>\n",
+      "targetText": "Слушай, мне бы твоя помощь пригодилась, если тебе не в тягость! <color=cyan>Если возьмёшься за дело, я открою тебе секрет. Только никому ни слова!</color>\n\nИщу несколько призрачных вещичек. <color=cyan>Из них можно смешать занятный порошок, от которого тебя не видно!</color>\n\nЕсли не трудно, <color=yellow>принеси призрачной пыли с нежити и горстку чудных ошейников, что носят духи в катакомбах!</color>\n\nКак наберёшь достаточно, приходи, ладно?\n\n<color=cyan>О! Сначала обязательно поговори с Анджелой! Она вмиг откроет тебе дорогу в катакомбы!</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89386,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Mmm-hm! What'd ya think of that powder, hun? Pretty nifty, <i>right?</i>\n\nSay, if ya want summore, how bout' you fetch some Ghostdust and Geist Collars? I won't be needin' as many as before. <color=cyan>Keepin' mind-- the Sanctum Catacombs is the best place to get the stuff!</color>\n\n<color=yellow>Bring me... about 20 Ghostdusts and 8 Geist Collars,</color> and I'll whip up nother' batch for ya! <i>I'll make it bigger too.</i>",
+      "targetText": "Угу! Ну как тебе порошок, золотце? Удобная штука, <i>правда?</i>\n\nХочешь ещё? Тогда раздобудь призрачной пыли и ошейников духов. Столько, как в прошлый раз, уже не нужно. <color=cyan>Имей в виду: лучше всего искать всё это в Катакомбах Санктума!</color>\n\n<color=yellow>Принеси мне… где-то 20 порций призрачной пыли и 8 ошейников духов,</color> и я намешаю тебе ещё! <i>На этот раз выйдет побольше.</i>"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89389,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Them Golems in Crescent Keep are strong buggers!</color> Maybe we can take their cores and gems, make somethin' neat outta it! It'd be a chestpiece, a pretty strong one too!\n\n<color=yellow>Bring on over 10 Golem Cores, and 15 Golem Gems,</color> and we'll get that chestpiece made!\n",
+      "targetText": "<color=cyan>Големы в Полулунной цитадели — крепкие чертяки!</color> Может, взять их ядра и камни да сделать из них что-нибудь стоящее? Например, нагрудник. Да такой, чтобы держал удар!\n\n<color=yellow>Принеси 10 ядер и 15 камней големов,</color> и смастерим нагрудник!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89390,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Oh? <color=cyan>Lookin' to make another Golem Chestpiece?</color> I'm gonna be needin' the same materials for it then, hun!\n\n<color=yellow>Bring on over 10 Golem Cores and 15 Golem Gems,</color> and we'll get that chestpiece made!\n",
+      "targetText": "О? <color=cyan>Хочешь ещё один нагрудник голема?</color> Тогда мне понадобятся те же материалы, золотце!\n\n<color=yellow>Принеси 10 ядер и 15 камней големов,</color> и смастерим нагрудник!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89392,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Lookin' to make another Ragespear, hun?</color> Alright! Here's what we're gonna' need:\n\n<color=yellow>1 Mekspear, 1 Rageboar Spear, and 15 Hellsludge Cores!</color>\n\n<color=cyan>Ya can find them Rageboars in Tuul Valley, and Hellsludges in the hardest Sanctum Catacombs.</color> Goodluck!",
+      "targetText": "<color=cyan>Хочешь ещё одно копьё ярости, золотце?</color> Ладно! Вот что нам понадобится:\n\n<color=yellow>1 мехокопьё, 1 копьё яростного кабана и 15 ядер адской жижи!</color>\n\n<color=cyan>Яростные кабаны водятся в Долине Туул, а адская жижа — в самых трудных Катакомбах Санктума.</color> Удачи!"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89393,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Hm, yep! Ya made a Mekspear before, I remember! <color=cyan>Wanna take it to the next level? Y'know, we could...</color>\n\n<color=yellow>Head on over to Tuul Valley, and wrangle them Rageboars for one of their spears!</color> They're a lil' tougher than what you've fought before, so stay focused, hun!\n\n<color=yellow>I'll need some hellsludge cores too, bout' 15 of them, to keep it all together. They're from them Hellsludges in the hardest Sanctum Catacombs. Make sure ya got a Mekspear on hand too!</color>",
+      "targetText": "Угу! Помню, мехокопьё у тебя уже получилось! <color=cyan>Хочешь сделать его ещё круче? Знаешь, можем попробовать…</color>\n\n<color=yellow>Ступай в Долину Туул и добудь копьё у яростных кабанов!</color> Они покрепче прежних противников, так что не зевай, золотце!\n\n<color=yellow>Чтобы всё держалось, мне ещё нужны ядра адской жижи, штук 15. Их добывают с адской жижи в самых трудных Катакомбах Санктума. И не забудь принести мехокопьё!</color>"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89394,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Still got that lil' Golem Chestpiece we made a while back?</color> Lemme tell ya, there's a way to make it <i>even better!</i>\n\n<color=cyan>In the Crescent Grove, there's a much, much stronger type of Golem that dwells there.</color> They are some real nasty buggers!\n\nLet's make a strong chestpiece outta their materials! <color=yellow>Bring me... a Golem Chestpiece, 15 Monolith Cores,  10 Monolith Gems, and lastly, 5 Cursed Notes from them Carbuncles in the Grove!</color>\n\n<i>Whaddya say?</i>\n",
+      "targetText": "<color=cyan>У тебя ещё есть нагрудник голема, который мы давненько сделали?</color> Знаешь, его можно сделать <i>ещё лучше!</i>\n\n<color=cyan>В Полулунной роще водятся големы куда, куда сильнее прежних.</color> Вот уж мерзкие твари!\n\nДавай сделаем крепкий нагрудник из того, что с них добудешь! <color=yellow>Принеси нагрудник голема, 15 ядер монолитов, 10 камней монолитов и, напоследок, 5 проклятых записок с карбункулов из рощи!</color>\n\n<i>Что скажешь?</i>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89395,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Ah! Lookin' for another Monolith Chestpiece, hm? Okay! Here's what we'll need for it:\n\n <color=yellow>Bring me... a Golem Chestpiece, 15 Monolith Cores,  10 Monolith Gems, and lastly, 5 Cursed Notes from them Carbuncles in the Grove!</color>\n\n<i>Whaddya say?</i>\n",
+      "targetText": "А! Хочешь ещё один нагрудник Монолита, да? Ладно! Вот что нам пригодится:\n\n <color=yellow>Принеси нагрудник голема, 15 ядер монолитов, 10 камней монолитов и, напоследок, 5 проклятых записок с карбункулов из рощи!</color>\n\n<i>Что скажешь?</i>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89396,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Lookin' to make somethin' new, hun? I've got a plan for ya, but it'll take some work'!\n\n<color=yellow>In the hardest Crescent Grove,</color> there's some ingredients we can use to create a devastatin' blade! <color=cyan>It's called the Firebreath Blade.</color>\n\nThem Mouths have gotten so strong in the hard grove, they got that breath that'll burn your lil' face off! <color=yellow>Bring me 12 of them glands from those things, a Serrated Blade, and 5 cursed notes!</color>\n\nWhen ya get back, let's get that blade made!\n",
+      "targetText": "Хочешь смастерить что-нибудь новенькое, золотце? Есть у меня задумка, только придётся потрудиться!\n\n<color=yellow>В самой трудной Полулунной роще</color> найдутся материалы для сокрушительного клинка! <color=cyan>Зовётся он Клинком огненного дыхания.</color>\n\nВ трудной роще Пасти так окрепли, что могут запросто опалить тебе личико своим дыханием! <color=yellow>Принеси 12 желез огненного дыхания с этих тварей, Зазубренный клинок и 5 проклятых записок!</color>\n\nВернёшься — смастерим клинок!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89397,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "I may be adept at makin' weapons and armor, but I can do a lil' bit of fashion too! <color=cyan>Have ya got yourself a Nulversa Cape, hun'?</color>\n\n<color=yellow>If not, you can find yourself one' over in the hardest Crescent Grove.</color> Bring one on over', and we can make it stronger using my powers!\n\n<color=yellow>Bring me a Nulversa Cape, 5 Agility Stones, and 8 Vinethorns!</color> We'll get that empty lil' cape formed into somethin' fierce!\n",
+      "targetText": "Оружие и броню я мастерю на славу, да и в нарядах кое-что смыслю! <color=cyan>У тебя есть плащ Нульверсы, золотце?</color>\n\n<color=yellow>Если нет, поищи его в самой трудной Полулунной роще.</color> Принеси плащ, и мы усилим его моей силой!\n\n<color=yellow>Принеси плащ Нульверсы, 5 камней ловкости и 8 шипов лозы!</color> Превратим этот невзрачный плащик в нечто грозное!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89398,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Lookin' to make another' Firebreath blade? Let's do it, hun'!\n\n<color=yellow>Bring me 12 of them glands from those things, a Serrated Blade, and 5 cursed notes!</color>\n\nWhen ya get back, let's get that blade made!\n",
+      "targetText": "Хочешь ещё один Клинок огненного дыхания? Давай сделаем, золотце!\n\n<color=yellow>Принеси 12 желез огненного дыхания с этих тварей, Зазубренный клинок и 5 проклятых записок!</color>\n\nВернёшься — смастерим клинок!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89399,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Hun, did ya loose your Folleycannon?</color> <i>Or sell it?</i> Well, anywho, we can make another' one, but it'll take the same amount of work it did last time around'! No funny business, yeah?\n\n<color=yellow>Bring me 30 Boomboar Gears, 50 Mekboar Nails, 15 Boomboar Pouches, and 8 Mekboar Spines!</color> I know I'm askin' for a lot here, but we gotta make sure this thing will work for ya until the end of time!\n",
+      "targetText": "<color=cyan>Золотце, твоя Пушка безумия потерялась?</color> <i>На продажу пошла?</i> Ну, как бы там ни было, можем сделать ещё одну. Работы столько же, сколько в прошлый раз! Без фокусов, ладно?\n\n<color=yellow>Принеси 30 шестерёнок громокабанов, 50 гвоздей мехокабанов, 15 сумок громокабанов и 8 шипов мехокабанов!</color> Знаю, прошу много, зато пушка прослужит тебе до скончания времён!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89400,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "I think' we got ourselves somethin' nice to end things off here! <color=cyan>Y'know, it's been a long time comin', but there ain't much else I can make for ya anymore'.</color>\n\nBut! And that's a big but-- we can build one last thing that'll really knock your lil' socks off!\n\n<color=yellow>If ya haven't seen em', there's a strong type of Mekboar deep in Tuul Valley, in a fortress tucked' away. Boomboars those fellas are called, ones that have big ol' cannons on their heads.</color>\n\nHow'd ya like it if ya had one of those' to knock em' out with? <i>Let's make a weapon just like theirs that they won't forget, hun!</i>\n\n<color=yellow>Bring me 30 Boomboar Gears, 50 Mekboar Nails, 15 Boomboar Pouches, and 8 Mekboar Spines!</color> I know I'm askin' for a lot here, but we gotta make sure this thing will work for ya until the end of time!\n",
+      "targetText": "Кажется, напоследок у нас выйдет славная штука! <color=cyan>Долго мы к этому шли. Больше мне для тебя почти нечего мастерить.</color>\n\nНо! Есть одно большое «но». Осталась вещица, от которой у тебя носки слетят!\n\n<color=yellow>В глубине Долины Туул, в укромной крепости, живут особенно сильные мехокабаны. Может, ты их уже знаешь. Зовутся громокабанами, пушки у них на головах огроменные.</color>\n\nЧто, если заиметь такую же пушку и уложить их из неё? <i>Смастерим оружие, как у них, чтобы надолго запомнили, золотце!</i>\n\n<color=yellow>Принеси 30 шестерёнок громокабанов, 50 гвоздей мехокабанов, 15 сумок громокабанов и 8 шипов мехокабанов!</color> Знаю, прошу много, зато пушка прослужит тебе до скончания времён!\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89402,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Lookin' to make another Mekspear?</color> Well, alright then!\n\nY'know the drill! I'll need... <color=yellow>1 spear from them Mekboars and 15 Slimek Cores to keep it together,</color> and I'll make a nice partisan for ya in return. Sound good?\n",
+      "targetText": "<color=cyan>Хочешь ещё одно мехокопьё?</color> Ну ладно!\n\nДело знакомое! Мне нужны <color=yellow>1 копьё мехокабана и 15 ядер слизняков, чтобы всё держалось.</color> А взамен смастерю тебе славный протазан. Идёт?\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89403,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "Heya hun'! <color=cyan>I've been thinkin' of somethin we could make. Perhaps somethin' like a powerful spear!</color> Y'know, them Mekboars look like they got somethin fierce with them spears on their lil' heads.\n\nHow bout this, give me... say, <color=yellow>1 spear from them Mekboars, and 15 Slimek Cores to keep it all together.</color> I'll make a nice partisan for ya in return. Sound good?\n\t",
+      "targetText": "Привет, золотце! <color=cyan>Думала тут, что бы нам смастерить. Может, мощное копьё?</color> Знаешь, мехокабаны с копьями на своих головах выглядят грозно.\n\nДавай так: принеси <color=yellow>1 копьё мехокабана и 15 ядер слизняков, чтобы всё держалось.</color> А взамен смастерю тебе славный протазан. Идёт?\n\t"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89404,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Ready to make another Vile Blade?</color> Alright!\n\n<color=yellow>Bring me a Rude Blade, 5 Mouth Bitterteeth, 3 Slimek Eyes, and 10 Deathgel Cores!</color>\n\n<color=cyan>You can find a Rude Blade in the Crescent Keep, Slimeks in the Effold Terrace, and Deathgels in the normal Sanctum Catacombs!</color>\n\n",
+      "targetText": "<color=cyan>Хочешь смастерить ещё один Мерзкий клинок?</color> Ладно!\n\n<color=yellow>Принеси Дерзкий клинок, 5 горьких зубов Пастей, 3 глаза слизняков и 10 ядер смертельного студня!</color>\n\n<color=cyan>Дерзкий клинок ищи в Полулунной цитадели, слизняков — на Террасе Эффолд, а смертельный студень — в обычных Катакомбах Санктума!</color>\n\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89405,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Interested in makin' another Wizwand?</color> We can do that! It'll take the same amount of stuff, <i>juust</i> lettin' ya know.\n\n<color=yellow>Bring me 1 Wizboar Scepter, 5 Blightwood Sticks and 5 Blightwood Logs!</color> We'll get ya covered.\n\n",
+      "targetText": "<color=cyan>Хочешь ещё один чародейский жезл?</color> Сделаем! Понадобится столько же материалов, <i>про-о-сто</i> предупреждаю.\n\n<color=yellow>Принеси 1 скипетр кабана-мага, 5 веток и 5 брёвен чахлодрева!</color> Всё устроим.\n\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89406,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>You've been at the Crescent Keep, right?</color> Last I've heard, that place is swarmin' with those lil' halitosis-ridden critters! We're not sure what to call em', <color=cyan>so we just call em' Mouths to keep things simple.</color>\n\nMaybe we can make somethin' just to give them a taste of their own breath! <color=yellow>Bring me a Rude Blade, 5 Mouth Bitterteeth, 3 Slimek Eyes, and 10 Deathgel Cores!</color> We'll make that blade as vile as they are, hun!\n\n<color=cyan>You can find a Rude Blade in the Crescent Keep, Slimeks in the Effold Terrace, and Deathgels in the normal Sanctum Catacombs!</color>\n\n",
+      "targetText": "<color=cyan>В Полулунной цитадели доводилось бывать, да?</color> Как мне сказали, там кишат маленькие твари с таким смрадом изо рта, что сил нет! Не знаем, как их звать, <color=cyan>так что для простоты зовём их Пастями.</color>\n\nМожет, смастерим что-нибудь, чтобы они хлебнули собственного дыхания? <color=yellow>Принеси Дерзкий клинок, 5 горьких зубов Пастей, 3 глаза слизняков и 10 ядер смертельного студня!</color> Сделаем клинок такой же мерзкий, как они, золотце!\n\n<color=cyan>Дерзкий клинок ищи в Полулунной цитадели, слизняков — на Террасе Эффолд, а смертельный студень — в обычных Катакомбах Санктума!</color>\n\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89407,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>Ya ever see those strange Wizboars, hun?</color> Those fellas always look so happy. Believe me though, they're vicious lil' things!\n\nMaybe we can build a smaller, but easier to use scepter that functions like one of theirs, yeah? <color=yellow>Bring me 1 Wizboar Scepter, 5 Blightwood Sticks and 5 Blightwood Logs!</color> Ya up to it?\n",
+      "targetText": "<color=cyan>Тебе доводилось видеть этих чудных кабанов-магов, золотце?</color> Уж больно довольные у них морды. Поверь, мелкие твари злющие!\n\nМожет, сделаем скипетр, как у них, только поменьше и полегче в обращении, а? <color=yellow>Принеси 1 скипетр кабана-мага, 5 веток и 5 брёвен чахлодрева!</color> Возьмёшься?\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89410,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=cyan>You ever hear about the Trial of the Stars?</color> No? ...huh. Alright. Well... <color=yellow>It's actually here, in the Wall of the Stars.</color> \n\nI'm not really sure what the origins are of that place, but from what I hear, <color=cyan>it's one of the tallest towers ever built...</color> meaning, there's probably more than one out there.\n\nThere's something up there I'd reeally like to get my hands on, by the way. <color=cyan>It's an Epic Carrot.</color>\n\n<color=yellow>If you think you can scale up that tower, get that treasure and give it to me, I'll give you one of my prized possessions.</color> Is that a deal?\n",
+      "targetText": "<color=cyan>Знаешь об Испытании звёзд?</color> Нет? Хм… Ладно. Так вот… <color=yellow>Оно прямо здесь, на Стене звёзд.</color>\n\nНе очень-то знаю, откуда взялось это место, но, говорят, <color=cyan>это одна из самых высоких башен, какие когда-либо строили…</color> Выходит, где-то наверняка есть и другие.\n\nКстати, наверху есть кое-что, что мне очень хочется заполучить. <color=cyan>Это эпическая морковь.</color>\n\n<color=yellow>Если тебе по силам взобраться на башню, добыть сокровище и принести его мне, я отдам тебе одну из моих самых дорогих вещей.</color> По рукам?\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89425,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV1-6) Sanctum Catacombs Quest]</color>\n<color=cyan>I ask of you to venture into the Catacombs ahead, and silence the weary undead.</color> To keep it simple for your first task, I would like for you to take care of the Geists. <color=yellow>Slay ten Mini Geists, and two regular Geists.</color>\n\nReturn to me once you have completed my request, and I will reward you... Then, we can continue to the next task.\n",
+      "targetText": "<color=yellow>[(Ур. 1-6) Задание Катакомб Санктума]</color>\n<color=cyan>Прошу тебя войти в катакомбы впереди и упокоить измученную нежить.</color> Для начала поручение простое: разберись с духами. <color=yellow>Убей десять малых и двух обычных духов.</color>\n\nКак выполнишь просьбу, возвращайся за наградой… Потом перейдём к следующему поручению.\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89427,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV12-18) Sanctum Catacombs Quest]</color>\nAre you ready to purge the evil in the Catacombs, traveller? You have done so much for us... But there's never enough work to satisfy the peace. I will make it worthwhile for you to attend this task.\n\n<color=yellow>Make way into the Sanctum Catacombs, and slay 15 Miasma, 10 Hellsludge, and 20 Poltergeists. You can find them in the hardest Sanctum Catacombs.</color>\n",
+      "targetText": "<color=yellow>[(Ур. 12-18) Задание Катакомб Санктума]</color>\nНу что, возьмёшься очистить катакомбы от зла? Ты столько для нас делаешь… И всё же, чтобы сохранить покой, нужно ещё многое сделать. За это поручение я тебя вознагражу.\n\n<color=yellow>Отправляйся в Катакомбы Санктума и убей 15 миазм, 10 сгустков адской жижи и 20 полтергейстов. Ищи их в самых трудных Катакомбах Санктума.</color>\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89428,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV6-12) Sanctum Catacombs Quest]</color>\nI take it that you are willing to aid me further on this mission, traveller. If so, many of the undead creatures in the catacombs must be put to rest.\n\n<color=yellow>Enter the Catacombs and slay 15 Toxins, 10 Deathgels, and 20 Geists.</color> Once you have done this, please return to me and I will reward you for your valued assistance...\n",
+      "targetText": "<color=yellow>[(Ур. 6-12) Задание Катакомб Санктума]</color>\nПолагаю, ты и дальше хочешь помогать мне в этом деле. Если так, многих созданий нежити в катакомбах ещё предстоит упокоить.\n\n<color=yellow>Войди в катакомбы и убей 15 токсинов, 10 сгустков смертельного студня и 20 духов.</color> Как закончишь, пожалуйста, возвращайся. Я вознагражу тебя за твою помощь…\n"
+    },
+    {
+      "id": [
+        "asset",
+        "resources.assets",
+        89430,
+        [
+          "_questDescription"
+        ]
+      ],
+      "sourceText": "<color=yellow>[(LV6-12) Sanctum Catacombs Quest]</color>\nI think you are ready for this task... It's hard to ask of you to do this, but it must be done, for the sake of this dying world. \n\nIt's about my father. It's his undoing that made the Catacombs the way it is, and the only way to keep the Outer Sanctum from crumbling soon is to end his tyranny once and for all.\n\nI know my father is not the same person that he used to be. He let the power of shadow magic fuel his addiction, to the point where he lost himself, among others in his wake. Yes... including me. <color=yellow>He is known as Lord Zuulneruda. Find him in the Sanctum Catacombs, and put him to rest.</color>\n\n",
+      "targetText": "<color=yellow>[(Ур. 6-12) Задание Катакомб Санктума]</color>\nДумаю, тебе по силам это поручение… Мне тяжело об этом просить. Ради гибнущего мира это необходимо.\n\nРечь о моём отце. Именно его падение сделало катакомбы такими, какими мы их знаем. Чтобы Окрестности Санктума вскоре не рухнули, нужно раз и навсегда положить конец его тирании.\n\nЯ знаю, отец уже не тот, кем был прежде. Он позволил теневой магии подпитывать свою зависимость, пока не потерял себя и не погубил других на своём пути. Да… в том числе меня. <color=yellow>Его знают как лорда Зууленруду. Найди его в Катакомбах Санктума и упокой.</color>\n\n"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100666379, 64], "target": "ใช้สีย้อมนี้อยู่แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 18], "target": "ใช้ได้เฉพาะในเขตปลอดภัย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 113], "target": "สายอาชีพที่ต้องใช้ - "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666391, 163], "target": "เลือกอาชีพขั้นต่อยอดแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 32], "target": "สวมใส่ไม่ได้ - เลเวลไม่ถึง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666402, 123], "target": "สวมใส่ไม่ได้ - สายอาชีพไม่ตรง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 93], "target": "กำลังทำอย่างอื่น"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 168], "target": "ต้องใช้ที่จุดเก็บทรัพยากร (ประเภท "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 184], "target": " )"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 222], "target": "อยู่ใต้น้ำ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 371], "target": "ต้องเป็น {1} เลเวล-{0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666415, 441], "target": "จุดเก็บทรัพยากรหมดแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666419, 14], "target": "ยังไม่พร้อม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 59], "target": "เรียนสกิลนี้แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666424, 147], "target": "เรียนสกิลนี้แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 73], "target": "พลังชีวิตเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 139], "target": "มานาเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 205], "target": "กำลังกายเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 281], "target": "พลังชีวิตและมานาเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 333], "target": "เลเวลสูงสุดแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 448], "target": "มีสถานะที่แรงกว่าอยู่แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 557], "target": "ยังไม่ได้ใช้แต้มสกิล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666430, 642], "target": "ยังไม่ได้ใช้แต้มค่าสถานะ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666452, 19], "target": "ปิดห้อง "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666454, 19], "target": "ตัดการเชื่อมต่อแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666459, 20], "target": " เปิดห้องสำเร็จ!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 9], "target": "<color=yellow>ปิดช่องแชต #รวม แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666467, 22], "target": "<color=yellow>เปิดช่องแชต #รวม แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 9], "target": "<color=#B2EC5D>ปิดช่องแชต #ปาร์ตี้ แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666468, 22], "target": "<color=#B2EC5D>เปิดช่องแชต #ปาร์ตี้ แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 9], "target": "<color=#FF8A90>ปิดช่องแชต #พื้นที่ แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666469, 22], "target": "<color=#FF8A90>เปิดช่องแชต #พื้นที่ แล้ว</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666481, 115], "target": "\n<color=#a7fc00>ยินดีต้อนรับสู่ ATLYSS (เวอร์ชัน: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 455], "target": "ปิดแชตรวมอยู่"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 475], "target": "ปิดแชตปาร์ตี้อยู่"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666483, 495], "target": "ปิดแชตพื้นที่อยู่"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 390], "target": "พิมพ์ข้อความ... (/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 713], "target": "แชต #รวม... (>/g, /p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 807], "target": "แชต #ปาร์ตี้... (/g, >/p, /z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666491, 919], "target": "แชต #พื้นที่... (/g, /p, >/z)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 42], "target": "เตะการเชื่อมต่อหมายเลข {0} - ไม่มีคีย์เวอร์ชันส่งมา"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 139], "target": "เตะการเชื่อมต่อหมายเลข {0} - ถูกแบน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666563, 326], "target": "เตะการเชื่อมต่อหมายเลข {0} - รหัสผ่านไม่ถูกต้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 27], "target": "' เป็นคำสั่งที่ใช้ไม่ได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 38], "target": "อาร์กิวเมนต์ไม่ถูกต้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 57], "target": "คำสั่ง: \n/shutdown - ปิดเซิร์ฟเวอร์ เติมตัวเลขเพื่อตั้งเวลานับถอยหลัง (เช่น /shutdown 5)\n/cancelsd - ยกเลิกการนับถอยหลังเพื่อปิดเซิร์ฟเวอร์ ต้องมีการนับถอยหลังอยู่\n/starthost - เริ่มเซิร์ฟเวอร์ ต้องปิดอินสแตนซ์เซิร์ฟเวอร์ก่อนจึงจะเริ่มได้\n/kick - เตะไคลเอนต์ _gamepadIsDetected ออก ต้องระบุหมายเลขการเชื่อมต่อ (เช่น /kick 2)\n/ban - เหมือน kick แต่จะแบนที่อยู่ของไคลเอนต์ไม่ให้เชื่อมต่อเซิร์ฟเวอร์ด้วย (เช่น /ban 2)\n/clearbanlist - ล้างรายชื่อผู้ถูกแบนในโปรไฟล์การตั้งค่าโฮสต์\n/clients - แสดงไคลเอนต์ _gamepadIsDetected ทั้งหมดในเซิร์ฟเวอร์พร้อมหมายเลขการเชื่อมต่อ\n/maplist - แสดงอินสแตนซ์แผนที่ทั้งหมดที่โหลดอยู่ในเซิร์ฟเวอร์\n/clear - ล้างบันทึกคอนโซล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 122], "target": "เซิร์ฟเวอร์กำลังปิดอยู่แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 172], "target": "เซิร์ฟเวอร์ไม่ได้กำลังปิด"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 233], "target": "เซิร์ฟเวอร์ทำงานอยู่แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 333], "target": "ไม่มีไคลเอนต์ _gamepadIsDetected"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 414], "target": "เตะโฮสต์ออกไม่ได้!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 457], "target": "ไม่มี connectionID {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 586], "target": "ไม่มีไคลเอนต์ _gamepadIsDetected"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 667], "target": "แบนโฮสต์ไม่ได้!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 710], "target": "ไม่มี connectionID {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 798], "target": "ไม่มีไคลเอนต์ในรายชื่อผู้ถูกแบน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 851], "target": "ไม่มีไคลเอนต์ _gamepadIsDetected"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 868], "target": "พบไคลเอนต์ _gamepadIsDetected {0} ราย"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1029], "target": "ไม่มีอินสแตนซ์แผนที่ที่โหลดอยู่"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 1046], "target": "พบอินสแตนซ์แผนที่ {0} รายการ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666594, 31], "target": "ล้างรายชื่อผู้ถูกแบนแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666595, 130], "target": "แบน connectionID {0} แล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666596, 52], "target": "เตะ connectionID {0} ออกแล้ว"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666606, 102], "target": "{0} [รูปแบบ: {1}]"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 0], "target": "กำลังเชื่อมต่อ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666611, 69], "target": "[connID: {0}] {1} {2}", "retention": "รูปแบบบรรทัดระบุไคลเอนต์และค่าของคอนโซล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666618, 41], "target": "เตะโฮสต์ออกไม่ได้!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666619, 41], "target": "แบนโฮสต์ไม่ได้!"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 55], "target": "รหัสผ่าน: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 89], "target": "ไม่มีรหัสผ่าน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 123], "target": "ห้องเพื่อน (เฉพาะผู้ได้รับเชิญ)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 151], "target": "ห้อง Steamworks"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 169], "target": "พอร์ต: {0} (TCP)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666621, 211], "target": "การเชื่อมต่อ: {0} / {1}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 13], "target": "ห้อง Steam ("}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 29], "target": ") พร้อมใช้งานแล้ว..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666625, 45], "target": "พิมพ์ '/help' เพื่อดูรายการคำสั่งคอนโซล"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666628, 51], "target": "ข้อความเซิร์ฟเวอร์ใช้ '<' และ '>' ไม่ได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 24], "target": "ห้องไม่มีชื่อ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 59], "target": "ผู้เล่น: "}
+{"id": ["managed", "Assembly-CSharp.dll", 100666638, 116], "target": "ปิง: {0}ms"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666640, 5], "target": "ซ่อนห้องแล้ว กำลังค้นหาใหม่..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666651, 26], "target": "ล้างแคชห้องที่ซ่อนแล้ว..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666652, 108], "target": "ห้องที่ซ่อน: {0}"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 27], "target": "Steam ยังไม่พร้อมใช้งาน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 45], "target": "เปิดห้อง"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 93], "target": "ห้องสาธารณะจะแสดงให้ทุกคนเข้าร่วมได้"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 111], "target": "เข้าห้องเพื่อนได้เมื่อได้รับเชิญหรือผ่านรายชื่อเพื่อน Steam"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666654, 129], "target": "ห้องส่วนตัวเข้าได้เฉพาะเมื่อโฮสต์เชิญ"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 30], "target": "Steam ยังไม่พร้อมใช้งาน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666656, 285], "target": "กำลังค้นหา..."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666665, 35], "target": "กรอกรหัสผ่าน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 475], "target": "ห้องเต็ม"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 585], "target": "มีรหัสผ่าน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 620], "target": "เข้าร่วม (เพื่อน)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 664], "target": "คนละเวอร์ชัน"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666677, 693], "target": "ใช้ไม่ได้"}

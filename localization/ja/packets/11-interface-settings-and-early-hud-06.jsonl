@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 90900, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 90901, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 90932, ["m_Text"]], "target": "アンチエイリアス"}
+{"id": ["asset", "resources.assets", 90933, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 90944, ["m_Text"]], "target": "12", "retention": "Default ammunition quantity in this action slot."}
+{"id": ["asset", "resources.assets", 90998, ["m_Text"]], "target": "カメラの左右操作を反転"}
+{"id": ["asset", "resources.assets", 91089, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91090, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91115, ["m_Text"]], "target": "遅延表示を非表示 <color=cyan>(PING XXms)</color>"}
+{"id": ["asset", "resources.assets", 91124, ["m_Text"]], "target": "ミニマップを非表示"}
+{"id": ["asset", "resources.assets", 91125, ["m_Text"]], "target": "ミニマップを非表示"}
+{"id": ["asset", "resources.assets", 91126, ["m_Text"]], "target": "0", "retention": "Default numeric strength."}
+{"id": ["asset", "resources.assets", 91129, ["m_Text"]], "target": "オーディオ設定"}
+{"id": ["asset", "resources.assets", 91130, ["m_Text"]], "target": "オーディオ設定"}
+{"id": ["asset", "resources.assets", 91134, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91168, ["m_Text"]], "target": "下部"}
+{"id": ["asset", "resources.assets", 91171, ["m_Text"]], "target": "クラス名"}
+{"id": ["asset", "resources.assets", 91202, ["m_Text"]], "target": "99", "retention": "Default numeric water resistance."}
+{"id": ["asset", "resources.assets", 91205, ["m_Text"]], "target": "画面モード"}
+{"id": ["asset", "resources.assets", 91206, ["m_Text"]], "target": "画面モード"}
+{"id": ["asset", "resources.assets", 91217, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91246, ["m_text"]], "target": "魂に結びついたスキル"}
+{"id": ["asset", "resources.assets", 91248, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 91347, ["m_Text"]], "target": "ガード"}
+{"id": ["asset", "resources.assets", 91348, ["m_Text"]], "target": "ガード"}
+{"id": ["asset", "resources.assets", 91353, ["m_Text"]], "target": "横移動"}
+{"id": ["asset", "resources.assets", 91359, ["m_Text"]], "target": "画面解像度"}
+{"id": ["asset", "resources.assets", 91360, ["m_Text"]], "target": "画面解像度"}
+{"id": ["asset", "resources.assets", 91461, ["m_text"]], "target": "チャット欄"}
+{"id": ["asset", "resources.assets", 91470, ["m_Text"]], "target": "調べる"}
+{"id": ["asset", "resources.assets", 91499, ["m_Text"]], "target": "プレイヤー一覧タブ"}
+{"id": ["asset", "resources.assets", 91500, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91510, ["m_Text"]], "target": "5", "retention": "Default numeric horizontal camera sensitivity."}
+{"id": ["asset", "resources.assets", 91511, ["m_Text"]], "target": "5", "retention": "Default numeric horizontal camera sensitivity."}
+{"id": ["asset", "resources.assets", 91524, ["m_Text"]], "target": "適用"}
+{"id": ["asset", "resources.assets", 91544, ["m_Text"]], "target": "下部"}
+{"id": ["asset", "resources.assets", 91552, ["m_Text"]], "target": "スキル名"}
+{"id": ["asset", "resources.assets", 91554, ["m_Text"]], "target": "II", "retention": "Roman numeral displayed on the second slot image."}
+{"id": ["asset", "resources.assets", 91594, ["m_Text"]], "target": "90", "retention": "Default numeric field of view."}
+{"id": ["asset", "resources.assets", 91595, ["m_Text"]], "target": "90", "retention": "Default numeric field of view."}
+{"id": ["asset", "resources.assets", 91645, ["m_Text"]], "target": "0", "retention": "Default numeric magic-critical rate."}
+{"id": ["asset", "resources.assets", 91731, ["m_Text"]], "target": "その他の部位の明るさ"}
+{"id": ["asset", "resources.assets", 91758, ["m_Text"]], "target": "右"}
+{"id": ["asset", "resources.assets", 91876, ["m_Text"]], "target": "アナログスティックを検出"}
+{"id": ["asset", "resources.assets", 91877, ["m_Text"]], "target": "アナログスティックを検出"}
+{"id": ["asset", "resources.assets", 91916, ["m_Text"]], "target": "スキル名"}
+{"id": ["asset", "resources.assets", 91961, ["m_Text"]], "target": "V", "retention": "Roman numeral displayed on the fifth slot image."}
+{"id": ["asset", "resources.assets", 91966, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91967, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 91982, ["m_Text"]], "target": "カメラをズームアウト\nアイテムクイックスロット"}
+{"id": ["asset", "resources.assets", 91983, ["m_Text"]], "target": "カメラをズームアウト\nアイテムクイックスロット"}
+{"id": ["asset", "resources.assets", 92013, ["m_Text"]], "target": "無効"}
+{"id": ["asset", "resources.assets", 92068, ["m_Text"]], "target": "(0)", "retention": "Default parenthesized party quest count."}
+{"id": ["asset", "resources.assets", 92073, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 92107, ["m_Text"]], "target": "0", "retention": "Default numeric mind stat."}
+{"id": ["asset", "resources.assets", 92108, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 92109, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 92134, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 92135, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 92179, ["m_Text"]], "target": "下部"}
+{"id": ["asset", "resources.assets", 92183, ["m_Text"]], "target": "ネームタグ設定"}
+{"id": ["asset", "resources.assets", 92207, ["m_Text"]], "target": "オーディオ"}
+{"id": ["asset", "resources.assets", 92208, ["m_Text"]], "target": "オーディオ"}
+{"id": ["asset", "resources.assets", 92229, ["m_Text"]], "target": "攻撃中の移動を横移動にする"}
+{"id": ["asset", "resources.assets", 92235, ["m_Text"]], "target": "12", "retention": "Default mana quantity in this action slot."}
+{"id": ["asset", "resources.assets", 92241, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 92242, ["m_Text"]], "target": "キー割り当て"}
+{"id": ["asset", "resources.assets", 92244, ["m_Text"]], "target": "クラス名"}
+{"id": ["asset", "resources.assets", 92264, ["m_Options", "m_Options", 0, "m_Text"]], "target": "バイリニア（なめらか）"}
+{"id": ["asset", "resources.assets", 92264, ["m_Options", "m_Options", 1, "m_Text"]], "target": "最近傍（ドット調）"}
+{"id": ["asset", "resources.assets", 92267, ["m_Text"]], "target": "12", "retention": "Default stamina quantity in this action slot."}
+{"id": ["asset", "resources.assets", 92343, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 92344, ["m_Text"]], "target": "オプションA"}
+{"id": ["asset", "resources.assets", 92390, ["m_Text"]], "target": "スキルポイント通知パネルを非表示"}
+{"id": ["asset", "resources.assets", 92391, ["m_Text"]], "target": "スキルポイント通知パネルを非表示"}
+{"id": ["asset", "resources.assets", 92399, ["m_Text"]], "target": "明るさ"}
+{"id": ["asset", "resources.assets", 92420, ["m_Text"]], "target": "テクスチャフィルタリング"}
+{"id": ["asset", "resources.assets", 92421, ["m_Text"]], "target": "テクスチャフィルタリング"}
+{"id": ["asset", "resources.assets", 92476, ["m_Text"]], "target": "0", "retention": "Default numeric vitality."}
+{"id": ["asset", "resources.assets", 92482, ["m_Text"]], "target": "戻る"}
+{"id": ["asset", "resources.assets", 92495, ["m_Text"]], "target": "スキルスロット4"}
+{"id": ["asset", "resources.assets", 92496, ["m_Text"]], "target": "スキルスロット4"}
+{"id": ["asset", "resources.assets", 92543, ["m_Text"]], "target": "(0)", "retention": "Default parenthesized party quest count."}
+{"id": ["asset", "resources.assets", 92547, ["m_Text"]], "target": "ダッシュ"}
+{"id": ["asset", "resources.assets", 92548, ["m_Text"]], "target": "ダッシュ"}
+{"id": ["asset", "resources.assets", 92563, ["m_Text"]], "target": "カメラの左右位置"}
+{"id": ["asset", "resources.assets", 92587, ["m_Text"]], "target": "移動"}
+{"id": ["asset", "resources.assets", 92608, ["m_text"]], "target": "魂に結びついたスキル"}
+{"id": ["asset", "resources.assets", 92612, ["m_Text"]], "target": "12", "retention": "Default health quantity in this action slot."}
+{"id": ["asset", "resources.assets", 92616, ["m_Text"]], "target": "スキルスロット3"}
+{"id": ["asset", "resources.assets", 92673, ["m_Text"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 92681, ["m_Text"]], "target": "クイックスロット2"}
+{"id": ["asset", "resources.assets", 92695, ["m_Text"]], "target": "0", "retention": "Default numeric dexterity."}
+{"id": ["asset", "resources.assets", 92702, ["m_Text"]], "target": "5", "retention": "Default numeric camera smoothing."}
+{"id": ["asset", "resources.assets", 92703, ["m_Text"]], "target": "5", "retention": "Default numeric camera smoothing."}

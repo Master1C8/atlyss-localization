@@ -1,0 +1,95 @@
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 596], "target": "コロッサスに楽しみを独り占めさせるわけにはいかないだろ！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 604], "target": "どうやら手を貸してやる必要がありそうだな、兄弟。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 612], "target": "強いだろう？ そいつは俺たちが造ったんだ！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 620], "target": "パーティーに乱入しに来たぞ！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 628], "target": "俺たちの人造体に手を貸してやろうぜ、兄弟…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 636], "target": "いいねえ、俺たちが造ったやつと冒険者がやり合ってるぞ！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 738], "target": "また痛い目に遭いに来たのか？"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 746], "target": "また来たぞ、兄弟。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 754], "target": "今度こそ勝てるとでも思ったか？"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 762], "target": "またたっぷり苦しませてやるよ！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100663581, 770], "target": "みじめなもんだな！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100664616, 217], "target": "扉には鍵がかかっています。ダンジョンの鍵が必要です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100664997, 96], "target": "すっかり元気を取り戻しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665018, 41], "target": "撃破："}
+{"id": ["managed", "Assembly-CSharp.dll", 100665193, 1265], "target": "<color=yellow>{0}秒ごと</color>。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665193, 1299], "target": " <color=yellow>{0}秒間持続。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665320, 540], "target": "討伐： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665320, 564], "target": "討伐： "}
+{"id": ["managed", "Assembly-CSharp.dll", 100665477, 1329], "target": "現在の付呪："}
+{"id": ["managed", "Assembly-CSharp.dll", 100665478, 533], "target": "「"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665478, 544], "target": "」の付呪がつきました！"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665639, 14], "target": "必要な「"}
+{"id": ["managed", "Assembly-CSharp.dll", 100665639, 39], "target": "」が足りません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 298], "target": "<color=yellow>クールダウン：{0}秒。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 341], "target": "<color=yellow>マナを{0}消費。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 384], "target": "<color=yellow>体力を{0}消費。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 427], "target": "<color=yellow>スタミナを{0}消費。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 493], "target": "<color=yellow>発動時間：{0}秒。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 538], "target": "<color=yellow>即時発動。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 569], "target": "<color=yellow>[Dpad Left]</color>", "retention": "Stock physical controller binding and highlight only."}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 586], "target": "<color=yellow>[Left Shoulder Button + Right Trigger]を長押し</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 683], "target": "<color=yellow>長押し：["}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 807], "target": " <color=yellow>盾が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 869], "target": " <color=yellow>近接武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 883], "target": " <color=yellow>重量級の近接武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 897], "target": " <color=yellow>遠距離武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 911], "target": " <color=yellow>重量級の遠距離武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 925], "target": " <color=yellow>魔法武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 939], "target": " <color=yellow>重量級の魔法武器が必要。</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666249, 1009], "target": "\n\n<color=cyan>{0} - ({1}) (確率{2}%)</color>"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666344, 34], "target": "{0:n0}クラウン"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666344, 63], "target": "{0:n0}クラウン"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666426, 163], "target": "スキル習得："}
+{"id": ["managed", "Assembly-CSharp.dll", 100666508, 406], "target": "パーティーチャットで発言するには、パーティーに参加してください。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666508, 460], "target": "このロビーでは配信モードが有効です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666567, 880], "target": "が接続しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666593, 189], "target": "サーバーのシャットダウンを取り消しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666595, 11], "target": "はサーバーの利用を禁止されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666596, 11], "target": "はサーバーから退出させられました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666602, 66], "target": "まもなくサーバーをシャットダウンします (タイマー設定：{0})。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666602, 150], "target": "あと{0}秒でサーバーをシャットダウンします…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666602, 195], "target": "あと{0}秒でサーバーをシャットダウンします…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666633, 51], "target": "との接続が切れました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666660, 104], "target": "ロビーが{0}件見つかりました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666660, 143], "target": "ロビーが{0}件見つかりました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 35], "target": "接続中…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 43], "target": "交信を試みています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 51], "target": "信号を待っています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 59], "target": "説教中…いや、キャッシュを準備中？"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 67], "target": "入口を探しています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 75], "target": "うまくいきますように…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 83], "target": "接続を待ちわびています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 91], "target": "じっとこらえています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 99], "target": "祈っています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 108], "target": "応答待ち…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 117], "target": "望みをかけています…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 126], "target": "対処中…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 163], "target": " (CTRL + F12でキャンセル)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666717, 196], "target": " (Back Buttonでキャンセル)"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666769, 31], "target": "招待したプレイヤーとの接続が切れました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666769, 111], "target": "が招待を辞退しました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666782, 176], "target": "休息が取れました…"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666783, 19], "target": "休息の効果が切れました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666838, 14], "target": "プレイヤーが見つかりません。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666838, 50], "target": "はすでにパーティーに参加しています。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666838, 86], "target": "は現在取り込み中です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666838, 122], "target": "は現在取り込み中です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666838, 158], "target": "招待中："}
+{"id": ["managed", "Assembly-CSharp.dll", 100666844, 96], "target": "「"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666844, 107], "target": "」にパーティーのリーダー権限を譲りました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666844, 128], "target": "パーティーリーダーになりました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100666949, 55], "target": "が蘇生を試みています。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667147, 168], "target": "兜枠の装備外見が解除されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667147, 222], "target": "胴装備枠の装備外見が解除されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667147, 273], "target": "脚装備枠の装備外見が解除されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667147, 321], "target": "マント枠の装備外見が解除されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667147, 369], "target": "盾枠の装備外見が解除されました。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667188, 42], "target": "] 所持品メニューを開く\n調べるキーを長押しすると、近くのアイテムを自動で拾えます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667188, 73], "target": "[X]を長押しすると、近くのアイテムを自動で拾えます。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667196, 56], "target": "扉には鍵がかかっています。ダンジョンの鍵が必要です。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667224, 83], "target": "{0}を拾いました。 (+{1})"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667240, 197], "target": "不足："}
+{"id": ["managed", "Assembly-CSharp.dll", 100667240, 298], "target": "{0}を購入しました (x{1})。"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667257, 28], "target": "「"}
+{"id": ["managed", "Assembly-CSharp.dll", 100667257, 44], "target": "」は消滅しました。"}

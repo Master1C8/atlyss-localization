@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Versione 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Entra nel dungeon (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Entra nel dungeon (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Deposito oggetti"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Approved invariant realm name Gaia in the selection button."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock F4 keyboard binding for the consumable quick slot."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Missioni completate: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Esci dal gioco"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Stirpe"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Stock signed placeholder for Dexterity Power."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Testo del riepilogo"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Contrasto dei capelli"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Quantità"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Incantamento oggetti"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Gamepad rilevato.\nSeleziona un tipo di comandi."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Dividi"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Stock sample currency count."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Punti non spesi"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Accetta missione"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Registro missioni: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Soprannome"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Contrasto (varie)"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Stock initial quantity in this item widget."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Tonalità"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Rimuovi"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Password della lobby pubblica"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Descrizione abilità"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Nome mappa"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Nome posizione sulla mappa"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Tieni presente che le interazioni nelle partite pubbliche possono variare da una lobby all’altra.\n\nSe ospiti la partita, puoi espellere o bandire chi si connette, se necessario. Apri la Console dell’host dal menu di pausa e seleziona un client connesso nell’elenco. I pulsanti sotto l’elenco permettono di espellere o bandire i client. Nella Console dell’host, gli ID di connessione compaiono accanto ai nomi dei loro personaggi.\n\nPuoi anche silenziare altre persone. In gioco, apri la scheda Presenti con [O] (tasto predefinito), evidenzia una persona nell’elenco e premi «Silenzia».\n\nBuon divertimento!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Presenti"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Stock zero-padded count in the first quick slot."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Seleziona partecipante"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Approved invariant realm name Loodia on this control."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Pubblica"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Amici"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privata"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Stock signed physical critical placeholder."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Unisciti al gruppo"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Salute massima"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Riordino"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Azzera punti"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Stock zero-padded count in the other quick slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Seleziona una missione."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Punti disponibili"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Valore"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Luminosità dei capelli"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Salute massima"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TASTO"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Torace"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Selezione personaggio"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Varie"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Difesa"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"Preserve the stock game-clock placeholder and AM marker."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Corpo"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Stock equipment counter sample capacity and count."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturazione"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Comando contestuale"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Puoi configurare questa opzione anche dal menu delle impostazioni.\n*Dopo la conferma, il messaggio non comparirà più."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Equipaggiamento"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Descrizione equipaggiamento"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Forza"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TASTO"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Potenza d’attacco"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Stock signed magical defense placeholder."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Equipaggiamento iniziale"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Slot vuoto"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Cambia aspetto"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Abilità iniziale"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Silenzia"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Nessuna missione disponibile -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Attributi"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Oggetto dell’obiettivo:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Dopo la conferma questa finestra non comparirà più."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TASTO"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Applica Pietra della possanza (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Nome istanza della mappa"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Trasmutazione del danno: Forza"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Altezza"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Stock initial attribute value."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Tonalità del corpo"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX ti ha invitato in un gruppo."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturazione"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Stock signed maximum Vigore placeholder."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Digita il nome del personaggio per confermare."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Successivo >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Abilità"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Nome oggetto"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"Nel gruppo"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Comandi con gamepad"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Rendere tutto casuale?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Entra"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Confronta equipaggiamento [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Exact stock K binding for the skill point widget."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Ho capito"}

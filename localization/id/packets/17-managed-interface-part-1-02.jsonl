@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Perlengkapan (Tab {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Barang Habis Pakai (Tab {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Barang Tukar (Tab {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Barang Habis Pakai"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Barang Tukar"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(lv-{1})</color>","retention":"Quest label uses caller-supplied name and level with cyan/red display."}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>","retention":"Retains the caller's name and level with the stock linked color presentation."}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>","retention":"Retains quest name and level with distinct neutral level color."}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>","retention":"Retains quest name and level with yellow difficulty color."}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>","retention":"Retains quest name and level with orange difficulty color."}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>","retention":"Retains quest name and level with red difficulty color."}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (lv-{1})</color>","retention":"Compact class quest name and level presentation."}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (Kitab Kelas)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (Gulungan Keahlian)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (Selesai)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (Sedang Berjalan)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Misi Belum Selesai"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Selesaikan Misi"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Pilih Misi"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Misi Terkunci"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Misi Belum Selesai"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Jurnal Misi Penuh"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Terima Misi"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Misi Terkunci"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"XP {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"MAKS"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Barang Habis Pakai"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Barang Tukar"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Barang Terjual"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Beli Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Beli Beberapa Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Pedagang ini tidak membeli barang."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Pedagang ini tidak membeli barang."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Tidak Bernilai"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Pedagang ini tidak menginginkan barang ini."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Jumlah yang dibutuhkan belum cukup: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"No shop content marker."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Barang Habis Pakai"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Barang Tukar"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Barang Terjual"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Ilusi: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Tidak Bisa Ubah Tampilan"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Stock default number for quantity prompt."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Misi ditinggalkan: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Tampilan Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Buang Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Pisahkan Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Jual Beberapa"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Jual Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Beri Pesona Sihir pada Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Masukkan ke Penyimpanan"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Buang Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Kunci Senjata"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Tampilkan / Sembunyikan"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Lepas Tampilan"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Lepas Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Urutkan Barang"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Barang Habis Pakai"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Barang Tukar"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Tampilan Perlengkapan"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Statistik"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Terlalu mahal"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Simpan & Keluar"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - versi "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Berkas karakter disimpan..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Berkas karakter disimpan..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Jurnal Misi ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Misi Selesai: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Misi Selesai: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (lv-{1})","retention":"Composes localized quest name and compact level marker."}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Misi Terkunci."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} XP"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Composes quantity and localized reward label."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"No selected quest marker."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(lv-{1})","retention":"Composes localized quest name and level on separate lines."}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>","retention":"Keeps layout and cyan treatment for name and level."}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(Kitab Kelas)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(Gulungan Keahlian)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Slot Kosong"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Halaman ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Halaman ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Kitab Keahlian Umum"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" · Kitab Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" · Kitab Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Keahlian Umum"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" · Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" · Keahlian"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Atribut Dasar:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (Kesehatan Maks.)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (Mana Maks.)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (Stamina Maks.)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (Daya Serang)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (Daya Tangkas)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (Daya Sihir)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (Pertahanan)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (Pertahanan Sihir)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (Kritis Fisik %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (Kritis Sihir %)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (Penghindaran %)"}

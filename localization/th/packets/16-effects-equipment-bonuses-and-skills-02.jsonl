@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 88749, ["_conditionGroupTag"]], "target": "พิษ"}
+{"id": ["asset", "resources.assets", 88830, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>กางเขน</color> ขึ้น <color=yellow>5.8%</color>"}
+{"id": ["asset", "resources.assets", 88882, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>กระแทกโล่</color> ขึ้น <color=yellow>4.2%</color>"}
+{"id": ["asset", "resources.assets", 88882, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ใบมีด</color> ขึ้น <color=yellow>1.8%</color>"}
+{"id": ["asset", "resources.assets", 88885, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>แทงปลิดชีพ</color> ขึ้น <color=yellow>4.2%</color>"}
+{"id": ["asset", "resources.assets", 88885, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>กาตาร์</color> ขึ้น <color=yellow>1.3%</color>"}
+{"id": ["asset", "resources.assets", 88886, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>กรงเล็บกระแสเวท</color> ขึ้น <color=yellow>2.7%</color>"}
+{"id": ["asset", "resources.assets", 88886, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>คทา</color> ขึ้น <color=yellow>1.3%</color>"}
+{"id": ["asset", "resources.assets", 88887, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>กระทืบ</color> ขึ้น <color=yellow>3.5%</color>"}
+{"id": ["asset", "resources.assets", 88887, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ดาบใหญ่</color> ขึ้น <color=yellow>2.7%</color>"}
+{"id": ["asset", "resources.assets", 88888, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>วันเงินออก</color> ขึ้น <color=yellow>5.4%</color>"}
+{"id": ["asset", "resources.assets", 88888, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ธนู</color> ขึ้น <color=yellow>1.8%</color>"}
+{"id": ["asset", "resources.assets", 88889, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>Restora</color> ขึ้น <color=yellow>3.8%</color>"}
+{"id": ["asset", "resources.assets", 88905, ["_equipConditionActivation", "_equipConditionDescription"]], "target": "ได้รับพรฟื้นพลังชีวิตเมื่อใช้สกิลปลิดชีพโดนเป้าหมาย"}
+{"id": ["asset", "resources.assets", 88905, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>ปลิดชีพ</color> ขึ้น <color=yellow>8.5%</color>"}
+{"id": ["asset", "resources.assets", 88905, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ดาบใหญ่</color> ขึ้น <color=yellow>3%</color>"}
+{"id": ["asset", "resources.assets", 88906, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>ยิงพิษ</color> ขึ้น <color=yellow>6.2%</color>"}
+{"id": ["asset", "resources.assets", 88906, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ธนู</color> ขึ้น <color=yellow>2.4%</color>"}
+{"id": ["asset", "resources.assets", 88907, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>ลูกกระแสเวท</color> ขึ้น <color=yellow>4.9%</color>"}
+{"id": ["asset", "resources.assets", 88907, ["_equipWeaponTypeBonuses", 0, "_weaponTypeBonusDescriptor"]], "target": "เพิ่มโบนัสความเสียหายของ <color=yellow>ระฆัง</color> ขึ้น <color=yellow>8.2%</color>"}
+{"id": ["asset", "resources.assets", 88949, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>ปลิดชีพ</color> ขึ้น <color=yellow>4.3%</color>"}
+{"id": ["asset", "resources.assets", 88950, ["_equipSkillBonuses", 0, "_skillBonusDescriptor"]], "target": "เพิ่มพลังสกิล <color=yellow>ยิงพิษ</color> ขึ้น <color=yellow>2%</color>"}
+{"id": ["asset", "resources.assets", 89154, ["_conditionName"]], "target": "ผงพรางภูต"}
+{"id": ["asset", "resources.assets", 89154, ["_conditionDescription"]], "target": "ล่องหน การโจมตีจะยกเลิกผลนี้"}
+{"id": ["asset", "resources.assets", 89446, ["_conditionName"]], "target": "ยั่วยุ"}
+{"id": ["asset", "resources.assets", 89446, ["_conditionDescription"]], "target": "ค่าคุกคามเพิ่มขึ้น พลังป้องกันลดลง $STAT_DEFENSE และพลังโจมตีลดลง $STAT_ATTACKPOWER"}
+{"id": ["asset", "resources.assets", 89458, ["_conditionName"]], "target": "อะดรีนาลีน"}
+{"id": ["asset", "resources.assets", 89458, ["_conditionDescription"]], "target": "ฟื้นกำลังกายจนเต็ม"}
+{"id": ["asset", "resources.assets", 89463, ["_conditionName"]], "target": "เลือดทะลัก"}
+{"id": ["asset", "resources.assets", 89463, ["_conditionDescription"]], "target": "เลือดไหล สร้างความเสียหาย $APPLY_HEALTH $RATE"}
+{"id": ["asset", "resources.assets", 89467, ["_conditionName"]], "target": "เดือดดาล"}
+{"id": ["asset", "resources.assets", 89467, ["_conditionDescription"]], "target": "เพิ่มค่าสถานะพลังทั้งหมด $STAT_ATTACKPOWER"}
+{"id": ["asset", "resources.assets", 89469, ["_conditionName"]], "target": "กระแทกโล่"}
+{"id": ["asset", "resources.assets", 89469, ["_conditionDescription"]], "target": "มึนงง"}
+{"id": ["asset", "resources.assets", 89471, ["_conditionName"]], "target": "คลื่นกระแทก"}
+{"id": ["asset", "resources.assets", 89471, ["_conditionDescription"]], "target": "มึนงง"}
+{"id": ["asset", "resources.assets", 89473, ["_conditionName"]], "target": "กระทืบ"}
+{"id": ["asset", "resources.assets", 89473, ["_conditionDescription"]], "target": "ลดความเร็วเคลื่อนที่ $MOVSPEED ลดพลังป้องกัน $STAT_DEFENSE"}
+{"id": ["asset", "resources.assets", 89481, ["_conditionName"]], "target": "แสงวาบกางเขน"}
+{"id": ["asset", "resources.assets", 89481, ["_conditionDescription"]], "target": "ลดป้องกันเวท $STAT_MAGICDEFENSE"}
+{"id": ["asset", "resources.assets", 89485, ["_conditionName"]], "target": "หอกกระแสเวท"}
+{"id": ["asset", "resources.assets", 89485, ["_conditionDescription"]], "target": "มึนงง"}
+{"id": ["asset", "resources.assets", 89487, ["_conditionName"]], "target": "ประทานพลัง"}
+{"id": ["asset", "resources.assets", 89487, ["_conditionDescription"]], "target": "เพิ่มพลังเวท $STAT_MAGICPOWER และป้องกันเวท $STAT_MAGICDEFENSE"}
+{"id": ["asset", "resources.assets", 89489, ["_conditionName"]], "target": "โนวา"}
+{"id": ["asset", "resources.assets", 89489, ["_conditionDescription"]], "target": "มึนงง"}
+{"id": ["asset", "resources.assets", 89491, ["_conditionName"]], "target": "ปริซึม"}
+{"id": ["asset", "resources.assets", 89491, ["_conditionDescription"]], "target": "ดูดซับความเสียหายได้สูงสุด $ABSORB"}
+{"id": ["asset", "resources.assets", 89494, ["_conditionName"]], "target": "เมฆทมิฬ"}
+{"id": ["asset", "resources.assets", 89494, ["_conditionDescription"]], "target": "ตาบอด ความแม่นยำลดลง $ACCURACY"}
+{"id": ["asset", "resources.assets", 89496, ["_conditionName"]], "target": "หวาดกลัว"}
+{"id": ["asset", "resources.assets", 89496, ["_conditionDescription"]], "target": "หวาดกลัวจนควบคุมตัวเองไม่ได้"}
+{"id": ["asset", "resources.assets", 89498, ["_conditionName"]], "target": "เร่งความเร็ว"}
+{"id": ["asset", "resources.assets", 89498, ["_conditionDescription"]], "target": "ร่ายสกิลและลดคูลดาวน์ได้เร็วขึ้น"}
+{"id": ["asset", "resources.assets", 89501, ["_conditionName"]], "target": "Molta", "retention": "ชื่อเฉพาะของสกิลธาตุไฟ ใช้รูปเดียวกับชื่อสกิล"}
+{"id": ["asset", "resources.assets", 89501, ["_conditionDescription"]], "target": "ไฟคลอก ความเสียหายไฟ $APPLY_HEALTH $RATE"}
+{"id": ["asset", "resources.assets", 89503, ["_conditionName"]], "target": "วิบัติ"}
+{"id": ["asset", "resources.assets", 89503, ["_conditionDescription"]], "target": "สร้างความเสียหายเงา $APPLY_HEALTH $RATE"}
+{"id": ["asset", "resources.assets", 89510, ["_conditionName"]], "target": "ปฐมกำเนิด"}
+{"id": ["asset", "resources.assets", 89510, ["_conditionDescription"]], "target": "ลดต้านทานศักดิ์สิทธิ์ $STAT_RESISTHOLY"}
+{"id": ["asset", "resources.assets", 89512, ["_conditionName"]], "target": "Healos", "retention": "ชื่อเฉพาะของสกิลรักษา ใช้รูปเดียวกับชื่อสกิล"}
+{"id": ["asset", "resources.assets", 89512, ["_conditionDescription"]], "target": "ฟื้นพลังชีวิต $BASEPOWER $RATE"}
+{"id": ["asset", "resources.assets", 89515, ["_conditionName"]], "target": "เกราะเงา"}
+{"id": ["asset", "resources.assets", 89515, ["_conditionDescription"]], "target": "เพิ่มต้านทานเงา $STAT_RESISTSHADOW และป้องกันเวท $STAT_MAGICDEFENSE"}
+{"id": ["asset", "resources.assets", 89520, ["_conditionName"]], "target": "ตะปูเรือใบ"}
+{"id": ["asset", "resources.assets", 89520, ["_conditionDescription"]], "target": "สร้างความเสียหายธรรมชาติ $BASEPOWER $RATE ลดความเร็วเคลื่อนที่ $MOVSPEED"}
+{"id": ["asset", "resources.assets", 89522, ["_conditionName"]], "target": "ตราเล่ห์กล"}
+{"id": ["asset", "resources.assets", 89522, ["_conditionDescription"]], "target": "เพิ่มการหลบหลีก $STAT_EVASION เพิ่มโอกาสติดคริติคอล $STAT_CRITRATE เพิ่มพลังโจมตีสายคล่องมือ $STAT_DEXPOWER"}
+{"id": ["asset", "resources.assets", 89524, ["_conditionName"]], "target": "แทงปลิดชีพ"}
+{"id": ["asset", "resources.assets", 89524, ["_conditionDescription"]], "target": "ลดพลังป้องกัน $STAT_DEFENSE ลดความเร็วเคลื่อนที่ $MOVSPEED"}
+{"id": ["asset", "resources.assets", 89526, ["_conditionName"]], "target": "ม่านหมอก"}
+{"id": ["asset", "resources.assets", 89526, ["_conditionDescription"]], "target": "ล่องหนและฟื้นพลังชีวิต $BASEPOWER $RATE การโจมตีจะยกเลิกผลนี้"}
+{"id": ["asset", "resources.assets", 89528, ["_conditionName"]], "target": "วันเงินออก"}
+{"id": ["asset", "resources.assets", 89528, ["_conditionDescription"]], "target": "มึนงงและถูกโจรปล้น $DURATION"}
+{"id": ["asset", "resources.assets", 89530, ["_conditionName"]], "target": "ยิงพิษ"}
+{"id": ["asset", "resources.assets", 89530, ["_conditionDescription"]], "target": "ความเสียหายธรรมชาติ $APPLY_HEALTH $RATE ลดพลังป้องกัน $STAT_DEFENSE"}
+{"id": ["asset", "resources.assets", 89534, ["_weaponTypeClassTag"]], "target": "ปืนลูกซอง"}
+{"id": ["asset", "resources.assets", 89535, ["_weaponTypeClassTag"]], "target": "ระฆัง"}
+{"id": ["asset", "resources.assets", 89536, ["_weaponTypeClassTag"]], "target": "ตำราเวท"}
+{"id": ["asset", "resources.assets", 89537, ["_weaponTypeClassTag"]], "target": "มือเปล่า"}
+{"id": ["asset", "resources.assets", 89538, ["_weaponTypeClassTag"]], "target": "ดาบใหญ่"}
+{"id": ["asset", "resources.assets", 89539, ["_weaponTypeClassTag"]], "target": "กระบอง"}
+{"id": ["asset", "resources.assets", 89540, ["_weaponTypeClassTag"]], "target": "อาวุธด้ามยาว"}
+{"id": ["asset", "sharedassets0.assets", 4935, ["_conditionGroupTag"]], "target": "พร"}
+{"id": ["asset", "sharedassets0.assets", 4936, ["_conditionGroupTag"]], "target": "คำสาป"}
+{"id": ["asset", "sharedassets0.assets", 4989, ["_conditionName"]], "target": "เตรียมพร้อม"}
+{"id": ["asset", "sharedassets0.assets", 4989, ["_conditionDescription"]], "target": "สกิลถัดไปที่ใช้พรนี้ได้จะร่ายทันทีโดยไม่เสียมานา พลังชีวิต หรือกำลังกาย $DURATION"}
+{"id": ["asset", "sharedassets0.assets", 4991, ["_conditionName"]], "target": "รวมสมาธิ"}
+{"id": ["asset", "sharedassets0.assets", 4991, ["_conditionDescription"]], "target": "การโจมตีครั้งถัดไปที่ใช้พรนี้ได้จะติดคริติคอลแน่นอน"}
+{"id": ["asset", "sharedassets0.assets", 4993, ["_conditionName"]], "target": "ก้าวนำ"}
+{"id": ["asset", "sharedassets0.assets", 4993, ["_conditionDescription"]], "target": "เพิ่มความเร็วเคลื่อนที่ $MOVSPEED และการหลบหลีก $STAT_EVASION"}
+{"id": ["asset", "sharedassets0.assets", 4996, ["_conditionName"]], "target": "ฟื้นตัว"}
+{"id": ["asset", "sharedassets0.assets", 4996, ["_conditionDescription"]], "target": "ฟื้นพลังชีวิต $BASEPOWER $RATE"}
+{"id": ["asset", "sharedassets0.assets", 5000, ["_conditionName"]], "target": "ปลิงดูดพลัง"}
+{"id": ["asset", "sharedassets0.assets", 5000, ["_conditionDescription"]], "target": "ความเสียหายจากการดูดพลัง $APPLY_HEALTH $RATE"}

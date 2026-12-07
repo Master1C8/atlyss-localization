@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} — Idadi iliyouawa: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} — Idadi iliyouawa: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} — Idadi iliyouawa: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} alijaribu kukutumia jukumu la {quest}, lakini tayari umelikamilisha.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} alijaribu kukutumia jukumu la {quest}, lakini tayari unalifanya.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} alijaribu kukutumia jukumu la {quest}, lakini hutimizi masharti yake.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} amekutumia jukumu la {quest}.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Fungua au funga menyu za vichupo\n[{stats}] Fungua menyu ya sifa\n[{skills}] Fungua menyu ya stadi"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Fungua au funga menyu za vichupo\n[Left Shoulder Button] Kichupo kilichotangulia\n[Right Shoulder Button] Kichupo kinachofuata"}
+{"id":"level-up-menu-tutorials/3","target":"Sasa unaweza kupata Kitabu cha Daraja kutoka kwa Angela, Sally au Enok huko Patakatifu."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Fungua mkoba\nUnaweza kushikilia kitufe cha Tenda ili kuokota vitu vilivyo karibu kiotomatiki."}
+{"id":"auto-pickup-tutorials/2","target":"Unaweza kushikilia [X] ili kuokota vitu vilivyo karibu kiotomatiki."}
+{"id":"crown-count/1","target":"{amount:n0} Taji"}
+{"id":"crown-count/2","target":"{amount:n0} Taji"}
+{"id":"crown-count/3","target":"{amount:n0} Taji"}
+{"id":"lobby-result-count/1","target":"Idadi ya vyumba vya mchezo vilivyopatikana: {count}."}
+{"id":"lobby-result-count/2","target":"Idadi ya vyumba vya mchezo vilivyopatikana: {count}."}
+{"id":"colossus-branch-pools/1","target":"Hawezi kujifurahisha peke yake, wajua!"}
+{"id":"colossus-branch-pools/2","target":"Inaonekana anahitaji msaada wetu, ndugu yangu."}
+{"id":"colossus-branch-pools/3","target":"Ana nguvu, sivyo? Tulimtengeneza sisi wenyewe!"}
+{"id":"colossus-branch-pools/4","target":"Tumekuja kuvuruga sherehe!"}
+{"id":"colossus-branch-pools/5","target":"Kiumbe chetu kinahitaji msaada, ndugu yangu..."}
+{"id":"colossus-branch-pools/6","target":"Vizuri sana! Kuna wasafiri wanaopambana na kiumbe chetu!"}
+{"id":"colossus-branch-pools/7","target":"Umerudi kutaka zaidi, eh?"}
+{"id":"colossus-branch-pools/8","target":"Wamerudi tena, ndugu yangu."}
+{"id":"colossus-branch-pools/9","target":"Unafikiri una nafasi nyingine?"}
+{"id":"colossus-branch-pools/10","target":"Tutafurahi kukutesa tena!"}
+{"id":"colossus-branch-pools/11","target":"Unatia huruma kweli!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Muda wa kusubiri: sek. {seconds}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Hutumia Mana {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Hutumia Uhai {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Hutumia Ustahimilivu {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Muda wa kutekeleza: sek. {seconds}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Hutekelezwa papo hapo.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>shikilia [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>shikilia [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Inahitaji ngao.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Inahitaji silaha ya mapigano ya karibu.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Inahitaji silaha nzito ya mapigano ya karibu.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Inahitaji silaha ya masafa.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Inahitaji silaha nzito ya masafa.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Inahitaji silaha ya uchawi.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Inahitaji silaha nzito ya uchawi.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (Nafasi ya {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>kila baada ya sek. {rate}</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Hudumu kwa sek. {duration}</color>."}
+{"id":"steam-lobby-join-status/1","target":"Inaunganisha..."}
+{"id":"steam-lobby-join-status/2","target":"Inajaribu kuwasiliana..."}
+{"id":"steam-lobby-join-status/3","target":"Inasubiri ishara..."}
+{"id":"steam-lobby-join-status/4","target":"Inahubiri... au inapakia mapema?"}
+{"id":"steam-lobby-join-status/5","target":"Inatafuta njia ya kuingia..."}
+{"id":"steam-lobby-join-status/6","target":"Tutumaini mambo yaende vizuri..."}
+{"id":"steam-lobby-join-status/7","target":"Inatazamia..."}
+{"id":"steam-lobby-join-status/8","target":"Inavumilia..."}
+{"id":"steam-lobby-join-status/9","target":"Inaomba..."}
+{"id":"steam-lobby-join-status/10","target":"Inangoja..."}
+{"id":"steam-lobby-join-status/11","target":"Inatumaini..."}
+{"id":"steam-lobby-join-status/12","target":"Inajitahidi..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 hughairi)"}
+{"id":"steam-lobby-join-status/14","target":" (Kitufe cha Kurudi hughairi)"}
+{"id":"generated-network-notices/1","target":"Mlango umefungwa. Unahitaji Ufunguo wa Shimo la Mapambano."}
+{"id":"generated-network-notices/2","target":"Unahisi umepata nguvu upya kabisa."}
+{"id":"generated-network-notices/3","target":"Umemwangamiza {player}."}
+{"id":"generated-network-notices/4","target":"Ni lazima uwe kwenye kikundi ili kutuma ujumbe kwenye gumzo lake."}
+{"id":"generated-network-notices/5","target":"Hali ya Utiririshaji imewashwa katika chumba hiki cha mchezo."}
+{"id":"generated-network-notices/6","target":"{player} ameunganishwa."}
+{"id":"generated-network-notices/7","target":"Kuzimwa kwa seva kumeghairiwa."}
+{"id":"generated-network-notices/8","target":"{player} amepigwa marufuku kuingia kwenye seva."}
+{"id":"generated-network-notices/9","target":"{player} ameondolewa kwenye seva."}
+{"id":"generated-network-notices/10","target":"Seva itazimwa karibuni (Kipima muda kilichowekwa: {count})."}
+{"id":"generated-network-notices/11","target":"Seva itazimwa baada ya sekunde {seconds}..."}
+{"id":"generated-network-notices/12","target":"Seva itazimwa baada ya sekunde {seconds}..."}
+{"id":"generated-network-notices/13","target":"Muunganisho wa {player} na seva umekatika."}
+{"id":"generated-network-notices/14","target":"Muunganisho na mchezaji aliyealikwa umekatika."}
+{"id":"generated-network-notices/15","target":"{player} amekataa mwaliko wako."}
+{"id":"generated-network-notices/16","target":"Unahisi umepumzika..."}
+{"id":"generated-network-notices/17","target":"Athari ya kupumzika imeisha."}
+{"id":"generated-network-notices/18","target":"Mchezaji hakupatikana."}
+{"id":"generated-network-notices/19","target":"{player} tayari yuko kwenye kikundi."}
+{"id":"generated-network-notices/20","target":"{player} ana shughuli kwa sasa."}
+{"id":"generated-network-notices/21","target":"{player} ana shughuli kwa sasa."}
+{"id":"generated-network-notices/22","target":"Inamwalika {player}..."}
+{"id":"generated-network-notices/23","target":"Umemkabidhi {player} uongozi wa kikundi."}
+{"id":"generated-network-notices/24","target":"Sasa unaongoza kikundi."}
+{"id":"generated-network-notices/25","target":"{player} anajaribu kukufufua."}
+{"id":"generated-network-notices/26","target":"Pambo kwenye nafasi ya kofia limetoweka."}
+{"id":"generated-network-notices/27","target":"Pambo kwenye nafasi ya vazi la kifuani limetoweka."}
+{"id":"generated-network-notices/28","target":"Pambo kwenye nafasi ya vazi la miguu limetoweka."}
+{"id":"generated-network-notices/29","target":"Pambo kwenye nafasi ya joho limetoweka."}
+{"id":"generated-network-notices/30","target":"Pambo kwenye nafasi ya ngao limetoweka."}
+{"id":"generated-network-notices/31","target":"Mlango umefungwa. Unahitaji Ufunguo wa Shimo la Mapambano."}
+{"id":"generated-network-notices/32","target":"Umeokota {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Kiasi hakitoshi: {cost}."}
+{"id":"generated-network-notices/34","target":"Umenunua {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Kitu kilichotoweka: {item}."}
+{"id":"generated-network-notices/36","target":"Umedondosha {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Umeuza {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Umedondosha {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Umepata Alama za Sifa. (+{count})"}
+{"id":"generated-network-notices/40","target":"Umepata Uzoefu. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} amefikia kiwango cha {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Umefikia kiwango cha {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Umepata Alama za Sifa. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} amefikia kiwango cha {level} katika kazi ya {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Umefikia kiwango cha {level} katika kazi ya {profession}!</color>"}
+{"id":"generated-network-notices/46","target":"Umepata Uzoefu katika kazi ya {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} ameingia katika daraja la {class}!"}
+{"id":"generated-network-notices/48","target":"{player} amepanda hadi daraja tanzu la {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Sasa uko katika daraja la {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Umepanda hadi daraja tanzu la {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} — {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} — {item}"}
+{"id":"gear-modifier-display/3","target":"Uchawi wa sasa: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Umewekewa uchawi huu: {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Umejifunza stadi: {skill}"}
+{"id":"vanity-cost/1","target":"Kiasi hakitoshi: {item}"}
+{"id":"creep-nameplate/1","target":"{modifier} — {creep}"}

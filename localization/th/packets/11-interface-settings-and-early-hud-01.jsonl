@@ -1,0 +1,95 @@
+{"id": ["asset", "level0", 2256, ["m_Text"]], "target": "ไกล"}
+{"id": ["asset", "level0", 2258, ["m_Text"]], "target": "เมนูแท็บ"}
+{"id": ["asset", "level0", 2259, ["m_Text"]], "target": "ยกเลิก"}
+{"id": ["asset", "level0", 2263, ["m_Text"]], "target": "ตั้งค่าป้ายชื่อ"}
+{"id": ["asset", "level0", 2265, ["m_Text"]], "target": "ยืนยัน / กระโดด"}
+{"id": ["asset", "level0", 2266, ["m_Text"]], "target": "กระโดด"}
+{"id": ["asset", "level0", 2276, ["m_Text"]], "target": "โจมตี (กดค้าง)\nเลื่อนตัวเลือกใน UI +"}
+{"id": ["asset", "level0", 2277, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2286, ["m_Text"]], "target": "สลับชุดอาวุธ\nช่องสกิล"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ใกล้มาก"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 1, "m_Text"]], "target": "ใกล้"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 2, "m_Text"]], "target": "ไกล"}
+{"id": ["asset", "level0", 2287, ["m_Options", "m_Options", 3, "m_Text"]], "target": "ไกลมาก"}
+{"id": ["asset", "level0", 2289, ["m_Text"]], "target": "คืนตำแหน่งกล้อง"}
+{"id": ["asset", "level0", 2293, ["m_Text"]], "target": "สลับเปิด / ปิด"}
+{"id": ["asset", "level0", 2296, ["m_Text"]], "target": "ช่องลัด 1"}
+{"id": ["asset", "level0", 2302, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2303, ["m_Text"]], "target": "แท็บเควสต์"}
+{"id": ["asset", "level0", 2307, ["m_Text"]], "target": "ตั้งค่าการแสดงผล"}
+{"id": ["asset", "level0", 2309, ["m_Text"]], "target": "ตั้งค่า UI ในเกม"}
+{"id": ["asset", "level0", 2312, ["m_Text"]], "target": "ตำแหน่งกล้องแกน Y"}
+{"id": ["asset", "level0", 2317, ["m_Text"]], "target": "เปิดใช้ปุ่มลัดตัดการเชื่อมต่อ (Ctrl + F12) ระหว่างเล่น"}
+{"id": ["asset", "level0", 2319, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2325, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2326, ["m_Text"]], "target": "ซ่อนแผนที่ย่อ"}
+{"id": ["asset", "level0", 2327, ["m_Text"]], "target": "ตั้งค่าเสียง"}
+{"id": ["asset", "level0", 2330, ["m_Text"]], "target": "โหมดหน้าจอ"}
+{"id": ["asset", "level0", 2335, ["m_Text"]], "target": "ตั้งรับ"}
+{"id": ["asset", "level0", 2336, ["m_Text"]], "target": "ความละเอียดหน้าจอ"}
+{"id": ["asset", "level0", 2342, ["m_Text"]], "target": "5", "retention": "Initial horizontal camera value retains the stock numeral."}
+{"id": ["asset", "level0", 2349, ["m_Text"]], "target": "90", "retention": "Initial field-of-view value retains the stock numeral."}
+{"id": ["asset", "level0", 2365, ["m_Text"]], "target": "ตรวจจับก้านแอนะล็อก"}
+{"id": ["asset", "level0", 2369, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2370, ["m_Text"]], "target": "ซูมกล้องออก\nช่องลัดไอเทม"}
+{"id": ["asset", "level0", 2376, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "level0", 2380, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2383, ["m_Text"]], "target": "เสียง"}
+{"id": ["asset", "level0", 2384, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2392, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "level0", 2394, ["m_Text"]], "target": "ซ่อนแผงแจ้งเตือนแต้มสกิล"}
+{"id": ["asset", "level0", 2397, ["m_Text"]], "target": "การกรองพื้นผิว"}
+{"id": ["asset", "level0", 2402, ["m_Text"]], "target": "ช่องสกิล 4"}
+{"id": ["asset", "level0", 2404, ["m_Text"]], "target": "พุ่งตัว"}
+{"id": ["asset", "level0", 2408, ["m_Text"]], "target": "5", "retention": "Initial camera smoothing value retains the stock numeral."}
+{"id": ["asset", "level0", 2410, ["m_Text"]], "target": "ตั้งค่าการควบคุม"}
+{"id": ["asset", "level0", 2413, ["m_Text"]], "target": "ตั้งค่ากล่องแชต"}
+{"id": ["asset", "level0", 2414, ["m_Text"]], "target": "ช่องสกิล 2"}
+{"id": ["asset", "level0", 2418, ["m_Text"]], "target": "ตั้งรับ (กดค้าง)\nเลื่อนตัวเลือกใน UI -"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 0, "m_Text"]], "target": "ปิด"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 1, "m_Text"]], "target": "มัลติแซมปลิง 2x"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 2, "m_Text"]], "target": "มัลติแซมปลิง 4x"}
+{"id": ["asset", "level0", 2419, ["m_Options", "m_Options", 3, "m_Text"]], "target": "มัลติแซมปลิง 8x"}
+{"id": ["asset", "level0", 2421, ["m_Text"]], "target": "ช่องสกิล 5"}
+{"id": ["asset", "level0", 2430, ["m_Text"]], "target": "กดปุ่มเคลื่อนด้านข้างค้าง"}
+{"id": ["asset", "level0", 2444, ["m_Text"]], "target": "ซ่อนตัวแสดงค่าปิง <color=cyan>(PING XXms)</color>"}
+{"id": ["asset", "level0", 2456, ["m_Text"]], "target": "ประเภทอุปกรณ์ควบคุม"}
+{"id": ["asset", "level0", 2457, ["m_Text"]], "target": "5", "retention": "Initial vertical camera value retains the stock numeral."}
+{"id": ["asset", "level0", 2469, ["m_Text"]], "target": "โต้ตอบ\nช่องสกิล"}
+{"id": ["asset", "level0", 2474, ["m_Text"]], "target": "เคลื่อนที่\nเก็บอาวุธ (กด)"}
+{"id": ["asset", "level0", 2482, ["m_Text"]], "target": "การประมวลผลภาพภายหลัง"}
+{"id": ["asset", "level0", 2485, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2486, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2499, ["m_Text"]], "target": "ความไวกล้อง"}
+{"id": ["asset", "level0", 2512, ["m_Text"]], "target": "เปิดใช้เชดเดอร์ Bitcrush"}
+{"id": ["asset", "level0", 2515, ["m_Text"]], "target": "ปิดเอฟเฟกต์เรืองแสงจากการลงมนตร์"}
+{"id": ["asset", "level0", 2525, ["m_Text"]], "target": "คืนค่า"}
+{"id": ["asset", "level0", 2527, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "level0", 2531, ["m_Text"]], "target": "คืนค่า"}
+{"id": ["asset", "level0", 2532, ["m_Text"]], "target": "หวนคืน\nช่องลัดไอเทม"}
+{"id": ["asset", "level0", 2533, ["m_Text"]], "target": "เมาส์และคีย์บอร์ด"}
+{"id": ["asset", "level0", 2544, ["m_Text"]], "target": "ล็อกเป้าหมาย"}
+{"id": ["asset", "level0", 2545, ["m_Text"]], "target": "ความนุ่มนวลของกล้อง"}
+{"id": ["asset", "level0", 2546, ["m_Text"]], "target": "แท็บค่าสถานะ"}
+{"id": ["asset", "level0", 2548, ["m_Text"]], "target": "ซ่อนแผงแจ้งเตือนแต้มค่าสถานะ"}
+{"id": ["asset", "level0", 2552, ["m_Text"]], "target": "ช่องลัด 4"}
+{"id": ["asset", "level0", 2554, ["m_Text"]], "target": "การควบคุมกล้อง"}
+{"id": ["asset", "level0", 2555, ["m_Text"]], "target": "ช่องลัด 3"}
+{"id": ["asset", "level0", 2564, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2570, ["m_Text"]], "target": "นำไปใช้"}
+{"id": ["asset", "level0", 2575, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2576, ["m_Text"]], "target": "ระดับเสียงเพลง"}
+{"id": ["asset", "level0", 2578, ["m_Text"]], "target": "ปิดเสียงเพลง"}
+{"id": ["asset", "level0", 2580, ["m_Text"]], "target": "คืนค่า"}
+{"id": ["asset", "level0", 2583, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2587, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2591, ["m_Text"]], "target": "รูปเคอร์เซอร์"}
+{"id": ["asset", "level0", 2593, ["m_Text"]], "target": "การกรองแบบแอนไอโซทรอปิก"}
+{"id": ["asset", "level0", 2594, ["m_Text"]], "target": "ให้ข้อความแชตค่อย ๆ จาง"}
+{"id": ["asset", "level0", 2605, ["m_Text"]], "target": "ลง"}
+{"id": ["asset", "level0", 2606, ["m_Text"]], "target": "เลือกช่องสกิล / ไอเทม (กดค้าง)\nเลื่อนใน UI"}
+{"id": ["asset", "level0", 2619, ["m_Text"]], "target": "คอนโซลของโฮสต์"}
+{"id": ["asset", "level0", 2620, ["m_Text"]], "target": "ตัวเลือก A"}
+{"id": ["asset", "level0", 2633, ["m_Text"]], "target": "กำหนดปุ่ม"}
+{"id": ["asset", "level0", 2640, ["m_Text"]], "target": "ให้ข้อความแจ้งเหตุการณ์ค่อย ๆ จาง"}
+{"id": ["asset", "level0", 2649, ["m_Text"]], "target": "คุณภาพพื้นผิว"}

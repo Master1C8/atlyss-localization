@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Veneno"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Cruz</color> em <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Golpe de Escudo</color> em <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Lâminas</color> em <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Estocada Letal</color> em <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Katares</color> em <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Garra de Fluxo</color> em <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Cetros</color> em <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Pisada</color> em <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Lâminas Grandes</color> em <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Dia de Pagamento</color> em <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Arcos</color> em <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Restora</color> em <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Você recebe um Benefício de Regeneração de vida ao acertar um alvo com Executar."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Executar</color> em <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Lâminas Grandes</color> em <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Tiro Venenoso</color> em <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Arcos</color> em <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Projétil de Fluxo</color> em <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta o bônus de dano com <color=yellow>Sinos</color> em <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Executar</color> em <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta a potência de <color=yellow>Tiro Venenoso</color> em <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Pó Espectral"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Concede invisibilidade. Atacar cancela o efeito."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provocação"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Aumenta a ameaça e reduz a defesa em $STAT_DEFENSE e o Poder de Ataque em $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalina"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Restaura toda a estamina."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Jorro de Sangue"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Sangramento que causa $APPLY_HEALTH de dano $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Fúria"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Aumenta todos os atributos de poder em $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Golpe de Escudo"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Atordoamento."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Onda de Choque"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Atordoamento."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Pisada"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Reduz a velocidade de movimento em $MOVSPEED. Reduz a defesa em $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Clarão da Cruz"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Reduz a defesa mágica em $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Lança de Fluxo"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Atordoamento."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Imbuir"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Aumenta o Poder Mágico em $STAT_MAGICPOWER e a defesa mágica em $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"retention":"Same established word as the associated skill label.","target":"Nova"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Atordoamento."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Absorve até $ABSORB de dano."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Nuvem Sombria"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Cegueira. Reduz a precisão em $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Medo"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Medo. Perda de controle."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Aceleração"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Aumenta a velocidade de conjuração e de recarga das habilidades."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"retention":"Approved name of the persistent fire skill and its condition.","target":"Molta"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Imolação. $APPLY_HEALTH de dano de fogo $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Ruína"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Causa $APPLY_HEALTH de dano de sombra $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Gênese"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Reduz a resistência a Sagrado em $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"retention":"Approved name of the healing spell and its condition.","target":"Healos"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Restaura $BASEPOWER de vida $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Proteção Sombria"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Aumenta a resistência a Sombra em $STAT_RESISTSHADOW e a defesa mágica em $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Estrepes"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Causa $BASEPOWER de dano de natureza $RATE Reduz a velocidade de movimento em $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Sinete Ardiloso"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Aumenta a esquiva em $STAT_EVASION, a chance de acerto crítico em $STAT_CRITRATE e o Poder de Destreza em $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Estocada Letal"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Reduz a defesa em $STAT_DEFENSE. Reduz a velocidade de movimento em $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Véu de Névoa"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Concede invisibilidade e restaura $BASEPOWER de vida $RATE Atacar cancela o efeito."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Dia de Pagamento"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Sofreu assalto e atordoamento por uma habilidade da classe Bandido. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Tiro Venenoso"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH de dano de natureza $RATE Reduz a defesa em $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Espingarda"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Sino"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Tomo"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Desarmado"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Lâmina Grande"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Maça"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Arma de Haste"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Benefício"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Maldição"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Presteza"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"A próxima habilidade compatível é conjurada na hora, sem gastar mana, vida ou estamina. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Foco Interior"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Garante um acerto crítico no próximo ataque compatível."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Vantagem"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Aumenta a velocidade de movimento em $MOVSPEED e a esquiva em $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Recuperação"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Restaura $BASEPOWER de vida $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Sanguessuga Drenante"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH de dano de drenagem $RATE"}

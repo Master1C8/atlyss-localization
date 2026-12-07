@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm? O, hej. Co tam?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Jestem Vivian, uczennica Angeli."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Zajmuję się zaklinaniem broni i pancerzy."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Jak masz trochę grosza, pewnie mogę ci pomóc. Tylko ładnie poproś."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Nooo... i co będzie? Interesują cię moje usługi?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Może później."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Jasne!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm, tak?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"No? Co tam?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Eee, chcesz coś zakląć?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hej! Nie strasz mnie tak. Rany."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"W pewnej sprawie..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Zaklnij mi sprzęt!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Dobra, oby było cię stać."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Moje usługi nie są tanie, więc dobrze się zastanów."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hm? A, no tak, możemy to zrobić."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Oby to było coś, czego jeszcze nie zaklinałam..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Dooobra, zróbmy to."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Do zobaczenia!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Eee, tak?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Tylko bez głupich pytań..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Chodzi o zaklinanie?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Dobra, słucham."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Jednak nic."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Urocza jesteś!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Uczennica?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Zaklinanie?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Atrybut obrażeń broni?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Dobra, tak działa zaklinanie."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Dajesz mi element wyposażenia. Może być broń albo pancerz."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Koszt w koronach zależy od wyposażenia. Przy rzadkich przedmiotach trzeba też dostarczyć przedmioty na wymianę."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Tylko upewnij się, że wyposażenie nie jest z natury egzotyczne. Takiego nie mogę zaklinać."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Zaklinanie to delikatna sprawa. Wybrać konkretne zaklęcie jest prawie niemożliwe."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Dlatego za każdym razem dostajesz losowe zaklęcie."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Mam nadzieję, że wszystko jasne. Wolałabym nie objaśniać tego drugi raz."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Dzięki, do zobaczenia!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Chcę coś zakląć."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Uch, zamknij się..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"No, ale to nie jest pytanie."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Na pewno? Ciekawe, czy powiesz to samo, jak cię kopnę w twarz."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Wiesz, pewne rzeczy lepiej przemilczeć."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Zachowaj to dla siebie, dobra?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Tak, jestem uczennicą Angeli. Jestem Mistyczką i uczę się pod jej okiem."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Poszłam własną drogą i skupiłam się na zaklinaniu zamiast na magii ofensywnej."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Jak dla mnie, jest z tym mniej nerwów. I da się nieźle zarobić, kiedy interes idzie dobrze."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Szanuję Angelę. Gdyby nie ona, nie byłoby mnie tutaj. Też jej okaż szacunek."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Dobra. Jeśli w polu zaklinania umieścisz broń, którą da się założyć, możesz zmienić atrybut jej obrażeń."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Zależnie od tego, co chcesz zrobić, przydadzą się odpowiednie kamienie."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Do siły potrzebujesz kamieni potęgi."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Do zręczności potrzebujesz kamieni zwinności."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"I na koniec umysł wymaga kamieni przepływu. Jasne? No więc..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Jeśli obrażenia broni już zależą od wybranego atrybutu, nie wydasz żadnych kamieni. Fajnie, co?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Kamienie znajdziesz w świecie, ale bywają też w sprzedaży u kupców."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Kamienie są drogie, więc nie będę cię naciągać i doliczać nic od siebie. Więc... nie ma za co."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Ile jeszcze razy będziemy to robić?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Co wypadło, to masz."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Chyba nie wygląda aż tak źle."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Rzut kośćmi, jak to mówią."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Hm, nie sądziłam, że tak wyjdzie."}

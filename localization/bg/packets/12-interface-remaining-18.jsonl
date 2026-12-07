@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",106709,["m_Text"]],"target":"24/24","retention":"Stock slot counter."}
+{"id":["asset","resources.assets",106716,["m_Text"]],"target":"Вход в подземието (LVX-XX)"}
+{"id":["asset","resources.assets",106730,["m_Text"]],"target":"00","retention":"Stock two-digit numeric placeholder."}
+{"id":["asset","resources.assets",106750,["m_Text"]],"target":"Списък със задачи"}
+{"id":["asset","resources.assets",106762,["m_text"]],"target":"Неш"}
+{"id":["asset","resources.assets",106764,["m_Text"]],"target":"Купуване на предмет"}
+{"id":["asset","resources.assets",106784,["m_Text"]],"target":"Начална екипировка"}
+{"id":["asset","resources.assets",106789,["m_Text"]],"target":"#Общ"}
+{"id":["asset","resources.assets",106795,["m_Text"]],"target":"Глава"}
+{"id":["asset","resources.assets",106797,["m_Text"]],"target":"Ниво"}
+{"id":["asset","resources.assets",106802,["m_Text"]],"target":"conId: 0 (пикня)"}
+{"id":["asset","resources.assets",106818,["m_Text"]],"target":"Начално умение"}
+{"id":["asset","resources.assets",106824,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","resources.assets",106851,["m_Text"]],"target":"Уст. на вода"}
+{"id":["asset","resources.assets",106862,["m_Text"]],"target":"ГОТОВО"}
+{"id":["asset","resources.assets",106870,["m_text"]],"target":"Рико"}
+{"id":["asset","resources.assets",106871,["m_text"]],"target":"Куту"}
+{"id":["asset","resources.assets",106876,["m_Text"]],"target":"Име на мястото на картата"}
+{"id":["asset","resources.assets",106889,["m_Text"]],"target":"Мощ на атаката"}
+{"id":["asset","resources.assets",106915,["m_Text"]],"target":"*След потвърждение този прозорец няма да се показва отново."}
+{"id":["asset","resources.assets",106918,["m_Text"]],"target":"Приложени състояния от умението:"}
+{"id":["asset","resources.assets",106947,["m_Text"]],"target":"Показатели"}
+{"id":["asset","resources.assets",106951,["m_Text"]],"target":"Яркост на тялото"}
+{"id":["asset","resources.assets",106974,["m_Text"]],"target":"I","retention":"Stock Roman numeral."}
+{"id":["asset","resources.assets",106987,["m_Text"]],"target":"Превключване между панели"}
+{"id":["asset","resources.assets",106994,["m_Text"]],"target":"Уши"}
+{"id":["asset","resources.assets",107002,["m_Text"]],"target":"Показатели"}
+{"id":["asset","resources.assets",107025,["m_Text"]],"target":"Покана в лобито"}
+{"id":["asset","resources.assets",107027,["m_Text"]],"target":"Заглушаване"}
+{"id":["asset","resources.assets",107034,["m_Text"]],"target":"24/24","retention":"Stock slot counter for this interface object."}
+{"id":["asset","resources.assets",107057,["m_Text"]],"target":"Предмет за задачата:"}
+{"id":["asset","resources.assets",107058,["m_Text"]],"target":"F3","retention":"Exact key label."}
+{"id":["asset","resources.assets",107136,["m_Text"]],"target":"Приемане на задача"}
+{"id":["asset","resources.assets",107137,["m_Text"]],"target":"1","retention":"Stock numeric value on objective panel."}
+{"id":["asset","resources.assets",107138,["m_Text"]],"target":"0 / 0 (0.0%)","retention":"Stock progress format seed."}
+{"id":["asset","resources.assets",107183,["m_Text"]],"target":"Приемане"}
+{"id":["asset","resources.assets",107205,["m_Text"]],"target":"Оттенък на тялото"}
+{"id":["asset","resources.assets",107227,["m_Text"]],"target":"0/48","retention":"Stock capacity counter."}
+{"id":["asset","resources.assets",107249,["m_Text"]],"target":"2.5","retention":"Stock decimal value on this UI element."}
+{"id":["asset","resources.assets",107261,["m_Text"]],"target":"Въведи името на героя, за да потвърдиш."}
+{"id":["asset","resources.assets",107292,["m_Text"]],"target":"Управление с контролер"}
+{"id":["asset","resources.assets",107298,["m_Text"]],"target":"Потвърждаваш ли случайния избор на всичко?"}
+{"id":["asset","resources.assets",107299,["m_Text"]],"target":"Маг. мощ"}
+{"id":["asset","resources.assets",107311,["m_Text"]],"target":"Наситеност на косата"}
+{"id":["asset","resources.assets",107315,["m_Text"]],"target":"Списък със задачи"}
+{"id":["asset","resources.assets",107353,["m_Text"]],"target":"Прякор"}
+{"id":["asset","resources.assets",107356,["m_Text"]],"target":"Миньорство"}
+{"id":["asset","resources.assets",107398,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","resources.assets",107406,["m_Text"]],"target":"Контраст на косата"}
+{"id":["asset","resources.assets",107411,["m_Text"]],"target":"Следваща >>"}
+{"id":["asset","resources.assets",107414,["m_Text"]],"target":"Тяло"}
+{"id":["asset","resources.assets",107424,["m_Text"]],"target":"Име на екипировката"}
+{"id":["asset","resources.assets",107431,["m_Text"]],"target":"Приложени състояния от умението:"}
+{"id":["asset","resources.assets",107433,["m_Text"]],"target":"Умения"}
+{"id":["asset","resources.assets",107451,["m_Text"]],"target":"Присъединяване"}
+{"id":["asset","resources.assets",107452,["m_Text"]],"target":"Име на целта"}
+{"id":["asset","resources.assets",107475,["m_Text"]],"target":"Присъединяване"}
+{"id":["asset","resources.assets",107486,["m_Text"]],"target":"Екипиране"}
+{"id":["asset","resources.assets",107497,["m_Text"]],"target":"В група"}
+{"id":["asset","resources.assets",107498,["m_Text"]],"target":"Макс. мана"}
+{"id":["asset","resources.assets",107502,["m_text"]],"target":"x22","retention":"Stock quantity seed with Latin x."}
+{"id":["asset","resources.assets",107530,["m_Text"]],"target":"Оттенък на тялото"}
+{"id":["asset","resources.assets",107537,["m_Text"]],"target":"Омагьосване на предмет"}
+{"id":["asset","resources.assets",107553,["m_Text"]],"target":"16","retention":"Stock numeric value on this UI element."}
+{"id":["asset","resources.assets",107560,["m_Text"]],"target":"Коса"}
+{"id":["asset","resources.assets",107623,["m_Text"]],"target":"Празен слот"}
+{"id":["asset","resources.assets",107673,["m_Text"]],"target":"Настройки"}
+{"id":["asset","resources.assets",107698,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","resources.assets",107710,["m_Text"]],"target":"Световен портал"}
+{"id":["asset","resources.assets",107723,["m_Text"]],"target":"+","retention":"Stock increase symbol."}
+{"id":["asset","resources.assets",107729,["m_Text"]],"target":"Точки за умения"}
+{"id":["asset","resources.assets",107750,["m_Text"]],"target":"2.5","retention":"Stock decimal value on this UI element."}
+{"id":["asset","resources.assets",107751,["m_Text"]],"target":"2","retention":"Stock numeric value on this UI element."}
+{"id":["asset","resources.assets",107752,["m_Text"]],"target":"Оттенък на допълнителния цвят"}
+{"id":["asset","resources.assets",107754,["m_Text"]],"target":"Панел за обучение"}
+{"id":["asset","resources.assets",107786,["m_Text"]],"target":"Прилагане на камък на ловкостта (x00)"}
+{"id":["asset","resources.assets",107800,["m_Text"]],"target":"Премахване"}
+{"id":["asset","resources.assets",107809,["m_Text"]],"target":"Име на лобито"}
+{"id":["asset","resources.assets",107831,["m_Text"]],"target":"IV","retention":"Stock Roman numeral on this interface element."}
+{"id":["asset","resources.assets",107836,["m_Text"]],"target":"Име на магазина"}
+{"id":["asset","resources.assets",107840,["m_Text"]],"target":"+0000","retention":"Stock signed four-digit value seed."}
+{"id":["asset","resources.assets",107866,["m_Text"]],"target":"Играчи"}
+{"id":["asset","resources.assets",107888,["m_Text"]],"target":"999","retention":"Stock numeric seed on this interface element."}
+{"id":["asset","resources.assets",107890,["m_Text"]],"target":"0 играчи в лобито"}
+{"id":["asset","resources.assets",107928,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",107941,["m_Text"]],"target":"Бележка за напредъка: 0/5"}
+{"id":["asset","resources.assets",107952,["m_Text"]],"target":"Име на картата"}
+{"id":["asset","resources.assets",107973,["m_Text"]],"target":"Коса"}
+{"id":["asset","resources.assets",107986,["m_Text"]],"target":"2","retention":"Stock numeric value on this interface element."}
+{"id":["asset","resources.assets",107998,["m_Text"]],"target":"Избор на играч"}
+{"id":["asset","resources.assets",108003,["m_Text"]],"target":"Боя"}
+{"id":["asset","resources.assets",108011,["m_Text"]],"target":"Пинг"}
+{"id":["asset","resources.assets",108015,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",108018,["m_Text"]],"target":"Еверлост"}
+{"id":["asset","resources.assets",108047,["m_Text"]],"target":"КЛАВИШ"}

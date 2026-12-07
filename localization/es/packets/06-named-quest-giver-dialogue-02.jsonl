@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Saludos, caminante..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Soy Zuula. Fui sacerdotisa del Santuario mucho antes de la Ruptura."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Escucha mi súplica..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ya no tengo vida, pero el suelo sagrado de esta capilla impide que me consuma la locura."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Si quieres ayudarme, aliviar mis desvelos y dar reposo a los no muertos sometidos, tengo algunos encargos para ti. Con ellos podremos sofocar el mal que hay dentro."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"¿Me ayudarás?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"En otro momento."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"¿Tienes alguna misión?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"¿Has venido a ayudar a preservar la paz de esta capilla?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Hay tanto que hacer y tan poco tiempo..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Hay que purificar las catacumbas..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Todavía no."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"¿Tienes alguna misión?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Qué cansada estoy..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Tengo algunos encargos para ti..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Algún día descansaremos todos..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Pronto se pondrá fin a la tiranía..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Adiós."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Sé que puedes con este encargo, caminante."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Daremos descanso a los muertos, de una vez por todas."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Te ha llegado la hora... de poner fin a su maldición..."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Tú puedes..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Otro día de paz para todos..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"La capilla estará a salvo por un tiempo..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Nunca olvidaré lo que has hecho por nosotros..."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"¿Quién eres y a qué vienes?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ya veo... No eres de este mundo."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Mira, no tengo tiempo para cumplidos. Como quizá sepas, este lugar está infestado de monstruosidades."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Esos «mecajabalíes» fueron mis hermanos, pero ahora son máquinas de matar, movidas por la sed de sangre."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Supongo que conoces a Enok, ¿verdad? Sabe en qué se ha convertido este lugar. He aprendido mucho de él."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Si quieres ayudarme, podremos unir fuerzas para someter este lugar maldito. No soporto ver mi reino invadido por este mal."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Adiós."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"¿Podrás poner fin al tormento que soportan mis amigos?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Mis amigos te suplican que pongas fin a su sufrimiento, caminante."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Cueste lo que cueste, recuperaremos esta fortaleza."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Adiós."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"¿Qué es este lugar?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Te ayudaré."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Puede que tenga algo en mente."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Adiós."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Más allá de esa verja está la Fortaleza de Bularr."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Era un reino próspero de los nuestros, pero apareció una bruja malvada poco antes de que el mundo se quebrara."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"La bruja cometió actos viles de magia oscura, como no habíamos visto en toda nuestra vida."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Antes de darme cuenta, me vi rodeado de mis compañeros, convertidos en monstruos salvajes y bestiales con armas enormes en la cabeza."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Por suerte, escapé de sus garras y me escondí mientras ella seguía haciendo de las suyas con mis hermanos."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Seguramente sea el único que se libró. Aunque quizá, tan solo quizá, quede algún boarus ahí fuera."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"Lo que más me importa es purificar este lugar y mantener a raya el número de esas criaturas. Para que ellas mismas puedan descansar."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"¡Gracias!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"No compro."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Cuídate."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Será un desafío, así que prepárate."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Que la fuerza de Enok te dé la victoria."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Dale recuerdos a Enok de mi parte por haber enviado a alguien con tanto talento para el combate a ayudarme en mi lucha."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Gracias, caminante. Esta noche podré descansar con algo más de calma."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"El pueblo boarus te agradece tus servicios."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"Tienes mi más sincera gratitud."}

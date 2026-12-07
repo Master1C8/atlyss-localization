@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 17310, ["m_Text"]], "target": "体"}
+{"id": ["asset", "level1", 17330, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "level1", 17339, ["m_Text"]], "target": "パスワードを入力…"}
+{"id": ["asset", "level1", 17369, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the trade-item bag."}
+{"id": ["asset", "level1", 17380, ["m_Text"]], "target": "体を左右反転"}
+{"id": ["asset", "level1", 17388, ["m_Text"]], "target": "シングルプレイ"}
+{"id": ["asset", "level1", 17391, ["m_Text"]], "target": "捨てる"}
+{"id": ["asset", "level1", 17392, ["m_Text"]], "target": "次のレベルまでの経験値"}
+{"id": ["asset", "level1", 17399, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "level1", 17428, ["m_Text"]], "target": "0/48", "retention": "Numeric sample for consumable inventory capacity."}
+{"id": ["asset", "level1", 17434, ["m_Text"]], "target": "パネル間を移動"}
+{"id": ["asset", "level1", 17437, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "level1", 17440, ["m_Text"]], "target": "パスワード"}
+{"id": ["asset", "level1", 17441, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "level1", 17455, ["m_Text"]], "target": "放棄"}
+{"id": ["asset", "level1", 17468, ["m_Text"]], "target": "ロビーの区分"}
+{"id": ["asset", "level1", 17469, ["m_Text"]], "target": "プレイヤーをBAN"}
+{"id": ["asset", "level1", 17475, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Experience bar sample with current, total and percentage values."}
+{"id": ["asset", "level1", 17487, ["m_Text"]], "target": "サーバー名"}
+{"id": ["asset", "level1", 17523, ["m_Text"]], "target": "2", "retention": "Numeric default for this item-quantity display."}
+{"id": ["asset", "level1", 17534, ["m_Text"]], "target": "アイテムの種類"}
+{"id": ["asset", "level1", 17539, ["m_Text"]], "target": "最大スタミナ"}
+{"id": ["asset", "level1", 17551, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "level1", 17573, ["m_Text"]], "target": "対象名"}
+{"id": ["asset", "level1", 17581, ["m_Text"]], "target": "ノス"}
+{"id": ["asset", "level1", 17584, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in in this action slot."}
+{"id": ["asset", "level1", 17594, ["m_Text"]], "target": "ロビーに招待"}
+{"id": ["asset", "level1", 17649, ["m_Text"]], "target": "表示／非表示"}
+{"id": ["asset", "level1", 17657, ["m_Text"]], "target": "x00 交換アイテム"}
+{"id": ["asset", "level1", 17659, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in in this separate action slot."}
+{"id": ["asset", "level1", 17666, ["m_Text"]], "target": "流転の石を使う (x00)"}
+{"id": ["asset", "level1", 17668, ["m_Text"]], "target": "2", "retention": "Numeric default for the target's defense value."}
+{"id": ["asset", "level1", 17698, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for water resistance."}
+{"id": ["asset", "level1", 17731, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "level1", 17736, ["m_Text"]], "target": "KEY", "retention": "Key glyph stand-in for the Recall action."}
+{"id": ["asset", "level1", 17742, ["m_Text"]], "target": "器用威力"}
+{"id": ["asset", "level1", 17751, ["m_Text"]], "target": "名前"}
+{"id": ["asset", "level1", 17752, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "level1", 17769, ["m_Text"]], "target": "品ぞろえを更新"}
+{"id": ["asset", "level1", 17771, ["m_Text"]], "target": "Q", "retention": "Default key for quick weapon swapping."}
+{"id": ["asset", "level1", 17778, ["m_Text"]], "target": "接続中のプレイヤー"}
+{"id": ["asset", "level1", 17790, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "level1", 17796, ["m_Text"]], "target": "キャラクターを作成"}
+{"id": ["asset", "level1", 17802, ["m_Text"]], "target": "ロビーの種類"}
+{"id": ["asset", "level1", 17812, ["m_Text"]], "target": "自然耐性"}
+{"id": ["asset", "level1", 17828, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "level1", 17831, ["m_Text"]], "target": "売却"}
+{"id": ["asset", "level1", 17900, ["m_Text"]], "target": "999", "retention": "Numeric sample for this current health display."}
+{"id": ["asset", "level1", 17926, ["m_Text"]], "target": "クエストを共有"}
+{"id": ["asset", "level1", 17927, ["m_Text"]], "target": "初期スキルの説明"}
+{"id": ["asset", "level1", 17930, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "level1", 17946, ["m_Text"]], "target": "2", "retention": "Numeric default for this separate item-quantity display."}
+{"id": ["asset", "level1", 17954, ["m_Text"]], "target": "口"}
+{"id": ["asset", "level1", 17970, ["m_Text"]], "target": "VI", "retention": "Roman numeral used in the rank marker image label."}
+{"id": ["asset", "level1", 17973, ["m_Text"]], "target": "色"}
+{"id": ["asset", "level1", 17984, ["m_Text"]], "target": "目"}
+{"id": ["asset", "level1", 17985, ["m_Text"]], "target": "ポイント"}
+{"id": ["asset", "level1", 17992, ["m_Text"]], "target": "近く"}
+{"id": ["asset", "level1", 17999, ["m_Text"]], "target": "ロビー検索"}
+{"id": ["asset", "level1", 18023, ["m_Options", "m_Options", 0, "m_Text"]], "target": "近く"}
+{"id": ["asset", "level1", 18023, ["m_Options", "m_Options", 2, "m_Text"]], "target": "全世界"}
+{"id": ["asset", "level1", 18035, ["m_Text"]], "target": "x999", "retention": "Sample count on the Vanity Stone display."}
+{"id": ["asset", "level1", 18055, ["m_Text"]], "target": "体の模様"}
+{"id": ["asset", "level1", 18057, ["m_Text"]], "target": "ホスト"}
+{"id": ["asset", "level1", 18058, ["m_Text"]], "target": "クールダウン表示"}
+{"id": ["asset", "level1", 18061, ["m_Text"]], "target": "プレイヤーを退出させる"}
+{"id": ["asset", "level1", 18102, ["m_Text"]], "target": "アイテムを取る"}
+{"id": ["asset", "level1", 18108, ["m_Text"]], "target": "闇耐性"}
+{"id": ["asset", "level1", 18114, ["m_Text"]], "target": "P", "retention": "Default key shown for the stats window."}
+{"id": ["asset", "level1", 18144, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "level1", 18147, ["m_Text"]], "target": "体の彩度"}
+{"id": ["asset", "level1", 18149, ["m_Text"]], "target": "ニックネームを入力…"}
+{"id": ["asset", "level1", 18159, ["m_Text"]], "target": "使う"}
+{"id": ["asset", "level1", 18163, ["m_Text"]], "target": "- ダンジョン名 -"}
+{"id": ["asset", "level1", 18172, ["m_Text"]], "target": "セーブしてゲームを終了しますか？"}
+{"id": ["asset", "level1", 18180, ["m_Text"]], "target": "腕"}
+{"id": ["asset", "level1", 18206, ["m_Text"]], "target": "0/48", "retention": "Numeric sample for equipment inventory capacity."}
+{"id": ["asset", "level1", 18214, ["m_Text"]], "target": "頭の幅"}
+{"id": ["asset", "level1", 18230, ["m_Text"]], "target": "I", "retention": "Roman numeral on the main user-interface marker."}
+{"id": ["asset", "level1", 18248, ["m_Text"]], "target": "サーバー名"}
+{"id": ["asset", "level1", 18258, ["m_Text"]], "target": "項目を選択"}
+{"id": ["asset", "level1", 18271, ["m_Text"]], "target": "体のコントラスト"}
+{"id": ["asset", "level1", 18286, ["m_Text"]], "target": "ノス"}
+{"id": ["asset", "level1", 18289, ["m_Text"]], "target": "次回から表示しない"}
+{"id": ["asset", "level1", 18299, ["m_Text"]], "target": "涙を使う (x00)"}
+{"id": ["asset", "level1", 18310, ["m_Text"]], "target": "<< 前へ"}
+{"id": ["asset", "level1", 18314, ["m_Text"]], "target": "クエスト"}
+{"id": ["asset", "level1", 18317, ["m_Text"]], "target": "2", "retention": "Numeric default for the target's magic defense value."}
+{"id": ["asset", "level1", 18319, ["m_Text"]], "target": "ガイア (PvE)"}
+{"id": ["asset", "level1", 18322, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "level1", 18324, ["m_Text"]], "target": "おなか"}
+{"id": ["asset", "level1", 18350, ["m_Text"]], "target": "物理クリティカル率"}
+{"id": ["asset", "level1", 18355, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "level1", 18360, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "level1", 18367, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for magic power."}

@@ -1,0 +1,123 @@
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Buch des Mystikers"}
+{"id":["asset","resources.assets",89340,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Schriftrolle der Geistmeisterschaft"}
+{"id":["asset","resources.assets",89341,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Curis-Schriftrolle"}
+{"id":["asset","resources.assets",89343,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sichelhain"}
+{"id":["asset","resources.assets",89344,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gesäubert (lv15-20)"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Siegel des Sichelhains"}
+{"id":["asset","resources.assets",89345,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"abgestimmt"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Sichelhain"}
+{"id":["asset","resources.assets",89346,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gesäubert (lv20-25)"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Crya-Schriftrolle"}
+{"id":["asset","resources.assets",89349,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Siegel des Westflügels"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"abgestimmt"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Siegel des Ostflügels"}
+{"id":["asset","resources.assets",89353,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"abgestimmt"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Schriftrolle der Stärkemeisterschaft"}
+{"id":["asset","resources.assets",89359,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Buch des Kriegers"}
+{"id":["asset","resources.assets",89360,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Schriftrolle: Verspotten"}
+{"id":["asset","resources.assets",89361,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Ammagon","retention":"The approved name is kept as the subject of the objective to find him."}
+{"id":["asset","resources.assets",89362,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gefunden"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Schriftrolle: Mehrfachhieb"}
+{"id":["asset","resources.assets",89367,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Buch des Banditen"}
+{"id":["asset","resources.assets",89387,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Schriftrolle der Geschickmeisterschaft"}
+{"id":["asset","resources.assets",89388,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Adrenalin-Schriftrolle"}
+{"id":["asset","resources.assets",89391,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Fokusschuss-Schriftrolle"}
+{"id":["asset","resources.assets",89401,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gelesen"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Katakomben"}
+{"id":["asset","resources.assets",89426,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gesäubert (lv12-18)"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Katakomben"}
+{"id":["asset","resources.assets",89429,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"gesäubert (lv6-12)"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Weltportal"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"entdeckt"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_prefix"]],"target":"Laden"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",1,"_suffix"]],"target":"entdeckt"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_prefix"]],"target":"Tor"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",2,"_suffix"]],"target":"entdeckt"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_prefix"]],"target":"Kaserne"}
+{"id":["asset","sharedassets0.assets",4975,["_questObjective","_questTriggerRequirements",3,"_suffix"]],"target":"entdeckt"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_prefix"]],"target":"Siegel"}
+{"id":["asset","sharedassets0.assets",4976,["_questObjective","_questTriggerRequirements",0,"_suffix"]],"target":"abgestimmt"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Meine Güte!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ah!","retention":"Angela’s short exclamation is also idiomatic in German."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Oh, du meine Güte!"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Was für eine Erleichterung, dass mein Ruf funktioniert hat... Ich war fast sicher, deine Seele wäre verloren gewesen."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ich bin Angela Flux, Mystische Hüterin des Refugiums."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ich verstehe, dass du vielleicht ein paar Fragen hast..."}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Aber erst einmal finden wir uns hier zurecht, ja?"}
+{"id":["asset","resources.assets",89354,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Bis dann!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hm?","retention":"Angela’s questioning hesitation works as written in German in this default prompt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hm?","retention":"This separately selected alternate repeats the same natural German questioning hesitation."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ja?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Oh?","retention":"A quiet exclamation of surprise that can stand unchanged in this alternative."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ach, schon gut..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ich würde gern wissen..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Hast du Aufgaben für mich?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Nun... schauen wir, was du tun könntest, ja?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Nun... schauen wir, was du tun könntest, ja?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Hm, nun... mal sehen..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Diese Welt könnte ein wenig Reinheit vertragen, findest du nicht?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Bis dann!"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Noch etwas..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Mein Wissen steht dir offen. Wobei kann ich dir helfen?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Nun, eigentlich..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Was sind Mystiker?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Wo sind wir?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Wer bist du?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Der Ruf?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Wir sind im Refugium, der letzten Bastion des Friedens in dieser verdorbenen Welt..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Keine Kreatur des Bösen kann herein, solange ich hier bin. Das Schicksal hat es so gefügt, dass ich hierbleiben muss, um das Refugium zu schützen."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",3,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Verstehe. Jedenfalls..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",0,"_dialogInput"]],"target":"Du bist ziemlich neugierig, kleine Seele..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",1,"_dialogInput"]],"target":"Ich zähle zu den drei Hütern, die dieses Land seit Anbeginn begleiten."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",2,"_dialogInput"]],"target":"Einst konnte ich alles sehen, doch meine Magie wurde durch ... unglückliche Umstände geschwächt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",3,"_dialogInput"]],"target":"Alles, was mir noch gelingt, ist, die zerbrochene Welt zusammenzuhalten und das Refugium vor der Finsternis zu bewahren."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogInput"]],"target":"Ohne meine Magie wäre deine Seele gefangen und für immer verloren... an dem Ort, an dem du dich gerade befindest."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Verstehe. Jedenfalls..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",4,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Das klingt ... beunruhigend."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Du bist in guten Händen, kleine Seele..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Hab Vertrauen. Viele Seelen an deiner Seite können dieses Land rein halten."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Bleib entschlossen und lass den Kopf nicht hängen... Ich glaube an dich."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Oh? D-du interessierst dich für meine Studien?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Ähem... "}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Verzeih, danach werde ich nicht oft gefragt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Die Mystikerklasse entfesselt das Potenzial des Geistes und ermöglicht es dir, mächtige Zauber zu wirken."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Die Mystiker können sich mit Barrieren vor Schaden schützen, explosive Geschosse schleudern und Gegner aus nächster Nähe durchbohren..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Kurz gesagt: Die arkane Magie der Mystiker entspringt meiner eigenen Kraft..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Das ist eine Menge auf einmal, findest du nicht?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",0,"_dialogInput"]],"target":"Ah, ja..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",1,"_dialogInput"]],"target":"Du stammst nicht aus dieser Welt, kleine Seele. Einst hast du irgendwo weit weg von hier gelebt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",2,"_dialogInput"]],"target":"Es könnte alles Mögliche geschehen sein. Das weiß ich nicht genau..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",3,"_dialogInput"]],"target":"Ich habe deine Seele und viele andere gerufen, damit ihr wieder lebt und diese Welt vor der Finsternis beschützt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogInput"]],"target":"Ich werde immer darauf achten, dass deine Seele rein und vor dem geschützt bleibt, was draußen vor dem Refugium umherstreift."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Verstehe. Jedenfalls..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",7,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Warum gerade ich?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",0,"_dialogInput"]],"target":"Das ist eine zweite Chance zu leben, meinst du nicht?"}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",1,"_dialogInput"]],"target":"Ich verstehe, dass dich das beunruhigt..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",2,"_dialogInput"]],"target":"Doch das Fegefeuer nach dem Tod ist gewiss kein Kreislauf, den du erdulden solltest. In dieser Welt findet deine Seele mehr Ruhe."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",8,"dialogs",3,"_dialogInput"]],"target":"Dessen bin ich mir ganz sicher, kleine Seele..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",0]],"target":"Pass auf dich auf, kleine Seele..."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",1]],"target":"Ich werde über dich wachen, wohin dich dein Weg auch führt."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",2]],"target":"Leb wohl, kleine Seele."}
+{"id":["asset","resources.assets",89354,["_dialogBranches",9,"dialogs",0,"_altInputs",3]],"target":"Gib auf dich acht..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",0]],"target":"Ah, ja... Diese Aufgabe erfordert gewiss deine volle Aufmerksamkeit."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",1]],"target":"Sei bitte vorsichtig... Die Welt da draußen ist unberechenbar."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",2]],"target":"Ich bete dafür, dass dein Abenteuer gelingt..."}
+{"id":["asset","resources.assets",89354,["_questAcceptResponses",3]],"target":"Komm wohlbehalten zurück..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",0]],"target":"Gut gemacht... Vor uns liegt noch viel."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",1]],"target":"Ah, wunderbar! Ich werde dich belohnen..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",2]],"target":"Du hast gezeigt, dass du ein Geschenk für uns bist..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",3]],"target":"Eine Sorge weniger..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",4]],"target":"Für deine Mühen gebührt dir gewiss eine Belohnung..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",5]],"target":"Gut gemacht. Ruh dich bitte aus, wenn du Gelegenheit dazu hast..."}
+{"id":["asset","resources.assets",89354,["_questCompleteResponses",6]],"target":"Ja, ich bin damit zufrieden..."}

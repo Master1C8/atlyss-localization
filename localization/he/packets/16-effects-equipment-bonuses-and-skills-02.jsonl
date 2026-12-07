@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"רעל"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>צלב</color> ב־<color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>מכת מגן</color> ב־<color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>להבים</color> ב־<color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>דקירה קטלנית</color> ב־<color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>קאטארים</color> ב־<color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>טופר זרימה</color> ב־<color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>מטות</color> ב־<color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>רקיעה</color> ב־<color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>להבים אדירים</color> ב־<color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>יום תשלום</color> ב־<color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>קשתות</color> ב־<color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>רסטורה</color> ב־<color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"פגיעה מוצלחת במטרה ביכולת הוצאה להורג מעניקה ברכת התחדשות חיים."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>הוצאה להורג</color> ב־<color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>להבים אדירים</color> ב־<color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>יריית ארס</color> ב־<color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>קשתות</color> ב־<color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>קליע זרימה</color> ב־<color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"מעלה את תוספת הנזק עם <color=yellow>פעמונים</color> ב־<color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>הוצאה להורג</color> ב־<color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"מעלה את עוצמת היכולת <color=yellow>יריית ארס</color> ב־<color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"אבקת רפאים"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"הדמות נעשית בלתי נראית. תקיפה מבטלת את ההשפעה."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"התגרות"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"מעלה את האיום, מפחיתה את ההגנה בשיעור $STAT_DEFENSE ואת עוצמת התקיפה בשיעור $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"אדרנלין"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"כל הסיבולת שוחזרה."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"פרץ דם"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"גורם $APPLY_HEALTH נזק מדימום $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"זעם"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"מעלה את כל מדדי העוצמה בשיעור $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"מכת מגן"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"הלם."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"גל הלם"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"הלם."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"רקיעה"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"מאטה את התנועה בשיעור $MOVSPEED. מפחיתה את ההגנה בשיעור $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"הבזק צלב"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"מפחית את ההגנה מקסם בשיעור $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"חנית זרימה"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"הלם."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"השראה"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"מעלה את עוצמת הקסם בשיעור $STAT_MAGICPOWER ואת ההגנה מקסם בשיעור $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"נובה"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"הלם."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"מנסרה"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"סופגת עד $ABSORB נזק."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"ענן אפל"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"עיוורון. דיוק הפגיעה פוחת בשיעור $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"פחד"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"פחד. אין שליטה בדמות."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"האצה"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"מזרזת את הטלת היכולות ומקצרת את זמן הצינון שלהן."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"מולטה"}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"התלקחות. גורמת $APPLY_HEALTH נזק אש $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"חורבן"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"גורם $APPLY_HEALTH נזק צל $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"בריאה"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"מפחיתה את העמידות לקדושה בשיעור $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"הילוס"}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"משיבה $BASEPOWER חיים $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"מגן צל"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"מעלה את העמידות לצל בשיעור $STAT_RESISTSHADOW ואת ההגנה מקסם בשיעור $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"מלכודת דוקרנים"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"גורמת $BASEPOWER נזק טבע $RATE מאטה את התנועה בשיעור $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"טבעת חותם ערמומית"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"ההתחמקות עולה בשיעור $STAT_EVASION. הסיכוי לפגיעה קריטית עולה בשיעור $STAT_CRITRATE. עוצמת המיומנות עולה בשיעור $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"דקירה קטלנית"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"מפחיתה את ההגנה בשיעור $STAT_DEFENSE. מאטה את התנועה בשיעור $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"מעטה ערפל"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"מעניק אי־נראות ומשיב $BASEPOWER חיים $RATE תקיפה מבטלת את ההשפעה."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"יום תשלום"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"הדמות נשדדה והוכתה בהלם בידי שודד. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"יריית ארס"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"גורמת $APPLY_HEALTH נזק טבע $RATE מפחיתה את ההגנה בשיעור $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"רובה ציד"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"פעמון"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"ספר לחימה"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"ללא נשק"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"להב אדיר"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"אלה"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"נשק מוט"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"ברכה"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"קללה"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"היערכות"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"היכולת הבאה שהברכה חלה עליה תופעל מיד וללא עלות משאבים. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"ריכוז פנימי"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"מבטיח פגיעה קריטית במתקפה הבאה שהברכה חלה עליה."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"יתרון תנועה"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"מעלה את מהירות התנועה בשיעור $MOVSPEED ואת ההתחמקות בשיעור $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"התאוששות"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"משיבה $BASEPOWER חיים $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"עלוקה שואבת"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"גורמת $APPLY_HEALTH נזק שאיבת חיים $RATE"}

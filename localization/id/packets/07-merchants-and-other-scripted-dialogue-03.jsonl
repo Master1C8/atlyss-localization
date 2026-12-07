@@ -1,0 +1,60 @@
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hmm? Oh, hei. Ada apa?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Aku Vivian, murid Angela."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Keahlianku memberi pesona sihir pada senjata dan zirah."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Kalau kamu punya uang, mungkin aku bisa bantu. Minta baik-baik saja."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Jadiii... gimana? Tertarik pakai jasaku?"}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Mungkin nanti."}
+{"id":["asset","resources.assets",89424,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Pasti!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Hmm, ya?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ya? Ada apa?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ehm, ada barang yang perlu diberi pesona sihir?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hei! Jangan bikin aku kaget begitu. Hadeh."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lupakan saja."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Aku mau tanya sesuatu..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Beri barangku pesona sihir!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Oke, semoga uangmu cukup."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Jasaku nggak murah, jadi pikir baik-baik."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Hmm? Oh, iya, itu bisa."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Semoga kali ini ada barang baru yang bisa kuberi pesona sihir..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_altInputs",4]],"target":"Okeee, ayo mulai."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Sampai nanti!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Emm, ya?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Jangan tanya yang bodoh-bodoh, ya..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Ini soal Pesona Sihir?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_altInputs",3]],"target":"Oke, aku dengarkan."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Lupakan saja."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Kamu manis!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Murid?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Pesona Sihir?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",2,"dialogs",0,"_dialogSelections",4,"_selectionCaption"]],"target":"Atribut Penentu Daya Rusak?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Oke, begini cara kerja Pesona Sihir."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Serahkan satu perlengkapan kepadaku. Bisa senjata atau zirah."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Biayanya dalam Koin Mahkota, tergantung perlengkapannya. Untuk barang langka, kamu juga perlu Barang Tukar."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Pastikan perlengkapannya nggak masuk kategori Eksotis. Yang begitu nggak bisa kuberi pesona sihir."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Memberi pesona sihir itu perlu ketelitian. Hampir mustahil memilih pesona yang kamu mau."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Jadi setiap kali kamu mencoba, pesona sihir yang kamu dapat akan acak."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Semoga kamu paham semuanya. Aku malas menjelaskannya lagi."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",0,"_selectionCaption"]],"target":"Makasih, sampai nanti!"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",3,"dialogs",6,"_dialogSelections",1,"_selectionCaption"]],"target":"Aku mau memberi pesona sihir pada barang."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",0]],"target":"Ugh, diamlah..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",1]],"target":"Ya, itu bukan pertanyaan."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",2]],"target":"Yakin? Habis kutendang mukamu, mungkin kamu nggak akan bilang begitu lagi."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",3]],"target":"Kadang ada hal yang lebih baik disimpan sendiri."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",4,"dialogs",0,"_altInputs",4]],"target":"Simpan sendiri aja, Sobat."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",0,"_dialogInput"]],"target":"Iya, aku murid Angela. Aku seorang Ahli Mistik yang mendalami ilmunya."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",1,"_dialogInput"]],"target":"Aku memutuskan mendalami Pesona Sihir dan meninggalkan kajian sihir serangan."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",2,"_dialogInput"]],"target":"Menurutku lebih santai. Lumayan buat cari uang juga, kalau semua berjalan lancar."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",5,"dialogs",3,"_dialogInput"]],"target":"Aku menghormati Angela. Tanpanya, aku nggak akan ada di sini. Kamu juga harus menghormatinya."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",0,"_dialogInput"]],"target":"Oke. Kalau senjata yang bisa dipakai dimasukkan ke slot Pesona Sihir, kamu bisa mengganti atribut penentu daya rusaknya."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",1,"_dialogInput"]],"target":"Kamu perlu batu yang sesuai dengan atribut yang kamu inginkan."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",2,"_dialogInput"]],"target":"Untuk Kekuatan, kamu perlu Batu Perkasa."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",3,"_dialogInput"]],"target":"Untuk Ketangkasan, kamu perlu Batu Kelincahan."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",4,"_dialogInput"]],"target":"Terakhir, untuk Pikiran, kamu perlu Batu Aliran. Paham? Nah..."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",5,"_dialogInput"]],"target":"Kalau atribut bawaan senjatanya sudah sesuai dengan yang kamu mau, nggak perlu pakai batu. Keren, kan?"}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",6,"_dialogInput"]],"target":"Batu-batu itu bisa ditemukan di berbagai penjuru dunia, dan kadang ada pedagang yang menjualnya."}
+{"id":["asset","resources.assets",89424,["_dialogBranches",6,"dialogs",7,"_dialogInput"]],"target":"Batu-batunya sudah mahal, jadi aku nggak bakal cari untung dengan menambah biayanya. Jadi... sama-sama."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",0]],"target":"Mau berapa kali lagi kita ulangi ini?"}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",1]],"target":"Apa pun hasilnya, itu yang kamu dapat."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",2]],"target":"Kayaknya nggak jelek-jelek amat."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",3]],"target":"Namanya juga untung-untungan."}
+{"id":["asset","resources.assets",89424,["_shopkeepResponses",4]],"target":"Hmm, nggak nyangka hasilnya bakal begini."}

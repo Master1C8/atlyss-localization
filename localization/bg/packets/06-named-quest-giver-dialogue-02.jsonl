@@ -1,0 +1,56 @@
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Привет на теб, душо отдалеч..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Аз съм Зуула. Бях жрица на Светилището много преди Разлома."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Чуй молбата ми..."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"От живота ми почти нищо не е останало, но осветената земя на този параклис не дава на безумието да ме погълне."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Ако искаш да ми помогнеш, да успокоиш тревогите ми и да дадеш покой на поробените немъртви, имам няколко задачи за теб. С тях ще усмирим злото вътре."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Ще ми помогнеш ли?"}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Някой друг път."}
+{"id":["asset","resources.assets",89431,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ще помогнеш ли да върнем покоя в параклиса?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Толкова работа, а толкова малко време..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Катакомбите трябва да бъдат пречистени..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Още не."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Имаш ли задачи?"}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Толкова съм уморена..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Имам само няколко задачи за теб..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Някой ден всички ще намерим покой..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Скоро тиранията ще свърши..."}
+{"id":["asset","resources.assets",89431,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",0]],"target":"Знам, че ще се справиш с тази задача."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",1]],"target":"Ще дадем покой на мъртвите веднъж завинаги."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",2]],"target":"Дойде твоят час... да сложиш край на проклятието му..."}
+{"id":["asset","resources.assets",89431,["_questAcceptResponses",3]],"target":"Можеш да се справиш..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",0]],"target":"Още един ден на покой за всички ни..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",1]],"target":"Засега параклисът е в безопасност..."}
+{"id":["asset","resources.assets",89431,["_questCompleteResponses",2]],"target":"Никога няма да забравя какво направи за нас..."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Кого имам пред себе си и какво те води насам?"}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"...Ясно. Идваш от друг свят."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Слушай, нямам много време за любезности. Сигурно знаеш, че тук гъмжи от чудовища."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Тези „Мехаглигани“ някога бяха мои братя, а сега са машини за убиване, движени от жажда за кръв."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Предполагам, че познаваш Енок. Той знае какво е станало с това място. Научих много от него."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Ако искаш да ми помогнеш, заедно можем да усмирим това прокълнато място. Не издържам да гледам как това зло е завладяло царството ми."}
+{"id":["asset","resources.assets",89339,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Можеш ли да сложиш край на мъките на приятелите ми?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Приятелите ми те зоват на помощ, за да сложиш край на страданията им."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Каквото и да ни струва, ще си върнем крепостта."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Какво е това място?"}
+{"id":["asset","resources.assets",89339,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Ще помогна."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Може би имам нещо предвид."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Довиждане."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Отвъд портата пред теб е Крепостта Булар."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Там някога процъфтяваше царството на народа ни, но малко преди Разлома се появи зла вещица."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Вещицата вършеше гнусни дела с черна магия. Никой от нас не бе виждал подобно нещо."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Докато се усетя, около мен приятелите ми се бяха превърнали в диви звероподобни чудовища с огромни оръжия на главите."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"За щастие се измъкнах от лапите ѝ и се скрих, докато тя продължаваше да върши пъкленото си дело с моите събратя."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",5,"_dialogInput"]],"target":"Май само аз се спасих. Макар че, кой знае, сред народа Боарус може да има още оцелели."}
+{"id":["asset","resources.assets",89339,["_dialogBranches",2,"dialogs",6,"_dialogInput"]],"target":"По-важно ми е да пречистя това място и да държа броя на тези създания под контрол. За да намерят самите те покой."}
+{"id":["asset","resources.assets",89339,["_shopkeepResponses",0]],"target":"Благодаря!"}
+{"id":["asset","resources.assets",89339,["_shopkeepRejections",0]],"target":"Не вярвам."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",0]],"target":"Пази се."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",1]],"target":"Ще бъде трудно, така че се подготви."}
+{"id":["asset","resources.assets",89339,["_questAcceptResponses",2]],"target":"Нека силата на Енок ти донесе победа."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",0]],"target":"Предай поздрави на Енок. Изпрати ми човек с талант за боя да ми помогне в тази борба."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",1]],"target":"Благодаря ти. Тази нощ умът ми ще намери малко повече покой."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",2]],"target":"Народът Боарус ти благодари за помощта."}
+{"id":["asset","resources.assets",89339,["_questCompleteResponses",3]],"target":"Приеми най-дълбоката ми благодарност."}

@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"Enok","retention":"Approved personal name on this nameplate."}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"Tono"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Stock current-health number."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"Quitar"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"Contraseña de sala pública"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"Elegir personaje"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"Puntos sin gastar"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"TECLA"}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"Color","retention":"Identical Spanish color-picker label."}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"Resist. al fuego"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"Ranura vacía"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*Si confirmas, esta ventana no volverá a aparecer."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"Noth","retention":"Approved realm name."}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"Descripción de habilidad"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(Comerciante)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"Brillo del cuerpo"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"Atributos"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"Ajustes"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"Elige una misión."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"Nombre del mapa"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"Equipo"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"Nombre de la zona del mapa"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"Ten en cuenta que la experiencia de juego en red en partidas públicas puede variar de una sala a otra.\n\nSi alojas la partida, puedes expulsar o vetar a quienes se conecten, si hace falta. Para hacerlo, abre la consola de anfitrión desde el menú de Esc y selecciona una conexión de la lista. Debajo tienes los botones para expulsar o vetar. Los identificadores de conexión aparecen junto a los nombres de los personajes en la consola de anfitrión.\n\nTambién puedes silenciar a otras personas. Abre la pestaña «Quién» con [O] durante la partida (tecla predeterminada), selecciona a alguien de la lista y pulsa el botón «Silenciar».\n\n¡Que te diviertas!"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"Elegir misión"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"Descripción de habilidad"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"Saturación del cuerpo"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"¿Quieres aleatorizarlo todo?"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"Quién"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"Zona del mapa"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"Rasgos"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Padded quick-item quantity."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"Everlost","retention":"Keep the location's proper name in this map label."}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"Escribe el nombre del personaje para confirmar."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"Elegir participante"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"Descripción del objeto"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"Loodia","retention":"Approved realm name."}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"Brillo del cuerpo"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"Valor"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"Aceptar"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"Saturación"}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Literal attribute-window shortcut."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"Dualos","retention":"Approved realm name."}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"Pública"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"Amistades"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"Privada"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Padded physical-critical sample."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"Unirse al grupo"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"Puntos disponibles"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"Cantidad"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"Etiqueta de tecla asignada"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"Rasgos"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Stock action-slot cooldown."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"Elegir personaje"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"Reflejar cuerpo"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"Nombre"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[Rareza del objeto]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"Nombre de la zona del mapa"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"Salud máx."}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@NombreGlobal"}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Stock item quantity."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"Saturación del cuerpo"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"Habilidad inicial"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"Color","retention":"Identical Spanish heading for this color control."}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"Escribe el nombre del personaje para confirmar."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"Equipar"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"Limpieza"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"Comprar objeto"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"Profesiones"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"Equipo inicial"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Roman numeral for the primary control."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"Fuerza"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Padded quantity on the associated quick-item counter."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"Nombre de la misión"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"Elige una misión."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"Objeto de misión 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"Rasgos"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"Puntos disponibles"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"Clase requerida"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"Ruka","retention":"Approved personal name on the nameplate."}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"Valor"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"Brillo del pelo"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"Salud máx."}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"Rasgos"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Padded magical-critical sample."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"TECLA"}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"Pecho"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"¿Guardar y salir del juego?"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"Seleccionar opción"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"Defensa"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"12 AM","retention":"Stock clock sample and time marker."}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"Cuerpo"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"Barriga"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"Tono del cuerpo"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"Transfigurar"}

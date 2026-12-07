@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Поражено — {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Поражено — {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Поражено — {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} ти нуди задатак „{quest}“, али тај задатак је код тебе већ завршен.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} ти нуди задатак „{quest}“, али тај задатак ти је већ у току.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} ти нуди задатак „{quest}“, али не испуњаваш услове.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} дели с тобом задатак „{quest}“.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Прикажи или сакриј мени са картицама\n[{stats}] Пречица до менија особина\n[{skills}] Пречица до менија вештина"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Прикажи или сакриј мени са картицама\n[Left Shoulder Button] Претходна картица\n[Right Shoulder Button] Следећа картица"}
+{"id":"level-up-menu-tutorials/3","target":"Сада можеш да добијеш Књигу класе од Анђеле, Сали или Енока у Светилишту."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Пречица до инвентара\nДржи тастер за интеракцију да аутоматски покупиш предмете у близини."}
+{"id":"auto-pickup-tutorials/2","target":"Држи [X] да аутоматски покупиш предмете у близини."}
+{"id":"crown-count/1","target":"{amount:n0} круна"}
+{"id":"crown-count/2","target":"{amount:n0} круне"}
+{"id":"crown-count/3","target":"{amount:n0} круна"}
+{"id":"lobby-result-count/1","target":"Број пронађених соба: {count}."}
+{"id":"lobby-result-count/2","target":"Број пронађених соба: {count}."}
+{"id":"colossus-branch-pools/1","target":"Па неће ваљда само он да се забавља!"}
+{"id":"colossus-branch-pools/2","target":"Изгледа да му треба наша помоћ, брате."}
+{"id":"colossus-branch-pools/3","target":"Снажан је, зар не? Сами смо га направили!"}
+{"id":"colossus-branch-pools/4","target":"Дошли смо да вам покваримо забаву!"}
+{"id":"colossus-branch-pools/5","target":"Нашој творевини треба помоћ, брате..."}
+{"id":"colossus-branch-pools/6","target":"Дивно, пустолови се боре против наше творевине!"}
+{"id":"colossus-branch-pools/7","target":"Још вам није доста, а?"}
+{"id":"colossus-branch-pools/8","target":"Ево их опет, брате."}
+{"id":"colossus-branch-pools/9","target":"Мислите да имате још једну шансу?"}
+{"id":"colossus-branch-pools/10","target":"Радо ћемо вас опет намучити!"}
+{"id":"colossus-branch-pools/11","target":"Како сте јадни!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>Време опоравка: {seconds} с.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Троши ману: {mana}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Троши здравље: {health}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Троши издржљивост: {stamina}.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>Време извођења: {seconds} с.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Изводи се тренутно.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>држи [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>држи [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Потребан је штит.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Потребно је оружје за блиску борбу.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Потребно је тешко оружје за блиску борбу.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Потребно је оружје за борбу на даљину.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Потребно је тешко оружје за борбу на даљину.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Потребно је магијско оружје.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Потребно је тешко магијско оружје.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% шансе)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>на сваких {rate} с</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Траје {duration} с</color>."}
+{"id":"steam-lobby-join-status/1","target":"Повезивање..."}
+{"id":"steam-lobby-join-status/2","target":"Покушавамо да ступимо у везу..."}
+{"id":"steam-lobby-join-status/3","target":"Чекамо сигнал..."}
+{"id":"steam-lobby-join-status/4","target":"Проповедамо... или ипак унапред пунимо кеш?"}
+{"id":"steam-lobby-join-status/5","target":"Тражимо улаз..."}
+{"id":"steam-lobby-join-status/6","target":"Држимо палчеве..."}
+{"id":"steam-lobby-join-status/7","target":"У ишчекивању..."}
+{"id":"steam-lobby-join-status/8","target":"Још се држимо..."}
+{"id":"steam-lobby-join-status/9","target":"Молимо се..."}
+{"id":"steam-lobby-join-status/10","target":"И даље чекамо..."}
+{"id":"steam-lobby-join-status/11","target":"Надамо се..."}
+{"id":"steam-lobby-join-status/12","target":"Сналазимо се..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 за отказивање)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button за отказивање)"}
+{"id":"generated-network-notices/1","target":"Врата су закључана. Потребан је кључ тамнице."}
+{"id":"generated-network-notices/2","target":"Опет си у пуној снази."}
+{"id":"generated-network-notices/3","target":"Елиминација: {player}."}
+{"id":"generated-network-notices/4","target":"За слање порука у ћаскању дружине потребно је да будеш у дружини."}
+{"id":"generated-network-notices/5","target":"У овој соби је укључен режим за стримовање."}
+{"id":"generated-network-notices/6","target":"{player} — веза са сервером је успостављена."}
+{"id":"generated-network-notices/7","target":"Гашење сервера је отказано."}
+{"id":"generated-network-notices/8","target":"{player} има забрану приступа серверу."}
+{"id":"generated-network-notices/9","target":"Удаљење са сервера: {player}."}
+{"id":"generated-network-notices/10","target":"Сервер ће се ускоро угасити (подешени тајмер: {count})."}
+{"id":"generated-network-notices/11","target":"Сервер се гаси за {seconds} с..."}
+{"id":"generated-network-notices/12","target":"Сервер се гаси за {seconds} с..."}
+{"id":"generated-network-notices/13","target":"{player} — веза са сервером је прекинута."}
+{"id":"generated-network-notices/14","target":"Прекинута је веза са особом којој је послат позив."}
+{"id":"generated-network-notices/15","target":"{player} одбија твој позив."}
+{"id":"generated-network-notices/16","target":"Осећаш се одморно..."}
+{"id":"generated-network-notices/17","target":"Више се не осећаш одморно."}
+{"id":"generated-network-notices/18","target":"Тај надимак није пронађен."}
+{"id":"generated-network-notices/19","target":"{player} је већ у дружини."}
+{"id":"generated-network-notices/20","target":"{player} тренутно не може да прими позив."}
+{"id":"generated-network-notices/21","target":"{player} тренутно не може да прими позив."}
+{"id":"generated-network-notices/22","target":"Шаље се позив за: {player}..."}
+{"id":"generated-network-notices/23","target":"Твојом одлуком вођство дружине је предато: {player}."}
+{"id":"generated-network-notices/24","target":"Сада водиш дружину."}
+{"id":"generated-network-notices/25","target":"{player} покушава да те оживи."}
+{"id":"generated-network-notices/26","target":"Нестаје украсни изглед кациге."}
+{"id":"generated-network-notices/27","target":"Нестаје украсни изглед грудног оклопа."}
+{"id":"generated-network-notices/28","target":"Нестаје украсни изглед ногавица."}
+{"id":"generated-network-notices/29","target":"Нестаје украсни изглед плашта."}
+{"id":"generated-network-notices/30","target":"Нестаје украсни изглед штита."}
+{"id":"generated-network-notices/31","target":"Врата су закључана. Потребан је кључ тамнице."}
+{"id":"generated-network-notices/32","target":"Покупљено: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Недовољно за плаћање: {cost}."}
+{"id":"generated-network-notices/34","target":"Куповина: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Предмет {item} нестаје."}
+{"id":"generated-network-notices/36","target":"Испуштено — {currency}: {amount}."}
+{"id":"generated-network-notices/37","target":"Продаја: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Испуштено: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Поени особина су додати. (+{count})"}
+{"id":"generated-network-notices/40","target":"Стечено искуство. (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} достиже ниво {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Достижеш ниво {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Поени особина су додати. (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} достиже ниво {level} у занимању „{profession}“."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Достижеш ниво {level} у занимању „{profession}“!</color>"}
+{"id":"generated-network-notices/46","target":"Стечено искуство — {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"Нова класа — {player}: {class}!"}
+{"id":"generated-network-notices/48","target":"Напредовање — {player}: {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Твоја нова класа: {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Напредујеш у поткласу: {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"Тренутно зачаравање: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Зачаравање „{modifier}“ је успело!"}
+{"id":"skill-scroll-learning/1","target":"Научена вештина: {skill}"}
+{"id":"vanity-cost/1","target":"Недовољно примерака предмета „{item}“."}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}

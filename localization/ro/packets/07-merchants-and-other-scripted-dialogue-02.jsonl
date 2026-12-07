@@ -1,0 +1,104 @@
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Portalul emană o putere malefică! Nu seamănă cu niciun portal pe care l-ai văzut până acum."}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Ce soartă îți alegi?"}
+{"id":["asset","resources.assets",89433,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Anulează"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ce soartă îți alegi?"}
+{"id":["asset","resources.assets",89433,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Anulează"}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Te salut, suflet rătăcit."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Mai sunt multe de văzut în lumea asta, dar deocamdată nu poți ajunge la ele."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Până dăm de străjeri, adu-mi un cupon de experiență și te voi răsplăti."}
+{"id":["asset","resources.assets",89378,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ai un cupon de experiență? Dacă da, îți pot deschide o cale nouă..."}
+{"id":["asset","resources.assets",89378,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89378,["_shopkeepResponses",0]],"target":"Să-ți poarte noroc Balena cerului..."}
+{"id":["asset","resources.assets",89378,["_shopkeepRejections",0]],"target":"Nu pot accepta oferta."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Eeei...! Ce-avem noi aici...?!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Încă cineva venit de pe altă lume?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"...Ei, ce să vezi! Asta-mi place!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Eu sunt Ruka și nu mă întrece nimeni la minerit!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Și eu vin de pe alte meleaguri, TOCMAI de departe. Dar! M-am dumirit cum merg lucrurile și acum o să-ți arăt ce știu!"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogInput"]],"target":"Ia zi, te bagi să-i arăți minereului cine-i șeful?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",1,"_selectionCaption"]],"target":"Misiuni de meșteșug?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",2,"_selectionCaption"]],"target":"Ai ceva de vânzare?"}
+{"id":["asset","resources.assets",89383,["_introductionBranches",0,"dialogs",5,"_dialogSelections",3,"_selectionCaption"]],"target":"Cum se extrage minereul?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Salut! Ai nevoie de ce pot să-ți ofer?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Bine că te văd! Ai nevoie de ajutor?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Orice zi e bună de minerit!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Hei, hei! Ne-apucăm de meșterit?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Cum se extrage minereul?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Misiuni de meșteșug?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Hai să facem schimb!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Buun, ia uite listuța!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe mai târziu!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Hai să facem schimb!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",0]],"target":"Eeei, am o ofertă la târnăcoape cum nu mai găsești nicăieri!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",1]],"target":"Dacă ai lingourile, îți putem meșteri niște echipament!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_altInputs",2]],"target":"Ooo! Eu zic să facem schimb!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Rămâi cu bine."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Misiuni de meșteșug?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"A! Păi e chiar floare la ureche!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Întâi îți trebuie un târnăcop. Poți lua unul de la mine... La mine-i cel mai ieftin!!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"După ce ai unul, trebuie să găsești un zăcământ de minereu! Ar trebui să scânteieze de-ți ia ochii."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Du-te lângă zăcământ și folosește târnăcopul! Și gata, te-apuci de izbit. Ține minte că târnăcopul e un obiect consumabil!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Fii cu ochii și pe nivelul zăcământului! Cu cât ai nivelul la Minerit mai mare față de cel al zăcământului, cu atât primești mai puțină experiență."}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"O să tot sapi până nu mai rămâne pic de minereu. Nicio grijă, zăcămintele alea se refac cu timpul!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"...Și cam asta-i tot! Interesant? Plictisitor? Mie mi se pare grozav!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogInput"]],"target":"Mai vrei ceva, ia zi?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",0,"_selectionCaption"]],"target":"Pe mai târziu!"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",1,"_selectionCaption"]],"target":"Misiuni de meșteșug?"}
+{"id":["asset","resources.assets",89383,["_dialogBranches",3,"dialogs",7,"_dialogSelections",2,"_selectionCaption"]],"target":"Hai să facem schimb!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",0]],"target":"Tare! Mersi!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",1]],"target":"Bun schimb, accept!"}
+{"id":["asset","resources.assets",89383,["_shopkeepResponses",2]],"target":"Mersi mult de tot!"}
+{"id":["asset","resources.assets",89383,["_shopkeepRejections",0]],"target":"Neee, nu accept."}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",0]],"target":"Îl facem noi!"}
+{"id":["asset","resources.assets",89383,["_questAcceptResponses",1]],"target":"Îți iese ție!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",0]],"target":"Se rezolvă!"}
+{"id":["asset","resources.assets",89383,["_questCompleteResponses",1]],"target":"Așa da! Bun de tot!"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Salutare..."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Vrei să facem schimb? (Sper că ai ceva de mâncare, mor de foame...)"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Altă dată."}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Ai misiuni?"}
+{"id":["asset","resources.assets",89411,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Sigur, hai să facem schimb."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Salutare. Vrei să facem schimb?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ai misiuni?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Hai să facem schimb!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Bun, ce avem în meniu?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",1,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Ai misiuni?"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"De fapt, s-ar putea să am ceva în minte."}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem!"}
+{"id":["asset","resources.assets",89411,["_dialogBranches",2,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Hai să facem schimb."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",0]],"target":"Hm, multe mulțumiri!"}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",1]],"target":"Bun schimb."}
+{"id":["asset","resources.assets",89411,["_shopkeepResponses",2]],"target":"Mmm, îhî."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",0]],"target":"Nu pot accepta."}
+{"id":["asset","resources.assets",89411,["_shopkeepRejections",1]],"target":"Nu mă interesează, iartă-mă."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",0]],"target":"Bine, mult noroc."}
+{"id":["asset","resources.assets",89411,["_questAcceptResponses",1]],"target":"Să ai parte de mult noroc."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",0]],"target":"Grozav..."}
+{"id":["asset","resources.assets",89411,["_questCompleteResponses",1]],"target":"Bun, mulțumesc."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Hei, salut! Ai venit la pescuit?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Eu sunt Torta. Am tot ce-ți trebuie la pescuit."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Adu-mi orice pește prinzi și facem schimb! Ei, ce zici?"}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem."}
+{"id":["asset","resources.assets",89421,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Facem schimb."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"E o zi bună de pescuit, așa-i?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ai deja o undiță, ia zi?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ia ceva de băut și hai la pescuit!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Orice zi e bună, niciuna rea."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_altInputs",4]],"target":"Te mănâncă palma să arunci undița?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Facem schimb."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Uite ce-am eu!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Am o reducere bună la undițe!"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Mă bucur să aud! Am marfă."}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Ai prins ceva bun?"}
+{"id":["asset","resources.assets",89421,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ne mai vedem."}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",0]],"target":"Mersi că facem negoț!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",1]],"target":"Mulțumesc!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",2]],"target":"O învoială-i o învoială!"}
+{"id":["asset","resources.assets",89421,["_shopkeepResponses",3]],"target":"Frumos a fost, ce mai."}
+{"id":["asset","resources.assets",89421,["_shopkeepRejections",0]],"target":"Iartă-mă, asta n-o iau."}

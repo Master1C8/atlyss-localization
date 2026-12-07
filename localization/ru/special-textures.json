@@ -1,0 +1,177 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceGlossarySemanticSha256": "9c85c6d8e6226ff2e587947f04aaef7ccfe998d64cf3e078888526275e0f561c",
+  "localeGlossarySha256": "b119315c2f30e80533c08938764489f286b7b5f815d90802f33dc5913d82f3d0",
+  "entries": [
+    {
+      "id": [
+        "texture-wording",
+        "globalgamemanagers.assets",
+        3
+      ],
+      "sourceText": "- Content Notice -\nThis game contains suggestive designs, but nothing explicit.",
+      "targetText": "- Предупреждение о содержании -\nВ оформлении игры есть намёки сексуального характера. Откровенного содержания нет.",
+      "originalPngSha256": "7859808f375ace25fc2144d4905324828adef11705b480d367870620a789521e",
+      "visualContract": "Keep the headline and warning body separate. Use two or three lines for the body if the accepted type size requires it.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        631
+      ],
+      "sourceText": "HP",
+      "targetText": "ОЗ",
+      "originalPngSha256": "a4797eeb480cf1ebbc3e460e75fc11845272fa6bef21c18e0b75eea17704c205",
+      "visualContract": "Health resource icon. Use a conventional concise abbreviation of the approved term Здоровье.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        706
+      ],
+      "sourceText": "ALL",
+      "targetText": "ВСЕ",
+      "originalPngSha256": "125a7bf41e126872f3b525d498f8e6803eab2f465c4dfc750ec00ebf7aa4ee7e",
+      "visualContract": "Filter category, matching the on-screen filtering action.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        761
+      ],
+      "sourceText": "SORT",
+      "targetText": "СОРТ.",
+      "originalPngSha256": "7e8e8633dada8f50d02749de2d77dded52b9b0235da3ef98a1f55bb7d4442171",
+      "visualContract": "Imperative sorting button, abbreviated to fit the icon.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        784
+      ],
+      "sourceText": "LV.",
+      "targetText": "УР.",
+      "originalPngSha256": "5ad53282567b9bf9315a88c7ba89c1a1296017d801b88c6b6f6d3787848782c2",
+      "visualContract": "Keep the short level indicator and its period.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        807
+      ],
+      "sourceText": "its 4am i need\nto sleep but\ni love making\ngame",
+      "targetText": "уже 4 утра мне\nнадо спать но\nя люблю делать\nигру",
+      "originalPngSha256": "ddbf769b49a614eec8bc67f74bc2d64013a99aac9c22ccbab2aa819ba43cc5cb",
+      "visualContract": "Keep the casual lowercase fragments, 4 a.m. detail, and four short lines. Preserve the drawing and leave the note beside it.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        915
+      ],
+      "sourceText": "Misc",
+      "targetText": "Прочее",
+      "originalPngSha256": "647655b4d5bbcbe35601527b6749fe5272854fc67abdb568388bf14fb71a7191",
+      "visualContract": "Appearance category label. Preserve the adjacent color-wheel signal.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1098
+      ],
+      "sourceText": "get the fuck out\nof my store\n\nits not ready!",
+      "targetText": "вали нахуй\nиз моей лавки\n\nона ещё не готова!",
+      "originalPngSha256": "b0d451b04eab024bf5d1f1caaf9e3199be9846f9b3ca4400feac03fa617ecc71",
+      "visualContract": "Use an abrupt swear, lowercase wording and the separate reason. Keep the speech next to the unchanged drawing.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1132
+      ],
+      "sourceText": "PvE",
+      "targetText": "PvE",
+      "originalPngSha256": "692dde094b0ce7e456e47171e859b44e7174a73f94972fb13bfdb233bdddc409",
+      "visualContract": "Retain the established PvE abbreviation in the Russian UI.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1217
+      ],
+      "sourceText": "PvP",
+      "targetText": "PvP",
+      "originalPngSha256": "cdd4b5123b526862947939e5f879ac8409055d809ce01bb4e2823f82226a9490",
+      "visualContract": "Retain the established PvP abbreviation in the Russian UI.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1241
+      ],
+      "sourceText": "RP",
+      "targetText": "RP",
+      "originalPngSha256": "f122ba9fc442fe5b5d16139ca7455dc3bfe823f86e84c94c2d42ba59804ac04b",
+      "visualContract": "Retain the established RP abbreviation in the Russian UI.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1383
+      ],
+      "sourceText": "XP",
+      "targetText": "ОП",
+      "originalPngSha256": "9b8246948eece0158a1953b62f8e0a65e648a24ac27fd5be554e26e7ba7e278a",
+      "visualContract": "Experience resource icon. Use a short abbreviation of the approved term Опыт.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    },
+    {
+      "id": [
+        "texture-wording",
+        "resources.assets",
+        1393
+      ],
+      "sourceText": "MP",
+      "targetText": "ОМ",
+      "originalPngSha256": "efab90fa4589b8ee7d1b9d533f45c77354808c33a0466b812c4070df656c11fe",
+      "visualContract": "Mana resource icon. Use a conventional concise abbreviation of the approved term Мана.",
+      "editorialStatus": "draft-reviewed",
+      "visualStatus": "not-run"
+    }
+  ]
+}

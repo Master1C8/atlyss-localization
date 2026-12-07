@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep}: εξοντώσεις ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep}: εξοντώσεις ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep}: εξοντώσεις ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>Ο χαρακτήρας {sender} προσπάθησε να σου κοινοποιήσει την αποστολή «{quest}», αλλά την έχεις ήδη ολοκληρώσει.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>Ο χαρακτήρας {sender} προσπάθησε να σου κοινοποιήσει την αποστολή «{quest}», αλλά την έχεις ήδη αναλάβει.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>Ο χαρακτήρας {sender} προσπάθησε να σου κοινοποιήσει την αποστολή «{quest}», αλλά δεν πληροίς τις προϋποθέσεις.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>Ο χαρακτήρας {sender} σού κοινοποίησε την αποστολή «{quest}».</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Εμφάνιση ή απόκρυψη καρτελών\n[{stats}] Μενού χαρακτηριστικών\n[{skills}] Μενού δεξιοτήτων"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Εμφάνιση ή απόκρυψη καρτελών\n[Left Shoulder Button] Προηγούμενη καρτέλα\n[Right Shoulder Button] Επόμενη καρτέλα"}
+{"id":"level-up-menu-tutorials/3","target":"Μπορείς τώρα να πάρεις έναν Τόμο Κλάσης από την Άντζελα, τη Σάλι ή τον Ένοκ στο Ιερό."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Μενού αποθέματος\nΚράτησε πατημένο το πλήκτρο αλληλεπίδρασης για να μαζέψεις αυτόματα τα κοντινά αντικείμενα."}
+{"id":"auto-pickup-tutorials/2","target":"Κράτησε πατημένο το [X] για να μαζέψεις αυτόματα τα κοντινά αντικείμενα."}
+{"id":"crown-count/1","target":"{amount:n0} κορώνα"}
+{"id":"crown-count/2","target":"{amount:n0} κορώνες"}
+{"id":"crown-count/3","target":"{amount:n0} κορώνες"}
+{"id":"lobby-result-count/1","target":"Βρέθηκε {count} λόμπι."}
+{"id":"lobby-result-count/2","target":"Βρέθηκαν {count} λόμπι."}
+{"id":"colossus-branch-pools/1","target":"Ε, δεν γίνεται να γλεντάει μόνος του!"}
+{"id":"colossus-branch-pools/2","target":"Μου φαίνεται πως χρειάζεται τη βοήθειά μας, αδερφέ."}
+{"id":"colossus-branch-pools/3","target":"Δυνατός, ε; Εμείς τον φτιάξαμε, με τα χεράκια μας!"}
+{"id":"colossus-branch-pools/4","target":"Ήρθαμε να σας χαλάσουμε το γλέντι!"}
+{"id":"colossus-branch-pools/5","target":"Το κατασκεύασμά μας θέλει λίγη βοήθεια, αδερφέ..."}
+{"id":"colossus-branch-pools/6","target":"Τι ωραία! Μια παρέα τυχοδιωκτών παλεύει με το δημιούργημά μας!"}
+{"id":"colossus-branch-pools/7","target":"Πάλι εδώ; Δεν σας έφτασε;"}
+{"id":"colossus-branch-pools/8","target":"Γύρισαν πάλι, αδερφέ."}
+{"id":"colossus-branch-pools/9","target":"Νομίζετε πως έχετε κι άλλη ευκαιρία;"}
+{"id":"colossus-branch-pools/10","target":"Με χαρά θα σας κάνουμε να υποφέρετε ξανά!"}
+{"id":"colossus-branch-pools/11","target":"Τι αξιολύπητο θέαμα!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>{seconds} δευτ. επαναφόρτιση.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Κοστίζει {mana} Μάνα.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Κοστίζει {health} Υγεία.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Κοστίζει {stamina} Αντοχή.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>{seconds} δευτ. προετοιμασία.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Ενεργοποιείται αμέσως.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>κράτησε πατημένα τα [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>κράτησε πατημένο το [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Απαιτεί ασπίδα.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Απαιτεί όπλο μάχης σώμα με σώμα.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Απαιτεί βαρύ όπλο μάχης σώμα με σώμα.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Απαιτεί όπλο απόστασης.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Απαιτεί βαρύ όπλο απόστασης.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Απαιτεί μαγικό όπλο.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Απαιτεί βαρύ μαγικό όπλο.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (Πιθανότητα {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>κάθε {rate} δευτερόλεπτα</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Διαρκεί {duration} δευτερόλεπτα</color>."}
+{"id":"steam-lobby-join-status/1","target":"Σύνδεση..."}
+{"id":"steam-lobby-join-status/2","target":"Απόπειρα επικοινωνίας..."}
+{"id":"steam-lobby-join-status/3","target":"Αναμονή για σήμα..."}
+{"id":"steam-lobby-join-status/4","target":"Κήρυγμα... ή μήπως προφόρτωση;"}
+{"id":"steam-lobby-join-status/5","target":"Ψάχνουμε τρόπο να μπούμε..."}
+{"id":"steam-lobby-join-status/6","target":"Σταυρώνουμε τα δάχτυλα..."}
+{"id":"steam-lobby-join-status/7","target":"Περιμένουμε με αγωνία..."}
+{"id":"steam-lobby-join-status/8","target":"Κάνουμε υπομονή..."}
+{"id":"steam-lobby-join-status/9","target":"Προσευχόμαστε..."}
+{"id":"steam-lobby-join-status/10","target":"Σε αναμονή..."}
+{"id":"steam-lobby-join-status/11","target":"Ελπίζουμε..."}
+{"id":"steam-lobby-join-status/12","target":"Κάτι καταφέρνουμε..."}
+{"id":"steam-lobby-join-status/13","target":" (Ακύρωση με CTRL + F12)"}
+{"id":"steam-lobby-join-status/14","target":" (Ακύρωση με Back Button)"}
+{"id":"generated-network-notices/1","target":"Η πόρτα είναι κλειδωμένη. Χρειάζεται Κλειδί Μπουντρουμιού."}
+{"id":"generated-network-notices/2","target":"Νιώθεις να ξαναβρίσκεις όλες σου τις δυνάμεις."}
+{"id":"generated-network-notices/3","target":"Εξόντωσες τον χαρακτήρα {player}."}
+{"id":"generated-network-notices/4","target":"Μπες σε ομάδα για να στείλεις μηνύματα στην ομαδική συνομιλία."}
+{"id":"generated-network-notices/5","target":"Η Λειτουργία Μετάδοσης είναι ενεργή σε αυτό το λόμπι."}
+{"id":"generated-network-notices/6","target":"Ο χαρακτήρας {player} συνδέθηκε."}
+{"id":"generated-network-notices/7","target":"Ο τερματισμός του διακομιστή ακυρώθηκε."}
+{"id":"generated-network-notices/8","target":"Η πρόσβαση του χαρακτήρα {player} στον διακομιστή έχει αποκλειστεί."}
+{"id":"generated-network-notices/9","target":"Ο χαρακτήρας {player} αποβλήθηκε από τον διακομιστή."}
+{"id":"generated-network-notices/10","target":"Ο διακομιστής θα τερματιστεί σύντομα (Ρυθμισμένος χρόνος: {count})."}
+{"id":"generated-network-notices/11","target":"Ο διακομιστής τερματίζεται σε {seconds} δευτερόλεπτα..."}
+{"id":"generated-network-notices/12","target":"Ο διακομιστής τερματίζεται σε {seconds} δευτερόλεπτα..."}
+{"id":"generated-network-notices/13","target":"Ο χαρακτήρας {player} αποσυνδέθηκε από τον διακομιστή."}
+{"id":"generated-network-notices/14","target":"Χάθηκε η σύνδεση με το άτομο που προσκάλεσες."}
+{"id":"generated-network-notices/15","target":"Ο χαρακτήρας {player} απέρριψε την πρόσκλησή σου."}
+{"id":"generated-network-notices/16","target":"Νιώθεις την επίδραση της ξεκούρασης..."}
+{"id":"generated-network-notices/17","target":"Η επίδραση της ξεκούρασης έληξε."}
+{"id":"generated-network-notices/18","target":"Δεν βρέθηκε ο χαρακτήρας."}
+{"id":"generated-network-notices/19","target":"Ο χαρακτήρας {player} είναι ήδη σε ομάδα."}
+{"id":"generated-network-notices/20","target":"Ο χαρακτήρας {player} δεν είναι διαθέσιμος αυτή τη στιγμή."}
+{"id":"generated-network-notices/21","target":"Ο χαρακτήρας {player} δεν είναι διαθέσιμος αυτή τη στιγμή."}
+{"id":"generated-network-notices/22","target":"Πρόσκληση στον χαρακτήρα {player}..."}
+{"id":"generated-network-notices/23","target":"Παραχώρησες την αρχηγία της ομάδας στον χαρακτήρα {player}."}
+{"id":"generated-network-notices/24","target":"Ανέλαβες την αρχηγία της ομάδας."}
+{"id":"generated-network-notices/25","target":"Ο χαρακτήρας {player} προσπαθεί να σε επαναφέρει στη ζωή."}
+{"id":"generated-network-notices/26","target":"Ο καλλωπισμός στη θέση του κράνους χάνεται."}
+{"id":"generated-network-notices/27","target":"Ο καλλωπισμός στη θέση του θώρακα χάνεται."}
+{"id":"generated-network-notices/28","target":"Ο καλλωπισμός στη θέση της περικνημίδας χάνεται."}
+{"id":"generated-network-notices/29","target":"Ο καλλωπισμός στη θέση της κάπας χάνεται."}
+{"id":"generated-network-notices/30","target":"Ο καλλωπισμός στη θέση της ασπίδας χάνεται."}
+{"id":"generated-network-notices/31","target":"Η πόρτα είναι κλειδωμένη. Χρειάζεται Κλειδί Μπουντρουμιού."}
+{"id":"generated-network-notices/32","target":"Μάζεψες: {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Ανεπαρκές απόθεμα: {cost}."}
+{"id":"generated-network-notices/34","target":"Αγόρασες: {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Το αντικείμενο {item} εξαφανίζεται."}
+{"id":"generated-network-notices/36","target":"Έριξες: {currency} ({amount})."}
+{"id":"generated-network-notices/37","target":"Πούλησες: {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Έριξες: {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Κέρδισες Πόντους Χαρακτηριστικών. (+{count})"}
+{"id":"generated-network-notices/40","target":"Κέρδισες Εμπειρία. (+{amount})"}
+{"id":"generated-network-notices/41","target":"Ο χαρακτήρας {player} έφτασε στο επίπεδο {level}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Έφτασες στο επίπεδο {level}!</color>"}
+{"id":"generated-network-notices/43","target":"Κέρδισες Πόντους Χαρακτηριστικών. (+{count})"}
+{"id":"generated-network-notices/44","target":"Ο χαρακτήρας {player} έφτασε στο επίπεδο {level} στο επάγγελμα «{profession}»."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Έφτασες στο επίπεδο {level} στο επάγγελμα «{profession}»!</color>"}
+{"id":"generated-network-notices/46","target":"Κέρδισες Εμπειρία στο επάγγελμα «{profession}». (+{amount})"}
+{"id":"generated-network-notices/47","target":"Ο χαρακτήρας {player} απέκτησε την κλάση «{class}»!"}
+{"id":"generated-network-notices/48","target":"Ο χαρακτήρας {player} προχώρησε στην υποκλάση «{subclass}»!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Απέκτησες την κλάση «{class}»!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Προχώρησες στην υποκλάση «{subclass}»!</color>"}
+{"id":"gear-modifier-display/1","target":"{modifier} · {item}"}
+{"id":"gear-modifier-display/2","target":"{modifier} · {item}"}
+{"id":"gear-modifier-display/3","target":"Τρέχουσα γήτευση: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Απέκτησες τη γήτευση «{modifier}»!"}
+{"id":"skill-scroll-learning/1","target":"Έμαθες τη δεξιότητα: {skill}"}
+{"id":"vanity-cost/1","target":"Ανεπαρκές απόθεμα: {item}."}
+{"id":"creep-nameplate/1","target":"{modifier} · {creep}"}

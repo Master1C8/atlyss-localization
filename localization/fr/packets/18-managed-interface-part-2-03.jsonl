@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"Aucun salon trouvé."}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"Impossible de créer le salon - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"Partie en cours. Reviens au menu principal pour rejoindre un salon."}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"Salon en attente... Choisis un personnage pour le rejoindre !"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"Connexion réussie ! (CTRL + F12 pour annuler)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"Connexion réussie ! (Back Button pour annuler)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"Impossible de rejoindre le salon : il n’existe plus."}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"Impossible de rejoindre le salon : il est complet."}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"Impossible de rejoindre le salon : erreur inattendue."}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"Impossible de rejoindre le salon : accès refusé."}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"Impossible de rejoindre le salon : trop de tentatives."}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"Connexion interrompue."}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"Tu passes en mode AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"Tu n’es plus en mode AFK."}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" t’invite à rejoindre un groupe."}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Exact stock host tag, including its join space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Standard AFK status tag with its join space."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(niv. {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(niv. {2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"Tu as perdu la vie"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"Recharge en cours"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"Aucune compétence"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"Recharge en cours"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"Pas assez de mana"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"Pas assez d’endurance"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"L’incantation a échoué"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"PV au maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"Mana au maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"Endurance au maximum"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"Quantité d’objets insuffisante"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"Quantité d’objets insuffisante"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"Aucun bouclier équipé"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"Bouclier inutilisable"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"Bouclier inutilisable"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"Effet déjà actif"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"Impossible d’utiliser Rappel ici"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"Interruption"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"Tu as perdu la vie"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"Action indisponible"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"Fatigue"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"Action en cours"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"Désarmement"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"Inventaire d’équipement plein"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"Action en cours"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"Désarmement"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"Équipement retiré : "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"Pas assez de pierres d’illusion"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"Équipement retiré : "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"Équipement en place : "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"MOULINER"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"ANNULER"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"RANIMER"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"INTERAGIR"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"INTERAGIR"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"MAINTENIR"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"INTERAGIR"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"SE TÉLÉPORTER"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"SE TÉLÉPORTER"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"OUVRIR"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"RAMASSER"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"Quête inactive"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"Inventaire d’équipement plein"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"Inventaire d’équipement plein"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"Inventaire de consommables plein"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"Inventaire d’objets d’échange plein"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"Quantité insuffisante : "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"Tu as obtenu : "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"Ramassage : {0}. (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"Consommable en recharge"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"Tu as perdu la vie"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"Uniquement en zone sûre"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"Impossible d’utiliser cet objet ici"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"Niveau trop bas (niv. {0} requis)"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"Classe incompatible"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"Récolte : "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"La prise s’est échappée"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"JcJ désactivé."}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"JcJ activé."}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"JcJ indisponible en solo"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"JcJ indisponible ici"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"Impossible de basculer le JcJ dans l’arène"}

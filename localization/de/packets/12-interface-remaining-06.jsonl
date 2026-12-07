@@ -1,0 +1,95 @@
+{"id":["asset","level8",3876,["m_text"]],"target":"Frankie","retention":"'Frankie' is also the German UI label or stock identifier for _text_npcName at level8:3876."}
+{"id":["asset","level8",3877,["m_text"]],"target":"(Farbstoffhandel)"}
+{"id":["asset","level8",3878,["m_text"]],"target":"Trip","retention":"'Trip' is also the German UI label or stock identifier for _text_npcName at level8:3878."}
+{"id":["asset","level8",3879,["m_text"]],"target":"(Handel)"}
+{"id":["asset","level8",3880,["m_text"]],"target":"Nesh","retention":"'Nesh' is also the German UI label or stock identifier for _text_npcName at level8:3880."}
+{"id":["asset","level8",3881,["m_text"]],"target":"(Geist der Kapelle)"}
+{"id":["asset","resources.assets",62433,["m_Text"]],"target":"MAGUS FREIGESCHALTET"}
+{"id":["asset","resources.assets",62434,["m_Text"]],"target":"PALADIN FREIGESCHALTET"}
+{"id":["asset","resources.assets",62435,["m_Text"]],"target":"KRIEGER FREIGESCHALTET"}
+{"id":["asset","resources.assets",62436,["m_Text"]],"target":"BANDIT FREIGESCHALTET"}
+{"id":["asset","resources.assets",62437,["m_Text"]],"target":"MYSTIKER FREIGESCHALTET"}
+{"id":["asset","resources.assets",62438,["m_Text"]],"target":"BISCHOF FREIGESCHALTET"}
+{"id":["asset","resources.assets",62439,["m_Text"]],"target":"FERTIGKEIT ERLERNT"}
+{"id":["asset","resources.assets",89658,["m_Text"]],"target":"Farbton der Extras"}
+{"id":["asset","resources.assets",89662,["m_Text"]],"target":"Fluxstein anwenden (x00)"}
+{"id":["asset","resources.assets",89681,["m_Text"]],"target":"III","retention":"Keep the Roman numeral marking Image at resources.assets:89681."}
+{"id":["asset","resources.assets",89688,["m_Text"]],"target":"2.5","retention":"Preserve the numeric or symbol display value '2.5' for _actionSlot_cooldownCounter at resources.assets:89688."}
+{"id":["asset","resources.assets",89700,["m_Text"]],"target":"@Spitzname eingeben..."}
+{"id":["asset","resources.assets",89713,["m_Text"]],"target":"Arme"}
+{"id":["asset","resources.assets",89727,["m_Text"]],"target":"VII","retention":"Keep the Roman numeral marking Image at resources.assets:89727."}
+{"id":["asset","resources.assets",89740,["m_Text"]],"target":"Mehrspieler"}
+{"id":["asset","resources.assets",89832,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",89863,["m_Text"]],"target":"Sättigung"}
+{"id":["asset","resources.assets",89950,["m_Text"]],"target":"I","retention":"Keep the Roman numeral marking Text (Legacy) at resources.assets:89950."}
+{"id":["asset","resources.assets",89953,["m_text"]],"target":"(Oberste Händlerin)"}
+{"id":["asset","resources.assets",89993,["m_text"]],"target":"Tesh","retention":"'Tesh' is also the German UI label or stock identifier for _text_npcName at resources.assets:89993."}
+{"id":["asset","resources.assets",89994,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:89994."}
+{"id":["asset","resources.assets",90013,["m_Text"]],"target":"2.5","retention":"Preserve the numeric or symbol display value '2.5' for _actionSlot_cooldownCounter at resources.assets:90013."}
+{"id":["asset","resources.assets",90054,["m_Text"]],"target":"Gegenstand verkaufen"}
+{"id":["asset","resources.assets",90057,["m_Text"]],"target":"Gegenstandsname"}
+{"id":["asset","resources.assets",90060,["m_Text"]],"target":"Entfernen"}
+{"id":["asset","resources.assets",90068,["m_Text"]],"target":"Mehrspieler"}
+{"id":["asset","resources.assets",90074,["m_Text"]],"target":"Lobbyname"}
+{"id":["asset","resources.assets",90075,["m_Text"]],"target":"VIII","retention":"Keep the Roman numeral marking Image at resources.assets:90075."}
+{"id":["asset","resources.assets",90085,["m_Text"]],"target":"Breite"}
+{"id":["asset","resources.assets",90113,["m_Text"]],"target":"Stimmlage"}
+{"id":["asset","resources.assets",90164,["m_Text"]],"target":"Farbton"}
+{"id":["asset","resources.assets",90170,["m_Text"]],"target":"Gaia","retention":"'Gaia' is also the German UI label or stock identifier for _realmButton_text at resources.assets:90170."}
+{"id":["asset","resources.assets",90208,["m_Text"]],"target":"x00 Tauschgegenstand"}
+{"id":["asset","resources.assets",90215,["m_Text"]],"target":"Höhe"}
+{"id":["asset","resources.assets",90264,["m_Text"]],"target":"Wert"}
+{"id":["asset","resources.assets",90288,["m_Text"]],"target":"Verkaufen"}
+{"id":["asset","resources.assets",90303,["m_Text"]],"target":"Körpertextur"}
+{"id":["asset","resources.assets",90329,["m_Text"]],"target":"Farbton"}
+{"id":["asset","resources.assets",90362,["m_Text"]],"target":"Stream-Modus (Chat deaktivieren)"}
+{"id":["asset","resources.assets",90364,["m_Text"]],"target":"Spitzname"}
+{"id":["asset","resources.assets",90424,["m_Text"]],"target":"Fertigkeiten"}
+{"id":["asset","resources.assets",90440,["m_Text"]],"target":"ATLYSS - Version 0.0.0a","retention":"'ATLYSS - Version 0.0.0a' is also the German UI label or stock identifier for _gameVersionText at resources.assets:90440."}
+{"id":["asset","resources.assets",90450,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",90472,["m_Text"]],"target":"Ausrüstung"}
+{"id":["asset","resources.assets",90494,["m_Text"]],"target":"Arme"}
+{"id":["asset","resources.assets",90552,["m_Text"]],"target":"Gegenstände"}
+{"id":["asset","resources.assets",90584,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_resistEarthCounter at resources.assets:90584."}
+{"id":["asset","resources.assets",90600,["m_Text"]],"target":"Sortiment neu auswürfeln"}
+{"id":["asset","resources.assets",90611,["m_text"]],"target":"Figurenplatz"}
+{"id":["asset","resources.assets",90612,["m_Text"]],"target":"Brust"}
+{"id":["asset","resources.assets",90617,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",90623,["m_Text"]],"target":"Namen eingeben..."}
+{"id":["asset","resources.assets",90627,["m_Text"]],"target":"2.5","retention":"Preserve the numeric or symbol display value '2.5' for _actionSlot_cooldownCounter at resources.assets:90627."}
+{"id":["asset","resources.assets",90629,["m_Text"]],"target":"Körpertextur"}
+{"id":["asset","resources.assets",90632,["m_Text"]],"target":"Steam-Name"}
+{"id":["asset","resources.assets",90646,["m_Text"]],"target":"Sättigung"}
+{"id":["asset","resources.assets",90675,["m_Text"]],"target":"Mag. Krit. %"}
+{"id":["asset","resources.assets",90706,["m_Text"]],"target":"Name der Spezies"}
+{"id":["asset","resources.assets",90730,["m_text"]],"target":"Namensschild der Spielfigur"}
+{"id":["asset","resources.assets",90738,["m_Text"]],"target":"Farbton der Extras"}
+{"id":["asset","resources.assets",90755,["m_Text"]],"target":"Haare"}
+{"id":["asset","resources.assets",90767,["m_Text"]],"target":"Magiekraft"}
+{"id":["asset","resources.assets",90795,["m_Text"]],"target":"Bauch"}
+{"id":["asset","resources.assets",90797,["m_Text"]],"target":"Kontrast"}
+{"id":["asset","resources.assets",90820,["m_text"]],"target":"Angela Flux","retention":"'Angela Flux' is also the German UI label or stock identifier for _text_npcName at resources.assets:90820."}
+{"id":["asset","resources.assets",90828,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:90828."}
+{"id":["asset","resources.assets",90831,["m_Text"]],"target":"Körper"}
+{"id":["asset","resources.assets",90832,["m_Text"]],"target":"00","retention":"Preserve the numeric or symbol display value '00' for _quickItemSlot_quantityCounter at resources.assets:90832."}
+{"id":["asset","resources.assets",90872,["m_Text"]],"target":"III","retention":"Keep the Roman numeral marking Image at resources.assets:90872."}
+{"id":["asset","resources.assets",90875,["m_Text"]],"target":"Host","retention":"'Host' is also the German UI label or stock identifier for Text at resources.assets:90875."}
+{"id":["asset","resources.assets",90888,["m_Text"]],"target":"Max. Mana"}
+{"id":["asset","resources.assets",90904,["m_Text"]],"target":"Figur auswählen"}
+{"id":["asset","resources.assets",90907,["m_Text"]],"target":"Mund"}
+{"id":["asset","resources.assets",90923,["m_Text"]],"target":"Dualos","retention":"'Dualos' is also the German UI label or stock identifier for _realmButton_text at resources.assets:90923."}
+{"id":["asset","resources.assets",90942,["m_Text"]],"target":"Verlies betreten (LVX-XX)"}
+{"id":["asset","resources.assets",90948,["m_Text"]],"target":"Nicht mehr anzeigen"}
+{"id":["asset","resources.assets",90966,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at resources.assets:90966."}
+{"id":["asset","resources.assets",90979,["m_Text"]],"target":"Spitzname"}
+{"id":["asset","resources.assets",90982,["m_Text"]],"target":"Verteidigung"}
+{"id":["asset","resources.assets",90993,["m_Text"]],"target":"VII","retention":"Keep the Roman numeral marking Image at resources.assets:90993."}
+{"id":["asset","resources.assets",90994,["m_Text"]],"target":"Spiel beenden"}
+{"id":["asset","resources.assets",90999,["m_Text"]],"target":"Magieverteidigung"}
+{"id":["asset","resources.assets",91011,["m_Text"]],"target":"Datenname"}
+{"id":["asset","resources.assets",91014,["m_Text"]],"target":"Fluxstein anwenden (x00)"}
+{"id":["asset","resources.assets",91026,["m_Text"]],"target":"Werte"}
+{"id":["asset","resources.assets",91038,["m_Text"]],"target":"Vitalität"}
+{"id":["asset","resources.assets",91077,["m_Text"]],"target":"Phys. Krit. %"}
+{"id":["asset","resources.assets",91112,["m_Text"]],"target":"Konsole schließen"}
+{"id":["asset","resources.assets",91143,["m_Text"]],"target":"[Gegenstandsseltenheit]"}

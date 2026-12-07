@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"장비 (탭 {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"소모품 (탭 {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"교환 아이템 (탭 {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"소모품"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"교환 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(lv-{1})</color>","retention":"Preserve the stock quest title and over-level color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(lv-{1})</color>","retention":"Preserve the stock quest title and light difficulty color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(lv-{1})</color>","retention":"Preserve the stock quest title and neutral difficulty color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(lv-{1})</color>","retention":"Preserve the stock quest title and yellow difficulty color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(lv-{1})</color>","retention":"Preserve the stock quest title and orange difficulty color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(lv-{1})</color>","retention":"Preserve the stock quest title and red difficulty color frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (lv-{1})</color>","retention":"Preserve the stock single-color quest title and level frame in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (직업의 서)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (스킬 두루마리)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (완료)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (진행 중)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"퀘스트 미완료"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"퀘스트 완료"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"퀘스트를 선택하세요"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"잠긴 퀘스트"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"퀘스트 미완료"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"퀘스트 목록이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"퀘스트 수락"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"잠긴 퀘스트"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"경험치 {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"최대"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"소모품"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"교환 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"판매한 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"아이템 구매"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"수량을 정해 구매"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"이 상인은 아이템을 사들이지 않습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"이 상인은 아이템을 사들이지 않습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"가치 없음"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"이 상인은 이 아이템을 사들이지 않습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"부족: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Preserve the stock shop vacant value marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"소모품"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"교환 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"판매한 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"외형: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"외형을 전이할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Preserve the stock initial quantity input in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"퀘스트 포기: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"장비 외형"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"아이템 버리기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"아이템 나누기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"수량을 정해 판매"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"아이템 판매"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"마법 부여 칸에 넣기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"보관함에 넣기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"아이템 버리기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"무기 잠금"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"표시 / 숨기기"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"외형 해제"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"장비 해제"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"아이템 정리"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"소모품"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"교환 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"장비"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"장비 외형"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"능력치"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"구매 비용을 감당할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"저장하고 나가기"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - 버전 "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"캐릭터 파일을 저장했습니다..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"캐릭터 파일을 저장했습니다..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"퀘스트 기록 ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"완료한 퀘스트: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"완료한 퀘스트: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (lv-{1})","retention":"Preserve the stock quest name and level format in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"잠긴 퀘스트입니다."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"경험치 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Preserve the stock paired quest display fields in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Preserve the stock cleared quest data marker in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(lv-{1})","retention":"Preserve the stock two-line quest name and level format in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(lv-{1})</color>","retention":"Preserve the stock two-line tracked quest name and level color format in this field."}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(직업의 서)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(스킬 두루마리)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"빈 슬롯"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"페이지 ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"페이지 ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"일반 스킬 목록"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" 스킬 목록"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" 스킬 목록"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"일반 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>기본 능력치:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (최대 체력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (최대 마나)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (최대 기력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (공격력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (손재주 위력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (마법 위력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (방어력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (마법 방어력)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (치명타 확률)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (마법 치명타 확률)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (회피율)"}

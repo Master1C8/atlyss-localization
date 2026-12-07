@@ -1,0 +1,60 @@
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "ん？ ああ、どうも。何の用？"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "ヴィヴィアン。アンジェラの弟子だよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "武器と防具の付呪が専門。"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "お金があるなら、たぶん力になれるよ。ちゃんと頼んでくれればね。"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "で、どうする？ 付呪に興味ある？"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 0, "_selectionCaption"]], "target": "また今度。"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 1, "_selectionCaption"]], "target": "もちろん！"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "ん、何？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "何？ どうしたの？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "えっと、付呪が必要なの？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "ちょっと！ いきなり驚かさないでよ。もう。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "やっぱりいいです。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "聞きたいことが…"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "装備に付呪してください！"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "いいよ。お金はあるんだよね。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "安くはないから、よく考えて。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "ん？ ああ、それならできるよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "今度こそ、まだ付呪したことのない品だといいんだけど…"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 4]], "target": "はーい、始めよっか。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "じゃあ、また！"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "えっと、何？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "くだらない質問はやめてよね…"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "付呪の話？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 3]], "target": "はい、聞いてるよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "やっぱりいいです。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "かわいいですね！"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "弟子なんですか？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "付呪とは？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 4, "_selectionCaption"]], "target": "武器威力の参照能力値とは？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "いい？ 付呪の仕組みを説明するよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "装備品を一つ渡して。武器でも防具でもいいよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "装備によって必要なクラウンが変わるよ。レアの装備に付呪するには、交換アイテムも必要。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "ただし、元の等級がエキゾチックの装備には付呪できないから、気をつけてね。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "付呪は繊細な作業だから、狙った効果を付けるなんてほとんど無理。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "だから毎回、どの効果が付くかは運次第。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "ちゃんと分かったよね。もう一度最初から説明するのは勘弁してよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 0, "_selectionCaption"]], "target": "ありがとう、また！"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 1, "_selectionCaption"]], "target": "何かに付呪してもらいます。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 0]], "target": "うっさい、黙って…"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 1]], "target": "うん、それ質問じゃないね。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 2]], "target": "本当にそう思う？ 顔面に蹴りを入れたあとでも、同じことが言えるかな。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 3]], "target": "世の中には、口に出さないほうがいいこともあるんだよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 4]], "target": "心の中にしまっといて、いい？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 0, "_dialogInput"]], "target": "そう、アンジェラの弟子。ミスティックとして、あの人のもとで学んでるよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 1, "_dialogInput"]], "target": "攻撃魔法の研究からは離れて、付呪を専門に勉強してるんだ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 2, "_dialogInput"]], "target": "こっちのほうが気楽だしね。うまくいけば、いいお金にもなるし。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 3, "_dialogInput"]], "target": "アンジェラのことは尊敬してる。あの人がいなかったら、私はここにいなかった。そっちも敬意を払ってよね。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 0, "_dialogInput"]], "target": "そう。装備できる武器を付呪スロットに入れると、ダメージがどの能力値を参照するか変えられるよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 1, "_dialogInput"]], "target": "どの能力値に変えるかによって、必要な石が違うんだ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 2, "_dialogInput"]], "target": "筋力なら剛力の石。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 3, "_dialogInput"]], "target": "器用さなら敏捷の石。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 4, "_dialogInput"]], "target": "最後に、精神なら流転の石。分かった？ それでね…"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 5, "_dialogInput"]], "target": "武器がもともと希望の能力値を参照してるなら、石は要らないよ。いいでしょ？"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 6, "_dialogInput"]], "target": "石は世界のあちこちで見つかるし、商人が売ってることもあるよ。"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 7, "_dialogInput"]], "target": "石は高いし、ケチなこと言って上乗せしたりはしないよ。だから…どういたしまして。"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 0]], "target": "これ、何回やるつもり？"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 1]], "target": "何が出ても、それで決まり。"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 2]], "target": "まあ、そんなに悪くはないんじゃない。"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 3]], "target": "さいころを振るようなもの、って言うでしょ。"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 4]], "target": "ふーん、こうなるとは思わなかった。"}

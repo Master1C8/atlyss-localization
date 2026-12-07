@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"搜尋中……"}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"找不到玩家。"}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"空欄位"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"等級 {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"等級 {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"等級 {0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0} 分鐘"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0} 秒"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n（可塑形）"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n（無法塑形）"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"無效的物品"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"背包已滿"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"無法放入倉庫"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"倉庫已滿"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"免費"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"被動技能"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"主動技能"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"支援技能"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"所需技能點：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"尚未習得技能"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"靈魂綁定技能"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"被動技能"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"無法在此調諧"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>（等級 {1}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Stock ellipsis marks the player list entry loading state."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"主機"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0} 毫秒"}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"第 {0} 頁／共 15 頁"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"單人遊戲"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"加入遊戲"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"建立遊戲（公開）"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"建立遊戲（好友）"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"建立遊戲（私人）"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"連線至房間"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"存檔 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"建立角色"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"選擇角色"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"輸入正確的角色名稱即可刪除。"}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"已取消搜尋房間。"}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"設定檔已儲存……"}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"按下任意鍵"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"未綁定"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Standard hertz abbreviation follows the displayed refresh value."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Equipment comparison assembles two caller-rendered values with one space."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"比較裝備 ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"比較裝備 "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"等級 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"職業： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> 持續 <color=yellow>{0} 秒。</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>裝備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>裝備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>裝備時：{0}的狀態威力提高 {1}%。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>裝備時：{0}的狀態持續時間延長 {1} 秒。</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>裝備時： "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"頭盔（護甲）"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"胸甲（護甲）"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"護腿（護甲）"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"披風（護甲）"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"飾品（護甲）"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"神祕裝備"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[未知]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Stock sequence of question marks masks an unknown mystery gear field."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"買下來才知道是什麼。"}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0}（{1}武器）"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"傷害轉化：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>（{0} - {1}）</color> {2}傷害"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>（{0} - {1}）基礎傷害</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>（{0} - {1}）</color> {2}傷害"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"盾（副手）"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Caller-rendered item tooltip values remain in stock count and label assembly."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>（每件 {2}）</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"神祕物品"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[未知]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"買下來才知道是什麼。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Opening color tag only, completed in item tooltip assembly."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"回復 {0} 點生命值。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"回復 {0} 點法力。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"回復 {0} 點耐力。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"使用時獲得 {0} 點經驗值。"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Stock bracket wrapper around the caller-rendered tooltip field."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"消耗品"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"交易物品"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"被動技能"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"主動技能"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"支援技能"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"{0}技能"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} 點法力"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} 點生命值"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} 點耐力"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Caller-rendered skill category and value preserve spacing."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"立即施放"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"施放時間 {0} 秒"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"冷卻時間 {0} 秒"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>受到攻擊時解除。</color>"}

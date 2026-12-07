@@ -1,0 +1,104 @@
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "ポータルから邪悪な力があふれ出ている！ 今までに見たどのポータルとも違う。"}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "どんな運命を選びますか？"}
+{"id": ["asset", "resources.assets", 89433, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "どんな運命を選びますか？"}
+{"id": ["asset", "resources.assets", 89433, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "キャンセル"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "よく来たな、迷える魂よ。"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "この世界にはまだ見ぬものが数多くあるが、今はそこへ近づけぬ。"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "守護者たちが見つかるまで、経験の引換券を持ってくるがよい。褒美を授けよう。"}
+{"id": ["asset", "resources.assets", 89378, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "それでは。"}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "経験の引換券を持っておるか？ あるなら、新たな道を開いてやろう…"}
+{"id": ["asset", "resources.assets", 89378, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それでは。"}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepResponses", 0]], "target": "空鯨がおぬしに幸運をもたらさんことを…"}
+{"id": ["asset", "resources.assets", 89378, ["_shopkeepRejections", 0]], "target": "その申し出は受けられぬ。"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "おおっ…！ どなたが来たのかな…！？"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "はるか向こうの別世界から来た新顔かい？"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "…へえ、そうなんだ！ そりゃ面白いね！"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "ルカだよ。採掘ならお手のものさ！"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "あんたと同じで、ずーっと遠いところから来たんだ。でも、もうこっちの勝手は分かったからね。腕の見せどころさ！"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogInput"]], "target": "どうだい相棒、鉱石相手に腕試ししてみるかい？"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 0, "_selectionCaption"]], "target": "それでは。"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 1, "_selectionCaption"]], "target": "製作クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 2, "_selectionCaption"]], "target": "何か売ってますか？"}
+{"id": ["asset", "resources.assets", 89383, ["_introductionBranches", 0, "dialogs", 5, "_dialogSelections", 3, "_selectionCaption"]], "target": "採掘はどうやるんですか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "やあ！ 何か頼みごとかい？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "会えてうれしいよ！ 何か手伝おうか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "今日も今日とて絶好の採掘日和さ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "やあやあ！ いよいよ製作かい？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それでは。"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "採掘はどうやるんですか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "製作クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "取引しましょう！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "よーし、これが製作リストだよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それじゃ、また！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "取引しましょう！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "そうだねえ、つるはしならよそじゃ出せない特価で売ってるよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "インゴットを持ってるなら、装備が作れるよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "おっ、取引なら大歓迎だよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それでは。"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "製作クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "ああ！ これがまた、すっごく簡単なんだよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "まず、つるはしが要るよ。うちで買えるし、ほかより安くしとくよ！！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "手に入れたら、採掘場を探すんだ！ キラッキラに光ってるはずだよ。"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "採掘場に近づいて、つるはしを使ってみな！ そしたらガンガン掘り始めるよ。つるはしは消費アイテムだから、覚えといてね！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "採掘場のレベルにも注意だよ！ 採掘場より自分の採掘レベルが高いほど、もらえる経験値は少なくなるよ。"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "鉱石が出なくなるまで掘り続けるよ。でも心配ご無用、時間がたてばまた掘れるからね！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "…とまあ、こんなところ！ 面白そう？ つまんなそう？ こっちは面白いと思うけどね！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogInput"]], "target": "ほかに聞きたいことはあるかい、相棒？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 0, "_selectionCaption"]], "target": "それじゃ、また！"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 1, "_selectionCaption"]], "target": "製作クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89383, ["_dialogBranches", 3, "dialogs", 7, "_dialogSelections", 2, "_selectionCaption"]], "target": "取引しましょう！"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 0]], "target": "いいねえ！ ありがと、相棒！"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 1]], "target": "悪くない取引だね。引き取るよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepResponses", 2]], "target": "どうもどうも、ありがとね！"}
+{"id": ["asset", "resources.assets", 89383, ["_shopkeepRejections", 0]], "target": "うーん、引き取れないね。"}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 0]], "target": "きっとうまくいくよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_questAcceptResponses", 1]], "target": "あんたならできるよ！"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 0]], "target": "これでできあがり！"}
+{"id": ["asset", "resources.assets", 89383, ["_questCompleteResponses", 1]], "target": "よーし！ いい出来だね！"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "やあ、友よ…"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "取引しないか？（食べられるものを持ってるといいな…腹ぺこだ。）"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "また今度。"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 1, "_selectionCaption"]], "target": "クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89411, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 2, "_selectionCaption"]], "target": "ええ、取引しましょう。"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "やあ、友よ。取引しないか？"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "じゃあ、また。"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "取引しましょう！"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "よし、今日は何が食べられるかな？"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それじゃ、また！"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "クエストはありますか？"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "実は、頼めそうなことがある。"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "それじゃ、また！"}
+{"id": ["asset", "resources.assets", 89411, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "取引しましょう。"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 0]], "target": "ん、どうもありがとう！"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 1]], "target": "いい取引だ。"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepResponses", 2]], "target": "うん、うん。"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 0]], "target": "引き取れない。"}
+{"id": ["asset", "resources.assets", 89411, ["_shopkeepRejections", 1]], "target": "悪いけど、それは要らない。"}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 0]], "target": "よし、うまくいくといいな。"}
+{"id": ["asset", "resources.assets", 89411, ["_questAcceptResponses", 1]], "target": "幸運を祈ってるよ。"}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 0]], "target": "すごいな…"}
+{"id": ["asset", "resources.assets", 89411, ["_questCompleteResponses", 1]], "target": "いいね、ありがとう。"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "よう、相棒。釣りがしたいのか？"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "トルタっていうんだ。釣りに必要な道具ならそろってるぞ。"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "釣った魚は持ってきてくれ。取引できるぞ！ どうだい、相棒？"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "じゃあ、また。"}
+{"id": ["asset", "resources.assets", 89421, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 1, "_selectionCaption"]], "target": "取引します。"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "いい釣り日和だろ？"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "釣り竿は持ってるか、相棒？"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "飲み物を持って、釣りに行こうぜ！"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "釣りに出りゃ、いつだっていい日さ。"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 4]], "target": "釣りがしたくてうずうずしてるか？"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "じゃあ、また。"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "取引します。"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "品ぞろえはこんなもんだ！"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "釣り竿、安くしとくぞ！"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "そりゃよかった！ 品物はそろってるよ。"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "何かいいものが釣れたか？"}
+{"id": ["asset", "resources.assets", 89421, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "じゃあ、また。"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 0]], "target": "毎度あり、相棒！"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 1]], "target": "ありがとう！"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 2]], "target": "取引成立だな！"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepResponses", 3]], "target": "楽しかったよ、相棒。"}
+{"id": ["asset", "resources.assets", 89421, ["_shopkeepRejections", 0]], "target": "悪いが、これは引き取れない。"}

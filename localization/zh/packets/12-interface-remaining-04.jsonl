@@ -1,0 +1,95 @@
+{"id": ["asset", "level1", 19529, ["m_Text"]], "target": "ATLYSS - 版本 0.0.0a"}
+{"id": ["asset", "level1", 19536, ["m_Text"]], "target": "进入地下城（LVX-XX）"}
+{"id": ["asset", "level1", 19560, ["m_Text"]], "target": "进入地下城（LVX-XX）"}
+{"id": ["asset", "level1", 19634, ["m_Text"]], "target": "物品仓库"}
+{"id": ["asset", "level1", 19641, ["m_Text"]], "target": "盖亚"}
+{"id": ["asset", "level1", 19653, ["m_Text"]], "target": "F4", "retention": "Stock keyboard key label."}
+{"id": ["asset", "level1", 19673, ["m_Text"]], "target": "已完成任务：0"}
+{"id": ["asset", "level1", 19686, ["m_Text"]], "target": "退出游戏"}
+{"id": ["asset", "level1", 19715, ["m_Text"]], "target": "种族"}
+{"id": ["asset", "level1", 19724, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}
+{"id": ["asset", "level1", 19742, ["m_Text"]], "target": "摘要文字"}
+{"id": ["asset", "level1", 19746, ["m_Text"]], "target": "发色对比度"}
+{"id": ["asset", "level1", 19766, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "level1", 19773, ["m_Text"]], "target": "物品附魔"}
+{"id": ["asset", "level1", 19783, ["m_Text"]], "target": "检测到手柄。\n请选择操作方式。"}
+{"id": ["asset", "level1", 19798, ["m_Text"]], "target": "拆分"}
+{"id": ["asset", "level1", 19822, ["m_Text"]], "target": "9999", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 19846, ["m_Text"]], "target": "未分配点数"}
+{"id": ["asset", "level1", 19848, ["m_Text"]], "target": "接受任务"}
+{"id": ["asset", "level1", 19855, ["m_Text"]], "target": "任务日志：0 / 5"}
+{"id": ["asset", "level1", 19865, ["m_Text"]], "target": "昵称"}
+{"id": ["asset", "level1", 19870, ["m_Text"]], "target": "其他部位对比度"}
+{"id": ["asset", "level1", 19882, ["m_Text"]], "target": "2", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 19884, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "level1", 19895, ["m_Text"]], "target": "移除"}
+{"id": ["asset", "level1", 19897, ["m_Text"]], "target": "公开大厅密码"}
+{"id": ["asset", "level1", 19938, ["m_Text"]], "target": "技能说明"}
+{"id": ["asset", "level1", 19956, ["m_Text"]], "target": "地图名称"}
+{"id": ["asset", "level1", 19957, ["m_Text"]], "target": "地图地点名称"}
+{"id": ["asset", "level1", 19963, ["m_Text"]], "target": "请留意，公开联机时的交流体验因大厅而异。\n\n作为房主，你可以在需要时踢出或封禁已连接的玩家。在 Esc 菜单中打开房主控制台，然后在列表中选中一名已连接的玩家。列表下方有踢出和封禁按钮。玩家的连接 ID 显示在房主控制台的角色名旁。\n\n你也可以将其他玩家静音。在游戏内打开玩家列表标签页 [O]（默认按键），在列表中选中一名玩家，然后按下“静音”按钮。\n\n祝你玩得开心！"}
+{"id": ["asset", "level1", 19995, ["m_Text"]], "target": "玩家列表"}
+{"id": ["asset", "level1", 20009, ["m_Text"]], "target": "00", "retention": "Two-digit numerical display."}
+{"id": ["asset", "level1", 20018, ["m_Text"]], "target": "选择玩家"}
+{"id": ["asset", "level1", 20019, ["m_Text"]], "target": "卢迪亚"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 0, "m_Text"]], "target": "公开"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 1, "m_Text"]], "target": "好友"}
+{"id": ["asset", "level1", 20037, ["m_Options", "m_Options", 2, "m_Text"]], "target": "私密"}
+{"id": ["asset", "level1", 20042, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}
+{"id": ["asset", "level1", 20045, ["m_Text"]], "target": "加入队伍"}
+{"id": ["asset", "level1", 20086, ["m_Text"]], "target": "生命值上限"}
+{"id": ["asset", "level1", 20113, ["m_Text"]], "target": "清理库存"}
+{"id": ["asset", "level1", 20123, ["m_Text"]], "target": "重置点数"}
+{"id": ["asset", "level1", 20161, ["m_Text"]], "target": "00", "retention": "Two-digit numerical display."}
+{"id": ["asset", "level1", 20168, ["m_Text"]], "target": "请选择一个任务。"}
+{"id": ["asset", "level1", 20172, ["m_Text"]], "target": "可用点数"}
+{"id": ["asset", "level1", 20194, ["m_Text"]], "target": "数值"}
+{"id": ["asset", "level1", 20195, ["m_Text"]], "target": "发色亮度"}
+{"id": ["asset", "level1", 20198, ["m_Text"]], "target": "生命值上限"}
+{"id": ["asset", "level1", 20206, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 20212, ["m_Text"]], "target": "胸部"}
+{"id": ["asset", "level1", 20215, ["m_Text"]], "target": "选择角色"}
+{"id": ["asset", "level1", 20221, ["m_Text"]], "target": "其他"}
+{"id": ["asset", "level1", 20222, ["m_Text"]], "target": "防御"}
+{"id": ["asset", "level1", 20225, ["m_Text"]], "target": "凌晨 12 点"}
+{"id": ["asset", "level1", 20228, ["m_Text"]], "target": "身体"}
+{"id": ["asset", "level1", 20245, ["m_Text"]], "target": "24/24", "retention": "Numerical current and maximum lobby size."}
+{"id": ["asset", "level1", 20253, ["m_Text"]], "target": "饱和度"}
+{"id": ["asset", "level1", 20258, ["m_Text"]], "target": "情境提示"}
+{"id": ["asset", "level1", 20261, ["m_Text"]], "target": "*也可以在设置菜单中更改此项。\n*确认后，不会再次显示此提示。"}
+{"id": ["asset", "level1", 20267, ["m_Text"]], "target": "装备"}
+{"id": ["asset", "level1", 20274, ["m_Text"]], "target": "装备说明"}
+{"id": ["asset", "level1", 20284, ["m_Text"]], "target": "力量"}
+{"id": ["asset", "level1", 20289, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 20300, ["m_Text"]], "target": "攻击强度"}
+{"id": ["asset", "level1", 20302, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}
+{"id": ["asset", "level1", 20304, ["m_Text"]], "target": "初始装备"}
+{"id": ["asset", "level1", 20305, ["m_Text"]], "target": "空栏位"}
+{"id": ["asset", "level1", 20322, ["m_Text"]], "target": "更改外观"}
+{"id": ["asset", "level1", 20331, ["m_Text"]], "target": "初始技能"}
+{"id": ["asset", "level1", 20338, ["m_Text"]], "target": "静音"}
+{"id": ["asset", "level1", 20339, ["m_Text"]], "target": "- 暂无可接任务 -"}
+{"id": ["asset", "level1", 20343, ["m_Text"]], "target": "属性"}
+{"id": ["asset", "level1", 20347, ["m_Text"]], "target": "目标物品："}
+{"id": ["asset", "level1", 20355, ["m_Text"]], "target": "*确认后，不会再次显示此窗口。"}
+{"id": ["asset", "level1", 20362, ["m_Text"]], "target": "按键"}
+{"id": ["asset", "level1", 20380, ["m_Text"]], "target": "使用力量石（x00）"}
+{"id": ["asset", "level1", 20383, ["m_Text"]], "target": "地图实例名称"}
+{"id": ["asset", "level1", 20390, ["m_Text"]], "target": "转换伤害属性：力量"}
+{"id": ["asset", "level1", 20391, ["m_Text"]], "target": "高度"}
+{"id": ["asset", "level1", 20403, ["m_Text"]], "target": "1", "retention": "Numeric preview value."}
+{"id": ["asset", "level1", 20407, ["m_Text"]], "target": "身体色相"}
+{"id": ["asset", "level1", 20415, ["m_Text"]], "target": "XXXX 邀请你加入队伍。"}
+{"id": ["asset", "level1", 20420, ["m_Text"]], "target": "饱和度"}
+{"id": ["asset", "level1", 20421, ["m_Text"]], "target": "+0000", "retention": "Signed numerical display."}
+{"id": ["asset", "level1", 20427, ["m_Text"]], "target": "请输入角色名称以确认。"}
+{"id": ["asset", "level1", 20437, ["m_Text"]], "target": "下一页 >>"}
+{"id": ["asset", "level1", 20443, ["m_Text"]], "target": "技能"}
+{"id": ["asset", "level1", 20457, ["m_Text"]], "target": "物品名称"}
+{"id": ["asset", "level1", 20461, ["m_Text"]], "target": "已在队伍中"}
+{"id": ["asset", "level1", 20464, ["m_Text"]], "target": "手柄操作"}
+{"id": ["asset", "level1", 20466, ["m_Text"]], "target": "确认随机生成全部外观？"}
+{"id": ["asset", "level1", 20478, ["m_Text"]], "target": "加入"}
+{"id": ["asset", "level1", 20485, ["m_Text"]], "target": "比较装备 [F]"}
+{"id": ["asset", "level1", 20488, ["m_Text"]], "target": "K", "retention": "Stock keyboard key label."}
+{"id": ["asset", "level1", 20491, ["m_Text"]], "target": "知道了"}

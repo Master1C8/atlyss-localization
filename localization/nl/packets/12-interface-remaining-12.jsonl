@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 98345, ["m_text"]], "target": "Sally", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "resources.assets", 98363, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 98372, ["m_Text"]], "target": "Uitrusting"}
+{"id": ["asset", "resources.assets", 98399, ["m_Text"]], "target": "Beginvaardigheid"}
+{"id": ["asset", "resources.assets", 98409, ["m_Text"]], "target": "Haarverzadiging"}
+{"id": ["asset", "resources.assets", 98440, ["m_Text"]], "target": "Beginuitrusting"}
+{"id": ["asset", "resources.assets", 98490, ["m_Text"]], "target": "XP tot volgend niv."}
+{"id": ["asset", "resources.assets", 98496, ["m_Text"]], "target": "Laten vallen"}
+{"id": ["asset", "resources.assets", 98504, ["m_Text"]], "target": "Voorwerp pakken"}
+{"id": ["asset", "resources.assets", 98520, ["m_Text"]], "target": "Vernieuwen..."}
+{"id": ["asset", "resources.assets", 98523, ["m_Text"]], "target": "Kleur"}
+{"id": ["asset", "resources.assets", 98530, ["m_Text"]], "target": "Splitsen"}
+{"id": ["asset", "resources.assets", 98531, ["m_Text"]], "target": "Mag. verdediging"}
+{"id": ["asset", "resources.assets", 98532, ["m_Text"]], "target": "Opdrachten"}
+{"id": ["asset", "resources.assets", 98563, ["m_Text"]], "target": "Door vensters bladeren"}
+{"id": ["asset", "resources.assets", 98567, ["m_Text"]], "target": "TOETS"}
+{"id": ["asset", "resources.assets", 98594, ["m_Text"]], "target": "Eigenschappen"}
+{"id": ["asset", "resources.assets", 98598, ["m_Text"]], "target": "Heilige weerstand"}
+{"id": ["asset", "resources.assets", 98625, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 98628, ["m_Text"]], "target": "Teller voor spreuktijd"}
+{"id": ["asset", "resources.assets", 98633, ["m_Text"]], "target": "*Na bevestiging verschijnt dit venster niet meer."}
+{"id": ["asset", "resources.assets", 98649, ["m_text"]], "target": "Naamlabel van voorwerp"}
+{"id": ["asset", "resources.assets", 98678, ["m_Text"]], "target": "Lichaamstint"}
+{"id": ["asset", "resources.assets", 98680, ["m_Text"]], "target": "1", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 98681, ["m_Text"]], "target": "Haarkleur vastzetten"}
+{"id": ["asset", "resources.assets", 98684, ["m_Text"]], "target": "Bijnaam invoeren..."}
+{"id": ["asset", "resources.assets", 98690, ["m_Text"]], "target": "Beschrijving beginvaardigheid"}
+{"id": ["asset", "resources.assets", 98691, ["m_Text"]], "target": "XXXX heeft je uitgenodigd voor een groep."}
+{"id": ["asset", "resources.assets", 98721, ["m_Text"]], "target": "Bediening met gamepad"}
+{"id": ["asset", "resources.assets", 98722, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 98731, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 98740, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 98742, ["m_Text"]], "target": "Opgeven"}
+{"id": ["asset", "resources.assets", 98789, ["m_Text"]], "target": "Naam van kaartinstantie"}
+{"id": ["asset", "resources.assets", 98816, ["m_Text"]], "target": "Tint"}
+{"id": ["asset", "resources.assets", 98830, ["m_text"]], "target": "Naamlabel van voorwerp"}
+{"id": ["asset", "resources.assets", 98858, ["m_Text"]], "target": "Verzadiging"}
+{"id": ["asset", "resources.assets", 98864, ["m_Text"]], "target": "Alles willekeurig instellen?"}
+{"id": ["asset", "resources.assets", 98871, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 98884, ["m_Text"]], "target": "0/48", "retention": "Preserves the stock item count and capacity preview."}
+{"id": ["asset", "resources.assets", 98886, ["m_Text"]], "target": "Naam van kaartlocatie"}
+{"id": ["asset", "resources.assets", 98896, ["m_Text"]], "target": "Pagina ( 1 / 1 )"}
+{"id": ["asset", "resources.assets", 98936, ["m_Text"]], "target": "#Global", "retention": "Global control in the paired chat UI matches the /g channel status."}
+{"id": ["asset", "resources.assets", 98945, ["m_Text"]], "target": "Ziel loslaten"}
+{"id": ["asset", "resources.assets", 98955, ["m_Text"]], "target": "Pakken"}
+{"id": ["asset", "resources.assets", 98970, ["m_Text"]], "target": "Mag. kracht"}
+{"id": ["asset", "resources.assets", 98972, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 98999, ["m_Text"]], "target": "2", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 99016, ["m_Text"]], "target": "Leeg vak"}
+{"id": ["asset", "resources.assets", 99065, ["m_Text"]], "target": "K", "retention": "Preserves the displayed input binding."}
+{"id": ["asset", "resources.assets", 99081, ["m_Text"]], "target": "Teller voor spreuktijd"}
+{"id": ["asset", "resources.assets", 99083, ["m_Text"]], "target": "Je tijd zit er nog niet op, kleintje..."}
+{"id": ["asset", "resources.assets", 99089, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99109, ["m_Text"]], "target": "Type uitrusting"}
+{"id": ["asset", "resources.assets", 99121, ["m_Text"]], "target": "Leeg vak"}
+{"id": ["asset", "resources.assets", 99126, ["m_Text"]], "target": "Logboek wissen"}
+{"id": ["asset", "resources.assets", 99127, ["m_Text"]], "target": "Uitrusting"}
+{"id": ["asset", "resources.assets", 99132, ["m_Text"]], "target": "Mag. verdediging"}
+{"id": ["asset", "resources.assets", 99163, ["m_text"]], "target": "Punten: 2"}
+{"id": ["asset", "resources.assets", 99164, ["m_Text"]], "target": "#Party", "retention": "Party control in the paired chat UI matches the /p channel status."}
+{"id": ["asset", "resources.assets", 99179, ["m_Text"]], "target": "9999 kronen"}
+{"id": ["asset", "resources.assets", 99202, ["m_Text"]], "target": "Beloningen:"}
+{"id": ["asset", "resources.assets", 99203, ["m_Text"]], "target": "Opdrachtvoorwerp:"}
+{"id": ["asset", "resources.assets", 99208, ["m_Text"]], "target": "Statistieken"}
+{"id": ["asset", "resources.assets", 99212, ["m_Text"]], "target": "Laten vallen"}
+{"id": ["asset", "resources.assets", 99224, ["m_Text"]], "target": "Heilige weerstand"}
+{"id": ["asset", "resources.assets", 99232, ["m_Text"]], "target": "Mond"}
+{"id": ["asset", "resources.assets", 99246, ["m_Text"]], "target": "Fys. krit. %"}
+{"id": ["asset", "resources.assets", 99281, ["m_Text"]], "target": "Over online spelen"}
+{"id": ["asset", "resources.assets", 99287, ["m_Text"]], "target": "Foutmelding"}
+{"id": ["asset", "resources.assets", 99297, ["m_Text"]], "target": "Lichaamscontrast"}
+{"id": ["asset", "resources.assets", 99299, ["m_Text"]], "target": "Leeg vak"}
+{"id": ["asset", "resources.assets", 99302, ["m_text"]], "target": "Frankie", "retention": "Preserves the approved character name in the NPC nameplate."}
+{"id": ["asset", "resources.assets", 99306, ["m_Text"]], "target": "ATLYSS - Versie 0.0.0a"}
+{"id": ["asset", "resources.assets", 99324, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99325, ["m_Text"]], "target": "Verdediging"}
+{"id": ["asset", "resources.assets", 99330, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99334, ["m_Text"]], "target": "In groep"}
+{"id": ["asset", "resources.assets", 99386, ["m_Text"]], "target": "+0000", "retention": "Preserves the stock signed and zero-padded stat preview."}
+{"id": ["asset", "resources.assets", 99398, ["m_Text"]], "target": "Pagina ( 0 / 0 )"}
+{"id": ["asset", "resources.assets", 99399, ["m_Text"]], "target": "Uiterlijk wijzigen"}
+{"id": ["asset", "resources.assets", 99415, ["m_Text"]], "target": "Leeg vak"}
+{"id": ["asset", "resources.assets", 99444, ["m_Text"]], "target": "Vitaliteit"}
+{"id": ["asset", "resources.assets", 99453, ["m_Text"]], "target": "Haarhelderheid"}
+{"id": ["asset", "resources.assets", 99456, ["m_Text"]], "target": "Personage verwijderen"}
+{"id": ["asset", "resources.assets", 99462, ["m_text"]], "target": "9999", "retention": "Preserves the stock numeric readout."}
+{"id": ["asset", "resources.assets", 99464, ["m_Text"]], "target": "Beroep"}
+{"id": ["asset", "resources.assets", 99472, ["m_Text"]], "target": "I", "retention": "Preserves the stock roman numeral I preview."}
+{"id": ["asset", "resources.assets", 99489, ["m_Text"]], "target": "Afgeronde opdrachten: 0"}
+{"id": ["asset", "resources.assets", 99491, ["m_Text"]], "target": "Bericht invoeren..."}
+{"id": ["asset", "resources.assets", 99511, ["m_Text"]], "target": "Wachtwoord invoeren..."}
+{"id": ["asset", "resources.assets", 99545, ["m_Text"]], "target": "Naamlabel van entiteit"}
+{"id": ["asset", "resources.assets", 99560, ["m_Text"]], "target": "Borst"}
+{"id": ["asset", "resources.assets", 99596, ["m_Text"]], "target": "Contrast overige delen"}
+{"id": ["asset", "resources.assets", 99610, ["m_Text"]], "target": "120000x", "retention": "Preserves the stock count and multiplier suffix preview."}

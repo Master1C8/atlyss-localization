@@ -1,0 +1,17 @@
+_conditionName|Agility|Поворотливость
+_conditionName|Bolster|Укрепление
+_conditionName|Regeneration|Регенерация
+_conditionName|Wisdom|Мудрость
+_conditionName|Hex|Порча
+_conditionName|Burn|Горение
+_conditionName|Cold|Холод
+_conditionName|Brittle|Хрупкость
+_conditionName|Gash|Кровоточащая рана
+_conditionName|Cross Flash|Вспышка креста
+_conditionGroupTag|Physical|Физический эффект
+_conditionGroupTag|Magic|Магия
+_attributeDescriptor|Increases strength weapon damage + skill power, and max stamina.|Повышает урон оружия и силу умений, зависящих от Силы, а также максимальную выносливость.
+_attributeDescriptor|Increases mind weapon damage + skill power, and max mana.|Повышает урон оружия и силу умений, зависящих от Разума, а также максимальный запас маны.
+_attributeDescriptor|Increases dexterity weapon damage + skill power, and critical strike chance.|Повышает урон оружия и силу умений, зависящих от Ловкости, а также шанс критического удара.
+_attributeDescriptor|Increases Max Health.|Повышает максимальное здоровье.
+_equipConditionDescription|Gain a health regeneration boon when successfully hitting a target with Execute.|Успешное попадание умением «Казнь» даёт благодать, постепенно восстанавливающую здоровье.

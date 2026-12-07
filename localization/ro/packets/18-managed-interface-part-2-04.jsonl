@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Jurnalul de misiuni e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Ai deja misiunea"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Nu poți accepta misiunea cu inventarul plin"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Ai recuperat obiectul necesar misiunii: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Misiune acceptată: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Inventarul de echipament e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Inventarul de consumabile e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Inventarul de obiecte de schimb e plin"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Misiune abandonată: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Nu faci parte dintr-un grup"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Doar liderul grupului poate face asta"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Keeps the quest item name and both required counters in the stock layout."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Ai predat x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" — misiune încheiată!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Distribui misiunea "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" către "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Punctele de abilitate au fost resetate."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Ai deja o clasă."}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"Nu poți avansa la {0}. Nivel necesar: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Nu poți alege o clasă aici"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Ai deja o subclasă"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Clasă necesară: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Clasă necesară - "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Nivel necesar - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Nu poți alege o clasă aici"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Ai primit puncte de abilitate. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Abilitate lansată: "}

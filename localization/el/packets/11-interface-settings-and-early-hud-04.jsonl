@@ -1,0 +1,95 @@
+{"id":["asset","level1",17633,["m_Text"]],"target":"0","retention":"Initial attack value in the stats panel."}
+{"id":["asset","level1",17687,["m_Text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","level1",17710,["m_Text"]],"target":"Κορεσμός βοηθητικού χρώματος"}
+{"id":["asset","level1",17724,["m_Text"]],"target":"12","retention":"Numeric stamina counter on the action slot."}
+{"id":["asset","level1",17788,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",17798,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",17804,["m_Text"]],"target":"Λόμπι ATLYSS"}
+{"id":["asset","level1",17821,["m_Text"]],"target":"99","retention":"Sample number on the skill point notice."}
+{"id":["asset","level1",17833,["m_Text"]],"target":"Φωτεινότητα βοηθητικού χρώματος"}
+{"id":["asset","level1",17891,["m_Text"]],"target":"12","retention":"Numeric mana counter on this action slot."}
+{"id":["asset","level1",17956,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",18019,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","level1",18020,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",18023,["m_Options","m_Options",1,"m_Text"]],"target":"Μακριά"}
+{"id":["asset","level1",18116,["m_Text"]],"target":"22","retention":"Sample level shown on the player panel."}
+{"id":["asset","level1",18132,["m_Text"]],"target":"12","retention":"Numeric mana counter on this second action slot."}
+{"id":["asset","level1",18138,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",18146,["m_Text"]],"target":"0","retention":"Initial magic power value in the stats panel."}
+{"id":["asset","level1",18181,["m_Text"]],"target":"0","retention":"Initial count of unspent skill points."}
+{"id":["asset","level1",18184,["m_Text"]],"target":"12","retention":"Numeric mana counter on this third action slot."}
+{"id":["asset","level1",18224,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","level1",18330,["m_Text"]],"target":"99","retention":"Numeric example of the current player level."}
+{"id":["asset","level1",18340,["m_Text"]],"target":"Κάτω μέρος"}
+{"id":["asset","level1",18385,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",18455,["m_Text"]],"target":"Ουρά"}
+{"id":["asset","level1",18467,["m_Text"]],"target":"0","retention":"Initial count of unspent attribute points."}
+{"id":["asset","level1",18468,["m_Text"]],"target":"Χειρισμός κάμερας"}
+{"id":["asset","level1",18499,["m_Text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","level1",18505,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",18573,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",18651,["m_Text"]],"target":"12","retention":"Numeric stamina readout on this action slot."}
+{"id":["asset","level1",18685,["m_Text"]],"target":"(0)","retention":"Parenthesized shared quest count in the party panel."}
+{"id":["asset","level1",18710,["m_Text"]],"target":"12","retention":"Numeric health readout on this action slot."}
+{"id":["asset","level1",18722,["m_Text"]],"target":"99","retention":"Numeric water resistance readout."}
+{"id":["asset","level1",18757,["m_Text"]],"target":"0","retention":"Initial dexterity value in the stats panel."}
+{"id":["asset","level1",18777,["m_Text"]],"target":"12","retention":"Numeric health readout on the next action slot."}
+{"id":["asset","level1",18793,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",18823,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",18874,["m_Text"]],"target":"12","retention":"Numeric health readout on the third action slot."}
+{"id":["asset","level1",18921,["m_Text"]],"target":"99","retention":"Numeric example of current mana."}
+{"id":["asset","level1",18932,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",18934,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this action slot."}
+{"id":["asset","level1",18999,["m_Text"]],"target":"0","retention":"Initial physical critical hit value."}
+{"id":["asset","level1",19024,["m_Text"]],"target":"0","retention":"Initial defense value in the stats panel."}
+{"id":["asset","level1",19038,["m_Text"]],"target":"99","retention":"Sample number on the attribute point notice."}
+{"id":["asset","level1",19054,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this second action slot."}
+{"id":["asset","level1",19122,["m_Text"]],"target":"99","retention":"Numeric fire resistance readout."}
+{"id":["asset","level1",19131,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this third action slot."}
+{"id":["asset","level1",19220,["m_Text"]],"target":"0","retention":"Initial movement speed value."}
+{"id":["asset","level1",19256,["m_Text"]],"target":"0","retention":"Initial mana gauge count."}
+{"id":["asset","level1",19316,["m_Text"]],"target":"0","retention":"Initial magic defense value."}
+{"id":["asset","level1",19348,["m_Text"]],"target":"0","retention":"Initial maximum mana value."}
+{"id":["asset","level1",19450,["m_Text"]],"target":"0","retention":"Initial maximum stamina value."}
+{"id":["asset","level1",19481,["m_Text"]],"target":"99","retention":"Numeric earth resistance readout."}
+{"id":["asset","level1",19526,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",19567,["m_Text"]],"target":"0","retention":"Initial strength value in the stats panel."}
+{"id":["asset","level1",19611,["m_Text"]],"target":"0","retention":"Initial stamina gauge count."}
+{"id":["asset","level1",19685,["m_Text"]],"target":"(0)","retention":"Parenthesized quest count on this party row."}
+{"id":["asset","level1",19738,["m_Text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","level1",19833,["m_Text"]],"target":"0","retention":"Initial mind value in the stats panel."}
+{"id":["asset","level1",19918,["m_Text"]],"target":"0","retention":"Initial experience value in the stats panel."}
+{"id":["asset","level1",19948,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this fourth action slot."}
+{"id":["asset","level1",20006,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","level1",20043,["m_Text"]],"target":"99","retention":"Numeric example of maximum health."}
+{"id":["asset","level1",20049,["m_Text"]],"target":"II","retention":"Roman numeral displayed in the stock rank UI."}
+{"id":["asset","level1",20197,["m_Text"]],"target":"12","retention":"Numeric stamina count on this second action slot."}
+{"id":["asset","level1",20296,["m_Text"]],"target":"12","retention":"Numeric stamina count on this third action slot."}
+{"id":["asset","level1",20319,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","level1",20328,["m_Text"]],"target":"99","retention":"Numeric example of current health."}
+{"id":["asset","level1",20363,["m_Text"]],"target":"12","retention":"Numeric health count on this fourth action slot."}
+{"id":["asset","level1",20430,["m_Text"]],"target":"12","retention":"Numeric stamina count on this fourth action slot."}
+{"id":["asset","level1",20468,["m_Text"]],"target":"0","retention":"Initial health gauge count."}
+{"id":["asset","level1",20610,["m_Text"]],"target":"99","retention":"Numeric preview of the target's level."}
+{"id":["asset","level1",20617,["m_Text"]],"target":"22","retention":"Numeric level preview on this player panel."}
+{"id":["asset","level1",20694,["m_Text"]],"target":"Επιστροφή"}
+{"id":["asset","level1",20759,["m_Text"]],"target":"12","retention":"Numeric mana count on this fourth action slot."}
+{"id":["asset","level1",20766,["m_Text"]],"target":"Κονσόλα φιλοξενίας"}
+{"id":["asset","level1",20797,["m_Text"]],"target":"99","retention":"Numeric preview of the dungeon key count."}
+{"id":["asset","level1",20915,["m_Text"]],"target":"0","retention":"Initial level count in this panel."}
+{"id":["asset","level1",20949,["m_Text"]],"target":"22","retention":"Numeric level preview in this additional panel."}
+{"id":["asset","level1",20982,["m_Text"]],"target":"0","retention":"Initial evasion stat value."}
+{"id":["asset","level1",20994,["m_Text"]],"target":"99","retention":"Numeric shadow resistance readout."}
+{"id":["asset","level1",21018,["m_Text"]],"target":"12","retention":"Numeric mana count on this fifth action slot."}
+{"id":["asset","level1",21180,["m_Text"]],"target":"II","retention":"Roman numeral shown on the alternate rank indicator."}
+{"id":["asset","resources.assets",89672,["m_Text"]],"target":"Απόκρυψη ειδοποίησης για πόντους δεξιοτήτων"}
+{"id":["asset","resources.assets",89674,["m_Text"]],"target":"22","retention":"Numeric level preview next to the option controls."}
+{"id":["asset","resources.assets",89715,["m_Text"]],"target":"Μακριά"}
+{"id":["asset","resources.assets",89716,["m_Text"]],"target":"Μακριά"}
+{"id":["asset","resources.assets",89742,["m_Text"]],"target":"(0)","retention":"Parenthesized shared quest count on this party row."}
+{"id":["asset","resources.assets",89770,["m_Text"]],"target":"0","retention":"Numeric range value in this skill field."}
+{"id":["asset","resources.assets",89804,["m_Text"]],"target":"Κορεσμός βοηθητικού χρώματος"}
+{"id":["asset","resources.assets",89811,["m_Text"]],"target":"Μενού Tab"}
+{"id":["asset","resources.assets",89812,["m_Text"]],"target":"Μενού Tab"}
+{"id":["asset","resources.assets",89841,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",89842,["m_Text"]],"target":"Ακύρωση"}

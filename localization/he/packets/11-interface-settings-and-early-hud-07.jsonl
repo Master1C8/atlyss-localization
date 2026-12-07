@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",92748,["m_Text"]],"target":"הגדרות קלט"}
+{"id":["asset","resources.assets",92749,["m_Text"]],"target":"הגדרות קלט"}
+{"id":["asset","resources.assets",92774,["m_Text"]],"target":"הגדרות צ׳אט"}
+{"id":["asset","resources.assets",92775,["m_Text"]],"target":"הגדרות צ׳אט"}
+{"id":["asset","resources.assets",92776,["m_Text"]],"target":"משבצת יכולת 2"}
+{"id":["asset","resources.assets",92777,["m_Text"]],"target":"משבצת יכולת 2"}
+{"id":["asset","resources.assets",92809,["m_Text"]],"target":"בהירות"}
+{"id":["asset","resources.assets",92810,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _value_mana(max)."}
+{"id":["asset","resources.assets",92825,["m_Text"]],"target":"החלה"}
+{"id":["asset","resources.assets",92850,["m_Text"]],"target":"חסימה (לחיצה ממושכת)\nבחירה בממשק -"}
+{"id":["asset","resources.assets",92851,["m_Text"]],"target":"חסימה (לחיצה ממושכת)\nבחירה בממשק -"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",0,"m_Text"]],"target":"כבוי"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",1,"m_Text"]],"target":"דגימה מרובה 2x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",2,"m_Text"]],"target":"דגימה מרובה 4x"}
+{"id":["asset","resources.assets",92859,["m_Options","m_Options",3,"m_Text"]],"target":"דגימה מרובה 8x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",0,"m_Text"]],"target":"כבוי"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",1,"m_Text"]],"target":"דגימה מרובה 2x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",2,"m_Text"]],"target":"דגימה מרובה 4x"}
+{"id":["asset","resources.assets",92860,["m_Options","m_Options",3,"m_Text"]],"target":"דגימה מרובה 8x"}
+{"id":["asset","resources.assets",92886,["m_Text"]],"target":"משבצת יכולת 5"}
+{"id":["asset","resources.assets",92887,["m_Text"]],"target":"משבצת יכולת 5"}
+{"id":["asset","resources.assets",92909,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_healthCounter."}
+{"id":["asset","resources.assets",92956,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",92957,["m_Text"]],"target":"0","retention":"Stock numeric display '0' in _text_magicCrit."}
+{"id":["asset","resources.assets",92983,["m_Text"]],"target":"מקש הניתוק (Ctrl + F12) נשאר פעיל במהלך המשחק"}
+{"id":["asset","resources.assets",93025,["m_Text"]],"target":"עוצמת המוזיקה"}
+{"id":["asset","resources.assets",93050,["m_Text"]],"target":"השתקת מוזיקה"}
+{"id":["asset","resources.assets",93074,["m_Text"]],"target":"לחיצה ממושכת למעבר לתנועה הצידה"}
+{"id":["asset","resources.assets",93075,["m_Text"]],"target":"לחיצה ממושכת למעבר לתנועה הצידה"}
+{"id":["asset","resources.assets",93090,["m_Text"]],"target":"(0)","retention":"Stock numeric display '(0)' in _text_partyQuestCounter."}
+{"id":["asset","resources.assets",93099,["m_Text"]],"target":"חזרה"}
+{"id":["asset","resources.assets",93148,["m_Text"]],"target":"חזרה"}
+{"id":["asset","resources.assets",93175,["m_Text"]],"target":"הגדרות ממשק המשחק"}
+{"id":["asset","resources.assets",93185,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_healthCounter."}
+{"id":["asset","resources.assets",93231,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",93332,["m_Text"]],"target":"הסתרת מד השהיה <color=cyan>(PING XXms)</color>"}
+{"id":["asset","resources.assets",93333,["m_Text"]],"target":"הסתרת מד השהיה <color=cyan>(PING XXms)</color>"}
+{"id":["asset","resources.assets",93343,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _value_mana(current)."}
+{"id":["asset","resources.assets",93349,["m_Text"]],"target":"הסתרת המפה הממוזערת"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",0,"m_Text"]],"target":"בחלון"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",1,"m_Text"]],"target":"מסך מלא (ללא מסגרת)"}
+{"id":["asset","resources.assets",93374,["m_Options","m_Options",2,"m_Text"]],"target":"מסך מלא"}
+{"id":["asset","resources.assets",93383,["m_Text"]],"target":"שדה ראייה"}
+{"id":["asset","resources.assets",93433,["m_Text"]],"target":"בהירות פרטים נוספים"}
+{"id":["asset","resources.assets",93556,["m_Text"]],"target":"0","retention":"Stock numeric display '0' in _text_range."}
+{"id":["asset","resources.assets",93563,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_ammoQuantityCounter."}
+{"id":["asset","resources.assets",93618,["m_Text"]],"target":"חזרה"}
+{"id":["asset","resources.assets",93620,["m_Text"]],"target":"משבצת יכולת 1"}
+{"id":["asset","resources.assets",93632,["m_Text"]],"target":"ביטול"}
+{"id":["asset","resources.assets",93646,["m_Text"]],"target":"הפעלת רעידות מסך"}
+{"id":["asset","resources.assets",93652,["m_Text"]],"target":"יעד המשימה:"}
+{"id":["asset","resources.assets",93659,["m_Text"]],"target":"סוג קלט"}
+{"id":["asset","resources.assets",93660,["m_Text"]],"target":"סוג קלט"}
+{"id":["asset","resources.assets",93664,["m_Text"]],"target":"5","retention":"Stock numeric display '5' in _text_cameraVertCounter."}
+{"id":["asset","resources.assets",93665,["m_Text"]],"target":"5","retention":"Stock numeric display '5' in _text_cameraVertCounter."}
+{"id":["asset","resources.assets",93716,["m_Text"]],"target":"בהירות פרטים נוספים"}
+{"id":["asset","resources.assets",93754,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_ammoQuantityCounter."}
+{"id":["asset","resources.assets",93779,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _statPointNoticeCounter."}
+{"id":["asset","resources.assets",93789,["m_Text"]],"target":"0","retention":"Stock numeric display '0' in _text_maxMana."}
+{"id":["asset","resources.assets",93799,["m_Text"]],"target":"חזרה"}
+{"id":["asset","resources.assets",93819,["m_Text"]],"target":"0","retention":"Stock numeric display '0' in _text_magicDef."}
+{"id":["asset","resources.assets",93866,["m_Text"]],"target":"(0)","retention":"Stock numeric display '(0)' in _text_partyQuestCounter."}
+{"id":["asset","resources.assets",93899,["m_Text"]],"target":"תחתון"}
+{"id":["asset","resources.assets",93911,["m_Text"]],"target":"0","retention":"Stock numeric display '0' in _text_maxStamina."}
+{"id":["asset","resources.assets",93912,["m_Text"]],"target":"פעולה\nמשבצת יכולת"}
+{"id":["asset","resources.assets",93913,["m_Text"]],"target":"פעולה\nמשבצת יכולת"}
+{"id":["asset","resources.assets",93959,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _resistanceCounter_nature."}
+{"id":["asset","resources.assets",94001,["m_Text"]],"target":"משבצת יכולת 6"}
+{"id":["asset","resources.assets",94002,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_ammoQuantityCounter."}
+{"id":["asset","resources.assets",94054,["m_Text"]],"target":"תנועה\nהכנסת נשק לנדן (לחיצה)"}
+{"id":["asset","resources.assets",94055,["m_Text"]],"target":"תנועה\nהכנסת נשק לנדן (לחיצה)"}
+{"id":["asset","resources.assets",94087,["m_Text"]],"target":"רוויה של פרטים נוספים"}
+{"id":["asset","resources.assets",94177,["m_Text"]],"target":"עיבוד תמונה לאחר הרינדור"}
+{"id":["asset","resources.assets",94178,["m_Text"]],"target":"עיבוד תמונה לאחר הרינדור"}
+{"id":["asset","resources.assets",94218,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",94219,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",94221,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",94222,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",94289,["m_Text"]],"target":"שם המקצוע"}
+{"id":["asset","resources.assets",94308,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _resistanceCounter_earth."}
+{"id":["asset","resources.assets",94325,["m_Text"]],"target":"בהירות"}
+{"id":["asset","resources.assets",94328,["m_Text"]],"target":"מקש משויך"}
+{"id":["asset","resources.assets",94360,["m_Text"]],"target":"רוויה של פרטים נוספים"}
+{"id":["asset","resources.assets",94395,["m_Text"]],"target":"99","retention":"Stock numeric display '99' in _resistanceCounter_holy."}
+{"id":["asset","resources.assets",94396,["m_Text"]],"target":"12","retention":"Stock numeric display '12' in _actionSlot_manaCounter."}
+{"id":["asset","resources.assets",94440,["m_Text"]],"target":"(0)","retention":"Stock numeric display '(0)' in _text_partyQuestCounter."}
+{"id":["asset","resources.assets",94453,["m_Text"]],"target":"פריסת בקר המשחק"}
+{"id":["asset","resources.assets",94480,["m_Text"]],"target":"רגישות מצלמה"}
+{"id":["asset","resources.assets",94481,["m_Text"]],"target":"רגישות מצלמה"}
+{"id":["asset","resources.assets",94552,["m_Text"]],"target":"בהירות"}
+{"id":["asset","resources.assets",94712,["m_Text"]],"target":"הפעלת אפקט Bitcrush"}
+{"id":["asset","resources.assets",94713,["m_Text"]],"target":"הפעלת אפקט Bitcrush"}
+{"id":["asset","resources.assets",94767,["m_Text"]],"target":"ביטול"}
+{"id":["asset","resources.assets",94773,["m_Text"]],"target":"כיבוי זוהר הכישוף"}
+{"id":["asset","resources.assets",94774,["m_Text"]],"target":"כיבוי זוהר הכישוף"}

@@ -1,0 +1,119 @@
+{"id": ["asset", "resources.assets", 89355, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "อยากซื้อสีย้อมไหม?"}
+{"id": ["asset", "resources.assets", 89355, ["_introductionBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89355, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "อยากซื้อสีย้อมไหม?"}
+{"id": ["asset", "resources.assets", 89355, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "เราเคยเจอกันหรือเปล่า?"}
+{"id": ["asset", "resources.assets", 89355, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "สวัสดีอีกครั้ง มาซื้อสีย้อมหรือ?"}
+{"id": ["asset", "resources.assets", 89355, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "สีย้อมมีให้เลือกตั้งเยอะ มีครบทุกสีเลย!"}
+{"id": ["asset", "resources.assets", 89355, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89355, ["_shopkeepResponses", 0]], "target": "ขอบใจ!"}
+{"id": ["asset", "resources.assets", 89355, ["_shopkeepRejections", 0]], "target": "ไม่รับซื้อ"}
+{"id": ["asset", "resources.assets", 89370, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "ถ้ามีของที่ตามหา สมบัติเหล่านี้ก็จะเป็นของเจ้า..."}
+{"id": ["asset", "resources.assets", 89370, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89371, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "เอาของที่เฝ้าปรารถนามาสิ แล้วทั้งหมดนี้จะเป็นของเจ้า..."}
+{"id": ["asset", "resources.assets", 89371, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89374, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "ช่าาาาย....."}
+{"id": ["asset", "resources.assets", 89374, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89375, ["_dialogBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "ใช่ ๆ ๆ! มีของที่ตามหาแล้วใช่ไหม? เดี๋ยวจะให้ของที่เจ้าต้องการเป็นการตอบแทน"}
+{"id": ["asset", "resources.assets", 89375, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ"}
+{"id": ["asset", "resources.assets", 89413, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "หวัดดี นักเดินทาง! ชื่อ Frankie นะ"}
+{"id": ["asset", "resources.assets", 89413, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "มีของน่าสนใจมาให้ด้วย อยากลองดูไหม?"}
+{"id": ["asset", "resources.assets", 89413, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไว้คราวหน้า..."}
+{"id": ["asset", "resources.assets", 89413, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 1, "_selectionCaption"]], "target": "ไม่อันตรายเหรอ?"}
+{"id": ["asset", "resources.assets", 89413, ["_introductionBranches", 0, "dialogs", 1, "_dialogSelections", 2, "_selectionCaption"]], "target": "ได้สิ จะซื้อ"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "หาอะไรซื้ออยู่หรือ?"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "เฮ้ ไม่ต้องห่วง! จะมีผีหรือไม่มีก็จะขายของอยู่ตรงนี้แหละ!"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "กำลังหาอะไรอยู่ล่ะ?"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "หวัดดี! มีของมาขายนะ"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไว้ก่อน"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "ไม่อันตรายเหรอ?"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "ตกลง จะซื้อ"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "มีม้วนคัมภีร์สกิลขายนะ!"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "ซื้อบันพ็อตตุนไว้สักหน่อยสิ!"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "แล้วเจอกัน!"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "หึ ไม่นึกว่าจะถามแบบนั้น..."}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 2, "dialogs", 1, "_dialogInput"]], "target": "ไม่ต้องห่วง พวกอันเดดไม่น่ากลัวเท่าไรหรอก"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 2, "dialogs", 2, "_dialogInput"]], "target": "แต่ว่า... พวกที่อยู่ในสุสานใต้ดินข้างหน้านี่ดูน่ากลัวอยู่หน่อย ในนั้นมีสมบัติให้ไปฉกมาด้วยนะ..."}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 2, "dialogs", 3, "_dialogInput"]], "target": "ถ้าหาทางเข้าไปโดยไม่โดนฆ่าตายได้ คงทำกำไรได้งามเลยล่ะ"}
+{"id": ["asset", "resources.assets", 89413, ["_dialogBranches", 2, "dialogs", 4, "_dialogInput"]], "target": "ถ้าคิดจะเข้าไปก็ระวังตัวด้วยนะ"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepResponses", 0]], "target": "ขอบใจมากนะ นักเดินทาง!"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepResponses", 1]], "target": "เหรียญสวย วิบวับเลย!"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepResponses", 2]], "target": "เลือกได้ไม่เลวเลยเนอะ?"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepResponses", 3]], "target": "อยู่ข้างนอกนี่ก็ไม่ได้แย่อย่างที่คิดแฮะ"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepRejections", 0]], "target": "คงไม่ได้ล่ะ โทษที!"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepRejections", 1]], "target": "ค้าขายแบบนี้ขอผ่าน"}
+{"id": ["asset", "resources.assets", 89413, ["_shopkeepRejections", 2]], "target": "ไม่ได้ตามหาของแบบนี้"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "หึ นี่ใครกันล่ะ?"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Skrit เห็นแววลูกค้าคนใหม่ใช่ไหมนี่?"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "อา... ใช่ ๆ ๆ Skrit ยินดีต้อนรับนะ..."}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "คิดว่าดวงกำลังดีเหรอ? หรืออะไร ๆ ไม่เป็นใจ?"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Skrit ยินดีรับเหรียญสักหน่อย แลกกับโอกาสได้ของดีไว้ใช้เดินทาง..."}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Skrit เจอเรื่องซวยมาพอแล้ว แต่เงินทำได้ทุกอย่าง ของวิบวับนี่แหละพลิกดวงได้"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "ถ้ามีเหรียญให้ลองเสี่ยง ก็มาคุยกับ Skrit สิ ฮี่ ๆ..."}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไม่เอาล่ะ ไว้เจอกัน"}
+{"id": ["asset", "resources.assets", 89415, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 1, "_selectionCaption"]], "target": "เอาด้วย"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Skrit มีของวิบวับดี ๆ อยู่หลายชิ้น..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Skrit ว่าเจ้าคงรู้สึกว่าดวงกำลังมา..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "ลองพลิกดวงดูสิ..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "หึ พร้อมเสี่ยงโชคหรือยัง?"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ไว้คราวหน้า"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "เสี่ยงโชคเหรอ?"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "ตกลง เอาเลย"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "ฮี่ ๆ... Skrit มีของดี"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "Skrit ชอบที่เจ้าเลือก! จึ๊ก จึ๊ก จึ๊ก..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "ดูซิว่าลูกบอลจะตกตรงไหน..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "มีของวิบวับดี ๆ เยอะแยะ..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "พอแล้ว..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "เอ๋? Skrit คงลืมบอกเจ้าไป"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 1, "_dialogInput"]], "target": "ให้เหรียญ Skrit สักหน่อย เจ้าอาจได้ของดีตอบแทน..."}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 2, "_dialogInput"]], "target": "Skrit ไปเอาของมาจากไหนไม่ใช่เรื่องของเจ้า! เงียบไว้ล่ะ!"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 3, "_dialogInput"]], "target": "จะสุ่มสินค้าของ Skrit ใหม่ก็ได้ ฟรีเลย! แค่จะไม่เห็นว่าได้อะไรจนกว่าจะซื้อ"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 4, "_dialogInput"]], "target": "ยิ่งเจ้าเดินทางจนแข็งแกร่งขึ้น Skrit ก็จะมีของดีขึ้นมาให้ จำไว้ล่ะ"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 4, "_dialogSelections", 0, "_selectionCaption"]], "target": "ตกลง แล้วเจอกัน"}
+{"id": ["asset", "resources.assets", 89415, ["_dialogBranches", 2, "dialogs", 4, "_dialogSelections", 1, "_selectionCaption"]], "target": "จะลองเล่นดู"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepResponses", 0]], "target": "อืม..."}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepResponses", 1]], "target": "ลองเสี่ยงดวงแล้วสินะ?"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepResponses", 2]], "target": "อ้า นี่อะไรล่ะ? ฮี่ ๆ..."}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepResponses", 3]], "target": "Skrit ว่าตกลงตามนี้ได้"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepRejections", 0]], "target": "Skrit ไม่อยากได้ของพวกนี้"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepRejections", 1]], "target": "เอ่อ ไม่เอาล่ะ!"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepRejections", 2]], "target": "นี่ไม่ใช่เหรียญวิบวับนี่!"}
+{"id": ["asset", "resources.assets", 89415, ["_shopkeepRejections", 3]], "target": "เจ้าซื้อจาก Skrit ได้ แต่ Skrit ไม่ซื้อของเจ้า!"}
+{"id": ["asset", "resources.assets", 89420, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "โฮ่ง โฮ่ง! (ไอเทม ไอเทม!!)"}
+{"id": ["asset", "resources.assets", 89420, ["_introductionBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ช่างเถอะ..."}
+{"id": ["asset", "resources.assets", 89420, ["_introductionBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "แฮ่... (แค่นี้เหรอ?)"}
+{"id": ["asset", "resources.assets", 89420, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "โฮ่ง โฮ่ง! (ไอเทม ไอเทม!!)"}
+{"id": ["asset", "resources.assets", 89420, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "อู้ อู้ อู้! (กว่าจะมา! ของอยู่ไหนล่ะ?)"}
+{"id": ["asset", "resources.assets", 89420, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "อู๊ว โฮ่ง!! (มีอะไรมาให้บ้างไหม?)"}
+{"id": ["asset", "resources.assets", 89420, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "แล้วเจอกัน!"}
+{"id": ["asset", "resources.assets", 89420, ["_dialogBranches", 1, "dialogs", 0, "_dialogInput"]], "target": "แฮ่... (แค่นี้เหรอ?)"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "สวัสดี สนใจกระจกบานนี้อยู่หรือ?"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "นี่คือกระจกมายา สิ่งประดิษฐ์ของ Angela มีเพียงคนที่เลือกคุยกับกระจกเท่านั้นที่จะได้ยินเสียงนี้"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "หากนำหินมายามาให้ กระจกจะเปลี่ยนรูปลักษณ์ของคุณได้อย่างถาวร แต่จำไว้ว่าคุณเปลี่ยนร่างเป็นเผ่าอื่นไม่ได้"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 1, "_selectionCaption"]], "target": "หินมายาคืออะไร?"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 2, "_selectionCaption"]], "target": "รูปลักษณ์อุปกรณ์คืออะไร?"}
+{"id": ["asset", "resources.assets", 89423, ["_introductionBranches", 0, "dialogs", 2, "_dialogSelections", 3, "_selectionCaption"]], "target": "ส่องกระจก"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "อา ใช่แล้ว นึกออกแล้วหรือว่าอยากได้รูปลักษณ์แบบไหน?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "ดูเหมือนคุณจะมีแรงบันดาลใจแล้ว..."}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "พร้อมรับรูปลักษณ์ใหม่หรือยัง?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "หินมายาคืออะไร?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "รูปลักษณ์อุปกรณ์คืออะไร?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "ส่องกระจก"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "เริ่มกันเลยไหม?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "นึกภาพไว้อย่างไร?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "อยากได้รูปลักษณ์แบบไหน?"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "เริ่มกันเถอะ"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "ลาก่อน"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 2, "dialogs", 0, "_dialogInput"]], "target": "หินมายาคือแหล่งพลังหลักของกระจก หรือจะพูดให้ตรงก็คือสิ่งที่ใช้ในการให้บริการ"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 2, "dialogs", 1, "_dialogInput"]], "target": "หินมายาไม่ได้เป็นเงินตราโดยตรง แต่จัดเป็นไอเทมแลกเปลี่ยน"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 2, "dialogs", 2, "_dialogInput"]], "target": "หินมายาซื้อได้ในราคาสูง หรือหาได้ในโลกภายนอก"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 2, "dialogs", 3, "_dialogInput"]], "target": "การเปลี่ยนรูปลักษณ์แต่ละครั้งจะใช้หินมายา 1 ก้อน"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 2, "dialogs", 3, "_dialogSelections", 0, "_selectionCaption"]], "target": "เข้าใจแล้ว ว่าแต่..."}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "การเปลี่ยนรูปลักษณ์อุปกรณ์ทำได้เองโดยไม่ต้องใช้บริการของกระจก"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "แต่คุณจะต้องใช้หินมายาในการทำเช่นนั้น"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "เปิดเมนูกระเป๋า แล้วกดปุ่มรูปลักษณ์ที่มุมขวาบนของเมนู Tab เพื่อเปิดช่องรูปลักษณ์"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "แปลงรูปลักษณ์ได้ทุกอย่างยกเว้นอาวุธกับแหวน"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "ช่องอุปกรณ์ที่จะแปลงรูปลักษณ์ต้องมีของสวมใส่อยู่ก่อน จึงจะเปลี่ยนหน้าตาของชิ้นนั้นได้"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "จำไว้ว่าจะใช้ไอเทมที่เลเวลสูงกว่าคุณมาแปลงรูปลักษณ์ไม่ได้"}
+{"id": ["asset", "resources.assets", 89423, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "พอรู้แบบนี้แล้ว คงคิดอะไรออกหลายอย่างเลยใช่ไหม?"}

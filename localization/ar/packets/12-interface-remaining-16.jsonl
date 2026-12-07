@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",103974,["m_text"]],"target":"إينوك"}
+{"id":["asset","resources.assets",103979,["m_Text"]],"target":"درجة اللون"}
+{"id":["asset","resources.assets",104015,["m_Text"]],"target":"999","retention":"Numeric sample for current health."}
+{"id":["asset","resources.assets",104022,["m_Text"]],"target":"إزالة"}
+{"id":["asset","resources.assets",104034,["m_Text"]],"target":"كلمة مرور الردهة العامة"}
+{"id":["asset","resources.assets",104035,["m_Text"]],"target":"اختيار الشخصية"}
+{"id":["asset","resources.assets",104036,["m_Text"]],"target":"النقاط غير المنفقة"}
+{"id":["asset","resources.assets",104049,["m_Text"]],"target":"مفتاح"}
+{"id":["asset","resources.assets",104124,["m_Text"]],"target":"اللون"}
+{"id":["asset","resources.assets",104128,["m_Text"]],"target":"مقاومة النار"}
+{"id":["asset","resources.assets",104130,["m_Text"]],"target":"السمات"}
+{"id":["asset","resources.assets",104153,["m_Text"]],"target":"خانة فارغة"}
+{"id":["asset","resources.assets",104183,["m_Text"]],"target":"*بعد التأكيد لن تظهر هذه النافذة مجددا."}
+{"id":["asset","resources.assets",104191,["m_Text"]],"target":"نوث"}
+{"id":["asset","resources.assets",104195,["m_Text"]],"target":"وصف المهارة"}
+{"id":["asset","resources.assets",104203,["m_text"]],"target":"(بيع الأغراض)"}
+{"id":["asset","resources.assets",104208,["m_Text"]],"target":"سطوع الجسم"}
+{"id":["asset","resources.assets",104211,["m_Text"]],"target":"السمات"}
+{"id":["asset","resources.assets",104216,["m_Text"]],"target":"الإعدادات"}
+{"id":["asset","resources.assets",104258,["m_Text"]],"target":"يرجى اختيار مهمة."}
+{"id":["asset","resources.assets",104267,["m_Text"]],"target":"اسم الخريطة"}
+{"id":["asset","resources.assets",104275,["m_Text"]],"target":"العتاد"}
+{"id":["asset","resources.assets",104288,["m_Text"]],"target":"اسم الموقع على الخريطة"}
+{"id":["asset","resources.assets",104299,["m_Text"]],"target":"قد تختلف تجربة اللعب مع الآخرين عبر الشبكة من ردهة عامة إلى أخرى.\n\nتتيح لك الاستضافة طرد اللاعبين المتصلين أو حظرهم عند الحاجة. لهذا الغرض، المطلوب فتح وحدة تحكّم المضيف من قائمة Escape واختيار أحد اللاعبين المتصلين من القائمة. يوجد زرّ للطرد وآخر للحظر أسفل القائمة. تعرض وحدة تحكّم المضيف معرّف اتصال كل لاعب بجوار اسم شخصيته.\n\nيمكنك أيضا كتم صوت اللاعبين الآخرين. من تبويب اللاعبين [O] (المفتاح الافتراضي) أثناء اللعب، بعد تحديد الاسم في القائمة، يلزم الضغط على زرّ «كتم».\n\nلعبا ممتعا!"}
+{"id":["asset","resources.assets",104300,["m_Text"]],"target":"اختيار المهمة"}
+{"id":["asset","resources.assets",104315,["m_Text"]],"target":"وصف المهارة"}
+{"id":["asset","resources.assets",104344,["m_Text"]],"target":"تشبّع لون الجسم"}
+{"id":["asset","resources.assets",104365,["m_Text"]],"target":"تأكيد اختيار الكل عشوائيا؟"}
+{"id":["asset","resources.assets",104381,["m_Text"]],"target":"اللاعبون"}
+{"id":["asset","resources.assets",104386,["m_Text"]],"target":"الموقع على الخريطة"}
+{"id":["asset","resources.assets",104417,["m_Text"]],"target":"التفاصيل"}
+{"id":["asset","resources.assets",104431,["m_Text"]],"target":"00","retention":"Numeric quantity sample for a quick-item slot."}
+{"id":["asset","resources.assets",104468,["m_Text"]],"target":"إيفرلوست"}
+{"id":["asset","resources.assets",104471,["m_Text"]],"target":"لتأكيد الحذف، أدخل اسم الشخصية."}
+{"id":["asset","resources.assets",104474,["m_Text"]],"target":"اختيار لاعب"}
+{"id":["asset","resources.assets",104475,["m_Text"]],"target":"وصف الغرض"}
+{"id":["asset","resources.assets",104476,["m_Text"]],"target":"لوديا"}
+{"id":["asset","resources.assets",104486,["m_Text"]],"target":"سطوع الجسم"}
+{"id":["asset","resources.assets",104493,["m_Text"]],"target":"القيمة"}
+{"id":["asset","resources.assets",104498,["m_Text"]],"target":"قبول"}
+{"id":["asset","resources.assets",104501,["m_Text"]],"target":"التشبّع"}
+{"id":["asset","resources.assets",104526,["m_Text"]],"target":"P","retention":"Keyboard binding for the statistics window."}
+{"id":["asset","resources.assets",104538,["m_Text"]],"target":"دوالوس"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",0,"m_Text"]],"target":"عامة"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",1,"m_Text"]],"target":"للأصدقاء"}
+{"id":["asset","resources.assets",104545,["m_Options","m_Options",2,"m_Text"]],"target":"خاصة"}
+{"id":["asset","resources.assets",104557,["m_Text"]],"target":"+0000","retention":"Signed numeric sample for physical critical chance."}
+{"id":["asset","resources.assets",104572,["m_Text"]],"target":"الانضمام إلى المجموعة"}
+{"id":["asset","resources.assets",104603,["m_Text"]],"target":"النقاط المتاحة"}
+{"id":["asset","resources.assets",104607,["m_Text"]],"target":"الكمية"}
+{"id":["asset","resources.assets",104626,["m_Text"]],"target":"وسم اختصار المفتاح"}
+{"id":["asset","resources.assets",104646,["m_Text"]],"target":"التفاصيل"}
+{"id":["asset","resources.assets",104654,["m_Text"]],"target":"30","retention":"Numeric sample for the cooldown display."}
+{"id":["asset","resources.assets",104691,["m_Text"]],"target":"اختيار الشخصية"}
+{"id":["asset","resources.assets",104696,["m_Text"]],"target":"عكس الجسم"}
+{"id":["asset","resources.assets",104704,["m_Text"]],"target":"الاسم"}
+{"id":["asset","resources.assets",104713,["m_Text"]],"target":"[ندرة الغرض]"}
+{"id":["asset","resources.assets",104716,["m_Text"]],"target":"اسم الموقع على الخريطة"}
+{"id":["asset","resources.assets",104724,["m_Text"]],"target":"الحدّ الأقصى للصحة"}
+{"id":["asset","resources.assets",104728,["m_text"]],"target":"@الاسم_العام"}
+{"id":["asset","resources.assets",104743,["m_Text"]],"target":"2","retention":"Numeric item quantity."}
+{"id":["asset","resources.assets",104744,["m_Text"]],"target":"تشبّع لون الجسم"}
+{"id":["asset","resources.assets",104768,["m_Text"]],"target":"المهارة الأولية"}
+{"id":["asset","resources.assets",104799,["m_Text"]],"target":"اللون"}
+{"id":["asset","resources.assets",104811,["m_Text"]],"target":"لتأكيد الحذف، أدخل اسم الشخصية."}
+{"id":["asset","resources.assets",104815,["m_Text"]],"target":"تجهيز"}
+{"id":["asset","resources.assets",104819,["m_Text"]],"target":"تنظيف"}
+{"id":["asset","resources.assets",104827,["m_Text"]],"target":"شراء الغرض"}
+{"id":["asset","resources.assets",104860,["m_Text"]],"target":"المهن"}
+{"id":["asset","resources.assets",104871,["m_Text"]],"target":"العتاد الأولي"}
+{"id":["asset","resources.assets",104941,["m_Text"]],"target":"I","retention":"Roman numeral used by the interface."}
+{"id":["asset","resources.assets",104946,["m_Text"]],"target":"القوة"}
+{"id":["asset","resources.assets",104971,["m_Text"]],"target":"00","retention":"Numeric quantity sample for a quick-item slot."}
+{"id":["asset","resources.assets",104977,["m_Text"]],"target":"اسم المهمة"}
+{"id":["asset","resources.assets",104996,["m_Text"]],"target":"يرجى اختيار مهمة."}
+{"id":["asset","resources.assets",104997,["m_Text"]],"target":"غرض المهمة 0/5"}
+{"id":["asset","resources.assets",105020,["m_Text"]],"target":"التفاصيل"}
+{"id":["asset","resources.assets",105027,["m_Text"]],"target":"النقاط المتاحة"}
+{"id":["asset","resources.assets",105029,["m_Text"]],"target":"الفئة المطلوبة"}
+{"id":["asset","resources.assets",105066,["m_text"]],"target":"روكا"}
+{"id":["asset","resources.assets",105102,["m_Text"]],"target":"القيمة"}
+{"id":["asset","resources.assets",105103,["m_Text"]],"target":"سطوع لون الشعر"}
+{"id":["asset","resources.assets",105109,["m_Text"]],"target":"الحدّ الأقصى للصحة"}
+{"id":["asset","resources.assets",105119,["m_Text"]],"target":"التفاصيل"}
+{"id":["asset","resources.assets",105134,["m_Text"]],"target":"+0000","retention":"Signed numeric sample for magical critical chance."}
+{"id":["asset","resources.assets",105139,["m_Text"]],"target":"مفتاح"}
+{"id":["asset","resources.assets",105149,["m_Text"]],"target":"الصدر"}
+{"id":["asset","resources.assets",105158,["m_Text"]],"target":"حفظ اللعبة والخروج؟"}
+{"id":["asset","resources.assets",105163,["m_Text"]],"target":"اختيار خيار"}
+{"id":["asset","resources.assets",105213,["m_Text"]],"target":"الدفاع"}
+{"id":["asset","resources.assets",105220,["m_Text"]],"target":"12 ص"}
+{"id":["asset","resources.assets",105226,["m_Text"]],"target":"الجسم"}
+{"id":["asset","resources.assets",105264,["m_Text"]],"target":"البطن"}
+{"id":["asset","resources.assets",105269,["m_Text"]],"target":"درجة لون الجسم"}
+{"id":["asset","resources.assets",105276,["m_Text"]],"target":"تغيير الهيئة"}

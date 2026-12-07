@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Versi 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Masuki Dungeon (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Masuki Dungeon (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Penyimpanan Barang"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Official name of the Gaia lobby region."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Stock shortcut key for this item slot."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Misi Selesai: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Keluar dari Gim"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Ras"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Sample Dexterity power modifier keeps its sign and width."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Teks Ringkasan"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Kontras Rambut"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Jumlah"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Pesona Sihir Barang"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Kontroler terdeteksi.\nPilih jenis kontrol."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Pisahkan"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Stock currency preview count."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Poin Belum Dipakai"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Terima Misi"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Jurnal Misi: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Nama Panggilan"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Kontras Lainnya"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Sample item quantity."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Rona"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Hapus"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Kata Sandi Lobi Publik"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Deskripsi Keahlian"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Nama Peta"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Nama Lokasi di Peta"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Pengalaman bermain daring di lobi publik bisa berbeda-beda di setiap lobi.\n\nSebagai host, kamu bisa mengeluarkan atau memblokir pemain yang terhubung jika perlu. Buka Konsol Host lewat menu Esc, lalu pilih pemain yang terhubung dari daftar. Tombol untuk mengeluarkan atau memblokir pemain ada di bawah daftar. ID koneksi tampil di samping nama karakter pemain di Konsol Host.\n\nKamu juga bisa membisukan pemain lain. Buka tab Pemain [O] (tombol bawaan) di dalam gim, sorot pemain di daftar, lalu tekan tombol \"Bisukan\".\n\nSelamat bermain!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Pemain"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Stock quick-slot quantity preserves both digits."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Pilih Pemain"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Official name of the Loodia lobby region."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Publik"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Teman"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privat"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Sample critical modifier keeps its sign and width."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Gabung Regu"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Kesehatan Maks."}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Pembersihan"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Atur Ulang Poin"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Stock quick-slot quantity preserves both digits in the paired slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Pilih misi."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Poin Tersedia"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Nilai"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Kecerahan Rambut"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Kesehatan Maks."}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TOMBOL"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Dada"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Pemilihan Karakter"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Lainnya"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Pertahanan"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"Stock clock sample keeps the original 12-hour marker."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Tubuh"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Stock gear count and capacity."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Saturasi"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Petunjuk Tindakan"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Jenis kontrol juga bisa diubah di menu pengaturan.\n*Pesan ini tidak akan muncul lagi setelah dikonfirmasi."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Perlengkapan"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Deskripsi Perlengkapan"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Kekuatan"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TOMBOL"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Daya Serang"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Sample magic defense modifier keeps its sign and width."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Perlengkapan Awal"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Slot Kosong"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Ubah Penampilan"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Keahlian Awal"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Bisukan"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Tidak Ada Misi yang Tersedia -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Atribut"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Barang Tujuan:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Jendela ini tidak akan muncul lagi setelah dikonfirmasi."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TOMBOL"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Gunakan Batu Perkasa (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Nama Instans Peta"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Atribut Penentu Daya Rusak: Kekuatan"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Tinggi"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Initial numeric value in the attribute editor."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Rona Tubuh"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX mengundangmu bergabung dengan regu."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Saturasi"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Sample maximum Stamina modifier keeps its sign and width."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Ketik nama karakter untuk mengonfirmasi."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Berikutnya >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Keahlian"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Nama Barang"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"Dalam Regu"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Kontrol dengan Kontroler"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Acak Semua?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Gabung"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Bandingkan Perlengkapan [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Stock shortcut for the skill point panel."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Mengerti"}

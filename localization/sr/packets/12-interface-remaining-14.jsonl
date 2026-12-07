@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Чаробница за опрему)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Светски портал"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Назив расе"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Чишћење"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Количина"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Купи предмет"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"ТАСТЕР"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Кашњење"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Нијанса"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Изабери играча"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Текстура тела"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Ко је ту"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Страна ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"0 играча у соби"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Stock numeric display default for the action slot cooldown."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Избор задатка"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Ум"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Датотека сачуване игре"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 круна"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Реткост]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Steam име"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Награде:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Нијанса осталог"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Нијанса"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 искуства"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Ширина главе"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Груди"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Stock numeric display default for the currency balance."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Моћ напада"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Количина"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Засићеност"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Маг. крит. %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Тело"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Контраст"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Руке"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Подели"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Чека се дружина"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Примени Камен моћи (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Нијанса осталог"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Унеси поруку сервера..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Stock numeric display default for the action slot cooldown."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Нијанса"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Избегавање"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Пад у борби."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Вечита беспућа"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 играча"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Регија собе"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Тренутно зачаравање: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Дуалос"}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Страна ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Отпорност на природу"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Складиште предмета"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Употреби сузу (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Нераспоређени поени"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Stock numeric display default for the action slot cooldown."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Stock numeric display default for the unspent attribute point tally."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"У јавним собама искуство у игри с другим играчима може да се разликује од собе до собе.\n\nАко угостиш игру, по потреби можеш да избациш повезане играче или им забраниш приступ. У менију који се отвара тастером Esc отвори Конзолу домаћина и изабери повезаног играча са списка. Дугмад за избацивање и забрану приступа налазе се испод списка. У Конзоли домаћина поред имена ликова приказане су ознаке веза.\n\nМожеш и да утишаш друге играче. У игри отвори картицу „Ко је ту“ тастером [O] (подразумевана команда), означи играча на списку и притисни „Утишај“.\n\nЛепо се забави!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Светски портал"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Нијанса осталог"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Особине"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Stock numeric display default for the supplied stone count."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Stock numeric display default for the action slot cooldown."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Нот"}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Примени Камен окретности (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Назив радње"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Самотњак)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Продаја боја)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Обриши лик"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Подаци"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Надимак"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Количина"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Почетна опрема"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Датотека сачуване игре"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Управљање тастатуром и мишем"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 круна"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Контраст осталог"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Награде:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Активна вештина"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Нијанса"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Услов употребе потрошног предмета"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Контраст"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Унеси лозинку..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Текст дијалога"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Кашњење"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Страна ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Засићеност"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Снага"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"0 играча у соби"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Ослободи душу"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Маг. крит. %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Опције"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Придружи се"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Назив расе"}

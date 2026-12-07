@@ -1,0 +1,95 @@
+{"id": ["asset", "level8", 3876, ["m_text"]], "target": "フランキー"}
+{"id": ["asset", "level8", 3877, ["m_text"]], "target": "(染料商)"}
+{"id": ["asset", "level8", 3878, ["m_text"]], "target": "トリップ"}
+{"id": ["asset", "level8", 3879, ["m_text"]], "target": "(商人)"}
+{"id": ["asset", "level8", 3880, ["m_text"]], "target": "ネシュ"}
+{"id": ["asset", "level8", 3881, ["m_text"]], "target": "(礼拝堂の幽霊)"}
+{"id": ["asset", "resources.assets", 62433, ["m_Text"]], "target": "メイガス解放"}
+{"id": ["asset", "resources.assets", 62434, ["m_Text"]], "target": "パラディン解放"}
+{"id": ["asset", "resources.assets", 62435, ["m_Text"]], "target": "ファイター解放"}
+{"id": ["asset", "resources.assets", 62436, ["m_Text"]], "target": "バンディット解放"}
+{"id": ["asset", "resources.assets", 62437, ["m_Text"]], "target": "ミスティック解放"}
+{"id": ["asset", "resources.assets", 62438, ["m_Text"]], "target": "ビショップ解放"}
+{"id": ["asset", "resources.assets", 62439, ["m_Text"]], "target": "スキル習得"}
+{"id": ["asset", "resources.assets", 89658, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 89662, ["m_Text"]], "target": "流転の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 89681, ["m_Text"]], "target": "III", "retention": "Roman numeral in this rank marker image."}
+{"id": ["asset", "resources.assets", 89688, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this action-slot cooldown."}
+{"id": ["asset", "resources.assets", 89700, ["m_Text"]], "target": "@Nickname を入力…"}
+{"id": ["asset", "resources.assets", 89713, ["m_Text"]], "target": "腕"}
+{"id": ["asset", "resources.assets", 89727, ["m_Text"]], "target": "VII", "retention": "Roman numeral in this separate rank marker image."}
+{"id": ["asset", "resources.assets", 89740, ["m_Text"]], "target": "マルチプレイ"}
+{"id": ["asset", "resources.assets", 89832, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 89863, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 89950, ["m_Text"]], "target": "I", "retention": "Roman numeral in this selector label."}
+{"id": ["asset", "resources.assets", 89953, ["m_text"]], "target": "(大商人)"}
+{"id": ["asset", "resources.assets", 89993, ["m_text"]], "target": "テシュ"}
+{"id": ["asset", "resources.assets", 89994, ["m_Text"]], "target": "2", "retention": "Numeric default for this item quantity."}
+{"id": ["asset", "resources.assets", 90013, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this separate action-slot cooldown."}
+{"id": ["asset", "resources.assets", 90054, ["m_Text"]], "target": "アイテムを売る"}
+{"id": ["asset", "resources.assets", 90057, ["m_Text"]], "target": "アイテム名"}
+{"id": ["asset", "resources.assets", 90060, ["m_Text"]], "target": "外す"}
+{"id": ["asset", "resources.assets", 90068, ["m_Text"]], "target": "マルチプレイ"}
+{"id": ["asset", "resources.assets", 90074, ["m_Text"]], "target": "ロビー名"}
+{"id": ["asset", "resources.assets", 90075, ["m_Text"]], "target": "VIII", "retention": "Roman numeral in the eighth rank marker image."}
+{"id": ["asset", "resources.assets", 90085, ["m_Text"]], "target": "幅"}
+{"id": ["asset", "resources.assets", 90113, ["m_Text"]], "target": "声の高さ"}
+{"id": ["asset", "resources.assets", 90164, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 90170, ["m_Text"]], "target": "ガイア"}
+{"id": ["asset", "resources.assets", 90208, ["m_Text"]], "target": "x00 交換アイテム"}
+{"id": ["asset", "resources.assets", 90215, ["m_Text"]], "target": "高さ"}
+{"id": ["asset", "resources.assets", 90264, ["m_Text"]], "target": "売却額"}
+{"id": ["asset", "resources.assets", 90288, ["m_Text"]], "target": "売却"}
+{"id": ["asset", "resources.assets", 90303, ["m_Text"]], "target": "体の模様"}
+{"id": ["asset", "resources.assets", 90329, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 90362, ["m_Text"]], "target": "配信モード（チャットを無効化）"}
+{"id": ["asset", "resources.assets", 90364, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 90424, ["m_Text"]], "target": "スキル"}
+{"id": ["asset", "resources.assets", 90440, ["m_Text"]], "target": "ATLYSS - バージョン 0.0.0a"}
+{"id": ["asset", "resources.assets", 90450, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 90472, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 90494, ["m_Text"]], "target": "腕"}
+{"id": ["asset", "resources.assets", 90552, ["m_Text"]], "target": "アイテム"}
+{"id": ["asset", "resources.assets", 90584, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for earth resistance."}
+{"id": ["asset", "resources.assets", 90600, ["m_Text"]], "target": "品ぞろえを更新"}
+{"id": ["asset", "resources.assets", 90611, ["m_text"]], "target": "キャラクタースロット"}
+{"id": ["asset", "resources.assets", 90612, ["m_Text"]], "target": "胸"}
+{"id": ["asset", "resources.assets", 90617, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 90623, ["m_Text"]], "target": "名前を入力…"}
+{"id": ["asset", "resources.assets", 90627, ["m_Text"]], "target": "2.5", "retention": "Numeric sample in this additional action-slot cooldown."}
+{"id": ["asset", "resources.assets", 90629, ["m_Text"]], "target": "体の模様"}
+{"id": ["asset", "resources.assets", 90632, ["m_Text"]], "target": "Steam名"}
+{"id": ["asset", "resources.assets", 90646, ["m_Text"]], "target": "彩度"}
+{"id": ["asset", "resources.assets", 90675, ["m_Text"]], "target": "魔法クリティカル率"}
+{"id": ["asset", "resources.assets", 90706, ["m_Text"]], "target": "種族名"}
+{"id": ["asset", "resources.assets", 90730, ["m_text"]], "target": "プレイヤー名"}
+{"id": ["asset", "resources.assets", 90738, ["m_Text"]], "target": "その他の部位の色相"}
+{"id": ["asset", "resources.assets", 90755, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 90767, ["m_Text"]], "target": "魔法威力"}
+{"id": ["asset", "resources.assets", 90795, ["m_Text"]], "target": "おなか"}
+{"id": ["asset", "resources.assets", 90797, ["m_Text"]], "target": "コントラスト"}
+{"id": ["asset", "resources.assets", 90820, ["m_text"]], "target": "アンジェラ・フラックス"}
+{"id": ["asset", "resources.assets", 90828, ["m_Text"]], "target": "2", "retention": "Numeric default for this separate item quantity."}
+{"id": ["asset", "resources.assets", 90831, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 90832, ["m_Text"]], "target": "00", "retention": "Numeric quantity default for this quick item slot."}
+{"id": ["asset", "resources.assets", 90872, ["m_Text"]], "target": "III", "retention": "Roman numeral in the repeated third rank marker image."}
+{"id": ["asset", "resources.assets", 90875, ["m_Text"]], "target": "ホスト"}
+{"id": ["asset", "resources.assets", 90888, ["m_Text"]], "target": "最大マナ"}
+{"id": ["asset", "resources.assets", 90904, ["m_Text"]], "target": "キャラクターを選択"}
+{"id": ["asset", "resources.assets", 90907, ["m_Text"]], "target": "口"}
+{"id": ["asset", "resources.assets", 90923, ["m_Text"]], "target": "デュアロス"}
+{"id": ["asset", "resources.assets", 90942, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "resources.assets", 90948, ["m_Text"]], "target": "次回から表示しない"}
+{"id": ["asset", "resources.assets", 90966, ["m_Text"]], "target": "2", "retention": "Numeric default for this additional item quantity."}
+{"id": ["asset", "resources.assets", 90979, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 90982, ["m_Text"]], "target": "防御力"}
+{"id": ["asset", "resources.assets", 90993, ["m_Text"]], "target": "VII", "retention": "Roman numeral in the repeated seventh rank marker image."}
+{"id": ["asset", "resources.assets", 90994, ["m_Text"]], "target": "ゲームを終了"}
+{"id": ["asset", "resources.assets", 90999, ["m_Text"]], "target": "魔法防御力"}
+{"id": ["asset", "resources.assets", 91011, ["m_Text"]], "target": "データ名"}
+{"id": ["asset", "resources.assets", 91014, ["m_Text"]], "target": "流転の石を使う (x00)"}
+{"id": ["asset", "resources.assets", 91026, ["m_Text"]], "target": "能力値"}
+{"id": ["asset", "resources.assets", 91038, ["m_Text"]], "target": "生命力"}
+{"id": ["asset", "resources.assets", 91077, ["m_Text"]], "target": "物理クリティカル率"}
+{"id": ["asset", "resources.assets", 91112, ["m_Text"]], "target": "コンソールを閉じる"}
+{"id": ["asset", "resources.assets", 91143, ["m_Text"]], "target": "[アイテムのレア度]"}

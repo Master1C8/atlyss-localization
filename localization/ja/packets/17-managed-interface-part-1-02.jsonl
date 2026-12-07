@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"装備 (タブ{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"消費アイテム (タブ{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"交換アイテム (タブ{0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"消費アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"交換アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (クラスの書)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (スキルの巻物)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (完了)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (進行中)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"クエスト未達成"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"クエストを完了"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"クエストを選択"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"クエスト未解放"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"クエスト未達成"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"クエストログに空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"クエストを受注"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"クエスト未解放"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"経験値 {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"最大"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"消費アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"交換アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"売却済み"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"アイテムを購入"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"数量を指定して購入"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"この商人はアイテムを買い取りません。"}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"この商人はアイテムを買い取りません。"}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"値がつきません"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"この商人はこのアイテムを買い取りません。"}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"不足： "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"Placeholder in the vendor display."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"消費アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"交換アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"売却済み"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"装備外見： "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"外見を転写できません"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"Initial stack quantity shown in the item dialog."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"放棄したクエスト： "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"装備外見"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"アイテムを捨てる"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"アイテムを分ける"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"数量を指定して売却"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"アイテムを売却"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"スロットのアイテムを付呪"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"保管庫に入れる"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"アイテムを捨てる"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"武器をロック"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"表示／非表示"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"装備外見を外す"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"装備を外す"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"アイテムを並べ替え"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"消費アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"交換アイテム"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"装備"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"装備外見"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"能力値"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"購入資金が足りません"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"保存して終了"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - バージョン "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"キャラクターファイルを保存しました…"}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"キャラクターファイルを保存しました…"}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"クエストログ ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"完了したクエスト：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"完了したクエスト：0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (Lv.{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"クエストが未解放です。"}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} 経験値"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"Display joins the existing quantity and label with a space."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"Empty reward display indicator."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(Lv.{1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(Lv.{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(クラスの書)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(スキルの巻物)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"空きスロット"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"ページ ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"ページ ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"共通スキルブック"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" のスキルブック"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" のスキルブック"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"共通スキル"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" のスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" のスキル"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>基本値：</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (最大体力)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (最大マナ)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (最大スタミナ)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (攻撃威力)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (器用威力)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (魔法威力)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (防御力)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (魔法防御)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (クリティカル率)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (魔法クリティカル率)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (回避率)"}

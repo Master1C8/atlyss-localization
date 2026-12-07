@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Membuka dan memperkuat serangan bermuatan dan serangan lompat dengan senjata berbasis Ketangkasan.</color>\n\nUntuk melakukan serangan bermuatan, $CHARGEATKINPUT.\n\nSenjata berbasis Ketangkasan juga mendapat bonus daya rusak sebesar <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Membuka serangan bermuatan dengan senjata berbasis Pikiran.</color>\n\nUntuk melakukan serangan bermuatan, $CHARGEATKINPUT.\n\nSenjata berbasis Pikiran juga mendapat bonus daya rusak sebesar <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Membuka dan memperkuat serangan bermuatan dan serangan lompat dengan senjata berbasis Kekuatan.</color>\n\nUntuk melakukan serangan bermuatan, $CHARGEATKINPUT.\n\nSenjata berbasis Kekuatan juga mendapat bonus daya rusak sebesar <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Menghantam musuh dalam jarak dekat di depan pengguna hingga empat kali, masing-masing dengan daya rusak $DMG. Tak bisa dihindari."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Memprovokasi musuh di sekitar, menaikkan Ancaman terhadap mereka hingga maksimum dan menurunkan Pertahanan mereka."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Menembakkan proyektil menyebar dan memberikan daya rusak \n$DMG sebanyak dua kali."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Menembakkan proyektil terfokus yang menembus musuh dan memberikan daya rusak $DMG. Tak bisa dihindari."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Melontarkan tiga proyektil api sekaligus yang memberikan daya rusak api sebesar $DMG. Dua proyektil pertama melesat ke depan, sedangkan yang ketiga mengitari pengguna."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Melontarkan beberapa jarum es dengan daya rusak air sebesar $DMG per jarum. Memberikan efek sihir yang memperlambat musuh."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Membentuk deretan sembilan pilar dari tanah, masing-masing dengan daya rusak tanah sebesar $DMG. Hantamannya bisa membuat musuh berdarah."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Memunculkan tiga pilar air beku di depan pengguna, masing-masing dengan daya rusak air sebesar $DMG."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Melepaskan rajah sihir angin ke depan yang mementalkan musuh jauh saat mengenai mereka. Memberikan daya rusak alam sebesar $DMG."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Memanggil bongkahan batu raksasa dan membantingnya ke tanah hingga mementalkan musuh. Memberikan daya rusak tanah sebesar $DMG."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Langsung memulihkan Kesehatan pengguna dan rekan di sekitar sebesar $DMG."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Memulihkan <color=yellow>50</color> Mana pengguna dengan mengorbankan Kesehatan."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Langsung memulihkan seluruh Stamina pengguna dengan mengorbankan Mana."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Mencegah efek terpental kuat dari serangan yang levelnya lebih rendah, setara, atau paling banyak dua level di atas Petarung. <color=yellow>Tidak berlaku untuk jebakan dan bahaya lingkungan.</color>\n\nMengurangi biaya Stamina saat menahan serangan sebesar <color=yellow>50%</color>.\n\nSaat berhasil menahan serangan, ada peluang <color=yellow>45%</color> untuk tidak memakai Stamina."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Petarung melesat dan menghantam musuh di dekatnya. Tiap musuh menerima daya rusak $DMG. \n\nTahan $DASHINPUT untuk mengisi daya, lalu lepas saat daya penuh. <color=yellow>Daya tidak bisa diisi saat menahan serangan, menyerang, atau menggunakan keahlian lain.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Jika berhasil menangkis serangan jarak dekat, Petarung memantulkan daya rusaknya ke penyerang.\n\nMemperpanjang waktu untuk menangkis dan waktu musuh terhuyung akibat tangkisan sebesar <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Menyerang musuh di sekitar dengan daya rusak $DMG, lalu membuat mereka berdarah."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Petarung melempar senjatanya seperti bumerang dengan daya rusak berkelanjutan sebesar $DMG selama mengenai musuh."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Menghantam musuh di dekat pengguna dengan daya rusak $DMG. Musuh nonelite dengan Kesehatan <color=yellow>30% atau kurang</color> langsung tewas. \n\nPetarung juga memulihkan Kesehatan sebesar <color=yellow>15%</color> dari daya rusak yang diberikan."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Membuat Petarung dan rekan di sekitarnya mengamuk, <color=lime>menaikkan semua atribut daya serang untuk sementara.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Menghantam musuh di dekat pengguna dengan daya rusak $DMG dan membuat mereka tertegun."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Menghantam tanah dan memancarkan gelombang kejut dengan daya rusak $DMG."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Mengentakkan kaki ke tanah, menyerang musuh di sekitar dengan daya rusak $DMG."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Menganugerahi Paladin ketenangan dan irama batin, sehingga Daya Sihir dan Pertahanan Sihir naik sebesar <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Membuat sumur suci di bawah Paladin yang secara berkala memberikan daya rusak kepada musuh di sekitar dan memulihkan Kesehatan pengguna serta rekan di sekitar sebesar $DMG. Membangkitkan Ancaman tinggi."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Memberi Paladin meterai suci. Serangan jarak dekat berikutnya memberikan daya rusak tambahan sebesar $DMG kepada musuh di sekitarnya."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Membuka kemampuan berpindah seketika dari satu titik ke titik lain. Tekan $DASHINPUT dua kali untuk berpindah."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Menaikkan laju pemulihan Mana sebesar <color=yellow>36%</color> dan Mana Maks. sebesar <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Memunculkan ledakan sihir dengan daya rusak $DMG kepada musuh yang terkena."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Melontarkan proyektil sihir yang meledak saat mengenai sasaran. Ledakannya bisa menghantam hingga empat kali dengan daya rusak besar sebesar $DMG per hantaman."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Memunculkan cakar sihir jarak dekat yang mencabik musuh dua kali dengan daya rusak $DMG per cabikan."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Melontarkan tombak sihir jarak dekat yang menembus musuh dengan daya rusak $DMG. Membuat musuh di dekat pengguna tidak bisa bergerak."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Memberikan anugerah mistik kepada pengguna dan rekan di sekitar."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Memancarkan cincin energi sihir di sekeliling pengguna. Musuh yang terkena terpental dan menerima daya rusak $DMG."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Membentuk perisai sihir di sekeliling pengguna untuk menyerap daya rusak."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Memulihkan Kesehatan pengguna dan rekan di sekitar sebesar $DMG."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Memunculkan awan sihir bayangan yang meletus dengan daya rusak bayangan sebesar $DMG. Musuh yang terkena menjadi buta sehingga akurasinya turun."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Membuat musuh nonelite di sekitar ketakutan dan berlarian tanpa arah untuk sesaat."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Mempercepat penggunaan dan pengisian ulang keahlian pengguna dan rekan di sekitar."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Memanggil badai pecahan es dari langit selama beberapa saat. Musuh di area tersebut membeku dan menerima daya rusak air sebesar $DMG."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Menyemburkan sihir api dalam kerucut lebar dengan daya rusak api sebesar $DMG, lalu membakar musuh yang terkena di area tersebut."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Memunculkan rajah yang menciptakan pusaran sihir bayangan. Musuh di area tersebut bisa terkena hingga tiga kali dengan daya rusak bayangan sebesar $DMG per hantaman."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Memanggil pendamping penyerang yang mengikuti Magus dan menyerang musuh yang diserang Magus dengan daya rusak sihir dalam rentang $DMG. <color=yellow>\n\nSelama pendamping berada di lapangan, Mana Maks. pengguna berkurang sebesar biaya Mana keahlian ini.</color> Gunakan keahlian ini lagi untuk melepas pendamping."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Memberkati pengguna dan rekan di sekitar, menaikkan bonus perolehan XP sebesar 5%, serta menaikkan Ketahanan Suci dan bonus pemulihan Kesehatan."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Melingkupi pengguna dan rekan di sekitar dengan pelindung cahaya yang menghantam balik musuh yang menyerang mereka."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Memancarkan sinar suci yang memulihkan Kesehatan rekan yang dilaluinya dan terus menyerang musuh dengan daya rusak suci sebesar $DMG per hantaman."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Menghapus efek negatif pada pengguna dan rekan di sekitar."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Memasang bom suci berwaktu pada musuh di sekitar. Bom memberikan daya rusak suci sebesar $DMG dan mengurangi Ketahanan Suci mereka."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Memunculkan rajah suci yang memulihkan Kesehatan pengguna dan rekan di sekitar sebesar $DMG, lalu terus memulihkan Kesehatan mereka secara berkala."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Membangkitkan semua rekan yang tewas dalam jangkauan luas dengan Kesehatan penuh."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Melindungi pengguna dan rekan di sekitar dengan menaikkan Ketahanan Bayangan dan Pertahanan Sihir."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Membuka kemampuan untuk <color=yellow>melompat tiga kali, melesat sambil melompat, dan memantul.</color>\n\nTekan $DASHINPUT dua kali untuk melesat sambil melompat dan tahan untuk memantul."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Memberikan bonus Penghindaran sebesar <color=yellow>15%</color>, sekaligus menaikkan laju gerak awal dan laju melesat."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Memasang jebakan peledak yang terpicu saat musuh mendekat dan memberikan daya rusak sebesar $DMG."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Memasang jebakan yang mengelilingi pengguna dan memberikan daya rusak berkelanjutan sebesar $DMG pada musuh di dalam area tersebut."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Memberikan anugerah yang meningkatkan tenaga dan ketangkasan pengguna serta rekan di sekitar."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Menyerang musuh di sekitar dengan daya rusak $DMG dan meracuni mereka."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Memunculkan kabut yang membuat pengguna tak terlihat dan memulihkan Kesehatannya sejenak selama efek itu berlangsung."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Menyerang musuh di dekat pengguna dengan daya rusak $DMG. Musuh yang terkena dirampok, tertegun, dan menjatuhkan uang. Musuh yang sudah pernah dirampok tidak akan menjatuhkan uang lagi."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Menembakkan proyektil berlapis bisa dengan daya rusak $DMG dan meracuni musuh."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Menembakkan proyektil ke udara hingga serpihannya menghujani area di bawahnya. \n\nMemberikan daya rusak berkelanjutan sebesar $DMG pada musuh di area itu."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Memberikan Anugerah Mantra Bebas. Mantra berikutnya langsung aktif tanpa biaya Mana, Kesehatan, atau Stamina. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Memberikan efek yang menjamin peluang Serangan Kritis 100% pada serangan berikutnya."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Memberikan efek yang menaikkan laju gerak sekaligus Penghindaran."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Membawamu kembali ke Suaka dan membuka portal untuk kembali ke tempat kamu menggunakan keahlian ini. <color=lime>Hanya bisa digunakan di luar Suaka.</color>\n\nUntuk pulang, tekan $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Memberikan efek yang memulihkan Kesehatan secara berkala."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Membangkitkan rekan yang gugur."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Melempar batu dengan daya rusak $DMG dan membangkitkan Ancaman tinggi."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Menembakkan proyektil pengisap yang memunculkan lintah gaib pada musuh yang terkena. Serangan lintah memulihkan Kesehatan pengguna."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Memberikan anugerah yang membuat pengguna kebal terhadap efek terpental dan otomatis menangkis serangan yang datang."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Kelincahan"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Menaikkan Penghindaran sebesar $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Penguatan"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Menaikkan Pertahanan sebesar $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regenerasi"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Memulihkan Kesehatan sebesar $BASEPOWER $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Kebijaksanaan"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Menaikkan Pertahanan Sihir sebesar $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Guna-guna"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Menurunkan semua atribut daya serang sebesar $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Terbakar"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH daya rusak api $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Dingin"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Mengurangi laju gerak sebesar $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Rapuh"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Menurunkan Pertahanan sebesar $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Luka Sayat"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER daya rusak pendarahan $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Racun"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH daya rusak alam $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Fisik"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Sihir"}

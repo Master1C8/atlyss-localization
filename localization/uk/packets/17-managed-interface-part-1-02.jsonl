@@ -1,0 +1,105 @@
+{"id":["managed","Assembly-CSharp.dll",100665509,216],"target":"Спорядження (вкладка {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,322],"target":"Витратні предмети (вкладка {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665509,428],"target":"Товари (вкладка {0})"}
+{"id":["managed","Assembly-CSharp.dll",100665515,63],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665515,80],"target":"Витратні предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665515,97],"target":"Товари"}
+{"id":["managed","Assembly-CSharp.dll",100665522,93],"target":"<color=cyan>{0}</color> <color=red>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,307],"target":"<color=#e8f48c>{0}</color> <color=#e3dac9>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,360],"target":"<color=#e8f48c>{0}</color> <color=#dcdcdc>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,413],"target":"<color=#e8f48c>{0}</color> <color=yellow>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,465],"target":"<color=#e8f48c>{0}</color> <color=orange>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,520],"target":"<color=#e8f48c>{0}</color> <color=red>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,607],"target":"<color=cyan>{0} (рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,673],"target":" (книга класу)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,712],"target":" (сувій уміння)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665522,866],"target":" (виконано)"}
+{"id":["managed","Assembly-CSharp.dll",100665522,921],"target":"</color> (у процесі)"}
+{"id":["managed","Assembly-CSharp.dll",100665530,201],"target":"Завдання не виконано"}
+{"id":["managed","Assembly-CSharp.dll",100665530,247],"target":"Завершити завдання"}
+{"id":["managed","Assembly-CSharp.dll",100665530,314],"target":"Вибери завдання"}
+{"id":["managed","Assembly-CSharp.dll",100665534,46],"target":"Завдання недоступне"}
+{"id":["managed","Assembly-CSharp.dll",100665534,211],"target":"Завдання не виконано"}
+{"id":["managed","Assembly-CSharp.dll",100665534,267],"target":"Журнал завдань заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100665535,186],"target":"Прийняти завдання"}
+{"id":["managed","Assembly-CSharp.dll",100665535,215],"target":"Завдання недоступне"}
+{"id":["managed","Assembly-CSharp.dll",100665537,119],"target":"Досвід {0} / {1} ({2}%)"}
+{"id":["managed","Assembly-CSharp.dll",100665537,262],"target":"МАКС"}
+{"id":["managed","Assembly-CSharp.dll",100665555,111],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665555,219],"target":"Витратні предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665555,327],"target":"Товари"}
+{"id":["managed","Assembly-CSharp.dll",100665555,435],"target":"Продані предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665568,601],"target":"Купити предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665568,662],"target":"Купити кілька"}
+{"id":["managed","Assembly-CSharp.dll",100665571,96],"target":"Тут не купують предметів."}
+{"id":["managed","Assembly-CSharp.dll",100665571,107],"target":"Тут не купують предметів."}
+{"id":["managed","Assembly-CSharp.dll",100665571,150],"target":"Нічого не варте"}
+{"id":["managed","Assembly-CSharp.dll",100665571,161],"target":"Тут цей предмет не купують."}
+{"id":["managed","Assembly-CSharp.dll",100665575,156],"target":"Бракує: "}
+{"id":["managed","Assembly-CSharp.dll",100665578,594],"target":"-","retention":"The stock dash marks an empty trade value."}
+{"id":["managed","Assembly-CSharp.dll",100665583,64],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665583,81],"target":"Витратні предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665583,98],"target":"Товари"}
+{"id":["managed","Assembly-CSharp.dll",100665583,115],"target":"Продані предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665671,445],"target":"Ілюзія: "}
+{"id":["managed","Assembly-CSharp.dll",100665695,23],"target":"Вигляд не можна змінити"}
+{"id":["managed","Assembly-CSharp.dll",100665699,178],"target":"1","retention":"The stock initial quantity is the locale-independent digit 1."}
+{"id":["managed","Assembly-CSharp.dll",100665708,180],"target":"Покинуто завдання: "}
+{"id":["managed","Assembly-CSharp.dll",100665712,1703],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665712,1731],"target":"Вигляд спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1821],"target":"Викинути предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1925],"target":"Поділити стос"}
+{"id":["managed","Assembly-CSharp.dll",100665715,1999],"target":"Продати кілька"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2339],"target":"Продати предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2357],"target":"Помістити в комірку зачарування"}
+{"id":["managed","Assembly-CSharp.dll",100665715,2375],"target":"Покласти до сховища"}
+{"id":["managed","Assembly-CSharp.dll",100665715,3448],"target":"Викинути предмет"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4008],"target":"Зафіксувати зброю"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4051],"target":"Показати / приховати"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4261],"target":"Зняти з вигляду"}
+{"id":["managed","Assembly-CSharp.dll",100665715,4365],"target":"Зняти спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665733,44],"target":"Упорядкувати предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665733,98],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665733,115],"target":"Витратні предмети"}
+{"id":["managed","Assembly-CSharp.dll",100665733,132],"target":"Товари"}
+{"id":["managed","Assembly-CSharp.dll",100665734,28],"target":"Спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665734,45],"target":"Вигляд спорядження"}
+{"id":["managed","Assembly-CSharp.dll",100665734,62],"target":"Характеристики"}
+{"id":["managed","Assembly-CSharp.dll",100665743,300],"target":"Задорого"}
+{"id":["managed","Assembly-CSharp.dll",100665768,194],"target":"Зберегти й вийти"}
+{"id":["managed","Assembly-CSharp.dll",100665768,210],"target":"ATLYSS - вер. "}
+{"id":["managed","Assembly-CSharp.dll",100665781,73],"target":"Файл персонажа збережено..."}
+{"id":["managed","Assembly-CSharp.dll",100665787,82],"target":"Файл персонажа збережено..."}
+{"id":["managed","Assembly-CSharp.dll",100665796,415],"target":"Журнал завдань ({0} / {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665797,51],"target":"Завдань виконано: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665797,80],"target":"Завдань виконано: 0"}
+{"id":["managed","Assembly-CSharp.dll",100665800,38],"target":"{0} (рів. {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665800,106],"target":"Завдання недоступне."}
+{"id":["managed","Assembly-CSharp.dll",100665800,521],"target":"{0} досвіду"}
+{"id":["managed","Assembly-CSharp.dll",100665800,575],"target":"{0} {1}","retention":"The format separates two already supplied reward values."}
+{"id":["managed","Assembly-CSharp.dll",100665803,6],"target":"-","retention":"The stock dash marks an unavailable entry."}
+{"id":["managed","Assembly-CSharp.dll",100665809,289],"target":"{0}\n(рів. {1})"}
+{"id":["managed","Assembly-CSharp.dll",100665809,371],"target":"<color=cyan>{0}</color>\n<color=cyan>(рів. {1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,437],"target":"</color>\n<color=#f7e98e>(книга класу)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,476],"target":"</color>\n<color=#f7e98e>(сувій уміння)</color>"}
+{"id":["managed","Assembly-CSharp.dll",100665809,655],"target":"Порожня комірка"}
+{"id":["managed","Assembly-CSharp.dll",100665821,152],"target":"Сторінка ( {0} / {1} )"}
+{"id":["managed","Assembly-CSharp.dll",100665821,201],"target":"Сторінка ( 1 / 1 )"}
+{"id":["managed","Assembly-CSharp.dll",100665823,99],"target":"Книга загальних умінь"}
+{"id":["managed","Assembly-CSharp.dll",100665823,254],"target":" · Книга вмінь"}
+{"id":["managed","Assembly-CSharp.dll",100665823,367],"target":" · Книга вмінь"}
+{"id":["managed","Assembly-CSharp.dll",100665830,42],"target":"Загальні вміння"}
+{"id":["managed","Assembly-CSharp.dll",100665830,84],"target":" · Уміння"}
+{"id":["managed","Assembly-CSharp.dll",100665830,155],"target":" · Уміння"}
+{"id":["managed","Assembly-CSharp.dll",100665849,27],"target":"<b>Базова характеристика:</b> <i>"}
+{"id":["managed","Assembly-CSharp.dll",100665849,422],"target":"{0}</i> (макс. здоров’я)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,460],"target":"{0}</i> (макс. мана)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,498],"target":"{0}</i> (макс. витривалість)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,536],"target":"{0}</i> (потужність атаки)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,574],"target":"{0}</i> (потужність спритності)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,612],"target":"{0}</i> (маг. потужність)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,650],"target":"{0}</i> (захист)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,688],"target":"{0}</i> (магічний захист)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,756],"target":"%</i> (шанс критичного удару)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,800],"target":"%</i> (шанс магічного критичного удару)"}
+{"id":["managed","Assembly-CSharp.dll",100665849,844],"target":"%</i> (шанс ухилення)"}

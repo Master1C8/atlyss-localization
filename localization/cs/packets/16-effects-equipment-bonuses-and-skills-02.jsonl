@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Jed"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Kříž</color> o <color=yellow>5,8 %.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Úder štítem</color> o <color=yellow>4,2 %.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Čepel</color> o <color=yellow>1,8 %.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Smrtící výpad</color> o <color=yellow>4,2 %.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Katary</color> o <color=yellow>1,3 %.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Dráp toku</color> o <color=yellow>2,7 %.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Žezlo</color> o <color=yellow>1,3 %.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Dupnutí</color> o <color=yellow>3,5 %.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Velká čepel</color> o <color=yellow>2,7 %.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Výplata</color> o <color=yellow>5,4 %.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Luk</color> o <color=yellow>1,8 %.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Restora</color> o <color=yellow>3,8 %.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Když zasáhneš cíl Popravou, získáš požehnání obnovující zdraví."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Poprava</color> o <color=yellow>8,5 %.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Velká čepel</color> o <color=yellow>3 %.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Jedová střela</color> o <color=yellow>6,2 %.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Luk</color> o <color=yellow>2,4 %.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Střela toku</color> o <color=yellow>4,9 %.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Zvyšuje bonus k poškození u zbraní typu <color=yellow>Zvon</color> o <color=yellow>8,2 %.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Poprava</color> o <color=yellow>4,3 %.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Zvyšuje sílu dovednosti <color=yellow>Jedová střela</color> o <color=yellow>2 %.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Přízračný prášek"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Skryje tě. Útok účinek zruší."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provokace"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Zvyšuje hrozbu, snižuje obranu o $STAT_DEFENSE a sílu útoku o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalin"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Obnoví veškerou výdrž."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Výtrysk krve"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Způsobuje poškození krvácením za $APPLY_HEALTH bodů $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Zuřivost"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Zvyšuje všechny ukazatele útočné síly o $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Úder štítem"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Omráčení."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Rázová vlna"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Omráčení."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Dupnutí"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Snižuje rychlost pohybu o $MOVSPEED. Snižuje obranu o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Záblesk kříže"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Snižuje magickou obranu o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Kopí toku"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Omráčení."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Nabití"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Zvyšuje magickou sílu o $STAT_MAGICPOWER a magickou obranu o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Výbuch"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Omráčení."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prizma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Pohltí až $ABSORB bodů poškození."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Temný oblak"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Oslepení. Snižuje přesnost o $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Strach"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Strach. Znemožňuje ovládání."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Zrychlení"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Zrychluje sesílání i obnovování dovedností."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Schválený název kouzla i jeho účinku."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Vzplanutí. Způsobuje ohnivé poškození za $APPLY_HEALTH bodů $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Zkáza"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Způsobuje stínové poškození za $APPLY_HEALTH bodů $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Zrození"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Snižuje odolnost vůči posvátnu o $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Schválený název kouzla i jeho účinku."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Obnovuje $BASEPOWER bodů zdraví $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Ochrana před stínem"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Zvyšuje odolnost vůči stínu o $STAT_RESISTSHADOW a magickou obranu o $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Nášlapné ježky"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Způsobují poškození živlem přírody za $BASEPOWER bodů $RATE Snižují rychlost pohybu o $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Lstivý pečetní prsten"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Zvyšuje úhyb o $STAT_EVASION, šanci na kritický zásah o $STAT_CRITRATE a sílu obratnosti o $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Smrtící výpad"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Snižuje obranu o $STAT_DEFENSE. Snižuje rychlost pohybu o $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Závoj mlhy"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Skryje tě a obnovuje $BASEPOWER bodů zdraví $RATE Útok účinek zruší."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Výplata"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Omráčení a oloupení lapkou. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Jedová střela"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"Způsobuje poškození živlem přírody za $APPLY_HEALTH bodů $RATE Snižuje obranu o $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Brokovnice"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Zvon"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Grimoár"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Beze zbraně"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Velká čepel"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Palcát"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Dřevcová zbraň"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Požehnání"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Kletba"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Pohotovost"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Příští dovednost, na kterou účinek platí, sešleš okamžitě a bez spotřeby zdrojů. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Vnitřní soustředění"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Při příštím útoku, na který účinek platí, máš zaručený kritický zásah."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"O krok napřed"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Zvyšuje rychlost pohybu o $MOVSPEED a úhyb o $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Zotavení"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Obnovuje $BASEPOWER bodů zdraví $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Savá pijavice"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"Poškození vysáváním zdraví: $APPLY_HEALTH $RATE"}

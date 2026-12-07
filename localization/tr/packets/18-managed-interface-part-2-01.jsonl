@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"Aranıyor..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"Oyuncu bulunamadı."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"Boş Yuva"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Sv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Sv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Sv-{0} {1} {2}"}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0} dk."}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0} sn."}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(Görünüm aktarılabilir)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(Görünüm aktarılamaz)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"Geçersiz Eşya"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"Envanter Dolu"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"Depoya Konamaz"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"Depo Dolu"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"ÜCRETSİZ"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"Pasif Beceri"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"Eylem Becerisi"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"Destek Becerisi"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"Puan Bedeli: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"Öğrenilmemiş Beceri"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"Ruha Bağlı Beceri"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"Pasif Beceri"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"Burada Uyumlanamaz"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(sv-{1})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Waiting marker for an unresolved player entry."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"Oturum Sahibi"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Standard milliseconds suffix for this compact latency readout."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"Sayfa ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"Tek Oyunculu"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"Oyuna Katıl"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"Oturum Aç (Herkese Açık)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"Oturum Aç (Arkadaşlar)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"Oturum Aç (Özel)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"Lobiye Bağlan"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"Dosya {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"Karakter Oluştur"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"Karakter Seç"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"Silmek için doğru karakter adını gir."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"Lobi sorgusu iptal edildi."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"Ayar profili kaydedildi..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"Bir tuşa bas"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"Atanmamış"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Standard refresh-rate unit with its leading separator."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Two stock tooltip display tokens separated by a space."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"Teçhizatı Karşılaştır ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"Teçhizatı Karşılaştır "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Sv-{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"Sınıf: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> <color=yellow>{0} sn. sürer.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>Takılınca: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>Takılınca: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>Takılınca: {0} durumunun gücü %{1} artar.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>Takılınca: {0} durumunun süresi {1} sn. uzar.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>Takılınca: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"Başlık (Zırh)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"Göğüslük (Zırh)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"Pantolon (Zırh)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"Pelerin (Zırh)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"Aksesuar (Zırh)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"Gizemli Teçhizat"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[Bilinmiyor]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Mystery gear deliberately masks its identity with question marks."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"Satın alana kadar bunun ne olduğunu göremezsin."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} ({1} Silahı)"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"Hasar Niteliği: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}Hasar"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) Temel Hasar</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}Hasar"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"Kalkan (Diğer El)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Stock item price order keeps the amount and currency together."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>(tanesi {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"Gizemli Eşya"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[Bilinmiyor]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"Satın alana kadar bunun ne olduğunu göremezsin."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Opening markup fragment is supplied alone and closed downstream."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"{0} Can yeniler."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"{0} Mana yeniler."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"{0} Dayanıklılık yeniler."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"Kullanıldığında {0} XP kazandırır."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Stock brackets frame a dynamically inserted display label."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"Tüketilebilir"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"Takas Eşyası"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"Pasif Beceri"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"Eylem Becerisi"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"Destek Becerisi"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"{0} Becerisi"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"{0} Mana","retention":"The stock numerical cost and Turkish Mana label coincide."}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"{0} Can"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"{0} Dayanıklılık"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Stock skill cost tokens are already assembled in usable order."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"Anında Kullanılır"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"Kullanım Süresi: {0} sn."}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"Bekleme Süresi: {0} sn."}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>İsabet alınca sona erer.</color>"}

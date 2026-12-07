@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Version 0.0.0a","retention":"'ATLYSS - Version 0.0.0a' is also the German UI label or stock identifier for _gameVersionText at level1:19529."}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Verlies betreten (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Verlies betreten (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Gegenstandslager"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"'Gaia' is also the German UI label or stock identifier for _realmButton_text at level1:19641."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"'F4' is also the German UI label or stock identifier for _quickItemSlot_hotkey at level1:19653."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Abgeschlossene Quests: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Spiel beenden"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Spezies"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_dexPowerCounter at level1:19724."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Zusammenfassung"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Haarkontrast"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Menge"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Gegenstand verzaubern"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"Gamepad erkannt.\nWähle eine Steuerungsart."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Aufteilen"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Preserve the numeric or symbol display value '9999' for _text_currencyCounter at level1:19822."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Unverteilte Punkte"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Quest annehmen"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Questlog: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Spitzname"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Kontrast der Extras"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Preserve the numeric or symbol display value '2' for _text_itemQuantity at level1:19882."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Farbton"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Entfernen"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Passwort für öffentliche Lobby"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Fertigkeitsbeschreibung"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Kartenname"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Aufenthaltsort"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Bitte beachte, dass Begegnungen im öffentlichen Mehrspielermodus von Lobby zu Lobby unterschiedlich ausfallen können.\n\nAls Host kannst du andere Personen bei Bedarf aus der Lobby werfen oder sperren. Öffne dazu im Esc-Menü die Host-Konsole und wähle eine bestehende Verbindung in der Liste aus. Unter der Liste befinden sich die Schaltflächen zum Rauswerfen und Sperren. In der Host-Konsole stehen die Verbindungs-IDs neben den Figurennamen.\n\nDu kannst andere außerdem stummschalten. Öffne im Spiel den Reiter „Personen“ mit [O] (Standardbelegung), markiere dort die gewünschte Person und drücke die Schaltfläche „Stumm“.\n\nViel Spaß!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Personen"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Preserve the numeric or symbol display value '00' for _quickItemSlot_quantityCounter at level1:20009."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Person auswählen"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"'Loodia' is also the German UI label or stock identifier for Text (Legacy) at level1:20019."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Öffentlich"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Freunde"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Privat"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_criticalCounter at level1:20042."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Gruppe beitreten"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Max. Leben"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Aufräumen"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Punkte zurücksetzen"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Preserve the numeric or symbol display value '00' for _quickItemSlot_quantityCounter at level1:20161."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Wähle eine Quest."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Verfügbare Punkte"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Wert"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Haarhelligkeit"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Max. Leben"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"TASTE"}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Brust"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Figurenauswahl"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Sonstiges"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Verteidigung"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"'12 AM' is also the German UI label or stock identifier for _text_gameTime at level1:20225."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Körper"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Preserve the numeric or symbol display value '24/24' for _text_gearCounter at level1:20245."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Sättigung"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Kontexthinweis"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Du kannst dies auch im Einstellungsmenü ändern.\n*Nach der Bestätigung erscheint diese Abfrage nicht mehr."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Ausrüstung"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Ausrüstungsbeschreibung"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Stärke"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"TASTE"}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Angriffskraft"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_magicDefenseCounter at level1:20302."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Startausrüstung"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Leerer Platz"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Aussehen ändern"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Startfertigkeit"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Stumm"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Keine Quests verfügbar -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Attribute"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Zielgegenstand:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Nach der Bestätigung erscheint dieses Fenster nicht mehr."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"TASTE"}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Stein der Macht anwenden (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Name der Karteninstanz"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Schadensskalierung: Stärke"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Höhe"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Preserve the numeric or symbol display value '1' for _text_atbCounter at level1:20403."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Körperfarbton"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX hat dich in eine Gruppe eingeladen."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Sättigung"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Preserve the numeric or symbol display value '+0000' for _statCell_maxStaminaCounter at level1:20421."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"Gib zur Bestätigung den Namen der Figur ein."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Weiter >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Fertigkeiten"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Gegenstandsname"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"In Gruppe"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Gamepad-Steuerung"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Alles zufällig auswählen?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Beitreten"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Ausrüstung vergleichen [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"'K' is also the German UI label or stock identifier for _skillPointHotkey at level1:20488."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Verstanden"}

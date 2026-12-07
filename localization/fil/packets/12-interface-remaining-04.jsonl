@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - Bersyon 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"Pumasok sa Piitan (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"Pumasok sa Piitan (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"Imbakan ng mga Bagay"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"Gaia","retention":"Glossary-pinned proper name of the Gaia region."}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Physical F4 key for this quick item slot."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"Mga Natapos na Misyon: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"Lumabas sa Laro"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"Lahi"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Signed numeric Dex Power default."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"Buod"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"Kontrast ng Buhok"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"Dami"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"Paglalapat ng Mahika sa Bagay"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"May nakitang kontroler.\nPumili ng uri ng kontrol."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"Hatiin"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Numeric currency counter default."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"Mga Natitirang Punto"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"Tanggapin ang Misyon"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"Talaan ng mga Misyon: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"Palayaw"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"Kontrast ng Iba pa"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Numeric item quantity."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"Tono ng Kulay"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"Alisin"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"Password ng Pampublikong Lobby"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"Paglalarawan ng Kasanayan"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"Pangalan ng Mapa"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"Pangalan ng Lugar sa Mapa"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"Tandaan na maaaring mag-iba ang karanasan sa pakikisalamuha online sa bawat pampublikong lobby.\n\nBilang host, puwede mong paalisin o i-ban ang mga nakakonektang kalaro kung kailangan. Buksan ang Console ng Host mula sa menu ng Escape at pumili ng nakakonektang kalaro sa listahan. Nasa ibaba ng listahan ang mga pindutan para magpaalis o mag-ban. Makikita ang mga ID ng koneksyon sa tabi ng mga pangalan ng tauhan sa Console ng Host.\n\nPuwede mo ring patahimikin ang ibang kalaro. Buksan ang tab ng mga Kalaro gamit ang [O] (default na key), piliin ang kalaro sa listahan, at pindutin ang \"Patahimikin\".\n\nMagsaya!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"Mga Kalaro"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Zero-padded quantity on this quick item slot."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"Pumili ng Kalaro"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"Loodia","retention":"Glossary-pinned proper name of the Loodia region."}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"Pampubliko"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"Mga Kaibigan"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"Pribado"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Signed numeric physical critical default."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"Sumali sa Pangkat"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"Pinakamataas na Buhay"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"Paglilinis"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"Ibalik ang mga Punto"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Zero-padded quantity on this quick item slot."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"Pumili ng misyon."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"Mga Magagamit na Punto"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"Halaga"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"Liwanag ng Buhok"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"Pinakamataas na Buhay"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"KEY","retention":"Temporary hotkey text in the action slot."}
+{"id":["asset","level1",20212,["m_Text"]],"target":"Dibdib"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"Pagpili ng Tauhan"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"Iba pa"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"Depensa"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"12 AM","retention":"Numeric clock time and standard meridiem marker."}
+{"id":["asset","level1",20228,["m_Text"]],"target":"Katawan"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Equipment capacity fraction example."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"Tindi ng Kulay"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"Pahiwatig sa Aksyon"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*Maaari mo rin itong baguhin sa menu ng mga setting.\n*Kapag kinumpirma mo, hindi na muling lalabas ang mensaheng ito."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"Kagamitan"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"Paglalarawan ng Kagamitan"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"Lakas"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"KEY","retention":"Temporary key text for this action control."}
+{"id":["asset","level1",20300,["m_Text"]],"target":"Lakas ng Atake"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Signed numeric Magic Defense default."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"Panimulang Kagamitan"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"Bakanteng Slot"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"Baguhin ang Hitsura"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"Unang Kasanayan"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"Patahimikin"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- Walang Magagamit na Misyon -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"Mga Katangian"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"Bagay na Kailangan sa Misyon:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*Kapag kinumpirma mo, hindi na muling lalabas ang window na ito."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"KEY","retention":"Temporary key text for this action control instance."}
+{"id":["asset","level1",20380,["m_Text"]],"target":"Ilapat ang Bato ng Kapangyarihan (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"Pangalan ng Instance ng Mapa"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"Baguhin ang Batayan ng Pinsala: Lakas"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"Taas"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Numeric attribute count default."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"Tono ng Kulay ng Katawan"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"Inimbitahan ka ni XXXX sa isang pangkat."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"Tindi ng Kulay"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Signed numeric maximum Stamina default."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"I-type ang pangalan ng tauhan para kumpirmahin."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"Susunod >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"Mga Kasanayan"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"Pangalan ng Bagay"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"Nasa Pangkat"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"Kontrol gamit ang Kontroler"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"Gawing sapalaran ang lahat?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"Sumali"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"Ihambing ang Kagamitan [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Physical K key for viewing skill points."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"Naiintindihan ko"}

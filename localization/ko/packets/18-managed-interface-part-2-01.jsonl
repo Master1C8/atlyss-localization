@@ -1,0 +1,95 @@
+{"id":["managed","Assembly-CSharp.dll",100665907,53],"target":"검색 중..."}
+{"id":["managed","Assembly-CSharp.dll",100665907,316],"target":"플레이어를 찾지 못했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100665924,6],"target":"빈 슬롯"}
+{"id":["managed","Assembly-CSharp.dll",100665925,140],"target":"Lv-{0} {1} {2}","retention":"Preserve the stock first filled character slot here."}
+{"id":["managed","Assembly-CSharp.dll",100665925,267],"target":"Lv-{0} {1} {2}","retention":"Preserve the stock second filled character slot here."}
+{"id":["managed","Assembly-CSharp.dll",100665925,398],"target":"Lv-{0} {1} {2}","retention":"Preserve the stock third filled character slot here."}
+{"id":["managed","Assembly-CSharp.dll",100665927,227],"target":"{0}분"}
+{"id":["managed","Assembly-CSharp.dll",100665927,244],"target":"{0}초"}
+{"id":["managed","Assembly-CSharp.dll",100665937,29],"target":"\n(외형 전이 가능)"}
+{"id":["managed","Assembly-CSharp.dll",100665937,62],"target":"\n(외형 전이 불가)"}
+{"id":["managed","Assembly-CSharp.dll",100665944,90],"target":"유효하지 않은 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100665945,153],"target":"소지품이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665946,34],"target":"보관함에 넣을 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665946,626],"target":"보관함이 가득 찼습니다"}
+{"id":["managed","Assembly-CSharp.dll",100665985,461],"target":"무료"}
+{"id":["managed","Assembly-CSharp.dll",100665991,431],"target":"패시브 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665991,470],"target":"액션 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665991,488],"target":"지원 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665991,506],"target":"필요 포인트: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100665995,38],"target":"배우지 않은 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665995,62],"target":"영혼에 묶인 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665995,92],"target":"패시브 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100665995,120],"target":"여기서는 스킬을 장착할 수 없습니다"}
+{"id":["managed","Assembly-CSharp.dll",100666001,119],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"Preserve the stock first player name and level frame here."}
+{"id":["managed","Assembly-CSharp.dll",100666001,217],"target":"{0} <color=yellow>(lv-{1})</color>","retention":"Preserve the stock second player name and level frame here."}
+{"id":["managed","Assembly-CSharp.dll",100666001,374],"target":"...","retention":"Preserve the stock pending player display ellipsis here."}
+{"id":["managed","Assembly-CSharp.dll",100666001,437],"target":"호스트"}
+{"id":["managed","Assembly-CSharp.dll",100666001,455],"target":"{0}ms","retention":"Preserve the stock latency unit here."}
+{"id":["managed","Assembly-CSharp.dll",100666096,159],"target":"페이지 ( {0} / 15 )"}
+{"id":["managed","Assembly-CSharp.dll",100666097,71],"target":"싱글 플레이"}
+{"id":["managed","Assembly-CSharp.dll",100666097,89],"target":"게임 참가"}
+{"id":["managed","Assembly-CSharp.dll",100666097,124],"target":"게임 열기 (공개)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,160],"target":"게임 열기 (친구)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,196],"target":"게임 열기 (비공개)"}
+{"id":["managed","Assembly-CSharp.dll",100666097,220],"target":"로비 접속"}
+{"id":["managed","Assembly-CSharp.dll",100666108,30],"target":"파일 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666115,23],"target":"캐릭터 생성"}
+{"id":["managed","Assembly-CSharp.dll",100666115,41],"target":"캐릭터 선택"}
+{"id":["managed","Assembly-CSharp.dll",100666115,685],"target":"삭제하려면 캐릭터 이름을 정확히 입력하세요."}
+{"id":["managed","Assembly-CSharp.dll",100666148,425],"target":"로비 검색을 취소했습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666188,1319],"target":"설정 프로필을 저장했습니다..."}
+{"id":["managed","Assembly-CSharp.dll",100666207,223],"target":"키를 누르세요"}
+{"id":["managed","Assembly-CSharp.dll",100666207,325],"target":"미지정"}
+{"id":["managed","Assembly-CSharp.dll",100666219,261],"target":" Hz","retention":"Preserve the stock refresh rate unit here."}
+{"id":["managed","Assembly-CSharp.dll",100666230,253],"target":"{0} {1}","retention":"Preserve the stock paired equipment tooltip fields here."}
+{"id":["managed","Assembly-CSharp.dll",100666230,659],"target":"장비 비교 ["}
+{"id":["managed","Assembly-CSharp.dll",100666230,722],"target":"장비 비교 "}
+{"id":["managed","Assembly-CSharp.dll",100666231,452],"target":"Lv-{0}","retention":"Preserve the stock compact equipment level format here."}
+{"id":["managed","Assembly-CSharp.dll",100666231,586],"target":"직업: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,935],"target":"<color=yellow> 지속 시간 <color=yellow>{0}초.</color></color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1000],"target":"<color=lime>장착 시: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1190],"target":"<color=lime>장착 시: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,1283],"target":"<color=lime>장착 시: {0} 효과의 위력이 {1}% 증가합니다.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1405],"target":"<color=lime>장착 시: {0} 효과의 지속 시간이 {1}초 늘어납니다.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666231,1604],"target":"<color=lime>장착 시: "}
+{"id":["managed","Assembly-CSharp.dll",100666231,2039],"target":"투구 (방어구)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2222],"target":"상의 (방어구)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2405],"target":"하의 (방어구)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2588],"target":"망토 (방어구)"}
+{"id":["managed","Assembly-CSharp.dll",100666231,2766],"target":"장신구 (방어구)"}
+{"id":["managed","Assembly-CSharp.dll",100666233,6],"target":"미확인 장비"}
+{"id":["managed","Assembly-CSharp.dll",100666233,22],"target":"[미확인]"}
+{"id":["managed","Assembly-CSharp.dll",100666233,178],"target":"???","retention":"Preserve the stock unknown equipment placeholder here."}
+{"id":["managed","Assembly-CSharp.dll",100666233,194],"target":"구매하기 전에는 무엇인지 알 수 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666235,110],"target":"{0} ({1} 무기)"}
+{"id":["managed","Assembly-CSharp.dll",100666235,314],"target":"무기 피해 적용 능력치 전환: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666235,846],"target":"<color=#c5e384>({0} - {1})</color> {2}피해"}
+{"id":["managed","Assembly-CSharp.dll",100666235,893],"target":"\n<color=grey>({0} - {1}) 기본 피해</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666235,949],"target":"<color=#c5e384>({0} - {1})</color> {2}피해"}
+{"id":["managed","Assembly-CSharp.dll",100666237,12],"target":"방패 (보조 장비)"}
+{"id":["managed","Assembly-CSharp.dll",100666240,225],"target":"{0} {1}","retention":"Preserve the stock paired item tooltip fields here."}
+{"id":["managed","Assembly-CSharp.dll",100666240,274],"target":"{0} {1} <color=grey>(개당 {2})</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666240,376],"target":"미확인 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100666240,392],"target":"[미확인]"}
+{"id":["managed","Assembly-CSharp.dll",100666240,558],"target":"구매하기 전에는 무엇인지 알 수 없습니다."}
+{"id":["managed","Assembly-CSharp.dll",100666240,767],"target":"<color=lime>","retention":"Preserve the stock opening item tooltip color tag here."}
+{"id":["managed","Assembly-CSharp.dll",100666240,795],"target":"체력을 {0}만큼 회복합니다."}
+{"id":["managed","Assembly-CSharp.dll",100666240,877],"target":"마나를 {0}만큼 회복합니다."}
+{"id":["managed","Assembly-CSharp.dll",100666240,959],"target":"기력을 {0}만큼 회복합니다."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1041],"target":"사용 시 경험치 {0} 획득."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1409],"target":"[{0}]","retention":"Preserve the stock square-bracket binding display here."}
+{"id":["managed","Assembly-CSharp.dll",100666240,1489],"target":"소모품"}
+{"id":["managed","Assembly-CSharp.dll",100666240,1506],"target":"교환 아이템"}
+{"id":["managed","Assembly-CSharp.dll",100666244,136],"target":"패시브 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100666244,175],"target":"액션 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100666244,193],"target":"지원 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100666244,254],"target":"{0} 스킬"}
+{"id":["managed","Assembly-CSharp.dll",100666244,701],"target":"마나 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,743],"target":"체력 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,785],"target":"기력 {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666244,850],"target":"{0} {1}","retention":"Preserve the stock paired skill tooltip fields here."}
+{"id":["managed","Assembly-CSharp.dll",100666244,992],"target":"즉시 시전"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1010],"target":"시전 시간 {0}초"}
+{"id":["managed","Assembly-CSharp.dll",100666244,1052],"target":"재사용 대기시간 {0}초"}
+{"id":["managed","Assembly-CSharp.dll",100666246,382],"target":" <color=yellow>피격 시 해제됩니다.</color>"}

@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"Görev günlüğü dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"Bu görevi zaten aldın"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"Envanter dolu, görev alınamıyor"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"Alınan görev hedefi eşyası: "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"Kabul edilen görev: "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"Teçhizat envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"Tüketilebilir eşya envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"Takas eşyası envanteri dolu"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"Bırakılan görev: "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"Bir grupta değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"Grup lideri değilsin"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"The objective name remains followed by current and required counts."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"Teslim edildi: x{0} {1}."}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" tamamlandı!"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"Paylaşılan görev: "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" | Alıcı: "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"Beceri puanları sıfırlandı."}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"Zaten bir sınıfın var"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"{0} sınıfına geçilemiyor. Gerekli seviye: {1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"Burada sınıf atanamaz"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"Alt sınıf zaten atanmış"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"Gerekli sınıf: "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"Gerekli sınıf - "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"Gerekli seviye - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"Burada sınıf atanamaz"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"Beceri puanı kazanıldı. (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"Kullanılan beceri: "}

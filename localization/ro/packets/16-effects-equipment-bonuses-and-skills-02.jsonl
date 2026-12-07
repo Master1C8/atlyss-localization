@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Otravă"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Cruce</color> cu <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Lovitură cu scutul</color> cu <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>lame</color> cu <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Împunsătură ucigașă</color> cu <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>kataruri</color> cu <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Gheară de flux</color> cu <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>sceptre</color> cu <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Izbitură din picior</color> cu <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>lame mari</color> cu <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Zi de leafă</color> cu <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>arcuri</color> cu <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Restora</color> cu <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Obții o binecuvântare care îți regenerează sănătatea când lovești o țintă cu Execuție."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Execuție</color> cu <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>lame mari</color> cu <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Lovitură veninoasă</color> cu <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>arcuri</color> cu <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Proiectil de flux</color> cu <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Mărește bonusul la daune cu <color=yellow>clopote</color> cu <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Execuție</color> cu <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Mărește puterea abilității <color=yellow>Lovitură veninoasă</color> cu <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Pulbere spectrală"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Te face să dispari. Atacul anulează efectul."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provocare"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Crește amenințarea. Reduce apărarea cu $STAT_DEFENSE și puterea de atac cu $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalină"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Reface toată rezistența."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Țâșnire de sânge"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Sângerarea provoacă $APPLY_HEALTH daune $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Furie"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Mărește toate atributele de putere cu $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Lovitură cu scutul"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Amețire."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Undă de șoc"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Amețire."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Izbitură din picior"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Reduce viteza de deplasare cu $MOVSPEED. Reduce apărarea cu $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Străfulgerarea crucii"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Reduce apărarea magică cu $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Suliță de flux"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Amețire."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Infuzare"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Mărește puterea magică cu $STAT_MAGICPOWER și apărarea magică cu $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Novă"}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Amețire."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prismă"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Absoarbe până la $ABSORB daune."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Nor întunecat"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Orbire. Reduce precizia loviturilor cu $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Frică"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Frică. Pierzi controlul."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Accelerare"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Grăbește lansarea și refolosirea abilităților."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"The status uses the spell’s coined proper name, which stays unchanged in Romanian."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Incendiere. $APPLY_HEALTH daune de foc $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Ruină"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Provoacă $APPLY_HEALTH daune de umbră $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Geneză"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Reduce rezistența la sacru cu $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"The status carries the same coined spell name as the glossary-aligned skill label."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Reface $BASEPOWER puncte de sănătate $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Pavăză împotriva umbrei"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Mărește rezistența la umbră cu $STAT_RESISTSHADOW și apărarea magică cu $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Colți de fier"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Provoacă $BASEPOWER daune de natură $RATE Reduce viteza de deplasare cu $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Inelul cu pecete al vicleșugului"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Mărește evitarea cu $STAT_EVASION. Mărește șansa de lovitură critică cu $STAT_CRITRATE. Mărește puterea bazată pe Dexteritate cu $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Împunsătură ucigașă"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Reduce apărarea cu $STAT_DEFENSE. Reduce viteza de deplasare cu $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Văl de ceață"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Oferă invizibilitate și reface $BASEPOWER puncte de sănătate $RATE Atacul înlătură efectul."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Zi de leafă"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Tâlharul te amețește și te jefuiește. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Lovitură veninoasă"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH daune de natură $RATE Reduce apărarea cu $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Pușcă cu alice"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Clopot"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Grimoriu"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"Fără armă"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Lamă mare"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Buzdugan"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Armă cu hampă"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Binecuvântare"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Blestem"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Lansare liberă"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"Următoarea abilitate compatibilă se lansează instantaneu și nu consumă resurse. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Concentrare interioară"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Următorul atac compatibil este garantat critic."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Un pas înainte"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Mărește viteza de deplasare cu $MOVSPEED și evitarea cu $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Refacere"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Reface $BASEPOWER puncte de sănătate $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Lipitoare absorbantă"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH daune prin absorbție $RATE"}

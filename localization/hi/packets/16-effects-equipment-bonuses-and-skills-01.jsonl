@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>दक्षता पर आधारित हथियारों से चार्ज करके और कूदकर हमला करने की क्षमता खोलता और निखारता है।</color>\n\nचार्ज हमला करने के लिए $CHARGEATKINPUT।\n\nदक्षता के हथियारों से होने वाली क्षति में <color=yellow>40%</color> की बढ़त भी देता है।"}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>मन पर आधारित हथियारों से चार्ज करके हमला करने की क्षमता खोलता है।</color>\n\nचार्ज हमला करने के लिए $CHARGEATKINPUT।\n\nमन के हथियारों से होने वाली क्षति में <color=yellow>40%</color> की बढ़त भी देता है।"}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>बल पर आधारित हथियारों से चार्ज करके और कूदकर हमला करने की क्षमता खोलता और निखारता है।</color>\n\nचार्ज हमला करने के लिए $CHARGEATKINPUT।\n\nबल के हथियारों से होने वाली क्षति में <color=yellow>40%</color> की बढ़त भी देता है।"}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"सामने के क़रीबी लक्ष्यों पर लगातार वार करता है, हर बार $DMG क्षति, अधिकतम चार बार। इसे चकमा देकर बचा नहीं जा सकता।"}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"आसपास के लक्ष्यों को ललकारता है, उनके लिए ख़तरा अधिकतम कर देता है और उनकी रक्षा घटाता है।"}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"कई दिशाओं में प्रक्षेप्य छोड़ता है, जो \nदो बार $DMG क्षति पहुँचाते हैं।"}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"साधा हुआ प्रक्षेप्य छोड़ता है जो लक्ष्यों को भेदकर निकलता है और $DMG क्षति पहुँचाता है। इसे चकमा देकर बचा नहीं जा सकता।"}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"आग के तीन बाण एक साथ छोड़ता है, जो $DMG अग्नि क्षति पहुँचाते हैं। पहले दो सामने जाते हैं और तीसरा कौशल चलाने वाले के चारों ओर घूमता है।"}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"बर्फ़ की कई सुइयाँ छोड़ता है। हर सुई $DMG जल क्षति पहुँचाती है। जादुई असर से लक्ष्य धीमे पड़ जाते हैं।"}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"सतह से कतार में नौ नोकें उठाता है। हर नोक $DMG पृथ्वी क्षति पहुँचाती है। चोट लगने पर ख़ून बह सकता है।"}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"कौशल चलाने वाले के सामने बर्फ़ीले पानी के तीन खंभे उठाता है। हर खंभा $DMG जल क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"सामने पवन-जादू का चिह्न छोड़ता है। लगने पर लक्ष्य दूर पीछे जा गिरते हैं। $DMG प्रकृति क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"एक विशाल शिला बुलाकर ज़मीन पर पटकता है। लक्ष्य पीछे धकेले जाते हैं और उन्हें $DMG पृथ्वी क्षति पहुँचती है।"}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"अपना और पास के साथियों का $DMG स्वास्थ्य तुरंत लौटाता है।"}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"अपना कुछ स्वास्थ्य ख़र्च करके <color=yellow>50</color> माना वापस पाता है।"}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"माना ख़र्च करके अपना सारा दमखम तुरंत वापस पाता है।"}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"योद्धा से कम स्तर के या उससे अधिकतम दो स्तर ऊपर के हमलों का ज़ोरदार धक्का रोक देता है। <color=yellow>जाल और ख़तरों पर लागू नहीं होता।</color>\n\nहमला रोकने में दमखम का ख़र्च <color=yellow>50%</color> घटाता है।\n\nसफल रोक पर <color=yellow>45%</color> संभावना है कि दमखम बिल्कुल ख़र्च न हो।"}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"योद्धा झपट्टा मारकर पास के लक्ष्यों पर भारी वार करता है। हर लक्ष्य को $DMG क्षति पहुँचती है। \n\nचार्ज करने के लिए $DASHINPUT दबाए रखें और पूरा चार्ज होने पर छोड़ें। <color=yellow>रोक लगाने, हमला करने या अन्य कौशल चलाने के दौरान चार्ज नहीं कर सकते।</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"सधी रोक सफल होने पर योद्धा पास से किए गए वार की क्षति हमलावर पर लौटा सकता है।\n\nसधी रोक लगाने का समय और उससे लक्ष्य के लड़खड़ाने की अवधि <color=yellow>40%</color> बढ़ाता है।"}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"पास के लक्ष्यों को $DMG क्षति पहुँचाता है, फिर उनके घावों से ख़ून बहने लगता है।"}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"योद्धा अपने हथियार को बूमरैंग की तरह फेंकता है। हथियार लक्ष्यों से टकराते हुए लगातार $DMG क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"क़रीबी लक्ष्यों पर घातक वार करता है और $DMG क्षति पहुँचाता है। विशिष्ट शत्रुओं को छोड़कर, जिन लक्ष्यों का स्वास्थ्य <color=yellow>30% या उससे कम</color> है, वे तुरंत मर जाते हैं। \n\nपहुँचाई गई क्षति के <color=yellow>15%</color> के बराबर योद्धा का स्वास्थ्य भी लौटता है।"}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"योद्धा और पास के साथियों में प्रचंड क्रोध भरता है, जिससे <color=lime>सभी शक्ति आँकड़े कुछ देर के लिए बढ़ जाते हैं।</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"पास के लक्ष्यों को $DMG क्षति पहुँचाता है और उन्हें सुन्न कर देता है।"}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"ज़मीन पर प्रहार करके आघात तरंग छोड़ता है, जो लक्ष्यों को $DMG क्षति पहुँचाती है।"}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"ज़मीन पर पैर पटकता है, जिससे पास के लक्ष्यों को $DMG क्षति पहुँचती है।"}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"पवित्र शूरवीर के मन में संतुलन और लय लाता है। जादुई शक्ति और जादुई रक्षा में बढ़त: <color=yellow>35।</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"पवित्र शूरवीर के पैरों तले एक पवित्र कुंड बनता है। समय के साथ यह आसपास के लक्ष्यों को $DMG क्षति पहुँचाता है और पवित्र शूरवीर व पास के साथियों का उतना ही स्वास्थ्य लौटाता है। बहुत ख़तरा पैदा करता है।"}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"पवित्र शूरवीर पर एक पवित्र मोहर लगाता है, जिससे पास से किया गया अगला वार क़रीबी लक्ष्यों को $DMG अतिरिक्त क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"एक जगह से दूसरी जगह तुरंत पहुँचने की क्षमता खोलता है। इसके लिए $DASHINPUT दो बार जल्दी से दबाएँ।"}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"माना लौटने की रफ़्तार <color=yellow>36%</color> और अधिकतम माना <color=yellow>100</color> बढ़ाता है।"}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"रहस्यमय जादू का विस्फोटक स्रोत प्रकट करता है, जो उसकी चपेट में आए लक्ष्यों को $DMG क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"जादुई प्रक्षेप्य छोड़ता है जो टकराकर फटता है और अधिकतम चार बार वार करता है। हर वार $DMG भारी क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"कम दूरी तक पहुँचने वाला रहस्यमय पंजा बुलाता है, जो लक्ष्यों को दो बार चीरता है। हर वार $DMG क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"कम दूरी का भेदक रहस्यमय भाला छोड़ता है, जो $DMG क्षति पहुँचाता है। क़रीबी लक्ष्यों की चाल बाँध देता है।"}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"ख़ुद को और पास के साथियों को एक रहस्यमय वरदान देता है।"}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"अपने चारों ओर जादुई ऊर्जा का घेरा छोड़ता है, जो $DMG क्षति पहुँचाता है। जिन लक्ष्यों को लगता है, उन्हें पीछे धकेलता है।"}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"अपने चारों ओर जादुई ढाल बनाता है, जो क्षति सोखती है।"}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"अपना और पास के मित्र लक्ष्यों का $DMG स्वास्थ्य लौटाता है।"}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"छाया-जादू का बादल बुलाता है, जो फटकर $DMG छाया क्षति पहुँचाता है। इसकी चपेट में आए लक्ष्य अंधे हो जाते हैं और उनके वार कम सटीक होते हैं।"}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"दायरे में आने वाले शत्रुओं में भय भरता है। विशिष्ट शत्रुओं पर असर नहीं होता। प्रभावित शत्रु कुछ देर तक दिशाहीन भागते हैं।"}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"ख़ुद को और पास के साथियों को एक वरदान देता है। इससे कौशल चलाने और उनके दोबारा तैयार होने में कम समय लगता है।"}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"कुछ समय तक आसमान से बर्फ़ के टुकड़ों की आँधी बरसाता है। दायरे में लक्ष्य जम जाते हैं और उन्हें $DMG जल क्षति पहुँचती है।"}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"चौड़े शंकु की शक्ल में अग्नि-जादू छोड़ता है। दायरे की चपेट में आए लक्ष्यों को $DMG अग्नि क्षति पहुँचती है, फिर उनमें आग लग जाती है।"}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"एक चिह्न बुलाता है, जिससे छाया-जादू का भँवर उठता है। यह दायरे के लक्ष्यों को अधिकतम तीन बार $DMG छाया क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"आक्रमणकारी जादुई सहचर बुलाता है। वह जादूगर के साथ रहता है और जादूगर जिन लक्ष्यों पर वार करे, उन्हें $DMG की सीमा में जादुई क्षति पहुँचाता है। <color=yellow>\n\nमैदान में सहचर के रहते अधिकतम माना उतना घट जाता है जितना माना इस कौशल में ख़र्च हुआ।</color> सहचर को वापस भेजने के लिए कौशल फिर से चलाएँ।"}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"अपने और पास के साथियों को आशीष देता है, जिससे अनुभव की बढ़त 5% बढ़ती है और पवित्र प्रतिरोध व उपचार बोनस भी बढ़ते हैं।"}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"अपने और आस-पास के साथियों पर रोशनी की ढाल लगाता है। उन पर वार करने वाले लक्ष्य ढाल से चोट खाते हैं।"}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"पवित्र किरण छोड़ता है। यह जिन साथियों से होकर गुज़रती है उनका स्वास्थ्य लौटाती है और शत्रुओं को लगने पर लगातार $DMG पवित्र क्षति पहुँचाती है।"}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"अपने और आस-पास के साथियों के हानिकारक असर दूर करता है।"}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"आस-पास के लक्ष्यों पर समयबद्ध पवित्र बम लगाता है, जो $DMG पवित्र क्षति पहुँचाता है और उनका पवित्र प्रतिरोध घटाता है।"}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"पवित्र चिह्न बनाता है। अपना और आस-पास के साथियों का $DMG स्वास्थ्य लौटाता है और कुछ समय तक स्वास्थ्य लौटने का असर देता है।"}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"बड़े दायरे में मरे हुए सभी साथियों को फिर से जीवित करता है। उनका स्वास्थ्य पूरा लौट आता है।"}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"अपने और पास के साथियों को सुरक्षा देता है, जिससे छाया प्रतिरोध और जादुई रक्षा बढ़ती है।"}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"<color=yellow>तीन बार कूदने, झपट्टा लगाकर कूदने और उछलने</color> की क्षमता खोलता है।\n\nझपट्टा लगाकर कूदने के लिए $DASHINPUT दो बार जल्दी से दबाएँ। उछलने के लिए दबाए रखें।"}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"बचाव में <color=yellow>15%</color> की बढ़त देता है। चाल पकड़ने और झपट्टा मारने की रफ़्तार भी बढ़ाता है।"}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"एक विस्फोटक जाल बिछाता है। लक्ष्य पास आने पर जाल फटता है और $DMG क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"अपने चारों तरफ़ जाल बिछाता है, जो दायरे के भीतर लक्ष्यों को लगातार $DMG क्षति पहुँचाता है।"}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"अपने और पास के साथियों को ऊर्जा और दक्षता बढ़ाने वाला वरदान देता है।"}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"पास के लक्ष्यों पर वार करके $DMG क्षति पहुँचाता है और विष का असर डालता है।"}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"धुंध उठती है। कुछ देर के लिए कोई आपको देख नहीं सकता और इसी दौरान आपका स्वास्थ्य लौटता है।"}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"पास के लक्ष्यों को लूटता है और $DMG क्षति पहुँचाता है। वार लगने पर शत्रु सुन्न हो जाते हैं और उनके सिक्के गिर जाते हैं। जिन शत्रुओं को लूटा जा चुका है, उनके सिक्के दोबारा नहीं गिरते।"}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"विष लगा प्रक्षेप्य छोड़ता है, जो $DMG क्षति पहुँचाता है और विष का असर डालता है।"}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"हवा में प्रक्षेप्य छोड़ता है। नीचे एक दायरे में उसके छर्रे बरसते हैं। \n\nउस क्षेत्र के लक्ष्यों को लगातार $DMG क्षति पहुँचती है।"}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"मुक्त प्रयोग का वरदान देता है। अगला कौशल तुरंत चलेगा और उसमें माना, स्वास्थ्य या दमखम का ख़र्च नहीं होगा। "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"एक वरदान देता है, जिससे अगले वार के क्रिटिकल होने की संभावना 100% हो जाती है।"}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"ऐसा वरदान देता है जो चलने की रफ़्तार और बचाव बढ़ाता है।"}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"अभयधाम वापस पहुँचाता है और वहाँ से उस जगह लौटने का द्वार खोलता है जहाँ इस कौशल का इस्तेमाल किया था। <color=lime>अभयधाम के बाहर ही इस्तेमाल हो सकता है।</color>\n\nवापसी के लिए $RECALLINPUT दबाएँ।"}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"एक उपचार प्रभाव देता है जो समय के साथ स्वास्थ्य लौटाता है।"}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"गिरे हुए साथी को फिर से जीवित करता है।"}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"पत्थर फेंकता है, जिससे $DMG क्षति पहुँचती है और बहुत ख़तरा पैदा होता है।"}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"एक प्रक्षेप्य छोड़ता है जो लक्ष्य पर लगते ही रहस्यमय जोंकें पैदा करता है। जोंकें जितनी क्षति पहुँचाती हैं, उससे कौशल चलाने वाले का स्वास्थ्य लौटता है।"}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"एक वरदान देता है जिससे धक्का नहीं लगता और हमलों पर अपने आप सधी रोक लगती है।"}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"फुर्ती"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"बचाव $STAT_EVASION बढ़ाता है।"}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"मज़बूती"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"रक्षा $STAT_DEFENSE बढ़ाता है।"}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"आरोग्य"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"$BASEPOWER स्वास्थ्य लौटाता है $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"बुद्धिमत्ता"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"जादुई रक्षा $STAT_MAGICDEFENSE बढ़ाता है।"}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"टोना"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"सभी शक्ति आँकड़े $STAT_ATTACKPOWER घटाता है।"}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"जलन"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH अग्नि क्षति $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"ठंड"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"चलने की रफ़्तार $MOVSPEED कम हो जाती है।"}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"भुरभुरापन"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"रक्षा $STAT_DEFENSE घटाता है।"}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"चीरा"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"ख़ून बहने से $BASEPOWER क्षति $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"विष"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH प्रकृति क्षति $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"शारीरिक"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"जादुई"}

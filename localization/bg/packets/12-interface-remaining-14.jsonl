@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",100916,["m_text"]],"target":"(Магьосница)"}
+{"id":["asset","resources.assets",100941,["m_Text"]],"target":"Световен портал"}
+{"id":["asset","resources.assets",100953,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",100954,["m_Text"]],"target":"Име на расата"}
+{"id":["asset","resources.assets",100984,["m_Text"]],"target":"Почистване"}
+{"id":["asset","resources.assets",100985,["m_Text"]],"target":"Количество"}
+{"id":["asset","resources.assets",100986,["m_Text"]],"target":"Купуване на предмет"}
+{"id":["asset","resources.assets",100989,["m_Text"]],"target":"КЛАВИШ"}
+{"id":["asset","resources.assets",100994,["m_Text"]],"target":"Пинг"}
+{"id":["asset","resources.assets",101012,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",101021,["m_Text"]],"target":"Избор на играч"}
+{"id":["asset","resources.assets",101032,["m_Text"]],"target":"Текстура на тялото"}
+{"id":["asset","resources.assets",101033,["m_Text"]],"target":"Играчи"}
+{"id":["asset","resources.assets",101053,["m_Text"]],"target":"Страница ( 1 / 1 )"}
+{"id":["asset","resources.assets",101081,["m_Text"]],"target":"0 играчи в лобито"}
+{"id":["asset","resources.assets",101090,["m_Text"]],"target":"2.5","retention":"Stock numeric preview with its decimal point."}
+{"id":["asset","resources.assets",101109,["m_Text"]],"target":"Избор на задача"}
+{"id":["asset","resources.assets",101126,["m_Text"]],"target":"Ум"}
+{"id":["asset","resources.assets",101138,["m_Text"]],"target":"Файл със запис"}
+{"id":["asset","resources.assets",101141,["m_Text"]],"target":"9999 корони"}
+{"id":["asset","resources.assets",101161,["m_Text"]],"target":"[Рядкост]"}
+{"id":["asset","resources.assets",101167,["m_Text"]],"target":"Име в Steam"}
+{"id":["asset","resources.assets",101186,["m_Text"]],"target":"Награди:"}
+{"id":["asset","resources.assets",101221,["m_Text"]],"target":"Оттенък на допълнителния цвят"}
+{"id":["asset","resources.assets",101268,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",101272,["m_Text"]],"target":"250 опит"}
+{"id":["asset","resources.assets",101283,["m_Text"]],"target":"Ширина на главата"}
+{"id":["asset","resources.assets",101315,["m_Text"]],"target":"Гръден кош"}
+{"id":["asset","resources.assets",101334,["m_Text"]],"target":"9999","retention":"Initial standalone numerical value."}
+{"id":["asset","resources.assets",101337,["m_Text"]],"target":"Мощ на атаката"}
+{"id":["asset","resources.assets",101341,["m_Text"]],"target":"Количество"}
+{"id":["asset","resources.assets",101350,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","resources.assets",101385,["m_Text"]],"target":"Маг. крит. удар %"}
+{"id":["asset","resources.assets",101387,["m_Text"]],"target":"Тяло"}
+{"id":["asset","resources.assets",101419,["m_Text"]],"target":"Контраст"}
+{"id":["asset","resources.assets",101428,["m_Text"]],"target":"Ръце"}
+{"id":["asset","resources.assets",101440,["m_Text"]],"target":"Разделяне"}
+{"id":["asset","resources.assets",101452,["m_Text"]],"target":"Изчакване на групата"}
+{"id":["asset","resources.assets",101489,["m_Text"]],"target":"Прилагане на камък на могъществото (x00)"}
+{"id":["asset","resources.assets",101501,["m_Text"]],"target":"Оттенък на допълнителния цвят"}
+{"id":["asset","resources.assets",101545,["m_Text"]],"target":"Ширина"}
+{"id":["asset","resources.assets",101558,["m_Text"]],"target":"Въведи съобщение на сървъра..."}
+{"id":["asset","resources.assets",101595,["m_Text"]],"target":"2.5","retention":"Stock decimal preview in a separate widget."}
+{"id":["asset","resources.assets",101609,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",101645,["m_Text"]],"target":"Избягване"}
+{"id":["asset","resources.assets",101647,["m_Text"]],"target":"Ти умря."}
+{"id":["asset","resources.assets",101666,["m_Text"]],"target":"Еверлост"}
+{"id":["asset","resources.assets",101686,["m_Text"]],"target":"0 / 12 играчи"}
+{"id":["asset","resources.assets",101694,["m_Text"]],"target":"Сфера на лобито"}
+{"id":["asset","resources.assets",101699,["m_Text"]],"target":"Текущо омагьосване: ???"}
+{"id":["asset","resources.assets",101706,["m_Text"]],"target":"Дуалос"}
+{"id":["asset","resources.assets",101713,["m_Text"]],"target":"Страница ( 0 / 0 )"}
+{"id":["asset","resources.assets",101731,["m_Text"]],"target":"Уст. на природа"}
+{"id":["asset","resources.assets",101802,["m_Text"]],"target":"Хранилище за предмети"}
+{"id":["asset","resources.assets",101806,["m_Text"]],"target":"Използване на сълза (x00)"}
+{"id":["asset","resources.assets",101843,["m_Text"]],"target":"Неизразходвани точки"}
+{"id":["asset","resources.assets",101862,["m_Text"]],"target":"2.5","retention":"Third distinct stock numeric preview."}
+{"id":["asset","resources.assets",101943,["m_Text"]],"target":"1","retention":"Initial value in this single-digit widget."}
+{"id":["asset","resources.assets",101969,["m_Text"]],"target":"Имай предвид, че общуването в публични лобита може да протича различно във всяко лоби.\n\nКато домакин можеш да изгониш или да забраниш достъпа на свързаните играчи при нужда. Отвори „Конзола на домакина“ от менюто с Esc и избери свързан играч от списъка. Бутоните за изгонване и забрана за достъп са под списъка. Идентификаторите на връзките се показват до имената на героите в конзолата.\n\nМожеш и да заглушаваш други играчи. В играта отвори раздела „Играчи“ с [O] (клавиша по подразбиране), маркирай играч в списъка и натисни „Заглушаване“.\n\nПриятна игра!"}
+{"id":["asset","resources.assets",101999,["m_Text"]],"target":"Световен портал"}
+{"id":["asset","resources.assets",102018,["m_Text"]],"target":"Оттенък на допълнителния цвят"}
+{"id":["asset","resources.assets",102031,["m_Text"]],"target":"Показатели"}
+{"id":["asset","resources.assets",102044,["m_Text"]],"target":"x999","retention":"Prefilled quantity with stock multiplier prefix."}
+{"id":["asset","resources.assets",102059,["m_Text"]],"target":"30","retention":"Standalone stock numeral."}
+{"id":["asset","resources.assets",102065,["m_Text"]],"target":"Нот"}
+{"id":["asset","resources.assets",102068,["m_Text"]],"target":"Прилагане на камък на ловкостта (x00)"}
+{"id":["asset","resources.assets",102085,["m_Text"]],"target":"Име на магазина"}
+{"id":["asset","resources.assets",102087,["m_text"]],"target":"(Самотника)"}
+{"id":["asset","resources.assets",102088,["m_text"]],"target":"(Продажба на бои)"}
+{"id":["asset","resources.assets",102089,["m_Text"]],"target":"Изтриване на герой"}
+{"id":["asset","resources.assets",102109,["m_Text"]],"target":"Информация"}
+{"id":["asset","resources.assets",102133,["m_Text"]],"target":"Прякор"}
+{"id":["asset","resources.assets",102138,["m_Text"]],"target":"Количество"}
+{"id":["asset","resources.assets",102147,["m_Text"]],"target":"Начална екипировка"}
+{"id":["asset","resources.assets",102148,["m_Text"]],"target":"Файл със запис"}
+{"id":["asset","resources.assets",102152,["m_Text"]],"target":"Управление с клавиатура и мишка"}
+{"id":["asset","resources.assets",102166,["m_Text"]],"target":"9999 корони"}
+{"id":["asset","resources.assets",102181,["m_Text"]],"target":"Контраст на допълнителния цвят"}
+{"id":["asset","resources.assets",102207,["m_Text"]],"target":"Награди:"}
+{"id":["asset","resources.assets",102220,["m_Text"]],"target":"Активно умение"}
+{"id":["asset","resources.assets",102230,["m_Text"]],"target":"Оттенък"}
+{"id":["asset","resources.assets",102254,["m_Text"]],"target":"Условие за използване"}
+{"id":["asset","resources.assets",102276,["m_Text"]],"target":"Контраст"}
+{"id":["asset","resources.assets",102294,["m_Text"]],"target":"Въведи парола..."}
+{"id":["asset","resources.assets",102303,["m_Text"]],"target":"Текст на диалога"}
+{"id":["asset","resources.assets",102311,["m_Text"]],"target":"Пинг"}
+{"id":["asset","resources.assets",102357,["m_Text"]],"target":"Страница ( 1 / 1 )"}
+{"id":["asset","resources.assets",102383,["m_Text"]],"target":"Наситеност"}
+{"id":["asset","resources.assets",102390,["m_Text"]],"target":"Сила"}
+{"id":["asset","resources.assets",102398,["m_Text"]],"target":"0 играчи в лобито"}
+{"id":["asset","resources.assets",102402,["m_Text"]],"target":"Освобождаване на душата"}
+{"id":["asset","resources.assets",102434,["m_Text"]],"target":"Маг. крит. удар %"}
+{"id":["asset","resources.assets",102439,["m_Text"]],"target":"Опции"}
+{"id":["asset","resources.assets",102473,["m_Text"]],"target":"Присъединяване"}
+{"id":["asset","resources.assets",102474,["m_Text"]],"target":"Име на расата"}

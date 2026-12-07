@@ -8,6 +8,8 @@ and select a language in **Settings → Mods → Language**.
 
 [Rebuild the 0.1.1 compatibility package](installer/README.md#rebuild-the-011-r2modman-compatibility-package)
 
+[Restore the accepted Windows 0.1.3 release and rebuild inputs](ARCHIVE.md)
+
 Use `installer/build_thunderstore_011_compat.py` for the maintained package and
 `installer/localyssation-compat/` for its engine compatibility changes. The
 game text adapter is in `integration/ui/`. Shared interface captions are in

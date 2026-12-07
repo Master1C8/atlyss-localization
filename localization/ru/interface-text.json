@@ -1,0 +1,2880 @@
+{
+  "sourceBuild": 21474249,
+  "locale": "ru",
+  "sourceInventorySha256": "714aa059e233fd0b1ea6967cdbe8af2f7101b647a8c5d6c4462bfffc5fb3b1d0",
+  "entries": [
+    {
+      "sourceText": "Far",
+      "count": 11,
+      "targetText": "Далеко"
+    },
+    {
+      "sourceText": "Tab Menu",
+      "count": 4,
+      "targetText": "Меню вкладок"
+    },
+    {
+      "sourceText": "Cancel",
+      "count": 38,
+      "targetText": "Отмена"
+    },
+    {
+      "sourceText": "Nametag Settings",
+      "count": 4,
+      "targetText": "Настройки отображения имён"
+    },
+    {
+      "sourceText": "Confirm / Jump",
+      "count": 4,
+      "targetText": "Подтвердить / Прыжок"
+    },
+    {
+      "sourceText": "Jump",
+      "count": 4,
+      "targetText": "Прыжок"
+    },
+    {
+      "sourceText": "Attack (Hold)\nUI Select +",
+      "count": 4,
+      "targetText": "Атака (удерживать)\nСледующий пункт меню"
+    },
+    {
+      "sourceText": "Keybind",
+      "count": 149,
+      "targetText": "Клавиша"
+    },
+    {
+      "sourceText": "Swap Loadout\nSkill Slot",
+      "count": 4,
+      "targetText": "Сменить набор\nЯчейка умения"
+    },
+    {
+      "sourceText": "Very Near",
+      "count": 4,
+      "targetText": "Очень близко"
+    },
+    {
+      "sourceText": "Near",
+      "count": 4,
+      "targetText": "Близко"
+    },
+    {
+      "sourceText": "Very Far",
+      "count": 4,
+      "targetText": "Очень далеко"
+    },
+    {
+      "sourceText": "Reset Camera",
+      "count": 4,
+      "targetText": "Сбросить положение камеры"
+    },
+    {
+      "sourceText": "Toggle On / Off",
+      "count": 3,
+      "targetText": "Вкл. / Выкл."
+    },
+    {
+      "sourceText": "Quick Slot 1",
+      "count": 4,
+      "targetText": "Быстрая ячейка 1"
+    },
+    {
+      "sourceText": "Quest Tab",
+      "count": 4,
+      "targetText": "Вкладка заданий"
+    },
+    {
+      "sourceText": "Display Settings",
+      "count": 4,
+      "targetText": "Настройки изображения"
+    },
+    {
+      "sourceText": "In-Game UI Settings",
+      "count": 4,
+      "targetText": "Настройки игрового интерфейса"
+    },
+    {
+      "sourceText": "Camera Y Position",
+      "count": 4,
+      "targetText": "Положение камеры по Y"
+    },
+    {
+      "sourceText": "Persist (Ctrl + F12) disconnect hotkey in-game",
+      "count": 4,
+      "targetText": "Оставить Ctrl + F12 для отключения в игре"
+    },
+    {
+      "sourceText": "Hide Minimap",
+      "count": 4,
+      "targetText": "Скрыть мини-карту"
+    },
+    {
+      "sourceText": "Audio Settings",
+      "count": 4,
+      "targetText": "Настройки звука"
+    },
+    {
+      "sourceText": "Screen Mode",
+      "count": 4,
+      "targetText": "Режим экрана"
+    },
+    {
+      "sourceText": "Block",
+      "count": 4,
+      "targetText": "Блок"
+    },
+    {
+      "sourceText": "Screen Resolution",
+      "count": 4,
+      "targetText": "Разрешение экрана"
+    },
+    {
+      "sourceText": "5",
+      "count": 15,
+      "targetText": "5",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "90",
+      "count": 4,
+      "targetText": "90",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Detect Analog Stick",
+      "count": 4,
+      "targetText": "Определить аналоговый стик"
+    },
+    {
+      "sourceText": "Zoom out camera\nItem Quickslot",
+      "count": 4,
+      "targetText": "Отдалить камеру\nБыстрая ячейка предмета"
+    },
+    {
+      "sourceText": "Option A",
+      "count": 38,
+      "targetText": "Вариант A"
+    },
+    {
+      "sourceText": "Audio",
+      "count": 3,
+      "targetText": "Звук"
+    },
+    {
+      "sourceText": "Hide Skill Point Notice Panel",
+      "count": 4,
+      "targetText": "Скрыть уведомление об очках умений"
+    },
+    {
+      "sourceText": "Texture Filtering",
+      "count": 4,
+      "targetText": "Фильтрация текстур"
+    },
+    {
+      "sourceText": "Skill Slot 4",
+      "count": 4,
+      "targetText": "Ячейка умения 4"
+    },
+    {
+      "sourceText": "Dash",
+      "count": 4,
+      "targetText": "Рывок"
+    },
+    {
+      "sourceText": "Input Settings",
+      "count": 4,
+      "targetText": "Настройки управления"
+    },
+    {
+      "sourceText": "Chatbox Settings",
+      "count": 4,
+      "targetText": "Настройки чата"
+    },
+    {
+      "sourceText": "Skill Slot 2",
+      "count": 4,
+      "targetText": "Ячейка умения 2"
+    },
+    {
+      "sourceText": "Block (Hold)\nUI Select -",
+      "count": 4,
+      "targetText": "Блок (удерживать)\nПредыдущий пункт меню"
+    },
+    {
+      "sourceText": "Disabled",
+      "count": 8,
+      "targetText": "Выключено"
+    },
+    {
+      "sourceText": "2x Multi Sampling",
+      "count": 4,
+      "targetText": "Мультисэмплинг 2x"
+    },
+    {
+      "sourceText": "4x Multi Sampling",
+      "count": 4,
+      "targetText": "Мультисэмплинг 4x"
+    },
+    {
+      "sourceText": "8x Multi Sampling",
+      "count": 4,
+      "targetText": "Мультисэмплинг 8x"
+    },
+    {
+      "sourceText": "Skill Slot 5",
+      "count": 4,
+      "targetText": "Ячейка умения 5"
+    },
+    {
+      "sourceText": "Hold Strafe Key",
+      "count": 8,
+      "targetText": "Удерживать клавишу движения боком"
+    },
+    {
+      "sourceText": "Hide Ping Counter <color=cyan>(PING XXms)</color>",
+      "count": 4,
+      "targetText": "Скрыть счётчик задержки <color=cyan>(ПИНГ XX мс)</color>"
+    },
+    {
+      "sourceText": "Input Type",
+      "count": 4,
+      "targetText": "Устройство ввода"
+    },
+    {
+      "sourceText": "Interact\nSkill Slot",
+      "count": 4,
+      "targetText": "Взаимодействие\nЯчейка умения"
+    },
+    {
+      "sourceText": "Movement\nSheathe Weapon (Press)",
+      "count": 4,
+      "targetText": "Движение\nУбрать оружие (нажать)"
+    },
+    {
+      "sourceText": "Post Processing",
+      "count": 4,
+      "targetText": "Постобработка"
+    },
+    {
+      "sourceText": "Camera Sensitivity",
+      "count": 4,
+      "targetText": "Чувствительность камеры"
+    },
+    {
+      "sourceText": "Enable Bitcrush Shader",
+      "count": 4,
+      "targetText": "Включить шейдер пикселизации"
+    },
+    {
+      "sourceText": "Disable Enchantment Glow Effect",
+      "count": 4,
+      "targetText": "Отключить свечение зачарования"
+    },
+    {
+      "sourceText": "Reset",
+      "count": 20,
+      "targetText": "Сбросить"
+    },
+    {
+      "sourceText": "Recall\nItem Quickslot",
+      "count": 4,
+      "targetText": "Возврат\nБыстрая ячейка предмета"
+    },
+    {
+      "sourceText": "Mouse & Keyboard",
+      "count": 8,
+      "targetText": "Мышь и клавиатура"
+    },
+    {
+      "sourceText": "Lock On",
+      "count": 4,
+      "targetText": "Захват цели"
+    },
+    {
+      "sourceText": "Camera Smoothing",
+      "count": 4,
+      "targetText": "Сглаживание камеры"
+    },
+    {
+      "sourceText": "Stats Tab",
+      "count": 4,
+      "targetText": "Вкладка характеристик"
+    },
+    {
+      "sourceText": "Hide Stat Point Notice Panel",
+      "count": 4,
+      "targetText": "Скрыть уведомление об очках характеристик"
+    },
+    {
+      "sourceText": "Quick Slot 4",
+      "count": 4,
+      "targetText": "Быстрая ячейка 4"
+    },
+    {
+      "sourceText": "Camera Control",
+      "count": 8,
+      "targetText": "Управление камерой"
+    },
+    {
+      "sourceText": "Quick Slot 3",
+      "count": 4,
+      "targetText": "Быстрая ячейка 3"
+    },
+    {
+      "sourceText": "Apply",
+      "count": 10,
+      "targetText": "Применить"
+    },
+    {
+      "sourceText": "Music Volume",
+      "count": 4,
+      "targetText": "Громкость музыки"
+    },
+    {
+      "sourceText": "Mute Music",
+      "count": 4,
+      "targetText": "Выключить музыку"
+    },
+    {
+      "sourceText": "Cursor Graphic",
+      "count": 4,
+      "targetText": "Вид курсора"
+    },
+    {
+      "sourceText": "Anisotropic Filtering",
+      "count": 4,
+      "targetText": "Анизотропная фильтрация"
+    },
+    {
+      "sourceText": "Fade Chat Text",
+      "count": 4,
+      "targetText": "Скрывать текст чата со временем"
+    },
+    {
+      "sourceText": "Down",
+      "count": 4,
+      "targetText": "Вниз"
+    },
+    {
+      "sourceText": "Skill / Item Slot Selection (Hold)\nUI Navigation",
+      "count": 4,
+      "targetText": "Выбор ячейки умения или предмета (удерживать)\nНавигация по меню"
+    },
+    {
+      "sourceText": "Host Console",
+      "count": 10,
+      "targetText": "Консоль хоста"
+    },
+    {
+      "sourceText": "Fade Game Feed Text",
+      "count": 4,
+      "targetText": "Скрывать ленту событий со временем"
+    },
+    {
+      "sourceText": "Texture Quality",
+      "count": 4,
+      "targetText": "Качество текстур"
+    },
+    {
+      "sourceText": "Up ",
+      "count": 4,
+      "targetText": "Вверх "
+    },
+    {
+      "sourceText": "Strafe / Aim Mode",
+      "count": 4,
+      "targetText": "Движение боком / Прицеливание"
+    },
+    {
+      "sourceText": "Render Distance",
+      "count": 4,
+      "targetText": "Дальность отрисовки"
+    },
+    {
+      "sourceText": "2.8",
+      "count": 4,
+      "targetText": "2.8",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Strafe While Holding Weapon",
+      "count": 4,
+      "targetText": "Двигаться боком с оружием в руках"
+    },
+    {
+      "sourceText": "Hide Value Number Icons",
+      "count": 4,
+      "targetText": "Скрыть значки рядом с числами"
+    },
+    {
+      "sourceText": "Sit",
+      "count": 4,
+      "targetText": "Сесть"
+    },
+    {
+      "sourceText": "Flag for PvP when available",
+      "count": 4,
+      "targetText": "Включать PvP при возможности"
+    },
+    {
+      "sourceText": "PvP Flag Toggle",
+      "count": 4,
+      "targetText": "Переключить статус PvP"
+    },
+    {
+      "sourceText": "Mute Application",
+      "count": 4,
+      "targetText": "Выключить звук игры"
+    },
+    {
+      "sourceText": "Hide Player Instance Counter",
+      "count": 4,
+      "targetText": "Скрыть число игроков в локации"
+    },
+    {
+      "sourceText": "Action",
+      "count": 4,
+      "targetText": "Действие"
+    },
+    {
+      "sourceText": "Strafe While Casting Offensive Skills",
+      "count": 4,
+      "targetText": "Двигаться боком при применении атакующих умений"
+    },
+    {
+      "sourceText": "Netplay Settings",
+      "count": 4,
+      "targetText": "Настройки сетевой игры"
+    },
+    {
+      "sourceText": "Reset Bindings",
+      "count": 8,
+      "targetText": "Сбросить привязки"
+    },
+    {
+      "sourceText": "Audio Channels",
+      "count": 4,
+      "targetText": "Аудиоканалы"
+    },
+    {
+      "sourceText": "Bilinear (Smooth)",
+      "count": 8,
+      "targetText": "Билинейная (плавная)"
+    },
+    {
+      "sourceText": "Nearest (Crunchy)",
+      "count": 4,
+      "targetText": "Точечная (резкие границы)"
+    },
+    {
+      "sourceText": "Left",
+      "count": 4,
+      "targetText": "Влево"
+    },
+    {
+      "sourceText": "Camera X Position",
+      "count": 4,
+      "targetText": "Положение камеры по X"
+    },
+    {
+      "sourceText": "Gamepad",
+      "count": 4,
+      "targetText": "Геймпад"
+    },
+    {
+      "sourceText": "Hide Game UI",
+      "count": 4,
+      "targetText": "Скрыть интерфейс игры"
+    },
+    {
+      "sourceText": "Select Option",
+      "count": 3,
+      "targetText": "Выбрать вариант"
+    },
+    {
+      "sourceText": "Gamepad Layout",
+      "count": 4,
+      "targetText": "Раскладка геймпада"
+    },
+    {
+      "sourceText": "Windowed",
+      "count": 8,
+      "targetText": "В окне"
+    },
+    {
+      "sourceText": "Fullscreen (Borderless)",
+      "count": 4,
+      "targetText": "Во весь экран без рамки"
+    },
+    {
+      "sourceText": "Fullscreen",
+      "count": 4,
+      "targetText": "Во весь экран"
+    },
+    {
+      "sourceText": "Field Of View",
+      "count": 4,
+      "targetText": "Поле зрения"
+    },
+    {
+      "sourceText": "Open Tab Menu",
+      "count": 4,
+      "targetText": "Открыть меню вкладок"
+    },
+    {
+      "sourceText": "Hide NPC Head Icons",
+      "count": 4,
+      "targetText": "Скрыть значки над NPC"
+    },
+    {
+      "sourceText": "Enable Screen Shake",
+      "count": 4,
+      "targetText": "Включить тряску экрана"
+    },
+    {
+      "sourceText": "Game",
+      "count": 3,
+      "targetText": "Игра"
+    },
+    {
+      "sourceText": "Hide Quest Tracker",
+      "count": 4,
+      "targetText": "Скрыть список отслеживаемых заданий"
+    },
+    {
+      "sourceText": "Consumable Quick Slots",
+      "count": 4,
+      "targetText": "Быстрые ячейки расходников"
+    },
+    {
+      "sourceText": "Swap Loadout",
+      "count": 4,
+      "targetText": "Сменить набор"
+    },
+    {
+      "sourceText": "Strafing",
+      "count": 4,
+      "targetText": "Движение боком"
+    },
+    {
+      "sourceText": "Accessibility Settings",
+      "count": 4,
+      "targetText": "Настройки доступности"
+    },
+    {
+      "sourceText": "Skills Tab",
+      "count": 4,
+      "targetText": "Вкладка умений"
+    },
+    {
+      "sourceText": "Reposition Camera\nLock on (Press)",
+      "count": 4,
+      "targetText": "Вернуть камеру\nЗахват цели (нажать)"
+    },
+    {
+      "sourceText": "Enable Underwater Distortion Shader",
+      "count": 4,
+      "targetText": "Включить шейдер подводного искажения"
+    },
+    {
+      "sourceText": "Disable Suggestive Jiggle Bones",
+      "count": 4,
+      "targetText": "Отключить покачивание частей тела"
+    },
+    {
+      "sourceText": "GUI Volume",
+      "count": 4,
+      "targetText": "Громкость интерфейса"
+    },
+    {
+      "sourceText": "Master Volume",
+      "count": 4,
+      "targetText": "Общая громкость"
+    },
+    {
+      "sourceText": "Item Tab",
+      "count": 4,
+      "targetText": "Вкладка предметов"
+    },
+    {
+      "sourceText": "Invert Y Camera",
+      "count": 4,
+      "targetText": "Инвертировать ось Y камеры"
+    },
+    {
+      "sourceText": "Open Chat",
+      "count": 4,
+      "targetText": "Открыть чат"
+    },
+    {
+      "sourceText": "Camera Display Settings",
+      "count": 4,
+      "targetText": "Настройки камеры"
+    },
+    {
+      "sourceText": "Open Lexicon",
+      "count": 4,
+      "targetText": "Открыть лексикон"
+    },
+    {
+      "sourceText": "Sit down\nItem Quickslot",
+      "count": 4,
+      "targetText": "Сесть\nБыстрая ячейка предмета"
+    },
+    {
+      "sourceText": "Display [HOST] Tag on Host Character",
+      "count": 4,
+      "targetText": "Показывать метку [HOST] у имени хоста"
+    },
+    {
+      "sourceText": "Zoom in camera\nItem Quickslot",
+      "count": 4,
+      "targetText": "Приблизить камеру\nБыстрая ячейка предмета"
+    },
+    {
+      "sourceText": "Interface",
+      "count": 4,
+      "targetText": "Интерфейс"
+    },
+    {
+      "sourceText": "Charge Attack",
+      "count": 4,
+      "targetText": "Заряженная атака"
+    },
+    {
+      "sourceText": "Anti Aliasing",
+      "count": 4,
+      "targetText": "Сглаживание"
+    },
+    {
+      "sourceText": "Display Local Character Name Tag",
+      "count": 4,
+      "targetText": "Показывать имя своего персонажа"
+    },
+    {
+      "sourceText": "Game Volume",
+      "count": 4,
+      "targetText": "Громкость игры"
+    },
+    {
+      "sourceText": "Attack",
+      "count": 4,
+      "targetText": "Атака"
+    },
+    {
+      "sourceText": "Loading...",
+      "count": 2,
+      "targetText": "Загрузка…"
+    },
+    {
+      "sourceText": "Toggle Strafe Key",
+      "count": 4,
+      "targetText": "Переключать движение боком нажатием"
+    },
+    {
+      "sourceText": "Who Tab",
+      "count": 4,
+      "targetText": "Вкладка «Игроки»"
+    },
+    {
+      "sourceText": "Interact",
+      "count": 4,
+      "targetText": "Взаимодействие"
+    },
+    {
+      "sourceText": "Strafe",
+      "count": 4,
+      "targetText": "Двигаться боком"
+    },
+    {
+      "sourceText": "Invert X Camera",
+      "count": 4,
+      "targetText": "Инвертировать ось X камеры"
+    },
+    {
+      "sourceText": "Display Global Nametags <color=cyan>(@XX)</color>",
+      "count": 4,
+      "targetText": "Показывать глобальные имена <color=cyan>(@XX)</color>"
+    },
+    {
+      "sourceText": "High",
+      "count": 8,
+      "targetText": "Высокое"
+    },
+    {
+      "sourceText": "Right",
+      "count": 4,
+      "targetText": "Вправо"
+    },
+    {
+      "sourceText": "Ambience Volume\n",
+      "count": 4,
+      "targetText": "Громкость окружения\n"
+    },
+    {
+      "sourceText": "Display",
+      "count": 3,
+      "targetText": "Изображение"
+    },
+    {
+      "sourceText": "Vertical Sync",
+      "count": 4,
+      "targetText": "Вертикальная синхронизация"
+    },
+    {
+      "sourceText": "Disable Mob Gibbing Effect",
+      "count": 4,
+      "targetText": "Отключить разлёт частей тел противников"
+    },
+    {
+      "sourceText": "Cancel / Dash\nSkill Slot",
+      "count": 4,
+      "targetText": "Отмена / Рывок\nЯчейка умения"
+    },
+    {
+      "sourceText": "Disable Undergarments",
+      "count": 4,
+      "targetText": "Скрыть нижнее бельё"
+    },
+    {
+      "sourceText": "Sheathe / Unsheathe Weapon",
+      "count": 4,
+      "targetText": "Убрать / Достать оружие"
+    },
+    {
+      "sourceText": "Display Action Slot Cooldown Counters",
+      "count": 4,
+      "targetText": "Показывать время перезарядки в ячейках действий"
+    },
+    {
+      "sourceText": "(Hosting) Allow Unicode",
+      "count": 4,
+      "targetText": "Разрешить Юникод в своём лобби"
+    },
+    {
+      "sourceText": "Recall",
+      "count": 4,
+      "targetText": "Возврат"
+    },
+    {
+      "sourceText": "Skill Slot 1",
+      "count": 4,
+      "targetText": "Ячейка умения 1"
+    },
+    {
+      "sourceText": "Skill Slot 6",
+      "count": 4,
+      "targetText": "Ячейка умения 6"
+    },
+    {
+      "sourceText": "Controls",
+      "count": 3,
+      "targetText": "Управление"
+    },
+    {
+      "sourceText": "Cursor Settings",
+      "count": 4,
+      "targetText": "Настройки курсора"
+    },
+    {
+      "sourceText": "Movement",
+      "count": 4,
+      "targetText": "Движение"
+    },
+    {
+      "sourceText": "Hardware Cursor Mode",
+      "count": 4,
+      "targetText": "Аппаратный курсор"
+    },
+    {
+      "sourceText": "Skill Slot 3",
+      "count": 4,
+      "targetText": "Ячейка умения 3"
+    },
+    {
+      "sourceText": "Medium",
+      "count": 4,
+      "targetText": "Среднее"
+    },
+    {
+      "sourceText": "Low",
+      "count": 4,
+      "targetText": "Низкое"
+    },
+    {
+      "sourceText": "Very Low",
+      "count": 4,
+      "targetText": "Очень низкое"
+    },
+    {
+      "sourceText": "Hide FPS Counter <color=cyan>(FPS XX)</color>",
+      "count": 4,
+      "targetText": "Скрыть счётчик кадров <color=cyan>(FPS XX)</color>"
+    },
+    {
+      "sourceText": "Strafe While Attacking + Movement",
+      "count": 4,
+      "targetText": "Двигаться боком при атаке в движении"
+    },
+    {
+      "sourceText": "Voice Volume\n",
+      "count": 4,
+      "targetText": "Громкость голосов\n"
+    },
+    {
+      "sourceText": "Quick Slot 2",
+      "count": 4,
+      "targetText": "Быстрая ячейка 2"
+    },
+    {
+      "sourceText": "Subscene Name",
+      "count": 3,
+      "targetText": "Название подобласти"
+    },
+    {
+      "sourceText": "Game Logic Feed",
+      "count": 3,
+      "targetText": "Лента событий"
+    },
+    {
+      "sourceText": "Soulbound Skill",
+      "count": 4,
+      "targetText": "Умение души"
+    },
+    {
+      "sourceText": "Chatbox",
+      "count": 3,
+      "targetText": "Чат"
+    },
+    {
+      "sourceText": "Trigger Message",
+      "count": 3,
+      "targetText": "Сообщение события"
+    },
+    {
+      "sourceText": "Skill Name",
+      "count": 18,
+      "targetText": "Название умения"
+    },
+    {
+      "sourceText": "Misc. Brightness",
+      "count": 9,
+      "targetText": "Яркость прочего"
+    },
+    {
+      "sourceText": "0",
+      "count": 97,
+      "targetText": "0",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Resource Node (lv-0)",
+      "count": 3,
+      "targetText": "Место добычи (ур. 0)"
+    },
+    {
+      "sourceText": "Return",
+      "count": 25,
+      "targetText": "Назад"
+    },
+    {
+      "sourceText": "Waiting for Party Leader...",
+      "count": 4,
+      "targetText": "Ожидание лидера группы…"
+    },
+    {
+      "sourceText": "lv-1",
+      "count": 3,
+      "targetText": "ур. 1"
+    },
+    {
+      "sourceText": "Mgk. Critical",
+      "count": 3,
+      "targetText": "Крит. удар магией"
+    },
+    {
+      "sourceText": "Modify",
+      "count": 9,
+      "targetText": "Изменить"
+    },
+    {
+      "sourceText": "Tail",
+      "count": 9,
+      "targetText": "Хвост"
+    },
+    {
+      "sourceText": "0 / 99",
+      "count": 4,
+      "targetText": "0 / 99",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Quest Objective:",
+      "count": 4,
+      "targetText": "Цель задания:"
+    },
+    {
+      "sourceText": "22",
+      "count": 16,
+      "targetText": "22",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Brightness",
+      "count": 27,
+      "targetText": "Яркость"
+    },
+    {
+      "sourceText": "II",
+      "count": 13,
+      "targetText": "II",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Bottom",
+      "count": 9,
+      "targetText": "Бёдра"
+    },
+    {
+      "sourceText": "/",
+      "count": 6,
+      "targetText": "/",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "(0)",
+      "count": 21,
+      "targetText": "(0)",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Damage / Base Stat Info Tag",
+      "count": 3,
+      "targetText": "Урон и базовые характеристики"
+    },
+    {
+      "sourceText": "99",
+      "count": 55,
+      "targetText": "99",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Enchant Item",
+      "count": 4,
+      "targetText": "Зачаровать предмет"
+    },
+    {
+      "sourceText": "Misc. Saturation",
+      "count": 9,
+      "targetText": "Насыщенность прочего"
+    },
+    {
+      "sourceText": "Atlyss Lobby",
+      "count": 6,
+      "targetText": "Atlyss Lobby",
+      "retentionReason": "Default lobby name. The exact same literal is serialized in InputField and in its backing display text."
+    },
+    {
+      "sourceText": "Hair Hue",
+      "count": 9,
+      "targetText": "Тон волос"
+    },
+    {
+      "sourceText": "12",
+      "count": 76,
+      "targetText": "12",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Class Name",
+      "count": 8,
+      "targetText": "Название класса"
+    },
+    {
+      "sourceText": "*Public lobbies will be advertised for anyone to join.",
+      "count": 3,
+      "targetText": "*Открытое лобби видно всем. К нему может подключиться любой игрок."
+    },
+    {
+      "sourceText": "0 Currency",
+      "count": 4,
+      "targetText": "0 крон"
+    },
+    {
+      "sourceText": "Shutdown Host (20 sec)",
+      "count": 2,
+      "targetText": "Выключить сервер (20 с)"
+    },
+    {
+      "sourceText": "Level Requirement",
+      "count": 3,
+      "targetText": "Требуемый уровень"
+    },
+    {
+      "sourceText": "V",
+      "count": 4,
+      "targetText": "V",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Belly",
+      "count": 9,
+      "targetText": "Живот"
+    },
+    {
+      "sourceText": "2",
+      "count": 40,
+      "targetText": "2",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Keyboard & Mouse Control",
+      "count": 3,
+      "targetText": "Клавиатура и мышь"
+    },
+    {
+      "sourceText": "III",
+      "count": 4,
+      "targetText": "III",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Arms",
+      "count": 9,
+      "targetText": "Руки"
+    },
+    {
+      "sourceText": "Nickname",
+      "count": 20,
+      "targetText": "Имя персонажа"
+    },
+    {
+      "sourceText": "Defense",
+      "count": 7,
+      "targetText": "Защита"
+    },
+    {
+      "sourceText": "VII",
+      "count": 4,
+      "targetText": "VII",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Stats",
+      "count": 9,
+      "targetText": "Характеристики"
+    },
+    {
+      "sourceText": "Phys. Crit %",
+      "count": 4,
+      "targetText": "Физ. крит. удар %"
+    },
+    {
+      "sourceText": "Close Console",
+      "count": 2,
+      "targetText": "Закрыть консоль"
+    },
+    {
+      "sourceText": "[Item Rarity]",
+      "count": 3,
+      "targetText": "[Редкость предмета]"
+    },
+    {
+      "sourceText": "Portal Caption Prompt",
+      "count": 2,
+      "targetText": "Подпись портала"
+    },
+    {
+      "sourceText": "Head",
+      "count": 9,
+      "targetText": "Голова"
+    },
+    {
+      "sourceText": "00:00",
+      "count": 4,
+      "targetText": "00:00",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Hair",
+      "count": 18,
+      "targetText": "Волосы"
+    },
+    {
+      "sourceText": "Equip Item Name",
+      "count": 3,
+      "targetText": "Название снаряжения"
+    },
+    {
+      "sourceText": "Transmogrify",
+      "count": 5,
+      "targetText": "Трансмогрифицировать"
+    },
+    {
+      "sourceText": "VIII",
+      "count": 4,
+      "targetText": "VIII",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Options",
+      "count": 4,
+      "targetText": "Настройки"
+    },
+    {
+      "sourceText": "0 / 0 (0.0%)",
+      "count": 7,
+      "targetText": "0 / 0 (0.0%)",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Enter Name...",
+      "count": 4,
+      "targetText": "Введи имя…"
+    },
+    {
+      "sourceText": "Buy Single Item",
+      "count": 4,
+      "targetText": "Купить один предмет"
+    },
+    {
+      "sourceText": "Max Mana",
+      "count": 7,
+      "targetText": "Максимум маны"
+    },
+    {
+      "sourceText": "Drop Item",
+      "count": 4,
+      "targetText": "Выбросить предмет"
+    },
+    {
+      "sourceText": "Mov Spd %",
+      "count": 4,
+      "targetText": "Скорость движения %"
+    },
+    {
+      "sourceText": "Cancel Selection",
+      "count": 4,
+      "targetText": "Отменить выбор"
+    },
+    {
+      "sourceText": "Buy",
+      "count": 5,
+      "targetText": "Купить"
+    },
+    {
+      "sourceText": "x999",
+      "count": 8,
+      "targetText": "x999",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Lobby Name",
+      "count": 4,
+      "targetText": "Название лобби"
+    },
+    {
+      "sourceText": "Ears",
+      "count": 9,
+      "targetText": "Уши"
+    },
+    {
+      "sourceText": "#Party",
+      "count": 3,
+      "targetText": "#Группа"
+    },
+    {
+      "sourceText": "Enter Dungeon (LVX-XX)",
+      "count": 12,
+      "targetText": "Войти в подземелье (ур. X–XX)"
+    },
+    {
+      "sourceText": "Body",
+      "count": 18,
+      "targetText": "Тело"
+    },
+    {
+      "sourceText": "Water Resist",
+      "count": 3,
+      "targetText": "Сопр. воде"
+    },
+    {
+      "sourceText": "Item Description",
+      "count": 3,
+      "targetText": "Описание предмета"
+    },
+    {
+      "sourceText": "Hair Saturation",
+      "count": 9,
+      "targetText": "Насыщенность волос"
+    },
+    {
+      "sourceText": "Select Character",
+      "count": 4,
+      "targetText": "Выбрать персонажа"
+    },
+    {
+      "sourceText": "Mouth",
+      "count": 9,
+      "targetText": "Рот"
+    },
+    {
+      "sourceText": "Dualos",
+      "count": 6,
+      "targetText": "Дуалос"
+    },
+    {
+      "sourceText": "Host",
+      "count": 6,
+      "targetText": "Хост"
+    },
+    {
+      "sourceText": "Generic Tooltip Box",
+      "count": 3,
+      "targetText": "Подсказка"
+    },
+    {
+      "sourceText": "Misc",
+      "count": 18,
+      "targetText": "Прочее"
+    },
+    {
+      "sourceText": "Vitality",
+      "count": 5,
+      "targetText": "Живучесть"
+    },
+    {
+      "sourceText": "Hidden Lobbies: 0",
+      "count": 3,
+      "targetText": "Скрытые лобби: 0"
+    },
+    {
+      "sourceText": "+0000",
+      "count": 51,
+      "targetText": "+0000",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Mgk. Defense",
+      "count": 7,
+      "targetText": "Защита от магии"
+    },
+    {
+      "sourceText": "Skill Points",
+      "count": 4,
+      "targetText": "Очки умений"
+    },
+    {
+      "sourceText": "Sell Item",
+      "count": 4,
+      "targetText": "Продать предмет"
+    },
+    {
+      "sourceText": "Refreshing...",
+      "count": 4,
+      "targetText": "Обновление…"
+    },
+    {
+      "sourceText": "Connections: 99 / 99",
+      "count": 2,
+      "targetText": "Подключения: 99 / 99"
+    },
+    {
+      "sourceText": "- Sell Item -",
+      "count": 4,
+      "targetText": "- Продать предмет -"
+    },
+    {
+      "sourceText": "Lock Hair Color",
+      "count": 9,
+      "targetText": "Закрепить цвет волос"
+    },
+    {
+      "sourceText": "120000x",
+      "count": 3,
+      "targetText": "120000x",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Eyes",
+      "count": 9,
+      "targetText": "Глаза"
+    },
+    {
+      "sourceText": "2.5",
+      "count": 19,
+      "targetText": "2.5",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Contrast",
+      "count": 27,
+      "targetText": "Контраст"
+    },
+    {
+      "sourceText": "Hue",
+      "count": 27,
+      "targetText": "Тон"
+    },
+    {
+      "sourceText": "Dexterity",
+      "count": 5,
+      "targetText": "Ловкость"
+    },
+    {
+      "sourceText": "Toggle Quest Track",
+      "count": 4,
+      "targetText": "Переключить отслеживание задания"
+    },
+    {
+      "sourceText": "F",
+      "count": 3,
+      "targetText": "F",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Take",
+      "count": 4,
+      "targetText": "Взять"
+    },
+    {
+      "sourceText": "Quit Game",
+      "count": 7,
+      "targetText": "Выйти из игры"
+    },
+    {
+      "sourceText": "Singleplayer",
+      "count": 7,
+      "targetText": "Одиночная игра"
+    },
+    {
+      "sourceText": "Max Stamina",
+      "count": 7,
+      "targetText": "Максимум выносливости"
+    },
+    {
+      "sourceText": "Ping: 120ms ",
+      "count": 4,
+      "targetText": "Задержка: 120 мс "
+    },
+    {
+      "sourceText": "Body Contrast",
+      "count": 9,
+      "targetText": "Контраст тела"
+    },
+    {
+      "sourceText": "Head Width",
+      "count": 9,
+      "targetText": "Ширина головы"
+    },
+    {
+      "sourceText": "Value",
+      "count": 6,
+      "targetText": "Цена"
+    },
+    {
+      "sourceText": "Enter @Nickname...",
+      "count": 4,
+      "targetText": "Введи @имя…"
+    },
+    {
+      "sourceText": "Multiplayer",
+      "count": 6,
+      "targetText": "Сетевая игра"
+    },
+    {
+      "sourceText": "Test Name",
+      "count": 3,
+      "targetText": "Тестовое имя"
+    },
+    {
+      "sourceText": "Navigate Panels",
+      "count": 7,
+      "targetText": "Переход между панелями"
+    },
+    {
+      "sourceText": "I",
+      "count": 13,
+      "targetText": "I",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Body Saturation",
+      "count": 9,
+      "targetText": "Насыщенность тела"
+    },
+    {
+      "sourceText": "Class Requirement",
+      "count": 3,
+      "targetText": "Требуемый класс"
+    },
+    {
+      "sourceText": "Body  Texture",
+      "count": 9,
+      "targetText": "Текстура тела"
+    },
+    {
+      "sourceText": "Mirror Body",
+      "count": 9,
+      "targetText": "Отразить тело"
+    },
+    {
+      "sourceText": "Items",
+      "count": 4,
+      "targetText": "Предметы"
+    },
+    {
+      "sourceText": "Fire Resist",
+      "count": 3,
+      "targetText": "Сопр. огню"
+    },
+    {
+      "sourceText": "Steam Name",
+      "count": 3,
+      "targetText": "Имя в Steam"
+    },
+    {
+      "sourceText": "Join Party",
+      "count": 7,
+      "targetText": "Вступить в группу"
+    },
+    {
+      "sourceText": "Color",
+      "count": 9,
+      "targetText": "Цвет"
+    },
+    {
+      "sourceText": "Message Of The Day",
+      "count": 3,
+      "targetText": "Сообщение дня"
+    },
+    {
+      "sourceText": "Public",
+      "count": 6,
+      "targetText": "Открытое"
+    },
+    {
+      "sourceText": "Reset Appearance",
+      "count": 4,
+      "targetText": "Сбросить внешность"
+    },
+    {
+      "sourceText": "Gaia",
+      "count": 6,
+      "targetText": "Гайя"
+    },
+    {
+      "sourceText": "Race Name",
+      "count": 8,
+      "targetText": "Название расы"
+    },
+    {
+      "sourceText": "Teleport",
+      "count": 4,
+      "targetText": "Переместиться"
+    },
+    {
+      "sourceText": "Enter Password...",
+      "count": 6,
+      "targetText": "Введи пароль…"
+    },
+    {
+      "sourceText": "24/24",
+      "count": 9,
+      "targetText": "24/24",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Drop",
+      "count": 6,
+      "targetText": "Выбросить"
+    },
+    {
+      "sourceText": "EXP Next Lv",
+      "count": 4,
+      "targetText": "Опыт до след. ур."
+    },
+    {
+      "sourceText": "SET",
+      "count": 3,
+      "targetText": "ВКЛ."
+    },
+    {
+      "sourceText": "0/48",
+      "count": 12,
+      "targetText": "0/48",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Password",
+      "count": 2,
+      "targetText": "Пароль"
+    },
+    {
+      "sourceText": "Equipment",
+      "count": 13,
+      "targetText": "Снаряжение"
+    },
+    {
+      "sourceText": "Abandon",
+      "count": 4,
+      "targetText": "Отказаться"
+    },
+    {
+      "sourceText": "Lobby Realm",
+      "count": 3,
+      "targetText": "Мир лобби"
+    },
+    {
+      "sourceText": "Ban Peer",
+      "count": 2,
+      "targetText": "Заблокировать игрока"
+    },
+    {
+      "sourceText": "Server Name",
+      "count": 6,
+      "targetText": "Название сервера"
+    },
+    {
+      "sourceText": "Item Type",
+      "count": 3,
+      "targetText": "Тип предмета"
+    },
+    {
+      "sourceText": "Empty Slot",
+      "count": 21,
+      "targetText": "Пустая ячейка"
+    },
+    {
+      "sourceText": "Target Name",
+      "count": 3,
+      "targetText": "Имя цели"
+    },
+    {
+      "sourceText": "Noth",
+      "count": 6,
+      "targetText": "Нот"
+    },
+    {
+      "sourceText": "KEY",
+      "count": 23,
+      "targetText": "КЛАВИША"
+    },
+    {
+      "sourceText": "Invite to Lobby",
+      "count": 4,
+      "targetText": "Пригласить в лобби"
+    },
+    {
+      "sourceText": "Show / Hide",
+      "count": 4,
+      "targetText": "Показать / Скрыть"
+    },
+    {
+      "sourceText": "x00 Trade Item",
+      "count": 4,
+      "targetText": "x00 предметов для обмена"
+    },
+    {
+      "sourceText": "Apply Flux Stone (x00)",
+      "count": 4,
+      "targetText": "Использовать камень потока (x00)"
+    },
+    {
+      "sourceText": "Dex Power",
+      "count": 7,
+      "targetText": "Мощь ловкости"
+    },
+    {
+      "sourceText": "Name",
+      "count": 4,
+      "targetText": "Имя"
+    },
+    {
+      "sourceText": "Re-roll Stock",
+      "count": 4,
+      "targetText": "Обновить ассортимент"
+    },
+    {
+      "sourceText": "Q",
+      "count": 3,
+      "targetText": "Q",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Clients",
+      "count": 2,
+      "targetText": "Клиенты"
+    },
+    {
+      "sourceText": "Evasion",
+      "count": 3,
+      "targetText": "Уклонение"
+    },
+    {
+      "sourceText": "Create Character",
+      "count": 4,
+      "targetText": "Создать персонажа"
+    },
+    {
+      "sourceText": "Lobby Type",
+      "count": 3,
+      "targetText": "Тип лобби"
+    },
+    {
+      "sourceText": "Nature Resist",
+      "count": 3,
+      "targetText": "Сопр. природе"
+    },
+    {
+      "sourceText": "Sell",
+      "count": 5,
+      "targetText": "Продать"
+    },
+    {
+      "sourceText": "999",
+      "count": 5,
+      "targetText": "999",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Share Quest",
+      "count": 4,
+      "targetText": "Поделиться заданием"
+    },
+    {
+      "sourceText": "Initial Skill Descriptor",
+      "count": 4,
+      "targetText": "Описание начального умения"
+    },
+    {
+      "sourceText": "VI",
+      "count": 4,
+      "targetText": "VI",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Points",
+      "count": 4,
+      "targetText": "Очки"
+    },
+    {
+      "sourceText": "Nearby",
+      "count": 6,
+      "targetText": "Поблизости"
+    },
+    {
+      "sourceText": "Lobby Search",
+      "count": 3,
+      "targetText": "Поиск лобби"
+    },
+    {
+      "sourceText": "Worldwide",
+      "count": 3,
+      "targetText": "По всему миру"
+    },
+    {
+      "sourceText": "Cooldown Counter",
+      "count": 3,
+      "targetText": "Время перезарядки"
+    },
+    {
+      "sourceText": "Kick Peer",
+      "count": 2,
+      "targetText": "Отключить игрока"
+    },
+    {
+      "sourceText": "Take Item",
+      "count": 4,
+      "targetText": "Взять предмет"
+    },
+    {
+      "sourceText": "Shadow Resist",
+      "count": 3,
+      "targetText": "Сопр. тени"
+    },
+    {
+      "sourceText": "P",
+      "count": 3,
+      "targetText": "P",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Map Location Name",
+      "count": 16,
+      "targetText": "Название локации игрока"
+    },
+    {
+      "sourceText": "Enter Nickname...",
+      "count": 4,
+      "targetText": "Введи имя персонажа…"
+    },
+    {
+      "sourceText": "Use",
+      "count": 6,
+      "targetText": "Использовать"
+    },
+    {
+      "sourceText": "- Dungeon Name -",
+      "count": 4,
+      "targetText": "- Название подземелья -"
+    },
+    {
+      "sourceText": "Save and Quit Game?",
+      "count": 4,
+      "targetText": "Сохраниться и выйти из игры?"
+    },
+    {
+      "sourceText": "Option Select",
+      "count": 4,
+      "targetText": "Выбрать вариант"
+    },
+    {
+      "sourceText": "Don't display again",
+      "count": 3,
+      "targetText": "Больше не показывать"
+    },
+    {
+      "sourceText": "Use Tear (x00)",
+      "count": 3,
+      "targetText": "Использовать слезу (x00)"
+    },
+    {
+      "sourceText": "<< Previous",
+      "count": 3,
+      "targetText": "<< Назад"
+    },
+    {
+      "sourceText": "Quests",
+      "count": 4,
+      "targetText": "Задания"
+    },
+    {
+      "sourceText": "Gaia (PvE)",
+      "count": 4,
+      "targetText": "Гайя (PvE)"
+    },
+    {
+      "sourceText": "Evasion %",
+      "count": 4,
+      "targetText": "Уклонение %"
+    },
+    {
+      "sourceText": "Phys. Critical",
+      "count": 3,
+      "targetText": "Физ. критический удар"
+    },
+    {
+      "sourceText": "Level",
+      "count": 4,
+      "targetText": "Уровень"
+    },
+    {
+      "sourceText": "Confirm",
+      "count": 9,
+      "targetText": "Подтвердить"
+    },
+    {
+      "sourceText": "Character Race",
+      "count": 4,
+      "targetText": "Раса персонажа"
+    },
+    {
+      "sourceText": "Character Creation",
+      "count": 4,
+      "targetText": "Создание персонажа"
+    },
+    {
+      "sourceText": "Cast Timer Counter",
+      "count": 3,
+      "targetText": "Время применения"
+    },
+    {
+      "sourceText": "Your time is not over, little one...",
+      "count": 2,
+      "targetText": "Твоё время ещё не вышло, дитя…"
+    },
+    {
+      "sourceText": "Clear Log",
+      "count": 2,
+      "targetText": "Очистить журнал"
+    },
+    {
+      "sourceText": "Holy Resist",
+      "count": 3,
+      "targetText": "Сопр. свету"
+    },
+    {
+      "sourceText": "Error Prompt",
+      "count": 2,
+      "targetText": "Сообщение об ошибке"
+    },
+    {
+      "sourceText": "Enter Message...",
+      "count": 3,
+      "targetText": "Введи сообщение…"
+    },
+    {
+      "sourceText": "Saturation",
+      "count": 27,
+      "targetText": "Насыщенность"
+    },
+    {
+      "sourceText": "Body Hue",
+      "count": 9,
+      "targetText": "Тон тела"
+    },
+    {
+      "sourceText": "Equip Type",
+      "count": 3,
+      "targetText": "Тип снаряжения"
+    },
+    {
+      "sourceText": "Width",
+      "count": 9,
+      "targetText": "Ширина"
+    },
+    {
+      "sourceText": "Enter text...",
+      "count": 3,
+      "targetText": "Введи текст…"
+    },
+    {
+      "sourceText": "F2",
+      "count": 3,
+      "targetText": "F2",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Class",
+      "count": 4,
+      "targetText": "Класс"
+    },
+    {
+      "sourceText": "Hair Brightness",
+      "count": 9,
+      "targetText": "Яркость волос"
+    },
+    {
+      "sourceText": "Race Descriptor",
+      "count": 4,
+      "targetText": "Описание расы"
+    },
+    {
+      "sourceText": "Password Lobby",
+      "count": 3,
+      "targetText": "Лобби с паролем"
+    },
+    {
+      "sourceText": "Decline",
+      "count": 3,
+      "targetText": "Отклонить"
+    },
+    {
+      "sourceText": "Quest Selection",
+      "count": 4,
+      "targetText": "Выбор задания"
+    },
+    {
+      "sourceText": "Mind Skill",
+      "count": 3,
+      "targetText": "Параметр умения: Разум"
+    },
+    {
+      "sourceText": "00",
+      "count": 13,
+      "targetText": "00",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Earth Resist",
+      "count": 3,
+      "targetText": "Сопр. земле"
+    },
+    {
+      "sourceText": "Page ( 0 / 0 )",
+      "count": 4,
+      "targetText": "Страница ( 0 / 0 )"
+    },
+    {
+      "sourceText": "- Zone Type -",
+      "count": 3,
+      "targetText": "- Тип зоны -"
+    },
+    {
+      "sourceText": "30",
+      "count": 4,
+      "targetText": "30",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Host Console Log Terminal",
+      "count": 2,
+      "targetText": "Журнал консоли хоста"
+    },
+    {
+      "sourceText": "Delete Character",
+      "count": 8,
+      "targetText": "Удалить персонажа"
+    },
+    {
+      "sourceText": "Buy Item",
+      "count": 4,
+      "targetText": "Купить предмет"
+    },
+    {
+      "sourceText": "Save File",
+      "count": 4,
+      "targetText": "Файл сохранения"
+    },
+    {
+      "sourceText": "9999 Crowns",
+      "count": 5,
+      "targetText": "9999 крон"
+    },
+    {
+      "sourceText": "[Rarity]",
+      "count": 3,
+      "targetText": "[Редкость]"
+    },
+    {
+      "sourceText": "Rewards:",
+      "count": 5,
+      "targetText": "Награды:"
+    },
+    {
+      "sourceText": "250 EXP",
+      "count": 5,
+      "targetText": "250 опыта"
+    },
+    {
+      "sourceText": "Misc. Contrast",
+      "count": 9,
+      "targetText": "Контраст прочего"
+    },
+    {
+      "sourceText": "Attack Power",
+      "count": 7,
+      "targetText": "Мощь атаки"
+    },
+    {
+      "sourceText": "Quantity",
+      "count": 15,
+      "targetText": "Количество"
+    },
+    {
+      "sourceText": "Mgk. Crit %",
+      "count": 4,
+      "targetText": "Крит. удар магией %"
+    },
+    {
+      "sourceText": "Waiting for Party",
+      "count": 3,
+      "targetText": "Ожидание группы"
+    },
+    {
+      "sourceText": "Enter Server Message...",
+      "count": 2,
+      "targetText": "Введи сообщение сервера…"
+    },
+    {
+      "sourceText": "You Died.",
+      "count": 3,
+      "targetText": "Твоя жизнь оборвалась."
+    },
+    {
+      "sourceText": "World Portal",
+      "count": 4,
+      "targetText": "Портал миров"
+    },
+    {
+      "sourceText": "Height",
+      "count": 9,
+      "targetText": "Рост"
+    },
+    {
+      "sourceText": "Voice Pitch",
+      "count": 9,
+      "targetText": "Высота голоса"
+    },
+    {
+      "sourceText": "Apply Agility Stone (x00)",
+      "count": 4,
+      "targetText": "Использовать камень ловкости (x00)"
+    },
+    {
+      "sourceText": "Info",
+      "count": 2,
+      "targetText": "Сведения"
+    },
+    {
+      "sourceText": "Action Skill",
+      "count": 3,
+      "targetText": "Активное умение"
+    },
+    {
+      "sourceText": "Consumable Use Condition",
+      "count": 3,
+      "targetText": "Условие использования расходника"
+    },
+    {
+      "sourceText": "Ping",
+      "count": 4,
+      "targetText": "Задержка"
+    },
+    {
+      "sourceText": "Page ( 1 / 1 )",
+      "count": 4,
+      "targetText": "Страница ( 1 / 1 )"
+    },
+    {
+      "sourceText": "0 Players in Lobby",
+      "count": 4,
+      "targetText": "Игроков в лобби: 0"
+    },
+    {
+      "sourceText": "Release Soul",
+      "count": 3,
+      "targetText": "Отпустить душу"
+    },
+    {
+      "sourceText": "Store",
+      "count": 4,
+      "targetText": "Лавка"
+    },
+    {
+      "sourceText": "Chest",
+      "count": 9,
+      "targetText": "Грудь"
+    },
+    {
+      "sourceText": "Body Brightness",
+      "count": 9,
+      "targetText": "Яркость тела"
+    },
+    {
+      "sourceText": "Misc. Hue",
+      "count": 9,
+      "targetText": "Тон прочего"
+    },
+    {
+      "sourceText": "ATLYSS - Version 0.0.0a",
+      "count": 4,
+      "targetText": "ATLYSS — версия 0.0.0a"
+    },
+    {
+      "sourceText": "Item Storage",
+      "count": 4,
+      "targetText": "Хранилище предметов"
+    },
+    {
+      "sourceText": "F4",
+      "count": 3,
+      "targetText": "F4",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Quests Completed: 0",
+      "count": 4,
+      "targetText": "Выполнено заданий: 0"
+    },
+    {
+      "sourceText": "Race",
+      "count": 4,
+      "targetText": "Раса"
+    },
+    {
+      "sourceText": "Summary Text",
+      "count": 4,
+      "targetText": "Краткое описание"
+    },
+    {
+      "sourceText": "Hair Contrast",
+      "count": 9,
+      "targetText": "Контраст волос"
+    },
+    {
+      "sourceText": "Item Enchant",
+      "count": 4,
+      "targetText": "Зачарование предметов"
+    },
+    {
+      "sourceText": "Gamepad detected.\nSelect a control type.",
+      "count": 3,
+      "targetText": "Обнаружен геймпад.\nВыбери способ управления."
+    },
+    {
+      "sourceText": "Split",
+      "count": 5,
+      "targetText": "Разделить"
+    },
+    {
+      "sourceText": "9999",
+      "count": 5,
+      "targetText": "9999",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Unspent Points",
+      "count": 5,
+      "targetText": "Свободные очки"
+    },
+    {
+      "sourceText": "Accept Quest",
+      "count": 4,
+      "targetText": "Принять задание"
+    },
+    {
+      "sourceText": "Quest Log: 0 / 5",
+      "count": 4,
+      "targetText": "Журнал заданий: 0 / 5"
+    },
+    {
+      "sourceText": "Remove",
+      "count": 5,
+      "targetText": "Убрать"
+    },
+    {
+      "sourceText": "Public Lobby Password",
+      "count": 3,
+      "targetText": "Пароль открытого лобби"
+    },
+    {
+      "sourceText": "Skill Description",
+      "count": 3,
+      "targetText": "Описание умения"
+    },
+    {
+      "sourceText": "Map Name",
+      "count": 4,
+      "targetText": "Название локации"
+    },
+    {
+      "sourceText": "Be warned that public netplay interaction experiences may vary from lobby to lobby.\n\nAs host, you can kick or ban connected peers if needed. To do so, access the Host Console in the escape menu, and select a connected client on the list. There are buttons to either kick or ban clients below the list. Connection IDs are displayed next to clients character names in the Host Console.\n\nYou can additionally mute other players. Access the who tab [O] (Default Input) in game, and press the \"mute\" button while highlighting a selected player on the list.\n\nHave fun!",
+      "count": 3,
+      "targetText": "Учти, что общение в открытой сетевой игре зависит от лобби.\n\nЕсли ты хост, можешь отключать или блокировать подключившихся игроков. Открой консоль хоста в меню Esc и выбери игрока в списке. Кнопки отключения и блокировки находятся под списком. Идентификаторы подключений указаны рядом с именами персонажей в консоли хоста.\n\nМожно также заглушить других игроков. В игре открой вкладку «Игроки» клавишей [O] (по умолчанию), выбери игрока в списке и нажми «Заглушить».\n\nПриятной игры!"
+    },
+    {
+      "sourceText": "Who",
+      "count": 4,
+      "targetText": "Игроки"
+    },
+    {
+      "sourceText": "Select Player",
+      "count": 4,
+      "targetText": "Выбрать игрока"
+    },
+    {
+      "sourceText": "Loodia",
+      "count": 6,
+      "targetText": "Лудия"
+    },
+    {
+      "sourceText": "Friends",
+      "count": 3,
+      "targetText": "Для друзей"
+    },
+    {
+      "sourceText": "Private",
+      "count": 3,
+      "targetText": "Закрытое"
+    },
+    {
+      "sourceText": "Max Health",
+      "count": 7,
+      "targetText": "Максимум здоровья"
+    },
+    {
+      "sourceText": "Clean-up",
+      "count": 4,
+      "targetText": "Сброс товаров"
+    },
+    {
+      "sourceText": "Reset Points",
+      "count": 5,
+      "targetText": "Сбросить очки"
+    },
+    {
+      "sourceText": "Select a Quest.",
+      "count": 4,
+      "targetText": "Выбери задание."
+    },
+    {
+      "sourceText": "Points Available",
+      "count": 6,
+      "targetText": "Доступные очки"
+    },
+    {
+      "sourceText": "Character Select",
+      "count": 4,
+      "targetText": "Выбор персонажа"
+    },
+    {
+      "sourceText": "12 AM",
+      "count": 3,
+      "targetText": "12 ночи"
+    },
+    {
+      "sourceText": "Context Prompt",
+      "count": 3,
+      "targetText": "Подсказка действия"
+    },
+    {
+      "sourceText": "*This can also be configured in the settings menu.\n*This prompt will not appear again after confirmation.",
+      "count": 3,
+      "targetText": "*Это можно изменить в настройках.\n*После подтверждения окно больше не появится."
+    },
+    {
+      "sourceText": "Equipment Description",
+      "count": 3,
+      "targetText": "Описание снаряжения"
+    },
+    {
+      "sourceText": "Strength",
+      "count": 5,
+      "targetText": "Сила"
+    },
+    {
+      "sourceText": "Starting Gear",
+      "count": 5,
+      "targetText": "Начальное снаряжение"
+    },
+    {
+      "sourceText": "Change Appearance",
+      "count": 4,
+      "targetText": "Изменить внешность"
+    },
+    {
+      "sourceText": "Initial Skill",
+      "count": 4,
+      "targetText": "Начальное умение"
+    },
+    {
+      "sourceText": "Mute",
+      "count": 4,
+      "targetText": "Заглушить"
+    },
+    {
+      "sourceText": "- No Quests Available -",
+      "count": 4,
+      "targetText": "- Нет доступных заданий -"
+    },
+    {
+      "sourceText": "Attributes",
+      "count": 5,
+      "targetText": "Характеристики"
+    },
+    {
+      "sourceText": "Objective Item:",
+      "count": 5,
+      "targetText": "Предмет задания:"
+    },
+    {
+      "sourceText": "*Confirming will not prompt this window again.",
+      "count": 4,
+      "targetText": "*После подтверждения окно больше не откроется."
+    },
+    {
+      "sourceText": "Apply Might Stone (x00)",
+      "count": 4,
+      "targetText": "Использовать камень мощи (x00)"
+    },
+    {
+      "sourceText": "Map Instance Name",
+      "count": 3,
+      "targetText": "Название экземпляра локации"
+    },
+    {
+      "sourceText": "Damage Transmute: Strength",
+      "count": 3,
+      "targetText": "Новая характеристика урона: Сила"
+    },
+    {
+      "sourceText": "1",
+      "count": 8,
+      "targetText": "1",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "XXXX Invited you to a party.",
+      "count": 3,
+      "targetText": "XXXX приглашает тебя в группу."
+    },
+    {
+      "sourceText": "Type in the character's name to confirm.",
+      "count": 4,
+      "targetText": "Введи имя персонажа для подтверждения."
+    },
+    {
+      "sourceText": "Next >>",
+      "count": 3,
+      "targetText": "Далее >>"
+    },
+    {
+      "sourceText": "Skills",
+      "count": 4,
+      "targetText": "Умения"
+    },
+    {
+      "sourceText": "Item Name",
+      "count": 3,
+      "targetText": "Название предмета"
+    },
+    {
+      "sourceText": "In Party",
+      "count": 4,
+      "targetText": "В группе"
+    },
+    {
+      "sourceText": "Gamepad Control",
+      "count": 3,
+      "targetText": "Управление геймпадом"
+    },
+    {
+      "sourceText": "Confirm Randomize All?",
+      "count": 4,
+      "targetText": "Подтвердить случайный выбор всех параметров?"
+    },
+    {
+      "sourceText": "Join",
+      "count": 4,
+      "targetText": "Присоединиться"
+    },
+    {
+      "sourceText": "Compare Gear [F]",
+      "count": 3,
+      "targetText": "Сравнить снаряжение [F]"
+    },
+    {
+      "sourceText": "K",
+      "count": 3,
+      "targetText": "K",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Got it",
+      "count": 2,
+      "targetText": "Понятно"
+    },
+    {
+      "sourceText": "Netplay Disclaimer",
+      "count": 3,
+      "targetText": "О сетевой игре"
+    },
+    {
+      "sourceText": "Stream Mode (Disable Chat)",
+      "count": 3,
+      "targetText": "Режим трансляции (отключает чат)"
+    },
+    {
+      "sourceText": "Map Instances",
+      "count": 2,
+      "targetText": "Экземпляры локаций"
+    },
+    {
+      "sourceText": "F1",
+      "count": 3,
+      "targetText": "F1",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "IV",
+      "count": 4,
+      "targetText": "IV",
+      "retentionReason": "Roman numeral icon label."
+    },
+    {
+      "sourceText": "Mind",
+      "count": 5,
+      "targetText": "Разум"
+    },
+    {
+      "sourceText": "Current Enchantment: ???",
+      "count": 4,
+      "targetText": "Текущее зачарование: ???"
+    },
+    {
+      "sourceText": "0 FPS\n0 Ping",
+      "count": 2,
+      "targetText": "0 FPS\nЗадержка: 0"
+    },
+    {
+      "sourceText": "112025.aX",
+      "count": 3,
+      "targetText": "112025.aX",
+      "retentionReason": "Stock version placeholder. Keep its letters and punctuation."
+    },
+    {
+      "sourceText": "Quest Errands List",
+      "count": 4,
+      "targetText": "Список поручений"
+    },
+    {
+      "sourceText": "#Global",
+      "count": 3,
+      "targetText": "#Общий"
+    },
+    {
+      "sourceText": "Settings",
+      "count": 7,
+      "targetText": "Настройки"
+    },
+    {
+      "sourceText": "Applied Skill Conditions:",
+      "count": 3,
+      "targetText": "Эффекты умения:"
+    },
+    {
+      "sourceText": "F3",
+      "count": 3,
+      "targetText": "F3",
+      "retentionReason": "Physical keycap symbol."
+    },
+    {
+      "sourceText": "Accept",
+      "count": 5,
+      "targetText": "Принять"
+    },
+    {
+      "sourceText": "Mgk. Power",
+      "count": 7,
+      "targetText": "Мощь маг."
+    },
+    {
+      "sourceText": "Mining",
+      "count": 3,
+      "targetText": "Горное дело"
+    },
+    {
+      "sourceText": "Dye",
+      "count": 5,
+      "targetText": "Краситель"
+    },
+    {
+      "sourceText": "Equip",
+      "count": 5,
+      "targetText": "Надеть"
+    },
+    {
+      "sourceText": "16",
+      "count": 3,
+      "targetText": "16",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "+",
+      "count": 4,
+      "targetText": "+",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "Tutorial Panel",
+      "count": 3,
+      "targetText": "Панель подсказок"
+    },
+    {
+      "sourceText": "Store Name",
+      "count": 4,
+      "targetText": "Название лавки"
+    },
+    {
+      "sourceText": "Quest Progress Note: 0/5",
+      "count": 3,
+      "targetText": "Ход задания: 0/5"
+    },
+    {
+      "sourceText": "Everlost",
+      "count": 4,
+      "targetText": "Эверлост"
+    },
+    {
+      "sourceText": "Lobby Host",
+      "count": 3,
+      "targetText": "Хост лобби"
+    },
+    {
+      "sourceText": "Clear All",
+      "count": 3,
+      "targetText": "Очистить всё"
+    },
+    {
+      "sourceText": "Search Lobby Name...",
+      "count": 3,
+      "targetText": "Поиск по названию лобби…"
+    },
+    {
+      "sourceText": "Type to chat...",
+      "count": 3,
+      "targetText": "Напиши в чат…"
+    },
+    {
+      "sourceText": "Max Players",
+      "count": 3,
+      "targetText": "Лимит игроков"
+    },
+    {
+      "sourceText": "Dialog Box Text",
+      "count": 3,
+      "targetText": "Текст диалога"
+    },
+    {
+      "sourceText": "Professions",
+      "count": 4,
+      "targetText": "Профессии"
+    },
+    {
+      "sourceText": "#Zone",
+      "count": 3,
+      "targetText": "#Зона"
+    },
+    {
+      "sourceText": "(LV15-20 Badge Merchant)",
+      "count": 2,
+      "targetText": "(Обмен знаков, ур. 15–20)"
+    },
+    {
+      "sourceText": "(LV20-25 Badge Merchant)",
+      "count": 2,
+      "targetText": "(Обмен знаков, ур. 20–25)"
+    },
+    {
+      "sourceText": "Cotoo",
+      "count": 2,
+      "targetText": "Коту"
+    },
+    {
+      "sourceText": "Rikko",
+      "count": 2,
+      "targetText": "Рикко"
+    },
+    {
+      "sourceText": "(The Lone)",
+      "count": 2,
+      "targetText": "(Одинокий)"
+    },
+    {
+      "sourceText": "Ammagon",
+      "count": 2,
+      "targetText": "Аммагон"
+    },
+    {
+      "sourceText": "(Merchant)",
+      "count": 4,
+      "targetText": "(Торговля)"
+    },
+    {
+      "sourceText": "(Dye Merchant)",
+      "count": 4,
+      "targetText": "(Торговля красителями)"
+    },
+    {
+      "sourceText": "Trip",
+      "count": 4,
+      "targetText": "Трип"
+    },
+    {
+      "sourceText": "Craig",
+      "count": 2,
+      "targetText": "Крейг"
+    },
+    {
+      "sourceText": "3",
+      "count": 2,
+      "targetText": "3",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    },
+    {
+      "sourceText": "(Enchanter)",
+      "count": 2,
+      "targetText": "(Зачарование)"
+    },
+    {
+      "sourceText": "(Item Storage)",
+      "count": 2,
+      "targetText": "(Хранилище предметов)"
+    },
+    {
+      "sourceText": "(Gambler)",
+      "count": 2,
+      "targetText": "(Азартные игры)"
+    },
+    {
+      "sourceText": "Spike",
+      "count": 2,
+      "targetText": "Спайк"
+    },
+    {
+      "sourceText": "Vivian",
+      "count": 2,
+      "targetText": "Вивиан"
+    },
+    {
+      "sourceText": "(Fisherman)",
+      "count": 2,
+      "targetText": "(Рыбак)"
+    },
+    {
+      "sourceText": "Skrit",
+      "count": 2,
+      "targetText": "Скрит"
+    },
+    {
+      "sourceText": "Torta",
+      "count": 2,
+      "targetText": "Торта"
+    },
+    {
+      "sourceText": "Enok",
+      "count": 2,
+      "targetText": "Энок"
+    },
+    {
+      "sourceText": "(Ore Artisan)",
+      "count": 2,
+      "targetText": "(Руда и слитки)"
+    },
+    {
+      "sourceText": "Sally",
+      "count": 2,
+      "targetText": "Салли"
+    },
+    {
+      "sourceText": "(Fighter Guardian)",
+      "count": 2,
+      "targetText": "(Хранитель-воин)"
+    },
+    {
+      "sourceText": "Angela Flux",
+      "count": 2,
+      "targetText": "Анджела Флакс"
+    },
+    {
+      "sourceText": "(Grand Merchant)",
+      "count": 2,
+      "targetText": "(Главная торговка)"
+    },
+    {
+      "sourceText": "Ruka",
+      "count": 2,
+      "targetText": "Рука"
+    },
+    {
+      "sourceText": "(Mystic Guardian)",
+      "count": 2,
+      "targetText": "(Хранительница-мистик)"
+    },
+    {
+      "sourceText": "Entity Nametag",
+      "count": 1,
+      "targetText": "Имя существа"
+    },
+    {
+      "sourceText": "Tesh",
+      "count": 2,
+      "targetText": "Теш"
+    },
+    {
+      "sourceText": "(LV12-18 Badge Merchant)",
+      "count": 2,
+      "targetText": "(Обмен знаков, ур. 12–18)"
+    },
+    {
+      "sourceText": "(LV6-12 Badge Merchant)",
+      "count": 2,
+      "targetText": "(Обмен знаков, ур. 6–12)"
+    },
+    {
+      "sourceText": "Zuula",
+      "count": 2,
+      "targetText": "Зуула"
+    },
+    {
+      "sourceText": "Frankie",
+      "count": 2,
+      "targetText": "Фрэнки"
+    },
+    {
+      "sourceText": "Nesh",
+      "count": 2,
+      "targetText": "Неш"
+    },
+    {
+      "sourceText": "(Ghost of the Chapel)",
+      "count": 2,
+      "targetText": "(Призрак часовни)"
+    },
+    {
+      "sourceText": "MAGUS UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ МАГУС"
+    },
+    {
+      "sourceText": "PALADIN UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ ПАЛАДИН"
+    },
+    {
+      "sourceText": "FIGHTER UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ ВОИН"
+    },
+    {
+      "sourceText": "BANDIT UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ РАЗБОЙНИК"
+    },
+    {
+      "sourceText": "MYSTIC UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ МИСТИК"
+    },
+    {
+      "sourceText": "BISHOP UNLOCKED",
+      "count": 1,
+      "targetText": "ОТКРЫТ ЕПИСКОП"
+    },
+    {
+      "sourceText": "SKILL ACQUIRED",
+      "count": 1,
+      "targetText": "УМЕНИЕ ОСВОЕНО"
+    },
+    {
+      "sourceText": "Character Slot",
+      "count": 1,
+      "targetText": "Ячейка персонажа"
+    },
+    {
+      "sourceText": "Player Nametag",
+      "count": 1,
+      "targetText": "Имя игрока"
+    },
+    {
+      "sourceText": "Data Name",
+      "count": 1,
+      "targetText": "Название записи"
+    },
+    {
+      "sourceText": "Ping: 0ms",
+      "count": 1,
+      "targetText": "Задержка: 0 мс"
+    },
+    {
+      "sourceText": "60s",
+      "count": 1,
+      "targetText": "60 с"
+    },
+    {
+      "sourceText": "Modded Lobby",
+      "count": 1,
+      "targetText": "Лобби с модами"
+    },
+    {
+      "sourceText": "Quest Selection Item",
+      "count": 1,
+      "targetText": "Задание в списке"
+    },
+    {
+      "sourceText": "?ms",
+      "count": 1,
+      "targetText": "? мс"
+    },
+    {
+      "sourceText": "Attribute",
+      "count": 3,
+      "targetText": "Характеристика"
+    },
+    {
+      "sourceText": "lv-0",
+      "count": 1,
+      "targetText": "ур. 0"
+    },
+    {
+      "sourceText": "Item Nametag",
+      "count": 3,
+      "targetText": "Название предмета"
+    },
+    {
+      "sourceText": "Character Name (lv-1)",
+      "count": 1,
+      "targetText": "Имя персонажа (ур. 1)"
+    },
+    {
+      "sourceText": "Points: 2",
+      "count": 1,
+      "targetText": "Очки: 2"
+    },
+    {
+      "sourceText": "Profession",
+      "count": 1,
+      "targetText": "Профессия"
+    },
+    {
+      "sourceText": "File 0",
+      "count": 1,
+      "targetText": "Файл 0"
+    },
+    {
+      "sourceText": "0 / 12 Players",
+      "count": 1,
+      "targetText": "Игроков: 0 / 12"
+    },
+    {
+      "sourceText": "Map Location",
+      "count": 1,
+      "targetText": "Локация"
+    },
+    {
+      "sourceText": "Keybind Tag",
+      "count": 1,
+      "targetText": "Метка привязки"
+    },
+    {
+      "sourceText": "@Globalnametag",
+      "count": 1,
+      "targetText": "@Globalnametag",
+      "retentionReason": "Placeholder for a global player name using the original @ format."
+    },
+    {
+      "sourceText": "Quest Name",
+      "count": 1,
+      "targetText": "Название задания"
+    },
+    {
+      "sourceText": "Quest Item 0/5",
+      "count": 1,
+      "targetText": "Предмет задания: 0/5"
+    },
+    {
+      "sourceText": "Selection",
+      "count": 1,
+      "targetText": "Выбор"
+    },
+    {
+      "sourceText": "@Globalname",
+      "count": 1,
+      "targetText": "@Globalname",
+      "retentionReason": "Placeholder for a global player name using the original @ format."
+    },
+    {
+      "sourceText": "Chat Text",
+      "count": 1,
+      "targetText": "Текст чата"
+    },
+    {
+      "sourceText": "instance [instanceID]",
+      "count": 1,
+      "targetText": "экземпляр [instanceID]"
+    },
+    {
+      "sourceText": "conId: 0 (piss stain)",
+      "count": 1,
+      "targetText": "conId: 0 (ссаное пятно)"
+    },
+    {
+      "sourceText": "x22",
+      "count": 3,
+      "targetText": "x22",
+      "retentionReason": "Numeric sample, counter, or punctuation."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{"id":["asset","level0",3039,["m_Text"]],"target":"परिवेश की आवाज़\n"}
+{"id":["asset","level0",3041,["m_Text"]],"target":"प्रदर्शन"}
+{"id":["asset","level0",3050,["m_Text"]],"target":"वर्टिकल सिंक"}
+{"id":["asset","level0",3051,["m_Text"]],"target":"जीवों के टुकड़े होने का दृश्य प्रभाव बंद करें"}
+{"id":["asset","level0",3053,["m_Text"]],"target":"कुंजी असाइनमेंट"}
+{"id":["asset","level0",3056,["m_Text"]],"target":"रद्द करें / झपट्टा\nकौशल खाँचा"}
+{"id":["asset","level0",3070,["m_Text"]],"target":"अंतर्वस्त्र छिपाएँ"}
+{"id":["asset","level0",3072,["m_Text"]],"target":"हथियार समेटें / निकालें"}
+{"id":["asset","level0",3074,["m_Text"]],"target":"क्रिया खाँचों में फिर इस्तेमाल तक का समय दिखाएँ"}
+{"id":["asset","level0",3081,["m_Text"]],"target":"(होस्टिंग) यूनिकोड की अनुमति दें"}
+{"id":["asset","level0",3085,["m_Text"]],"target":"वापसी"}
+{"id":["asset","level0",3089,["m_Text"]],"target":"कौशल खाँचा 1"}
+{"id":["asset","level0",3097,["m_Text"]],"target":"कुंजी असाइनमेंट"}
+{"id":["asset","level0",3112,["m_Text"]],"target":"कौशल खाँचा 6"}
+{"id":["asset","level0",3120,["m_Text"]],"target":"नियंत्रण"}
+{"id":["asset","level0",3125,["m_Text"]],"target":"कर्सर की सेटिंग"}
+{"id":["asset","level0",3126,["m_Text"]],"target":"चलना"}
+{"id":["asset","level0",3129,["m_Text"]],"target":"हार्डवेयर कर्सर मोड"}
+{"id":["asset","level0",3132,["m_Text"]],"target":"कौशल खाँचा 3"}
+{"id":["asset","level0",3133,["m_Options","m_Options",0,"m_Text"]],"target":"उच्च"}
+{"id":["asset","level0",3133,["m_Options","m_Options",1,"m_Text"]],"target":"मध्यम"}
+{"id":["asset","level0",3133,["m_Options","m_Options",2,"m_Text"]],"target":"कम"}
+{"id":["asset","level0",3133,["m_Options","m_Options",3,"m_Text"]],"target":"बहुत कम"}
+{"id":["asset","level0",3137,["m_Text"]],"target":"विकल्प A"}
+{"id":["asset","level0",3141,["m_Text"]],"target":"FPS काउंटर छिपाएँ <color=cyan>(FPS XX)</color>"}
+{"id":["asset","level0",3155,["m_Text"]],"target":"चलते हुए हमला करने पर बगल में खिसकें"}
+{"id":["asset","level0",3160,["m_Text"]],"target":"कुंजी असाइनमेंट"}
+{"id":["asset","level0",3169,["m_Text"]],"target":"बोलने की आवाज़ का स्तर\n"}
+{"id":["asset","level0",3176,["m_Text"]],"target":"कुंजी असाइनमेंट"}
+{"id":["asset","level0",3180,["m_Text"]],"target":"बाइलिनियर (मुलायम)"}
+{"id":["asset","level0",3183,["m_Text"]],"target":"त्वरित खाँचा 2"}
+{"id":["asset","level1",15978,["m_text"]],"target":"उपक्षेत्र का नाम"}
+{"id":["asset","level1",15979,["m_text"]],"target":"खेल की सूचनाएँ"}
+{"id":["asset","level1",15980,["m_text"]],"target":"आत्मा से बँधा कौशल"}
+{"id":["asset","level1",15981,["m_text"]],"target":"चैट बॉक्स"}
+{"id":["asset","level1",15982,["m_text"]],"target":"ट्रिगर संदेश"}
+{"id":["asset","level1",15983,["m_text"]],"target":"कौशल का नाम"}
+{"id":["asset","level1",16033,["m_Text"]],"target":"अन्य भागों की चमक"}
+{"id":["asset","level1",16038,["m_Text"]],"target":"0","retention":"Numeric range value."}
+{"id":["asset","level1",16066,["m_Text"]],"target":"संसाधन स्थल (lv-0)"}
+{"id":["asset","level1",16078,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",16079,["m_Text"]],"target":"दल के अगुआ का इंतज़ार है..."}
+{"id":["asset","level1",16081,["m_Text"]],"target":"lv-1","retention":"Stock profession level notation."}
+{"id":["asset","level1",16094,["m_Text"]],"target":"जादुई क्रिटिकल"}
+{"id":["asset","level1",16102,["m_Text"]],"target":"बदलें"}
+{"id":["asset","level1",16123,["m_Text"]],"target":"पूँछ"}
+{"id":["asset","level1",16125,["m_Text"]],"target":"0 / 99","retention":"Numeric experience progress sample."}
+{"id":["asset","level1",16128,["m_Text"]],"target":"5","retention":"Numeric peer count sample."}
+{"id":["asset","level1",16129,["m_Text"]],"target":"अभियान का लक्ष्य:"}
+{"id":["asset","level1",16134,["m_Text"]],"target":"22","retention":"Numeric player level display."}
+{"id":["asset","level1",16143,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",16147,["m_Text"]],"target":"II","retention":"Roman numeral on the second-slot badge."}
+{"id":["asset","level1",16158,["m_Text"]],"target":"निचला भाग"}
+{"id":["asset","level1",16178,["m_Text"]],"target":"/","retention":"Divider between numeric values."}
+{"id":["asset","level1",16193,["m_Text"]],"target":"(0)","retention":"Numeric party quest count in parentheses."}
+{"id":["asset","level1",16211,["m_Text"]],"target":"क्षति / मूल गुण की जानकारी"}
+{"id":["asset","level1",16217,["m_Text"]],"target":"99","retention":"Numeric nature resistance value."}
+{"id":["asset","level1",16218,["m_Text"]],"target":"वस्तु पर मंत्र चढ़ाएँ"}
+{"id":["asset","level1",16220,["m_Text"]],"target":"अन्य भागों के रंग की संतृप्ति"}
+{"id":["asset","level1",16227,["m_Text"]],"target":"ATLYSS लॉबी"}
+{"id":["asset","level1",16228,["m_Text"]],"target":"बालों का रंग"}
+{"id":["asset","level1",16229,["m_Text"]],"target":"12","retention":"Numeric action-slot health value."}
+{"id":["asset","level1",16237,["m_Text"]],"target":"वर्ग का नाम"}
+{"id":["asset","level1",16240,["m_Text"]],"target":"99","retention":"Numeric current player level sample."}
+{"id":["asset","level1",16248,["m_Text"]],"target":"*सार्वजनिक लॉबी सबको दिखाई देंगी और उनमें कोई भी शामिल हो सकेगा।"}
+{"id":["asset","level1",16250,["m_Text"]],"target":"12","retention":"Numeric action-slot ammunition count."}
+{"id":["asset","level1",16257,["m_Text"]],"target":"0 मुद्रा"}
+{"id":["asset","level1",16264,["m_Text"]],"target":"होस्ट बंद करें (20 सेकंड)"}
+{"id":["asset","level1",16270,["m_Text"]],"target":"लागू करें"}
+{"id":["asset","level1",16273,["m_Text"]],"target":"ज़रूरी स्तर"}
+{"id":["asset","level1",16274,["m_Text"]],"target":"V","retention":"Roman numeral on the fifth-slot badge."}
+{"id":["asset","level1",16301,["m_Text"]],"target":"12","retention":"Numeric health action-slot value on this HUD instance."}
+{"id":["asset","level1",16325,["m_Text"]],"target":"12","retention":"Numeric ammunition count on this HUD instance."}
+{"id":["asset","level1",16390,["m_Text"]],"target":"वर्ग का नाम"}
+{"id":["asset","level1",16432,["m_Text"]],"target":"0","retention":"Numeric vitality value."}
+{"id":["asset","level1",16509,["m_Text"]],"target":"0","retention":"Numeric magic critical value."}
+{"id":["asset","level1",16597,["m_Text"]],"target":"कौशल का नाम"}
+{"id":["asset","level1",16798,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",16846,["m_Text"]],"target":"99","retention":"Numeric maximum mana sample."}
+{"id":["asset","level1",16852,["m_Text"]],"target":"लागू करें"}
+{"id":["asset","level1",16924,["m_Text"]],"target":"(0)","retention":"Numeric party quest count on this instance."}
+{"id":["asset","level1",17066,["m_Text"]],"target":"रद्द करें"}
+{"id":["asset","level1",17253,["m_Text"]],"target":"लौटें"}
+{"id":["asset","level1",17260,["m_Text"]],"target":"चमक"}
+{"id":["asset","level1",17282,["m_Text"]],"target":"99","retention":"Numeric holy resistance value."}
+{"id":["asset","level1",17283,["m_Text"]],"target":"12","retention":"Numeric action-slot mana value."}
+{"id":["asset","level1",17394,["m_Text"]],"target":"होस्ट कंसोल"}
+{"id":["asset","level1",17412,["m_Text"]],"target":"बदलें"}
+{"id":["asset","level1",17445,["m_Text"]],"target":"0","retention":"Numeric item count."}
+{"id":["asset","level1",17456,["m_Text"]],"target":"/","retention":"Divider between values on this panel."}
+{"id":["asset","level1",17467,["m_Text"]],"target":"22","retention":"Numeric player level on this panel."}
+{"id":["asset","level1",17481,["m_Text"]],"target":"12","retention":"Numeric action-slot stamina value."}
+{"id":["asset","level1",17486,["m_Text"]],"target":"(0)","retention":"Numeric quest count on this party panel."}
+{"id":["asset","level1",17531,["m_Text"]],"target":"0","retention":"Numeric maximum health value."}
+{"id":["asset","level1",17619,["m_Text"]],"target":"बालों का रंग"}

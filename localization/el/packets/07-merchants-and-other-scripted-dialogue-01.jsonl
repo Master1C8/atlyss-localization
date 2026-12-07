@@ -1,0 +1,119 @@
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Θες να αγοράσεις καμιά βαφή;"}
+{"id":["asset","resources.assets",89355,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Θες να αγοράσεις καμιά βαφή;"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Έχουμε ξανασυναντηθεί;"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Γεια και πάλι! Θες να αγοράσεις καμιά βαφή;"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Έχω ένα σωρό βαφές για να διαλέξεις. Τις έχω όλες!"}
+{"id":["asset","resources.assets",89355,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89355,["_shopkeepResponses",0]],"target":"Ευχαριστώ!"}
+{"id":["asset","resources.assets",89355,["_shopkeepRejections",0]],"target":"Δεν το αγοράζω."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Θα σου δώσω αυτούς τους θησαυρούς, αν έχεις αυτό που επιθυμώ..."}
+{"id":["asset","resources.assets",89370,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Φέρε μου αυτό που λαχταρώ κι αυτά θα γίνουν δικά σου..."}
+{"id":["asset","resources.assets",89371,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ναιαιαιαι....."}
+{"id":["asset","resources.assets",89374,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogInput"]],"target":"Ναι, ναι, ναι! Έχεις αυτό που χρειάζομαι; Θα σου δώσω ό,τι χρειάζεσαι για αντάλλαγμα."}
+{"id":["asset","resources.assets",89375,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Γεια σου, ψυχή του δρόμου! Με λένε Φράνκι."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Έχω κάτι ενδιαφέροντα πράγματα για πούλημα. Θες να ρίξεις μια ματιά;"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",0,"_selectionCaption"]],"target":"Καμιά άλλη φορά..."}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",1,"_selectionCaption"]],"target":"Δεν είναι επικίνδυνα εδώ;"}
+{"id":["asset","resources.assets",89413,["_introductionBranches",0,"dialogs",1,"_dialogSelections",2,"_selectionCaption"]],"target":"Αμέ, θα ψωνίσω."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Θες να ψωνίσεις τίποτα;"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ε, μη σε νοιάζει για μένα! Με φαντάσματα ή χωρίς, εγώ ήρθα για να πουλήσω!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Τι γυρεύεις;"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Γεια! Έχω μερικά πραγματάκια για πούλημα."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Όχι τώρα."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Δεν είναι επικίνδυνα εδώ;"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Εντάξει, θα ψωνίσω."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Έχω παπύρους δεξιοτήτων για πούλημα!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Πάρε κάμποσα Μπάνποτ για απόθεμα, ε;"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε!"}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Χε, πλάκα έχει που ρωτάς..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Μην ανησυχείς. Εμένα αυτά τα απέθαντα πλάσματα δεν με φοβίζουν και τόσο."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Αν και... αυτά που 'ναι παραπέρα στις Κατακόμβες φαίνονται λιγάκι τρομακτικά. Έχει κάτι θησαυρούς εκεί μέσα για πλιάτσικο, ξέρεις..."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Αν έβρισκα τρόπο να μπω και να τη βγάλω ζωντανά, εκεί να δεις δουλειές."}
+{"id":["asset","resources.assets",89413,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Αν σου περάσει ποτέ απ' το μυαλό να μπεις, πρόσεχε."}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",0]],"target":"Σ' ευχαριστώ πολύ, ψυχή του δρόμου!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",1]],"target":"Τι όμορφα νομισματάκια!"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",2]],"target":"Καλή επιλογή, ε;"}
+{"id":["asset","resources.assets",89413,["_shopkeepResponses",3]],"target":"Τελικά δεν είναι κι άσχημα εδώ έξω."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",0]],"target":"Δεν γίνεται, συγγνώμη!"}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",1]],"target":"Τέτοια πάρε δώσε δεν κάνω."}
+{"id":["asset","resources.assets",89413,["_shopkeepRejections",2]],"target":"Δεν ψάχνω γι' αυτό."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",0]],"target":"Χε, τι έχουμε εδώ;"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",1]],"target":"Μήπως βλέπει ο Σκριτ καμιά ευκαιρία για πελατεία;"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",0,"_altInputs",2]],"target":"Αα... ναι, ναι, ναι, σε καλωσορίζει ο Σκριτ..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Λες να 'χεις λίγη τύχη; Δεν σου πάνε τα πράγματα όπως θες;"}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Ο Σκριτ δέχεται λίγα νομίσματα για μια ευκαιρία να διευκολύνει το ταξίδι σου..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",3,"_dialogInput"]],"target":"Ο Σκριτ ξέρει καλά από ατυχίες, αλλά το χρήμα έχει πάντα τον λόγο. Η λάμψη του γέρνει τη ζυγαριά."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogInput"]],"target":"Αν έχεις τίποτα να ποντάρεις, μίλα στον Σκριτ, χε χε..."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Μπα, τα λέμε."}
+{"id":["asset","resources.assets",89415,["_introductionBranches",0,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Μέσα είμαι."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Ο Σκριτ έχει κάτι καλά λαμπερά πραγματάκια..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ο Σκριτ λέει πως έχεις όρεξη να δοκιμάσεις την τύχη σου..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Για να γείρουμε λίγο τη ζυγαριά..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_altInputs",3]],"target":"Χε, πάμε για λίγο τζόγο;"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Ίσως αργότερα."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Τζόγος;"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Εντάξει, πάμε."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Χε χε... ο Σκριτ έχει πράμα."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Του Σκριτ τού αρέσει η επιλογή σου! Τσκ, τσκ, τσκ..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Για να δούμε πού θα κάτσει η μπίλια..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Έχει πολλά και καλά λαμπερά πραγματάκια εδώ..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αρκετά για μένα..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Ε; Μάλλον ξέχασε να σ' το πει ο Σκριτ."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Δώσε λίγα νομίσματα στον Σκριτ και μπορεί να πάρεις κάτι καλό για αντάλλαγμα..."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Δε σε νοιάζει όμως πού βρίσκει ο Σκριτ το πράμα! Τσιμουδιά!"}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Μπορείς και να ξανακληρώσεις την πραμάτεια του Σκριτ, τζάμπα! Μόνο που δεν βλέπεις τι σου έτυχε ώσπου να το αγοράσεις."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogInput"]],"target":"Ο Σκριτ φέρνει καλύτερο πράμα όσο δυναμώνεις στο ταξίδι σου. Να το θυμάσαι."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",0,"_selectionCaption"]],"target":"Εντάξει, τα λέμε."}
+{"id":["asset","resources.assets",89415,["_dialogBranches",2,"dialogs",4,"_dialogSelections",1,"_selectionCaption"]],"target":"Θα παίξω."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",0]],"target":"Χμ..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",1]],"target":"Δοκίμασες την τύχη σου, ε;"}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",2]],"target":"Α, τι είν' αυτό; Χε χε χε..."}
+{"id":["asset","resources.assets",89415,["_shopkeepResponses",3]],"target":"Ο Σκριτ λέει πως έχουμε συμφωνία."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",0]],"target":"Ο Σκριτ δεν χρειάζεται τα πράγματά σου."}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",1]],"target":"Εεε, μπα!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",2]],"target":"Αυτό δεν είναι γυαλιστερό νόμισμα!"}
+{"id":["asset","resources.assets",89415,["_shopkeepRejections",3]],"target":"Εσύ αγοράζεις απ' τον Σκριτ, ο Σκριτ δεν αγοράζει από σένα!"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Γαβ γαβ! (Αντικείμενα, αντικείμενα!!)"}
+{"id":["asset","resources.assets",89420,["_introductionBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Άσ' το..."}
+{"id":["asset","resources.assets",89420,["_introductionBranches",1,"dialogs",0,"_dialogInput"]],"target":"Γκρρρ... (Αυτό ήταν;)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Γαβ γαβ! (Αντικείμενα, αντικείμενα!!)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Ου, ου, ου! (Καιρός ήταν! Πού είναι τα πράγματα;)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Ουου, γαβ!! (Μου έφερες τίποτα;)"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Τα λέμε!"}
+{"id":["asset","resources.assets",89420,["_dialogBranches",1,"dialogs",0,"_dialogInput"]],"target":"Γκρρρ... (Αυτό ήταν;)"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",0,"_dialogInput"]],"target":"Χαιρετώ. Υποθέτω πως κάτι σε έκανε να ενδιαφερθείς για μένα;"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",1,"_dialogInput"]],"target":"Είμαι ο Καθρέφτης της Ψευδαίσθησης, κατασκεύασμα της Άντζελας. Μόνο όποιος επιλέξει να μου μιλήσει μπορεί να ακούσει τη φωνή μου."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogInput"]],"target":"Φέρε μου Λίθους Ψευδαίσθησης και μπορώ να αλλάξω μόνιμα την εμφάνισή σου. Να έχεις υπόψη σου όμως ότι δεν μπορείς να πάρεις τη μορφή άλλης φυλής."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",1,"_selectionCaption"]],"target":"Λίθοι Ψευδαίσθησης;"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",2,"_selectionCaption"]],"target":"Καλλωπισμός Εξοπλισμού;"}
+{"id":["asset","resources.assets",89423,["_introductionBranches",0,"dialogs",2,"_dialogSelections",3,"_selectionCaption"]],"target":"Κοίτα μέσα στον Καθρέφτη."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",0]],"target":"Α, μάλιστα. Σου ήρθε καμιά ιδέα για νέα εμφάνιση;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",1]],"target":"Βλέπω πως έχεις έμπνευση..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_altInputs",2]],"target":"Θέλεις να πάρεις νέα όψη;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",1,"_selectionCaption"]],"target":"Λίθοι Ψευδαίσθησης;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",2,"_selectionCaption"]],"target":"Καλλωπισμός Εξοπλισμού;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",0,"dialogs",0,"_dialogSelections",3,"_selectionCaption"]],"target":"Κοίτα μέσα στον Καθρέφτη."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",0]],"target":"Να αρχίσουμε;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",1]],"target":"Ποια εικόνα έχεις κατά νου;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",2]],"target":"Ποια εμφάνιση αναζητάς;"}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_altInputs",3]],"target":"Ας αρχίσουμε."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",1,"dialogs",0,"_dialogSelections",0,"_selectionCaption"]],"target":"Αντίο."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",0,"_dialogInput"]],"target":"Οι Λίθοι Ψευδαίσθησης είναι η κύρια πηγή της δύναμής μου ή, ακριβέστερα, το μέσο με το οποίο προσφέρω τις υπηρεσίες μου."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",1,"_dialogInput"]],"target":"Μολονότι δεν αποτελούν απαραίτητα νόμισμα, κατατάσσονται στα Είδη Ανταλλαγής."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",2,"_dialogInput"]],"target":"Οι Λίθοι Ψευδαίσθησης αγοράζονται ακριβά. Μπορείς επίσης να τους βρεις εκεί έξω στον κόσμο."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogInput"]],"target":"Κάθε αλλαγή στην εμφάνισή σου κοστίζει έναν Λίθο Ψευδαίσθησης."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",2,"dialogs",3,"_dialogSelections",0,"_selectionCaption"]],"target":"Κατάλαβα. Λοιπόν..."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",0,"_dialogInput"]],"target":"Για να καλλωπίσεις τον εξοπλισμό σου, δεν χρειάζεσαι τις υπηρεσίες μου."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",1,"_dialogInput"]],"target":"Θα χρειαστείς όμως Λίθους Ψευδαίσθησης."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",2,"_dialogInput"]],"target":"Άνοιξε το σακίδιό σου και πάτησε το κουμπί καλλωπισμού πάνω δεξιά στο μενού Tab για να μπεις στις θέσεις καλλωπισμού."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",3,"_dialogInput"]],"target":"Ο καλλωπισμός εφαρμόζεται σε όλα εκτός από τα όπλα και τα δαχτυλίδια."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",4,"_dialogInput"]],"target":"Για να αλλάξεις την όψη μιας θέσης εξοπλισμού, πρέπει να φοράς ήδη κάτι σε αυτή τη θέση."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",5,"_dialogInput"]],"target":"Να θυμάσαι πως δεν μπορείς να χρησιμοποιήσεις την εμφάνιση εξοπλισμού με επίπεδο υψηλότερο από το δικό σου."}
+{"id":["asset","resources.assets",89423,["_dialogBranches",3,"dialogs",6,"_dialogInput"]],"target":"Υποθέτω πως τώρα που τα ξέρεις αυτά σου ήρθαν πολλές ιδέες, έτσι;"}

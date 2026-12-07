@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",88749,["_conditionGroupTag"]],"target":"Veleno"}
+{"id":["asset","resources.assets",88830,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Croce</color> del <color=yellow>5.8%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Colpo di scudo</color> del <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88882,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con le <color=yellow>lame</color> del <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Affondo letale</color> del <color=yellow>4.2%.</color>"}
+{"id":["asset","resources.assets",88885,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con i <color=yellow>katar</color> del <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Artiglio del flusso</color> del <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88886,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con gli <color=yellow>scettri</color> del <color=yellow>1.3%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Pestone</color> del <color=yellow>3.5%.</color>"}
+{"id":["asset","resources.assets",88887,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con gli <color=yellow>spadoni</color> del <color=yellow>2.7%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Paga del giorno</color> del <color=yellow>5.4%.</color>"}
+{"id":["asset","resources.assets",88888,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con gli <color=yellow>archi</color> del <color=yellow>1.8%.</color>"}
+{"id":["asset","resources.assets",88889,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Restora</color> del <color=yellow>3.8%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipConditionActivation","_equipConditionDescription"]],"target":"Ottieni un beneficio di rigenerazione della salute quando colpisci un bersaglio con Esecuzione."}
+{"id":["asset","resources.assets",88905,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Esecuzione</color> del <color=yellow>8.5%.</color>"}
+{"id":["asset","resources.assets",88905,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con gli <color=yellow>spadoni</color> del <color=yellow>3%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Tiro velenoso</color> del <color=yellow>6.2%.</color>"}
+{"id":["asset","resources.assets",88906,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con gli <color=yellow>archi</color> del <color=yellow>2.4%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Dardo del flusso</color> del <color=yellow>4.9%.</color>"}
+{"id":["asset","resources.assets",88907,["_equipWeaponTypeBonuses",0,"_weaponTypeBonusDescriptor"]],"target":"Aumenta il bonus ai danni con le <color=yellow>campane</color> del <color=yellow>8.2%.</color>"}
+{"id":["asset","resources.assets",88949,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Esecuzione</color> del <color=yellow>4.3%.</color>"}
+{"id":["asset","resources.assets",88950,["_equipSkillBonuses",0,"_skillBonusDescriptor"]],"target":"Aumenta la potenza di <color=yellow>Tiro velenoso</color> del <color=yellow>2%.</color>"}
+{"id":["asset","resources.assets",89154,["_conditionName"]],"target":"Polvere spettrale"}
+{"id":["asset","resources.assets",89154,["_conditionDescription"]],"target":"Ti rende invisibile. L’effetto termina quando attacchi."}
+{"id":["asset","resources.assets",89446,["_conditionName"]],"target":"Provocazione"}
+{"id":["asset","resources.assets",89446,["_conditionDescription"]],"target":"Aumenta la minaccia e riduce la difesa di $STAT_DEFENSE e la potenza d’attacco di $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89458,["_conditionName"]],"target":"Adrenalina"}
+{"id":["asset","resources.assets",89458,["_conditionDescription"]],"target":"Ripristina tutto il vigore."}
+{"id":["asset","resources.assets",89463,["_conditionName"]],"target":"Fiotto di sangue"}
+{"id":["asset","resources.assets",89463,["_conditionDescription"]],"target":"Infligge $APPLY_HEALTH danni da sanguinamento $RATE"}
+{"id":["asset","resources.assets",89467,["_conditionName"]],"target":"Furia"}
+{"id":["asset","resources.assets",89467,["_conditionDescription"]],"target":"Aumenta tutte le statistiche di potenza di $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",89469,["_conditionName"]],"target":"Colpo di scudo"}
+{"id":["asset","resources.assets",89469,["_conditionDescription"]],"target":"Stordimento."}
+{"id":["asset","resources.assets",89471,["_conditionName"]],"target":"Onda d’urto"}
+{"id":["asset","resources.assets",89471,["_conditionDescription"]],"target":"Stordimento."}
+{"id":["asset","resources.assets",89473,["_conditionName"]],"target":"Pestone"}
+{"id":["asset","resources.assets",89473,["_conditionDescription"]],"target":"Riduce la velocità di movimento di $MOVSPEED e la difesa di $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89481,["_conditionName"]],"target":"Lampo della Croce"}
+{"id":["asset","resources.assets",89481,["_conditionDescription"]],"target":"Riduce la difesa magica di $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89485,["_conditionName"]],"target":"Lancia del flusso"}
+{"id":["asset","resources.assets",89485,["_conditionDescription"]],"target":"Stordimento."}
+{"id":["asset","resources.assets",89487,["_conditionName"]],"target":"Infusione"}
+{"id":["asset","resources.assets",89487,["_conditionDescription"]],"target":"Aumenta la potenza magica di $STAT_MAGICPOWER e la difesa magica di $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89489,["_conditionName"]],"target":"Nova","retention":"Nova is the Italian spell name used consistently by this related condition."}
+{"id":["asset","resources.assets",89489,["_conditionDescription"]],"target":"Stordimento."}
+{"id":["asset","resources.assets",89491,["_conditionName"]],"target":"Prisma"}
+{"id":["asset","resources.assets",89491,["_conditionDescription"]],"target":"Assorbe fino a $ABSORB danni."}
+{"id":["asset","resources.assets",89494,["_conditionName"]],"target":"Nube oscura"}
+{"id":["asset","resources.assets",89494,["_conditionDescription"]],"target":"Cecità. Riduce la precisione di $ACCURACY."}
+{"id":["asset","resources.assets",89496,["_conditionName"]],"target":"Paura"}
+{"id":["asset","resources.assets",89496,["_conditionDescription"]],"target":"Paura. Non puoi controllare il personaggio."}
+{"id":["asset","resources.assets",89498,["_conditionName"]],"target":"Rapidità"}
+{"id":["asset","resources.assets",89498,["_conditionDescription"]],"target":"Accelera il lancio e la ricarica delle abilità."}
+{"id":["asset","resources.assets",89501,["_conditionName"]],"target":"Molta","retention":"Molta is the approved spell name for this related condition."}
+{"id":["asset","resources.assets",89501,["_conditionDescription"]],"target":"Combustione. $APPLY_HEALTH danni da Fuoco $RATE"}
+{"id":["asset","resources.assets",89503,["_conditionName"]],"target":"Rovina"}
+{"id":["asset","resources.assets",89503,["_conditionDescription"]],"target":"Infligge $APPLY_HEALTH danni da Ombra $RATE"}
+{"id":["asset","resources.assets",89510,["_conditionName"]],"target":"Genesi"}
+{"id":["asset","resources.assets",89510,["_conditionDescription"]],"target":"Riduce la resistenza al Sacro di $STAT_RESISTHOLY."}
+{"id":["asset","resources.assets",89512,["_conditionName"]],"target":"Healos","retention":"Healos is the approved spell name for this related condition."}
+{"id":["asset","resources.assets",89512,["_conditionDescription"]],"target":"Ripristina $BASEPOWER punti vita $RATE"}
+{"id":["asset","resources.assets",89515,["_conditionName"]],"target":"Protezione d’ombra"}
+{"id":["asset","resources.assets",89515,["_conditionDescription"]],"target":"Aumenta la resistenza all’Ombra di $STAT_RESISTSHADOW e la difesa magica di $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",89520,["_conditionName"]],"target":"Triboli"}
+{"id":["asset","resources.assets",89520,["_conditionDescription"]],"target":"Infligge $BASEPOWER danni da Natura $RATE Riduce la velocità di movimento di $MOVSPEED."}
+{"id":["asset","resources.assets",89522,["_conditionName"]],"target":"Suggello subdolo"}
+{"id":["asset","resources.assets",89522,["_conditionDescription"]],"target":"Aumenta la schivata di $STAT_EVASION. Aumenta la probabilità di critico di $STAT_CRITRATE. Aumenta la potenza di destrezza di $STAT_DEXPOWER."}
+{"id":["asset","resources.assets",89524,["_conditionName"]],"target":"Affondo letale"}
+{"id":["asset","resources.assets",89524,["_conditionDescription"]],"target":"Riduce la difesa di $STAT_DEFENSE. Riduce la velocità di movimento di $MOVSPEED."}
+{"id":["asset","resources.assets",89526,["_conditionName"]],"target":"Velo di nebbia"}
+{"id":["asset","resources.assets",89526,["_conditionDescription"]],"target":"Ti rende invisibile e ripristina $BASEPOWER punti vita $RATE Se attacchi, l’effetto termina."}
+{"id":["asset","resources.assets",89528,["_conditionName"]],"target":"Paga del giorno"}
+{"id":["asset","resources.assets",89528,["_conditionDescription"]],"target":"Un Ladro ti ha inflitto uno stordimento e ti ha rubato monete. $DURATION"}
+{"id":["asset","resources.assets",89530,["_conditionName"]],"target":"Tiro velenoso"}
+{"id":["asset","resources.assets",89530,["_conditionDescription"]],"target":"$APPLY_HEALTH danni da Natura $RATE Riduce la difesa di $STAT_DEFENSE."}
+{"id":["asset","resources.assets",89534,["_weaponTypeClassTag"]],"target":"Fucile a pompa"}
+{"id":["asset","resources.assets",89535,["_weaponTypeClassTag"]],"target":"Campana"}
+{"id":["asset","resources.assets",89536,["_weaponTypeClassTag"]],"target":"Grimorio"}
+{"id":["asset","resources.assets",89537,["_weaponTypeClassTag"]],"target":"A mani nude"}
+{"id":["asset","resources.assets",89538,["_weaponTypeClassTag"]],"target":"Spadone"}
+{"id":["asset","resources.assets",89539,["_weaponTypeClassTag"]],"target":"Mazza"}
+{"id":["asset","resources.assets",89540,["_weaponTypeClassTag"]],"target":"Arma ad asta"}
+{"id":["asset","sharedassets0.assets",4935,["_conditionGroupTag"]],"target":"Beneficio"}
+{"id":["asset","sharedassets0.assets",4936,["_conditionGroupTag"]],"target":"Maledizione"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionName"]],"target":"Lancio libero"}
+{"id":["asset","sharedassets0.assets",4989,["_conditionDescription"]],"target":"La prossima abilità compatibile si attiva all’istante e non consuma mana, salute o vigore. Gli oggetti richiesti si consumano comunque. $DURATION"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionName"]],"target":"Concentrazione interiore"}
+{"id":["asset","sharedassets0.assets",4991,["_conditionDescription"]],"target":"Colpo critico garantito sul prossimo attacco compatibile."}
+{"id":["asset","sharedassets0.assets",4993,["_conditionName"]],"target":"Marcia in più"}
+{"id":["asset","sharedassets0.assets",4993,["_conditionDescription"]],"target":"Aumenta la velocità di movimento di $MOVSPEED e la schivata di $STAT_EVASION."}
+{"id":["asset","sharedassets0.assets",4996,["_conditionName"]],"target":"Recupero"}
+{"id":["asset","sharedassets0.assets",4996,["_conditionDescription"]],"target":"Ripristina $BASEPOWER punti vita $RATE"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionName"]],"target":"Sanguisuga drenante"}
+{"id":["asset","sharedassets0.assets",5000,["_conditionDescription"]],"target":"$APPLY_HEALTH danni da prosciugamento $RATE"}

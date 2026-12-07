@@ -1,0 +1,96 @@
+{"id":["asset","resources.assets",98029,["m_Text"]],"target":"Modo de desplazamiento lateral / puntería"}
+{"id":["asset","resources.assets",98122,["m_text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",98179,["m_Text"]],"target":"Ocultar aviso de puntos de atributo"}
+{"id":["asset","resources.assets",98187,["m_Text"]],"target":"12","retention":"Valor inicial de resistencia para esta ranura."}
+{"id":["asset","resources.assets",98194,["m_Text"]],"target":"Pestaña Habilidades"}
+{"id":["asset","resources.assets",98196,["m_Text"]],"target":"99","retention":"Valor inicial del nivel actual en este panel del personaje."}
+{"id":["asset","resources.assets",98206,["m_Text"]],"target":"Distancia de renderizado"}
+{"id":["asset","resources.assets",98207,["m_Text"]],"target":"Distancia de renderizado"}
+{"id":["asset","resources.assets",98230,["m_Text"]],"target":"Parte inferior"}
+{"id":["asset","resources.assets",98248,["m_Text"]],"target":"2.8","retention":"Valor numérico inicial de este campo en la interfaz."}
+{"id":["asset","resources.assets",98249,["m_Text"]],"target":"2.8","retention":"Valor numérico inicial de la copia de este campo."}
+{"id":["asset","resources.assets",98267,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98268,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98273,["m_Text"]],"target":"Desactivar la ropa interior"}
+{"id":["asset","resources.assets",98298,["m_Text"]],"target":"Reubicar la cámara\nFijar objetivo (presionar)"}
+{"id":["asset","resources.assets",98302,["m_Text"]],"target":"Desplazarte de lado al empuñar un arma"}
+{"id":["asset","resources.assets",98303,["m_Text"]],"target":"Desplazarte de lado al empuñar un arma"}
+{"id":["asset","resources.assets",98304,["m_Text"]],"target":"Ocultar iconos junto a las cifras"}
+{"id":["asset","resources.assets",98305,["m_Text"]],"target":"Ocultar iconos junto a las cifras"}
+{"id":["asset","resources.assets",98352,["m_Text"]],"target":"99","retention":"Valor inicial que indica la salud actual."}
+{"id":["asset","resources.assets",98353,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",98374,["m_Text"]],"target":"Cambiar configuración"}
+{"id":["asset","resources.assets",98385,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98398,["m_Text"]],"target":"Ranuras rápidas de consumibles"}
+{"id":["asset","resources.assets",98456,["m_Text"]],"target":"Sentarte"}
+{"id":["asset","resources.assets",98457,["m_Text"]],"target":"Sentarte"}
+{"id":["asset","resources.assets",98463,["m_Text"]],"target":"Desplazamiento lateral"}
+{"id":["asset","resources.assets",98476,["m_Text"]],"target":"Marcarte para JcJ cuando esté disponible"}
+{"id":["asset","resources.assets",98477,["m_Text"]],"target":"Marcarte para JcJ cuando esté disponible"}
+{"id":["asset","resources.assets",98572,["m_Text"]],"target":"Brillo"}
+{"id":["asset","resources.assets",98576,["m_Text"]],"target":"12","retention":"Valor inicial de salud que muestra esta ranura."}
+{"id":["asset","resources.assets",98585,["m_Text"]],"target":"(0)","retention":"Valor inicial del contador de misiones grupales en esta interfaz."}
+{"id":["asset","resources.assets",98601,["m_Text"]],"target":"(0)","retention":"Valor inicial de la copia de este contador de misiones grupales."}
+{"id":["asset","resources.assets",98613,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98614,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98619,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98657,["m_Text"]],"target":"Activar o desactivar la marca de JcJ"}
+{"id":["asset","resources.assets",98658,["m_Text"]],"target":"Activar o desactivar la marca de JcJ"}
+{"id":["asset","resources.assets",98664,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98671,["m_Text"]],"target":"Opción A"}
+{"id":["asset","resources.assets",98672,["m_Text"]],"target":"Opción A"}
+{"id":["asset","resources.assets",98692,["m_Text"]],"target":"0","retention":"Valor inicial que muestra este contador de puntos de atributo."}
+{"id":["asset","resources.assets",98783,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98784,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",98791,["m_Text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",98796,["m_Text"]],"target":"Pestaña Objetos"}
+{"id":["asset","resources.assets",98815,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98872,["m_Text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",98904,["m_Text"]],"target":"Abrir chat"}
+{"id":["asset","resources.assets",98949,["m_Text"]],"target":"12","retention":"Valor inicial de resistencia que muestra esta ranura."}
+{"id":["asset","resources.assets",98953,["m_Text"]],"target":"Invertir el eje Y de la cámara"}
+{"id":["asset","resources.assets",98995,["m_Text"]],"target":"Silenciar la aplicación"}
+{"id":["asset","resources.assets",98996,["m_Text"]],"target":"Silenciar la aplicación"}
+{"id":["asset","resources.assets",99014,["m_Text"]],"target":"Desvanecer el texto del chat"}
+{"id":["asset","resources.assets",99033,["m_Text"]],"target":"0","retention":"Valor inicial de salud máxima en este panel."}
+{"id":["asset","resources.assets",99094,["m_Text"]],"target":"Desactivar el descuartizamiento de enemigos"}
+{"id":["asset","resources.assets",99097,["m_Text"]],"target":"Sincronización vertical"}
+{"id":["asset","resources.assets",99130,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",99162,["m_Text"]],"target":"5","retention":"Valor inicial de este indicador de suavizado de cámara."}
+{"id":["asset","resources.assets",99241,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",99283,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",99317,["m_Text"]],"target":"0","retention":"Valor inicial que muestra el contador de fuerza del panel."}
+{"id":["asset","resources.assets",99320,["m_Text"]],"target":"Brillo"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",0,"m_Text"]],"target":"Desactivado"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",1,"m_Text"]],"target":"Multimuestreo 2x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",2,"m_Text"]],"target":"Multimuestreo 4x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",3,"m_Text"]],"target":"Multimuestreo 8x"}
+{"id":["asset","resources.assets",99351,["m_Text"]],"target":"Ocultar contador de jugadores en la instancia"}
+{"id":["asset","resources.assets",99352,["m_Text"]],"target":"Ocultar contador de jugadores en la instancia"}
+{"id":["asset","resources.assets",99359,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",99360,["m_Text"]],"target":"Asignar tecla"}
+{"id":["asset","resources.assets",99438,["m_Text"]],"target":"12","retention":"Valor inicial del indicador de resistencia de esta ranura."}
+{"id":["asset","resources.assets",99469,["m_Text"]],"target":"Control de la cámara"}
+{"id":["asset","resources.assets",99477,["m_Text"]],"target":"Ranura rápida 4"}
+{"id":["asset","resources.assets",99502,["m_Text"]],"target":"(0)","retention":"Valor inicial del contador de misiones en grupo en este panel."}
+{"id":["asset","resources.assets",99532,["m_Text"]],"target":"Acción"}
+{"id":["asset","resources.assets",99533,["m_Text"]],"target":"Acción"}
+{"id":["asset","resources.assets",99566,["m_Text"]],"target":"Desplazarte de lado al lanzar habilidades ofensivas"}
+{"id":["asset","resources.assets",99567,["m_Text"]],"target":"Desplazarte de lado al lanzar habilidades ofensivas"}
+{"id":["asset","resources.assets",99578,["m_Text"]],"target":"Ranura rápida 3"}
+{"id":["asset","resources.assets",99585,["m_Text"]],"target":"(0)","retention":"Valor inicial de misiones en grupo que muestra este contador."}
+{"id":["asset","resources.assets",99609,["m_Text"]],"target":"Opción A"}
+{"id":["asset","resources.assets",99625,["m_Text"]],"target":"Parte inferior"}
+{"id":["asset","resources.assets",99673,["m_Text"]],"target":"12","retention":"Valor inicial del contador de salud correspondiente a esta ranura."}
+{"id":["asset","resources.assets",99690,["m_Text"]],"target":"Ajustes de juego en línea"}
+{"id":["asset","resources.assets",99691,["m_Text"]],"target":"Ajustes de juego en línea"}
+{"id":["asset","resources.assets",99721,["m_Text"]],"target":"99","retention":"Valor inicial del indicador de resistencia al agua."}
+{"id":["asset","resources.assets",99791,["m_Text"]],"target":"Restablecer asignaciones"}
+{"id":["asset","resources.assets",99792,["m_Text"]],"target":"Restablecer asignaciones"}
+{"id":["asset","resources.assets",99872,["m_Text"]],"target":"Nombre de la habilidad"}
+{"id":["asset","resources.assets",99876,["m_Text"]],"target":"Canales de audio"}
+{"id":["asset","resources.assets",99877,["m_Text"]],"target":"Canales de audio"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",0,"m_Text"]],"target":"Bilineal (suave)"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",1,"m_Text"]],"target":"Más cercano (pixelado)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",0,"m_Text"]],"target":"Bilineal (suave)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",1,"m_Text"]],"target":"Más cercano (pixelado)"}

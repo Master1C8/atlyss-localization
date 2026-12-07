@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Ξεκλειδώνει και ενισχύει τις φορτισμένες επιθέσεις και τις επιθέσεις με άλμα με όπλα Επιδεξιότητας.</color>\n\nΓια φορτισμένη επίθεση, $CHARGEATKINPUT.\n\nΑυξάνει επιπλέον τη ζημιά των όπλων Επιδεξιότητας κατά <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Ξεκλειδώνει τις φορτισμένες επιθέσεις με όπλα Νου.</color>\n\nΓια φορτισμένη επίθεση, $CHARGEATKINPUT.\n\nΑυξάνει επιπλέον τη ζημιά των όπλων Νου κατά <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Ξεκλειδώνει και ενισχύει τις φορτισμένες επιθέσεις και τις επιθέσεις με άλμα με όπλα Δύναμης.</color>\n\nΓια φορτισμένη επίθεση, $CHARGEATKINPUT.\n\nΑυξάνει επιπλέον τη ζημιά των όπλων Δύναμης κατά <color=yellow>40%</color>."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Χτυπά κοντινούς στόχους μπροστά σου έως τέσσερις φορές, για $DMG σε κάθε χτύπημα. Οι στόχοι δεν μπορούν να το αποφύγουν."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Προκαλεί τους γύρω στόχους, ανεβάζει στο μέγιστο την απειλή που τους προκαλείς και μειώνει την άμυνά τους."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Εκτοξεύει βλήματα σε διασπορά και προκαλεί \n$DMG ζημιά δύο φορές."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Εκτοξεύει μια εστιασμένη διατρητική βολή που περνά μέσα από στόχους και προκαλεί $DMG ζημιά. Οι στόχοι δεν μπορούν να την αποφύγουν."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Εκτοξεύει ταυτόχρονα τρία φλογερά βλήματα για $DMG ζημιά φωτιάς. Τα δύο πρώτα φεύγουν προς τα εμπρός και το τρίτο κάνει κύκλους γύρω σου."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Εκτοξεύει πολλές βελόνες πάγου, καθεμία για $DMG ζημιά νερού. Επιβάλλει μαγική επίδραση που επιβραδύνει τους στόχους."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Σηκώνει από το έδαφος εννέα αιχμές στη σειρά, καθεμία για $DMG ζημιά γης. Τα χτυπήματα μπορούν να προκαλέσουν αιμορραγία."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Υψώνει μπροστά σου τρεις στήλες παγωμένου νερού, καθεμία για $DMG ζημιά νερού."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Στέλνει μπροστά σου ένα σύμβολο μαγείας του ανέμου που απωθεί δυνατά όσους στόχους χτυπήσει. Προκαλεί $DMG ζημιά φύσης."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Καλεί έναν τεράστιο βράχο και τον συντρίβει στο έδαφος, απωθώντας στόχους. Προκαλεί $DMG ζημιά γης."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Θεραπεύει αμέσως εσένα και τους κοντινούς συμμάχους σου κατά $DMG."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Αναπληρώνει <color=yellow>50</color> Μάνα με κόστος σε Υγεία."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Αναπληρώνει αμέσως όλη την Αντοχή σου με κόστος σε Μάνα."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Εξουδετερώνει την ισχυρή απώθηση από εισερχόμενες επιθέσεις χαμηλότερου επιπέδου ή έως δύο επίπεδα πάνω από το δικό σου όταν παίζεις ως Πολεμιστής. <color=yellow>Δεν ισχύει για παγίδες και κινδύνους του χώρου.</color>\n\nΜειώνει το κόστος Αντοχής για το Μπλοκάρισμα επιθέσεων κατά <color=yellow>50%</color>.\n\nΕπιπλέον, δίνει πιθανότητα <color=yellow>45%</color> να μη δαπανηθεί Αντοχή σε επιτυχημένο Μπλοκάρισμα."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Εφορμάς ως Πολεμιστής και καταφέρνεις βαρύ χτύπημα στους κοντινούς στόχους, προκαλώντας $DMG ζημιά στον καθένα. \n\nΚράτησε πατημένο το $DASHINPUT για φόρτιση και άφησέ το μόλις φορτίσει πλήρως. <color=yellow>Δεν μπορείς να φορτίσεις όσο μπλοκάρεις, επιτίθεσαι ή χρησιμοποιείς άλλες δεξιότητες.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Ως Πολεμιστής, επιστρέφεις στον στόχο τη ζημιά σώμα με σώμα αν κάνεις επιτυχές Έγκαιρο Μπλοκάρισμα.\n\nΕπιπλέον, αυξάνει κατά <color=yellow>40%</color> το χρονικό περιθώριο για Έγκαιρο Μπλοκάρισμα και τη διάρκεια που παραπατούν οι στόχοι."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Προκαλεί $DMG ζημιά στους κοντινούς στόχους και κατόπιν τους προκαλεί αιμορραγία."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Ως Πολεμιστής, πετάς το όπλο σου σαν μπούμερανγκ. Προκαλεί συνεχόμενη ζημιά $DMG όταν συγκρούεται με στόχους."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Χτυπά θανάσιμα κοντινούς στόχους και προκαλεί $DMG ζημιά. Οι στόχοι χωρίς βαθμίδα ελίτ με Υγεία <color=yellow>30% ή λιγότερο</color> πεθαίνουν αμέσως. \n\nΕπιπλέον, ως Πολεμιστής ανακτάς σε Υγεία το <color=yellow>15%</color> της ζημιάς."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Ξεσηκώνει οργή μέσα σου και στους κοντινούς συμμάχους σου, <color=lime>αυξάνοντας προσωρινά όλα τα στατιστικά ισχύος.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Προκαλεί $DMG ζημιά στους κοντινούς στόχους και τους αναισθητοποιεί."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Χτυπά το έδαφος και εκπέμπει ωστικό κύμα που προκαλεί $DMG ζημιά στους στόχους."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Ποδοπατά το έδαφος και προκαλεί $DMG ζημιά στους κοντινούς στόχους."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Χαρίζει στον Παλαδίνο πνευματική χάρη και ρυθμό, αυξάνοντας τη Μαγική Ισχύ και τη Μαγική Άμυνα κατά <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Δημιουργεί μια ιερή πηγή κάτω από τα πόδια σου όταν παίζεις ως Παλαδίνος. Προκαλεί ζημιά στους κοντινούς στόχους και θεραπεύει εσένα και τους κοντινούς συμμάχους σου κατά $DMG σταδιακά. Δημιουργεί μεγάλη απειλή."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Ως Παλαδίνος, δέχεσαι μια ιερή σφραγίδα. Η επόμενη επίθεσή σου σώμα με σώμα προκαλεί επιπλέον $DMG στους κοντινούς στόχους."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Ξεκλειδώνει τη γρήγορη τηλεμεταφορά από ένα σημείο σε άλλο. Πάτησε δύο φορές το $DASHINPUT για τηλεμεταφορά."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Αυξάνει την ταχύτητα αναπλήρωσης της Μάνας κατά <color=yellow>36%</color> και τη μέγιστη Μάνα κατά <color=yellow>100</color>."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Δημιουργεί πηγή εκρηκτικής απόκρυφης μαγείας που προκαλεί $DMG ζημιά στους στόχους που πλήττει."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Εκτοξεύει ένα μαγικό βλήμα που εκρήγνυται στην πρόσκρουση. Χτυπά έως τέσσερις φορές και προκαλεί μεγάλη ζημιά $DMG ανά χτύπημα."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Καλεί ένα απόκρυφο νύχι μικρής εμβέλειας που σκίζει τους στόχους δυο φορές και προκαλεί $DMG ζημιά με κάθε σκίσιμο."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Εκτοξεύει ένα κοντό διατρητικό δόρυ απόκρυφης μαγείας που προκαλεί $DMG ζημιά. Παγιδεύει τους κοντινούς στόχους."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Εμποτίζει εσένα και τους κοντινούς συμμάχους σου με μια μυστικιστική ευλογία."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Εκπέμπει γύρω σου έναν δακτύλιο μαγικής ενέργειας που προκαλεί $DMG ζημιά. Απωθεί όσους στόχους χτυπήσει."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Σχηματίζει γύρω σου μια μαγική ασπίδα που απορροφά ζημιά."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Αναπληρώνει την Υγεία σου και των κοντινών φιλικών στόχων κατά $DMG."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Καλεί ένα νέφος μαγείας της σκιάς που σκάει και προκαλεί $DMG ζημιά σκιάς. Τυφλώνει όσους στόχους χτυπήσει, μειώνοντας την ακρίβειά τους."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Σπέρνει φόβο στους απλούς στόχους μέσα στην ακτίνα του, με αποτέλεσμα να σκορπίζουν άτακτα για λίγο."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Ενισχύει εσένα και τους κοντινούς συμμάχους σου, αυξάνοντας την ταχύτητα χρήσης και επαναφόρτισης δεξιοτήτων."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Για ένα διάστημα, διοχετεύει από τον ουρανό μια θύελλα θραυσμάτων πάγου. Παγώνει τους στόχους εντός της ακτίνας και τους προκαλεί $DMG ζημιά νερού."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Δημιουργεί έναν πλατύ κώνο μαγείας της φωτιάς. Προκαλεί $DMG ζημιά φωτιάς και κατόπιν βάζει φωτιά σε κάθε στόχο που χτυπά εντός της ακτίνας."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Καλεί ένα σύμβολο που γεννά μια δίνη μαγείας της σκιάς. Χτυπά έως τρεις φορές τους στόχους εντός της ακτίνας για $DMG ζημιά σκιάς."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Καλεί ένα Οικείο Πνεύμα με επιθετικό ρόλο. Ακολουθεί τον Μάγο, επιτίθεται στους ίδιους στόχους και προκαλεί μαγική ζημιά εντός του εύρους $DMG. <color=yellow>\n\nΌσο το πνεύμα παραμένει στο πεδίο, η μέγιστη Μάνα σου μειώνεται κατά το κόστος της δεξιότητας.</color> Χρησιμοποίησε πάλι τη δεξιότητα για να το αποδεσμεύσεις."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Ευλογεί εσένα και τους κοντινούς συμμάχους σου. Αυξάνει κατά 5% το μπόνους εμπειρίας και ανεβάζει την αντίσταση στο Ιερό Στοιχείο και το μπόνους θεραπείας."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Περιβάλλει εσένα και τους γύρω συμμάχους σου με ένα φράγμα φωτός που πλήττει τους στόχους που σας χτυπούν."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Εξαπολύει μια ιερή ακτίνα που θεραπεύει όσους συμμάχους συναντά και πλήττει συνεχώς τους στόχους για $DMG ιερή ζημιά ανά χτύπημα."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Αφαιρεί αρνητικές επιδράσεις από εσένα και τους γύρω συμμάχους σου."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Τοποθετεί στους γύρω στόχους μια ιερή βόμβα με χρονοκαθυστέρηση που προκαλεί $DMG ιερή ζημιά και μειώνει την αντίστασή τους στο Ιερό Στοιχείο."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Δημιουργεί ένα ιερό σύμβολο που θεραπεύει εσένα και τους γύρω συμμάχους σου κατά $DMG και σας προσφέρει σταδιακή θεραπεία."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Ανασταίνει όλους τους πεσμένους συμμάχους μέσα σε μεγάλη ακτίνα και τους επαναφέρει με πλήρη Υγεία."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Θωρακίζει εσένα και τους κοντινούς συμμάχους σου αυξάνοντας την αντίσταση στη σκιά και τη Μαγική Άμυνα."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Ξεκλειδώνει <color=yellow>τριπλό άλμα, άλμα εφόρμησης και αναπήδηση.</color>\n\nΠάτησε δύο φορές το $DASHINPUT για άλμα εφόρμησης και κράτησέ το πατημένο για αναπήδηση."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Δίνει μπόνους Αποφυγής <color=yellow>15%</color> και αυξάνει την αρχική ταχύτητα κίνησης και την ταχύτητα εφόρμησης."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Τοποθετεί εκρηκτική παγίδα που πυροδοτείται όταν πλησιάσουν στόχοι και προκαλεί $DMG ζημιά."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Τοποθετεί παγίδα που σε περιβάλλει και προκαλεί συνεχόμενη ζημιά $DMG στους στόχους εντός της ακτίνας."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Δίνει σε εσένα και τους κοντινούς συμμάχους σου μια τονωτική ευλογία που βελτιώνει την Επιδεξιότητα."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Χτυπά κοντινούς στόχους και προκαλεί $DMG ζημιά. Προκαλεί δηλητηρίαση."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Σηκώνει ομίχλη που σε κρύβει από τα βλέμματα και σε θεραπεύει για λίγο όσο διαρκεί η αορασία."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Ληστεύεις κοντινούς στόχους και προκαλείς $DMG ζημιά. Όσα πλάσματα χτυπήσεις αναισθητοποιούνται και ρίχνουν νομίσματα. Αν τα έχεις ληστέψει ήδη, δεν ρίχνουν ξανά νομίσματα."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Ρίχνει ένα βλήμα αλειμμένο με δηλητήριο που προκαλεί $DMG ζημιά. Προκαλεί δηλητηρίαση."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Ρίχνει ένα βλήμα στον αέρα που σκορπίζει θραύσματα σε μια περιοχή από κάτω. \n\nΠροκαλεί συνεχόμενη ζημιά $DMG στους στόχους της περιοχής."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Δίνει την Ευλογία Άμεση Χρήση. Η επόμενη επιλέξιμη δεξιότητα ενεργοποιείται αμέσως, χωρίς κόστος σε Μάνα, Υγεία ή Αντοχή. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Δίνει ενίσχυση που εξασφαλίζει πιθανότητα 100% για Κρίσιμο Χτύπημα στην επόμενη επίθεση."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Δίνει ενίσχυση που αυξάνει την ταχύτητα κίνησης και την Αποφυγή."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Σε επιστρέφει στο Ιερό και ανοίγει μια πύλη για να γυρίσεις στο σημείο απ' όπου έφυγες. <color=lime>Χρησιμοποιείται μόνο εκτός του Ιερού.</color>\n\nΓια επιστροφή, πάτησε $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Δίνει θεραπευτική επίδραση που αναπληρώνει σταδιακά την Υγεία."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Ανασταίνει έναν πεσμένο σύμμαχο."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Πετάει μια πέτρα, προκαλώντας $DMG ζημιά και μεγάλη απειλή."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Εκτοξεύει βλήμα απομύζησης που γεννά αλλόκοτες βδέλλες πάνω στον στόχο που θα χτυπήσει. Σε θεραπεύουν όσο προκαλούν ζημιά."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Δίνει ευλογία που προσφέρει ανοσία στην απώθηση και αποκρούει αυτόματα τις εισερχόμενες επιθέσεις με Έγκαιρο Μπλοκάρισμα."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Ευκινησία"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Αυξάνει την Αποφυγή κατά $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Θωράκιση"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Αυξάνει την Άμυνα κατά $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Αναγέννηση"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Αναπληρώνει $BASEPOWER Υγεία $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Σοφία"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Αυξάνει τη Μαγική Άμυνα κατά $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Μάγια"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Μειώνει όλα τα στατιστικά ισχύος κατά $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Έγκαυμα"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"$APPLY_HEALTH ζημιά φωτιάς $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Ψύχος"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Μειώνει την ταχύτητα κίνησης κατά $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Ευθραυστότητα"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Μειώνει την Άμυνα κατά $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Σχίσιμο"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"$BASEPOWER ζημιά αιμορραγίας $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Δηλητήριο"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"$APPLY_HEALTH ζημιά φύσης $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Σωματική"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Μαγική"}

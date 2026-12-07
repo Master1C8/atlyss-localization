@@ -1,0 +1,96 @@
+{"id":["asset","resources.assets",98029,["m_Text"]],"target":"Movimento lateral / Mira"}
+{"id":["asset","resources.assets",98122,["m_text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",98179,["m_Text"]],"target":"Ocultar aviso de pontos de atributo"}
+{"id":["asset","resources.assets",98187,["m_Text"]],"retention":"Example stamina slot amount.","target":"12"}
+{"id":["asset","resources.assets",98194,["m_Text"]],"target":"Aba Habilidades"}
+{"id":["asset","resources.assets",98196,["m_Text"]],"retention":"Sample current character level.","target":"99"}
+{"id":["asset","resources.assets",98206,["m_Text"]],"target":"Distância de renderização"}
+{"id":["asset","resources.assets",98207,["m_Text"]],"target":"Distância de renderização"}
+{"id":["asset","resources.assets",98230,["m_Text"]],"target":"Parte de baixo"}
+{"id":["asset","resources.assets",98248,["m_Text"]],"retention":"First numeric settings example.","target":"2.8"}
+{"id":["asset","resources.assets",98249,["m_Text"]],"retention":"Second numeric settings example.","target":"2.8"}
+{"id":["asset","resources.assets",98267,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98268,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98273,["m_Text"]],"target":"Desativar roupas de baixo"}
+{"id":["asset","resources.assets",98298,["m_Text"]],"target":"Reposicionar câmera\nFixar alvo (pressionar)"}
+{"id":["asset","resources.assets",98302,["m_Text"]],"target":"Mover de lado ao empunhar arma"}
+{"id":["asset","resources.assets",98303,["m_Text"]],"target":"Mover de lado ao empunhar arma"}
+{"id":["asset","resources.assets",98304,["m_Text"]],"target":"Ocultar ícones dos indicadores numéricos"}
+{"id":["asset","resources.assets",98305,["m_Text"]],"target":"Ocultar ícones dos indicadores numéricos"}
+{"id":["asset","resources.assets",98352,["m_Text"]],"retention":"Numeric current health sample.","target":"99"}
+{"id":["asset","resources.assets",98353,["m_Text"]],"target":"Modificar"}
+{"id":["asset","resources.assets",98374,["m_Text"]],"target":"Trocar conjunto"}
+{"id":["asset","resources.assets",98385,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98398,["m_Text"]],"target":"Atalhos de consumíveis"}
+{"id":["asset","resources.assets",98456,["m_Text"]],"target":"Sentar"}
+{"id":["asset","resources.assets",98457,["m_Text"]],"target":"Sentar"}
+{"id":["asset","resources.assets",98463,["m_Text"]],"target":"Movimento lateral"}
+{"id":["asset","resources.assets",98476,["m_Text"]],"target":"Ativar PvP quando disponível"}
+{"id":["asset","resources.assets",98477,["m_Text"]],"target":"Ativar PvP quando disponível"}
+{"id":["asset","resources.assets",98572,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",98576,["m_Text"]],"retention":"Example health slot amount.","target":"12"}
+{"id":["asset","resources.assets",98585,["m_Text"]],"retention":"First party quest count example.","target":"(0)"}
+{"id":["asset","resources.assets",98601,["m_Text"]],"retention":"Second party quest count example.","target":"(0)"}
+{"id":["asset","resources.assets",98613,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98614,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98619,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98657,["m_Text"]],"target":"Alternar modo PvP"}
+{"id":["asset","resources.assets",98658,["m_Text"]],"target":"Alternar modo PvP"}
+{"id":["asset","resources.assets",98664,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98671,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",98672,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",98692,["m_Text"]],"retention":"Initial remaining attribute points.","target":"0"}
+{"id":["asset","resources.assets",98783,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98784,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",98791,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",98796,["m_Text"]],"target":"Aba Itens"}
+{"id":["asset","resources.assets",98815,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",98872,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",98904,["m_Text"]],"target":"Abrir bate-papo"}
+{"id":["asset","resources.assets",98949,["m_Text"]],"retention":"Numeric stamina slot value.","target":"12"}
+{"id":["asset","resources.assets",98953,["m_Text"]],"target":"Inverter eixo Y da câmera"}
+{"id":["asset","resources.assets",98995,["m_Text"]],"target":"Silenciar o aplicativo"}
+{"id":["asset","resources.assets",98996,["m_Text"]],"target":"Silenciar o aplicativo"}
+{"id":["asset","resources.assets",99014,["m_Text"]],"target":"Esmaecer texto do bate-papo"}
+{"id":["asset","resources.assets",99033,["m_Text"]],"retention":"Initial maximum health.","target":"0"}
+{"id":["asset","resources.assets",99094,["m_Text"]],"target":"Desativar efeito de despedaçar monstros"}
+{"id":["asset","resources.assets",99097,["m_Text"]],"target":"Sincronização vertical"}
+{"id":["asset","resources.assets",99130,["m_Text"]],"target":"Cancelar"}
+{"id":["asset","resources.assets",99162,["m_Text"]],"retention":"Numeric camera-smoothing value.","target":"5"}
+{"id":["asset","resources.assets",99241,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",99283,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",99317,["m_Text"]],"retention":"Initial Strength value.","target":"0"}
+{"id":["asset","resources.assets",99320,["m_Text"]],"target":"Brilho"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",0,"m_Text"]],"target":"Desativada"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",1,"m_Text"]],"target":"Multiamostragem 2x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",2,"m_Text"]],"target":"Multiamostragem 4x"}
+{"id":["asset","resources.assets",99323,["m_Options","m_Options",3,"m_Text"]],"target":"Multiamostragem 8x"}
+{"id":["asset","resources.assets",99351,["m_Text"]],"target":"Ocultar contador de jogadores na instância"}
+{"id":["asset","resources.assets",99352,["m_Text"]],"target":"Ocultar contador de jogadores na instância"}
+{"id":["asset","resources.assets",99359,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",99360,["m_Text"]],"target":"Atalho"}
+{"id":["asset","resources.assets",99438,["m_Text"]],"retention":"Stamina amount example on this slot.","target":"12"}
+{"id":["asset","resources.assets",99469,["m_Text"]],"target":"Controle da câmera"}
+{"id":["asset","resources.assets",99477,["m_Text"]],"target":"Atalho de item 4"}
+{"id":["asset","resources.assets",99502,["m_Text"]],"retention":"Parenthesized party quest count.","target":"(0)"}
+{"id":["asset","resources.assets",99532,["m_Text"]],"target":"Ação"}
+{"id":["asset","resources.assets",99533,["m_Text"]],"target":"Ação"}
+{"id":["asset","resources.assets",99566,["m_Text"]],"target":"Mover de lado ao lançar habilidades ofensivas"}
+{"id":["asset","resources.assets",99567,["m_Text"]],"target":"Mover de lado ao lançar habilidades ofensivas"}
+{"id":["asset","resources.assets",99578,["m_Text"]],"target":"Atalho de item 3"}
+{"id":["asset","resources.assets",99585,["m_Text"]],"retention":"Numeric party quest count sample.","target":"(0)"}
+{"id":["asset","resources.assets",99609,["m_Text"]],"target":"Opção A"}
+{"id":["asset","resources.assets",99625,["m_Text"]],"target":"Parte de baixo"}
+{"id":["asset","resources.assets",99673,["m_Text"]],"retention":"Health amount example on this slot.","target":"12"}
+{"id":["asset","resources.assets",99690,["m_Text"]],"target":"Configurações de rede"}
+{"id":["asset","resources.assets",99691,["m_Text"]],"target":"Configurações de rede"}
+{"id":["asset","resources.assets",99721,["m_Text"]],"retention":"Numeric water resistance example.","target":"99"}
+{"id":["asset","resources.assets",99791,["m_Text"]],"target":"Redefinir atalhos"}
+{"id":["asset","resources.assets",99792,["m_Text"]],"target":"Redefinir atalhos"}
+{"id":["asset","resources.assets",99872,["m_Text"]],"target":"Nome da habilidade"}
+{"id":["asset","resources.assets",99876,["m_Text"]],"target":"Canais de áudio"}
+{"id":["asset","resources.assets",99877,["m_Text"]],"target":"Canais de áudio"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",0,"m_Text"]],"target":"Bilinear (suave)"}
+{"id":["asset","resources.assets",99906,["m_Options","m_Options",1,"m_Text"]],"target":"Vizinho mais próximo (pixelado)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",0,"m_Text"]],"target":"Bilinear (suave)"}
+{"id":["asset","resources.assets",99907,["m_Options","m_Options",1,"m_Text"]],"target":"Vizinho mais próximo (pixelado)"}

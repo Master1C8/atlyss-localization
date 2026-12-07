@@ -1,0 +1,95 @@
+{"id": ["asset", "resources.assets", 94191, ["m_Text"]], "target": "その他の部位のコントラスト"}
+{"id": ["asset", "resources.assets", 94192, ["m_Text"]], "target": "アイテムを取る"}
+{"id": ["asset", "resources.assets", 94224, ["m_Text"]], "target": "パスワード付きロビー"}
+{"id": ["asset", "resources.assets", 94244, ["m_Text"]], "target": "2", "retention": "Numeric default for the item quantity."}
+{"id": ["asset", "resources.assets", 94250, ["m_Text"]], "target": "確定"}
+{"id": ["asset", "resources.assets", 94255, ["m_Text"]], "target": "パーティーに参加"}
+{"id": ["asset", "resources.assets", 94290, ["m_Text"]], "target": "色"}
+{"id": ["asset", "resources.assets", 94299, ["m_Text"]], "target": "本日のメッセージ"}
+{"id": ["asset", "resources.assets", 94313, ["m_Text"]], "target": "口"}
+{"id": ["asset", "resources.assets", 94316, ["m_Text"]], "target": "公開"}
+{"id": ["asset", "resources.assets", 94330, ["m_Text"]], "target": "パーティーを待機中"}
+{"id": ["asset", "resources.assets", 94334, ["m_Text"]], "target": "- ダンジョン名 -"}
+{"id": ["asset", "resources.assets", 94336, ["m_Text"]], "target": "外見をリセット"}
+{"id": ["asset", "resources.assets", 94356, ["m_Text"]], "target": "ガイア"}
+{"id": ["asset", "resources.assets", 94359, ["m_Text"]], "target": "マウスとキーボード"}
+{"id": ["asset", "resources.assets", 94387, ["m_Text"]], "target": "種族名"}
+{"id": ["asset", "resources.assets", 94426, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 94430, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "resources.assets", 94448, ["m_text"]], "target": "(賭博師)"}
+{"id": ["asset", "resources.assets", 94469, ["m_Text"]], "target": "<< 前へ"}
+{"id": ["asset", "resources.assets", 94474, ["m_Text"]], "target": "数量"}
+{"id": ["asset", "resources.assets", 94489, ["m_Text"]], "target": "項目を選択"}
+{"id": ["asset", "resources.assets", 94492, ["m_Text"]], "target": "キャラクターを作成"}
+{"id": ["asset", "resources.assets", 94498, ["m_Text"]], "target": "クエスト"}
+{"id": ["asset", "resources.assets", 94499, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 94502, ["m_Text"]], "target": "転移"}
+{"id": ["asset", "resources.assets", 94513, ["m_Text"]], "target": "+0000", "retention": "Signed numeric default for dexterity power."}
+{"id": ["asset", "resources.assets", 94536, ["m_Text"]], "target": "00:00", "retention": "Clock-format default for the shop countdown."}
+{"id": ["asset", "resources.assets", 94538, ["m_Text"]], "target": "ガイア (PvE)"}
+{"id": ["asset", "resources.assets", 94543, ["m_Text"]], "target": "回避率"}
+{"id": ["asset", "resources.assets", 94608, ["m_Text"]], "target": "放棄"}
+{"id": ["asset", "resources.assets", 94627, ["m_Text"]], "target": "F1", "retention": "Default key for the first quick item slot."}
+{"id": ["asset", "resources.assets", 94631, ["m_Text"]], "target": "パスワードを入力…"}
+{"id": ["asset", "resources.assets", 94641, ["m_Text"]], "target": "VIII", "retention": "Roman numeral in the eighth rank marker image."}
+{"id": ["asset", "resources.assets", 94650, ["m_Text"]], "target": "112025.aX", "retention": "Stock version string sample, including the suffix."}
+{"id": ["asset", "resources.assets", 94667, ["m_Text"]], "target": "2", "retention": "Numeric default for this separate item quantity."}
+{"id": ["asset", "resources.assets", 94673, ["m_Text"]], "target": "マルチプレイ"}
+{"id": ["asset", "resources.assets", 94688, ["m_Text"]], "target": "おなか"}
+{"id": ["asset", "resources.assets", 94690, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric sample for the experience bar."}
+{"id": ["asset", "resources.assets", 94704, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "resources.assets", 94715, ["m_Text"]], "target": "1個購入"}
+{"id": ["asset", "resources.assets", 94740, ["m_Text"]], "target": "III", "retention": "Roman numeral in the third rank marker image."}
+{"id": ["asset", "resources.assets", 94744, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the trade item bag."}
+{"id": ["asset", "resources.assets", 94752, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 94760, ["m_Text"]], "target": "2", "retention": "Numeric default for this additional item quantity."}
+{"id": ["asset", "resources.assets", 94775, ["m_Text"]], "target": "共通ツールチップ"}
+{"id": ["asset", "resources.assets", 94780, ["m_Text"]], "target": "購入"}
+{"id": ["asset", "resources.assets", 94800, ["m_Text"]], "target": "色相"}
+{"id": ["asset", "resources.assets", 94842, ["m_Text"]], "target": "精神"}
+{"id": ["asset", "resources.assets", 94857, ["m_Text"]], "target": "VII", "retention": "Roman numeral in the seventh rank marker image."}
+{"id": ["asset", "resources.assets", 94862, ["m_Text"]], "target": "捨てる"}
+{"id": ["asset", "resources.assets", 94868, ["m_Text"]], "target": "次のレベルまでの経験値"}
+{"id": ["asset", "resources.assets", 94895, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 94903, ["m_Text"]], "target": "現在地の名前"}
+{"id": ["asset", "resources.assets", 94906, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 94914, ["m_Text"]], "target": "耳"}
+{"id": ["asset", "resources.assets", 94926, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "resources.assets", 94929, ["m_Text"]], "target": "攻撃威力"}
+{"id": ["asset", "resources.assets", 94930, ["m_Text"]], "target": "選択を取り消す"}
+{"id": ["asset", "resources.assets", 94941, ["m_Text"]], "target": "2", "retention": "Numeric default for this further item quantity."}
+{"id": ["asset", "resources.assets", 94989, ["m_Text"]], "target": "0/48", "retention": "Numeric capacity sample for consumable inventory."}
+{"id": ["asset", "resources.assets", 94993, ["m_Text"]], "target": "レベル"}
+{"id": ["asset", "resources.assets", 95022, ["m_Text"]], "target": "髪"}
+{"id": ["asset", "resources.assets", 95034, ["m_Text"]], "target": "パスワード"}
+{"id": ["asset", "resources.assets", 95042, ["m_Text"]], "target": "装備"}
+{"id": ["asset", "resources.assets", 95064, ["m_Text"]], "target": "髪のコントラスト"}
+{"id": ["asset", "resources.assets", 95076, ["m_Text"]], "target": "体"}
+{"id": ["asset", "resources.assets", 95079, ["m_Text"]], "target": "ダンジョンに入る (LVX-XX)"}
+{"id": ["asset", "resources.assets", 95084, ["m_Text"]], "target": "使う"}
+{"id": ["asset", "resources.assets", 95092, ["m_text"]], "target": "(LV12-18のバッジ商人)"}
+{"id": ["asset", "resources.assets", 95096, ["m_Text"]], "target": "放棄"}
+{"id": ["asset", "resources.assets", 95133, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "resources.assets", 95149, ["m_Text"]], "target": "ロビーの区分"}
+{"id": ["asset", "resources.assets", 95152, ["m_Text"]], "target": "ルーディア"}
+{"id": ["asset", "resources.assets", 95153, ["m_Text"]], "target": "プレイヤーをBAN"}
+{"id": ["asset", "resources.assets", 95165, ["m_Text"]], "target": "0 / 0 (0.0%)", "retention": "Numeric sample for this separate experience bar."}
+{"id": ["asset", "resources.assets", 95220, ["m_Text"]], "target": "I", "retention": "Roman numeral in this selector label."}
+{"id": ["asset", "resources.assets", 95223, ["m_Text"]], "target": "サーバー名"}
+{"id": ["asset", "resources.assets", 95232, ["m_Text"]], "target": "キャラクターの種族"}
+{"id": ["asset", "resources.assets", 95241, ["m_Text"]], "target": "その他"}
+{"id": ["asset", "resources.assets", 95244, ["m_Text"]], "target": "設定"}
+{"id": ["asset", "resources.assets", 95248, ["m_Text"]], "target": "F3", "retention": "Default key for the third quick item slot."}
+{"id": ["asset", "resources.assets", 95284, ["m_Text"]], "target": "髪の彩度"}
+{"id": ["asset", "resources.assets", 95297, ["m_Text"]], "target": "24/24", "retention": "Numeric capacity sample for the consumable bag."}
+{"id": ["asset", "resources.assets", 95308, ["m_Text"]], "target": "確定"}
+{"id": ["asset", "resources.assets", 95337, ["m_Text"]], "target": "Mod導入ロビー"}
+{"id": ["asset", "resources.assets", 95344, ["m_Text"]], "target": "採掘"}
+{"id": ["asset", "resources.assets", 95348, ["m_Text"]], "target": "2", "retention": "Numeric default for this remaining item quantity."}
+{"id": ["asset", "resources.assets", 95351, ["m_Text"]], "target": "頭"}
+{"id": ["asset", "resources.assets", 95358, ["m_Text"]], "target": "空きスロット"}
+{"id": ["asset", "resources.assets", 95362, ["m_Text"]], "target": "ニックネーム"}
+{"id": ["asset", "resources.assets", 95371, ["m_Text"]], "target": "キャラクター作成"}
+{"id": ["asset", "resources.assets", 95390, ["m_Text"]], "target": "アイテムの種類"}
+{"id": ["asset", "resources.assets", 95402, ["m_Text"]], "target": "最大スタミナ"}
+{"id": ["asset", "resources.assets", 95411, ["m_Text"]], "target": "数量"}

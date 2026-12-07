@@ -1,0 +1,95 @@
+{"id":["asset","level0",2256,["m_Text"]],"target":"Weit"}
+{"id":["asset","level0",2258,["m_Text"]],"target":"Reitermenü"}
+{"id":["asset","level0",2259,["m_Text"]],"target":"Abbrechen"}
+{"id":["asset","level0",2263,["m_Text"]],"target":"Namensschild-Einstellungen"}
+{"id":["asset","level0",2265,["m_Text"]],"target":"Bestätigen / Springen"}
+{"id":["asset","level0",2266,["m_Text"]],"target":"Springen"}
+{"id":["asset","level0",2276,["m_Text"]],"target":"Angreifen (halten)\nUI-Auswahl +"}
+{"id":["asset","level0",2277,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2286,["m_Text"]],"target":"Ausrüstung wechseln\nFertigkeitsplatz"}
+{"id":["asset","level0",2287,["m_Options","m_Options",0,"m_Text"]],"target":"Sehr nah"}
+{"id":["asset","level0",2287,["m_Options","m_Options",1,"m_Text"]],"target":"Nah"}
+{"id":["asset","level0",2287,["m_Options","m_Options",2,"m_Text"]],"target":"Weit"}
+{"id":["asset","level0",2287,["m_Options","m_Options",3,"m_Text"]],"target":"Sehr weit"}
+{"id":["asset","level0",2289,["m_Text"]],"target":"Kamera zurücksetzen"}
+{"id":["asset","level0",2293,["m_Text"]],"target":"Ein- / ausschalten"}
+{"id":["asset","level0",2296,["m_Text"]],"target":"Schnellplatz 1"}
+{"id":["asset","level0",2302,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2303,["m_Text"]],"target":"Questreiter"}
+{"id":["asset","level0",2307,["m_Text"]],"target":"Anzeigeeinstellungen"}
+{"id":["asset","level0",2309,["m_Text"]],"target":"Einstellungen der Spieloberfläche"}
+{"id":["asset","level0",2312,["m_Text"]],"target":"Kameraposition Y"}
+{"id":["asset","level0",2317,["m_Text"]],"target":"Tastenkürzel zum Trennen im Spiel aktiv lassen (Ctrl + F12)"}
+{"id":["asset","level0",2319,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2325,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2326,["m_Text"]],"target":"Minikarte ausblenden"}
+{"id":["asset","level0",2327,["m_Text"]],"target":"Audioeinstellungen"}
+{"id":["asset","level0",2330,["m_Text"]],"target":"Anzeigemodus"}
+{"id":["asset","level0",2335,["m_Text"]],"target":"Blocken"}
+{"id":["asset","level0",2336,["m_Text"]],"target":"Bildschirmauflösung"}
+{"id":["asset","level0",2342,["m_Text"]],"target":"5","retention":"Keep the numeric horizontal camera slider readout."}
+{"id":["asset","level0",2349,["m_Text"]],"target":"90","retention":"Keep the numeric field-of-view readout."}
+{"id":["asset","level0",2365,["m_Text"]],"target":"Analogstick erkennen"}
+{"id":["asset","level0",2369,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2370,["m_Text"]],"target":"Kamera herauszoomen\nGegenstands-Schnellplatz"}
+{"id":["asset","level0",2376,["m_Text"]],"target":"Option A","retention":"Default option A label on the first settings template."}
+{"id":["asset","level0",2380,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2383,["m_Text"]],"target":"Audio","retention":"German and English use Audio for the settings tab."}
+{"id":["asset","level0",2384,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2392,["m_Text"]],"target":"Option A","retention":"Default option A label on this settings template."}
+{"id":["asset","level0",2394,["m_Text"]],"target":"Hinweis auf Fertigkeitspunkte ausblenden"}
+{"id":["asset","level0",2397,["m_Text"]],"target":"Texturfilterung"}
+{"id":["asset","level0",2402,["m_Text"]],"target":"Fertigkeitsplatz 4"}
+{"id":["asset","level0",2404,["m_Text"]],"target":"Sprintstoß"}
+{"id":["asset","level0",2408,["m_Text"]],"target":"5","retention":"Keep the numeric camera smoothing slider readout."}
+{"id":["asset","level0",2410,["m_Text"]],"target":"Eingabeeinstellungen"}
+{"id":["asset","level0",2413,["m_Text"]],"target":"Chatfenster-Einstellungen"}
+{"id":["asset","level0",2414,["m_Text"]],"target":"Fertigkeitsplatz 2"}
+{"id":["asset","level0",2418,["m_Text"]],"target":"Blocken (halten)\nUI-Auswahl -"}
+{"id":["asset","level0",2419,["m_Options","m_Options",0,"m_Text"]],"target":"Deaktiviert"}
+{"id":["asset","level0",2419,["m_Options","m_Options",1,"m_Text"]],"target":"2x Multisampling"}
+{"id":["asset","level0",2419,["m_Options","m_Options",2,"m_Text"]],"target":"4x Multisampling"}
+{"id":["asset","level0",2419,["m_Options","m_Options",3,"m_Text"]],"target":"8x Multisampling"}
+{"id":["asset","level0",2421,["m_Text"]],"target":"Fertigkeitsplatz 5"}
+{"id":["asset","level0",2430,["m_Text"]],"target":"Taste für Seitwärtsbewegung halten"}
+{"id":["asset","level0",2444,["m_Text"]],"target":"Ping-Anzeige ausblenden <color=cyan>(PING XXms)</color>"}
+{"id":["asset","level0",2456,["m_Text"]],"target":"Eingabeart"}
+{"id":["asset","level0",2457,["m_Text"]],"target":"5","retention":"Keep the numeric vertical camera slider readout."}
+{"id":["asset","level0",2469,["m_Text"]],"target":"Interagieren\nFertigkeitsplatz"}
+{"id":["asset","level0",2474,["m_Text"]],"target":"Bewegung\nWaffe wegstecken (drücken)"}
+{"id":["asset","level0",2482,["m_Text"]],"target":"Nachbearbeitung"}
+{"id":["asset","level0",2485,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2486,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2499,["m_Text"]],"target":"Kameraempfindlichkeit"}
+{"id":["asset","level0",2512,["m_Text"]],"target":"Bitcrush-Shader aktivieren"}
+{"id":["asset","level0",2515,["m_Text"]],"target":"Leuchten verzauberter Gegenstände deaktivieren"}
+{"id":["asset","level0",2525,["m_Text"]],"target":"Zurücksetzen"}
+{"id":["asset","level0",2527,["m_Text"]],"target":"Option A","retention":"Default option A label on this separate UI template."}
+{"id":["asset","level0",2531,["m_Text"]],"target":"Zurücksetzen"}
+{"id":["asset","level0",2532,["m_Text"]],"target":"Rückkehr\nGegenstands-Schnellplatz"}
+{"id":["asset","level0",2533,["m_Text"]],"target":"Maus & Tastatur"}
+{"id":["asset","level0",2544,["m_Text"]],"target":"Ziel erfassen"}
+{"id":["asset","level0",2545,["m_Text"]],"target":"Kameraglättung"}
+{"id":["asset","level0",2546,["m_Text"]],"target":"Wertereiter"}
+{"id":["asset","level0",2548,["m_Text"]],"target":"Hinweis auf Attributspunkte ausblenden"}
+{"id":["asset","level0",2552,["m_Text"]],"target":"Schnellplatz 4"}
+{"id":["asset","level0",2554,["m_Text"]],"target":"Kamerasteuerung"}
+{"id":["asset","level0",2555,["m_Text"]],"target":"Schnellplatz 3"}
+{"id":["asset","level0",2564,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2570,["m_Text"]],"target":"Anwenden"}
+{"id":["asset","level0",2575,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2576,["m_Text"]],"target":"Musiklautstärke"}
+{"id":["asset","level0",2578,["m_Text"]],"target":"Musik stummschalten"}
+{"id":["asset","level0",2580,["m_Text"]],"target":"Zurücksetzen"}
+{"id":["asset","level0",2583,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2587,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2591,["m_Text"]],"target":"Cursor-Grafik"}
+{"id":["asset","level0",2593,["m_Text"]],"target":"Anisotrope Filterung"}
+{"id":["asset","level0",2594,["m_Text"]],"target":"Chattext verblassen lassen"}
+{"id":["asset","level0",2605,["m_Text"]],"target":"Runter"}
+{"id":["asset","level0",2606,["m_Text"]],"target":"Fertigkeits- / Gegenstandsplatz wählen (halten)\nUI-Navigation"}
+{"id":["asset","level0",2619,["m_Text"]],"target":"Host-Konsole"}
+{"id":["asset","level0",2620,["m_Text"]],"target":"Option A","retention":"Lettered default option in the stock dropdown template."}
+{"id":["asset","level0",2633,["m_Text"]],"target":"Tastenbelegung"}
+{"id":["asset","level0",2640,["m_Text"]],"target":"Spielmeldungen verblassen lassen"}
+{"id":["asset","level0",2649,["m_Text"]],"target":"Texturqualität"}

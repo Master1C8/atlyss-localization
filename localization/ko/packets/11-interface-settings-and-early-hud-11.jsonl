@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",99952,["m_Text"]],"target":"12","retention":"Keep the stock first health slot sample as supplied for this field."}
+{"id":["asset","resources.assets",99976,["m_Text"]],"target":"취소"}
+{"id":["asset","resources.assets",99980,["m_Text"]],"target":"0","retention":"Keep the stock magical critical counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100002,["m_Text"]],"target":"옵션 A"}
+{"id":["asset","resources.assets",100018,["m_Text"]],"target":"왼쪽"}
+{"id":["asset","resources.assets",100019,["m_Text"]],"target":"왼쪽"}
+{"id":["asset","resources.assets",100037,["m_Text"]],"target":"99","retention":"Keep the stock maximum mana sample as supplied for this field."}
+{"id":["asset","resources.assets",100049,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100050,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100059,["m_text"]],"target":"채팅창"}
+{"id":["asset","resources.assets",100065,["m_Text"]],"target":"텍스처 필터링"}
+{"id":["asset","resources.assets",100148,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100205,["m_Text"]],"target":"0","retention":"Keep the stock mind counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100208,["m_Text"]],"target":"취소"}
+{"id":["asset","resources.assets",100210,["m_Text"]],"target":"카메라 X 위치"}
+{"id":["asset","resources.assets",100211,["m_Text"]],"target":"카메라 X 위치"}
+{"id":["asset","resources.assets",100220,["m_Text"]],"target":"(0)","retention":"Keep the stock party quest count marker as supplied for this field."}
+{"id":["asset","resources.assets",100263,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100272,["m_Text"]],"target":"음성 음량\n"}
+{"id":["asset","resources.assets",100277,["m_Text"]],"target":"12","retention":"Keep the stock second health slot sample as supplied for this field."}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",0,"m_Text"]],"target":"마우스 및 키보드"}
+{"id":["asset","resources.assets",100316,["m_Options","m_Options",1,"m_Text"]],"target":"게임패드"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",0,"m_Text"]],"target":"마우스 및 키보드"}
+{"id":["asset","resources.assets",100317,["m_Options","m_Options",1,"m_Text"]],"target":"게임패드"}
+{"id":["asset","resources.assets",100331,["m_Text"]],"target":"게임 UI 숨기기"}
+{"id":["asset","resources.assets",100332,["m_Text"]],"target":"게임 UI 숨기기"}
+{"id":["asset","resources.assets",100356,["m_Text"]],"target":"호스트 캐릭터에 [HOST] 태그 표시"}
+{"id":["asset","resources.assets",100376,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100377,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100398,["m_Text"]],"target":"밝기"}
+{"id":["asset","resources.assets",100447,["m_Text"]],"target":"99","retention":"Keep the stock current mana sample as supplied for this field."}
+{"id":["asset","resources.assets",100451,["m_text"]],"target":"게임 알림"}
+{"id":["asset","resources.assets",100478,["m_Text"]],"target":"취소"}
+{"id":["asset","resources.assets",100486,["m_Text"]],"target":"12","retention":"Keep the stock first ammo slot sample as supplied for this field."}
+{"id":["asset","resources.assets",100508,["m_Text"]],"target":"0","retention":"Keep the stock dexterity counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100509,["m_Text"]],"target":"0","retention":"Keep the stock range counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100550,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100551,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",100658,["m_Text"]],"target":"후처리"}
+{"id":["asset","resources.assets",100699,["m_Text"]],"target":"돌아가기"}
+{"id":["asset","resources.assets",100712,["m_Text"]],"target":"0","retention":"Keep the stock critical counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100739,["m_Text"]],"target":"0","retention":"Keep the stock numerical default in the serialized _text_ field as supplied for this field."}
+{"id":["asset","resources.assets",100768,["m_Text"]],"target":"취소"}
+{"id":["asset","resources.assets",100789,["m_Text"]],"target":"0","retention":"Keep the stock defense counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100794,["m_Text"]],"target":"카메라 감도"}
+{"id":["asset","resources.assets",100805,["m_Text"]],"target":"옵션 선택"}
+{"id":["asset","resources.assets",100806,["m_Text"]],"target":"옵션 선택"}
+{"id":["asset","resources.assets",100807,["m_Text"]],"target":"0","retention":"Keep the stock magical defense counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",100810,["m_Text"]],"target":"게임패드 버튼 배치"}
+{"id":["asset","resources.assets",100811,["m_Text"]],"target":"게임패드 버튼 배치"}
+{"id":["asset","resources.assets",100849,["m_text"]],"target":"스킬 이름"}
+{"id":["asset","resources.assets",100869,["m_Text"]],"target":"99","retention":"Keep the stock stat point notice sample as supplied for this field."}
+{"id":["asset","resources.assets",100882,["m_Text"]],"target":"돌아가기"}
+{"id":["asset","resources.assets",100908,["m_Text"]],"target":"12","retention":"Keep the stock second ammo slot sample as supplied for this field."}
+{"id":["asset","resources.assets",100931,["m_Text"]],"target":"0","retention":"Keep the stock maximum mana stat initial value as supplied for this field."}
+{"id":["asset","resources.assets",100992,["m_Text"]],"target":"99","retention":"Keep the stock nature resistance sample as supplied for this field."}
+{"id":["asset","resources.assets",101029,["m_Text"]],"target":"대상 고정"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",0,"m_Text"]],"target":"창 모드"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",1,"m_Text"]],"target":"전체 화면(테두리 없음)"}
+{"id":["asset","resources.assets",101030,["m_Options","m_Options",2,"m_Text"]],"target":"전체 화면"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",0,"m_Text"]],"target":"창 모드"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",1,"m_Text"]],"target":"전체 화면(테두리 없음)"}
+{"id":["asset","resources.assets",101031,["m_Options","m_Options",2,"m_Text"]],"target":"전체 화면"}
+{"id":["asset","resources.assets",101042,["m_Text"]],"target":"시야각"}
+{"id":["asset","resources.assets",101043,["m_Text"]],"target":"시야각"}
+{"id":["asset","resources.assets",101044,["m_Text"]],"target":"능력치 탭"}
+{"id":["asset","resources.assets",101080,["m_Text"]],"target":"0","retention":"Keep the stock max stamina initial value as supplied for this field."}
+{"id":["asset","resources.assets",101133,["m_Text"]],"target":"내 캐릭터 이름표 표시"}
+{"id":["asset","resources.assets",101144,["m_Text"]],"target":"마우스 및 키보드"}
+{"id":["asset","resources.assets",101150,["m_Text"]],"target":"탭 메뉴 열기"}
+{"id":["asset","resources.assets",101151,["m_Text"]],"target":"탭 메뉴 열기"}
+{"id":["asset","resources.assets",101169,["m_Text"]],"target":"NPC 머리 위 아이콘 숨기기"}
+{"id":["asset","resources.assets",101170,["m_Text"]],"target":"NPC 머리 위 아이콘 숨기기"}
+{"id":["asset","resources.assets",101191,["m_Text"]],"target":"99","retention":"Keep the stock fire resistance sample as supplied for this field."}
+{"id":["asset","resources.assets",101219,["m_Text"]],"target":"12","retention":"Keep the stock third ammo slot sample as supplied for this field."}
+{"id":["asset","resources.assets",101274,["m_Text"]],"target":"화면 흔들림 사용"}
+{"id":["asset","resources.assets",101275,["m_Text"]],"target":"화면 흔들림 사용"}
+{"id":["asset","resources.assets",101288,["m_Text"]],"target":"게임"}
+{"id":["asset","resources.assets",101289,["m_Text"]],"target":"게임"}
+{"id":["asset","resources.assets",101297,["m_Text"]],"target":"5","retention":"Keep the stock vertical camera numerical example as supplied for this field."}
+{"id":["asset","resources.assets",101300,["m_Text"]],"target":"귀환\n아이템 빠른 슬롯"}
+{"id":["asset","resources.assets",101312,["m_Text"]],"target":"초기화"}
+{"id":["asset","resources.assets",101325,["m_Text"]],"target":"12","retention":"Keep the stock stamina action-slot sample as supplied for this field."}
+{"id":["asset","resources.assets",101366,["m_Text"]],"target":"12","retention":"Keep the stock mana action-slot sample as supplied for this field."}
+{"id":["asset","resources.assets",101378,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",101379,["m_Text"]],"target":"키 지정"}
+{"id":["asset","resources.assets",101403,["m_Text"]],"target":"퀘스트 추적창 숨기기"}
+{"id":["asset","resources.assets",101404,["m_Text"]],"target":"퀘스트 추적창 숨기기"}
+{"id":["asset","resources.assets",101448,["m_Text"]],"target":"키 지정 초기화"}
+{"id":["asset","resources.assets",101449,["m_Text"]],"target":"키 지정 초기화"}
+{"id":["asset","resources.assets",101457,["m_text"]],"target":"스킬 이름"}
+{"id":["asset","resources.assets",101458,["m_Text"]],"target":"직업 이름"}
+{"id":["asset","resources.assets",101468,["m_Text"]],"target":"99","retention":"Keep the stock earth resistance sample as supplied for this field."}
+{"id":["asset","resources.assets",101499,["m_Text"]],"target":"0","retention":"Keep the stock movement speed counter initial value as supplied for this field."}
+{"id":["asset","resources.assets",101502,["m_Text"]],"target":"소모품 빠른 슬롯"}

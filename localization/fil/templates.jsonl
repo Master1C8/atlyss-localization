@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"Napatay na {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"Napatay na {creep}: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"Napatay na {creep}: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>Sinubukan ni {sender} na ibahagi sa iyo ang {quest}, pero natapos mo na ito.</color>"}
+{"id":"party-quest-share/2","target":"<color=red>Sinubukan ni {sender} na ibahagi sa iyo ang {quest}, pero ginagawa mo na ito.</color>"}
+{"id":"party-quest-share/3","target":"<color=red>Sinubukan ni {sender} na ibahagi sa iyo ang {quest}, pero hindi mo pa natutugunan ang mga kinakailangan.</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>Ibinahagi ni {sender} sa iyo ang {quest}.</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] Buksan o isara ang mga tab\n[{stats}] Buksan ang menu ng mga katangian\n[{skills}] Buksan ang menu ng mga kasanayan"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] Buksan o isara ang mga tab\n[Left Shoulder Button] Naunang tab\n[Right Shoulder Button] Susunod na tab"}
+{"id":"level-up-menu-tutorials/3","target":"Maaari ka nang kumuha ng Aklat ng Klase kina Angela, Sally, o Enok sa Santuwaryo."}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] Buksan ang imbentaryo\nPindutin nang matagal ang pindutan ng pakikipag-ugnayan para awtomatikong pulutin ang mga kalapit na bagay."}
+{"id":"auto-pickup-tutorials/2","target":"Pindutin nang matagal ang [X] para awtomatikong pulutin ang mga kalapit na bagay."}
+{"id":"crown-count/1","target":"{amount:n0} Korona"}
+{"id":"crown-count/2","target":"{amount:n0} Korona"}
+{"id":"crown-count/3","target":"{amount:n0} Korona"}
+{"id":"lobby-result-count/1","target":"{count} lobby ang nahanap."}
+{"id":"lobby-result-count/2","target":"{count} lobby ang nahanap."}
+{"id":"colossus-branch-pools/1","target":"Aba, hindi puwedeng siya lang ang magsaya!"}
+{"id":"colossus-branch-pools/2","target":"Mukhang kailangan niya ang tulong natin, kapatid."}
+{"id":"colossus-branch-pools/3","target":"Ang lakas niya, ano? Kami mismo ang gumawa sa kanya!"}
+{"id":"colossus-branch-pools/4","target":"Nandito kami para guluhin ang kasiyahan!"}
+{"id":"colossus-branch-pools/5","target":"Kailangan ng tulong ang likha natin, kapatid..."}
+{"id":"colossus-branch-pools/6","target":"Ayos, may mga adbenturerong nakikipaglaban sa likha natin!"}
+{"id":"colossus-branch-pools/7","target":"Bumalik pa kayo, ha?"}
+{"id":"colossus-branch-pools/8","target":"Bumalik na naman sila, kapatid."}
+{"id":"colossus-branch-pools/9","target":"Akala n'yo may pag-asa pa kayo?"}
+{"id":"colossus-branch-pools/10","target":"Ikagagalak naming pahirapan kayong muli!"}
+{"id":"colossus-branch-pools/11","target":"Kaawa-awa naman!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>{seconds} segundo bago magamit muli.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>Kumokonsumo ng {mana} Mana.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>Kumokonsumo ng {health} Buhay.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>Kumokonsumo ng {stamina} Tibay.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>{seconds} segundo bago mailapat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>Agad na nailalapat.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>pindutin nang matagal ang [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>pindutin nang matagal ang [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>Kailangan ng kalasag.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>Kailangan ng sandatang pangmalapitan.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>Kailangan ng mabigat na sandatang pangmalapitan.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>Kailangan ng sandatang pangmalayuan.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>Kailangan ng mabigat na sandatang pangmalayuan.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>Kailangan ng sandatang gumagamit ng mahika.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>Kailangan ng mabigat na sandatang gumagamit ng mahika.</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) ({chance}% tsansa)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>tuwing {rate} segundo</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>Tumatagal nang {duration} segundo</color>."}
+{"id":"steam-lobby-join-status/1","target":"Kumokonekta..."}
+{"id":"steam-lobby-join-status/2","target":"Sinusubukang makipag-ugnayan..."}
+{"id":"steam-lobby-join-status/3","target":"Naghihintay ng signal..."}
+{"id":"steam-lobby-join-status/4","target":"Nangangaral... o nagpe-pre-cache nga ba?"}
+{"id":"steam-lobby-join-status/5","target":"Naghahanap ng daan papasok..."}
+{"id":"steam-lobby-join-status/6","target":"Sana suwertehin..."}
+{"id":"steam-lobby-join-status/7","target":"Nag-aabang..."}
+{"id":"steam-lobby-join-status/8","target":"Kumakapit pa..."}
+{"id":"steam-lobby-join-status/9","target":"Nagdarasal..."}
+{"id":"steam-lobby-join-status/10","target":"Naghihintay..."}
+{"id":"steam-lobby-join-status/11","target":"Umaasang papalarin..."}
+{"id":"steam-lobby-join-status/12","target":"Inaayos pa..."}
+{"id":"steam-lobby-join-status/13","target":" (CTRL + F12 para kanselahin)"}
+{"id":"steam-lobby-join-status/14","target":" (Back Button para kanselahin)"}
+{"id":"generated-network-notices/1","target":"Naka-lock ang pinto. Kailangan ng Susi ng Piitan."}
+{"id":"generated-network-notices/2","target":"Ramdam mong bumalik nang lubos ang sigla mo."}
+{"id":"generated-network-notices/3","target":"Napatay mo si {player}."}
+{"id":"generated-network-notices/4","target":"Kailangan mong sumali sa isang pangkat para makapagpadala ng mensahe sa chat ng pangkat."}
+{"id":"generated-network-notices/5","target":"Naka-on ang Mode sa Pag-stream sa lobby na ito."}
+{"id":"generated-network-notices/6","target":"Kumonekta si {player}."}
+{"id":"generated-network-notices/7","target":"Kinansela ang pagsasara ng server."}
+{"id":"generated-network-notices/8","target":"Bawal nang pumasok si {player} sa server."}
+{"id":"generated-network-notices/9","target":"Pinaalis si {player} sa server."}
+{"id":"generated-network-notices/10","target":"Malapit nang magsara ang server (Itinakdang tagal: {count})."}
+{"id":"generated-network-notices/11","target":"Magsasara ang server pagkalipas ng {seconds} segundo..."}
+{"id":"generated-network-notices/12","target":"Magsasara ang server pagkalipas ng {seconds} segundo..."}
+{"id":"generated-network-notices/13","target":"Nadiskonekta sa server si {player}."}
+{"id":"generated-network-notices/14","target":"Naputol ang koneksiyon sa inimbitahan mo."}
+{"id":"generated-network-notices/15","target":"Tinanggihan ni {player} ang imbitasyon mo."}
+{"id":"generated-network-notices/16","target":"Ramdam mong nakapagpahinga ka..."}
+{"id":"generated-network-notices/17","target":"Naubos na ang bisa ng pahinga mo."}
+{"id":"generated-network-notices/18","target":"Hindi makita ang kalaro."}
+{"id":"generated-network-notices/19","target":"Kasali na sa isang pangkat si {player}."}
+{"id":"generated-network-notices/20","target":"Abala ngayon si {player}."}
+{"id":"generated-network-notices/21","target":"Abala ngayon si {player}."}
+{"id":"generated-network-notices/22","target":"Iniimbitahan si {player}..."}
+{"id":"generated-network-notices/23","target":"Itinalaga mo si {player} bilang pinuno ng pangkat."}
+{"id":"generated-network-notices/24","target":"Ikaw na ang pinuno ng pangkat."}
+{"id":"generated-network-notices/25","target":"Sinusubukan kang buhayin ni {player}."}
+{"id":"generated-network-notices/26","target":"Naglaho ang Anyo ng Kagamitan sa puwesto ng helmet."}
+{"id":"generated-network-notices/27","target":"Naglaho ang Anyo ng Kagamitan sa puwesto ng baluti sa dibdib."}
+{"id":"generated-network-notices/28","target":"Naglaho ang Anyo ng Kagamitan sa puwesto ng pang-ibaba."}
+{"id":"generated-network-notices/29","target":"Naglaho ang Anyo ng Kagamitan sa puwesto ng kapa."}
+{"id":"generated-network-notices/30","target":"Naglaho ang Anyo ng Kagamitan sa puwesto ng kalasag."}
+{"id":"generated-network-notices/31","target":"Naka-lock ang pinto. Kailangan ng Susi ng Piitan."}
+{"id":"generated-network-notices/32","target":"Nakapulot ka ng {currency}. (+{amount})"}
+{"id":"generated-network-notices/33","target":"Kulang ang {cost}."}
+{"id":"generated-network-notices/34","target":"Binili mo ang {item} (x{quantity})."}
+{"id":"generated-network-notices/35","target":"Naglaho ang {item}."}
+{"id":"generated-network-notices/36","target":"Inihulog mo ang {amount} {currency}."}
+{"id":"generated-network-notices/37","target":"Ibinenta mo ang {item} (x{quantity})."}
+{"id":"generated-network-notices/38","target":"Inihulog mo ang {item}. (-{quantity})"}
+{"id":"generated-network-notices/39","target":"Nakatanggap ka ng mga Punto ng Katangian. (+{count})"}
+{"id":"generated-network-notices/40","target":"Nadagdagan ang Karanasan mo. (+{amount})"}
+{"id":"generated-network-notices/41","target":"Umabot sa antas {level} si {player}."}
+{"id":"generated-network-notices/42","target":"<color=yellow>Nasa antas {level} ka na!</color>"}
+{"id":"generated-network-notices/43","target":"Nakatanggap ka ng mga Punto ng Katangian. (+{count})"}
+{"id":"generated-network-notices/44","target":"Umabot si {player} sa antas {level} sa {profession}."}
+{"id":"generated-network-notices/45","target":"<color=yellow>Umabot ka sa antas {level} sa {profession}!</color>"}
+{"id":"generated-network-notices/46","target":"Nadagdagan ang Karanasan mo sa {profession}. (+{amount})"}
+{"id":"generated-network-notices/47","target":"Naging {class} si {player}!"}
+{"id":"generated-network-notices/48","target":"Umangat si {player} sa klaseng {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>Isa ka nang {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>Umangat ka sa klaseng {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"Kasalukuyang mahika: {modifier}"}
+{"id":"gear-modifier-display/4","target":"Nakuha mo ang mahikang {modifier}!"}
+{"id":"skill-scroll-learning/1","target":"Natutuhan na ang kasanayan: {skill}"}
+{"id":"vanity-cost/1","target":"Kulang ang {item}"}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}

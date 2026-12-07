@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"ロビーが見つかりませんでした。"}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"ロビーを作成できませんでした：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"ゲームをプレイ中です。ロビーに参加するにはメインメニューに戻ってください。"}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"ロビーへの参加リクエストを受け付けました。キャラクターを選択してください！"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"接続に成功しました！ (CTRL + F12でキャンセル)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"接続に成功しました！ (Back Buttonでキャンセル)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"ロビーがなくなったため参加できません。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"ロビーが満員のため参加できません。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"予期しないエラーで参加できません。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"参加を拒否されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"参加を試みた回数が多すぎます。"}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"切断されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"離席中になりました。"}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"離席中を解除しました。"}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" からパーティーに招待されました。"}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Exact host badge prefix includes its trailing display separator."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Established player-state badge appended after the name and level."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv.{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv.{2})</color>{3}"}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"力尽きています"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"クールダウン中"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"スキルがありません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"クールダウン中"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"マナが足りません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"スタミナが足りません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"発動に失敗しました"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"体力が満タンです"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"マナが満タンです"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"スタミナが満タンです"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"アイテムが足りません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"アイテムが足りません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"盾を装備していません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"盾を使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"盾を使えません"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"すでに効果がかかっています"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"ここでは帰還できません"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"中断されました"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"力尽きています"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"まだ使えません"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"疲労しています"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"別の操作中です"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"武装解除されています"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"装備欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"別の操作中です"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"武装解除されています"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"外した装備： "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"幻影石が足りません"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"外した装備： "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"装備しました： "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"リールを巻く"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"キャンセル"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"蘇生する"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"調べる"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"調べる"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"長押し"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"調べる"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"転移する"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"転移する"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"開ける"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"拾う"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"クエストを受注していません"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"装備欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"装備欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"消費アイテム欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"交換アイテム欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"不足： "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"入手： "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"{0}を拾いました。 (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"消費アイテムのクールダウン中"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"力尽きています"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"安全地帯でのみ使用できます"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"ここでは使えません"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"レベル不足 (必要：Lv.{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"クラスが合いません"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"入手： "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"逃げられた"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvPを無効にしました。"}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvPを有効にしました。"}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"シングルプレイではPvPを有効にできません"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"ここではPvPはできません"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"闘技場ではPvPの設定を切り替えられません"}

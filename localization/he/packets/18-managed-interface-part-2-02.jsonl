@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"הצבע הזה כבר בשימוש"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"השימוש אפשרי רק באזור בטוח"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"מקצוע נדרש – "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"כבר נבחר מקצוע משנה"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"אי אפשר לצייד – הדרגה נמוכה מדי"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"אי אפשר לצייד – המקצוע לא מתאים"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"פעולה בעיצומה"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"נדרש מוקד "}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":" לשימוש בכלי"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"מתחת למים"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"דרגה {0} במקצוע {1} נדרשת"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"מוקד ריק"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"עדיין לא מוכן"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"היכולת כבר נלמדה"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"היכולת כבר נלמדה"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"החיים מלאים"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"המאנה מלאה"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"הסיבולת מלאה"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"החיים והמאנה מלאים"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"הדרגה כבר מרבית"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"השפעה חזקה יותר כבר פעילה"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"לא נוצלו נקודות יכולת"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"לא נוצלו נקודות מאפיינים"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"האירוח הופסק עבור "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"החיבור נותק."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" עלה בהצלחה לאוויר!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>ערוץ הצ׳אט #כללי כובה.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>ערוץ הצ׳אט #כללי הופעל.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>ערוץ הצ׳אט #קבוצה כובה.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>ערוץ הצ׳אט #קבוצה הופעל.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>ערוץ הצ׳אט #אזור כובה.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>ערוץ הצ׳אט #אזור הופעל.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>איזה כיף שהגעת ל־ATLYSS (גרסה: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"הצ׳אט הכללי כבוי."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"צ׳אט הקבוצה כבוי."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"צ׳אט האזור כבוי."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"הקלדת הודעה... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"צ׳אט #כללי... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"צ׳אט #קבוצה... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"צ׳אט #אזור... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"החיבור עם המזהה {0} נותק – לא נשלח מפתח גרסה."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"החיבור עם המזהה {0} נותק – החיבור חסום."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"החיבור עם המזהה {0} נותק – סיסמה שגויה."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' אינה פקודה תקינה."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"ערך לא תקין."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"פקודות: \n/shutdown – מכבה את השרת. אפשר להעביר מספר כדי להפעיל ספירה לאחור. (לדוגמה: /shutdown 5)\n/cancelsd – מבטל ספירה פעילה לאחור לכיבוי השרת. הספירה חייבת להיות פעילה.\n/starthost – מפעיל את השרת. השרת חייב להיות כבוי לפני ההפעלה.\n/kick – מנתק לקוח _gamepadIsDetected. יש להעביר את מספר מזהה החיבור. (לדוגמה: /kick 2)\n/ban – כמו kick, וגם חוסם את כתובת הלקוח מהתחברות לשרת. (לדוגמה: /ban 2)\n/clearbanlist – מנקה את רשימת החסימות השמורה בפרופיל הגדרות האירוח.\n/clients – מציג את כל הלקוחות שמצב החיבור שלהם לשרת הוא _gamepadIsDetected, ואת מזהי החיבור שלהם.\n/maplist – מציג את כל מופעי המפות שנטענו בשרת.\n/clear – מנקה את יומן המסוף."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"כיבוי השרת כבר בעיצומו."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"כיבוי השרת אינו בעיצומו."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"השרת כבר פעיל."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"אין לקוחות _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"אי אפשר לנתק את מי שמארח את המשחק!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"מזהה החיבור connectionID {0} אינו קיים."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"אין לקוחות _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"אי אפשר לחסום את מי שמארח את המשחק!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"מזהה החיבור connectionID {0} אינו קיים."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"אין לקוחות חסומים ברשימה."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"אין לקוחות _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"נמצאו {0} לקוחות _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"אין מופעי מפות טעונים."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"נמצאו {0} מופעי מפות."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"רשימת החסימות נוקתה."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"החיבור עם המזהה connectionID {0} נחסם."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"החיבור עם המזהה connectionID {0} נותק."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [תבנית: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"מתבצעת התחברות"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"This diagnostic row assembles only the connID key and the three supplied arguments, so its binding and spelling are retained."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"אי אפשר לנתק את מי שמארח את המשחק!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"אי אפשר לחסום את מי שמארח את המשחק!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"סיסמה: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"ללא סיסמה"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"לובי חברים (בהזמנה בלבד)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"לובי Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"פורט: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"חיבורים: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"לובי Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") הופעל..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"אפשר להקליד '/help' כדי להציג את פקודות המסוף."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"אי אפשר להשתמש בתווים '<' ו־'>' בהודעות שרת."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"לובי ללא שם"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"משתתפים: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"השהיה: {0} אלפיות שנייה"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"הלובי הוסתר. מחפשים מחדש..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"רשימת חדרי הלובי המוסתרים נוקתה..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"חדרי לובי מוסתרים: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam לא אותחל."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"אירוח לובי"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"חדרי לובי ציבוריים מופיעים ברשימה הפתוחה לכולם."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"אפשר להצטרף ללובי חברים בהזמנה או דרך רשימת החברים ב־Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"אפשר להצטרף ללובי פרטי רק בהזמנה ממי שמארח את המשחק."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam לא אותחל."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"מתבצע חיפוש..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"הזנת סיסמה"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"הלובי מלא"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"מוגן בסיסמה"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"הצטרפות (חברים)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"גרסה שונה"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"לא תקין"}

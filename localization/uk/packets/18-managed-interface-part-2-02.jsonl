@@ -1,0 +1,97 @@
+{"id":["managed","Assembly-CSharp.dll",100666379,64],"target":"Цей барвник уже використано"}
+{"id":["managed","Assembly-CSharp.dll",100666391,18],"target":"Діє лише в безпечній зоні"}
+{"id":["managed","Assembly-CSharp.dll",100666391,113],"target":"Потрібний клас — "}
+{"id":["managed","Assembly-CSharp.dll",100666391,163],"target":"Підклас уже призначено"}
+{"id":["managed","Assembly-CSharp.dll",100666402,32],"target":"Не можна спорядити: замалий рівень"}
+{"id":["managed","Assembly-CSharp.dll",100666402,123],"target":"Не можна спорядити: клас не підходить"}
+{"id":["managed","Assembly-CSharp.dll",100666415,93],"target":"Зараз неможливо"}
+{"id":["managed","Assembly-CSharp.dll",100666415,168],"target":"Потрібне родовище для професії «"}
+{"id":["managed","Assembly-CSharp.dll",100666415,184],"target":"»"}
+{"id":["managed","Assembly-CSharp.dll",100666415,222],"target":"Під водою"}
+{"id":["managed","Assembly-CSharp.dll",100666415,371],"target":"Потрібно: рів. {0}, {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666415,441],"target":"Родовище порожнє"}
+{"id":["managed","Assembly-CSharp.dll",100666419,14],"target":"Ще не готово"}
+{"id":["managed","Assembly-CSharp.dll",100666424,59],"target":"Уміння вже вивчено"}
+{"id":["managed","Assembly-CSharp.dll",100666424,147],"target":"Уміння вже вивчено"}
+{"id":["managed","Assembly-CSharp.dll",100666430,73],"target":"Здоров’я повне"}
+{"id":["managed","Assembly-CSharp.dll",100666430,139],"target":"Мана повна"}
+{"id":["managed","Assembly-CSharp.dll",100666430,205],"target":"Витривалість повна"}
+{"id":["managed","Assembly-CSharp.dll",100666430,281],"target":"Здоров’я й мана повні"}
+{"id":["managed","Assembly-CSharp.dll",100666430,333],"target":"Досягнуто максимального рівня"}
+{"id":["managed","Assembly-CSharp.dll",100666430,448],"target":"Уже діє сильніший стан"}
+{"id":["managed","Assembly-CSharp.dll",100666430,557],"target":"Очки вмінь іще не витрачено"}
+{"id":["managed","Assembly-CSharp.dll",100666430,642],"target":"Очки характеристик іще не витрачено"}
+{"id":["managed","Assembly-CSharp.dll",100666452,19],"target":"Закрито лобі "}
+{"id":["managed","Assembly-CSharp.dll",100666454,19],"target":"З’єднання розірвано."}
+{"id":["managed","Assembly-CSharp.dll",100666459,20],"target":" — лобі успішно створено!"}
+{"id":["managed","Assembly-CSharp.dll",100666467,9],"target":"<color=yellow>Канал #Загальний вимкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666467,22],"target":"<color=yellow>Канал #Загальний увімкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,9],"target":"<color=#B2EC5D>Канал #Група вимкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666468,22],"target":"<color=#B2EC5D>Канал #Група увімкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,9],"target":"<color=#FF8A90>Канал #Зона вимкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666469,22],"target":"<color=#FF8A90>Канал #Зона увімкнено.</color>"}
+{"id":["managed","Assembly-CSharp.dll",100666481,115],"target":"\n<color=#a7fc00>Вітаємо в ATLYSS (версія: "}
+{"id":["managed","Assembly-CSharp.dll",100666483,455],"target":"Загальний чат вимкнено."}
+{"id":["managed","Assembly-CSharp.dll",100666483,475],"target":"Чат групи вимкнено."}
+{"id":["managed","Assembly-CSharp.dll",100666483,495],"target":"Чат зони вимкнено."}
+{"id":["managed","Assembly-CSharp.dll",100666491,390],"target":"Введи повідомлення... (/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,713],"target":"Чат #Загальний... (>/g, /p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,807],"target":"Чат #Група... (/g, >/p, /z)"}
+{"id":["managed","Assembly-CSharp.dll",100666491,919],"target":"Чат #Зона... (/g, /p, >/z)"}
+{"id":["managed","Assembly-CSharp.dll",100666563,42],"target":"З’єднання ID {0} відхилено: ключ версії не надійшов."}
+{"id":["managed","Assembly-CSharp.dll",100666563,139],"target":"З’єднання ID {0} відхилено: діє блокування."}
+{"id":["managed","Assembly-CSharp.dll",100666563,326],"target":"З’єднання ID {0} відхилено: неправильний пароль."}
+{"id":["managed","Assembly-CSharp.dll",100666593,27],"target":"' — невідома команда."}
+{"id":["managed","Assembly-CSharp.dll",100666593,38],"target":"Недійсне значення."}
+{"id":["managed","Assembly-CSharp.dll",100666593,57],"target":"Команди: \n/shutdown - зупиняє сервер. Додай число, щоб запустити зворотний відлік. (Наприклад: /shutdown 5)\n/cancelsd - скасовує запущений відлік до зупинки сервера. Потрібен активний відлік.\n/starthost - запускає сервер. Сервер має бути зупинений.\n/kick - від’єднує клієнт _gamepadIsDetected. Потрібно вказати числовий ID з’єднання. (Наприклад: /kick 2)\n/ban - як /kick, але також блокує підключення з адреси клієнта. (Наприклад: /ban 2)\n/clearbanlist - очищає список блокувань у профілі налаштувань сервера.\n/clients - показує всі клієнти _gamepadIsDetected на сервері та їхні ID з’єднань.\n/maplist - показує всі завантажені копії мап на сервері.\n/clear - очищає журнал консолі."}
+{"id":["managed","Assembly-CSharp.dll",100666593,122],"target":"Сервер уже зупиняється."}
+{"id":["managed","Assembly-CSharp.dll",100666593,172],"target":"Сервер зараз не зупиняється."}
+{"id":["managed","Assembly-CSharp.dll",100666593,233],"target":"Сервер уже працює."}
+{"id":["managed","Assembly-CSharp.dll",100666593,333],"target":"Немає клієнтів _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,414],"target":"Власника лобі не можна виключити!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,457],"target":"connectionID {0} не існує."}
+{"id":["managed","Assembly-CSharp.dll",100666593,586],"target":"Немає клієнтів _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,667],"target":"Власника лобі не можна заблокувати!"}
+{"id":["managed","Assembly-CSharp.dll",100666593,710],"target":"connectionID {0} не існує."}
+{"id":["managed","Assembly-CSharp.dll",100666593,798],"target":"Список заблокованих клієнтів порожній."}
+{"id":["managed","Assembly-CSharp.dll",100666593,851],"target":"Немає клієнтів _gamepadIsDetected."}
+{"id":["managed","Assembly-CSharp.dll",100666593,868],"target":"Знайдено клієнтів _gamepadIsDetected: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1029],"target":"Завантажених копій мап немає."}
+{"id":["managed","Assembly-CSharp.dll",100666593,1046],"target":"Знайдено копій мап: {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666594,31],"target":"Список блокувань очищено."}
+{"id":["managed","Assembly-CSharp.dll",100666595,130],"target":"Заблоковано connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666596,52],"target":"Від’єднано connectionID {0}."}
+{"id":["managed","Assembly-CSharp.dll",100666606,102],"target":"{0} [Шаблон: {1}]"}
+{"id":["managed","Assembly-CSharp.dll",100666611,0],"target":"З’єднання"}
+{"id":["managed","Assembly-CSharp.dll",100666611,69],"target":"[connID: {0}] {1} {2}","retention":"The diagnostic prefix and ordered caller values retain the stock connection ID notation."}
+{"id":["managed","Assembly-CSharp.dll",100666618,41],"target":"Власника лобі не можна виключити!"}
+{"id":["managed","Assembly-CSharp.dll",100666619,41],"target":"Власника лобі не можна заблокувати!"}
+{"id":["managed","Assembly-CSharp.dll",100666621,55],"target":"Пароль: "}
+{"id":["managed","Assembly-CSharp.dll",100666621,89],"target":"Немає пароля"}
+{"id":["managed","Assembly-CSharp.dll",100666621,123],"target":"Лобі для друзів (за запрошенням)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,151],"target":"Лобі Steamworks"}
+{"id":["managed","Assembly-CSharp.dll",100666621,169],"target":"Порт: {0} (TCP)"}
+{"id":["managed","Assembly-CSharp.dll",100666621,211],"target":"З’єднань: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100666625,13],"target":"Лобі Steam ("}
+{"id":["managed","Assembly-CSharp.dll",100666625,29],"target":") ініціалізовано..."}
+{"id":["managed","Assembly-CSharp.dll",100666625,45],"target":"Введи '/help', щоб переглянути команди консолі."}
+{"id":["managed","Assembly-CSharp.dll",100666628,51],"target":"Символи '<' і '>' заборонено в повідомленнях сервера."}
+{"id":["managed","Assembly-CSharp.dll",100666638,24],"target":"Лобі без назви"}
+{"id":["managed","Assembly-CSharp.dll",100666638,59],"target":"Гравці: "}
+{"id":["managed","Assembly-CSharp.dll",100666638,116],"target":"Затримка: {0} мс"}
+{"id":["managed","Assembly-CSharp.dll",100666640,5],"target":"Лобі приховано. Оновлюємо пошук..."}
+{"id":["managed","Assembly-CSharp.dll",100666651,26],"target":"Кеш прихованих лобі очищено..."}
+{"id":["managed","Assembly-CSharp.dll",100666652,108],"target":"Прихованих лобі: {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666654,27],"target":"Steam не ініціалізовано."}
+{"id":["managed","Assembly-CSharp.dll",100666654,45],"target":"Створити лобі"}
+{"id":["managed","Assembly-CSharp.dll",100666654,93],"target":"Публічне лобі видно всім, і будь-хто може приєднатися."}
+{"id":["managed","Assembly-CSharp.dll",100666654,111],"target":"До лобі для друзів можна приєднатися за запрошенням або зі списку друзів Steam."}
+{"id":["managed","Assembly-CSharp.dll",100666654,129],"target":"До приватного лобі можна приєднатися лише за запрошенням власника."}
+{"id":["managed","Assembly-CSharp.dll",100666656,30],"target":"Steam не ініціалізовано."}
+{"id":["managed","Assembly-CSharp.dll",100666656,285],"target":"Пошук..."}
+{"id":["managed","Assembly-CSharp.dll",100666665,35],"target":"Введи пароль"}
+{"id":["managed","Assembly-CSharp.dll",100666677,475],"target":"Лобі заповнено"}
+{"id":["managed","Assembly-CSharp.dll",100666677,585],"target":"З паролем"}
+{"id":["managed","Assembly-CSharp.dll",100666677,620],"target":"Приєднатися (лобі друга)"}
+{"id":["managed","Assembly-CSharp.dll",100666677,664],"target":"Інша версія"}
+{"id":["managed","Assembly-CSharp.dll",100666677,693],"target":"Недійсне"}

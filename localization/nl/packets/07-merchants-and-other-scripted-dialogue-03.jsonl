@@ -1,0 +1,60 @@
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 0, "_dialogInput"]], "target": "Hm? O, hé. Wat is er?"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 1, "_dialogInput"]], "target": "Ik ben Vivian, de leerling van Angela."}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 2, "_dialogInput"]], "target": "Ik ben gespecialiseerd in het betoveren van wapens en harnassen."}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 3, "_dialogInput"]], "target": "Als je wat geld hebt, kan ik je vast helpen. Wel aardig vragen."}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogInput"]], "target": "Duuus... wat wordt het? Kan ik iets voor je doen?"}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 0, "_selectionCaption"]], "target": "Misschien later."}
+{"id": ["asset", "resources.assets", 89424, ["_introductionBranches", 0, "dialogs", 4, "_dialogSelections", 1, "_selectionCaption"]], "target": "Zeker weten!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 0]], "target": "Hm, ja?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 1]], "target": "Ja? Wat is er?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 2]], "target": "Eh, wil je iets laten betoveren?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_altInputs", 3]], "target": "Hé! Laat me niet zo schrikken, zeg."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Laat maar."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Ik wilde iets vragen..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 0, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Betover mijn spullen!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 0]], "target": "Goed, ik hoop dat je genoeg geld hebt."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 1]], "target": "Ik ben niet goedkoop, dus denk er goed over na."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 2]], "target": "Hm? O ja, dat kan."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 3]], "target": "Ik hoop dat je iets nieuws hebt om te betoveren..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_altInputs", 4]], "target": "Okééé, daar gaan we."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 1, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Tot later!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 0]], "target": "Eh, ja?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 1]], "target": "Geen domme vragen, alsjeblieft..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 2]], "target": "Gaat het over betoveren?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_altInputs", 3]], "target": "Goed, ik luister."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 0, "_selectionCaption"]], "target": "Laat maar."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 1, "_selectionCaption"]], "target": "Je bent schattig!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 2, "_selectionCaption"]], "target": "Leerling?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 3, "_selectionCaption"]], "target": "Betoveren?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 2, "dialogs", 0, "_dialogSelections", 4, "_selectionCaption"]], "target": "Schadebepalende eigenschap?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 0, "_dialogInput"]], "target": "Goed, zo werkt betoveren dus."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 1, "_dialogInput"]], "target": "Je geeft me een stuk uitrusting. Dat kan een wapen of een harnas zijn."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 2, "_dialogInput"]], "target": "Afhankelijk van de uitrusting kost het kronen. Voor zeldzame voorwerpen heb je ook ruilvoorwerpen nodig."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 3, "_dialogInput"]], "target": "Let op dat het geen uitrusting van de categorie Exotisch is. Die kan ik niet betoveren."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 4, "_dialogInput"]], "target": "Betoveren luistert nauw. Het is bijna onmogelijk om zelf een betovering uit te kiezen."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 5, "_dialogInput"]], "target": "Daarom krijg je elke keer een willekeurige betovering."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogInput"]], "target": "Ik hoop dat je het snapt. Ik leg het liever niet nog een keer uit."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 0, "_selectionCaption"]], "target": "Bedankt, tot later!"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 3, "dialogs", 6, "_dialogSelections", 1, "_selectionCaption"]], "target": "Ik wil iets laten betoveren."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 0]], "target": "Ugh, hou toch op..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 1]], "target": "Ja, dat is geen vraag."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 2]], "target": "Weet je dat zeker? Misschien denk je daar anders over als ik je gezicht intrap."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 3]], "target": "Weet je, sommige dingen kun je beter voor je houden."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 4, "dialogs", 0, "_altInputs", 4]], "target": "Hou dat maar voor je, maat."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 0, "_dialogInput"]], "target": "Jep, ik ben de leerling van Angela. Als Mysticus studeer ik bij haar."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 1, "_dialogInput"]], "target": "Ik ben me gaan verdiepen in betoveringen in plaats van aanvalsmagie."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 2, "_dialogInput"]], "target": "Ik vind het wel relaxed. Het verdient ook goed, als alles tenminste meezit."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 5, "dialogs", 3, "_dialogInput"]], "target": "Ik heb respect voor Angela. Zonder haar was ik hier niet. Jij zou ook respect voor haar moeten hebben."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 0, "_dialogInput"]], "target": "Goed. Leg een wapen dat je kunt dragen in het vak voor betoveren. Dan kun je veranderen welke eigenschap de schade bepaalt."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 1, "_dialogInput"]], "target": "Je hebt er stenen voor nodig. Welke hangt af van wat je wilt doen."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 2, "_dialogInput"]], "target": "Voor Kracht heb je Machtsstenen nodig."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 3, "_dialogInput"]], "target": "Voor Behendigheid heb je Lenigheidsstenen nodig."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 4, "_dialogInput"]], "target": "En voor Geest heb je Stroomstenen nodig. Begrepen? Hoe dan ook..."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 5, "_dialogInput"]], "target": "Als het wapen van zichzelf al bij de gewenste eigenschap hoort, kost het je geen stenen. Mooi, toch?"}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 6, "_dialogInput"]], "target": "Je kunt die stenen overal ter wereld vinden. Sommige handelaren verkopen ze ook."}
+{"id": ["asset", "resources.assets", 89424, ["_dialogBranches", 6, "dialogs", 7, "_dialogInput"]], "target": "Die stenen zijn duur, dus ik ben zo aardig om er geen extra kosten bovenop te gooien. Dus... graag gedaan."}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 0]], "target": "Hoe vaak gaan we dit nog doen?"}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 1]], "target": "Je krijgt wat je krijgt."}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 2]], "target": "Ziet er best aardig uit, denk ik."}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 3]], "target": "Het blijft een gok, hè."}
+{"id": ["asset", "resources.assets", 89424, ["_shopkeepResponses", 4]], "target": "Hm, ik had niet verwacht dat het zo zou uitpakken."}

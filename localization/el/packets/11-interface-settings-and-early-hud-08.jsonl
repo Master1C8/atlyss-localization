@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",94854,["m_Text"]],"target":"22","retention":"Numeric player level preview on this panel."}
+{"id":["asset","resources.assets",94866,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",94867,["m_Text"]],"target":"99","retention":"Numeric preview of the target level."}
+{"id":["asset","resources.assets",94872,["m_Text"]],"target":"Κονσόλα φιλοξενίας"}
+{"id":["asset","resources.assets",94899,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",94987,["m_Text"]],"target":"Ρυθμίσεις δείκτη"}
+{"id":["asset","resources.assets",95031,["m_Text"]],"target":"0","retention":"Initial attribute point count in this field."}
+{"id":["asset","resources.assets",95060,["m_Text"]],"target":"0","retention":"Initial item count in this field."}
+{"id":["asset","resources.assets",95085,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",95087,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",95088,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",95099,["m_Text"]],"target":"/","retention":"Separator for current and maximum values on the HUD."}
+{"id":["asset","resources.assets",95134,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","resources.assets",95135,["m_Text"]],"target":"Επιλογή A"}
+{"id":["asset","resources.assets",95145,["m_Text"]],"target":"Επαναφορά συντομεύσεων"}
+{"id":["asset","resources.assets",95148,["m_Text"]],"target":"22","retention":"Numeric player level preview on a second panel."}
+{"id":["asset","resources.assets",95161,["m_Text"]],"target":"Απόχρωση μαλλιών"}
+{"id":["asset","resources.assets",95184,["m_Text"]],"target":"Ουρά"}
+{"id":["asset","resources.assets",95189,["m_Text"]],"target":"Σταδιακή απόκρυψη μηνυμάτων παιχνιδιού"}
+{"id":["asset","resources.assets",95202,["m_Text"]],"target":"Χειρισμός κάμερας"}
+{"id":["asset","resources.assets",95207,["m_Text"]],"target":"12","retention":"Numeric stamina value on this action slot."}
+{"id":["asset","resources.assets",95221,["m_Text"]],"target":"(0)","retention":"Parenthesized quest count on this party row."}
+{"id":["asset","resources.assets",95231,["m_Text"]],"target":"12","retention":"Numeric mana value on this action slot."}
+{"id":["asset","resources.assets",95269,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",95270,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",95271,["m_Text"]],"target":"0 νομίσματα"}
+{"id":["asset","resources.assets",95301,["m_Text"]],"target":"Επιστροφή\nΓρήγορη θέση αντικειμένου"}
+{"id":["asset","resources.assets",95302,["m_Text"]],"target":"Επιστροφή\nΓρήγορη θέση αντικειμένου"}
+{"id":["asset","resources.assets",95316,["m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",95317,["m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",95327,["m_Text"]],"target":"Άνοιγμα μενού Tab"}
+{"id":["asset","resources.assets",95378,["m_Text"]],"target":"0","retention":"Initial maximum health shown in the stats panel."}
+{"id":["asset","resources.assets",95389,["m_Text"]],"target":"99","retention":"Numeric preview of the dungeon key count."}
+{"id":["asset","resources.assets",95407,["m_Text"]],"target":"Γήτεψε το αντικείμενο"}
+{"id":["asset","resources.assets",95464,["m_Text"]],"target":"0","retention":"Initial item count on this second readout."}
+{"id":["asset","resources.assets",95468,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",95567,["m_Text"]],"target":"Κλείδωμα στόχου"}
+{"id":["asset","resources.assets",95568,["m_Text"]],"target":"Κλείδωμα στόχου"}
+{"id":["asset","resources.assets",95570,["m_Text"]],"target":"Εξομάλυνση κίνησης κάμερας"}
+{"id":["asset","resources.assets",95571,["m_Text"]],"target":"Εξομάλυνση κίνησης κάμερας"}
+{"id":["asset","resources.assets",95586,["m_Text"]],"target":"Καρτέλα στατιστικών"}
+{"id":["asset","resources.assets",95587,["m_Text"]],"target":"Καρτέλα στατιστικών"}
+{"id":["asset","resources.assets",95610,["m_Text"]],"target":"Αναμονή για τον αρχηγό της ομάδας..."}
+{"id":["asset","resources.assets",95627,["m_Text"]],"target":"Απόκρυψη ειδοποίησης για πόντους χαρακτηριστικών"}
+{"id":["asset","resources.assets",95628,["m_Text"]],"target":"Απόκρυψη ειδοποίησης για πόντους χαρακτηριστικών"}
+{"id":["asset","resources.assets",95679,["m_Text"]],"target":"0","retention":"Initial experience shown in this panel."}
+{"id":["asset","resources.assets",95698,["m_Text"]],"target":"Κονσόλα φιλοξενίας"}
+{"id":["asset","resources.assets",95730,["m_Text"]],"target":"Τροποποίηση"}
+{"id":["asset","resources.assets",95739,["m_Text"]],"target":"22","retention":"Numeric player level preview on a third panel."}
+{"id":["asset","resources.assets",95757,["m_Text"]],"target":"0","retention":"Initial attack value shown in the stats panel."}
+{"id":["asset","resources.assets",95765,["m_Text"]],"target":"Γρήγορη θέση 4"}
+{"id":["asset","resources.assets",95766,["m_Text"]],"target":"Γρήγορη θέση 4"}
+{"id":["asset","resources.assets",95773,["m_Text"]],"target":"Ουρά"}
+{"id":["asset","resources.assets",95791,["m_Text"]],"target":"Χειρισμός κάμερας"}
+{"id":["asset","resources.assets",95792,["m_Text"]],"target":"Χειρισμός κάμερας"}
+{"id":["asset","resources.assets",95800,["m_Text"]],"target":"Γρήγορη θέση 3"}
+{"id":["asset","resources.assets",95801,["m_Text"]],"target":"Γρήγορη θέση 3"}
+{"id":["asset","resources.assets",95816,["m_Text"]],"target":"Πλάγια κίνηση κατά την εκτέλεση επιθετικών δεξιοτήτων"}
+{"id":["asset","resources.assets",95837,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","resources.assets",95840,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","resources.assets",95843,["m_Text"]],"target":"Ενέργεια"}
+{"id":["asset","resources.assets",95874,["m_Text"]],"target":"Δήλωση συμμετοχής σε PvP όπου είναι διαθέσιμο"}
+{"id":["asset","resources.assets",95920,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",95921,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",95944,["m_Text"]],"target":"Όνομα δεξιότητας"}
+{"id":["asset","resources.assets",95945,["m_Text"]],"target":"Ακύρωση"}
+{"id":["asset","resources.assets",95996,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",96001,["m_Text"]],"target":"Διγραμμικό (ομαλό)"}
+{"id":["asset","resources.assets",96026,["m_Text"]],"target":"Απόκρυψη εικονιδίων αριθμητικών τιμών"}
+{"id":["asset","resources.assets",96039,["m_Text"]],"target":"Κορεσμός βοηθητικού χρώματος"}
+{"id":["asset","resources.assets",96059,["m_Text"]],"target":"Εφαρμογή"}
+{"id":["asset","resources.assets",96060,["m_Text"]],"target":"Εφαρμογή"}
+{"id":["asset","resources.assets",96071,["m_Text"]],"target":"12","retention":"Numeric stamina value on another action slot."}
+{"id":["asset","resources.assets",96083,["m_Text"]],"target":"II","retention":"Stock Roman numeral used to display this rank."}
+{"id":["asset","resources.assets",96088,["m_Text"]],"target":"12","retention":"Numeric mana value on another action slot."}
+{"id":["asset","resources.assets",96125,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",96126,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",96139,["m_Text"]],"target":"Φωτεινότητα"}
+{"id":["asset","resources.assets",96167,["m_Text"]],"target":"Ένταση μουσικής"}
+{"id":["asset","resources.assets",96168,["m_Text"]],"target":"Ένταση μουσικής"}
+{"id":["asset","resources.assets",96181,["m_Text"]],"target":"Σίγαση μουσικής"}
+{"id":["asset","resources.assets",96182,["m_Text"]],"target":"Σίγαση μουσικής"}
+{"id":["asset","resources.assets",96190,["m_Text"]],"target":"Τροποποίηση"}
+{"id":["asset","resources.assets",96191,["m_Text"]],"target":"Απόχρωση μαλλιών"}
+{"id":["asset","resources.assets",96205,["m_Text"]],"target":"0","retention":"Initial magic power shown in the stats panel."}
+{"id":["asset","resources.assets",96217,["m_Text"]],"target":"99","retention":"Numeric preview of the current level in this field."}
+{"id":["asset","resources.assets",96228,["m_Text"]],"target":"Απόκρυψη διεπαφής παιχνιδιού"}
+{"id":["asset","resources.assets",96229,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",96230,["m_Text"]],"target":"Επαναφορά"}
+{"id":["asset","resources.assets",96239,["m_Text"]],"target":"Δείκτης υλικού"}
+{"id":["asset","resources.assets",96252,["m_Options","m_Options",0,"m_Text"]],"target":"Ποντίκι και πληκτρολόγιο"}
+{"id":["asset","resources.assets",96252,["m_Options","m_Options",1,"m_Text"]],"target":"Χειριστήριο"}
+{"id":["asset","resources.assets",96270,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",96271,["m_Text"]],"target":"Συντόμευση"}
+{"id":["asset","resources.assets",96274,["m_Text"]],"target":"0 νομίσματα"}

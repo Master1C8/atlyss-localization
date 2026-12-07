@@ -1,0 +1,95 @@
+{"id":["asset","level1",19529,["m_Text"]],"target":"ATLYSS - 버전 0.0.0a"}
+{"id":["asset","level1",19536,["m_Text"]],"target":"던전 입장 (LVX-XX)"}
+{"id":["asset","level1",19560,["m_Text"]],"target":"던전 입장 (LVX-XX)"}
+{"id":["asset","level1",19634,["m_Text"]],"target":"아이템 보관함"}
+{"id":["asset","level1",19641,["m_Text"]],"target":"가이아"}
+{"id":["asset","level1",19653,["m_Text"]],"target":"F4","retention":"Keep the stock literal quick-item slot key as supplied for this field."}
+{"id":["asset","level1",19673,["m_Text"]],"target":"완료한 퀘스트: 0"}
+{"id":["asset","level1",19686,["m_Text"]],"target":"게임 종료"}
+{"id":["asset","level1",19715,["m_Text"]],"target":"종족"}
+{"id":["asset","level1",19724,["m_Text"]],"target":"+0000","retention":"Keep the stock signed dexterity power sample as supplied for this field."}
+{"id":["asset","level1",19742,["m_Text"]],"target":"요약문"}
+{"id":["asset","level1",19746,["m_Text"]],"target":"머리카락 대비"}
+{"id":["asset","level1",19766,["m_Text"]],"target":"수량"}
+{"id":["asset","level1",19773,["m_Text"]],"target":"아이템 마법 부여"}
+{"id":["asset","level1",19783,["m_Text"]],"target":"게임패드가 감지되었습니다.\n조작 방식을 선택하세요."}
+{"id":["asset","level1",19798,["m_Text"]],"target":"나누기"}
+{"id":["asset","level1",19822,["m_Text"]],"target":"9999","retention":"Keep the stock currency counter sample as supplied for this field."}
+{"id":["asset","level1",19846,["m_Text"]],"target":"남은 포인트"}
+{"id":["asset","level1",19848,["m_Text"]],"target":"퀘스트 수락"}
+{"id":["asset","level1",19855,["m_Text"]],"target":"퀘스트 기록: 0 / 5"}
+{"id":["asset","level1",19865,["m_Text"]],"target":"닉네임"}
+{"id":["asset","level1",19870,["m_Text"]],"target":"기타 요소 대비"}
+{"id":["asset","level1",19882,["m_Text"]],"target":"2","retention":"Keep the stock item count sample as supplied for this field."}
+{"id":["asset","level1",19884,["m_Text"]],"target":"색조"}
+{"id":["asset","level1",19895,["m_Text"]],"target":"제거"}
+{"id":["asset","level1",19897,["m_Text"]],"target":"공개 로비 비밀번호"}
+{"id":["asset","level1",19938,["m_Text"]],"target":"스킬 설명"}
+{"id":["asset","level1",19956,["m_Text"]],"target":"지도 이름"}
+{"id":["asset","level1",19957,["m_Text"]],"target":"지도상 위치 이름"}
+{"id":["asset","level1",19963,["m_Text"]],"target":"공개 멀티플레이에서는 로비마다 다른 사람들과의 플레이 경험이 다를 수 있습니다.\n\n호스트는 필요할 때 접속한 플레이어를 내보내거나 차단할 수 있습니다. Esc 메뉴에서 호스트 콘솔을 열고 목록에서 접속한 플레이어를 선택하세요. 목록 아래에 내보내기와 차단 버튼이 있습니다. 호스트 콘솔에서 각 캐릭터 이름 옆에 접속 ID가 표시됩니다.\n\n다른 플레이어를 음소거할 수도 있습니다. 게임에서 [O] 키(기본 설정)로 플레이어 목록 탭을 열고 목록에서 플레이어를 선택한 뒤 \"음소거\" 버튼을 누르세요.\n\n즐겁게 플레이하세요!"}
+{"id":["asset","level1",19995,["m_Text"]],"target":"플레이어 목록"}
+{"id":["asset","level1",20009,["m_Text"]],"target":"00","retention":"Keep the stock first padded quick-item count as supplied for this field."}
+{"id":["asset","level1",20018,["m_Text"]],"target":"플레이어 선택"}
+{"id":["asset","level1",20019,["m_Text"]],"target":"루디아"}
+{"id":["asset","level1",20037,["m_Options","m_Options",0,"m_Text"]],"target":"공개"}
+{"id":["asset","level1",20037,["m_Options","m_Options",1,"m_Text"]],"target":"친구"}
+{"id":["asset","level1",20037,["m_Options","m_Options",2,"m_Text"]],"target":"비공개"}
+{"id":["asset","level1",20042,["m_Text"]],"target":"+0000","retention":"Keep the stock signed physical critical sample as supplied for this field."}
+{"id":["asset","level1",20045,["m_Text"]],"target":"파티 참가"}
+{"id":["asset","level1",20086,["m_Text"]],"target":"최대 체력"}
+{"id":["asset","level1",20113,["m_Text"]],"target":"정리"}
+{"id":["asset","level1",20123,["m_Text"]],"target":"포인트 초기화"}
+{"id":["asset","level1",20161,["m_Text"]],"target":"00","retention":"Keep the stock second padded quick-item count as supplied for this field."}
+{"id":["asset","level1",20168,["m_Text"]],"target":"퀘스트를 선택하세요."}
+{"id":["asset","level1",20172,["m_Text"]],"target":"사용 가능한 포인트"}
+{"id":["asset","level1",20194,["m_Text"]],"target":"판매가"}
+{"id":["asset","level1",20195,["m_Text"]],"target":"머리카락 밝기"}
+{"id":["asset","level1",20198,["m_Text"]],"target":"최대 체력"}
+{"id":["asset","level1",20206,["m_Text"]],"target":"KEY","retention":"Keep the stock first action-slot key placeholder as supplied for this field."}
+{"id":["asset","level1",20212,["m_Text"]],"target":"가슴"}
+{"id":["asset","level1",20215,["m_Text"]],"target":"캐릭터 선택"}
+{"id":["asset","level1",20221,["m_Text"]],"target":"기타"}
+{"id":["asset","level1",20222,["m_Text"]],"target":"방어력"}
+{"id":["asset","level1",20225,["m_Text"]],"target":"오전 12시"}
+{"id":["asset","level1",20228,["m_Text"]],"target":"몸"}
+{"id":["asset","level1",20245,["m_Text"]],"target":"24/24","retention":"Keep the stock equipment inventory count and capacity example as supplied for this field."}
+{"id":["asset","level1",20253,["m_Text"]],"target":"채도"}
+{"id":["asset","level1",20258,["m_Text"]],"target":"상황별 안내"}
+{"id":["asset","level1",20261,["m_Text"]],"target":"*설정 메뉴에서도 변경할 수 있습니다.\n*확인하면 이 안내가 다시 표시되지 않습니다."}
+{"id":["asset","level1",20267,["m_Text"]],"target":"장비"}
+{"id":["asset","level1",20274,["m_Text"]],"target":"장비 설명"}
+{"id":["asset","level1",20284,["m_Text"]],"target":"힘"}
+{"id":["asset","level1",20289,["m_Text"]],"target":"KEY","retention":"Keep the stock second action-slot key placeholder as supplied for this field."}
+{"id":["asset","level1",20300,["m_Text"]],"target":"공격력"}
+{"id":["asset","level1",20302,["m_Text"]],"target":"+0000","retention":"Keep the stock signed magical defense sample as supplied for this field."}
+{"id":["asset","level1",20304,["m_Text"]],"target":"시작 장비"}
+{"id":["asset","level1",20305,["m_Text"]],"target":"빈 슬롯"}
+{"id":["asset","level1",20322,["m_Text"]],"target":"외형 변경"}
+{"id":["asset","level1",20331,["m_Text"]],"target":"초기 스킬"}
+{"id":["asset","level1",20338,["m_Text"]],"target":"음소거"}
+{"id":["asset","level1",20339,["m_Text"]],"target":"- 받을 수 있는 퀘스트 없음 -"}
+{"id":["asset","level1",20343,["m_Text"]],"target":"능력치"}
+{"id":["asset","level1",20347,["m_Text"]],"target":"목표 아이템:"}
+{"id":["asset","level1",20355,["m_Text"]],"target":"*확인하면 이 창이 다시 표시되지 않습니다."}
+{"id":["asset","level1",20362,["m_Text"]],"target":"KEY","retention":"Keep the stock third action-slot key placeholder as supplied for this field."}
+{"id":["asset","level1",20380,["m_Text"]],"target":"완력의 돌 적용 (x00)"}
+{"id":["asset","level1",20383,["m_Text"]],"target":"지도 인스턴스 이름"}
+{"id":["asset","level1",20390,["m_Text"]],"target":"무기 피해 적용 능력치: 힘"}
+{"id":["asset","level1",20391,["m_Text"]],"target":"높이"}
+{"id":["asset","level1",20403,["m_Text"]],"target":"1","retention":"Keep the stock character creation attribute point sample as supplied for this field."}
+{"id":["asset","level1",20407,["m_Text"]],"target":"몸 색조"}
+{"id":["asset","level1",20415,["m_Text"]],"target":"XXXX 님이 파티에 초대했습니다."}
+{"id":["asset","level1",20420,["m_Text"]],"target":"채도"}
+{"id":["asset","level1",20421,["m_Text"]],"target":"+0000","retention":"Keep the stock signed max stamina sample as supplied for this field."}
+{"id":["asset","level1",20427,["m_Text"]],"target":"삭제를 확인하려면 캐릭터 이름을 입력하세요."}
+{"id":["asset","level1",20437,["m_Text"]],"target":"다음 >>"}
+{"id":["asset","level1",20443,["m_Text"]],"target":"스킬"}
+{"id":["asset","level1",20457,["m_Text"]],"target":"아이템 이름"}
+{"id":["asset","level1",20461,["m_Text"]],"target":"파티 소속"}
+{"id":["asset","level1",20464,["m_Text"]],"target":"게임패드 조작"}
+{"id":["asset","level1",20466,["m_Text"]],"target":"모든 항목을 무작위로 바꿀까요?"}
+{"id":["asset","level1",20478,["m_Text"]],"target":"참가"}
+{"id":["asset","level1",20485,["m_Text"]],"target":"장비 비교 [F]"}
+{"id":["asset","level1",20488,["m_Text"]],"target":"K","retention":"Keep the stock literal skill-point key as supplied for this field."}
+{"id":["asset","level1",20491,["m_Text"]],"target":"알겠습니다"}

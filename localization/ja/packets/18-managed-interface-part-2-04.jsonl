@@ -1,0 +1,27 @@
+{"id":["managed","Assembly-CSharp.dll",100667485,35],"target":"クエストログに空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667485,60],"target":"このクエストはすでに受注しています"}
+{"id":["managed","Assembly-CSharp.dll",100667485,129],"target":"持ち物に空きがないためクエストを受注できません"}
+{"id":["managed","Assembly-CSharp.dll",100667485,418],"target":"クエスト目標のアイテムを回収： "}
+{"id":["managed","Assembly-CSharp.dll",100667485,492],"target":"受注したクエスト： "}
+{"id":["managed","Assembly-CSharp.dll",100667493,482],"target":"装備欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667493,529],"target":"消費アイテム欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667493,576],"target":"交換アイテム欄に空きがありません"}
+{"id":["managed","Assembly-CSharp.dll",100667495,32],"target":"放棄したクエスト： "}
+{"id":["managed","Assembly-CSharp.dll",100667497,48],"target":"パーティーに参加していません"}
+{"id":["managed","Assembly-CSharp.dll",100667497,93],"target":"パーティーリーダーのみ実行できます"}
+{"id":["managed","Assembly-CSharp.dll",100667502,264],"target":"{0}: ({1} / {2})","retention":"Shared quest-progress format takes its already localized objective label and two counts."}
+{"id":["managed","Assembly-CSharp.dll",100667506,274],"target":"{1}を{0}個納品しました。"}
+{"id":["managed","Assembly-CSharp.dll",100667508,277],"target":" を完了しました！"}
+{"id":["managed","Assembly-CSharp.dll",100667543,144],"target":"共有するクエスト： "}
+{"id":["managed","Assembly-CSharp.dll",100667543,166],"target":" ／共有先： "}
+{"id":["managed","Assembly-CSharp.dll",100667607,80],"target":"スキルポイントをリセットしました。"}
+{"id":["managed","Assembly-CSharp.dll",100667621,49],"target":"すでにクラスが設定されています"}
+{"id":["managed","Assembly-CSharp.dll",100667621,92],"target":"{0}に昇格できません。必要レベル：{1}"}
+{"id":["managed","Assembly-CSharp.dll",100667621,151],"target":"ここではクラスを設定できません"}
+{"id":["managed","Assembly-CSharp.dll",100667623,68],"target":"すでにサブクラスが設定されています"}
+{"id":["managed","Assembly-CSharp.dll",100667623,106],"target":"必要なクラス： "}
+{"id":["managed","Assembly-CSharp.dll",100667623,146],"target":"必要なクラス： "}
+{"id":["managed","Assembly-CSharp.dll",100667623,195],"target":"必要レベル：{0}"}
+{"id":["managed","Assembly-CSharp.dll",100667623,253],"target":"ここではクラスを設定できません"}
+{"id":["managed","Assembly-CSharp.dll",100667679,128],"target":"スキルポイントを獲得しました。 (+{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667940,479],"target":"発動したスキル： "}

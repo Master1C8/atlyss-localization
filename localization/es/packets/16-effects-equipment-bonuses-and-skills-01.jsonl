@@ -1,0 +1,95 @@
+{"id":["asset","resources.assets",89442,["_skillDescription"]],"target":"<color=yellow>Desbloquea y mejora los ataques cargados y los ataques en salto con armas que dependen de la destreza.</color>\n\nPara hacer un ataque cargado, $CHARGEATKINPUT.\n\nAdemás, aumenta un <color=yellow>40%</color> el daño con armas de destreza."}
+{"id":["asset","resources.assets",89443,["_skillDescription"]],"target":"<color=yellow>Desbloquea los ataques cargados con armas que dependen de la mente.</color>\n\nPara hacer un ataque cargado, $CHARGEATKINPUT.\n\nAdemás, aumenta un <color=yellow>40%</color> el daño con armas de mente."}
+{"id":["asset","resources.assets",89444,["_skillDescription"]],"target":"<color=yellow>Desbloquea y mejora los ataques cargados y los ataques en salto con armas que dependen de la fuerza.</color>\n\nPara hacer un ataque cargado, $CHARGEATKINPUT.\n\nAdemás, aumenta un <color=yellow>40%</color> el daño con armas de fuerza."}
+{"id":["asset","resources.assets",89445,["_skillDescription"]],"target":"Golpea hasta cuatro veces a los objetivos que tienes justo delante e inflige $DMG de daño en cada golpe. No se puede esquivar."}
+{"id":["asset","resources.assets",89447,["_skillDescription"]],"target":"Provoca a los objetivos cercanos, genera la máxima amenaza ante ellos y reduce su defensa."}
+{"id":["asset","resources.assets",89448,["_skillDescription"]],"target":"Dispara una ráfaga de proyectiles que inflige \n$DMG de daño dos veces."}
+{"id":["asset","resources.assets",89449,["_skillDescription"]],"target":"Dispara un tiro perforante y preciso que atraviesa los objetivos e inflige $DMG de daño. No se puede esquivar."}
+{"id":["asset","resources.assets",89450,["_skillDescription"]],"target":"Lanza a la vez tres proyectiles que infligen $DMG de daño de fuego. Los dos primeros salen hacia delante y el tercero gira a tu alrededor."}
+{"id":["asset","resources.assets",89451,["_skillDescription"]],"target":"Lanza varias agujas de hielo, cada una de las cuales inflige $DMG de daño de agua. Aplica un estado mágico que ralentiza a los objetivos."}
+{"id":["asset","resources.assets",89452,["_skillDescription"]],"target":"Alza una hilera de nueve pináculos del suelo. Cada uno inflige $DMG de daño de tierra. Al impactar puede causar hemorragia."}
+{"id":["asset","resources.assets",89453,["_skillDescription"]],"target":"Alza tres pilares de agua helada delante de ti. Cada uno inflige $DMG de daño de agua."}
+{"id":["asset","resources.assets",89454,["_skillDescription"]],"target":"Envía hacia delante un glifo de magia de viento. Repele con fuerza a los objetivos al impactar e inflige $DMG de daño de naturaleza."}
+{"id":["asset","resources.assets",89455,["_skillDescription"]],"target":"Invoca un peñasco enorme y lo estrella contra el suelo. Repele a los objetivos y les inflige $DMG de daño de tierra."}
+{"id":["asset","resources.assets",89456,["_skillDescription"]],"target":"Te cura al instante $DMG de salud a ti y a tus aliados cercanos."}
+{"id":["asset","resources.assets",89457,["_skillDescription"]],"target":"Recuperas <color=yellow>50</color> de maná a costa de tu salud."}
+{"id":["asset","resources.assets",89459,["_skillDescription"]],"target":"Recuperas toda la resistencia al instante a costa de maná."}
+{"id":["asset","resources.assets",89460,["_skillDescription"]],"target":"Anula los empujones fuertes de los ataques de nivel inferior al tuyo o de hasta dos niveles por encima. <color=yellow>No se aplica a trampas ni a peligros del entorno.</color>\n\nReduce un <color=yellow>50%</color> el coste de resistencia al bloquear ataques.\n\nAdemás, hay un <color=yellow>45%</color> de probabilidad de que un bloqueo exitoso no consuma resistencia."}
+{"id":["asset","resources.assets",89461,["_skillDescription"]],"target":"Te impulsa hacia delante y asesta un ataque contundente a los objetivos adyacentes. Inflige $DMG de daño a cada uno. \n\nMantén pulsado $DASHINPUT para cargar y suelta cuando la carga esté completa. <color=yellow>No se puede cargar mientras bloqueas, atacas o lanzas otras habilidades.</color>"}
+{"id":["asset","resources.assets",89462,["_skillDescription"]],"target":"Al parar un ataque cuerpo a cuerpo, devuelves su daño al objetivo.\n\nAdemás, aumenta un <color=yellow>40%</color> el margen de tiempo para hacer paradas y la duración del aturdimiento que causan."}
+{"id":["asset","resources.assets",89464,["_skillDescription"]],"target":"Inflige $DMG de daño a los objetivos cercanos y después les causa hemorragia."}
+{"id":["asset","resources.assets",89465,["_skillDescription"]],"target":"Lanzas el arma como un bumerán. Inflige $DMG de daño continuo al chocar con los objetivos."}
+{"id":["asset","resources.assets",89466,["_skillDescription"]],"target":"Asesta un golpe mortal a los objetivos adyacentes e inflige $DMG de daño. Los objetivos que no sean de élite y tengan un <color=yellow>30% de salud o menos</color> mueren al instante. \n\nAdemás, recuperas salud equivalente al <color=yellow>15%</color> del daño infligido."}
+{"id":["asset","resources.assets",89468,["_skillDescription"]],"target":"Te sumes en un arrebato de furia junto a tus aliados cercanos, <color=lime>lo que aumenta temporalmente todos los atributos de poder.</color>"}
+{"id":["asset","resources.assets",89470,["_skillDescription"]],"target":"Inflige $DMG de daño a los objetivos adyacentes y los aturde."}
+{"id":["asset","resources.assets",89472,["_skillDescription"]],"target":"Golpea el suelo y libera una onda de choque que inflige $DMG de daño a los objetivos."}
+{"id":["asset","resources.assets",89474,["_skillDescription"]],"target":"Pisotea el suelo e inflige $DMG de daño a los objetivos cercanos."}
+{"id":["asset","resources.assets",89476,["_skillDescription"]],"target":"Concede a la clase Paladín la gracia y el ritmo de la mente. Aumenta el poder mágico y la defensa mágica en <color=yellow>35.</color>"}
+{"id":["asset","resources.assets",89477,["_skillDescription"]],"target":"Crea un pozo sagrado a tus pies. Inflige $DMG de daño a los objetivos cercanos y os cura esa cantidad a ti y a tus aliados cercanos de forma gradual. Genera mucha amenaza."}
+{"id":["asset","resources.assets",89478,["_skillDescription"]],"target":"Te aplica un sello sagrado. Tu siguiente ataque cuerpo a cuerpo inflige $DMG de daño adicional a los objetivos adyacentes."}
+{"id":["asset","resources.assets",89479,["_skillDescription"]],"target":"Desbloquea la capacidad de teletransportarte rápidamente de un punto a otro. Pulsa $DASHINPUT dos veces para usar Parpadeo."}
+{"id":["asset","resources.assets",89480,["_skillDescription"]],"target":"Aumenta un <color=yellow>36%</color> la velocidad de regeneración del maná y en <color=yellow>100</color> el maná máximo."}
+{"id":["asset","resources.assets",89482,["_skillDescription"]],"target":"Manifiesta una fuente de magia arcana explosiva que inflige $DMG de daño a los objetivos afectados."}
+{"id":["asset","resources.assets",89483,["_skillDescription"]],"target":"Lanza un proyectil mágico que explota al impactar. Golpea hasta cuatro veces e inflige $DMG de daño intenso en cada golpe."}
+{"id":["asset","resources.assets",89484,["_skillDescription"]],"target":"Invoca una garra arcana de corto alcance que taja dos veces a los objetivos e inflige $DMG de daño con cada tajo."}
+{"id":["asset","resources.assets",89486,["_skillDescription"]],"target":"Proyecta una lanza arcana perforante de corto alcance que inflige $DMG de daño. Inmoviliza a los objetivos adyacentes."}
+{"id":["asset","resources.assets",89488,["_skillDescription"]],"target":"Te imbuye de un beneficio místico a ti y a tus aliados cercanos."}
+{"id":["asset","resources.assets",89490,["_skillDescription"]],"target":"Emite un anillo de energía mágica a tu alrededor e inflige $DMG de daño. Repele a los objetivos alcanzados."}
+{"id":["asset","resources.assets",89492,["_skillDescription"]],"target":"Forma a tu alrededor un escudo mágico que absorbe daño."}
+{"id":["asset","resources.assets",89493,["_skillDescription"]],"target":"Te devuelve $DMG de salud a ti y a los objetivos amistosos cercanos."}
+{"id":["asset","resources.assets",89495,["_skillDescription"]],"target":"Invoca una nube de magia de sombra que estalla e inflige $DMG de daño de sombra. Ciega a los objetivos alcanzados y reduce su precisión."}
+{"id":["asset","resources.assets",89497,["_skillDescription"]],"target":"Infunde miedo a los objetivos cercanos que no sean de élite dentro del radio y hace que huyan sin rumbo durante unos instantes."}
+{"id":["asset","resources.assets",89499,["_skillDescription"]],"target":"Hace que tus habilidades y las de tus aliados cercanos se lancen y se recarguen más deprisa."}
+{"id":["asset","resources.assets",89500,["_skillDescription"]],"target":"Canaliza durante un tiempo una tormenta de esquirlas de hielo que caen del cielo. Congela a los objetivos dentro del radio y les inflige $DMG de daño de agua."}
+{"id":["asset","resources.assets",89502,["_skillDescription"]],"target":"Invoca un amplio cono de magia de fuego que inflige $DMG de daño de fuego y prende a los objetivos alcanzados dentro del radio."}
+{"id":["asset","resources.assets",89504,["_skillDescription"]],"target":"Invoca un glifo que crea un remolino de magia de sombra. Golpea hasta tres veces a los objetivos dentro del radio y les inflige $DMG de daño de sombra."}
+{"id":["asset","resources.assets",89505,["_skillDescription"]],"target":"Invoca un familiar de ataque que te sigue y ataca a los mismos objetivos que tú, con un intervalo de daño mágico de $DMG. <color=yellow>\n\nMientras el familiar esté en el campo, tu maná máximo se reduce en una cantidad igual al coste de maná.</color> Puedes lanzar de nuevo la habilidad para retirar al familiar."}
+{"id":["asset","resources.assets",89506,["_skillDescription"]],"target":"Os bendice a ti y a tus aliados cercanos. Aumenta un 5% la experiencia que ganáis y mejora la resistencia a lo sagrado y la bonificación de curación."}
+{"id":["asset","resources.assets",89507,["_skillDescription"]],"target":"Os cubre con una barrera de luz a ti y a tus aliados cercanos. La barrera castiga a los objetivos que os golpean."}
+{"id":["asset","resources.assets",89508,["_skillDescription"]],"target":"Lanza un rayo sagrado que cura a los aliados a su paso e inflige $DMG de daño sagrado de forma continua a los enemigos que alcanza."}
+{"id":["asset","resources.assets",89509,["_skillDescription"]],"target":"Elimina los estados perjudiciales que os afectan a ti y a tus aliados cercanos."}
+{"id":["asset","resources.assets",89511,["_skillDescription"]],"target":"Aplica una bomba sagrada con temporizador a los objetivos cercanos. Les inflige $DMG de daño sagrado y reduce su resistencia a lo sagrado."}
+{"id":["asset","resources.assets",89513,["_skillDescription"]],"target":"Lanza un glifo sagrado que os cura $DMG de salud a ti y a tus aliados cercanos y os aplica curación gradual."}
+{"id":["asset","resources.assets",89514,["_skillDescription"]],"target":"Resucita a todos los aliados caídos dentro de un radio amplio. Recuperan toda la salud al resucitar."}
+{"id":["asset","resources.assets",89516,["_skillDescription"]],"target":"Os protege a ti y a tus aliados cercanos. Aumenta vuestra resistencia a la sombra y vuestra defensa mágica."}
+{"id":["asset","resources.assets",89517,["_skillDescription"]],"target":"Desbloquea <color=yellow>el salto triple, el salto con impulso y el rebote.</color>\n\nPulsa $DASHINPUT dos veces para saltar con impulso y mantenlo pulsado para rebotar."}
+{"id":["asset","resources.assets",89518,["_skillDescription"]],"target":"Otorga una bonificación de evasión del <color=yellow>15%</color> y mejora la velocidad inicial de movimiento y la del impulso."}
+{"id":["asset","resources.assets",89519,["_skillDescription"]],"target":"Coloca una trampa explosiva que se activa al acercarse un objetivo e inflige $DMG de daño."}
+{"id":["asset","resources.assets",89521,["_skillDescription"]],"target":"Coloca una trampa a tu alrededor que inflige $DMG de daño continuo a los objetivos dentro del radio."}
+{"id":["asset","resources.assets",89523,["_skillDescription"]],"target":"Os aplica un beneficio estimulante de destreza a ti y a tus aliados cercanos."}
+{"id":["asset","resources.assets",89525,["_skillDescription"]],"target":"Golpea a los objetivos cercanos e inflige $DMG de daño. Aplica veneno."}
+{"id":["asset","resources.assets",89527,["_skillDescription"]],"target":"Invoca una niebla que te oculta y te cura durante unos instantes mientras dura la invisibilidad."}
+{"id":["asset","resources.assets",89529,["_skillDescription"]],"target":"Atraca a los objetivos adyacentes e inflige $DMG de daño. Las criaturas que alcances quedan atracadas y aturdidas y sueltan moneda al recibir el golpe. Si ya las has atracado, no vuelven a soltar moneda."}
+{"id":["asset","resources.assets",89531,["_skillDescription"]],"target":"Dispara un proyectil untado de veneno que inflige $DMG de daño. Aplica veneno."}
+{"id":["asset","resources.assets",89532,["_skillDescription"]],"target":"Dispara un proyectil al aire y hace llover metralla sobre el área de abajo. \n\nInflige $DMG de daño continuo a los objetivos en la zona."}
+{"id":["asset","sharedassets0.assets",4990,["_skillDescription"]],"target":"Concede el beneficio Claridad. La siguiente habilidad compatible se lanza al instante y no consume maná, salud ni resistencia. "}
+{"id":["asset","sharedassets0.assets",4992,["_skillDescription"]],"target":"Otorga un beneficio que garantiza un 100% de probabilidad de golpe crítico en el siguiente ataque."}
+{"id":["asset","sharedassets0.assets",4994,["_skillDescription"]],"target":"Otorga un beneficio que aumenta la velocidad de movimiento y la evasión."}
+{"id":["asset","sharedassets0.assets",4995,["_skillDescription"]],"target":"Te devuelve al Santuario y abre un portal que lleva al lugar desde el que lanzaste Regreso. <color=lime>Solo se puede lanzar fuera del Santuario.</color>\n\nPara usar Regreso, pulsa $RECALLINPUT."}
+{"id":["asset","sharedassets0.assets",4997,["_skillDescription"]],"target":"Aplica un estado de curación que restaura la salud de forma gradual."}
+{"id":["asset","sharedassets0.assets",4998,["_skillDescription"]],"target":"Resucita a un aliado caído."}
+{"id":["asset","sharedassets0.assets",4999,["_skillDescription"]],"target":"Lanza una piedra que inflige $DMG de daño y genera mucha amenaza."}
+{"id":["asset","sharedassets0.assets",5001,["_skillDescription"]],"target":"Dispara un proyectil drenante que hace surgir sanguijuelas arcanas en el objetivo alcanzado. Te curan al infligir daño."}
+{"id":["asset","sharedassets0.assets",5003,["_skillDescription"]],"target":"Otorga un beneficio que te hace inmune a los empujones y para de forma automática los ataques que admiten parada."}
+{"id":["asset","resources.assets",88737,["_conditionName"]],"target":"Agilidad"}
+{"id":["asset","resources.assets",88737,["_conditionDescription"]],"target":"Aumenta la evasión en $STAT_EVASION."}
+{"id":["asset","resources.assets",88738,["_conditionName"]],"target":"Refuerzo"}
+{"id":["asset","resources.assets",88738,["_conditionDescription"]],"target":"Aumenta la defensa en $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88739,["_conditionName"]],"target":"Regeneración"}
+{"id":["asset","resources.assets",88739,["_conditionDescription"]],"target":"Restaura $BASEPOWER de salud $RATE"}
+{"id":["asset","resources.assets",88740,["_conditionName"]],"target":"Sabiduría"}
+{"id":["asset","resources.assets",88740,["_conditionDescription"]],"target":"Aumenta la defensa mágica en $STAT_MAGICDEFENSE."}
+{"id":["asset","resources.assets",88741,["_conditionName"]],"target":"Maleficio"}
+{"id":["asset","resources.assets",88741,["_conditionDescription"]],"target":"Reduce todos los atributos de poder en $STAT_ATTACKPOWER."}
+{"id":["asset","resources.assets",88742,["_conditionName"]],"target":"Quemadura"}
+{"id":["asset","resources.assets",88742,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño de fuego $RATE"}
+{"id":["asset","resources.assets",88743,["_conditionName"]],"target":"Frío"}
+{"id":["asset","resources.assets",88743,["_conditionDescription"]],"target":"Reduce la velocidad de movimiento en $MOVSPEED."}
+{"id":["asset","resources.assets",88744,["_conditionName"]],"target":"Fragilidad"}
+{"id":["asset","resources.assets",88744,["_conditionDescription"]],"target":"Reduce la defensa en $STAT_DEFENSE."}
+{"id":["asset","resources.assets",88745,["_conditionName"]],"target":"Herida abierta"}
+{"id":["asset","resources.assets",88745,["_conditionDescription"]],"target":"Inflige $BASEPOWER de daño por hemorragia $RATE"}
+{"id":["asset","resources.assets",88746,["_conditionName"]],"target":"Veneno"}
+{"id":["asset","resources.assets",88746,["_conditionDescription"]],"target":"Inflige $APPLY_HEALTH de daño de naturaleza $RATE"}
+{"id":["asset","resources.assets",88747,["_conditionGroupTag"]],"target":"Físico"}
+{"id":["asset","resources.assets",88748,["_conditionGroupTag"]],"target":"Mágico"}

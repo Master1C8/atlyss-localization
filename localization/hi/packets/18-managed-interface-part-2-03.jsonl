@@ -1,0 +1,96 @@
+{"id":["managed","Assembly-CSharp.dll",100666681,175],"target":"कोई लॉबी नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666700,14],"target":"लॉबी नहीं बन सकी - {0}"}
+{"id":["managed","Assembly-CSharp.dll",100666706,18],"target":"अभी खेल चल रहा है। लॉबी में शामिल होने के लिए खेल फिर से शुरू करके मुख्य मेन्यू पर जाएँ।"}
+{"id":["managed","Assembly-CSharp.dll",100666706,34],"target":"लॉबी में शामिल होने का अनुरोध तैयार है... अब एक पात्र चुनें!"}
+{"id":["managed","Assembly-CSharp.dll",100666708,99],"target":"कनेक्शन जुड़ गया! (रद्द करने के लिए CTRL + F12)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,119],"target":"कनेक्शन जुड़ गया! (रद्द करने के लिए Back Button)"}
+{"id":["managed","Assembly-CSharp.dll",100666708,135],"target":"शामिल नहीं हो सकते - लॉबी अब मौजूद नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,147],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,159],"target":"शामिल नहीं हो सकते - लॉबी भरी है।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,171],"target":"शामिल नहीं हो सकते - अनपेक्षित गड़बड़ी।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,183],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,195],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,207],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,219],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,231],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,243],"target":"शामिल नहीं हो सकते - अनुमति नहीं मिली।"}
+{"id":["managed","Assembly-CSharp.dll",100666708,255],"target":"शामिल नहीं हो सकते - बहुत बार कोशिश की गई।"}
+{"id":["managed","Assembly-CSharp.dll",100666710,5],"target":"कनेक्शन टूट गया।"}
+{"id":["managed","Assembly-CSharp.dll",100666734,29],"target":"अब आपकी स्थिति AFK है।"}
+{"id":["managed","Assembly-CSharp.dll",100666734,47],"target":"अब आपकी स्थिति AFK नहीं है।"}
+{"id":["managed","Assembly-CSharp.dll",100666768,117],"target":" ने आपको दल में आने का निमंत्रण दिया है।"}
+{"id":["managed","Assembly-CSharp.dll",100666776,81],"target":"[HOST] ","retention":"Keep the stock host badge and the space before the player name."}
+{"id":["managed","Assembly-CSharp.dll",100666776,174],"target":" (AFK)","retention":"Retain the compact AFK marker after the nameplate."}
+{"id":["managed","Assembly-CSharp.dll",100666776,672],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Keep caller-rendered nameplate fields and the level color in the first branch."}
+{"id":["managed","Assembly-CSharp.dll",100666776,737],"target":"{0}{1} <color=yellow>(Lv-{2})</color>{3}","retention":"Keep caller-rendered nameplate fields and the level color in the second branch."}
+{"id":["managed","Assembly-CSharp.dll",100666885,82],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666885,108],"target":"पात्र की मृत्यु हो चुकी है"}
+{"id":["managed","Assembly-CSharp.dll",100666885,128],"target":"दोबारा इस्तेमाल के लिए इंतज़ार करें"}
+{"id":["managed","Assembly-CSharp.dll",100666885,153],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666885,178],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666885,218],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666885,243],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666885,273],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666887,83],"target":"कोई कौशल नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100666887,123],"target":"दोबारा इस्तेमाल के लिए इंतज़ार करें"}
+{"id":["managed","Assembly-CSharp.dll",100666887,239],"target":"माना कम है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,277],"target":"दमखम कम है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,315],"target":"कौशल विफल"}
+{"id":["managed","Assembly-CSharp.dll",100666887,363],"target":"स्वास्थ्य पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,411],"target":"माना पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,459],"target":"दमखम पूरा है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,575],"target":"वस्तु की मात्रा कम है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,608],"target":"वस्तु की मात्रा कम है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1054],"target":"कोई ढाल धारण नहीं की है"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1174],"target":"ढाल इस्तेमाल नहीं कर सकते"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1284],"target":"ढाल इस्तेमाल नहीं कर सकते"}
+{"id":["managed","Assembly-CSharp.dll",100666887,1397],"target":"असर पहले से लगा है"}
+{"id":["managed","Assembly-CSharp.dll",100666888,53],"target":"यहाँ वापसी का इस्तेमाल नहीं कर सकते"}
+{"id":["managed","Assembly-CSharp.dll",100666943,13],"target":"प्रयोग बीच में रुका"}
+{"id":["managed","Assembly-CSharp.dll",100667001,170],"target":"पात्र की मृत्यु हो चुकी है"}
+{"id":["managed","Assembly-CSharp.dll",100667001,203],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100667001,268],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100667001,301],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100667001,334],"target":"अभी तैयार नहीं"}
+{"id":["managed","Assembly-CSharp.dll",100667041,122],"target":"दमखम चुक गया"}
+{"id":["managed","Assembly-CSharp.dll",100667115,95],"target":"अभी व्यस्त"}
+{"id":["managed","Assembly-CSharp.dll",100667115,428],"target":"हथियार छिन गया है"}
+{"id":["managed","Assembly-CSharp.dll",100667117,83],"target":"साज-सामान की वस्तु-सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100667117,149],"target":"अभी व्यस्त"}
+{"id":["managed","Assembly-CSharp.dll",100667117,432],"target":"हथियार छिन गया है"}
+{"id":["managed","Assembly-CSharp.dll",100667117,570],"target":"उतारा गया साज-सामान: "}
+{"id":["managed","Assembly-CSharp.dll",100667122,79],"target":"मायापत्थर कम हैं"}
+{"id":["managed","Assembly-CSharp.dll",100667154,203],"target":"उतारा गया साज-सामान: "}
+{"id":["managed","Assembly-CSharp.dll",100667154,394],"target":"धारण किया गया साज-सामान: "}
+{"id":["managed","Assembly-CSharp.dll",100667166,134],"target":"डोर खींचें"}
+{"id":["managed","Assembly-CSharp.dll",100667166,151],"target":"रद्द करें"}
+{"id":["managed","Assembly-CSharp.dll",100667167,29],"target":"फिर से जीवित करें"}
+{"id":["managed","Assembly-CSharp.dll",100667169,29],"target":"बात करें"}
+{"id":["managed","Assembly-CSharp.dll",100667170,29],"target":"बात करें"}
+{"id":["managed","Assembly-CSharp.dll",100667171,29],"target":"थामें"}
+{"id":["managed","Assembly-CSharp.dll",100667175,29],"target":"इस्तेमाल करें"}
+{"id":["managed","Assembly-CSharp.dll",100667178,47],"target":"स्थान बदलें"}
+{"id":["managed","Assembly-CSharp.dll",100667179,47],"target":"स्थान बदलें"}
+{"id":["managed","Assembly-CSharp.dll",100667181,29],"target":"खोलें"}
+{"id":["managed","Assembly-CSharp.dll",100667185,126],"target":"उठाएँ"}
+{"id":["managed","Assembly-CSharp.dll",100667185,258],"target":"अभियान स्वीकार नहीं किया है"}
+{"id":["managed","Assembly-CSharp.dll",100667235,54],"target":"साज-सामान की वस्तु-सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100667235,95],"target":"साज-सामान की वस्तु-सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100667235,226],"target":"इस्तेमाल की वस्तुओं की सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100667235,354],"target":"विनिमय की वस्तुओं की सूची भरी है"}
+{"id":["managed","Assembly-CSharp.dll",100667240,225],"target":"मात्रा कम है: "}
+{"id":["managed","Assembly-CSharp.dll",100667240,597],"target":"प्राप्ति: "}
+{"id":["managed","Assembly-CSharp.dll",100667248,157],"target":"उठाई गई वस्तु: {0}। (+{1})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,59],"target":"वस्तु के दोबारा इस्तेमाल के लिए इंतज़ार करें"}
+{"id":["managed","Assembly-CSharp.dll",100667249,107],"target":"पात्र की मृत्यु हो चुकी है"}
+{"id":["managed","Assembly-CSharp.dll",100667249,144],"target":"सिर्फ़ सुरक्षित क्षेत्र में"}
+{"id":["managed","Assembly-CSharp.dll",100667249,174],"target":"यहाँ इस्तेमाल नहीं कर सकते"}
+{"id":["managed","Assembly-CSharp.dll",100667249,209],"target":"स्तर कम है (चाहिए: Lv-{0})"}
+{"id":["managed","Assembly-CSharp.dll",100667249,278],"target":"वर्ग उपयुक्त नहीं है"}
+{"id":["managed","Assembly-CSharp.dll",100667441,223],"target":"प्राप्ति: "}
+{"id":["managed","Assembly-CSharp.dll",100667449,550],"target":"मछली निकल गई"}
+{"id":["managed","Assembly-CSharp.dll",100667453,14],"target":"PvP चिह्न हटा।"}
+{"id":["managed","Assembly-CSharp.dll",100667453,87],"target":"PvP चिह्न लगा।"}
+{"id":["managed","Assembly-CSharp.dll",100667458,150],"target":"एकल खेल में PvP उपलब्ध नहीं है"}
+{"id":["managed","Assembly-CSharp.dll",100667458,179],"target":"यहाँ PvP उपलब्ध नहीं है"}
+{"id":["managed","Assembly-CSharp.dll",100667458,209],"target":"अखाड़े में PvP की स्थिति नहीं बदल सकते"}

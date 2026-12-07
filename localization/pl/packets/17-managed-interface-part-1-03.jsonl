@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"MAX","retention":"The compact maximum-stat marker is already conventional in Polish."}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"Nie zainicjowano sieci"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Exact empty host-information marker in network fallback."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Exact empty map-information marker in network fallback."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Exact empty player-information marker in network fallback."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"Gracze: {0} / {1}"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"Cofnięto wyciszenie: "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"Wyciszono: "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"Nie dowodzisz drużyną"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"Nie znaleziono tej osoby"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"Ta osoba już należy do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"Nie należysz do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"Nie należysz do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"Nie dowodzisz drużyną"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"Nie wybrano nikogo"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"Nie znaleziono tej osoby"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"Ta osoba nie należy do twojej drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"Nie należysz do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"Odnawianie"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"Odśwież listę"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"Wycisz / cofnij wyciszenie"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"Zaproś do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"Przekaż dowodzenie"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"Teleportuj się do osoby dowodzącej"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"Opuść drużynę"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"Gospodarz poczekalni"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"Ping: {0}ms","retention":"Conventional Polish latency label with exact numeric value binding and unit."}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0} (PvE)","retention":"Keeps the original region binding and familiar PvE code."}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0} (PvP)","retention":"Keeps the original region binding and familiar PvP code."}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0} (Towarzyski)"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0} (RP)","retention":"Keeps the region label binding and RP mode code."}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"Nie należysz do drużyny"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"Odnawianie"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"Jesteś teraz w lochu"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"Nie znaleziono osoby dowodzącej drużyną"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"To ty dowodzisz drużyną"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"Jesteś w tej samej instancji mapy"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"Trwa wczytywanie gry osoby dowodzącej"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"Wymaga zadania wprowadzającego"}

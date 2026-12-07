@@ -1,0 +1,39 @@
+{"id":["managed","Assembly-CSharp.dll",100665855,153],"target":"已滿"}
+{"id":["managed","Assembly-CSharp.dll",100665886,485],"target":"網路尚未初始化"}
+{"id":["managed","Assembly-CSharp.dll",100665886,501],"target":"-","retention":"Player list field uses its first stock dash when unavailable."}
+{"id":["managed","Assembly-CSharp.dll",100665886,517],"target":"-","retention":"Player list field uses its second stock dash when unavailable."}
+{"id":["managed","Assembly-CSharp.dll",100665886,533],"target":"-","retention":"Player list field uses its third stock dash when unavailable."}
+{"id":["managed","Assembly-CSharp.dll",100665886,616],"target":"{0} / {1} 名玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665888,74],"target":"已解除靜音： "}
+{"id":["managed","Assembly-CSharp.dll",100665888,233],"target":"已靜音： "}
+{"id":["managed","Assembly-CSharp.dll",100665889,63],"target":"你不是隊長"}
+{"id":["managed","Assembly-CSharp.dll",100665889,98],"target":"找不到玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665889,137],"target":"玩家已加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665890,22],"target":"尚未加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665891,22],"target":"尚未加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665891,65],"target":"你不是隊長"}
+{"id":["managed","Assembly-CSharp.dll",100665891,94],"target":"尚未選取玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665891,131],"target":"找不到玩家"}
+{"id":["managed","Assembly-CSharp.dll",100665891,170],"target":"玩家不在你的隊伍中"}
+{"id":["managed","Assembly-CSharp.dll",100665892,31],"target":"尚未加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665892,59],"target":"冷卻中"}
+{"id":["managed","Assembly-CSharp.dll",100665898,120],"target":"重新整理名單"}
+{"id":["managed","Assembly-CSharp.dll",100665898,158],"target":"將玩家靜音／解除靜音"}
+{"id":["managed","Assembly-CSharp.dll",100665898,196],"target":"邀請加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665898,234],"target":"移交隊長職位"}
+{"id":["managed","Assembly-CSharp.dll",100665898,272],"target":"傳送至隊長"}
+{"id":["managed","Assembly-CSharp.dll",100665898,310],"target":"離開隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665902,18],"target":"房間主機"}
+{"id":["managed","Assembly-CSharp.dll",100665902,46],"target":"延遲：{0} 毫秒"}
+{"id":["managed","Assembly-CSharp.dll",100665903,57],"target":"{0}（PvE）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,95],"target":"{0}（PvP）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,133],"target":"{0}（社交）"}
+{"id":["managed","Assembly-CSharp.dll",100665903,171],"target":"{0}（角色扮演）"}
+{"id":["managed","Assembly-CSharp.dll",100665904,60],"target":"尚未加入隊伍"}
+{"id":["managed","Assembly-CSharp.dll",100665904,89],"target":"冷卻中"}
+{"id":["managed","Assembly-CSharp.dll",100665904,119],"target":"目前在地城中"}
+{"id":["managed","Assembly-CSharp.dll",100665904,160],"target":"找不到隊長"}
+{"id":["managed","Assembly-CSharp.dll",100665904,195],"target":"你就是隊長"}
+{"id":["managed","Assembly-CSharp.dll",100665904,240],"target":"已在同一個地圖實例中"}
+{"id":["managed","Assembly-CSharp.dll",100665904,270],"target":"隊長正在載入"}
+{"id":["managed","Assembly-CSharp.dll",100665904,356],"target":"須完成入門任務"}

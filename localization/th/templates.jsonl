@@ -1,0 +1,125 @@
+{"id":"creep-requirement-counter/1","target":"{creep} ที่กำจัด: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/2","target":"{creep} ที่กำจัด: ({current} / {required})</color>"}
+{"id":"creep-requirement-counter/3","target":"{creep} ที่กำจัด: ({current} / {required})"}
+{"id":"party-quest-share/1","target":"<color=red>{sender} พยายามแชร์เควสต์ {quest} แต่คุณทำเควสต์นี้เสร็จแล้ว</color>"}
+{"id":"party-quest-share/2","target":"<color=red>{sender} พยายามแชร์เควสต์ {quest} แต่คุณกำลังทำเควสต์นี้อยู่</color>"}
+{"id":"party-quest-share/3","target":"<color=red>{sender} พยายามแชร์เควสต์ {quest} แต่คุณยังไม่ผ่านเงื่อนไข</color>"}
+{"id":"party-quest-share/4","target":"<color=cyan>{sender} แชร์เควสต์ {quest} ให้คุณ</color>"}
+{"id":"level-up-menu-tutorials/1","target":"[{tabs}] เปิดหรือปิดเมนูแท็บ\n[{stats}] ปุ่มลัดเมนูค่าสถานะ\n[{skills}] ปุ่มลัดเมนูสกิล"}
+{"id":"level-up-menu-tutorials/2","target":"[Start] เปิดหรือปิดเมนูแท็บ\n[Left Shoulder Button] แท็บก่อนหน้า\n[Right Shoulder Button] แท็บถัดไป"}
+{"id":"level-up-menu-tutorials/3","target":"ตอนนี้คุณรับคัมภีร์สายอาชีพจาก Angela, Sally หรือ Enok ได้ที่เขตศักดิ์สิทธิ์"}
+{"id":"auto-pickup-tutorials/1","target":"[{inventory}] ปุ่มลัดเมนูสัมภาระ\nกดปุ่มโต้ตอบค้างไว้เพื่อเก็บไอเทมใกล้ตัวโดยอัตโนมัติ"}
+{"id":"auto-pickup-tutorials/2","target":"กด [X] ค้างไว้เพื่อเก็บไอเทมใกล้ตัวโดยอัตโนมัติ"}
+{"id":"crown-count/1","target":"{amount:n0} เหรียญคราวน์"}
+{"id":"crown-count/2","target":"{amount:n0} เหรียญคราวน์"}
+{"id":"crown-count/3","target":"{amount:n0} เหรียญคราวน์"}
+{"id":"lobby-result-count/1","target":"พบ {count} ห้อง"}
+{"id":"lobby-result-count/2","target":"พบ {count} ห้อง"}
+{"id":"colossus-branch-pools/1","target":"จะให้เขาสนุกอยู่คนเดียวได้ยังไง!"}
+{"id":"colossus-branch-pools/2","target":"ดูท่าเขาจะต้องให้เราช่วยแล้วละ พี่น้องข้า"}
+{"id":"colossus-branch-pools/3","target":"เขาแข็งแกร่งใช่ไหมล่ะ? พวกข้าสร้างเขาขึ้นมาเอง!"}
+{"id":"colossus-branch-pools/4","target":"พวกข้ามาป่วนงานแล้ว!"}
+{"id":"colossus-branch-pools/5","target":"สิ่งที่เราสร้างคงต้องให้เราช่วยแล้วละ พี่น้องข้า..."}
+{"id":"colossus-branch-pools/6","target":"ดีจัง มีนักผจญภัยมาสู้กับสิ่งที่เราสร้างด้วย!"}
+{"id":"colossus-branch-pools/7","target":"กลับมาให้เล่นงานอีกแล้วรึ?"}
+{"id":"colossus-branch-pools/8","target":"พวกนั้นกลับมาอีกแล้ว พี่น้องข้า"}
+{"id":"colossus-branch-pools/9","target":"คิดว่าจะมีโอกาสอีกงั้นรึ?"}
+{"id":"colossus-branch-pools/10","target":"พวกข้ายินดีทำให้เจ้าทรมานอีกครั้ง!"}
+{"id":"colossus-branch-pools/11","target":"น่าสมเพชเสียจริง!"}
+{"id":"skill-tooltip-input-and-cost-macros/1","target":"<color=yellow>{power}</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/2","target":"<color=yellow>({minimum} - {maximum})</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/3","target":"<color=yellow>คูลดาวน์ {seconds} วินาที</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/4","target":"<color=yellow>ใช้มานา {mana} หน่วย</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/5","target":"<color=yellow>ใช้พลังชีวิต {health} หน่วย</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/6","target":"<color=yellow>ใช้กำลังกาย {stamina} หน่วย</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/7","target":"<color=yellow>ใช้เวลาร่าย {seconds} วินาที</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/8","target":"<color=yellow>ร่ายทันที</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/9","target":"<color=yellow>[Dpad Left]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/10","target":"<color=yellow>กดค้างที่ [Left Shoulder Button + Right Trigger]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/11","target":"<color=yellow>[B]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/12","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/13","target":"<color=yellow>กดค้างที่ [{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/14","target":"<color=yellow>[{binding}]</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/15","target":" <color=yellow>ต้องใช้โล่</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/16","target":" <color=yellow>ต้องใช้อาวุธระยะประชิด</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/17","target":" <color=yellow>ต้องใช้อาวุธหนักระยะประชิด</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/18","target":" <color=yellow>ต้องใช้อาวุธระยะไกล</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/19","target":" <color=yellow>ต้องใช้อาวุธหนักระยะไกล</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/20","target":" <color=yellow>ต้องใช้อาวุธเวท</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/21","target":" <color=yellow>ต้องใช้อาวุธเวทหนัก</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/22","target":"\n\n<color=cyan>{condition} - ({group}) (โอกาส {chance}%)</color>"}
+{"id":"skill-tooltip-input-and-cost-macros/23","target":"\n\n<color=cyan>{condition} - ({group})</color>\n"}
+{"id":"condition-tooltip-repeat-and-duration/1","target":""}
+{"id":"condition-tooltip-repeat-and-duration/2","target":"<color=yellow>ทุก {rate} วินาที</color>."}
+{"id":"condition-tooltip-repeat-and-duration/3","target":" <color=yellow>มีผล {duration} วินาที</color>."}
+{"id":"steam-lobby-join-status/1","target":"กำลังเชื่อมต่อ..."}
+{"id":"steam-lobby-join-status/2","target":"กำลังพยายามสื่อจิต..."}
+{"id":"steam-lobby-join-status/3","target":"กำลังรอสัญญาณ..."}
+{"id":"steam-lobby-join-status/4","target":"กำลังเทศน์... หรือกำลังโหลดข้อมูลล่วงหน้านะ?"}
+{"id":"steam-lobby-join-status/5","target":"กำลังหาทางเข้า..."}
+{"id":"steam-lobby-join-status/6","target":"ขอให้โชคเข้าข้าง..."}
+{"id":"steam-lobby-join-status/7","target":"กำลังตั้งตารอ..."}
+{"id":"steam-lobby-join-status/8","target":"กำลังอดทนรอ..."}
+{"id":"steam-lobby-join-status/9","target":"กำลังสวดภาวนา..."}
+{"id":"steam-lobby-join-status/10","target":"กำลังรออยู่..."}
+{"id":"steam-lobby-join-status/11","target":"กำลังลุ้น..."}
+{"id":"steam-lobby-join-status/12","target":"กำลังจัดการ..."}
+{"id":"steam-lobby-join-status/13","target":" (กด CTRL + F12 เพื่อยกเลิก)"}
+{"id":"steam-lobby-join-status/14","target":" (กดปุ่ม Back เพื่อยกเลิก)"}
+{"id":"generated-network-notices/1","target":"ประตูล็อกอยู่ ต้องใช้กุญแจดันเจียน"}
+{"id":"generated-network-notices/2","target":"คุณรู้สึกสดชื่นเต็มที่"}
+{"id":"generated-network-notices/3","target":"คุณโค่น {player}."}
+{"id":"generated-network-notices/4","target":"คุณต้องเข้าปาร์ตี้ก่อนจึงจะส่งข้อความถึงปาร์ตี้ได้"}
+{"id":"generated-network-notices/5","target":"ห้องนี้เปิดโหมดสตรีมอยู่"}
+{"id":"generated-network-notices/6","target":"{player} เชื่อมต่อแล้ว"}
+{"id":"generated-network-notices/7","target":"ยกเลิกการปิดเซิร์ฟเวอร์แล้ว"}
+{"id":"generated-network-notices/8","target":"{player} ถูกแบนจากเซิร์ฟเวอร์"}
+{"id":"generated-network-notices/9","target":"{player} ถูกเตะออกจากเซิร์ฟเวอร์"}
+{"id":"generated-network-notices/10","target":"เซิร์ฟเวอร์จะปิดเร็ว ๆ นี้ (เวลาที่ตั้งไว้: {count})"}
+{"id":"generated-network-notices/11","target":"เซิร์ฟเวอร์จะปิดในอีก {seconds} วินาที..."}
+{"id":"generated-network-notices/12","target":"เซิร์ฟเวอร์จะปิดในอีก {seconds} วินาที..."}
+{"id":"generated-network-notices/13","target":"{player} ตัดการเชื่อมต่อจากเซิร์ฟเวอร์แล้ว"}
+{"id":"generated-network-notices/14","target":"ขาดการเชื่อมต่อกับผู้เล่นที่ได้รับเชิญ"}
+{"id":"generated-network-notices/15","target":"{player} ปฏิเสธคำเชิญของคุณ"}
+{"id":"generated-network-notices/16","target":"คุณรู้สึกว่าได้พักเต็มที่..."}
+{"id":"generated-network-notices/17","target":"ผลจากการพักหมดลงแล้ว"}
+{"id":"generated-network-notices/18","target":"ไม่พบผู้เล่น"}
+{"id":"generated-network-notices/19","target":"{player} อยู่ในปาร์ตี้แล้ว"}
+{"id":"generated-network-notices/20","target":"{player} กำลังติดธุระ"}
+{"id":"generated-network-notices/21","target":"{player} กำลังติดธุระ"}
+{"id":"generated-network-notices/22","target":"กำลังเชิญ {player}..."}
+{"id":"generated-network-notices/23","target":"คุณแต่งตั้ง {player} เป็นหัวหน้าปาร์ตี้"}
+{"id":"generated-network-notices/24","target":"ตอนนี้คุณเป็นหัวหน้าปาร์ตี้แล้ว"}
+{"id":"generated-network-notices/25","target":"{player} กำลังพยายามชุบชีวิตคุณ"}
+{"id":"generated-network-notices/26","target":"รูปลักษณ์อุปกรณ์ในช่องหมวกสลายไป"}
+{"id":"generated-network-notices/27","target":"รูปลักษณ์อุปกรณ์ในช่องเสื้อเกราะสลายไป"}
+{"id":"generated-network-notices/28","target":"รูปลักษณ์อุปกรณ์ในช่องกางเกงสลายไป"}
+{"id":"generated-network-notices/29","target":"รูปลักษณ์อุปกรณ์ในช่องผ้าคลุมสลายไป"}
+{"id":"generated-network-notices/30","target":"รูปลักษณ์อุปกรณ์ในช่องโล่สลายไป"}
+{"id":"generated-network-notices/31","target":"ประตูล็อกอยู่ ต้องใช้กุญแจดันเจียน"}
+{"id":"generated-network-notices/32","target":"เก็บ {currency} ได้ (+{amount})"}
+{"id":"generated-network-notices/33","target":"มีไม่พอ: {cost}."}
+{"id":"generated-network-notices/34","target":"ซื้อ {item} แล้ว (x{quantity})"}
+{"id":"generated-network-notices/35","target":"ไอเทม {item} หายไป"}
+{"id":"generated-network-notices/36","target":"ทิ้ง {amount} {currency} แล้ว"}
+{"id":"generated-network-notices/37","target":"ขาย {item} แล้ว (x{quantity})"}
+{"id":"generated-network-notices/38","target":"ทิ้ง {item} แล้ว (-{quantity})"}
+{"id":"generated-network-notices/39","target":"ได้รับแต้มค่าสถานะ (+{count})"}
+{"id":"generated-network-notices/40","target":"ได้รับค่าประสบการณ์ (+{amount})"}
+{"id":"generated-network-notices/41","target":"{player} ขึ้นถึงเลเวล {level} แล้ว"}
+{"id":"generated-network-notices/42","target":"<color=yellow>ตอนนี้คุณมีเลเวล {level} แล้ว!</color>"}
+{"id":"generated-network-notices/43","target":"ได้รับแต้มค่าสถานะ (+{count})"}
+{"id":"generated-network-notices/44","target":"{player} เพิ่มเลเวล {profession} เป็น {level} แล้ว"}
+{"id":"generated-network-notices/45","target":"<color=yellow>คุณเพิ่มเลเวล {profession} เป็น {level} แล้ว!</color>"}
+{"id":"generated-network-notices/46","target":"ได้รับค่าประสบการณ์ {profession} (+{amount})"}
+{"id":"generated-network-notices/47","target":"{player} เปลี่ยนสายอาชีพเป็น {class}!"}
+{"id":"generated-network-notices/48","target":"{player} เลื่อนขั้นเป็น {subclass}!"}
+{"id":"local-class-selection-notices/1","target":"<color=yellow>ตอนนี้คุณเป็น {class}!</color>"}
+{"id":"local-class-selection-notices/2","target":"<color=yellow>คุณเลื่อนขั้นเป็น {subclass}!</color>"}
+{"id":"gear-modifier-display/1","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/2","target":"{item} {modifier}"}
+{"id":"gear-modifier-display/3","target":"มนตร์ที่ลงไว้: {modifier}"}
+{"id":"gear-modifier-display/4","target":"คุณได้รับมนตร์ {modifier} แล้ว!"}
+{"id":"skill-scroll-learning/1","target":"เรียนรู้สกิล: {skill}"}
+{"id":"vanity-cost/1","target":"ต้องใช้ {item} เพิ่ม"}
+{"id":"creep-nameplate/1","target":"{creep} {modifier}"}
